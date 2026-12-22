@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-42a-c3",
+ "daf": "42a",
+ "pageReading": "Lines 1-3: continuing Ravin in R. Yonatan's name from 41b: heifer's strip ten zuz, goat's two sela, leper's a shekel. Lines 3-6: R. Yochanan: R. Shimon ben Chalafta and the Rabbis dispute the heifer's strip, ten or a shekel, with a mnemonic. Lines 6-10: R. Yirmeya of Difti to Ravina: the dispute is about the goat; Ravya bar Kisi died that day, a mnemonic. Lines 10-13: R. Yitzchak heard of two slaughters, heifer and the High Priest's bull, one valid and one invalid by a non-priest, and does not know which. Lines 13-16: Rav and Shmuel dispute it, unattributed. Lines 16-19: Rav is the one who invalidates the heifer, from R. Zeira's statement and Rav's comment 'Elazar and statute'. Lines 19-22: but the bull has 'Aaron' and 'statute'; slaughter is not a service; then the heifer too; the heifer is of Temple upkeep. Lines 22-25: is it not all the more so? Rav Shisha son of Rav Idi: like the appearances of leprous marks, not a service yet needing a priest. Lines 25-29: Shmuel, who invalidates the bull: the heifer has the same words; 'he shall slaughter it before him', a non-priest slaughters and Elazar watches. Lines 29-32: Rav reads it as not diverting attention; Shmuel learns that from 'he shall burn the heifer in his sight'; Rav: one for slaughter, one for burning. Lines 32-36: both are needed. Lines 36-37: to exclude what? If gathering the ash and filling water, cut off mid sentence. Line 38: catchword. No ruling between Rav and Shmuel is given.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Shisha heard that a non-priest's slaughter is valid for one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר ר' יצחק שתי שחיטות שמעתי"
+   },
+   "problem": "The one who heard of two slaughters is R. Yitzchak, not Rav Shisha. The summary also says R. Yitzchak.",
+   "fix": "R. Yitzchak heard that a non-priest's slaughter is valid for one"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Shisha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר ר' יצחק שתי שחיטות שמעתי"
+   },
+   "problem": "The step on lines 10 to 13 is R. Yitzchak's statement, not Rav Shisha's.",
+   "fix": "Speaker: R. Yitzchak. Label: R. Yitzchak: two slaughters, one valid by a non-priest"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yitzchak son of Rav Idi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב שישא בריה דרב אידי"
+   },
+   "problem": "The answer from the appearances of leprous marks is given by Rav Shisha son of Rav Idi, not by an R. Yitzchak.",
+   "fix": "Rav Shisha son of Rav Idi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a general rule the page does not state",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שיהא זר שוחט ואלעזר רואה ורב שלא יסיח דעתו ממנה"
+   },
+   "problem": "Nothing on the page derives or mentions a rule that doubts are treated stringently; the lines only explain the two readings of 'before him'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rav accepts the heifer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+   },
+   "problem": "Rav invalidates the heifer slaughtered by a non-priest; the anchor says he accepts it.",
+   "fix": "Rav rejects the heifer, Shmuel rejects the bull."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Conclude that it is Rav who said the heifer is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+   },
+   "problem": "The Gemara concludes that Rav said the heifer is invalid; the text says valid, against its own label and proof.",
+   "fix": "Conclude that it is Rav who said the heifer is invalid"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[14].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "למעוטי מאי אילימא למעוטי אסיפת אפרה"
+   },
+   "problem": "The question 'to exclude what?' is the anonymous Gemara's. R. Yochanan speaks only on lines 3 to 6.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "It is Rav who, as The Gemara states, says that Elazar slaughters it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "ורב. לעולם אלעזר שחטה"
+   },
+   "problem": "The Gemara says for Rav only that he should not divert his attention. That Elazar slaughters it himself is Rashi's explanation, as the ahaMoment and step 12 say.",
+   "fix": "It is Rav who, as Rashi explains, says that Elazar slaughters it."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "חד אמר פרה פסולה פרו כשרה וחד אמר פרו פסולה פרה כשרה"
+   },
+   "problem": "The page states no halachic ruling between Rav and Shmuel, and the topic's resolution says the Gemara does not settle which view is right. The field then only repeats both sides of the undecided dispute.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "and 'before him' means that he should not divert his attention from guarding it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "וסימן. שלא תטעה לומר שאחד היה אומר משקל שני סלעים"
+   },
+   "problem": "The Hebrew explains the mnemonic: so that you do not err and say that one of them said two selas. The English shown translates Rashi line 45.",
+   "fix": "'And a sign' - so that you not err and say that one Sage held the weight to be two selas,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "'And a sign' - so that you not err and say that one Sage held the weight to be two selas,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ומאי לפניו שלא יסיח דעתו משמירתה"
+   },
+   "problem": "The Hebrew explains 'before him' for Rav: he should not divert his attention from guarding it. The English shown translates Rashi line 4.",
+   "fix": "and what is 'before him'? That he should not divert his attention from guarding it."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "the altar, but rather mere monetary sanctity,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מכפרין אף מיתת צדיקים מכפרת"
+   },
+   "problem": "The Hebrew says that as the priestly garments atone, so the death of the righteous atones. The English shown translates Rashi line 32.",
+   "fix": "atone, so too the death of the righteous atones."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "atone, so too the death of the righteous atones.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "המזבח אלא קדושת דמים בעלמא"
+   },
+   "problem": "The Hebrew says the heifer lacks the sanctity of the altar and has only monetary sanctity. The English shown translates Rashi line 18.",
+   "fix": "the altar, but rather mere monetary sanctity,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "it is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "חוקה עיכובא הוא"
+   },
+   "problem": "עיכובא means the matter is indispensable (its absence invalidates). The English says the opposite, and the glossary says indispensable.",
+   "fix": "it is indispensable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 213,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: only the packet text was available.",
+  "Verse references in Rashi and the shown English were checked from memory of the verses, not against a text."
+ ]
+}

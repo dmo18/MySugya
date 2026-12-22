@@ -1,0 +1,900 @@
+{
+ "reviewId": "mc1-88a-d1",
+ "daf": "88a",
+ "pageReading": "Line 1 finishes a statement from 87b: because one must say havdala in chonen hada'at. Line 2: it is a dispute of tannaim (Rashi: whether ne'ila exempts the evening prayer). Lines 2-5, first baraita: all obligated in immersion immerse as usual on Yom Kippur, niddah and new mother on its night, ba'al keri until mincha; Rabbi Yosei: all day. Lines 5-10, a contradicting baraita: ba'al keri all day; Rabbi Yosei: not from mincha onward. Lines 10-11: no difficulty, one where he already prayed ne'ila, one where he had not. Lines 12-13: then why do the Rabbis allow it? Immersion at its time is a mitzva. Lines 13-19: so Rabbi Yosei holds it is not; but in the baraita of the Name written on the skin Rabbi Yosei immerses as usual without a reed, and we hold they dispute immersion at its time. Lines 19-22: that one (Rashi: 'from mincha onward he may not') is Rabbi Yosei bar Yehuda, who says one immersion at the end is enough; the reed Rabbi Yosei is ben Chalafta. Lines 22-25: one who sees keri immerses and rubs in the evening; corrected to rubbing from the evening before. Lines 25-28: a tanna before Rav Nachman: his sins are forgiven; another baraita: arranged, meaning arranged to be forgiven. Lines 28-30, school of Rabbi Yishmael: he should worry all year, and if he survives it he is assured of the World to Come. Lines 31-32: Rav Nachman bar Yitzchak's proof, all the world is hungry and he is sated. Lines 32-33: Rav Dimi: he lives long, increases and has increase. Lines 34-35: Hadran, end of the tractate.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong attribution, Rashi 49 to 51 and 58 to 59",
+   "quote": "the 'Rabbi Yosei' of that reed baraita is actually Rabbi Yosei bar Yehuda",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "ההיא. דאמרי' לעיל ר' יוסי אומר מן המנחה ולמעלה"
+   },
+   "problem": "Backwards. Rashi says 'that one' is the baraita of 'from mincha onward he may not immerse', and that the Rabbi Yosei of the reed is Rabbi Yosei ben Chalafta. As written, the reed Rabbi Yosei, who holds immersion at its time IS a mitzva, is given the opposite view. finalRuling repeats it ('the reed baraita's Rabbi Yosei ... is reattributed').",
+   "fix": "The Rabbi Yosei who forbids immersion from mincha onward is Rabbi Yosei bar Yehuda, who holds immersion at its proper time is not a mitzva; the Rabbi Yosei of the reed baraita is Rabbi Yosei ben Chalafta, who holds it is."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "so it does NOT obligated ma'ariv",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ולדידיה אינה פוטרת את של ערבית"
+   },
+   "problem": "The point is that for Rabbi Yosei ne'ila does not EXEMPT one from the evening prayer; 'obligated' reverses the term.",
+   "fix": "so it does NOT exempt ma'ariv"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בעל קרי טובל והולך עד המנחה רבי יוסי אומר כל היום כולו"
+   },
+   "problem": "These lines are the continuation of the baraita opened by דתניא on line 2, with Rabbi Yosei's view in it, not a statement of the Gemara.",
+   "fix": "Baraita (Sages and Rabbi Yosei)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three contradictory baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "כל היום כולו ורמינהו"
+   },
+   "problem": "Two baraitot are set against each other on immersing after mincha (lines 2 to 5 and 6 to 10), not three.",
+   "fix": "two contradictory baraitot"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yosei's three apparently contradictory statements are reconciled",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לא קשיא הא דצלי תפלת נעילה הא דלא צלי"
+   },
+   "problem": "The ne'ila distinction reconciles two statements, one per baraita ('this' and 'that'), not three.",
+   "fix": "Rabbi Yosei's two apparently contradictory statements"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "havdala in the Havdil blessing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הבדלה בחונן הדעת"
+   },
+   "problem": "The Gemara places havdala in the blessing 'who graciously grants knowledge' (chonen hada'at), not a 'Havdil blessing'.",
+   "fix": "havdala in the blessing 'who graciously grants knowledge'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong time",
+   "quote": "forbidden timing for immersion after Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ר' יוסי אומר מן המנחה ולמעלה אין יכול לטבול"
+   },
+   "problem": "The question is when he may immerse ON Yom Kippur. After Yom Kippur immersion is not forbidden; that is when he is told to wait to (Rashi 9).",
+   "fix": "Why does the time a ba'al keri may immerse on Yom Kippur depend on ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "A ba'al keri who has a seminal emission before mincha on Yom Kippur may immerse anytime until mincha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בעל קרי טובל והולך עד המנחה רבי יוסי אומר כל היום כולו"
+   },
+   "problem": "One side of an undecided dispute is presented as the bottom line, followed by a digest of the discussion. No ruling is stated on these lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מפני שצריך לומר הבדלה"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency; the claim is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "reflecting YK's Shabbat-level sacred status",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מפני שצריך לומר הבדלה בחונן הדעת תנאי היא"
+   },
+   "problem": "The page has only the closing words of a reason about havdala. It never compares havdala after Yom Kippur with Shabbat, never mentions 'Shabbat Shabbaton', and never discusses how havdala is recited. The topic is immersion on Yom Kippur (lines 2 to 25), which the title and learning panel do not mention.",
+   "fix": "Rewrite title and learning panel around ba'al keri immersion on Yom Kippur, the time of ne'ila, and whether immersion at its proper time is a mitzva."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "and separately over a flame",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "לומר הבדלה בחונן הדעת"
+   },
+   "problem": "No flame or separate havdala is mentioned in the Gemara or Rashi here, yet it is reported as what 'the Gemara discusses'.",
+   "fix": "Delete; describe the immersion discussion instead."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, and same screen contradiction",
+   "quote": "YK does not have the same Havdalah as Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שצריך לומר הבדלה בחונן הדעת"
+   },
+   "problem": "No such tension is on the page, and it contradicts the memory anchor and takeaway on the same screen, which say the havdala is the same.",
+   "fix": "State the real tension: whether immersion at its proper time is a mitzva that is done on Yom Kippur even with no prayer left to say."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "P16",
+   "quote": "full eighteen-blessing evening Amida",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מפני שצריך לומר הבדלה בחונן הדעת"
+   },
+   "problem": "The demand for a full eighteen blessings, and who makes it, stands only at the foot of 87b. This amud has only the reason. Outside a background item this is content of the previous amud.",
+   "fix": "Limit the step to the havdala reason and 'it is a dispute of tannaim'; put the 87b opinion in prerequisiteKnowledge."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מפני שצריך לומר הבדלה"
+   },
+   "problem": "The opening words continue the statement of Rabbi Chanina ben Gamliel in the name of his fathers, named on 87b.",
+   "fix": "Rabbi Chanina ben Gamliel (continued from 87b); Gemara"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason credited to the baraita",
+   "quote": "since this is not the forbidden 'washing.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כל חייבי טבילות טובלין כדרכן ביום הכפורים"
+   },
+   "problem": "The baraita gives no reason. The step puts one in its mouth.",
+   "fix": "Drop the reason."
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong line",
+   "quote": "yoma-088a-l04, line 4",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דתניא כל חייבי טבילות טובלין כדרכן ביום הכפורים"
+   },
+   "problem": "The step's baraita begins on line 2 in segment l01. The link goes to segment l04, the ba'al keri clause.",
+   "fix": "lineId yoma-088a-l01, vilnaLine 2"
+  },
+  {
+   "id": "F17",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-088a-l05, line 5",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בעל קרי טובל והולך עד המנחה"
+   },
+   "problem": "The step's words are segment l04, lines 4 to 5. The link opens the next segment, the contradiction. Rabbi Yosei's words do share line 5.",
+   "fix": "lineId yoma-088a-l04, vilnaLine 4",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "layer credit",
+   "quote": "showing ne'ila is a nighttime prayer, so it exempts ma'ariv",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דתפלת נעי לה בלילה ולדידהו פוטרת את של ערבית"
+   },
+   "problem": "This inference is Rashi's explanation, given without saying so as part of the baraita.",
+   "fix": "Add 'Rashi explains'.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail omitted",
+   "quote": "yet if the time for a mitzva-immersion comes he wraps a reed over the name and immerses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רבי יוסי אומר יורד וטובל כדרכו ובלבד שלא ישפשף"
+   },
+   "problem": "The proof about Rabbi Yosei is his own line, that he immerses in his usual way without rubbing. The step quotes only the opposing first view as the evidence.",
+   "fix": "Add: Rabbi Yosei says he immerses in his usual way, provided he does not rub.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "same screen agreement",
+   "quote": "The Rabbis say immersion at its proper time is not a mitzva",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     43
+    ],
+    "quote": "ורבנן דהתם סבירא להו טבילה בזמנה לאו מצוה"
+   },
+   "problem": "Steps 5 and 7 give 'the Rabbis' opposite views with no word that these are different Rabbis in different baraitot, as Rashi stresses.",
+   "fix": "Name them: the Rabbis of the second baraita; the first view in the reed baraita.",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 22",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     25
+    ],
+    "quote": "ת\"ר הרואה קרי ביום הכפורים יורד וטובל ולערב ישפשף"
+   },
+   "problem": "The last segment begins on line 22 and runs to the head of line 25, so lines 23 and 24 are in neither topic's declared range.",
+   "fix": "endVilnaLine 25 (shared line)"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic lines",
+   "quote": "Seminal emission (keri) on Yom Kippur: whether imm",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "הרואה קרי ביוה\"כ עונותיו מחולין לו"
+   },
+   "problem": "Lines 25 to 33 never ask whether immersion is required, and never mention Shabbat. They discuss what an emission on Yom Kippur signifies: forgiveness, a year of worry, the World to Come, long life. The hint and the visual item are also cut off mid word or sentence.",
+   "fix": "Describe the topic as the meaning of an emission on Yom Kippur as a sign for the person."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תני תנא קמיה דרב נחמן הרואה קרי"
+   },
+   "problem": "Nothing on the page reports a later accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Gemara debates whether immersion in a mikveh on YK for this purpose constitutes the prohibited bathing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "הרואה קרי ביוה\"כ ידאג כל השנה כולה ואם עלתה לו שנה מובטח לו"
+   },
+   "problem": "There is no such debate in lines 25 to 33, and the distinction between purity and pleasure is stated nowhere on the amud. The whole learning panel belongs to a discussion that is not here.",
+   "fix": "Rewrite from lines 25 to 33: forgiven or 'arranged', worry then assurance, the proof of Rav Nachman bar Yitzchak, long life per Rav Dimi."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita / Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תני תנא קמיה דרב נחמן"
+   },
+   "problem": "A tanna recited the baraita before Rav Nachman. Rav Nachman says nothing on these lines.",
+   "fix": "Baraita (recited before Rav Nachman); Gemara"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "a sign of divine compassion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     66
+    ],
+    "quote": "ואעפ\"כ עלתה לו שנה יש לדעת שצדיק גמור הוא"
+   },
+   "problem": "The page does not speak of divine compassion. Rav Nachman bar Yitzchak's 'know' proves, per Rashi, that one who was satiated against his will and still lived out the year is a wholly righteous person.",
+   "fix": "Rashi: that he survived the year although he was 'satiated' shows he is completely righteous.",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided presented as decided",
+   "quote": "the prevailing reading is favorable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תנא דבי רבי ישמעאל הרואה קרי ביוה\"כ ידאג כל השנה כולה"
+   },
+   "problem": "The page sets the statements side by side and never says one reading prevails over the school of Rabbi Yishmael's worry.",
+   "fix": "Other statements on the page are favorable: his sins are forgiven, and Rav Dimi speaks of long life.",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-088a-l34, line 34",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "כי אתא רב דימי אמר מפיש חיי סגי ומסגי"
+   },
+   "problem": "Rav Dimi's statement is on lines 32 to 33 in segment l28. The link goes to the closing Hadran formula.",
+   "fix": "lineId yoma-088a-l28, vilnaLine 32"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "alluding to 'that he might see his seed and prolong his days' (Isaiah 53:10)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "בבנים ובני בנים שכך הסימן יראה זרע יאריך ימים"
+   },
+   "problem": "Rav Dimi cites no verse in the Gemara. The link to Isaiah is Rashi's, but the text and quiz put it in Rav Dimi's statement.",
+   "fix": "Add: Rashi connects this to Isaiah 53:10."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer named",
+   "quote": "a Mishnah's statement that such a person's sins are forgiven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "תני תנא קמיה דרב נחמן הרואה קרי ביוה\"כ עונותיו מחולין לו"
+   },
+   "problem": "The statement is a baraita recited before Rav Nachman, not a Mishnah.",
+   "fix": "a baraita's statement"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "An involuntary seminal emission on Yom Kippur is read as a favorable sign",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "עונותיו מחולין לו והתניא עונותיו סדורין"
+   },
+   "problem": "The topic is aggadic and states no halachic ruling, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "mesudarin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "סדורין"
+   },
+   "problem": "The page's word is sedurin, not mesudarin.",
+   "fix": "sedurin"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "Background knowledge of keri context",
+   "problem": "Generic items that tell the learner nothing.",
+   "fix": "Say what is needed, for example that a ba'al keri immersed before Torah and prayer by Ezra's enactment."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "seminal emission",
+   "problem": "Topic 2 tags 'immersion' and 'mikveh' do not fit lines 25 to 33, and 'YK' and 'seminal emission' are not slugs; topic 1 'havdalah' is marginal.",
+   "fix": "keri, yom-kippur, atonement, long-life"
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "all those exempt in immersions",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "כל חייבי עבילות טובלין"
+   },
+   "problem": "חייבי means those obligated, the opposite of exempt.",
+   "fix": "all those obligated in immersions"
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "onward he cannot immerse. This is difficult,",
+   "hebrew": {
+    "src": "r",
+    "lines": 6,
+    "quote": "קרי קודם לכן טובל כדי שיוכל"
+   },
+   "problem": "This is the English of Rashi 24. Line 6 says that if the emission came before mincha he does immerse.",
+   "fix": "a seminal emission before this, he immerses so that he can"
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "a seminal emission before this, he immerses so that he can",
+   "hebrew": {
+    "src": "r",
+    "lines": 24,
+    "quote": "ולמעלה אין יכול לטבול. קשיא"
+   },
+   "problem": "This is the English of Rashi 6. Line 24 says he cannot immerse from then on, and that this is difficult.",
+   "fix": "onward he cannot immerse. This is difficult,"
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "the Name. 'he wraps a reed around it' - to protect it from",
+   "hebrew": {
+    "src": "r",
+    "lines": 37,
+    "quote": "ולאו היינו הך רבנן דלעיל ותרתי"
+   },
+   "problem": "This is the English of Rashi 45. Line 37 says these are not the same Rabbis as above.",
+   "fix": "and this is not the same as the Rabbis mentioned above; and there are two"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "and this is not the same as the Rabbis mentioned above; and there are two",
+   "hebrew": {
+    "src": "r",
+    "lines": 45,
+    "quote": "השם: כורך עליו גמי. להגין עליו"
+   },
+   "problem": "This is the English of Rashi 37. Line 45 explains wrapping the reed to protect the Name.",
+   "fix": "the Name. 'he wraps a reed around it' - to protect it from"
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the first Mishnah they disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     43
+    ],
+    "quote": "במתני' קמייתא פליגי בזמן תפלת נעילה"
+   },
+   "problem": "Rashi contrasts the first baraita (matnita) with the later one, במתניתא בתרייתא on lines 42 to 43. No Mishnah is involved.",
+   "fix": "in the first Baraita they disagree"
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong actor",
+   "quote": "like a servant who pours a cup for his master and then pours a pitcher of water on his face",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     64
+    ],
+    "quote": "כעבד המוזג כום לרבו ושפך לו קיתון על פגיו"
+   },
+   "problem": "The English makes the servant pour water on the master. The image explains a fast that was not accepted: the master throws the pitcher at the servant (ושפך לו, he poured on him).",
+   "fix": "like a servant who pours a cup for his master, and he [the master] poured a pitcher on his [the servant's] face"
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 mistranslation",
+   "quote": "suffices and causes to suffice",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "סגי ומסגי. בבנים ובני בנים"
+   },
+   "problem": "Here sagi umasgei means he increases and has increase, as Rashi's next words 'in children and grandchildren' show. 'Suffices' hides that sense and disagrees with the Gemara English 'grow, and raise others'.",
+   "fix": "'he increases and causes increase' -",
+   "doubt": true
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "Since the later Baraita says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דמתניתא בתרייתא דאמרי כל היום"
+   },
+   "problem": "The words identify which Rabbis are meant: those of the later baraita, who say all day. They are not a reason.",
+   "fix": "of the Rabbis - of the later Baraita, who say"
+  },
+  {
+   "id": "F44",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words not in the Hebrew",
+   "quote": "When Rav Dimi came from Eretz Yisrael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "כי אתא רב דימי"
+   },
+   "problem": "'from Eretz Yisrael' is bold as if translated, but the Hebrew says only 'when Rav Dimi came'.",
+   "fix": "Take 'from Eretz Yisrael' out of bold."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 163,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Cross references to Bava Kamma, Shabbat, Niddah and the Tosefta against those texts; only the packet was used",
+  "Verse citations were checked from memory, not against a text"
+ ]
+}

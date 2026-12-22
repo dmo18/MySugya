@@ -890,12 +890,6 @@
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "label",
-   "key": "yoma-087b-l26",
-   "finding": "87b: yoma-087b-l26 is labelled line 26 but its first word is on printed line 27",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
-  },
-  {
    "kind": "catchword-row",
    "key": "87b",
    "finding": "87b: printed catchword row 57 ('מפני') has no segment",
@@ -959,12 +953,6 @@
    "kind": "break",
    "key": "yoma-059a-l06",
    "finding": "59a: yoma-059a-l06 line breaks differ from the print: remove break after וסבר, before רבי (printed line 7 starts there)",
-   "reason": "Same defect as this segment's listed label finding: the segment is labelled one printed line off, so its internal breaks sit one printed line off too. Fixed together with the label."
-  },
-  {
-   "kind": "break",
-   "key": "yoma-087b-l26",
-   "finding": "87b: yoma-087b-l26 line breaks differ from the print: remove break after רבי, before יהודה (printed line 27 starts there)",
    "reason": "Same defect as this segment's listed label finding: the segment is labelled one printed line off, so its internal breaks sit one printed line off too. Fixed together with the label."
   }
  ]

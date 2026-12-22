@@ -1,0 +1,556 @@
+{
+ "reviewId": "mc1-26a-d2",
+ "daf": "26a",
+ "pageReading": "L1-2: baraita answering 'for what does it come': priest places the fat over the slaughter spot, a respectful way. L3-5 Mishna: third lottery new priests for incense; fourth new with old for limbs from ramp to altar. L6-17 Gemara: no one repeats incense; R. Hanina: it enriches; Rav Pappa to Abaye challenges with verse (burnt offering too), Abaye: frequent vs infrequent; Rava: young scholar who rules is from Levi or Issachar (not Judah: drawing halakhic conclusions). L18-30: R. Yochanan no lottery for afternoon tamid; objections from baraitot (answered incense, lah), Rav Shmuel bar Rav Yitzhak: Shabbat, watches renewed; initial thought many lotteries, all come in the morning. L31-37: mishna not like R. Eliezer ben Yaakov (who ties ramp and altar to one priest); dispute: king's glory vs not proper; Rava: R.E.b.Y and R. Yehuda do not agree else too few lotteries; a tanna teaching five... cut off at 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "closing the second lottery before the third begins",
+   "problem": "Line 1-2 is a baraita (answering 'for what does it come?') about placing the fat over the place of slaughter, a respectful way. It is not a transition closing a lottery discussion.",
+   "fix": "Describe the baraita on placing the fat on the slaughter spot as the respectful way.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "את הפדר אבית השחיטה ומעלהו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "This passage finishes the thought left open at the end of the second-lottery discussion, s",
+   "problem": "Whole topic invents a lottery transition; the Hebrew says how the priest placed the fat (pedar) and calls it derekh kavod.",
+   "fix": "Rewrite from the baraita: he places the fat over the slaughter place and takes it up; this is the respectful way.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כיצד היה עושה נותן את הפדר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Transitional; connects to the third lottery mishna that follows.",
+   "problem": "No ruling is stated that way; the final ruling field holds a made-up description. It should be empty or name the baraita's point.",
+   "fix": "Empty, or state the baraita's point as the baraita's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וזה הוא דרך כבוד של מעלה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker / wrong claim",
+   "quote": "Abaye connects this to the prosperity of young Torah scholars",
+   "problem": "The statement about the young scholar who rules is Rava's, not Abaye's, and says such scholars come from Levi or Issachar; it says nothing about prosperity. Abaye's line is 'this is frequent, that is infrequent'.",
+   "fix": "Rava: a young scholar who gives rulings comes only from Levi or Issachar (Judah answered: I meant drawing halakhic conclusions).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לא משכחת צורבא מרבנן דמורי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, invented claim",
+   "quote": "Rava explains why ketoret specifically brings wealth",
+   "problem": "Rav Pappa challenges Abaye with the verse, and Abaye answers frequent vs infrequent. Rava does not speak here about wealth, and proximity to the divine presence is not stated anywhere on the lines.",
+   "fix": "Rav Pappa asks Abaye for the reason; the verse would equally apply to burnt-offerings; Abaye: that one is frequent, this one is not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אילימא משום דכתיב ישימו קטורה באפך"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "since new priests were always available and eager",
+   "problem": "R. Hanina's reason is that the incense enriches, so they let no one repeat it. The page does not say demand from eager first-timers never ran dry.",
+   "fix": "Say: no one repeated it; R. Hanina: because it enriches.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-026a-l06",
+    "quote": "אמר רבי חנינא מפני שמעשרת"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later generations.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-026a-l06",
+    "quote": "מעולם לא שנה אדם בה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later generations; the page says the mishna is not like R. Eliezer ben Yaakov.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-026a-l31",
+    "quote": "מתניתין דלא כרבי אליעזר בן יעקב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Why does the Torah require incense to go to a new priest each time",
+   "problem": "The new-priest rule is the Mishna's, not a Torah requirement; 'unlike all other Temple tasks' and 'most rewards are spiritual rather than material' are not on the page.",
+   "fix": "Attribute the rule to the Mishna and drop the general claims.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "חדשים לקטרת באו והפיסו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The spiritual-material reward framework is established by the Gemara but not codified as law.",
+   "problem": "Added claim about a framework and codification found nowhere on the page.",
+   "fix": "Keep only the Mishna's rule of first-timers.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-026a-l06",
+    "quote": "אמר רבי חנינא מפני שמעשרת"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].finalRuling",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong reason",
+   "quote": "how Shabbat's musaf, not the afternoon tamid itself, breaks the morning's continuity",
+   "problem": "The reason given for Shabbat is that the priestly watches are renewed (outgoing watch in the morning, incoming in the afternoon), not the musaf offering, which is not on the page.",
+   "fix": "Replace musaf with: the priestly watches change on Shabbat.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הכא בשבת עסקינן הואיל ומשמרות מתחדשות"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "A second baraita supports R. Yochanan: no separate afternoon lottery.",
+   "problem": "Both further baraitot say a lottery is held in the afternoon (lo/lah); they are objections to R. Yochanan, not support. Labelled 'Another Mishnah' though it is a baraita.",
+   "fix": "Say the second and third baraitot also state an afternoon lottery and are raised against R. Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "כשם שמפייסין לו שחרית כך מפייסין לו ערבית"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the first baraita speaks of Shabbat (where a new lottery was needed for the musaf), the second of ordinary weekdays",
+   "problem": "Rav Shmuel bar Rav Yitzhak says only the last baraita (with both lo and lah) is about Shabbat; the earlier ones were answered differently (incense, lah). No baraita denies an afternoon lottery and nothing splits 'three days'.",
+   "fix": "Rav Shmuel: the last baraita deals with Shabbat.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הכא בשבת עסקינן"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "If no afternoon lottery on weekdays, the Gemara asks how the afternoon service tasks were distributed among priests.",
+   "problem": "The Gemara says: on our first thought (that an afternoon lottery exists) there would be too many lotteries; the answer is that all come in the morning. It is not a question about weekday distribution.",
+   "fix": "State the too-many-lotteries objection and the answer that all assemble in the morning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ולמאי דסליק אדעתין מעיקרא נפישי להו פייסות"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 added qualifier",
+   "quote": "Rabbi Yochanan: on weekdays no separate lottery",
+   "problem": "R. Yochanan states it without 'weekdays'; the weekday/Shabbat split is the later answer.",
+   "fix": "Remove 'on weekdays' from R. Yochanan's statement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אין מפייסין על תמיד של בין הערבים"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "becomes ritually pure before the afternoon service",
+   "problem": "Confusing invented contingency (a priest becoming pure) mentioned only to say it is absent.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].finalRuling",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "One task or three? Why the fourth lottery's scope hinges on what counts as 'carrying' the limbs",
+   "problem": "R. Eliezer ben Yaakov says the priest who takes the limbs up to the ramp also takes them from the ramp to the altar. Nothing says 'burning on the fire' or 'three tasks'; the dispute (many people = king's glory vs not proper in the Divine Presence) is not stated.",
+   "fix": "Two stages (to the ramp, ramp to altar), one priest per R. Eliezer ben Yaakov; the dispute is king's glory vs not proper conduct.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "המעלה איברים לכבש הוא מעלה אותן למזבח"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava: R. Eliezer ben Yaakov holds that the priest who carries the limbs to the ramp also places them on the altar fire",
+   "problem": "Rava does not explain the dispute; his statement is that R. Eliezer ben Yaakov and R. Yehuda do not hold each other's view, else there would be too few lotteries. The dispute's reasons belong to 'one Sage ... one Sage'.",
+   "fix": "Rava: the two do not agree, otherwise too few lotteries.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אית ליה דרבי יהודה"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "P1",
+   "quote": "A tanna who counts five lotteries would fit neither R. Eliezer ben Yaakov nor the other major position.",
+   "problem": "The sentence is cut off at the foot of the amud; what that tanna fits is not on this page.",
+   "fix": "Say the sentence about a tanna teaching five continues on the next amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ואי משכחת תנא דתני חמש"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "P16",
+   "quote": "seen in the second lottery's design on 24b",
+   "problem": "Refers to a principle on another amud as if known; not on this page.",
+   "fix": "Delete the 24b reference.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ברב עם הדרת מלך"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "P7 added detail",
+   "quote": "including those who had already served that morning",
+   "problem": "The mishna says new with old; 'that morning/day' is added.",
+   "fix": "Say new priests together with old hands."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "The High Priest's daily griddle-cake offering.",
+   "problem": "Glossary term that does not occur on this page.",
+   "fix": "Remove."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "traces the disagreement to different understandings of the afternoon service lottery",
+   "problem": "Vague and omits the R. Eliezer ben Yaakov / Rava topic.",
+   "fix": "Describe the Shabbat answer and the fourth-lottery topic."
+  },
+  {
+   "id": "F24",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs",
+    "sugyot[1].argumentFlow[4].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Yoma.26a.4",
+   "problem": "Steps point to the neighbouring segment (R. Hanina's reason is .3, Rava is .6, Abaye .5).",
+   "fix": "Re-point."
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 swapped English",
+   "quote": "that same man who merited it, to carry it to the ramp, returns",
+   "problem": "English of Rashi 2 and 29 are exchanged: Rashi 2 speaks of Chullin 27a and flaying, while 29 is about the man carrying to the ramp.",
+   "fix": "Swap the English.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דאיצטריך לפי שנאמר והפשיט וערכו"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 swapped English",
+   "quote": "the place where the limbs are, he takes them; and thus we learned",
+   "problem": "English of Rashi 4 and 34 are exchanged.",
+   "fix": "Swap the English.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שכבר הותז בשחיטה"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 swapped English",
+   "quote": "that when wealth is written about, it is regarding what is uncommon, for if",
+   "problem": "English of Rashi 11 and 15 are exchanged.",
+   "fix": "Swap the English.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "גמ' מפני שמעשרת"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "relatedSugyot ids on other amudim",
+  "daf-level layout"
+ ]
+}

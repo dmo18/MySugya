@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-26b-c2",
+ "daf": "26b",
+ "pageReading": "L1 end of Rava's statement: that tanna follows neither R. Eliezer b. Yaakov nor R. Yehuda. L2-9 Mishnah: tamid by 9-12 priests. L10-17 R. Abba (or Rami bar Hama, R. Yochanan): water only with morning tamid, Rav Ashi proves from etrogim. L18-23 baraita R. Shimon b. Yochai: two logs by two priests from 'veerchu etzim'. L24-29 Gemara tests whether both verses are morning, rejects. L30-32 R. Chiyya 13-16, baraita 17 follows R. Yehuda. L32-39 Mishnah: ram 11, bull 24, communal vs individual, flaying equal. L40-42 teaching and Chizkiya: flaying/cutting valid by non-priest. L43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Eliezer ben Yaakov (some say Rami bar Hama, some say R. Yochanan)",
+   "problem": "The water-libation statement is Rabbi Abba's (or Rami bar Hama or R. Yochanan), not R. Eliezer ben Yaakov's.",
+   "fix": "Replace R. Eliezer ben Yaakov with R. Abba in these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר ר' אבא ואיתימא רמי בר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[3].misconception",
+    "sugyot[1].misconceptions[3].correction",
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "not according to R. Abba but according to R. Yehuda",
+   "problem": "The baraita of seventeen is said not to follow R. Eliezer ben Yaakov (דלא כר\"א בן יעקב), not R. Abba; and the nine of the tamid follow R. Eliezer ben Yaakov per Rashi 5-6, not R. Abba.",
+   "fix": "Name R. Eliezer ben Yaakov in all these places.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ההיא דלא כר\"א"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "being invalid by a non-priest",
+   "problem": "כשירין means valid, not invalid; it reverses Rashi.",
+   "fix": "being valid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "להיות כשירין בזר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "with the service of the daily-offering, as we learned in our mishnah,",
+   "problem": "English of entries 31 and 43 is exchanged: 31 says water was poured on his feet, 43 says priests occupied with the daily-offering service as in the mishnah.",
+   "fix": "31: into the bowl but poured the water on his feet, since; 43: with the service of the daily-offering, as we learned in our mishnah,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ושפך המים על רגליו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "the festival. This is the reading: but was it not taught, seventeen -",
+   "problem": "English of entries 12 and 48 is exchanged.",
+   "fix": "12: the arrangement, to increase it; and the Gemara derives it; 48: the festival. This is the reading: but was it not taught, seventeen -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "להרבות' ובגמרא יליף לה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "A later ruling not on this page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי אליעזר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic states no ruling; a bottom line is filled in.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי אליעזר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Later practice not on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "הפשט וניתוח לא בעיא כהונה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The baraita: a ram is offered by eleven priests",
+   "problem": "The ram and bull counts are a Mishnah, not a baraita.",
+   "fix": "The Mishnah: a ram is offered by eleven priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "מתני' איל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "Why does the Mishnah about putting fire on the altar",
+   "problem": "Putting fire on the altar is a verse Chizkiya cites, not a Mishnah.",
+   "fix": "Why does the verse about putting fire on the altar ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ונתנו בני אהרן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "objection",
+   "problem": "Step type objection fits loosely: the line is the Gemara's rejection of the inference.",
+   "fix": "Use answer.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "owner layers segmentEn beyond a read-through"
+ ]
+}

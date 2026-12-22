@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-26a-c2",
+ "daf": "26a",
+ "pageReading": "Lines 1-3: Gemara asks 'for what does it come' (the fat, from 25b); a baraita: place the fat over the place of slaughter, respectful way. Lines 3-6: Mishnah, third lottery new for incense, fourth new with old for bringing limbs from ramp to altar. Lines 6-7: a tanna: never twice; R. Hanina: because it enriches. 7-11: Rav Pappa to Abaye, burnt offering too (Deut 33:10-11); Abaye: frequent versus infrequent. 11-17: Rava: scholars who rule come from Levi or Issachar; and Judah? I meant deriving the halakha. 18-31: R. Yohanan no afternoon lottery for tamid; three baraitot raised, answered: incense; read lah; Rav Shmuel bar Rav Yitzhak: Shabbat, watches renewed; too many lotteries? all came in the morning. 31-37: mishnah not like R. Eliezer ben Yaakov (Tamid); they differ on king's glory versus place of Shechina; Rava: R. EbY and R. Yehuda do not hold each other's views or too few lotteries; line 37 cut: 'and if you find a tanna who teaches five'; line 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rava: because it enriches",
+   "problem": "Hebrew line 7 says Rabbi Hanina gave the reason 'because it enriches'; the write-up gives it to Rava throughout the topic.",
+   "fix": "R. Chanina: because it enriches (and Rava's reason becomes R. Chanina's in every listed field).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "א\"ר חנינא מפני שמעשרת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "R. Chanina: you do not find a young scholar",
+   "problem": "Hebrew says Rava (not R. Chanina) said no young scholar who rules is found except from Levi or Issachar; the two sages are exchanged through the topic.",
+   "fix": "Rava: you do not find a young scholar... (R. Chanina replaced by Rava in every listed field).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר רבא לא משכחת"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "finalRuling states 'the halacha follows' for a topic whose lines state no ruling in so many words (s01 is a baraita answer; s04 is an explanation and ends cut off at the foot of the amud).",
+   "fix": "Leave finalRuling empty on both topics.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "דרך כבוד של מעלה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "P5 / beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Claim about later practice with no Hebrew basis on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דרך כבוד של מעלה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Rambam's ruling appears nowhere on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "המעלה איברים לכבש"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what do the three views rest on",
+   "problem": "The page gives two grounds (one Sage, the other Sage), and the same topic's finalRuling says two; the learnerQuestion, takeaway ('one priest or three') and quiz question say three.",
+   "fix": "Two grounds; one priest or different priests.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מר סבר ברב עם הדרת מלך ומר סבר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "why is the baraita not like him?",
+   "problem": "The Gemara says the Mishnah is not like R. Eliezer ben Yaakov; it is not a baraita.",
+   "fix": "Why is the Mishnah not like him?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מתניתין דלא כרבי אליעזר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "in tractate Shekalim (13a): the limbs of the daily-offering",
+   "problem": "English of Rashi 4 and Rashi 35 are exchanged: 4 shows Shekalim/limbs, 35 shows the verse 'the head'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ת\"ל את הראש"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "the ramp downward, so that he would not need to carry it",
+   "problem": "English of Rashi 11 and 32 are exchanged: 11 shows ramp text, 32 shows 'in the Courtyard. Gemara: because it enriches'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "גמ' מפני שמעשרת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "for the fire-pan, while Rabbi Eliezer ben Yaakov assigns a lottery for the fire-pan",
+   "problem": "English of Rashi 28 and 40 are exchanged.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "הוא מעלה לגבי המזבח"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "per Rashi on the Mishnah, why the third lottery called only new ones",
+   "problem": "Rashi on the Mishnah only says the Gemara explains why new ones; it does not give the enrichment reason.",
+   "fix": "Drop the Rashi-on-Mishnah clause.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ובגמ' מפרש"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

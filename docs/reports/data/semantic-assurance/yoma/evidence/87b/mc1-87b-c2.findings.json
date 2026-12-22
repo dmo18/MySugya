@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-87b-c2",
+ "daf": "87b",
+ "pageReading": "L1-5: R. Chiyya, bar Kappara and R. Shimon son of Rabbi come and Rav returns to the start; R. Chanina bar Chama comes, Rav does not; he is offended and Rav goes to him on thirteen Yom Kippur eves unappeased. L6-10: objection to Rav from R. Yosei bar Chanina (no more than three times), answered Rav is different; objection to R. Chanina from Rava. L10-14: R. Chanina's dream of Rav on a palm tree; he withheld forgiveness so Rav would go to Babylonia. L15-23: baraita on confession times and place. L24-35: wordings by Rav, Shmuel, Levi, R. Yochanan, R. Yehuda, Rav Hamnuna; used by Rava and Rav Hamnuna Zuta. L35-41: Mar Zutra and bar Hamdudei. L41-45: mishnah on priestly blessing. L45-51: ne'ila, Rav vs Shmuel, objection, tannaitic dispute, Shmuel refuted. L51-52: Ulla bar Rav; Rav Huna son of Rav Natan. L52-54: Rav says ne'ila exempts Arvit, reconciled with Arvit optional. L54-56: further objection with R. Chanina ben Gamliel, cut off; catchword at L57.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "R. Yosei bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "ר' חנינא (בר) חמא אמר כולי האי"
+   },
+   "problem": "The sage for whom Rav did not go back, who was offended and was not appeased, is R. Chanina (bar) Chama. These fields name R. Yosei bar Chanina.",
+   "fix": "R. Chanina bar Chama"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Chanina bar Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "והאמר ר' יוסי בר חנינא כל"
+   },
+   "problem": "The limit of three requests is stated by R. Yosei bar Chanina, not by R. Chanina bar Chama.",
+   "fix": "R. Yosei bar Chanina"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he was lenient with himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מחמיר היה לעצמו"
+   },
+   "problem": "Rashi says Rav was stringent with himself, the opposite.",
+   "fix": "he was stringent with himself"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "Rashi: he was lenient with himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מחמיר היה לעצמו"
+   },
+   "problem": "Rashi says stringent, not lenient.",
+   "fix": "Rashi: he was stringent with himself."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "the thirteen middle blessings, and it is a short prayer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "וקורין במעשה בראשית כדאמרינן"
+   },
+   "problem": "This English belongs to another line; the line says they read the account of Creation.",
+   "fix": "and read the account of Creation, as we say"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and read the account of Creation, as we say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "שלש עשרה ברכות והיא תפלה קצרה"
+   },
+   "problem": "The line speaks of thirteen blessings and a short prayer, not of reading Creation.",
+   "fix": "thirteen blessings, and it is a short prayer"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "Catchword: 'Tannaim' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ירושלמי חד אמר נעילת שערי שמים"
+   },
+   "problem": "The line is Rashi's comment (one said: the closing of the gates of Heaven), not the catchword.",
+   "fix": "Yerushalmi: one said, the closing of the gates of Heaven,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English / P1",
+   "quote": "one said: the closing of the gates of Heaven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "תנאי"
+   },
+   "problem": "The line is only the catchword for the next amud.",
+   "fix": "Catchword: 'Tannaim'."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Mishnah puts the mitzva of confession",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ת\"ר מצות וידוי ערב"
+   },
+   "problem": "This is a baraita (the Rabbis taught), not the Mishnah.",
+   "fix": "A baraita puts the mitzva of confession"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three confessions around the meal have three different reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     19
+    ],
+    "quote": "שמא תטרף דעתו בסעודה"
+   },
+   "problem": "There are two confessions around the meal (before and after), with two reasons; the field itself lists only two.",
+   "fix": "The two confessions around the meal have two different reasons"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "does it liable one from the evening prayer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "תפלת נעילה פוטרת את של ערבית"
+   },
+   "problem": "Ne'ila exempts from the evening prayer; 'liable' reverses this and is ungrammatical.",
+   "fix": "does it exempt one from the evening prayer?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "תיובתא דשמואל תיובתא"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the sentence follows one saying the point is still under objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "ערבית מתפלל שבע"
+   },
+   "problem": "The bottom line is filled with a derived halachic ruling although the topic's own resolution says the discussion is cut off unanswered; no line states a halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "when the prayer leader came",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "וכי מטא שליחא דצבורא"
+   },
+   "problem": "The Hebrew means the prayer leader reached those words in his recitation, not that he arrived.",
+   "fix": "when the prayer leader reached the words"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087b-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold marks translated words",
+   "quote": "I have committed before You",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "ומה שחטאתי מרוק ברחמיך"
+   },
+   "problem": "'before You' is set in bold as translation, but the Hebrew has no such words here.",
+   "fix": "I have committed, erase"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 565,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi readings against other editions",
+  "The Yerushalmi and Ta'anit citations were not looked up outside the packet"
+ ]
+}

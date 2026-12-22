@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-25a-c2",
+ "daf": "25a",
+ "pageReading": "Lines 1-10: Rav Nachman's question from 24b continues (is the stripping about the winners?); Rav Huna bar Yehuda in Rav Sheshet's name says no, about the losers; support: nothing precedes the trousers (Lev 16:4); the other side (ואידך): sacred trousers go on over the non-sacred garments first. Lines 10-17: Rav Sheshet proves sacred garments from the baraita (Chamber of Hewn Stone, lottery in east, elder in west, mitre removed from one priest); the Gemara answers yes, a non-sacred mitre exists, like the tunic a priest's mother made (Rav Yehuda or Rav Shmuel bar Yehuda). Lines 19-35: Abaye infers the chamber is half sacred, half not, with two doors (no sitting except kings of David; in the house of God we walk with the throng; two mishnayot on chambers). Lines 35-42: Mishnah, second lottery, thirteen priests; Ben Azzai before R. Akiva in R. Yehoshua's name. Lines 42-48: Gemara dilemma one lottery or each service; four lotteries proof; Rav Nachman bar Yitzchak answers four gatherings; line 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "therefore it is called griddle-cakes",
+   "problem": "Rashi 6 Hebrew says the sacred trousers are put on so they should not stand naked; the English is the text of another Rashi line (griddle-cakes, the wine).",
+   "fix": "sacred trousers - so that they should not stand naked when they strip them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "כדי שלא יעמדו ערומים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "sacred breeches - so that they should not stand naked",
+   "problem": "Rashi 46 Hebrew is about why the cakes are called chavitin and the wine of three logs; the English is the naked/trousers comment of Rashi 6.",
+   "fix": "therefore it is called griddle-cakes. And the wine - three logs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "לכך קרוי חביתין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "and every service - they would go back and put out",
+   "problem": "Rashi 44 Hebrew quotes the verse half in the morning and half in the evening; the English is Rashi 59 (for each service they go back and put out fingers).",
+   "fix": "'half of it in the morning and half of it in the evening,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "מחציתה בבקר ומחציתה בערב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "'half of it in the morning and half of it in the evening,'",
+   "problem": "Rashi 59 Hebrew says for each service they go back and put out their fingers; the English is the verse quote of Rashi 44.",
+   "fix": "and every service - they would go back and put out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "היו חוזרין ומוציאין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "an communal service in it",
+   "problem": "Rashi says עבודת יחיד, an individual service; English says communal.",
+   "fix": "an individual service in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "בה עבודת יחיד"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "reversed term (individual/communal)",
+   "quote": "an communal service",
+   "problem": "The Hebrew says עבודת יחיד, an individual service (and the topic's own steps say individual). English says communal.",
+   "fix": "an individual service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "עבודת יחיד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "the three forelegs",
+   "problem": "Mishnah says ושתי הידים (the two forelegs). The same fields also say 'the three flanks' where the Hebrew has ושתי הדפנות (two flanks).",
+   "fix": "the two forelegs ... the two flanks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ושתי הידים העוקץ"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "finalRuling states a halachic ruling that no line of the topic states; it merely copies Abaye's reasoning and adds 'the halacha follows'. Abaye's inference is a Gemara conclusion, not a stated ruling.",
+   "fix": "empty string",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אלא לאו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Claims a Rambam ruling that is nowhere on this amud or its Rashi.",
+   "fix": "delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שני פתחים היו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Claims later practice; the page leaves the dilemma open and says nothing about later practice.",
+   "fix": "delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "ארבע פעמים נכנסין להפיס"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The baraita says thirteen priests won by the second lottery.",
+   "problem": "Thirteen priests won is stated by the Mishnah (lines 35-40), not by a baraita.",
+   "fix": "The Mishnah says thirteen priests won by the second lottery.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שלשה עשר כהנים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "as the Mishnah earlier on this amud describes",
+   "problem": "The circle and count are described earlier on this amud by a baraita (line 10, דתניא), not by the Mishnah.",
+   "fix": "as the baraita earlier on this amud describes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "והכהנים מוקפין ועומדין"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose type",
+   "quote": "objection",
+   "problem": "The step is the Gemara answer \"yes\" to Rav Sheshet's rhetorical question, typed objection.",
+   "fix": "answer"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "Sefaria English beyond comparing to Hebrew and Rashi"
+ ]
+}

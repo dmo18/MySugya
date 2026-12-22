@@ -841,15 +841,6 @@ TRACTATE_META.enCorrections = {
   }
 };  // owner-approved, see assets/en_corrections.json
 TRACTATE_META.rulingHolds = [
-  "yoma-025a-s01",
-  "yoma-025a-s02",
-  "yoma-026a-s01",
-  "yoma-026a-s02",
-  "yoma-026a-s03",
-  "yoma-026a-s04",
-  "yoma-026b-s01",
-  "yoma-026b-s02",
-  "yoma-042a-s01",
   "yoma-061a-s01",
   "yoma-061a-s02",
   "yoma-061a-s03",
@@ -868,17 +859,7 @@ TRACTATE_META.rulingHolds = [
   "yoma-078b-s04",
   "yoma-080b-s01",
   "yoma-080b-s02",
-  "yoma-080b-s03",
-  "yoma-086b-s01",
-  "yoma-086b-s02",
-  "yoma-086b-s03",
-  "yoma-086b-s04",
-  "yoma-086b-s05",
-  "yoma-087b-s01",
-  "yoma-087b-s02",
-  "yoma-087b-s03",
-  "yoma-088a-s01",
-  "yoma-088a-s02"
+  "yoma-080b-s03"
 ];  // audited rulings withheld from display, see assets/ruling_holds.json
 const PERAKIM = [
   { n: 1, name_he: "שִׁבְעַת יָמִים", name_en: "Shivat Yamim", topic: "The seven-day separation of the Kohen Gadol", start: "2a", end: "21b" },
@@ -62067,7 +62048,7 @@ const DAF_CONTENT = {
   "25a": {
     canonicalRef: "Yoma 25a",
     daf: "25a",
-    summary: "The Gemara debates whether priests wore sacred or non-sacred garments during the daily lottery, resolving that non-lottery-winners shed their sacred garments. Abaye proves from this that the Chamber of Hewn Stone (Lishkat HaGazit) straddled the boundary between sacred and non-sacred Temple precincts. The page then presents the Mishna listing the thirteen tasks assigned by the second daily lottery, followed by Ben Azzai's tradition about the correct order for carrying the tamid's limbs to the altar.",
+    summary: "The amud opens with the question whether the stripping that leaves the priests only their trousers is not about those who won the lottery. Rav Huna bar Yehuda in Rav Sheshet's name answers that it is about those who did not win. The Gemara supports this from the baraita that nothing may precede the trousers ('and linen trousers shall be on his flesh'), and answers for the other side that the sacred trousers were put on while the non-sacred garments were still on. Rav Sheshet brings a baraita: the Chamber of Hewn Stone was like a large basilica, the lottery in its east, an elder sitting in its west, the priests standing in a circle, and the appointed priest taking the mitre off one priest's head to mark where the count begins; is there a mitre among non-sacred garments? The Gemara answers yes, citing the teaching of Rav Yehuda (some say Rav Shmuel bar Yehuda) about a tunic a priest's mother made him, so the garments dispute is left without a decision on this amud. Abaye infers from the baraita that the chamber stood half in the sacred area and half in the non-sacred area, with two doorways, one opening to each: there is no sitting in the courtyard except for kings of the House of David, the lottery needs 'in the house of God we walk with the throng', and two mishnayot rule that a chamber built in the non-sacred area and opening to the sacred area is sacred inside, and one built in the sacred area and opening to the non-sacred area is non-sacred inside. The Mishnah lists the second lottery: who slaughters, who sprinkles, who clears the inner altar and the candelabrum, and who carries the limbs, the fine flour, the chavitin and the wine; thirteen priests won by it. Ben Azzai said before Rabbi Akiva in Rabbi Yehoshua's name that it was offered in the way it walks. The Gemara asks whether the lottery was held for one service or for each service; a proof from 'there were four lotteries there' is answered by Rav Nachman bar Yitzchak (four gatherings, each with many lotteries), and the amud ends on the catchword תא, the discussion continuing on the next amud.",
     sugyot: [
       {
         id: "yoma-025a-s01",
@@ -62078,25 +62059,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-025a-l01",
           endLineId: "yoma-025a-l28",
           startVilnaLine: 1,
-          endVilnaLine: 28
+          endVilnaLine: 35
         },
         display: {
-          whats: "Whether priests wore sacred garments during the lottery - and Abaye's geometric proof that the Chamber of Hewn Stone straddled the sacred/non-sacred boundary.",
-          title: "A garment dispute turns into an architectural proof: pinpointing where the Chamber of Hewn Stone stood",
-          hint: "The garments the priests wore reveal the precise architectural layout of the Temple precinct."
+          title: "Sacred or non-sacred garments at the lottery, and Abaye on the Chamber of Hewn Stone",
+          whats: "The amud opens by asking whether the stripping is not about those who won the lottery. Rav Huna bar Yehuda in Rav Sheshet's name answers: no, about those who did not win. The Gemara supports this: if it were the winners, how could they be left with only trousers, when a baraita teaches from 'and linen trousers shall be on his flesh' that nothing precedes the trousers? The other side answers that the sacred trousers were put on while the non-sacred garments were still on, and then the non-sacred garments were taken off. Rav Sheshet brings a baraita: in the Chamber of Hewn Stone the appointed priest took the mitre off one priest's head to mark where the count began; is there a mitre among non-sacred garments? The Gemara answers yes, as Rav Yehuda (some say Rav Shmuel bar Yehuda) taught that a priest whose mother made him a tunic may serve in it an individual service. Abaye infers from the baraita that the chamber stood half in the sacred area and half in the non-sacred area, with one doorway to each.",
+          hint: "From the baraita's elder sitting in the west and lottery held in the east, how does Abaye show that the Chamber of Hewn Stone was half sacred and half non-sacred, with two doorways?"
         },
         learning: {
-          learnerQuestion: "Does it matter, halachically, exactly which patch of ground the Sanhedrin's Chamber of Hewn Stone stood on?",
-          coreTension: "An architectural detail like a building's exact footprint sounds like antiquarian trivia, yet the Gemara builds a full deductive proof to pin it down, which only makes sense if the boundary carries real legal weight rather than being incidental description.",
-          coreMove: "The geography question is downstream of the garments question. Sacred precincts require sacred garments; if the chamber where the lottery convened touches that precinct, the priests' attire while inside it needs explaining. Abaye reasons from the same baraita Rav Sheshet cited: the only way the details fit is if the Chamber of Hewn Stone has doorways opening into both the sacred and the non-sacred zones, meaning the building itself straddles the boundary.",
-          resolution: "The Chamber of Hewn Stone straddled the sacred/non-sacred boundary, with doorways opening into both zones. This is established as architectural fact, but the Gemara does not spell out every further halachic consequence that follows from the boundary's exact location.",
+          learnerQuestion: "Does the teaching about stripping the priests and leaving them only trousers show that the lottery was held in non-sacred garments, and what does the baraita about the Chamber of Hewn Stone show?",
+          coreTension: "The opening question reads the stripping as the winners taking off non-sacred clothes to be dressed in sacred ones (Rashi), which would mean the lottery was held in non-sacred garments. Rav Sheshet's side reads it as the losers taking off the sacred garments in which they held the lottery.",
+          coreMove: "Rav Sheshet's reading is supported from the rule that nothing precedes the trousers: if the winners were left only in non-sacred trousers, the sacred garments would go on first (Rashi). The other side answers that the sacred trousers went on under the non-sacred garments before those were removed (Rashi: so that they not stand naked). Rav Sheshet's own proof, the mitre taken off a priest's head in the baraita, is answered by the teaching that a priest whose mother made him a tunic may serve in it an individual service. Abaye then draws two facts from the same baraita: the elder sits in the west, yet there is no sitting in the courtyard except for kings of the House of David, so the chamber is not wholly sacred; the lottery stands in the east, yet it requires 'in the house of God we walk with the throng', so it is not wholly non-sacred. Two mishnayot rule that a chamber built in the non-sacred area and opening to the sacred area is sacred inside, and one built in the sacred area and opening to the non-sacred area is non-sacred inside; so a single door to the sacred side would fail the elder, a single door to the non-sacred side would fail the lottery, and the chamber had two doorways.",
+          resolution: "The garments question is not decided on this amud: each side reads the stripping its own way, and Rav Sheshet's mitre proof is answered. Abaye concludes (אלא לאו שמע מינה) that the Chamber of Hewn Stone was half in the sacred area and half in the non-sacred area and had two doorways, one opening to each.",
           takeaway: {
             type: "conceptual",
-            text: "A precise geographic boundary can carry real halachic weight whenever garment, entry, or conduct rules are zone-dependent; the boundary is not merely descriptive."
+            text: "Abaye reads the baraita's layout as a constraint: an elder could not sit in a wholly sacred chamber and the lottery could not be held in a wholly non-sacred one, so it was half and half; and since the cited mishnayot make a chamber's interior sacred or non-sacred by the side it opens to, it needed a doorway to each side."
           },
-          ahaMoment: "A debate that started as 'what did the priests wear' ends as a geometric proof about a building's footprint, because in a Temple where dress is governed by zone, pinning down the zone pins down the dress requirement too.",
-          learningBlocker: "Learners may expect the Gemara to state outright why the chamber's location matters practically. It does not generalize beyond the proof itself: it establishes where the boundary runs, using the garments dispute as its evidence, without separately stating every downstream consequence of that boundary.",
-          memoryAnchor: "Imagine the Chamber of Hewn Stone as a building split exactly down the middle by the Temple wall, one half sacred, one half not, proven from a dispute about priestly headdresses."
+          ahaMoment: "A baraita cited only to prove what the priests wore becomes, in Abaye's hands, evidence of where the chamber stood and how many doors it had: the elder's sitting rules out a wholly sacred chamber, and the lottery's place rules out a wholly non-sacred one.",
+          learningBlocker: "Learners assume Rav Sheshet wins the garments dispute because his reading is supported and his baraita is cited. On this amud the other side answers the support, and the mitre proof is answered by the tunic a priest's mother made him, so no decision is stated.",
+          memoryAnchor: "Elder sits in the west, lottery in the east: half sacred, half non-sacred, a door to each side."
         },
         lines: [
           { id: "yoma-025a-l01", kind: "gemara", he: "מַאי לָאו, בְּאוֹתָן שֶׁזָּכוּ לַפַּיִיס. אָמַר רַב הוּנָא\nבַּר יְהוּדָה אָמַר רַב שֵׁשֶׁת: לָא, בְּאוֹתָן שֶׁלֹּא\nזָכוּ לַפַּיִיס.",
@@ -62128,66 +62109,239 @@ const DAF_CONTENT = {
           {
             id: "yoma-025a-l01",
             type: "question",
-            label: "Lottery garments?",
-            text: "Did the priests who won the lottery wear sacred or non-sacred garments during the lottery ceremony?",
+            label: "Rav Nachman (continued from 24b): about the winners?",
+            text: "Rav Nachman (continued from 24b): what, is it not speaking of those who won the lottery? Rashi: on that reading the stripping is of non-sacred clothes, to dress them in sacred clothes.",
             sourceRefs: [
-              "Yoma.25a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l01",
+                vilnaLine: 1
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l02",
+            type: "answer",
+            label: "Rav Sheshet: about those who did not win",
+            text: "Rav Huna bar Yehuda said in the name of Rav Sheshet: no, it speaks of those who did not win the lottery. Rashi: they would strip off the sacred garments in which they had held the lottery.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l01",
+                vilnaLine: 2
+              }
             ]
           },
           {
             id: "yoma-025a-l03",
-            type: "resolution",
-            label: "Rav Sheshet: non-winners shed sacred garments",
-            text: "Rav Sheshet: the mishna describes non-lottery-winners, who shed their sacred garments after failing to win.",
-            sourceRefs: [
-              "Yoma.25a.2"
-            ]
-          },
-          {
-            id: "yoma-025a-l09",
             type: "proof",
-            label: "Baraita: headdress proof",
-            text: "Rav Sheshet proves priests wore sacred garments: a baraita mentions the mitznefet (priestly headdress) being removed - only relevant if they wore full sacred garb.",
+            label: "Support: nothing precedes the trousers",
+            text: "So too it stands to reason: if it spoke of the winners, how could they be left with only trousers? But it was taught: from where that nothing may precede the trousers? The verse says 'and linen trousers shall be on his flesh'. Rashi: on that reading they would put the sacred garments on over the non-sacred trousers and only afterward change to the sacred trousers.",
             sourceRefs: [
-              "Yoma.25a.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l03",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l03",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l03",
+                vilnaLine: 6
+              }
             ]
           },
           {
-            id: "yoma-025a-l11",
+            id: "yoma-025a-l07",
+            type: "answer",
+            label: "The other side: sacred trousers first",
+            text: "And the other side? This is not difficult; this is what it teaches: while the non-sacred garments are still on them they dress them in the sacred trousers, then strip off the non-sacred garments and leave on only the trousers. Rashi: so that they not stand naked when stripped.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l07",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l07",
+                vilnaLine: 8
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l10",
+            type: "proof",
+            label: "Rav Sheshet: the mitre in the baraita",
+            text: "Rav Sheshet: from where do I say it? A baraita: the Chamber of Hewn Stone was like a large basilica, the lottery in its east and an elder sitting in its west; the priests stand in a circle like a kulyar, and the appointed priest comes and takes the mitre off the head of one of them, and they know the count begins from him. If the lottery were in non-sacred garments, is there a mitre among non-sacred garments?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l10",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l10",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l10",
+                vilnaLine: 16
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l17",
             type: "objection",
-            label: "Non-sacred mitre exists",
-            text: "Rejected: there is a non-sacred headdress (mitre), so the mitznefet mention does not prove sacred garments.",
+            label: "Yes: the tunic a priest's mother made",
+            text: "Yes, there is: as Rav Yehuda taught, and some say Rav Shmuel bar Yehuda: a priest whose mother made him a tunic may serve in it an individual service. Rashi: mothers made their sons, at their own expense, something like priestly garments, to show their wealth, the beauty of their work and how greatly they beautify mitzvot. The proof is answered, and the amud gives no decision between the two views.",
             sourceRefs: [
-              "Yoma.25a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l17",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l17",
+                vilnaLine: 18
+              }
             ]
           },
           {
-            id: "yoma-025a-l14",
-            type: "resolution",
-            label: "Abaye: Chamber of Hewn Stone location",
-            text: "Abaye derives from the same baraita that the Chamber of Hewn Stone had doorways in both sacred and non-sacred precincts, straddling the border.",
+            id: "yoma-025a-l19",
+            type: "claim",
+            label: "Abaye: half sacred, half non-sacred, two doorways",
+            text: "Abaye said: conclude from it that the Chamber of Hewn Stone was half in the sacred area and half in the non-sacred area, and conclude from it that it had two doorways, one opening to the sacred area and one opening to the non-sacred area.",
             sourceRefs: [
-              "Yoma.25a.6",
-              "Yoma.25a.7",
-              "Yoma.25a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l19",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l19",
+                vilnaLine: 21
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l23",
+            type: "proof",
+            label: "Not wholly sacred: the elder sits",
+            text: "If it were wholly in the sacred area, could an elder sit in its west? But the master said: there is no sitting in the courtyard except for kings of the House of David alone. Rashi cites 'to stand to minister' (Deuteronomy 18) and 'King David came and sat before the Lord' (II Samuel 7).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l19",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l19",
+                vilnaLine: 24
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l25",
+            type: "proof",
+            label: "Not wholly non-sacred: the lottery needs the house of God",
+            text: "If it were wholly in the non-sacred area, could the lottery be in its east? But we need 'in the house of God we walk with the throng', and that would be missing. Rather, conclude: half in the sacred area and half in the non-sacred area. Rashi: evidently the lottery must be in the house of God.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l25",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l25",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l25",
+                vilnaLine: 27
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l28",
+            type: "proof",
+            label: "One door to the sacred side fails the elder",
+            text: "If it had one doorway opening to the sacred area, could the elder sit in its west? But we learned in a mishna: chambers built in the non-sacred area and opening to the sacred area, their interior is sacred.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l28",
+                vilnaLine: 30
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l31",
+            type: "proof",
+            label: "One door to the non-sacred side fails the lottery",
+            text: "If it opened to the non-sacred area, could the lottery be in its east? But we learned: built in the sacred area and opening to the non-sacred area, their interior is non-sacred. Rather, conclude that it had two doorways, one opening to the sacred area and one opening to the non-sacred area.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l28",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l28",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l28",
+                vilnaLine: 33
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "daily lottery system",
-          "bigdei kehuna (priestly garments)",
-          "Temple court layout"
+          "Background from 24b: Rav Nachman says the lottery was held in non-sacred garments and Rav Sheshet says in sacred garments. Rav Nachman cites as his source the mishna that the priests were handed to the attendants, who stripped them of their garments and left on them only trousers, and he begins the question with which this amud opens.",
+          "The priestly garments include the trousers, the tunic and the mitre."
         ],
         misconceptions: [
           {
-            misconception: "The mishna describes the lottery winners shedding their sacred garments.",
-            correction: "Rav Sheshet reads the mishna as describing the non-winners, who shed their sacred garments after failing to win a task."
+            misconception: "Rav Huna bar Yehuda says the stripping is of the priests who won the lottery.",
+            correction: "He says in Rav Sheshet's name that it is about those who did not win the lottery (לא, באותן שלא זכו לפייס); Rashi: they took off the sacred garments in which they had held the lottery."
           },
           {
-            misconception: "The Chamber of Hewn Stone (Lishkat HaGazit) sat entirely outside the sacred precincts.",
-            correction: "Abaye's proof from the garment baraita establishes that it straddled the sacred/non-sacred boundary, with doorways opening on both sides."
+            misconception: "The Gemara rejects Rav Sheshet's mitre proof by saying the priests wore no mitre at the lottery.",
+            correction: "It answers that a mitre can be non-sacred clothing, as with the tunic a priest's mother made him, in which he may serve an individual service (lines 17 to 19)."
+          },
+          {
+            misconception: "Abaye says the Chamber of Hewn Stone stood wholly inside the sacred area, since the lottery was held there.",
+            correction: "Abaye says it stood half in the sacred area and half in the non-sacred area: an elder could not sit in it if it were wholly sacred, and the lottery could not be held in it if it were wholly non-sacred."
+          },
+          {
+            misconception: "One doorway opening to the sacred area would have been enough for the lottery and the elder.",
+            correction: "The mishna Abaye cites says a chamber built in the non-sacred area that opens to the sacred area is sacred inside, so the elder could not sit there; hence two doorways."
           }
         ],
         relatedSugyot: [
@@ -62202,36 +62356,72 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Building straddling the sacred/non-sacred boundary with doors opening in both directions",
+            item: "The Chamber of Hewn Stone split between the sacred and the non-sacred area: the lottery circle on the east side, the elder seated on the west side, a doorway opening to each side",
             type: "place",
             label: "Chamber of Hewn Stone"
           },
           {
-            item: "Priests in sacred headdresses inside the chamber vs common attire outside",
+            item: "Priests standing in a circle while the appointed priest lifts the mitre off one priest's head to mark where the count begins",
+            type: "action",
+            label: "Starting the count"
+          },
+          {
+            item: "Two orders of dressing: sacred garments over non-sacred trousers (rejected by 'nothing precedes the trousers') against sacred trousers put on under the non-sacred garments",
             type: "contrast",
-            label: "Sacred vs non-sacred garments"
+            label: "Trousers first"
           }
         ],
         quizSeeds: [
           {
-            question: "According to Rav Sheshet, which priests does the mishna describe removing their garments after the lottery?",
-            answer: "The non-winners who had worn sacred garments and now removed them after failing to win a task."
+            question: "Why does the Gemara say it stands to reason that the stripping is about those who did not win the lottery?",
+            answer: "If it were the winners, they would be left with only (non-sacred) trousers and dressed in sacred garments over them, yet a baraita teaches from 'and linen trousers shall be on his flesh' that nothing precedes the trousers.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l03",
+                vilnaLine: 5
+              }
+            ]
           },
           {
-            question: "What architectural fact does Abaye deduce from the lottery garment baraita?",
-            answer: "That the Chamber of Hewn Stone straddled the sacred/non-sacred boundary, with doorways opening into both areas."
+            question: "How is Rav Sheshet's proof from the mitre answered?",
+            answer: "There is such a thing as a non-sacred priestly garment: as Rav Yehuda (some say Rav Shmuel bar Yehuda) taught, a priest whose mother made him a tunic may serve in it an individual service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l17",
+                vilnaLine: 18
+              }
+            ]
+          },
+          {
+            question: "Which two features of the baraita lead Abaye to say the chamber was half sacred and half non-sacred?",
+            answer: "The elder sitting in its west (there is no sitting in the courtyard except for kings of the House of David) and the lottery held in its east (it requires 'in the house of God we walk with the throng').",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l19",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l25",
+                vilnaLine: 26
+              }
+            ]
           }
         ],
-        finalRuling: "The lottery was conducted in the Chamber of Hewn Stone, which sat at the sacred-to-non-sacred boundary. The practical question of whether failures to follow garment protocol invalidate service remains unresolved.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "priestly garments",
-          "lottery ceremony",
-          "Chamber of Hewn Stone",
-          "Lishkat HaGazit",
-          "Temple architecture",
-          "sacred boundary"
+          "lottery",
+          "priestly-garments",
+          "trousers",
+          "mitre",
+          "chamber-of-hewn-stone",
+          "sitting-in-the-courtyard",
+          "temple-chambers"
         ],
         review: "reviewed"
       },
@@ -62244,25 +62434,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-025a-l35",
           endLineId: "yoma-025a-l42",
           startVilnaLine: 35,
-          endVilnaLine: 42
+          endVilnaLine: 48
         },
         display: {
-          whats: "The Mishna lists the thirteen tasks assigned by the second daily lottery. Ben Azzai transmits a different tradition for the order in which the tamid's limbs were carried up to the altar.",
-          title: "Thirteen fixed tasks, then a competing tradition: Ben Azzai's alternate order for the tamid's limbs",
-          hint: "The second lottery assigned 13 tasks covering the entire tamid service from slaughter through limb-carrying."
+          title: "The second lottery: thirteen priests, and one lottery or many?",
+          whats: "The Mishnah: the second lottery decides who slaughters, who sprinkles, who clears the ash of the inner altar, who clears the candelabrum, and who carries the limbs up to the ramp: the head and the leg, the two forelegs, the tail and the leg, the breast and the throat, the two flanks, the innards, and the fine flour, the chavitin and the wine. Thirteen priests won by it. Ben Azzai said before Rabbi Akiva in the name of Rabbi Yehoshua: it was offered in the way it walks. The Gemara asks whether they held the lottery for one service or for each and every service. A proof from 'there were four lotteries there' fails: Rav Nachman bar Yitzchak explains that they gathered four times for the lottery, and each time held many lotteries. The amud ends on the catchword תא, and the discussion continues on the next amud.",
+          hint: "Did the priests hold one lottery for all thirteen tasks or a lottery for each task, and why does 'there were four lotteries there' not settle it?"
         },
         learning: {
-          learnerQuestion: "If the mishna already lays out a fixed order for carrying the tamid's limbs, why does Ben Azzai introduce a competing sequence in Rabbi Yehoshua's name?",
-          coreTension: "A precisely choreographed list, thirteen tasks, exact limb pairings, reads like settled law, yet a named tanna immediately offers a different sequence attributed to an earlier authority. That is a strange thing to transmit if the order were simply fixed fact with nothing left to debate.",
-          coreMove: "The Gemara registers Ben Azzai's tradition as a real, attributed alternative, not a casual variant, and then opens its own structural question: was the lottery that assigned these thirteen tasks a single lottery, or were some tasks, like the incense, assigned separately? The sequence dispute and the lottery-structure question are connected: both probe how rigid versus how negotiated the Temple's daily choreography actually was.",
-          resolution: "The mishna's sequence is followed as the operative practice for carrying the tamid's limbs. Ben Azzai's competing tradition, transmitted in Rabbi Yehoshua's name, remains a live point of debate that the Gemara carries forward rather than resolving here.",
+          learnerQuestion: "Which tasks did the second lottery assign, and did the priests cast it once or for every task?",
+          coreTension: "The Mishnah says thirteen priests won by the second lottery. That could mean one lottery for one service, with the others following in turn, or a separate lottery for each service; 'there were four lotteries there' seems to rule out the second.",
+          coreMove: "The Mishnah lists four tasks (slaughtering, sprinkling, clearing the inner altar, clearing the candelabrum) and nine items brought up (six portions of the animal, which Rashi gives to six priests, then the fine flour, the chavitin and the wine), and says thirteen priests won by it. The Gemara asks whether the lottery was for one service, Rashi: the winner slaughters and the priests standing to his right follow in the mishna's order, or for each service, Rashi: they put out their fingers again for each count. The proof from 'there were four lotteries there' (if each service had a lottery there would be many more) is answered by Rav Nachman bar Yitzchak: four times they gathered for a lottery, and each gathering held many lotteries.",
+          resolution: "The dilemma is not settled on this amud: the proof is answered by Rav Nachman bar Yitzchak, and the amud ends on the catchword תא with the discussion continuing on the next amud. Ben Azzai's statement is recorded without any ruling on it.",
           takeaway: {
             type: "conceptual",
-            text: "An operative mishnaic sequence and a transmitted minority tradition can stand side by side in the text without the Gemara forcing an immediate resolution between them."
+            text: "Rav Nachman bar Yitzchak reads 'four lotteries' as four gatherings for the lottery, each of which could hold many lotteries, so the count of four does not decide whether each service had its own lottery."
           },
-          ahaMoment: "The thirteen lottery positions are not arbitrary; each maps to a distinct moment in the tamid service. Yet even a routine this precisely choreographed still carries an unresolved alternate tradition about its own order, showing the choreography was transmitted, and contested, not simply self-evident.",
-          learningBlocker: "Learners may expect the Gemara to settle here whether Ben Azzai's order reflects an actual historical change in Temple practice or just a different reading of the same source. The sugya does not decide this; it carries the question forward into the next daf.",
-          memoryAnchor: "Thirteen lottery tasks, mishna's order operative; Ben Azzai (in Rabbi Yehoshua's name) transmits a different limb-carrying order, an open dispute, not yet resolved."
+          ahaMoment: "'Four lotteries' sounds like a count of drawings, but Rav Nachman bar Yitzchak reads it as four times the priests came in to draw, which leaves room for many drawings within each.",
+          learningBlocker: "Learners read 'thirteen priests won by it' as thirteen separate drawings. The Gemara treats exactly that as an open question, and on this amud it stays open.",
+          memoryAnchor: "Slaughter, sprinkle, altar, candelabrum, then nine to carry: thirteen. Four gatherings, many lotteries."
         },
         lines: [
           { id: "yoma-025a-l35", kind: "mishna", he: "מַתְנִי׳ הַפַּיִיס הַשֵּׁנִי: מִי שׁוֹחֵט, מִי\nזוֹרֵק, מִי מְדַשֵּׁן מִזְבֵּחַ הַפְּנִימִי, וּמִי מְדַשֵּׁן\nאֶת הַמְּנוֹרָה, וּמִי מַעֲלֶה אֵבָרִים לַכֶּבֶשׁ.",
@@ -62281,56 +62471,145 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-025a-l35",
-            type: "ruling",
-            label: "Mishna: 2nd lottery - 13 tasks",
-            text: "The second daily lottery assigned thirteen tasks for the morning tamid service, from slaughtering through carrying the limbs.",
+            type: "teaching",
+            label: "Mishnah: the second lottery",
+            text: "The second lottery: who slaughters (Rashi: the daily offering), who sprinkles, who clears the ash of the inner altar, who clears the candelabrum, and who carries the limbs up to the ramp.",
             sourceRefs: [
-              "Yoma.25a.9"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l35",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l35",
+                vilnaLine: 36
+              }
             ]
           },
           {
             id: "yoma-025a-l37",
-            type: "premise",
-            label: "Limb pairing",
-            text: "The mishna specifies how the limbs were paired for carrying: head with right leg (one priest), tail with left leg (one priest), etc.",
+            type: "teaching",
+            label: "The parts carried; thirteen priests",
+            text: "The head and the leg; the two forelegs; the tail and the leg; the breast and the throat; the two flanks; the innards; the fine flour; the chavitin; the wine. Thirteen priests won by it. Rashi: the head and right leg to one priest, the forelegs to a second, the tail and left leg to a third, the breast and throat to a fourth, the flanks to a fifth, the innards to a sixth; the fine flour is the tenth-measure of the daily offering's meal-offering, the chavitin half of the High Priest's tenth-measure, the wine three logs of libation.",
             sourceRefs: [
-              "Yoma.25a.10"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l37",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l37",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l37",
+                vilnaLine: 40
+              }
             ]
           },
           {
             id: "yoma-025a-l40",
             type: "claim",
-            label: "Ben Azzai's alternate order",
-            text: "Ben Azzai transmitted in Rabbi Yehoshua's name a different order for carrying the limbs to the altar.",
+            label: "Ben Azzai: in the way it walks",
+            text: "Ben Azzai said before Rabbi Akiva in the name of Rabbi Yehoshua: it was offered in the way it walks. Rashi: as in its life, so the daily offering was offered, and the Gemara explains it.",
             sourceRefs: [
-              "Yoma.25a.11"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l40",
+                vilnaLine: 40
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l40",
+                vilnaLine: 41
+              }
             ]
           },
           {
             id: "yoma-025a-l42",
             type: "question",
-            label: "Single or separate lottery for incense?",
-            text: "The Gemara opens: did the lottery assign all tasks together, or was incense a separate lottery?",
+            label: "One lottery or a lottery for each service?",
+            text: "A dilemma: when they hold the lottery, is it for one service, or for each and every service? Rashi: for one, such as who slaughters, after which there is no lottery for the other twelve services but the priests standing to his right follow in the mishna's order; or for each, putting out their fingers again for the count each time.",
             sourceRefs: [
-              "Yoma.25a.12"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 42
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 43
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l44",
+            type: "proof",
+            label: "Come hear: four lotteries",
+            text: "Come and hear: there were four lotteries there. If they held a lottery for each and every service, there would be many.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 44
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 45
+              }
+            ]
+          },
+          {
+            id: "yoma-025a-l46",
+            type: "answer",
+            label: "Rav Nachman bar Yitzchak: four gatherings",
+            text: "Rav Nachman bar Yitzchak: this is what it means: four times they come in to hold the lottery, and at each of them there were many lotteries. The amud ends on the catchword תא; the discussion continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 46
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 47
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 48
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid (daily offering)",
-          "thirteen Temple tasks",
-          "lottery system"
+          "The daily offering (tamid); Rashi on line 37 calls it the lamb of the daily offering. On this amud its slaughter, blood, limbs, fine flour and wine are assigned by lottery.",
+          "The lottery is decided by a count among priests standing in a circle, as the baraita earlier on this amud describes."
         ],
         misconceptions: [
           {
-            misconception: "The second lottery assigned only a few tasks.",
-            correction: "It assigned thirteen distinct roles covering the entire morning tamid service, from slaughter through carrying every limb."
+            misconception: "The second lottery assigns only the carrying of the limbs.",
+            correction: "It also decides who slaughters, who sprinkles, who clears the inner altar and who clears the candelabrum, thirteen priests in all (lines 35 to 40)."
           },
           {
-            misconception: "Ben Azzai's different order is his own independent opinion.",
-            correction: "It is a received tradition, transmitted in the name of Rabbi Yehoshua, not Ben Azzai's own innovation."
+            misconception: "'There were four lotteries there' proves that the priests held one lottery for one service.",
+            correction: "Rav Nachman bar Yitzchak answers that it means four gatherings, each with many lotteries, so the proof fails and the dilemma stays open on this amud."
+          },
+          {
+            misconception: "Ben Azzai states his teaching in his own name.",
+            correction: "He says it before Rabbi Akiva in the name of Rabbi Yehoshua (משום רבי יהושע)."
+          },
+          {
+            misconception: "In the Mishnah the head goes with the left leg and the tail with the right leg.",
+            correction: "The Mishnah says only 'the leg' each time; Rashi explains that the head goes with the right leg and the tail with the left leg."
           }
         ],
         relatedSugyot: [
@@ -62345,55 +62624,110 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Ordered list of 13 tamid tasks assigned by the second lottery",
+            item: "Thirteen tasks of the second lottery: slaughtering, sprinkling, the inner altar, the candelabrum, six portions of limbs and innards, the fine flour, the chavitin and the wine",
             type: "sequence",
-            label: "Thirteen lottery tasks"
+            label: "Thirteen priests"
           },
           {
-            item: "Which limbs were carried together by one priest to the altar ramp",
-            type: "relationship",
-            label: "Limb pairing"
+            item: "Two models of the lottery: one count for the slaughterer with the next priests in the circle taking the following tasks, against a fresh count for every task",
+            type: "contrast",
+            label: "One lottery or many"
           }
         ],
         quizSeeds: [
           {
-            question: "How many tasks did the second daily lottery assign?",
-            answer: "Thirteen tasks, covering the full tamid service from slaughter through carrying all the limbs."
+            question: "What are the thirteen tasks the second lottery assigns?",
+            answer: "Slaughtering, sprinkling, clearing the inner altar, clearing the candelabrum, and carrying: the head and leg, the two forelegs, the tail and leg, the breast and throat, the two flanks, the innards, the fine flour, the chavitin and the wine.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l35",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-025a-l37",
+                vilnaLine: 37
+              }
+            ]
           },
           {
-            question: "In whose name did Ben Azzai transmit his alternate limb-order tradition?",
-            answer: "In the name of Rabbi Yehoshua."
+            question: "How does Rav Nachman bar Yitzchak answer the proof from 'there were four lotteries there'?",
+            answer: "It means the priests came in four times to hold a lottery, and at each time there were many lotteries; so a lottery for each service is still possible.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 47
+              }
+            ]
+          },
+          {
+            question: "According to Rashi, how would the tasks be assigned if the lottery was for one service only?",
+            answer: "The winner of the slaughtering takes it, and the priests standing in the circle to his right follow in the mishna's order: the second sprinkles, the third clears the inner altar, the fourth the candelabrum, and so on.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025a-l42",
+                vilnaLine: 42
+              }
+            ]
           }
         ],
-        finalRuling: "The mishna's sequence is the operative practice; Ben Azzai's tradition opens a debate continued on 25b.",
-        difficulty: "intro",
+        finalRuling: "",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "tamid service",
-          "second lottery",
-          "limb order",
-          "Ben Azzai",
-          "R. Yehoshua",
-          "Temple procedure"
+          "second-lottery",
+          "daily-offering",
+          "thirteen-priests",
+          "limbs-of-the-offering",
+          "ben-azzai",
+          "lottery-per-service"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "פַּיִּיס",
-        translit: "payyis",
-        en: "Lottery; the daily priestly lottery determining who performs which Temple service."
+        he: "פַּיִיס",
+        translit: "payis",
+        en: "Lottery; on this amud the priests stand in a circle and a count among them decides who performs a service."
       },
       {
         he: "לִשְׁכַּת הַגָּזִית",
-        translit: "Lishkat HaGazit",
-        en: "Chamber of Hewn Stone; the seat of the Sanhedrin, located partly in sacred and partly in non-sacred Temple precincts."
+        translit: "lishkat hagazit",
+        en: "The Chamber of Hewn Stone; a baraita on this amud says it was like a large basilica, with the lottery in its east and an elder sitting in its west, and Abaye infers it stood half in the sacred area and half in the non-sacred area, with two doorways."
       },
       {
-        he: "מִזְרָח",
-        translit: "mizrach",
-        en: "East; the eastern precinct of the Temple where daily service began at dawn."
+        he: "בָּסִילְקֵי",
+        translit: "basilki",
+        en: "Basilica; Rashi: a tall building that stands upon an upper story."
+      },
+      {
+        he: "כּוּלְיָאר",
+        translit: "kulyar",
+        en: "The circle in which the priests stood for the lottery; Rashi: a round shape."
+      },
+      {
+        he: "מִצְנֶפֶת",
+        translit: "mitznefet",
+        en: "Mitre; in the baraita the appointed priest takes it off one priest's head to show where the count begins."
+      },
+      {
+        he: "בְּרֶגֶשׁ",
+        translit: "beregesh",
+        en: "With the throng; from the verse 'in the house of God we walk with the throng', which the Gemara says the lottery requires."
+      },
+      {
+        he: "חֲבִיתִּין",
+        translit: "chavitin",
+        en: "The griddle-cakes; Rashi: half of the High Priest's tenth-measure offered with the daily offerings each day."
+      },
+      {
+        he: "גֵּרָה",
+        translit: "gerah",
+        en: "The throat; Rashi: the neck, with the windpipe, liver and heart attached."
       }
     ],
     rashiLines: [
@@ -64903,7 +65237,7 @@ const DAF_CONTENT = {
   "26a": {
     canonicalRef: "Yoma 26a",
     daf: "26a",
-    summary: "The page opens with the conclusion of the previous discussion, then presents the Mishna about the third lottery for incense (exclusive to first-timers) and the fourth lottery for limb-carrying. The Gemara explains why ketoret always goes to a new priest and discusses the spiritual reward of incense-offering (financial prosperity). Rabbi Yochanan rules that no separate lottery was held for the afternoon tamid; the Gemara debates this and traces the disagreement to different understandings of the afternoon service lottery.",
+    summary: "The amud opens with the Gemara's question 'for what does it come', on the fat (pedar), answered by a baraita: the fat is placed over the place of slaughter and brought up so, the respectful way toward on high (Rashi: the place of slaughter is soiled with the blood of the head). The Mishnah gives the third lottery, for the incense, to priests new to it, and the fourth, for bringing the limbs up from the ramp to the altar, to new together with old. A tannaitic teaching says no man ever performed the incense twice; R. Chanina: because it enriches. Rav Pappa asks Abaye why the burnt offering, written beside it (Rashi: in that very verse), does not enrich too; Abaye: the one is frequent and the other is not. Rava says a young scholar who gives rulings comes only from Levi or Issachar, and when Judah is raised he says he meant bringing a teaching out according to the halakha. R. Yochanan says there is no lottery for the afternoon tamid. Three baraitot are raised against him and answered: the first is about the incense, the second is read 'lah', and the third, Rav Shmuel bar Rav Yitzchak says, deals with Shabbat, since the priestly watches are renewed. The Gemara then answers its own objection that its first assumption would make the lotteries too many: all came in the morning. The Mishnah's fourth lottery is shown not to follow R. Eliezer ben Yaakov, who says the one who brings the limbs up to the ramp brings them up to the altar; the two views rest on 'In the multitude of people is the king's glory' and on 'in the place of the Shechina it is not proper conduct'. Rava says R. Eliezer ben Yaakov and R. Yehuda do not hold each other's view, or the lotteries would be too few, and a sentence about a tanna who teaches five breaks off at the foot of the amud.",
     sugyot: [
       {
         id: "yoma-026a-s01",
@@ -64914,24 +65248,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-026a-l01",
           endLineId: "yoma-026a-l01",
           startVilnaLine: 1,
-          endVilnaLine: 1
+          endVilnaLine: 3
         },
         display: {
-          title: "A one-line bridge: closing the second lottery before the third begins",
-          whats: "Brief continuation from the previous page completing the discussion about the lottery.",
-          hint: "A transitional passage linking the previous page's analysis to the new mishna."
+          title: "Why the fat is mentioned: placing it over the place of slaughter",
+          whats: "The Gemara asks what the fat (pedar) comes to teach, and answers with a baraita: how would he do it? He places the fat over the place of slaughter and brings it up so, and this is the respectful way toward on high. Rashi: the head had to be written, since it was already severed at the slaughter and was not there at the flaying (as expounded in Chullin 27a), but the fat is among the flayed parts, so for what is it written? The way is respectful because the place of slaughter is soiled with the blood of the head.",
+          hint: "If the fat is already among the flayed parts, what does its mention come to teach?"
         },
         learning: {
-          learnerQuestion: "What is this single line doing here, sitting between the second lottery's discussion and the third lottery's mishna?",
-          coreTension: "The Gemara could simply jump straight from one mishna's analysis to the next, but instead it pauses to close the loop on the prior topic first.",
-          coreMove: "This passage finishes the thought left open at the end of the second-lottery discussion, so that the third-lottery mishna can open cleanly without unfinished business hanging over it.",
+          learnerQuestion: "What does the mention of the fat (pedar) come to teach?",
+          coreTension: "Rashi: the head had to be named, because it was severed at the slaughter and was not there at the flaying; but the fat is among the flayed parts, so naming it seems to teach nothing.",
+          coreMove: "The Gemara answers with a baraita (לכדתניא): how would he do it? He places the fat over the place of slaughter (אבית השחיטה) and brings it up so, and this is the respectful way toward on high (דרך כבוד של מעלה). Rashi gives the reason it is respectful: the place of slaughter is soiled with the blood of the head.",
+          resolution: "The question is answered: the mention of the fat comes for the baraita's way of bringing it up, with the fat placed over the place of slaughter.",
           takeaway: {
-            type: "conceptual",
-            text: "Not every line in the Gemara carries independent content - some exist purely to close one discussion before the next opens, and recognizing that saves a learner from over-reading a transition as a new teaching."
+            type: "derivation_principle",
+            text: "The Gemara answers 'for what does it come' about the fat with a baraita: the fat is placed over the place of slaughter when it is brought up, and the baraita calls this the respectful way toward on high."
           },
-          ahaMoment: "The Gemara carefully places each transitional thought before introducing a new mishna.",
-          learningBlocker: "It is tempting to treat this line as a substantive ruling in its own right, when its actual function is structural: it closes the second-lottery discussion so the page can move on.",
-          memoryAnchor: "Think of this as a paragraph break - the Gemara wrapping up one thought before the next mishna."
+          ahaMoment: "The fat is not mentioned to include it; on the Gemara's answer it goes with how it is brought up, laid over the place of slaughter, which Rashi says is soiled with blood.",
+          learningBlocker: "Learners take 'the respectful way' as a statement about the order of the limbs in general. The baraita says it of one act: placing the fat over the place of slaughter and bringing it up so.",
+          memoryAnchor: "The fat covers the cut: that is 'the respectful way toward on high'."
         },
         lines: [
           { id: "yoma-026a-l01", kind: "gemara", he: "לְמַאי אֲתָא? לְכִדְתַנְיָא: כֵּיצַד הָיָה עוֹשֶׂה? נוֹתֵן\nאֶת הַפֶּדֶר אַבֵּית הַשְּׁחִיטָה וּמַעֲלֵהוּ, וְזֶה הוּא\nדֶּרֶךְ כָּבוֹד שֶׁל מַעְלָה.",
@@ -64941,52 +65276,90 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-026a-l01",
-            type: "resolution",
-            label: "Conclusion of previous analysis",
-            text: "Brief conclusion linking the lottery analysis of 25b to the third lottery mishna.",
+            type: "question",
+            label: "For what does it come?",
+            text: "The Gemara asks what the fat comes to teach (למאי אתא). Rashi: the head had to be written, since it was already severed at the slaughter and was not there at the flaying, but the fat is among the flayed parts, so for what is it written?",
             sourceRefs: [
-              "Yoma.26a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l01",
+                vilnaLine: 1
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l02",
+            type: "answer",
+            label: "A baraita: the fat over the place of slaughter",
+            text: "As taught in a baraita: how would he do it? He places the fat over the place of slaughter and brings it up so, and this is the respectful way toward on high. Rashi: because the place of slaughter is soiled with the blood of the head.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l01",
+                vilnaLine: 3
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "second lottery",
-          "tamid service"
+          "Background from 25b: the Gemara derived from 'its head and its fat' (את ראשו ואת פדרו) that the head and the fat come before all the other limbs, and then turned to the other mention of the fat (ואידך פדר אחרינא), whose question 'for what' opens this amud."
         ],
         misconceptions: [
           {
-            misconception: "This brief passage is the main content of the page.",
-            correction: "It is actually just a transition to the major discussions that follow, closing out the second-lottery topic before the third-lottery mishna begins."
-          }
-        ],
-        relatedSugyot: [
+            misconception: "The fat's mention is needed to include the fat in the arranging, as the head's mention is.",
+            correction: "Rashi sets them apart: the head needed its mention because it was severed at the slaughter and was not there at the flaying, but the fat is among the flayed parts. So the Gemara asks what the fat's mention comes for, and answers with the baraita on placing it over the place of slaughter."
+          },
           {
-            daf: "25b",
-            sugyaId: "yoma-025b-s01"
+            misconception: "The fat is placed over the place of slaughter so that the parts burn better.",
+            correction: "The baraita calls it the respectful way toward on high; Rashi: because the place of slaughter is soiled with the blood of the head."
           }
         ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Brief statement connecting lottery discussions across pages",
-            type: "text",
-            label: "Transitional ruling"
+            item: "The fat laid over the place of slaughter as it is brought up, covering the blood-soiled cut (baraita, with Rashi)",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the function of the brief passage at the opening of 26a?",
-            answer: "It completes the previous discussion and provides a transition to the third lottery mishna."
+            question: "According to the baraita, how is the fat brought up, and what does the baraita call this?",
+            answer: "He places the fat over the place of slaughter and brings it up so; the baraita calls it the respectful way toward on high (Rashi: the place of slaughter is soiled with the blood of the head).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l01",
+                vilnaLine: 2
+              }
+            ]
+          },
+          {
+            question: "Why, according to Rashi, does the head's mention need no further explanation while the fat's does?",
+            answer: "The head was already severed at the slaughter and was not there at the flaying, so it had to be named; the fat is among the flayed parts, so its mention is not needed for that.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l01",
+                vilnaLine: 1
+              }
+            ]
           }
         ],
-        finalRuling: "Transitional; connects to the third lottery mishna that follows.",
-        difficulty: "intro",
+        finalRuling: "",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "lottery",
-          "Temple procedure",
-          "transitional passage"
+          "pedar",
+          "place-of-slaughter",
+          "respectful-way",
+          "baraita"
         ],
         review: "reviewed"
       },
@@ -64999,25 +65372,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-026a-l03",
           endLineId: "yoma-026a-l11b",
           startVilnaLine: 3,
-          endVilnaLine: 11
+          endVilnaLine: 18
         },
         display: {
-          title: "One shot at the incense: why ketoret could never be repeated, and what made it worth a fortune",
-          whats: "The third lottery was exclusively for priests who had never offered the incense. No priest ever burned the ketoret twice, because it brought wealth - and Rava connects this to the prosperity of young Torah scholars.",
-          hint: "Ketoret's unique status: unlike all other Temple tasks, it could never be repeated by the same priest - the privilege was too great."
+          title: "The incense for new priests: 'it enriches', and Rava on Levi and Issachar",
+          whats: "The Mishnah: before the third lottery the call was 'new ones to the incense, come and draw lots'; the fourth was for new together with old, for who brings the limbs up from the ramp to the altar. A tannaitic teaching: no man ever performed it twice. R. Chanina gives the reason: because it enriches (Rashi: therefore they did not let a priest repeat it). Rav Pappa asks Abaye: if the reason is that 'They shall put incense before You' is followed by 'Bless, O Lord, his substance', then the burnt offering too, for 'and whole burnt offering on Your altar' is written (Rashi: in that very verse). Abaye: this one is frequent and that one is not (Rashi: it stands to reason that wealth is written of the uncommon one, or else everyone would be wealthy). Rava says a young scholar who gives rulings comes only from Levi or Issachar, each with a verse; asked about Judah ('Judah is my lawgiver'), he says he meant bringing a teaching out according to the halakha.",
+          hint: "If both the incense and the burnt offering stand beside 'Bless, O Lord, his substance', why is the wealth given to the incense?"
         },
         learning: {
-          learnerQuestion: "Why does the Torah require incense to go to a new priest each time, and why does this one task specifically bring wealth to whoever performs it?",
-          coreTension: "Every other Temple task could be repeated by the same priest, and most rewards for Temple service are spiritual rather than material - so ketoret's once-only rule and its financial payoff both look like outliers that need explaining.",
-          coreMove: "Abaye locates the answer in the ketoret's unique proximity: unlike animal offerings burned on the outer altar, incense is offered in the most intimate possible nearness to the divine presence. Rava extends the logic with an analogy - a young Torah scholar who issues rulings draws on that same kind of closeness, which is why he too prospers materially. The first-timer-only rule follows naturally: since the privilege is so great, demand from first-timers never runs dry, so no priest ever needs a second turn.",
-          resolution: "The Torah's first-timer restriction is not really about fairness in the abstract - it is a structural consequence of the reward being so significant that there is always a new priest eager for the one chance. The deeper reason for the reward itself is proximity to God, not arbitrary generosity.",
+          learnerQuestion: "Why did no man ever perform the incense twice, and why does its blessing of wealth not go to the burnt offering as well?",
+          coreTension: "Rav Pappa's challenge: if the incense enriches because 'Bless, O Lord, his substance' follows 'They shall put incense before You', the burnt offering is named there too ('and whole burnt offering on Your altar'; Rashi: in that very verse), so it should enrich as well.",
+          coreMove: "Abaye answers: this one is frequent and that one is not. Rashi: it stands to reason that the wealth written there is about the uncommon service, for otherwise everyone would be wealthy. R. Chanina's reason, stated before this answer, is that the incense enriches; Rashi says that is why they did not let a priest repeat it, and, per Rashi on the Mishnah, why the third lottery called only new ones.",
+          resolution: "Abaye's distinction stands with no further challenge on the page. Rava's statement that follows is about which tribes produce young scholars who give rulings; the question from Judah is answered by limiting it to bringing a teaching out according to the halakha.",
           takeaway: {
             type: "conceptual",
-            text: "Material reward in the Gemara's framework is not random luck attached to a ritual - it tracks proximity to the divine presence, and the ketoret's singular nearness explains both its wealth-effect and the rule restricting it to one turn per priest."
+            text: "R. Chanina's reason for never repeating the incense is that it enriches; Abaye ties the blessing of wealth to the incense rather than the burnt offering because the burnt offering is frequent and the incense is not."
           },
-          ahaMoment: "The incense's power to bring wealth is not magic - it reflects that the ketoret is the closest approach to the divine presence, and closeness to God manifests as blessing.",
-          learningBlocker: "It is easy to read the first-timer rule as a fairness mechanism, like a queue everyone has to wait in - but the sugya frames it as a side-effect of the reward's intensity, not a deliberately designed turn-taking system.",
-          memoryAnchor: "Ketoret = once-in-a-lifetime prize. Every priest got one shot at the incense lottery. And that one shot could make him wealthy."
+          ahaMoment: "Abaye's answer is not that the incense is holier, but that it is rarer. Rashi: if the blessing went with the frequent service, everyone would be wealthy.",
+          learningBlocker: "Learners read the 'never twice' teaching as mere fairness or as eager demand. R. Chanina gives the reason on the page: it enriches, and Rashi says therefore they did not let a priest repeat it. Rava's statement that follows says nothing about wealth.",
+          memoryAnchor: "Incense: rare, so it enriches, so never twice. Burnt offering: frequent, so no such blessing."
         },
         lines: [
           { id: "yoma-026a-l03", kind: "mishna", he: "מַתְנִי׳ הַפַּיִיס\nהַשְּׁלִישִׁי: חֲדָשִׁים לִקְטֹרֶת בֹּאוּ וְהָפִיסוּ. וְהָרְבִיעִי:\nחֲדָשִׁים עִם יְשָׁנִים — מִי מַעֲלֶה אֵבָרִים מִן הַכֶּבֶשׁ\nלַמִּזְבֵּחַ.",
@@ -65040,108 +65413,230 @@ const DAF_CONTENT = {
           {
             id: "yoma-026a-l03",
             type: "ruling",
-            label: "Mishna: 3rd lottery - first-timers only",
-            text: "The third lottery for ketoret was exclusively open to priests who had never burned incense before.",
+            label: "Mishnah: the third and fourth lotteries",
+            text: "The third lottery: 'new ones to the incense, come and draw lots' (Rashi: one who never merited the incense in his life; and so they would announce in the Courtyard). The fourth: new together with old, for who brings the limbs up from the ramp to the altar.",
             sourceRefs: [
-              "Yoma.26a.2"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026a-l03",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026a-l03",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026a-l03",
+                vilnaLine: 5
+              }
             ]
           },
           {
-            id: "yoma-026a-l04",
-            type: "premise",
-            label: "No repeat ketoret priests",
-            text: "Tosefta: in practice no priest ever burned the incense twice, since new priests were always available and eager.",
+            id: "yoma-026a-l06",
+            type: "claim",
+            label: "Never twice; R. Chanina: it enriches",
+            text: "A tannaitic teaching (תנא): no man ever performed it twice. What is the reason? R. Chanina: because it enriches. Rashi: therefore they would not let him repeat it.",
             sourceRefs: [
-              "Yoma.26a.3"
-            ]
-          },
-          {
-            id: "yoma-026a-l05",
-            type: "proof",
-            label: "Reason: ketoret brings wealth",
-            text: "The reason new priests were always eager: offering the ketoret made priests wealthy, so every priest wanted this once-in-a-lifetime opportunity.",
-            sourceRefs: [
-              "Yoma.26a.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l06",
+                vilnaLine: 7
+              }
             ]
           },
           {
             id: "yoma-026a-l07",
-            type: "claim",
-            label: "Abaye: ketoret's unique closeness to God",
-            text: "Abaye explains why ketoret specifically brings wealth: unlike burnt-offerings, ketoret is offered in extreme proximity to the divine presence.",
+            type: "objection",
+            label: "Rav Pappa: then the burnt offering too",
+            text: "Rav Pappa said to Abaye: what is the reason? If because it is written 'They shall put incense before You' and after it 'Bless, O Lord, his substance', then the burnt offering too, for it is written 'and whole burnt offering on Your altar' (Rashi: in that very verse).",
             sourceRefs: [
-              "Yoma.26a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l07",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l07",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l07",
+                vilnaLine: 10
+              }
             ]
           },
           {
             id: "yoma-026a-l11",
-            type: "analogy",
-            label: "Rava: Torah scholar analogy",
-            text: "Rava: a young scholar who gives halakhic rulings similarly gains material prosperity - Torah study in the right spirit mirrors ketoret's proximity to the divine.",
+            type: "answer",
+            label: "Abaye: frequent and infrequent",
+            text: "Abaye: this one is frequent and that one is not. Rashi: it stands to reason that when wealth is written, it is about the uncommon one, for otherwise everyone would be wealthy.",
             sourceRefs: [
-              "Yoma.26a.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11a",
+                vilnaLine: 11
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l11b",
+            type: "claim",
+            label: "Rava: scholars who rule come from Levi or Issachar",
+            text: "Rava: you do not find a young scholar who gives rulings unless he comes from the tribe of Levi or from the tribe of Issachar. Levi, as written: 'They shall teach Your ordinances to Jacob'. Issachar, as written: '(And of the sons of) Issachar, who had understanding of the times, to know what Israel should do'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11b",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11b",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11b",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11b",
+                vilnaLine: 14
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l16",
+            type: "question",
+            label: "And Judah too?",
+            text: "And say Judah too, as it is written: 'Judah is my lawgiver'!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11b",
+                vilnaLine: 16
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l17",
+            type: "answer",
+            label: "Bringing a teaching out according to the halakha",
+            text: "The answer, in the first person (קאמינא): I was speaking of bringing a teaching out according to the halakha. Rashi: to rule according to the statute and the halakha.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11b",
+                vilnaLine: 17
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "third lottery",
-          "ketoret offering",
-          "inner altar"
+          "The priests' tasks were assigned by lotteries; the Mishnah on this amud names the third and the fourth."
         ],
         misconceptions: [
           {
-            misconception: "Any priest could offer the ketoret multiple times if he wanted.",
-            correction: "The rule absolutely restricted it to first-timers only - in practice no priest ever needed a second turn because demand from new priests never ran dry."
+            misconception: "The rule that only new priests enter the incense lottery is stated in the Torah.",
+            correction: "On the page it is the Mishnah's call before the third lottery ('new ones to the incense, come and draw lots'); a tannaitic teaching says no man ever performed it twice, and R. Chanina's reason is that it enriches."
           },
           {
-            misconception: "The wealth from ketoret was a miraculous instant reward.",
-            correction: "The Gemara does not say it was instant; the prosperity came as a broader divine blessing tied to the offering's proximity to God, not a magical payout."
+            misconception: "Abaye explains that the incense enriches because it is offered closer to the Divine Presence.",
+            correction: "Abaye's answer is frequency: the burnt offering is frequent and the incense is not. Rashi: otherwise everyone would be wealthy."
+          },
+          {
+            misconception: "Rava says Torah scholars become wealthy like the priest who offers the incense.",
+            correction: "Rava says nothing about wealth. He says a young scholar who gives rulings comes only from Levi or Issachar, and when asked about Judah he says he meant bringing a teaching out according to the halakha."
+          },
+          {
+            misconception: "The fourth lottery was only for priests who had never done that service.",
+            correction: "The Mishnah says the fourth was for new together with old."
           }
         ],
         relatedSugyot: [
           {
-            daf: "25b",
-            sugyaId: "yoma-025b-s01"
+            daf: "26a",
+            sugyaId: "yoma-026a-s03"
           },
           {
-            daf: "22b",
-            sugyaId: "yoma-022b-s02"
+            daf: "26a",
+            sugyaId: "yoma-026a-s04"
           }
         ],
         visualizableElements: [
           {
-            item: "A young kohen burning ketoret for the only time in his life, knowing this is his one opportunity",
-            type: "person",
-            label: "First-time incense priest"
+            item: "Rav Pappa's challenge and Abaye's answer: the incense (infrequent) receives the blessing 'Bless, O Lord, his substance'; the burnt offering (frequent) does not",
+            type: "contrast"
           },
           {
-            item: "The connection between offering the most intimate Temple service and receiving divine blessing",
-            type: "relationship",
-            label: "Ketoret to wealth"
+            item: "Rava: young scholars who give rulings come from Levi ('They shall teach Your ordinances to Jacob') or Issachar ('understanding of the times'); Judah ('my lawgiver') is answered by limiting it to bringing a teaching out according to the halakha",
+            type: "comparison"
           }
         ],
         quizSeeds: [
           {
-            question: "Why did no priest ever offer the incense twice, even though the rule only excluded those who had already done it?",
-            answer: "Because the ketoret brought wealth to the priest who offered it, so there were always eager first-timers and no need to repeat anyone."
+            question: "How does Abaye answer Rav Pappa's challenge from 'and whole burnt offering on Your altar'?",
+            answer: "This one (the burnt offering) is frequent and that one (the incense) is not. Rashi: it stands to reason that wealth is written of the uncommon service, for otherwise everyone would be wealthy.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11a",
+                vilnaLine: 11
+              }
+            ]
           },
           {
-            question: "What comparison does Rava draw between the ketoret and Torah scholarship?",
-            answer: "Just as ketoret brings wealth to the priest through proximity to God, a young Torah scholar who properly teaches gains material prosperity through the power of Torah."
+            question: "Which two tribes does Rava name, and how is the question from Judah answered?",
+            answer: "Levi and Issachar. When Judah is raised ('Judah is my lawgiver'), the answer is that he meant bringing a teaching out according to the halakha.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11b",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l11b",
+                vilnaLine: 17
+              }
+            ]
+          },
+          {
+            question: "In the Mishnah, who could enter the third lottery and who the fourth?",
+            answer: "The third, for the incense: only those new to it. The fourth, for bringing the limbs up from the ramp to the altar: new together with old.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026a-l03",
+                vilnaLine: 4
+              }
+            ]
           }
         ],
-        finalRuling: "The ketoret lottery was restricted to first-time participants. The spiritual-material reward framework is established by the Gemara but not codified as law.",
-        difficulty: "intro",
+        finalRuling: "The Mishnah's rule (lines 3 to 6): the third lottery, for the incense, is for priests new to it; the fourth, for bringing the limbs up from the ramp to the altar, is for new together with old.",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "ketoret",
-          "incense lottery",
+          "incense-lottery",
+          "new-priests",
           "wealth",
-          "first-timer rule",
-          "Torah scholar prosperity",
-          "Temple service reward"
+          "burnt-offering",
+          "levi",
+          "issachar",
+          "torah-scholars"
         ],
         review: "reviewed"
       },
@@ -65154,25 +65649,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-026a-l18",
           endLineId: "yoma-026a-l28",
           startVilnaLine: 18,
-          endVilnaLine: 28
+          endVilnaLine: 31
         },
         display: {
-          title: "No second lottery: how Shabbat's musaf, not the afternoon tamid itself, breaks the morning's continuity",
-          whats: "Rabbi Yochanan rules that no separate lottery was held for the afternoon tamid. Contradictory baraitot are reconciled: one refers to Shabbat (where a new lottery was needed), the other to weekdays.",
-          hint: "The afternoon tamid inherited its priest assignments from the morning - unless it was Shabbat, when the extra musaf offering required a fresh lottery."
+          title: "An afternoon lottery? R. Yochanan, three baraitot, and the Shabbat change of watches",
+          whats: "R. Yochanan: they do not cast lots for the afternoon tamid; the priest who won it in the morning wins it in the evening. Three baraitot are raised against him. The first ('just as in the morning, so in the afternoon') was taught of the incense (Rashi: since no man repeats it). The second ('for it [lo] in the morning, for it [lo] in the evening') is read 'lah'. The third names both lo and lah; Rav Shmuel bar Rav Yitzchak: it deals with Shabbat, since the priestly watches are renewed (Rashi: the watch that served in the morning does not serve in the afternoon). The Gemara then objects that on its first assumption (Rashi: an afternoon lottery) the lotteries would be too many, and answers that all came in the morning: whoever won for the morning won, and whoever won for the evening won (Rashi: there they cast lots for both).",
+          hint: "If the priest who won the tamid in the morning also wins it in the evening, why does a baraita speak of an afternoon lottery for both lo and lah?"
         },
         learning: {
-          learnerQuestion: "Was a separate lottery held to assign priests to the afternoon tamid, or did the morning's lottery already cover it - and how can two baraitot that seem to contradict each other both be right?",
-          coreTension: "One baraita states plainly that a lottery is held in the afternoon just as in the morning, while another baraita - aligned with R. Yochanan - says no separate afternoon lottery exists at all.",
-          coreMove: "Rav Shmuel bar Rav Yitzchak reconciles the baraitot by splitting them across two different days: the baraita describing an afternoon lottery is talking about Shabbat, when the additional musaf offerings break the morning assignments and require fresh lots; the baraita denying an afternoon lottery is talking about ordinary weekdays, when the morning lottery's assignments simply carry forward into the afternoon.",
-          resolution: "On weekdays, no second lottery is held - the priests chosen in the morning serve the afternoon tamid as well. On Shabbat, the musaf offerings disrupt that continuity, so a fresh lottery becomes necessary.",
+          learnerQuestion: "Was there a separate lottery for the afternoon tamid, and how does the Gemara answer the baraitot that say there was?",
+          coreTension: "R. Yochanan says there is no lottery for the afternoon tamid, while three baraitot speak of a lottery in the afternoon just as in the morning, the last of them for both lo and lah.",
+          coreMove: "The Gemara answers each baraita in turn: the first was taught of the incense (Rashi: since no man repeats it); the second is read 'lah' instead of 'lo'; the third, which names both, Rav Shmuel bar Rav Yitzchak sets on Shabbat, since the priestly watches are renewed. Rashi: the watch that served in the morning does not serve in the afternoon.",
+          resolution: "R. Yochanan's statement stands against all three baraitot. The Gemara then objects to its own first assumption (Rashi: that they cast lots in the afternoon) that the lotteries would be too many, and answers that all came in the morning, where, per Rashi, they cast lots for who would win the morning one and who the afternoon one.",
           takeaway: {
-            type: "legal_principle",
-            text: "An apparent contradiction between two halakhic sources can dissolve once each is read as describing a different circumstance - here, weekday continuity versus Shabbat's musaf-driven exception - rather than one source being simply wrong."
+            type: "conceptual",
+            text: "R. Yochanan's statement is kept by reading each baraita differently: one is about the incense, one is read 'lah', and one is about Shabbat, when the priestly watches are renewed and, per Rashi, the morning's watch does not serve in the afternoon."
           },
-          ahaMoment: "The Shabbat exception illuminates the general rule: ordinarily the afternoon tamid was continuous with the morning service. Shabbat's extra offerings broke that continuity, requiring fresh lots.",
-          learningBlocker: "The sugya does not address what happens if a priest who won the morning lottery becomes ritually impure before the afternoon service - that practical contingency is simply not raised here, so no answer should be inferred from this passage.",
-          memoryAnchor: "Regular days: morning lottery covers afternoon too. Shabbat: a new lottery was needed because the musaf broke the sequence."
+          ahaMoment: "The Shabbat answer rests on who serves, not on any added offering: the watches are renewed, so the watch that served in the morning does not serve in the afternoon (Rashi).",
+          learningBlocker: "Learners think one of the baraitot supports R. Yochanan. None does: all three speak of an afternoon lottery, and each is answered.",
+          memoryAnchor: "Incense, lah, Shabbat: three baraitot, three answers, and R. Yochanan stands."
         },
         lines: [
           { id: "yoma-026a-l18", kind: "gemara", he: "אָמַר רַבִּי יוֹחָנָן: אֵין מְפַיְּיסִין עַל תָּמִיד\nשֶׁל בֵּין הָעַרְבָּיִם, אֶלָּא כֹּהֵן שֶׁזָּכָה בּוֹ בְּשַׁחֲרִית\nזוֹכֶה בּוֹ עַרְבִית, מֵיתִיבִי: כְּשֵׁם שֶׁמְּפַיְּיסִין\nשַׁחֲרִית כָּךְ מְפַיְּיסִין בֵּין הָעַרְבַּיִם! כִּי תַּנְיָא\nהָהִיא — בִּקְטוֹרֶת.",
@@ -65196,107 +65691,253 @@ const DAF_CONTENT = {
             id: "yoma-026a-l18",
             type: "ruling",
             label: "R. Yochanan: no afternoon lottery",
-            text: "Rabbi Yochanan: on weekdays no separate lottery was held for the afternoon tamid - the morning priests continued.",
+            text: "They do not cast lots for the afternoon tamid; rather, the priest who won it in the morning wins it in the evening. Rashi: each man who won a service.",
             sourceRefs: [
-              "Yoma.26a.7"
-            ]
-          },
-          {
-            id: "yoma-026a-l19",
-            type: "objection",
-            label: "Baraita: afternoon lottery exists",
-            text: "A baraita contradicts: 'just as they hold a lottery in the morning, so they hold one in the afternoon.'",
-            sourceRefs: [
-              "Yoma.26a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l18",
+                vilnaLine: 19
+              }
             ]
           },
           {
             id: "yoma-026a-l20",
-            type: "proof",
-            label: "Another baraita: no afternoon lottery",
-            text: "A second baraita supports R. Yochanan: no separate afternoon lottery.",
+            type: "objection",
+            label: "Baraita: as in the morning, so in the afternoon",
+            text: "It was raised against him: 'Just as they cast lots in the morning, so they cast lots in the afternoon.'",
             sourceRefs: [
-              "Yoma.26a.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l18",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l18",
+                vilnaLine: 21
+              }
             ]
           },
           {
             id: "yoma-026a-l21",
-            type: "resolution",
-            label: "Rav Shmuel: Shabbat vs weekday",
-            text: "Reconciliation: the first baraita speaks of Shabbat (where a new lottery was needed for the musaf), the second of ordinary weekdays.",
+            type: "answer",
+            label: "That one is about the incense",
+            text: "That baraita was taught of the incense. Rashi: since no man repeats it.",
             sourceRefs: [
-              "Yoma.26a.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l18",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l18",
+                vilnaLine: 22
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l22",
+            type: "objection",
+            label: "Baraita: lo in the morning, lo in the evening",
+            text: "But it was taught: 'Just as they cast lots for it (lo) in the morning, so they cast lots for it (lo) in the evening.'",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l22",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l22",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l23",
+            type: "answer",
+            label: "Read 'lah'",
+            text: "Say 'lah' (feminine) instead of 'lo'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l22",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l24",
+            type: "objection",
+            label: "Baraita: both lo and lah",
+            text: "But it was taught: 'Just as they cast lots for it (lo) in the morning, so they cast lots for it (lo) in the evening; and just as they cast lots for it (lah) in the morning, so they cast lots for it (lah) in the evening.'",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l24",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l24",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l24",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l26",
+            type: "resolution",
+            label: "Rav Shmuel bar Rav Yitzchak: Shabbat",
+            text: "Here we deal with Shabbat, since the priestly watches are renewed. Rashi: the watch that served in the morning does not serve in the afternoon.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l26",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l26",
+                vilnaLine: 28
+              }
             ]
           },
           {
             id: "yoma-026a-l28",
-            type: "question",
-            label: "Then how were afternoon tasks assigned?",
-            text: "If no afternoon lottery on weekdays, the Gemara asks how the afternoon service tasks were distributed among priests.",
+            type: "objection",
+            label: "On the first assumption, too many lotteries",
+            text: "And according to what we first thought (Rashi: that they cast lots in the afternoon), the lotteries would be too many!",
             sourceRefs: [
-              "Yoma.26a.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l28",
+                vilnaLine: 29
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l29",
+            type: "answer",
+            label: "All came in the morning",
+            text: "All of them came in the morning; whoever won it for the morning won, and whoever won it for the evening won. Rashi: there they cast lots for who would win the morning one and who the afternoon one.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l28",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l28",
+                vilnaLine: 31
+              }
             ]
           }
         ],
         conceptRefs: [],
-        requiresUnderstanding: [],
+        requiresUnderstanding: [
+          "yoma-026a-s02"
+        ],
         prerequisiteKnowledge: [
-          "tamid service",
-          "musaf offering",
-          "Shabbat Temple service"
+          "Earlier on this amud (lines 6 to 7): no man ever performed the incense twice. Rashi uses this to explain why the first baraita's afternoon lottery is for the incense."
         ],
         misconceptions: [
           {
-            misconception: "A separate lottery was held every afternoon for the afternoon tamid.",
-            correction: "On weekdays, the morning lottery covered the afternoon too - no fresh lottery was needed."
+            misconception: "On Shabbat a new afternoon lottery is needed because of the additional offerings of the day.",
+            correction: "The reason given is that the priestly watches are renewed on Shabbat (Rav Shmuel bar Rav Yitzchak); Rashi: the watch that served in the morning does not serve in the afternoon."
           },
           {
-            misconception: "Shabbat and weekday followed the same lottery procedure.",
-            correction: "Shabbat required a new afternoon lottery because the musaf offering broke the continuity of the morning assignments."
+            misconception: "One of the baraitot supports R. Yochanan.",
+            correction: "All three baraitot speak of an afternoon lottery and are raised against him; the Gemara answers each."
+          },
+          {
+            misconception: "On the first assumption the priests gathered again in the afternoon for a second lottery.",
+            correction: "The Gemara answers that all came in the morning: whoever won for the morning won, and whoever won for the evening won (Rashi: there they cast lots for both)."
           }
         ],
         relatedSugyot: [
           {
-            daf: "26b",
-            sugyaId: "yoma-026b-s02"
-          },
-          {
-            daf: "22b",
-            sugyaId: "yoma-022b-s02"
+            daf: "26a",
+            sugyaId: "yoma-026a-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "On weekdays: morning lottery covers afternoon. On Shabbat: new afternoon lottery required due to musaf offerings",
-            type: "contrast",
-            label: "Weekday vs Shabbat lottery"
+            item: "Three baraitot against R. Yochanan and the answer to each: the incense; read 'lah'; Shabbat, when the priestly watches are renewed",
+            type: "table"
           },
           {
-            item: "Same priests from morning lottery serve through the afternoon tamid on weekdays",
-            type: "timeline",
-            label: "Morning-to-afternoon service continuity"
+            item: "Shabbat: the watch that served in the morning does not serve in the afternoon (Rashi)",
+            type: "timeline"
           }
         ],
         quizSeeds: [
           {
-            question: "According to Rabbi Yochanan, was a new lottery held for the afternoon tamid on weekdays?",
-            answer: "No - the morning lottery covered the afternoon tamid as well on regular weekdays."
+            question: "What does R. Yochanan say about the afternoon tamid?",
+            answer: "They do not cast lots for it; the priest who won it in the morning wins it in the evening.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l18",
+                vilnaLine: 18
+              }
+            ]
           },
           {
-            question: "Why was a new lottery held for the afternoon tamid on Shabbat?",
-            answer: "Because the musaf offerings on Shabbat required additional priests and new task assignments, breaking the continuity of the morning lottery."
+            question: "How does the Gemara answer the baraita that names both lo and lah?",
+            answer: "Rav Shmuel bar Rav Yitzchak: it deals with Shabbat, since the priestly watches are renewed; Rashi: the watch that served in the morning does not serve in the afternoon.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l26",
+                vilnaLine: 27
+              }
+            ]
+          },
+          {
+            question: "What objection does the Gemara raise against its own first assumption, and how does it answer?",
+            answer: "That the lotteries would be too many. Answer: all came in the morning; whoever won for the morning won, and whoever won for the evening won.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l28",
+                vilnaLine: 29
+              }
+            ]
           }
         ],
-        finalRuling: "No afternoon lottery on weekdays; Shabbat required a fresh afternoon lottery due to the musaf offerings.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "afternoon tamid",
+          "afternoon-tamid",
           "lottery",
-          "Shabbat",
-          "R. Yochanan",
-          "musaf",
-          "priest assignment"
+          "rabbi-yochanan",
+          "baraita",
+          "incense",
+          "shabbat",
+          "priestly-watches"
         ],
         review: "reviewed"
       },
@@ -65312,22 +65953,22 @@ const DAF_CONTENT = {
           endVilnaLine: 37
         },
         display: {
-          title: "One task or two? Why the fourth lottery's scope hinges on what counts as 'carrying' the limbs",
-          whats: "The fourth lottery was open to all priests. The Gemara debates whether R. Eliezer ben Yaakov and the mishna's tanna disagree about whether the limb-carrier also burns them on the altar. A 'five lottery' opinion fits neither position.",
-          hint: "The fourth lottery's scope - who was eligible - turns on whether carrying limbs and burning them were considered one task or two."
+          title: "The fourth lottery is not like R. Eliezer ben Yaakov; Rava on R. Yehuda",
+          whats: "On the Mishnah's fourth lottery (new with old), the Gemara says the Mishnah is not like R. Eliezer ben Yaakov, who taught in a mishnah: the one who brings the limbs up to the ramp is the one who brings them up to the altar (Rashi: the same man returns later and brings them up). One master holds 'In the multitude of people is the king's glory', and the other holds that in the place of the Shechina it is not proper conduct (Rashi: to appear like one for whom the matter is a burden). Rava: R. Eliezer ben Yaakov does not hold R. Yehuda's view, nor R. Yehuda his, for if so the lotteries would be too few (Rashi: R. Yehuda has no lottery for the fire-pan, and R. Eliezer ben Yaakov gives one for the fire-pan in place of the lottery from the ramp to the altar). The amud ends mid sentence: 'And if you find a tanna who teaches five'; the sentence continues on the next amud.",
+          hint: "If the priest who brings the limbs up to the ramp also brings them up to the altar, how can the Mishnah have a lottery for bringing them from the ramp to the altar?"
         },
         learning: {
-          learnerQuestion: "What exactly are R. Eliezer ben Yaakov and the mishna's other tanna disagreeing about when they dispute the fourth lottery's scope?",
-          coreTension: "The mishna's bare ruling - that the fourth lottery was open to everyone, including priests who had already served - does not by itself explain what the underlying dispute with R. Eliezer ben Yaakov actually concerns.",
-          coreMove: "Rava clarifies that the dispute is not about eligibility directly but about task definition: R. Eliezer ben Yaakov holds that the priest who carries the limbs up to the ramp also places them on the altar fire himself, treating carrying-and-burning as a single combined task. The other tanna treats them as two distinct tasks. A separate opinion counting five lotteries altogether fits neither of these two structured views, since it implies yet another task division.",
-          resolution: "The fourth lottery's open eligibility follows directly from how the task is defined: once carrying and burning are understood as one continuous job (R. Eliezer ben Yaakov) or as two separate jobs (the other tanna), the number and scope of lottery slots needed falls out accordingly.",
+          learnerQuestion: "Why is the Mishnah's fourth lottery not in accord with R. Eliezer ben Yaakov, and what do the two views rest on?",
+          coreTension: "The Mishnah holds a lottery for bringing the limbs up from the ramp to the altar, while R. Eliezer ben Yaakov says the one who brings them up to the ramp brings them up to the altar.",
+          coreMove: "The Gemara gives the grounds: one master holds 'In the multitude of people is the king's glory', and the other holds that in the place of the Shechina it is not proper conduct (Rashi: to appear like one for whom the matter is a burden). The Gemara does not say which master holds which; by their rulings the Mishnah, which gives the task to another priest, fits the first, and R. Eliezer ben Yaakov the second. Rava then says R. Eliezer ben Yaakov does not hold R. Yehuda's view and R. Yehuda does not hold his, or the lotteries would be too few; Rashi: R. Yehuda said there was no lottery for the fire-pan, and R. Eliezer ben Yaakov gives a lottery for the fire-pan in place of the lottery from the ramp to the altar.",
+          resolution: "The dispute is explained, and Rava keeps the two tannaim apart so the lotteries do not fall short. The amud ends mid sentence with 'And if you find a tanna who teaches five'; it continues on the next amud and is not resolved here.",
           takeaway: {
-            type: "legal_principle",
-            text: "A halakhic dispute over eligibility or procedure often traces back to a more basic disagreement about how to define the underlying task - resolving that definitional question resolves the practical one."
+            type: "conceptual",
+            text: "Whether one priest or two bring the limbs up is argued from two grounds stated on the page: the king's glory in a multitude of people, and not acting improperly in the place of the Shechina. Rava adds that R. Eliezer ben Yaakov and R. Yehuda cannot share each other's view, or the lotteries would be too few."
           },
-          ahaMoment: "Whether carrying limbs to the altar and burning them is 'one task' or 'two tasks' is not just procedural - it determines whether the fourth lottery slot is needed at all.",
-          learningBlocker: "The sugya does not say whether dividing Temple tasks into more lottery slots was driven by a practical need to involve more priests or by a deeper concern for distributing spiritual merit - that broader motivation is left unaddressed here, though it echoes the participation-maximizing principle seen in the second lottery's design on 24b.",
-          memoryAnchor: "Fourth lottery: everyone eligible. The question is whether 'carrying to the ramp' and 'placing on the fire' are one job or two."
+          ahaMoment: "Per Rashi, R. Eliezer ben Yaakov drops the lottery from the ramp to the altar and R. Yehuda drops the one for the fire-pan; Rava's point is that neither also holds the other's view, or the lotteries would be too few.",
+          learningBlocker: "Learners think Rava is explaining the dispute between the Mishnah and R. Eliezer ben Yaakov. The Gemara explains it with 'the king's glory' and 'not proper conduct'; Rava's statement is a separate point about R. Eliezer ben Yaakov, R. Yehuda and the number of lotteries.",
+          memoryAnchor: "Many people honor the King; one priest avoids looking burdened. And Rava: R. Eliezer ben Yaakov and R. Yehuda, not together, or too few lotteries."
         },
         lines: [
           { id: "yoma-026a-l31", kind: "gemara", he: "הָרְבִיעִי חֲדָשִׁים עִם\nיְשָׁנִים וְכוּ׳. מַתְנִיתִין דְּלָא כְּרַבִּי אֱלִיעֶזֶר\nבֶּן יַעֲקֹב. דִּתְנַן, רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר:\nהַמַּעֲלֶה אֵיבָרִים לַכֶּבֶשׁ, הוּא מַעֲלֶה אוֹתָן לַמִּזְבֵּחַ.",
@@ -65346,119 +65987,204 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-026a-l31",
-            type: "ruling",
-            label: "Mishna: 4th lottery - all eligible",
-            text: "The fourth lottery for limb-carrying was open to all priests, including those who had already served that morning.",
+            type: "claim",
+            label: "The Mishnah is not like R. Eliezer ben Yaakov",
+            text: "On 'the fourth: new with old': the Mishnah is not in accord with R. Eliezer ben Yaakov, for we learned in a mishnah that he says: the one who brings the limbs up to the ramp is the one who brings them up to the altar. Rashi: the same man who won carrying it to the ramp returns and later brings it up to the altar.",
             sourceRefs: [
-              "Yoma.26a.12"
-            ]
-          },
-          {
-            id: "yoma-026a-l33",
-            type: "question",
-            label: "What is the dispute about?",
-            text: "The Gemara asks: what exactly do R. Eliezer ben Yaakov and the other tanna disagree about?",
-            sourceRefs: [
-              "Yoma.26a.13"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l31",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l31",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l31",
+                vilnaLine: 34
+              }
             ]
           },
           {
             id: "yoma-026a-l34",
-            type: "resolution",
-            label: "Rava: limb-carrier = burner",
-            text: "Rava: R. Eliezer ben Yaakov holds that the priest who carries the limbs to the ramp also places them on the altar fire - one task, not two.",
+            type: "dispute",
+            label: "What they differ on",
+            text: "One master holds 'In the multitude of people is the king's glory'; the other holds that in the place of the Shechina it is not proper conduct. Rashi: to appear like one for whom the matter is a burden.",
             sourceRefs: [
-              "Yoma.26a.14"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l34",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l34",
+                vilnaLine: 35
+              }
+            ]
+          },
+          {
+            id: "yoma-026a-l35",
+            type: "claim",
+            label: "Rava: otherwise too few lotteries",
+            text: "Rava: R. Eliezer ben Yaakov does not hold R. Yehuda's view, and R. Yehuda does not hold R. Eliezer ben Yaakov's, for if so the lotteries would be too few. Rashi: R. Yehuda said there was no lottery for the fire-pan, and R. Eliezer ben Yaakov gives a lottery for the fire-pan in place of the lottery from the ramp to the altar.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l35",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l35",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l35",
+                vilnaLine: 37
+              }
             ]
           },
           {
             id: "yoma-026a-l37",
             type: "claim",
-            label: "Five-lottery view fits neither",
-            text: "A tanna who counts five lotteries would fit neither R. Eliezer ben Yaakov nor the other major position.",
+            label: "Cut off at the foot of the amud",
+            text: "The sentence 'And if you find a tanna who teaches five' begins here, with no new speaker named, and continues on the next amud.",
             sourceRefs: [
-              "Yoma.26a.15"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l37",
+                vilnaLine: 37
+              }
             ]
           }
         ],
         conceptRefs: [],
-        requiresUnderstanding: [],
+        requiresUnderstanding: [
+          "yoma-026a-s02"
+        ],
         prerequisiteKnowledge: [
-          "tamid limb service",
-          "lottery system",
-          "altar ramp (kevesh)"
+          "The Mishnah on this amud (lines 4 to 6): the fourth lottery, new with old, decides who brings the limbs up from the ramp to the altar."
         ],
         misconceptions: [
           {
-            misconception: "The fourth lottery was restricted to new priests.",
-            correction: "It was actually open to all priests, including those who had already served that day, unlike the first-timer-only incense lottery."
+            misconception: "'Old' in the Mishnah's fourth lottery means priests who had already served earlier that morning.",
+            correction: "The Mishnah says only 'new with old' for the fourth lottery, against 'new ones' to the incense in the third; it says nothing of that morning."
           },
           {
-            misconception: "Carrying limbs and burning them were always considered two separate tasks.",
-            correction: "R. Eliezer ben Yaakov counts them as one combined task, performed by the same priest from carry to placement on the fire."
+            misconception: "Rava explains the dispute between the Mishnah and R. Eliezer ben Yaakov.",
+            correction: "The Gemara explains it with 'In the multitude of people is the king's glory' and 'in the place of the Shechina it is not proper conduct'. Rava's point is that R. Eliezer ben Yaakov and R. Yehuda do not hold each other's view, or the lotteries would be too few."
+          },
+          {
+            misconception: "R. Eliezer ben Yaakov says the priest who carried the limbs also burns them.",
+            correction: "The page speaks of bringing the limbs up: the one who brings them up to the ramp brings them up to the altar. Burning is not mentioned."
           }
         ],
         relatedSugyot: [
           {
-            daf: "25a",
-            sugyaId: "yoma-025a-s02"
-          },
-          {
-            daf: "26b",
-            sugyaId: "yoma-026b-s02"
+            daf: "26a",
+            sugyaId: "yoma-026a-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "R. Eliezer ben Yaakov: carrying and burning = one task; Other tanna: two tasks requiring two lottery slots",
-            type: "contrast",
-            label: "One task vs two tasks"
+            item: "The limbs' path: brought to the ramp and set there (Rashi: from its midpoint downward), then brought up from the ramp to the altar; the Mishnah has a lottery for the second step, R. Eliezer ben Yaakov gives both steps to one priest",
+            type: "sequence"
           },
           {
-            item: "All priests (new and veteran) eligible for the limb-carrying lottery",
-            type: "person",
-            label: "Fourth lottery eligibility"
+            item: "Rava, with Rashi: R. Yehuda has no fire-pan lottery; R. Eliezer ben Yaakov has a fire-pan lottery in place of the ramp-to-altar lottery; neither holds the other's view, or the lotteries would be too few",
+            type: "comparison"
           }
         ],
         quizSeeds: [
           {
-            question: "Who was eligible to participate in the fourth daily lottery?",
-            answer: "All priests, both those new to service that day and those who had already served in the morning."
+            question: "What does R. Eliezer ben Yaakov say about the limbs, and why is the Mishnah not like him?",
+            answer: "The one who brings the limbs up to the ramp brings them up to the altar; the Mishnah instead has a fourth lottery, new with old, for bringing them up from the ramp to the altar.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l31",
+                vilnaLine: 33
+              }
+            ]
           },
           {
-            question: "What is Rava's explanation of R. Eliezer ben Yaakov's position?",
-            answer: "R. Eliezer ben Yaakov holds that the same priest who carries the limbs to the altar ramp also places them on the fire - these are one combined task, not two."
+            question: "What two grounds does the Gemara give for the dispute?",
+            answer: "'In the multitude of people is the king's glory', and 'in the place of the Shechina it is not proper conduct' (Rashi: to appear like one for whom the matter is a burden).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l34",
+                vilnaLine: 35
+              }
+            ]
+          },
+          {
+            question: "Why, according to Rava, does R. Eliezer ben Yaakov not hold R. Yehuda's view?",
+            answer: "Then the lotteries would be too few. Rashi: R. Yehuda has no lottery for the fire-pan, and R. Eliezer ben Yaakov gives one for the fire-pan in place of the lottery from the ramp to the altar.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026a-l35",
+                vilnaLine: 37
+              }
+            ]
           }
         ],
-        finalRuling: "The fourth lottery was open to all. Whether limb-carrying and burning is one task or two is a tannaitic dispute.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "fourth lottery",
-          "limb carrying",
-          "altar fire",
-          "R. Eliezer ben Yaakov",
-          "Rava",
-          "lottery count"
+          "fourth-lottery",
+          "limbs",
+          "ramp",
+          "rabbi-eliezer-ben-yaakov",
+          "rabbi-yehuda",
+          "fire-pan",
+          "number-of-lotteries"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
+        he: "פַּיִיס",
+        translit: "payis",
+        en: "Lottery among the priests; the Mishnah on this amud names the third (the incense) and the fourth (bringing the limbs up from the ramp to the altar)."
+      },
+      {
         he: "קְטֹרֶת",
         translit: "ketoret",
-        en: "Incense; the daily incense offering burned on the inner altar - considered especially beneficial for whoever offered it."
+        en: "Incense; a tannaitic teaching says no man ever performed it twice, and R. Chanina says it is because it enriches."
       },
       {
-        he: "עֲשִׁיר",
-        translit: "ashir",
-        en: "Wealthy; the Gemara notes that offering ketoret made a priest prosperous."
+        he: "פֶּדֶר",
+        translit: "pedar",
+        en: "The fat; a baraita has it placed over the place of slaughter when it is brought up."
       },
       {
-        he: "מִנְחַת חֲבִיתִין",
-        translit: "minchat chavittin",
-        en: "The High Priest's daily griddle-cake offering."
+        he: "כֶּבֶשׁ",
+        translit: "kevesh",
+        en: "The ramp of the altar; the fourth lottery decides who brings the limbs up from it to the altar (Rashi: they were set on it from its midpoint downward)."
+      },
+      {
+        he: "מִשְׁמָרוֹת",
+        translit: "mishmarot",
+        en: "The priestly watches; Rav Shmuel bar Rav Yitzchak says they are renewed on Shabbat (Rashi: the watch that served in the morning does not serve in the afternoon)."
+      },
+      {
+        he: "מחתה",
+        translit: "machta",
+        en: "Fire-pan (in Rashi): R. Yehuda has no lottery for it, and R. Eliezer ben Yaakov has one in place of the lottery from the ramp to the altar."
+      },
+      {
+        he: "צוּרְבָּא מֵרַבָּנַן",
+        translit: "tzurba merabanan",
+        en: "A young Torah scholar; Rava says one who gives rulings comes only from Levi or Issachar."
       }
     ],
     rashiLines: [
@@ -66066,7 +66792,7 @@ const DAF_CONTENT = {
   "26b": {
     canonicalRef: "Yoma 26b",
     daf: "26b",
-    summary: "A brief passage concludes the previous discussion. The Mishna then specifies how many priests participated in the morning tamid (nine) and afternoon tamid (eleven). The Gemara discusses when wine libations were offered, citing a dispute about whether water libations were used only on Sukkot. A second Mishna covers the communal ram burnt-offering, which required eleven priests, and the Gemara compares individual and communal offerings for flaying and cutting.",
+    summary: "Line 1 completes a statement: that one follows neither R. Eliezer ben Yaakov nor R. Yehuda (Rashi: he counts a lottery for the fire-pan, which does not follow R. Yehuda, and one for bringing the limbs from the ramp to the altar, which does not follow R. Eliezer ben Yaakov). The Mishnah counts the priests who bring the tamid: nine, ten, eleven or twelve, no fewer and no more. The tamid itself takes nine; on the festival one more holds a flask of water, making ten; in the afternoon two more hold two logs of wood, eleven; on Shabbat two more hold two bowls of frankincense of the showbread, eleven; and on Shabbat within the festival one more holds a flask of water. R. Abba (some say Rami bar Hama, some say R. Yochanan) says that on the festival water is poured only with the morning tamid, since otherwise twelve would be found on a weekday too; Rav Ashi supports it from the teaching that the pourer is told 'raise your hands' because once one poured on his feet and all the people pelted him with their etrogim. A baraita of R. Shimon ben Yochai derives that the afternoon tamid needs two logs carried by two priests from 'and they shall lay out wood', since 'and the priest shall burn wood on it every morning' already covers the morning. The Gemara asks whether both verses could speak of the morning and concludes from the two different verbs (u-vier, ve-archu) that it is as stated. R. Chiyya teaches that the lottery is sometimes for thirteen, fourteen, fifteen or sixteen; a baraita that says seventeen follows R. Yehuda, not R. Eliezer ben Yaakov. A second Mishnah: a ram is offered by eleven priests and a bull by twenty-four, with the count for each part; this is said of communal offerings, while with an individual offering, if he wishes to offer, he offers; the flaying and cutting of both are equal. The Gemara cites a teaching that they are equal in being valid by a non-priest, and Chizkiya derives this from 'and the sons of Aaron the priest shall put fire on the altar': placing fire requires priesthood, flaying and cutting do not.",
     sugyot: [
       {
         id: "yoma-026b-s01",
@@ -66077,24 +66803,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-026b-l01",
           endLineId: "yoma-026b-l01",
           startVilnaLine: 1,
-          endVilnaLine: 1
+          endVilnaLine: 2
         },
         display: {
-          title: "Closing the lottery chapter: one last line before the priest-count mishna",
-          whats: "Final conclusion of the previous lottery discussion before the new mishna.",
-          hint: "Transitional passage."
+          title: "That one follows neither R. Eliezer ben Yaakov nor R. Yehuda",
+          whats: "Line 1 completes a statement: 'that one is not according to R. Eliezer ben Yaakov and not according to R. Yehuda.' Rashi explains: that one counts a lottery for the fire-pan, which does not follow R. Yehuda, and a lottery for the one who brings the limbs from the ramp to the altar, which does not follow R. Eliezer ben Yaakov.",
+          hint: "Which lottery of that one conflicts with R. Yehuda, and which with R. Eliezer ben Yaakov?"
         },
         learning: {
-          learnerQuestion: "What is this brief closing line doing before the mishna on priest counts begins?",
-          coreTension: "The lottery discussion spanning the prior daf needs a clean endpoint before the Gemara can move to a completely different topic - how many priests serve each offering.",
-          coreMove: "This line supplies that endpoint, finishing the lottery-assignment debate so the priest-count mishna can open without unresolved business from the previous topic.",
+          learnerQuestion: "Whose view does 'that one' follow?",
+          coreTension: "The line names two tannaim and says that one agrees with neither of them.",
+          coreMove: "Rashi gives the reason for each: counting a lottery for the fire-pan does not follow R. Yehuda, and counting a lottery for the one who brings the limbs from the ramp to the altar does not follow R. Eliezer ben Yaakov. So that one follows neither.",
+          resolution: "The statement is complete at the head of line 2; the Mishnah on the number of priests begins on line 2.",
           takeaway: {
             type: "conceptual",
-            text: "A short closing line at a topic boundary is doing real structural work even though it adds no new content - it signals that one sugya is fully resolved before the next begins."
+            text: "That one follows neither R. Eliezer ben Yaakov nor R. Yehuda: Rashi says his fire-pan lottery is against R. Yehuda and his ramp-to-altar lottery is against R. Eliezer ben Yaakov."
           },
-          ahaMoment: "The Gemara ties up one discussion before moving to another - no topic is left hanging.",
-          learningBlocker: "It would be a mistake to look for a substantive teaching in this line beyond its function as a closing transition - the lottery topic it concludes is already settled by what came before.",
-          memoryAnchor: "Quick closure before the next major section."
+          ahaMoment: "One view can differ from two tannaim at once, each on a different lottery: the fire-pan (against R. Yehuda) and the ramp to the altar (against R. Eliezer ben Yaakov), as Rashi explains.",
+          learningBlocker: "Learners read 'not according to R. Eliezer ben Yaakov and not according to R. Yehuda' as one disagreement. Rashi ties each name to a different lottery.",
+          memoryAnchor: "Fire-pan lottery: not R. Yehuda. Ramp-to-altar lottery: not R. Eliezer ben Yaakov."
         },
         lines: [
           { id: "yoma-026b-l01", kind: "gemara", he: "הָהוּא דְּלָא כְּרַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב וּדְלָא כְּרַבִּי\nיְהוּדָה.",
@@ -66104,23 +66831,28 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-026b-l01",
-            type: "resolution",
-            label: "Lottery discussion conclusion",
-            text: "Final conclusion of the lottery assignment debate from the previous page.",
+            type: "claim",
+            label: "That one follows neither",
+            speaker: "Rava (continued from 26a)",
+            text: "That one is not according to R. Eliezer ben Yaakov and not according to R. Yehuda. Rashi: it counts a lottery for the fire-pan, which does not follow R. Yehuda, and a lottery for the one from the ramp to the altar, which does not follow R. Eliezer ben Yaakov.",
             sourceRefs: [
-              "Yoma.26b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l01",
+                vilnaLine: 1
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "lottery system"
+          "Background from 26a: R. Eliezer ben Yaakov says that the one who brings the limbs up to the ramp brings them up to the altar. Rava says that R. Eliezer ben Yaakov does not hold R. Yehuda's view and R. Yehuda does not hold R. Eliezer ben Yaakov's, for then the lotteries would be too few, and that if you find a tanna who teaches five, that one is the subject of line 1."
         ],
         misconceptions: [
           {
-            misconception: "This is the main content of 26b.",
-            correction: "It is only a brief transition that closes the previous page's lottery discussion before the priest-count mishna begins."
+            misconception: "That one follows R. Yehuda against R. Eliezer ben Yaakov.",
+            correction: "Line 1 says he follows neither (דלא כרבי אליעזר בן יעקב ודלא כרבי יהודה). Rashi: his fire-pan lottery is not R. Yehuda's view and his ramp-to-altar lottery is not R. Eliezer ben Yaakov's."
           }
         ],
         relatedSugyot: [
@@ -66131,24 +66863,31 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Brief closure",
-            type: "text",
-            label: "Transitional passage"
+            item: "Two lotteries of that one, each against a different tanna: the fire-pan (not R. Yehuda) and ramp to altar (not R. Eliezer ben Yaakov), per Rashi",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the function of the brief passage at the start of 26b?",
-            answer: "It concludes the previous lottery discussion before introducing the priest-count mishna."
+            question: "According to Rashi, which lottery makes that one differ from R. Yehuda, and which from R. Eliezer ben Yaakov?",
+            answer: "The lottery for the fire-pan does not follow R. Yehuda; the lottery for the one from the ramp to the altar does not follow R. Eliezer ben Yaakov.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l01",
+                vilnaLine: 1
+              }
+            ]
           }
         ],
-        finalRuling: "Transitional.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "lottery",
-          "transitional",
-          "Temple procedure"
+          "lotteries",
+          "rabbi-eliezer-ben-yaakov",
+          "rabbi-yehuda",
+          "fire-pan"
         ],
         review: "reviewed"
       },
@@ -66161,25 +66900,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-026b-l02",
           endLineId: "yoma-026b-l31b",
           startVilnaLine: 2,
-          endVilnaLine: 31
+          endVilnaLine: 32
         },
         display: {
-          title: "Nine in the morning, eleven by afternoon: counting priests, and proving the afternoon tamid from a doubled word",
-          whats: "The Mishna counts nine priests for the morning tamid and eleven for the afternoon. The Gemara asks when wine libations were offered and derives the source for the afternoon offering from doubled biblical language.",
-          hint: "The afternoon tamid has more priests than the morning because libations and wood-carrying require extra hands after midday."
+          title: "Nine to twelve priests for the tamid; water only in the morning; two logs for the afternoon",
+          whats: "The Mishnah: the tamid is offered by nine, ten, eleven or twelve priests, no fewer and no more. Itself by nine; on the festival one more holds a flask of water, ten; in the afternoon two more hold two logs of wood, eleven; on Shabbat two more hold two bowls of frankincense of the showbread, eleven; on Shabbat within the festival one more holds a flask of water (Rashi: twelve). R. Abba (some say Rami bar Hama, some say R. Yochanan): on the festival water is poured only with the morning tamid, for if it were poured in the afternoon, twelve would be found on a weekday too. Rav Ashi supports it from the pourer pelted with etrogim. R. Shimon ben Yochai derives the afternoon's two logs by two priests from 'and they shall lay out wood'; the Gemara tests and upholds the derivation from the two different verbs. R. Chiyya: the lottery is sometimes for thirteen to sixteen; a baraita of seventeen follows R. Yehuda.",
+          hint: "If water were poured with the afternoon tamid too, why would the Mishnah not need Shabbat within the festival to reach twelve priests?"
         },
         learning: {
-          learnerQuestion: "Why does the afternoon tamid need two more priests than the morning tamid, and why does the Torah need a doubled phrase to even establish that an afternoon offering is required at all?",
-          coreTension: "Nothing about the daily routine makes an afternoon offering self-evidently necessary on its own logic - if the Torah had only written the command once, it would most naturally be read as describing the morning offering alone.",
-          coreMove: "R. Shimon ben Yochai locates the afternoon tamid's requirement in the doubled phrase 'in the morning, in the morning' in Leviticus 6. The Gemara tests this: maybe both instances of 'morning' just describe the morning offering twice, redundantly. The resolution is that redundancy is exactly the textual signal the Gemara relies on - if a single instance would already cover the morning, the second instance must be teaching something beyond it, namely those same tasks performed again in the afternoon. The extra two priests in the afternoon then trace to specific added tasks (such as additional lamp-related work) that simply do not arise in the morning service.",
-          resolution: "The Torah's explicit doubling is necessary precisely because the afternoon offering's existence is not derivable from the routine's own logic - it is a separate textual requirement, not an obvious inference, which is why the derivation has to lean on the doubled language rather than common sense.",
+          learnerQuestion: "How does the Mishnah's count of priests show that on the festival water is poured only with the morning tamid, and what is the source for the afternoon's two logs?",
+          coreTension: "The Mishnah reaches twelve only through Shabbat within the festival. If water were also poured with the afternoon tamid, a weekday afternoon of the festival would already have twelve (Rashi: nine, two with logs, one with the flask).",
+          coreMove: "R. Abba (some say Rami bar Hama, some say R. Yochanan) reads the Mishnah this way: water is poured only with the morning tamid. Rav Ashi adds a teaching: the pourer is told 'raise your hands', since once one poured on his feet and all the people pelted him with their etrogim; Rashi: the etrogim show the water libation is only at the time of taking the lulav. Then a baraita of R. Shimon ben Yochai: the afternoon tamid needs two logs by two priests, from 'and they shall lay out wood', since 'and the priest shall burn wood on it every morning' covers the morning. The Gemara asks: say both verses are the morning, do and do again; had the Torah wanted that, it would say u-vier twice; but u-vier twice would suggest one priest and not two, so the change teaches one then two. The Gemara answers that it would then say u-vier, u-viaru or ve-arach, ve-archu; the two different verbs u-vier and ve-archu show it is as stated.",
+          resolution: "R. Abba's statement stands, supported by Rav Ashi ('learn from it'). The challenge to R. Shimon ben Yochai is rejected: the two different verbs show the plural verse is not the morning. The seventeen of the baraita is assigned to R. Yehuda, not R. Eliezer ben Yaakov.",
           takeaway: {
             type: "legal_principle",
-            text: "When a law cannot be derived from practical logic alone, the Gemara looks for a textual marker like redundant phrasing to ground the requirement in the verse itself - extra priests for extra tasks follow once the underlying obligation is established this way."
+            text: "The Mishnah counts nine, ten, eleven or twelve priests for the tamid. The Gemara proves from that count R. Abba's statement that on the festival water is poured only with the morning tamid, and R. Shimon ben Yochai derives the afternoon's two logs by two priests from 'and they shall lay out wood'."
           },
-          ahaMoment: "The afternoon tamid has more priests not because the service is more complex - but because the afternoon also includes clearing additional lamps and performing extra tasks that don't occur in the morning.",
-          learningBlocker: "It is easy to assume the afternoon tamid's extra priests reflect a generally heavier afternoon workload, when the sugya actually traces each extra priest to specific, named additional tasks rather than to an overall increase in complexity.",
-          memoryAnchor: "Morning = 9 priests. Afternoon = 11. The extra 2 handle the additional tasks that only happen later in the day."
+          ahaMoment: "The proof that water is not poured in the afternoon comes from what the Mishnah does not say: it reaches twelve only on Shabbat within the festival, which would be needless if a weekday afternoon of the festival already had twelve.",
+          learningBlocker: "Learners think the afternoon's two extra priests come from the libations. The Mishnah names the two logs of wood as the afternoon addition, and R. Abba says the water is poured only in the morning.",
+          memoryAnchor: "Nine always; plus water on the festival, plus two logs in the afternoon, plus two bowls of frankincense on Shabbat. Water only in the morning: otherwise twelve on a weekday."
         },
         lines: [
           { id: "yoma-026b-l02", kind: "mishna", he: "מַתְנִי׳ תָּמִיד קָרֵב בְּתִשְׁעָה, בַּעֲשָׂרָה,\nבְּאַחַד עָשָׂר, בִּשְׁנֵים עָשָׂר. לֹא פָּחוֹת וְלֹא יוֹתֵר.\nכֵּיצַד? עַצְמוֹ בְּתִשְׁעָה. בֶּחָג, בְּיַד אֶחָד צְלוֹחִית שֶׁל\nמַיִם — הֲרֵי כָּאן עֲשָׂרָה.",
@@ -66220,91 +66959,236 @@ const DAF_CONTENT = {
           {
             id: "yoma-026b-l02",
             type: "ruling",
-            label: "Mishna: 9 morning priests",
-            text: "The daily morning offering requires nine priests - one for each of the major tasks listed.",
+            label: "Mishnah: nine to twelve priests",
+            text: "The tamid is offered by nine, ten, eleven or twelve priests, no fewer and no more. Itself by nine; on the festival one more holds a flask of water: here are ten. Rashi: the count runs from carrying the limbs onward; nine are five for the limbs, one for the innards, one for the fine flour, one for the chavitin and one for the wine, following R. Eliezer ben Yaakov; on the festival there are two libations, of wine and of water.",
             sourceRefs: [
-              "Yoma.26b.2"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l02",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l02",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l02",
+                vilnaLine: 4
+              }
             ]
           },
           {
-            id: "yoma-026b-l08",
+            id: "yoma-026b-l05",
             type: "ruling",
-            label: "Mishna: 11 afternoon priests",
-            text: "The afternoon offering requires eleven priests - two more than morning due to additional tasks.",
+            label: "Mishnah: afternoon, Shabbat, Shabbat within the festival",
+            text: "In the afternoon by eleven: itself by nine, and two hold two logs of wood. On Shabbat by eleven: itself by nine, and two hold two bowls of frankincense of the showbread. And on Shabbat within the festival one more holds a flask of water. Rashi: the two logs are added every day to the wood of the arrangement, and on Shabbat within the festival there are twelve.",
             sourceRefs: [
-              "Yoma.26b.3"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l05",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l05",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l05",
+                vilnaLine: 9
+              }
             ]
           },
           {
-            id: "yoma-026b-l12",
+            id: "yoma-026b-l10",
             type: "claim",
-            label: "R. Abba: wine libations on festivals only",
-            text: "R. Abba: the Mishna implies that wine libations were added on festival days, confirming water libations were unique to Sukkot.",
+            label: "R. Abba: water only with the morning tamid",
+            text: "R. Abba, some say Rami bar Hama, some say R. Yochanan: on the festival water is poured only with the morning tamid. From where? From the Mishnah's 'and on Shabbat within the festival, one holds a flask of water'. If water were poured with the afternoon tamid, you would find twelve priests on a weekday of the festival too. Rashi: twelve in the afternoon of a weekday of the festival, nine, two with logs and one with the flask.",
             sourceRefs: [
-              "Yoma.26b.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l10",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l10",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l10",
+                vilnaLine: 14
+              }
             ]
           },
           {
             id: "yoma-026b-l15",
             type: "proof",
-            label: "R. Shimon ben Yochai: afternoon source verse",
-            text: "R. Shimon ben Yochai derives the obligation to offer the afternoon tamid from the doubled expression 'in the morning, in the morning' in Leviticus.",
+            label: "Rav Ashi: the pourer pelted with etrogim",
+            text: "Rav Ashi: we too have learned it: to the one who pours, one says 'raise your hands', for once one poured on his feet and all the people pelted him with their etrogim. Learn from it. Rashi: he poured the water on his feet because he was a Sadducee who did not accept the water libation, and mentioning the etrogim teaches that the water libation is only at the time of taking the lulav.",
             sourceRefs: [
-              "Yoma.26b.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l15",
+                vilnaLine: 15
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l15",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l15",
+                vilnaLine: 17
+              }
             ]
           },
           {
-            id: "yoma-026b-l19",
+            id: "yoma-026b-l18",
+            type: "proof",
+            label: "R. Shimon ben Yochai: two logs by two priests in the afternoon",
+            text: "A baraita: R. Shimon ben Yochai says, from where that the afternoon tamid requires two logs of wood by two priests? It says 'and they shall lay out wood'. If it is not needed for the morning tamid, as it is written 'and the priest shall burn wood on it every morning and lay out on it', apply it to the afternoon tamid.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l18",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l18",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l18",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l18",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-026b-l24",
             type: "objection",
-            label: "Both verses might mean morning only",
-            text: "Challenge: perhaps both references to 'morning' in the verse describe the morning offering twice, not the afternoon.",
+            label: "Perhaps both verses are the morning",
+            text: "Say both verses speak of the morning tamid, and the Merciful One says: do, and do again. The Gemara answers: if so, let the verse say 'and he shall burn', 'and he shall burn'.",
             sourceRefs: [
-              "Yoma.26b.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l24",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l24",
+                vilnaLine: 25
+              }
             ]
           },
           {
-            id: "yoma-026b-l23",
-            type: "resolution",
-            label: "Torah's doubling teaches afternoon",
-            text: "If the Torah had written only 'and he shall burn wood on it', morning would be sufficient. The doubled 'in the morning' teaches that an afternoon service is also required.",
+            id: "yoma-026b-l26",
+            type: "objection",
+            label: "One priest, then two",
+            text: "Had the Merciful One written 'and he shall burn' both times, I would say one priest yes, two no; it teaches us that we do it with one and we do it with two. Rashi: one priest arranges two logs in the morning ('and the priest shall burn on it'), then two priests again bring their two logs in the morning ('and they shall lay out').",
             sourceRefs: [
-              "Yoma.26b.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l26",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l26",
+                vilnaLine: 27
+              }
             ]
           },
           {
             id: "yoma-026b-l28",
-            type: "claim",
-            label: "R. Chiyya: sometimes 13 priests",
-            text: "R. Chiyya: on some days thirteen priests participated, for tasks involving the wine libation (the extra two beyond the standard eleven).",
+            type: "resolution",
+            label: "Two different verbs: learn as we said",
+            text: "If so, let the verse say 'and he shall burn', 'and they shall burn', or 'and he shall lay out', 'and they shall lay out'. Why 'and he shall burn' and 'and they shall lay out'? Learn from it as we said.",
             sourceRefs: [
-              "Yoma.26b.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l28",
+                vilnaLine: 29
+              }
             ]
           },
           {
             id: "yoma-026b-l30",
-            type: "resolution",
-            label: "14-priest baraita: not R. Eliezer ben Yaakov",
-            text: "The contradictory baraita saying fourteen priests follows a different tanna, not R. Eliezer ben Yaakov.",
+            type: "teaching",
+            label: "R. Chiyya: thirteen to sixteen",
+            text: "R. Chiyya taught: the lottery is sometimes for thirteen, sometimes fourteen, sometimes fifteen, sometimes sixteen. Rashi: thirteen priests win in the second lottery, as in the mishna; fourteen on the festival, with the flask of water; fifteen on Shabbat; sixteen on Shabbat within the festival.",
             sourceRefs: [
-              "Yoma.26b.12"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l30",
+                vilnaLine: 30
+              }
+            ]
+          },
+          {
+            id: "yoma-026b-l31",
+            type: "answer",
+            label: "A baraita of seventeen follows R. Yehuda",
+            text: "But it was taught seventeen! That one is not according to R. Eliezer ben Yaakov but according to R. Yehuda. Rashi: that tanna has one more priest who brings the limbs from the ramp to the altar, making seventeen, which is not R. Eliezer ben Yaakov's view; it is R. Yehuda's, who says there was no lottery for the fire-pan.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l31a",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l31b",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l31b",
+                vilnaLine: 32
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid service",
-          "libations (nesachim)",
-          "Sukkot water libation"
+          "The tamid is the daily offering brought in the morning and in the afternoon.",
+          "Priests won their tasks in the Temple by lottery."
         ],
         misconceptions: [
           {
-            misconception: "The afternoon tamid had more priests because the afternoon service was inherently more complex.",
-            correction: "The extra priests handled specific additional tasks (like certain lamp clearings) that happened to occur only in the afternoon - it is not a general complexity difference."
+            misconception: "The afternoon tamid has two more priests because of the libations.",
+            correction: "The Mishnah says the afternoon's two extra priests hold two logs of wood (ושנים בידם שני גזירי עצים, lines 6 to 7), and R. Abba says the festival water is poured only with the morning tamid."
           },
           {
-            misconception: "Wine libations were offered every day with the tamid.",
-            correction: "R. Abba's teaching implies they were added only on festival days, distinct from the water libations unique to Sukkot."
+            misconception: "Rabbi Abba, Rami bar Hama and R. Yochanan disagree about the water libation.",
+            correction: "They are alternative attributions of one statement (ואיתימא, 'and some say'), lines 10 to 11."
+          },
+          {
+            misconception: "R. Shimon ben Yochai derives that there is an afternoon tamid.",
+            correction: "He asks from where the afternoon tamid requires two logs of wood by two priests (שטעון שני גזירי עצים בשני כהנים), lines 19 to 20, and answers from 'and they shall lay out wood'."
+          },
+          {
+            misconception: "The baraita that counts seventeen follows R. Eliezer ben Yaakov.",
+            correction: "The Gemara says it does not follow R. Eliezer ben Yaakov but R. Yehuda (דלא כר״א בן יעקב אלא כרבי יהודה), lines 31 to 32."
           }
         ],
         relatedSugyot: [
@@ -66319,38 +67203,69 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Diagram showing which tasks required additional priests in the afternoon",
-            type: "contrast",
-            label: "9 morning vs 11 afternoon priests"
+            item: "Priest count: tamid itself 9; plus 1 with water on the festival (10); plus 2 with logs in the afternoon (11); plus 2 with bowls of frankincense on Shabbat (11); Shabbat within the festival plus 1 with water (12, Rashi)"
           },
           {
-            item: "Leviticus 6's 'in the morning, in the morning' as source for the afternoon tamid",
-            type: "text",
-            label: "Biblical doubled phrase"
+            item: "The two verses: 'and the priest shall burn wood on it every morning' (morning) and 'and they shall lay out wood' (afternoon, two logs by two priests)",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "How many priests served in the morning tamid vs the afternoon tamid?",
-            answer: "Nine priests for the morning tamid and eleven for the afternoon."
+            question: "How does the Gemara prove from the Mishnah R. Abba's statement that on the festival water is poured only with the morning tamid?",
+            answer: "The Mishnah reaches twelve only on Shabbat within the festival. If water were poured with the afternoon tamid, twelve would be found on a weekday too (Rashi: nine, two with logs, one with the flask).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l10",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l10",
+                vilnaLine: 14
+              }
+            ]
           },
           {
-            question: "What does R. Shimon ben Yochai use as his biblical source for the afternoon tamid obligation?",
-            answer: "The doubled expression 'in the morning, in the morning' (Leviticus 6) - the repetition teaches that both morning and afternoon services are required."
+            question: "Why does the Gemara reject the idea that both verses speak of the morning, with one priest and then two?",
+            answer: "Then the Torah would use one verb for both, 'and he shall burn', 'and they shall burn', or 'and he shall lay out', 'and they shall lay out'. It uses two different verbs, 'and he shall burn' and 'and they shall lay out', so learn from it as R. Shimon ben Yochai said.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l28",
+                vilnaLine: 29
+              }
+            ]
+          },
+          {
+            question: "Which view does the baraita that counts seventeen follow?",
+            answer: "R. Yehuda's, not R. Eliezer ben Yaakov's. Rashi: it adds a priest who brings the limbs from the ramp to the altar.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l31b",
+                vilnaLine: 31
+              }
+            ]
           }
         ],
-        finalRuling: "Nine priests for morning tamid, eleven for afternoon. The afternoon service is biblically mandated from the doubled morning phrase.",
+        finalRuling: "Mishnah: the tamid is offered by nine, ten, eleven or twelve priests, no fewer and no more. R. Abba (some say Rami bar Hama, some say R. Yochanan): on the festival water is poured only with the morning tamid.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "tamid priest count",
-          "morning tamid",
-          "afternoon tamid",
-          "libations",
-          "Sukkot",
-          "R. Shimon ben Yochai",
-          "biblical derivation",
-          "R. Chiyya"
+          "tamid",
+          "number-of-priests",
+          "water-libation",
+          "logs-of-wood",
+          "lotteries",
+          "rabbi-shimon-ben-yochai",
+          "rabbi-chiyya"
         ],
         review: "reviewed"
       },
@@ -66363,24 +67278,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-026b-l32",
           endLineId: "yoma-026b-l41",
           startVilnaLine: 32,
-          endVilnaLine: 41
+          endVilnaLine: 42
         },
         display: {
-          title: "Eleven hands for one ram: where communal and individual offerings part ways, and where they don't",
-          whats: "A communal ram burnt-offering required eleven priests. The Gemara establishes that flaying and cutting are equal for individual and communal offerings, and derives this from a biblical analogy.",
-          hint: "Communal and individual offerings are treated identically for the physical processing steps (flaying, cutting)."
+          title: "Eleven priests for a ram, twenty-four for a bull; flaying and cutting by a non-priest",
+          whats: "The Mishnah: a ram is offered by eleven priests: the flesh by five, the innards, the fine flour and the wine by two each. A bull by twenty-four: the head by one and the leg by two; the tail by two and the leg by two; the breast by one and the neck by three; the two forelegs by two and the two flanks by two; the innards, the fine flour and the wine by three each. This is said of communal offerings; with an individual offering, if he wishes to offer, he offers (Rashi: one priest alone, all of it, without a lottery). The flaying and cutting of both are equal. The Gemara cites a teaching: they are equal in being valid by a non-priest. Chizkiya derives it from 'and the sons of Aaron the priest shall put fire on the altar': placing fire requires priesthood; flaying and cutting do not.",
+          hint: "Why does the verse about putting fire on the altar show that flaying and cutting may be done by a non-priest?"
         },
         learning: {
-          learnerQuestion: "If communal offerings have special rules for slaughter and blood-sprinkling, why are flaying and cutting treated exactly the same as for an individual's offering?",
-          coreTension: "Communal offerings clearly differ from individual ones in significant ways - eleven priests for one ram is itself evidence of special communal treatment - so it is not obvious why the physical butchering steps would be exempt from that same differentiation.",
-          coreMove: "Hizkiya grounds the equality in a direct verse-to-verse biblical comparison, establishing that flaying and cutting follow the same rule regardless of whether the offering is individual or communal, even though the elaborate eleven-priest distribution for slaughter-adjacent and sprinkling-adjacent tasks remains specific to the communal context.",
+          learnerQuestion: "In what are communal and individual offerings different, and in what are they the same?",
+          coreTension: "The Mishnah sets a fixed number of priests for a ram and a bull, yet says that with an individual's offering, if he wishes to offer, he offers (Rashi: one priest alone may offer all of it); it then says flaying and cutting are equal for both.",
+          coreMove: "The fixed counts apply to communal offerings; with an individual offering, if he wishes to offer, he offers (Rashi: a single priest may offer all of it without a lottery). The flaying and cutting of both are equal; the Gemara's teaching says equal in being valid by a non-priest. Chizkiya gives the source: 'and the sons of Aaron the priest shall put fire on the altar', so placing fire requires priesthood, while flaying and cutting do not.",
+          resolution: "Chizkiya's statement is complete on line 42; the amud ends there, with the catchword of the next amud.",
           takeaway: {
             type: "legal_principle",
-            text: "A single offering can be communal for some halakhic purposes (like priest distribution and possibly slaughter/sprinkling rules) while remaining governed by the ordinary individual-offering rules for others (like flaying and cutting) - status is not all-or-nothing across every stage of the process."
+            text: "The Mishnah's counts of priests apply to communal offerings; with an individual's offering one priest may offer all of it if he wishes (Rashi); flaying and cutting of both are valid by a non-priest, which Chizkiya derives from the verse that names the sons of Aaron for putting fire on the altar."
           },
-          ahaMoment: "Individual and communal offerings might have different rules for slaughter and sprinkling (because communal offerings have special rules), but the physical processing steps (flaying and cutting) are identical.",
-          learningBlocker: "The sugya supplies Hizkiya's textual source for the equality but does not explain the conceptual reason flaying and cutting specifically were singled out as identical while slaughter and sprinkling were not - that deeper rationale is not addressed in this passage.",
-          memoryAnchor: "Flaying and cutting = same rules for all. Slaughter and blood-sprinkling = potentially different by offering type."
+          ahaMoment: "Chizkiya contrasts two acts: the verse names the sons of Aaron the priest for putting fire on the altar, so putting fire requires priesthood, while flaying and cutting do not.",
+          learningBlocker: "Learners take 'equal' in the Mishnah to mean equal in the number of priests. The Gemara's teaching says they are equal in being valid by a non-priest, and the Mishnah itself says the counts are for communal offerings.",
+          memoryAnchor: "Ram 11, bull 24. Communal: the full count. Individual's offering: one priest may do it all. Flaying and cutting: even a non-priest."
         },
         lines: [
           { id: "yoma-026b-l32", kind: "mishna", he: "מַתְנִי׳ אַיִל\nקָרֵב בְּאַחַד עָשָׂר: הַבָּשָׂר בַּחֲמִשָּׁה, הַקְּרָבַיִים\nוְהַסּוֹלֶת וְהַיַּיִן בִּשְׁנַיִם שְׁנַיִם. פַּר קָרֵב בְּעֶשְׂרִים\nוְאַרְבָּעָה: הָרֹאשׁ וְהָרֶגֶל, הָרֹאשׁ בְּאֶחָד וְהָרֶגֶל\nבִּשְׁנַיִם. הָעוֹקֶץ וְהָרֶגֶל, הָעוֹקֶץ בִּשְׁנַיִם וְהָרֶגֶל\nבִּשְׁנַיִם. הֶחָזֶה וְהַגֵּרָה, הֶחָזֶה בְּאֶחָד וְהַגֵּרָה\nבִּשְׁלֹשָׁה. שְׁתֵּי יָדַיִם בִּשְׁנַיִם, וּשְׁתֵּי דְפָנוֹת בִּשְׁנַיִם, הַקְּרָבַיִים וְהַסּוֹלֶת וְהַיַּיִן בִּשְׁלֹשָׁה\nשְׁלֹשָׁה.",
@@ -66400,55 +67316,122 @@ const DAF_CONTENT = {
           {
             id: "yoma-026b-l32",
             type: "ruling",
-            label: "Mishna: communal ram = 11 priests",
-            text: "A communal ram burnt-offering was sacrificed by eleven priests with specific task assignments.",
+            label: "Mishnah: a ram by eleven",
+            text: "A ram is offered by eleven: the flesh by five; the innards, the fine flour and the wine by two each. Rashi: the flesh by five as with the lamb of the tamid; the fine flour was two tenths, so two priests.",
             sourceRefs: [
-              "Yoma.26b.13"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 34
+              }
             ]
           },
           {
-            id: "yoma-026b-l33",
-            type: "premise",
-            label: "Limb distribution for communal ram",
-            text: "The mishna specifies how the ram's limbs were distributed among the eleven priests.",
-            sourceRefs: [
-              "Yoma.26b.14"
-            ]
-          },
-          {
-            id: "yoma-026b-l36",
+            id: "yoma-026b-l34",
             type: "ruling",
-            label: "Individual = communal for flaying/cutting",
-            text: "Individual and communal offerings are treated identically for flaying and cutting.",
+            label: "Mishnah: a bull by twenty-four",
+            text: "A bull is offered by twenty-four: the head by one and the leg by two; the tail by two and the leg by two; the breast by one and the neck by three; the two forelegs by two, the two flanks by two; the innards, the fine flour and the wine by three each.",
             sourceRefs: [
-              "Yoma.26b.15"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 38
+              }
+            ]
+          },
+          {
+            id: "yoma-026b-l39",
+            type: "distinction",
+            label: "Mishnah: communal and individual offerings",
+            text: "When is this said? With communal offerings. But with an individual offering, if he wishes to offer, he offers. The flaying and cutting of these and those are equal. Rashi: for communal offerings all these priests are needed for each animal, with a lottery; with an individual offering one priest may offer all of it, without a lottery.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l39",
+                vilnaLine: 39
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l39",
+                vilnaLine: 40
+              }
+            ]
+          },
+          {
+            id: "yoma-026b-l40",
+            type: "teaching",
+            label: "Equal: valid by a non-priest",
+            text: "It was taught: their flaying and cutting are equal, by a non-priest.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l40",
+                vilnaLine: 40
+              }
             ]
           },
           {
             id: "yoma-026b-l41",
             type: "proof",
-            label: "Hizkiya's biblical derivation",
-            text: "Hizkiya derives the equality of individual and communal offerings for flaying from a verse-to-verse comparison.",
+            label: "Chizkiya: fire requires priesthood, flaying and cutting do not",
+            text: "Chizkiya: from where that flaying and cutting are equally valid by a non-priest? It says 'and the sons of Aaron the priest shall put fire on the altar': putting fire requires priesthood; flaying and cutting do not require priesthood.",
             sourceRefs: [
-              "Yoma.26b.16"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l41",
+                vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l41",
+                vilnaLine: 42
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "communal offerings",
-          "burnt-offering service",
-          "flaying and cutting process"
+          "A ram or a bull offering is divided into parts, each brought by priests.",
+          "A zar is a non-priest."
         ],
         misconceptions: [
           {
-            misconception: "Communal offerings had entirely different rules for all steps.",
-            correction: "Only slaughter and blood-sprinkling differ; flaying and cutting use the same rules as individual offerings."
+            misconception: "A ram is offered by twenty-four priests.",
+            correction: "The Mishnah gives eleven for a ram (איל קרב באחד עשר) and twenty-four for a bull (פר קרב בעשרים וארבעה), lines 32 to 35."
           },
           {
-            misconception: "Eleven priests were needed for the communal ram for the same reasons as the afternoon tamid's extra priests.",
-            correction: "Each offering type has its own specific distribution logic - the communal ram's eleven-priest structure is not simply borrowed from the tamid's task division."
+            misconception: "The Mishnah's count of priests applies to individual offerings too.",
+            correction: "The Mishnah says it is said of communal offerings; with an individual offering, if he wishes to offer, he offers (אם רצה להקריב מקריב), line 39."
+          },
+          {
+            misconception: "Chizkiya derives that flaying and cutting require a priest.",
+            correction: "He derives the opposite: putting fire requires priesthood, flaying and cutting do not (הפשט וניתוח לא בעיא כהונה), line 42."
           }
         ],
         relatedSugyot: [
@@ -66463,56 +67446,97 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Flaying and cutting: identical rules; slaughter and sprinkling: potentially different",
-            type: "contrast",
-            label: "Communal vs individual offering rules"
+            item: "Ram, 11 priests: flesh 5; innards 2; fine flour 2; wine 2"
           },
           {
-            item: "Specific task assignments for each of the eleven priests",
-            type: "sequence",
-            label: "Eleven priests for communal ram"
+            item: "Bull, 24 priests: head 1, leg 2; tail 2, leg 2; breast 1, neck 3; two forelegs 2; two flanks 2; innards 3; fine flour 3; wine 3"
           }
         ],
         quizSeeds: [
           {
-            question: "How many priests participated in the communal ram burnt-offering?",
-            answer: "Eleven priests, each assigned specific tasks."
+            question: "How many priests carry the bull's neck, and how many carry its head?",
+            answer: "The neck by three; the head by one.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-026b-l32",
+                vilnaLine: 37
+              }
+            ]
           },
           {
-            question: "For which steps are communal and individual offerings treated identically?",
-            answer: "Flaying and cutting - these steps are the same regardless of whether the offering is individual or communal."
+            question: "What does Chizkiya learn from 'and the sons of Aaron the priest shall put fire on the altar'?",
+            answer: "Putting fire requires priesthood; flaying and cutting do not require priesthood, so they are valid by a non-priest.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l41",
+                vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-026b-l41",
+                vilnaLine: 42
+              }
+            ]
           }
         ],
-        finalRuling: "Communal ram requires eleven priests. Individual and communal offerings are equal for flaying and cutting.",
+        finalRuling: "Mishnah: a ram is offered by eleven priests and a bull by twenty-four; this is said of communal offerings, and with an individual offering, if he wishes to offer, he offers; the flaying and cutting of both are equal. The Gemara's teaching: they are equal in being valid by a non-priest.",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "communal offering",
-          "ram burnt-offering",
-          "eleven priests",
-          "flaying",
-          "cutting",
-          "Hizkiya",
-          "individual vs communal"
+          "ram",
+          "bull",
+          "number-of-priests",
+          "communal-offerings",
+          "individual-offerings",
+          "flaying-and-cutting",
+          "non-priest",
+          "chizkiya"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "נְסָכִים",
-        translit: "nesachim",
-        en: "Libations; wine or water poured on the altar alongside offerings."
+        he: "פַּיִיס",
+        translit: "payis",
+        en: "The lottery by which priests won their tasks; R. Chiyya teaches that it was sometimes for thirteen, fourteen, fifteen or sixteen."
       },
       {
-        he: "אַיִל",
-        translit: "ayil",
-        en: "Ram; a male sheep offered as a communal burnt-offering."
+        he: "צְלוֹחִית שֶׁל מַיִם",
+        translit: "tzelochit shel mayim",
+        en: "A flask of water; on the festival one more priest holds it, for the water libation."
       },
       {
-        he: "הֶפְשֵׁט",
-        translit: "hefshet",
-        en: "Flaying; removing the skin from the animal sacrifice."
+        he: "גְּזִירֵי עֵצִים",
+        translit: "gezirei etzim",
+        en: "Logs of wood; in the afternoon two priests carry two logs. Rashi: to add to the wood of the arrangement."
+      },
+      {
+        he: "בְּזִיכֵי לְבוֹנָה",
+        translit: "bezichei levonah",
+        en: "Bowls of frankincense of the showbread; on Shabbat two more priests carry them."
+      },
+      {
+        he: "אֶתְרוֹג",
+        translit: "etrog",
+        en: "Citron; once all the people pelted with their etrogim a pourer who poured the water on his feet. Rashi: the mention teaches that the water libation is only at the time of taking the lulav."
+      },
+      {
+        he: "זָר",
+        translit: "zar",
+        en: "A non-priest; the Gemara teaches that flaying and cutting are valid by a non-priest."
+      },
+      {
+        he: "הֶפְשֵׁט וְנִיתּוּחַ",
+        translit: "hefshet venituach",
+        en: "Flaying and cutting an offering into its parts; Chizkiya: they do not require priesthood."
       }
     ],
     rashiLines: [
@@ -113151,7 +114175,7 @@ const DAF_CONTENT = {
   "42a": {
     canonicalRef: "Yoma 42a",
     daf: "42a",
-    summary: "The Gemara discusses the weight of the crimson thread used with the red heifer and the Yom Kippur goat, resolves a dispute about whether a non-priest may slaughter the red heifer, digresses on the customs of the people of Jericho, and concludes with the ish iti's impurity from carrying the Azazel goat.",
+    summary: "The amud opens with the weights of three strips: ten zuz for the red heifer, two sela for the goat sent away and a shekel for the leper. R. Yochanan reports that R. Shimon ben Chalafta and the Rabbis disagree about the heifer's strip, ten zuz or a shekel; R. Yirmeya of Difti tells Ravina that the disagreement is about the goat's strip. R. Yitzchak then heard that a non-priest's slaughter is valid for one of two animals, the red heifer and the High Priest's bull, and invalid for the other, but he does not know which. Rav and Shmuel dispute it. The Gemara concludes that Rav is the one who invalidates the heifer, from 'Elazar' and 'statute', and it takes Shmuel as the one who invalidates the bull. It asks each of them why the other animal differs. For Rav, slaughter is not a service, and the heifer, which has the sanctity of Temple upkeep, is compared by Rav Shisha to the appearances of leprous marks. For Shmuel, 'he shall slaughter it before him' means that a non-priest slaughters and Elazar watches. Rav takes 'before him' to mean that Elazar must not divert his attention from the heifer. He applies one verse to the slaughter and one to the burning, and the Gemara explains why both are needed. It then asks what is excluded, and the amud ends in the middle of the first suggestion.",
     sugyot: [
       {
         id: "yoma-042a-s01",
@@ -113162,24 +114186,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-042a-l01",
           endLineId: "yoma-042a-l36",
           startVilnaLine: 1,
-          endVilnaLine: 36
+          endVilnaLine: 37
         },
         display: {
-          whats: "How much did the crimson thread weigh, and when does the ish iti become impure?",
-          hint: "Two disputes run in parallel: the weight of the crimson thread (for parah vs. Yom Kippur goat) and whether a non-priest may slaughter the parah. R. Yochanan boldly contradicts his own teacher on the latter.",
-          title: "Crimson Thread Weights and the Non-Priest Slaughter Dispute"
+          title: "Strip weights, and a non-priest's slaughter of the red heifer or the High Priest's bull",
+          whats: "Three strips are weighed: the red heifer's at ten zuz, the goat's at two sela, the leper's at a shekel. R. Yochanan reports a dispute about the heifer's strip, ten zuz or a shekel; R. Yirmeya of Difti says the dispute is about the goat's. Then slaughter: R. Yitzchak heard that a non-priest's slaughter is valid for one of the red heifer and the High Priest's bull and invalid for the other, but he does not know which. Rav invalidates the heifer and validates the bull; Shmuel holds the reverse. Both animals have a priest's name and 'statute' written about them, so the Gemara asks each side why it treats them differently. For Rav, slaughter is not a service, but the heifer is different. For Shmuel, 'he shall slaughter it before him' means that a non-priest slaughters while Elazar watches. Rav reads 'before him' as a rule that Elazar must not divert his attention, and applies one verse to the slaughter and one to the burning. The Gemara asks what is excluded, and the amud ends mid-sentence.",
+          hint: "A priest's name and the word 'statute' are written about both the red heifer and the High Priest's bull, so why do Rav and Shmuel each invalidate a non-priest's slaughter of only one of them?"
         },
         learning: {
-          ahaMoment: "R. Yochanan publicly contradicts his own teacher because he is convinced that non-priest slaughter is always valid - one of the few cases where a student overrules his teacher on record.",
-          memoryAnchor: "Crimson thread: 10 zuz for the red cow, 2 sela for the Yom Kippur goat - and R. Yochanan tells a tanna to 'go teach that outside' when the tanna claims otherwise.",
-          learnerQuestion: "How much did the crimson thread weigh for each rite, and may a non-priest validly slaughter the red heifer?",
-          coreTension: "A baraita's crimson-thread weights for the red heifer and the Yom Kippur goat sit alongside a live dispute over whether the parah may be slaughtered by a non-priest, with R. Yochanan breaking from his own teacher's ruling that such slaughter is invalid.",
-          coreMove: "R. Yochanan rejects the baraita's claim and the position of his own teacher R. Shimon ben Yehotzadak, ruling that non-priest slaughter of the parah has never been found invalid, while the digression on Jericho's customs and the ish iti's impurity round out the daf's practical details.",
+          learnerQuestion: "If a non-priest slaughters the red heifer or the High Priest's bull, which slaughter is invalid, and what in the verses separates the two?",
+          coreTension: "The heifer has 'Elazar' and 'statute' written about it, and the bull has 'Aaron' and 'statute'. The same pair of words stands in both places, yet Rav invalidates a non-priest's slaughter only for the heifer and Shmuel only for the bull.",
+          coreMove: "The Gemara asks each side about the animal it validates. For Rav: the bull too has 'Aaron' and 'statute'. Answer: slaughter is not a service. Then the heifer should be valid too. Answer: the heifer is different, since it has the sanctity of Temple upkeep. The Gemara objects that this should make it valid all the more, and Rav Shisha son of Rav Idi answers from the appearances of leprous marks, which are not a service and still need a priest. For Shmuel: the heifer too has 'Elazar' and 'statute'. Answer: 'he shall slaughter it before him' means that a non-priest slaughters and Elazar watches. Rav takes 'before him' as a rule not to divert attention from the heifer; Shmuel learns that rule from 'he shall burn the heifer in his sight'; and Rav applies one verse to the slaughter and one to the burning.",
+          resolution: "The Gemara settles who holds which view, not which view is right: Rav invalidates the heifer and Shmuel the bull, and each view is explained. The last question, what is excluded from the rule against diverting attention, is still open when the amud ends mid-sentence.",
           takeaway: {
-            type: "legal_principle",
-            text: "The crimson thread weighed ten zuz for the red heifer and two sela for the Yom Kippur goat; R. Yochanan rules that non-priest slaughter of the parah is valid, even overruling his own teacher on the matter."
+            type: "conceptual",
+            text: "Rav invalidates a non-priest's slaughter of the red heifer and validates it for the High Priest's bull; Shmuel holds the reverse. One point between them is 'he shall slaughter it before him': for Shmuel it means a non-priest slaughters while Elazar watches, and for Rav it means Elazar must not divert his attention from the heifer."
           },
-          learningBlocker: "Learners may conflate the non-priest slaughter dispute (about the parah) with the Yom Kippur goat rite, since both share the crimson-thread theme on this daf, when the slaughter debate is specifically about parah."
+          ahaMoment: "The words 'before him' serve both sides. Shmuel takes them to show that someone other than Elazar slaughters. Rav, as Rashi explains, says Elazar slaughters the heifer himself, and the words tell him not to divert his attention from guarding it.",
+          learningBlocker: "It is easy to hear 'slaughter is not a service' as the reason a non-priest may slaughter the heifer. In the Gemara it explains why Rav validates the bull; Rav still invalidates the heifer, and Shmuel's reason for validating the heifer is the verse 'he shall slaughter it before him'.",
+          memoryAnchor: "Strips: heifer ten zuz, goat two sela, leper a shekel. Slaughter by a non-priest: Rav rejects the heifer, Shmuel rejects the bull."
         },
         lines: [
           { id: "yoma-042a-l01", kind: "gemara", he: "שֶׁל פָּרָה — מִשְׁקַל עֲשָׂרָה זוּז, וְשֶׁל שָׂעִיר\nהַמִּשְׁתַּלֵּחַ — מִשְׁקַל שְׁנֵי סְלָעִים, וְשֶׁל מְצוֹרָע\n— מִשְׁקַל שֶׁקֶל.",
@@ -113227,114 +114252,297 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            type: "citation",
-            speaker: "Tanna",
-            text: "Weight of crimson thread: 10 zuz for parah, 2 sela for Yom Kippur goat.",
             id: "yoma-042a-l01",
-            label: "Citation: Weight of crimson thread: 10 zuz for",
+            type: "teaching",
+            speaker: "Ravin in the name of R. Yonatan (continued from 41b)",
+            label: "Three strips, three weights",
+            text: "The heifer's weighs ten zuz, the goat's that is sent away two sela, and the leper's a shekel. Rashi: the heifer's needs heaviness; the goat's needs dividing, and two sela is enough for it; the leper's needs neither, so a shekel is enough.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-042a-l01",
                 vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l01",
+                vilnaLine: 2
               }
             ]
           },
           {
-            type: "dispute",
-            speaker: "Amoraim",
-            text: "R. Shimon ben Chalafta and Rabbis dispute a related weight question.",
             id: "yoma-042a-l03",
-            label: "Dispute: R. Shimon ben Chalafta and Rabbis dispute",
+            type: "dispute",
+            speaker: "R. Yochanan",
+            label: "R. Yochanan: the dispute is about the heifer's strip",
+            text: "R. Shimon ben Chalafta and the Rabbis disagree about the heifer: one said a weight of ten and one said a weight of a shekel. R. Yochanan does not say which side said which. The mnemonic is 'both the one who gives more and the one who gives less'. Rashi: it reminds you that one gave the largest measure and the other the smallest, and the middle one was not mentioned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-042a-l03",
                 vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l03",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l03",
+                vilnaLine: 5
               }
             ]
           },
           {
-            type: "ruling",
-            speaker: "Gemara",
-            text: "Verse 'Elazar the priest shall slaughter it' - implies priest required for parah.",
             id: "yoma-042a-l06",
-            label: "Ruling: Verse 'Elazar the priest shall slaughter it'",
+            type: "challenge",
+            speaker: "R. Yirmeya of Difti",
+            label: "R. Yirmeya of Difti: the dispute is about the goat's strip",
+            text: "He told Ravina: they do not disagree about the heifer but about the goat sent away. That day Ravya bar Kisi died, and they made it a mnemonic: Ravya bar Kisi atones like the goat sent away. Rashi: 'that day' is the day they disputed it, and the death of the righteous atones.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-042a-l06",
-                vilnaLine: 6
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l06",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l06",
+                vilnaLine: 9
               }
             ]
           },
           {
-            type: "dispute",
-            speaker: "Amoraim",
-            text: "R. Ami: non-priest parah slaughter valid. Rav: invalid.",
             id: "yoma-042a-l10",
-            label: "Dispute: R. Ami: non-priest parah slaughter valid. Rav:",
+            type: "teaching",
+            speaker: "R. Yitzchak",
+            label: "R. Yitzchak: two slaughters, one valid by a non-priest",
+            text: "I heard of two slaughters, one of the heifer and one of his bull; one is valid by a non-priest and one is invalid by a non-priest, and I do not know which is which. Rashi: 'his bull' is the High Priest's bull of Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-042a-l10",
-                vilnaLine: 10
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l10",
+                vilnaLine: 12
               }
             ]
           },
           {
-            type: "ruling",
-            speaker: "R. Yochanan",
-            text: "We have not found slaughter by non-priest to be invalid - rejects the baraita.",
             id: "yoma-042a-l13",
-            label: "Ruling: We have not found slaughter by non-priest",
+            type: "dispute",
+            speaker: "Rav and Shmuel",
+            label: "Rav and Shmuel: heifer or bull",
+            text: "On the slaughter of the heifer and of his bull, one said the heifer is invalid and his bull is valid, and one said his bull is invalid and the heifer is valid. At this point the Gemara has not yet said which of them holds which view.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-042a-l13",
-                vilnaLine: 13
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l13",
+                vilnaLine: 15
               }
             ]
           },
           {
-            type: "narrative",
+            id: "yoma-042a-l16",
+            type: "proof",
             speaker: "Gemara",
-            text: "People of Jericho: three permitted customs, three forbidden ones.",
+            label: "Rav is the one who invalidates the heifer",
+            text: "Conclude that it is Rav who said the heifer is invalid, since R. Zeira said that slaughter of the heifer by a non-priest is invalid, and Rav said about it: we learned 'Elazar' and 'statute' about it. Rashi: wherever 'statute' is written, it is indispensable.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l16",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l16",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l16",
+                vilnaLine: 18
+              }
+            ]
+          },
+          {
             id: "yoma-042a-l19",
-            label: "Narrative: People of Jericho: three permitted customs, three",
+            type: "objection",
+            speaker: "Gemara",
+            label: "To Rav: the bull has the same two words",
+            text: "What is different about the heifer? 'Elazar' and 'statute' are written about it. But about his bull too, 'Aaron' and 'statute' are written.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-042a-l19",
                 vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l19",
+                vilnaLine: 20
               }
             ]
           },
           {
-            type: "ruling",
+            id: "yoma-042a-l21",
+            type: "answer",
             speaker: "Gemara",
-            text: "The ish iti who sends the goat becomes impure by carrying it.",
+            label: "Slaughter is not a service, but the heifer is different",
+            text: "Slaughter is not a service. If so, the heifer too should be valid. The heifer is different, because it has the sanctity of Temple upkeep. Rashi: 'statute' does not apply to slaughter; the heifer has only monetary sanctity, not the sanctity of the altar, so its services are not divided and all of them are equal.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l21",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l21",
+                vilnaLine: 22
+              }
+            ]
+          },
+          {
+            id: "yoma-042a-l22",
+            type: "answer",
+            speaker: "Rav Shisha son of Rav Idi, answering the Gemara",
+            label: "Is it not all the more so? The appearances of leprous marks",
+            text: "The Gemara objects: is it not all the more so, that the heifer should be valid by a non-priest? Rav Shisha son of Rav Idi: it is like the appearances of leprous marks, which are not a service and need the priesthood. Rashi cites for this the verse 'he shall be brought to Aaron the priest'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l22",
+                vilnaLine: 24
+              }
+            ]
+          },
+          {
             id: "yoma-042a-l25",
-            label: "Ruling: The ish iti who sends the goat",
+            type: "objection",
+            speaker: "Gemara",
+            label: "To Shmuel: the heifer has the same two words",
+            text: "For Shmuel, who said his bull is invalid, what is different about his bull? 'Aaron' and 'statute' are written about it. But about the heifer too, 'Elazar' and 'statute' are written.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-042a-l25",
-                vilnaLine: 25
+                vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l25",
+                vilnaLine: 27
               }
             ]
           },
           {
-            type: "dispute",
-            speaker: "Tanna/R. Akiva",
-            text: "R. Akiva: impurity from moment of sending. Sages: from when goat reaches wilderness.",
+            id: "yoma-042a-l28",
+            type: "answer",
+            speaker: "Gemara",
+            label: "For Shmuel: 'he shall slaughter it before him'",
+            text: "There it is different, because it is written 'he shall slaughter it before him': a non-priest slaughters and Elazar watches. Rashi: 'before him' implies that the slaughter is not said of Elazar; another person slaughters in front of him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l25",
+                vilnaLine: 28
+              }
+            ]
+          },
+          {
+            id: "yoma-042a-l29",
+            type: "explanation",
+            speaker: "Gemara",
+            label: "Rav and Shmuel on not diverting attention",
+            text: "And Rav? 'Before him' means that he should not divert his attention from it. Rashi: Elazar slaughters it himself. From where does Shmuel know not to divert attention? From 'he shall burn the heifer in his sight'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l29",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l29",
+                vilnaLine: 30
+              }
+            ]
+          },
+          {
+            id: "yoma-042a-l31",
+            type: "explanation",
+            speaker: "Gemara",
+            label: "Rav: one verse for slaughter, one for burning",
+            text: "And Rav? One verse is about the slaughter and one is about the burning.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l31",
+                vilnaLine: 31
+              }
+            ]
+          },
+          {
             id: "yoma-042a-l32",
-            label: "Dispute: R. Akiva: impurity from moment of sending.",
+            type: "explanation",
+            speaker: "Gemara",
+            label: "Why both verses are needed",
+            text: "Had it been written only about slaughter, one could say it is because that is the beginning of the service, but burning does not need it. Had it been written only about burning, one could say it is because only now does the heifer become fit, but slaughter does not need it. So both are needed. Rashi on 'become fit': the heifer is made only for its ash.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-042a-l32",
                 vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l32",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l32",
+                vilnaLine: 35
+              }
+            ]
+          },
+          {
+            id: "yoma-042a-l36",
+            type: "question",
+            speaker: "Gemara",
+            label: "What is excluded?",
+            text: "What does this exclude? 'If you say it excludes gathering its ash and filling water for sanctification', and here the amud ends mid-sentence. Rashi: the question is which acts of the heifer are not disqualified by diverting attention.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l36",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l36",
+                vilnaLine: 37
               }
             ]
           }
@@ -113342,71 +114550,147 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "red heifer laws (parah adumah)",
-          "Yom Kippur avodah sequence",
-          "ritual impurity categories"
+          "On 41b, Rav Dimi reported in the name of R. Yochanan that there are three strips of crimson, for the red heifer, for the goat sent away and for the leper, with weights of ten zuz, two sela and a shekel, but he could not say which weight belongs to which. Ravin then came and explained it in the name of R. Yonatan; his words continue at the top of this amud."
         ],
         misconceptions: [
           {
-            misconception: "The dispute over whether a non-priest may slaughter applies to the Yom Kippur goat sacrifice, since both are discussed together with the crimson thread.",
-            correction: "The non-priest slaughter dispute is specifically about the parah adumah (red heifer); the Yom Kippur goat is a separate rite, linked on this daf only by the shared crimson-thread theme.",
-            correctedByStepId: ""
-          }
-        ],
-        relatedSugyot: [
-          {
-            daf: "41b",
-            sugyaId: "yoma-041b-s01"
-          }
-        ],
-        visualizableElements: [
-          {
-            item: "R. Yochanan contradicting his teacher",
-            type: "person"
+            misconception: "The dispute of Rav and Shmuel about a non-priest's slaughter is only about the red heifer.",
+            correction: "It is about two slaughters, the heifer's and the High Priest's bull's (שחיטת פרה ופרו). Rav invalidates the heifer and validates the bull; Shmuel holds the reverse."
           },
           {
-            item: "parah thread weight 10 zuz vs Yom Kippur thread 2 sela",
+            misconception: "For Shmuel, 'before him' means that Elazar slaughters the heifer himself.",
+            correction: "For Shmuel it means that a non-priest slaughters and Elazar watches (שיהא זר שוחט ואלעזר רואה). It is Rav who, as Rashi explains, says that Elazar slaughters it."
+          },
+          {
+            misconception: "Everyone agrees that the heifer's strip weighs ten zuz.",
+            correction: "R. Yochanan reports that R. Shimon ben Chalafta and the Rabbis disagree about it: one said ten and one said a shekel. R. Yirmeya of Difti says their disagreement is about the goat's strip, not the heifer's."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            item: "The three weights that open the amud: heifer ten zuz, goat sent away two sela, leper a shekel",
             type: "contrast"
+          },
+          {
+            item: "Slaughter by a non-priest: Rav - heifer invalid, High Priest's bull valid; Shmuel - bull invalid, heifer valid",
+            type: "contrast"
+          },
+          {
+            item: "Shmuel's reading of 'before him': a non-priest slaughters the heifer while Elazar watches",
+            type: "action"
           }
         ],
         quizSeeds: [
           {
-            answer: "Two sela.",
-            question: "What was the weight of the crimson thread for the Yom Kippur goat?"
+            question: "How does the Gemara conclude that Rav is the one who invalidates a non-priest's slaughter of the red heifer?",
+            answer: "R. Zeira said that slaughter of the heifer by a non-priest is invalid, and Rav said about it: we learned 'Elazar' and 'statute' about it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l16",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l16",
+                vilnaLine: 18
+              }
+            ]
           },
           {
-            answer: "Because the tanna claimed non-priest parah slaughter is invalid, and R. Yochanan held we have never found non-priest slaughter to be invalid.",
-            question: "Why did R. Yochanan tell the tanna to 'go teach outside'?"
+            question: "The Gemara asks why, for Rav, the heifer should not be valid all the more. What does Rav Shisha son of Rav Idi answer?",
+            answer: "It is like the appearances of leprous marks, which are not a service and still need the priesthood.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l22",
+                vilnaLine: 24
+              }
+            ]
+          },
+          {
+            question: "'Elazar' and 'statute' are written about the heifer. Why does Shmuel still validate its slaughter by a non-priest?",
+            answer: "Because it is written 'he shall slaughter it before him', which means that a non-priest slaughters and Elazar watches.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l25",
+                vilnaLine: 28
+              }
+            ]
+          },
+          {
+            question: "If the rule not to divert attention had been written only about the slaughter, why might one have thought that the burning does not need it?",
+            answer: "Because one could say that slaughter needs it since it is the beginning of the service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-042a-l32",
+                vilnaLine: 33
+              }
+            ]
           }
         ],
-        finalRuling: "The ish iti becomes impure by carrying the goat; he must immerse and wait until nightfall.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "parah adumah",
-          "crimson thread",
-          "ish iti",
-          "people of Jericho",
-          "non-priest slaughter"
+          "red-heifer",
+          "high-priests-bull",
+          "slaughter-by-a-non-priest",
+          "rav-and-shmuel",
+          "strip-weights",
+          "diverting-attention"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "אִישׁ עִתִּי",
-        translit: "ish iti",
-        en: "The designated man who escorts and sends the Azazel goat to the wilderness cliff on Yom Kippur."
+        he: "פָּרָה",
+        translit: "parah",
+        en: "The red heifer. Rashi: it is made only for its ash."
       },
       {
-        he: "פָּרָה אֲדֻמָּה",
-        translit: "parah adumah",
-        en: "Red heifer - a cow whose ashes purify those contaminated by a corpse."
+        he: "פָּרוֹ",
+        translit: "paro",
+        en: "'His bull'. Rashi: the High Priest's bull of Yom Kippur."
       },
       {
-        he: "טְבוּל יוֹם",
-        translit: "tevul yom",
-        en: "One who has immersed in a mikveh but not yet waited until nightfall for full purification."
+        he: "שָׂעִיר הַמִּשְׁתַּלֵּחַ",
+        translit: "sa'ir hamishtaleach",
+        en: "The goat that is sent away; its strip weighs two sela in the statement that opens the amud."
+      },
+      {
+        he: "מְצוֹרָע",
+        translit: "metzora",
+        en: "A leper; his strip weighs a shekel in the statement that opens the amud."
+      },
+      {
+        he: "זָר",
+        translit: "zar",
+        en: "A non-priest. The dispute here is whether his slaughter of the red heifer, or of the High Priest's bull, is valid."
+      },
+      {
+        he: "חוּקָּה",
+        translit: "chukah",
+        en: "'Statute', a word written about both the heifer and the High Priest's bull. Rashi: wherever it is written, it means the matter is indispensable."
+      },
+      {
+        he: "קׇדְשֵׁי בֶּדֶק הַבַּיִת",
+        translit: "kodshei bedek habayit",
+        en: "Things with the sanctity of Temple upkeep. The Gemara says the red heifer is one of them; Rashi: it has only monetary sanctity, not the sanctity of the altar."
+      },
+      {
+        he: "יַסִּיחַ דַּעְתּוֹ",
+        translit: "yasiach daato",
+        en: "Divert his attention. Rav reads 'before him' as saying that Elazar should not do this; Rashi: from guarding the heifer."
       }
     ],
     rashiLines: [
@@ -251532,7 +252816,7 @@ const DAF_CONTENT = {
   "86b": {
     canonicalRef: "Yoma 86b",
     daf: "86b",
-    summary: "Tractate Yoma daf 86b covers: Rabbi Yochanan teaches that repentance overrides even an explicit Torah prohibition; Rabbi Yitzchak contrasts God's readiness to forgive with a human being's reluctance, and Rabbi Meir teaches that one person's repentance can bring merit to the entire world; Rav Yehuda's test for complete repentance and his ruling on publicizing a sin; Rabbi Yosei bar Yehuda on being forgiven three times but not a fourth; a baraita on confession rules, the debate over detailing a sin, and the contrast between Moses and David on disclosing versus concealing wrongdoing.",
+    summary: "The amud opens with sayings that begin 'Great is repentance'. R. Yochanan: it overrides a prohibition of the Torah. R. Yonatan: it brings the redemption near. Reish Lakish: deliberate sins become like unwitting ones, and in another saying like merits, which the Gemara settles as 'here from love, here from fear'. R. Shmuel bar Nachmani in the name of R. Yonatan: it lengthens a person's years. R. Yitzchak reports, in the name of Rabba bar Mari, that a person provoked with words may or may not be appeased, while God is appeased by words for a sin done in secret. R. Meir: because of one individual who repented the whole world is forgiven. Rav Yehuda describes a penitent, and reports Rav's contradiction between two verses about covering sin; one answer is publicized or not publicized, and Rav Nachman's is against a fellow or against God. R. Yosei bar Yehuda: a person is forgiven three times and not the fourth, and a second verse shows that this is said of an individual too. A baraita says that sins confessed on one Yom Kippur are not confessed on another unless he repeated them, and R. Eliezer ben Yaakov calls one who confesses again praiseworthy. R. Yehuda ben Bava requires detailing the sin, and R. Akiva brings 'whose sin is covered'. Moses asked that his wrongdoing be written and David asked that his not be written, with a parable of two women who were lashed. Sayings follow on exposing hypocrites, on the repentance of the utterly wicked, on the ease of the wicked and on authority. Rav's words on going out to judge are given, and Rava's are cut off at the foot of the amud.",
     sugyot: [
       {
         id: "yoma-086b-s01",
@@ -251543,24 +252827,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-086b-l01",
           endLineId: "yoma-086b-l17",
           startVilnaLine: 1,
-          endVilnaLine: 17
+          endVilnaLine: 20
         },
         display: {
-          whats: "R. Yochanan: teshuva is so great it overrides a divine decree",
-          hint: "R. Yochanan declares that teshuva is so powerful it can override even a divine decree of punishment - repentance changes the outcome of divine judgment.",
-          title: "Teshuva Overrides a Divine Decree"
+          title: "Great is repentance: what R. Yochanan, R. Yonatan and Reish Lakish say it does",
+          whats: "A run of sayings, each opening 'Great is repentance' and each with a verse. R. Yochanan: it overrides a prohibition of the Torah. R. Yonatan: it brings the redemption near. Reish Lakish: deliberate sins become for him like unwitting ones. He is also quoted as saying they become like merits, and the two are reconciled: here from love, here from fear. R. Shmuel bar Nachmani in the name of R. Yonatan: it lengthens a person's years.",
+          hint: "If Reish Lakish says that deliberate sins become like unwitting ones, how can he also say that they become like merits?"
         },
         learning: {
-          ahaMoment: "If God's decree responds to your current state, and your current state genuinely changes through teshuva, then the decree can change. Divine justice is not a machine - it is a relationship.",
-          memoryAnchor: "R. Yochanan: teshuva is so great it overrides a divine decree. Genuine change in you produces genuine change in God's response.",
-          learnerQuestion: "Can repentance actually change a divine decree of punishment that has already been pronounced?",
-          coreTension: "Between the apparent finality of a divine decree (God has decided) and the possibility that human repentance can alter what God has already determined.",
-          coreMove: "R. Yochanan declares that teshuva is so powerful it can override a divine decree. This is not a philosophical contradiction but a theological claim about the nature of divine judgment: God's decrees respond to human reality, and genuine change in the human produces genuine change in the divine response.",
+          learnerQuestion: "What does each of these sayings claim that repentance does, and which verse does it bring?",
+          coreTension: "Two sayings are quoted from Reish Lakish. In one, repentance makes deliberate sins like unwitting ones; in the other, it makes them like merits.",
+          coreMove: "The Gemara objects 'Is that so?' and sets Reish Lakish's second saying against his first. It answers 'It is not difficult: here from love, here from fear', so the two sayings speak of two kinds of repentance.",
+          resolution: "The contradiction in Reish Lakish is answered: one saying is about repentance from love, the other about repentance from fear. The words do not spell out which is which; a natural inference, not stated on the page, pairs love with merits and fear with unwitting sins.",
           takeaway: {
             type: "conceptual",
-            text: "R. Yochanan's teaching that teshuva overrides divine decrees reflects the Talmudic theology that divine judgment is relational and responsive - it tracks the human's actual moral state rather than operating as an independent mechanism."
+            text: "In these sayings repentance overrides a prohibition of the Torah, brings the redemption near, changes how deliberate sins are counted, and lengthens a person's years."
           },
-          learningBlocker: "Students may see divine decrees as unchangeable; R. Yochanan's teaching requires understanding divine justice as relational rather than mechanical."
+          ahaMoment: "In 'you have stumbled in your iniquity' the verse calls a deliberate sin a stumbling. Rashi: your iniquity is counted as a stumbling, which is an unwitting act.",
+          learningBlocker: "Learners may take 'overrides a prohibition of the Torah' as a rule for people. The verse R. Yochanan brings speaks of a return to God after straying: 'and you have strayed with many companions, and return to Me, says the Lord'.",
+          memoryAnchor: "Great is repentance: it overrides, it brings near, it changes how sins are counted, it lengthens the years."
         },
         lines: [
           { id: "yoma-086b-l01", kind: "gemara", he: "אָמַר רַבִּי יוֹחָנָן: גְּדוֹלָה תְּשׁוּבָה שֶׁדּוֹחָה אֶת\nלֹא תַעֲשֶׂה שֶׁבַּתּוֹרָה, שֶׁנֶּאֱמַר: ״לֵאמֹר הֵן יְשַׁלַּח\nאִישׁ אֶת אִשְׁתּוֹ וְהָלְכָה מֵאִתּוֹ וְהָיְתָה לְאִישׁ\nאַחֵר הֲיָשׁוּב אֵלֶיהָ עוֹד הֲלֹא חָנוֹף תֶּחֱנַף\nהָאָרֶץ הַהִיא וְאַתְּ זָנִית רֵעִים רַבִּים וְשׁוֹב\nאֵלַי נְאֻם ה׳״.",
@@ -251578,58 +252863,155 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
-            type: "proof",
-            label: "R. Yochanan: repentance overrides a Torah prohibition",
-            speaker: "R. Yochanan",
-            text: "Rabbi Yochanan: great is repentance, for it overrides even a Torah prohibition. A divorced, remarried woman may not return to her first husband (Deuteronomy 24:4); yet 'would you return to Me?' (Jeremiah 3:1) invites Israel, the metaphorical wayward wife, back to God. Repentance overrides the analogous bar.",
+            id: "yoma-086b-l01",
+            type: "claim",
+            label: "R. Yochanan: it overrides a prohibition of the Torah",
+            text: "Great is repentance, for it overrides a prohibition of the Torah. The verse asks: if a man sends away his wife and she goes from him and becomes another man's, may he return to her again? Yet it goes on: 'and you have strayed with many companions, and return to Me, says the Lord'. Rashi names the prohibition: 'her first husband may not'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l01",
                 vilnaLine: 1
-              }
-            ]
-          },
-          {
-            id: "step-02",
-            type: "proof",
-            label: "R. Yonatan: repentance hastens redemption",
-            speaker: "R. Yonatan",
-            text: "Rabbi Yonatan: great is repentance, for it brings the redemption closer - 'a redeemer will come to Zion, and to those who repent from transgression in Jacob' (Isaiah 59:20). The redeemer comes BECAUSE there are penitents in Jacob.",
-            sourceRefs: [
+              },
               {
                 sourceType: "gemara",
-                lineId: "yoma-086b-l06",
+                lineId: "yoma-086b-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l01",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l01",
                 vilnaLine: 6
               }
             ]
           },
           {
-            id: "step-03",
-            type: "analysis",
-            label: "Reish Lakish: sins become errors, or merits",
-            speaker: "Reish Lakish",
-            text: "Reish Lakish: repentance turns intentional sins into unwitting ones - 'you have stumbled in your iniquity' (Hosea 14:2) calls deliberate sin mere stumbling. But he also said repentance turns sins into actual merits ('the wicked who turns... shall live by them'). Resolution: repentance from love turns sins into merits; repentance from fear turns them into unwitting errors.",
+            id: "yoma-086b-l06",
+            type: "claim",
+            label: "R. Yonatan: it brings the redemption near",
+            text: "Great is repentance, for it brings the redemption near, as it is stated: 'A redeemer will come to Zion, and to those who turn from transgression in Jacob'. Why will a redeemer come to Zion? Because of those who turn from transgression in Jacob.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-086b-l09",
+                lineId: "yoma-086b-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l06",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l06",
                 vilnaLine: 9
               }
             ]
           },
           {
-            id: "step-04",
-            type: "resolution",
-            label: "R. Shmuel bar Nachmani: repentance lengthens life",
-            speaker: "R. Shmuel bar Nachmani",
-            text: "Rabbi Shmuel bar Nachmani in Rabbi Yonatan's name: great is repentance, for it lengthens a person's life - 'when the wicked turns from his wickedness... he shall preserve his life' (Ezekiel 18:27).",
+            id: "yoma-086b-l09",
+            type: "claim",
+            label: "Reish Lakish: deliberate sins become like unwitting ones",
+            text: "Great is repentance, for deliberate sins become for him like unwitting ones, as it is stated: 'Return, Israel, to the Lord your God, for you have stumbled in your iniquity'. 'Iniquity' is deliberate, and yet the verse calls it a stumbling.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l13",
+            type: "objection",
+            label: "But Reish Lakish said: like merits",
+            text: "Is that so? Did Reish Lakish not say: great is repentance, for deliberate sins become for him like merits, as it is stated: 'When the wicked man turns from his wickedness and does justice and righteousness, by them he shall live'? Rashi on 'by them': for everything he did, even for the transgressions.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 15
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 16
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l16",
+            type: "answer",
+            label: "Here from love, here from fear",
+            text: "It is not difficult: here it is repentance from love, here it is repentance from fear.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 17
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l17",
+            type: "claim",
+            label: "R. Shmuel bar Nachmani: it lengthens a person's years",
+            text: "R. Shmuel bar Nachmani said in the name of R. Yonatan: great is repentance, for it lengthens a person's years, as it is stated: 'When the wicked man turns from his wickedness, he shall surely live'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l17",
-                vilnaLine: 17
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l17",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l17",
+                vilnaLine: 20
               }
             ]
           }
@@ -251637,41 +253019,99 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background knowledge of R. Yochanan context",
-          "Understanding of Yom Kippur halachic framework"
+          "Background from 86a: that amud already brings sayings that open 'Great is repentance', among them R. Levi's, that it reaches the Throne of Glory. The sayings here carry that series on."
         ],
         misconceptions: [
           {
-            misconception: "Repentance always converts a person's sins into merits.",
-            correction: "Only repentance from love turns sins into merits. Repentance from fear downgrades intentional sins to unwitting errors but does not convert them into merits.",
-            correctedByStepId: "step-03"
+            misconception: "Reish Lakish's two sayings are left as a contradiction.",
+            correction: "The Gemara answers that they are not in conflict: here from love, here from fear."
+          },
+          {
+            misconception: "R. Yochanan says that repentance cancels a decree of punishment.",
+            correction: "His words are that it overrides a prohibition of the Torah, and his verse is about a man returning to a wife who has been another man's."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            type: "action",
-            item: "R. Yochanan: teshuva is so great it overrides a di"
+            item: "Each 'Great is repentance' saying with its speaker: overrides a prohibition of the Torah (R. Yochanan); brings the redemption near (R. Yonatan); deliberate sins like unwitting ones, or like merits (Reish Lakish); lengthens a person's years (R. Shmuel bar Nachmani in the name of R. Yonatan)",
+            type: "table"
+          },
+          {
+            item: "The two sayings of Reish Lakish, like unwitting sins and like merits, with the answer 'here from love, here from fear'",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "How does Reish Lakish reconcile his two statements that repentance turns sins into unwitting errors and into merits?",
-            answer: "Repentance from love transforms intentional sins into merits; repentance from fear transforms them into unwitting errors. The motivation determines how fully the past is reframed."
+            question: "How does the Gemara reconcile the two sayings of Reish Lakish?",
+            answer: "They speak of two kinds of repentance: here from love, here from fear.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l09",
+                vilnaLine: 17
+              }
+            ]
           },
           {
-            question: "What prohibition does Rabbi Yochanan say repentance overrides, and from which verse?",
-            answer: "The bar on a remarried divorcee returning to her first husband (Deuteronomy 24:4). Yet Jeremiah 3:1 invites Israel, the metaphorical wayward wife, back to God, showing repentance overrides the analogous prohibition."
+            question: "What does R. Yochanan say that repentance overrides, and what case does his verse describe?",
+            answer: "A prohibition of the Torah. The verse describes a man who sends away his wife, and she becomes another man's; it asks whether he may return to her again.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l01",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l01",
+                vilnaLine: 4
+              }
+            ]
+          },
+          {
+            question: "According to R. Yonatan, why will a redeemer come to Zion?",
+            answer: "Because of those who turn from transgression in Jacob.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l06",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l06",
+                vilnaLine: 9
+              }
+            ]
           }
         ],
-        finalRuling: "Rabbi Yochanan teaches that repentance is so powerful it overrides even an explicit Torah prohibition, the law barring a divorced and remarried woman from returning to her first husband, since God nonetheless invites Israel, likened to that woman, to return to Him.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "R. Yochanan",
-          "teshuva",
-          "divine decree",
-          "repentance power"
+          "repentance",
+          "torah-prohibition",
+          "redemption",
+          "reish-lakish",
+          "love-and-fear",
+          "length-of-years"
         ],
         review: "draft"
       },
@@ -251684,24 +253124,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-086b-l20",
           endLineId: "yoma-086b-l26",
           startVilnaLine: 20,
-          endVilnaLine: 26
+          endVilnaLine: 28
         },
         display: {
-          whats: "Rabbi Yitzchak, in the name of Rabba bar Mari, contrasts God's readiness to forgive with a human being's reluctance, and Rabbi Meir teaches that one person's repentance can bring merit to the entire world",
-          hint: "How does Rabbi Yitzchak show that God's standard for accepting repentance is more lenient than a human being's, and what does Rabbi Meir say happens when just one person truly repents?",
-          title: "God's Forgiveness Exceeds Human Forgiveness"
+          title: "Appeasing a person and appeasing God; R. Meir on one who repents",
+          whats: "R. Yitzchak reports what they say in the West in the name of Rabba bar Mari: God's way is not like the way of flesh and blood. When one person provokes another with words, it is doubtful whether the other will be appeased, and doubtful whether words will do it. When a person sins in secret, God is appeased by words, counts it as a favor, and the verse counts it as if he had offered bulls. A baraita brings R. Meir: because of one individual who repented, the whole world is forgiven.",
+          hint: "When someone has been provoked with words, what is in doubt, and what does the verse 'Take with you words' say about God?"
         },
         learning: {
-          ahaMoment: "Divine forgiveness isn't merely generous, it operates on an entirely different standard than human forgiveness: a person may withhold forgiveness even after being appeased, but God is appeased by words alone and even credits the act as a sacrifice.",
-          memoryAnchor: "Rabbi Yitzchak: a human, once wronged, may stay unappeased even after words and gifts; God is appeased by words alone, and Scripture counts them as though bulls were offered.",
-          learnerQuestion: "What does R. Yitzchak mean by advising people to 'cancel their evil decree' before the New Year?",
-          coreTension: "Between how a human being who has been wronged typically responds to an apology, which may or may not restore the relationship, and how God responds to sincere repentance for a private sin.",
-          coreMove: "Rabbi Yitzchak, citing Rabba bar Mari, builds an escalating contrast: a human may remain unappeased even after being offered much more than words; God, by contrast, is appeased by words alone for a sin committed in private, treats the return as a favor done to Him, and Scripture credits it as though the penitent had offered sacrifices. Rabbi Meir then extends the stakes further: because of one individual's repentance, the whole world is forgiven.",
+          learnerQuestion: "How is God's way of being appeased unlike the way of flesh and blood?",
+          coreTension: "With flesh and blood there are two doubts: whether he will be appeased at all, and, if he will, whether by words. With God, for a sin done in secret, the verse says 'Take with you words and return to the Lord'.",
+          coreMove: "The saying about God climbs in steps, each with a verse. He is appeased by words. Not only that, He counts it as a favor. Not only that, the verse counts it as if he had offered bulls. And lest you say these are obligatory bulls, the verse says 'I will love them freely'.",
+          resolution: "The saying ends with the word 'freely', which rules out obligatory bulls. R. Meir's baraita then uses the same verse, reading 'from him' as the one individual who repented.",
           takeaway: {
             type: "conceptual",
-            text: "Sincere repentance functions on a scale beyond ordinary human relationships: God accepts mere words as full atonement, and the merit of a single person's repentance is described as reaching the entire world."
+            text: "Rabba bar Mari's contrast: with flesh and blood it is doubtful whether words will appease, while for a sin done in secret God is appeased by words. R. Meir: for one individual who repented, the whole world is forgiven."
           },
-          learningBlocker: "Students may assume repentance before God works the same way as making amends with a person, requiring proportional restitution; Rabbi Yitzchak's contrast shows God's standard is categorically more forgiving, accepting words alone even for what a human would need far more to forgive."
+          ahaMoment: "'I will heal their backsliding, I will love them freely' serves both teachings here. The first reads the word 'freely', and R. Meir reads the end of the verse, 'from him' and not 'from them'.",
+          learningBlocker: "Learners may hear that people are never appeased by words. The saying puts it as a doubt: perhaps he is appeased by words, perhaps he is not.",
+          memoryAnchor: "Flesh and blood: doubt upon doubt. God: words, a favor, bulls, freely."
         },
         lines: [
           { id: "yoma-086b-l20", kind: "gemara", he: "אָמַר רַבִּי יִצְחָק: אָמְרִי\nבְּמַעְרְבָא מִשְּׁמֵיהּ דְּרַבָּה בַּר מָרִי: בֹּא וּרְאֵה\nשֶׁלֹּא כְּמִדַּת הַקָּדוֹשׁ בָּרוּךְ הוּא מִדַּת בָּשָׂר וָדָם: מִדַּת בָּשָׂר וָדָם, מַקְנִיט אֶת חֲבֵירוֹ בִּדְבָרִים — סָפֵק מִתְפַּיֵּיס\nהֵימֶנּוּ, סָפֵק אֵין מִתְפַּיֵּיס הֵימֶנּוּ. וְאִם תֹּאמַר מִתְפַּיֵּיס הֵימֶנּוּ — סָפֵק מִתְפַּיֵּיס בִּדְבָרִים, סָפֵק אֵין מִתְפַּיֵּיס בִּדְבָרִים,",
@@ -251716,44 +253157,89 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
-            type: "case",
-            label: "God is unlike a human you have wronged",
-            speaker: "R. Yitzchak",
-            text: "Rabbi Yitzchak, citing the West in the name of Rabba bar Mari: a human you insult may or may not be appeased, and even if appeased, perhaps not by words alone - you may need much more. God's measure is different.",
+            id: "yoma-086b-l20",
+            type: "claim",
+            label: "Flesh and blood: perhaps appeased, perhaps not",
+            text: "R. Yitzchak: they say in the West in the name of Rabba bar Mari, come and see that the way of the Holy One, Blessed be He, is not like the way of flesh and blood. With flesh and blood, if one provokes his fellow with words, it is doubtful whether the fellow will be appeased; and if you say he will be, it is doubtful whether he will be appeased by words.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l20",
                 vilnaLine: 20
-              }
-            ]
-          },
-          {
-            id: "step-02",
-            type: "analysis",
-            label: "God is appeased by words alone",
-            speaker: "Gemara",
-            text: "For a private transgression against God, He is appeased by mere words - 'take with you words and return to God' (Hosea 14:3). More: He treats it as a favor done to Him ('accept that which is good'), credits it as if one offered bulls ('the offering of our lips'), and lest you think only obligatory bulls, 'I will love them freely' - it is reckoned as a freewill offering.",
-            sourceRefs: [
+              },
               {
                 sourceType: "gemara",
-                lineId: "yoma-086b-l23",
+                lineId: "yoma-086b-l20",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l20",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l20",
                 vilnaLine: 23
               }
             ]
           },
           {
-            id: "step-03",
-            type: "resolution",
-            label: "One penitent can save the world",
-            speaker: "R. Meir",
-            text: "Rabbi Meir: great is repentance, for the whole world is forgiven on account of one individual who repents - 'I will love them freely, for My anger has turned away from him' (Hosea 14:5). It says 'from him,' not 'from them': because that one repented, everyone is healed.",
+            id: "yoma-086b-l23",
+            type: "claim",
+            label: "God is appeased by words, and more",
+            text: "The same saying goes on: with the Holy One, Blessed be He, when a person commits a transgression in secret, He is appeased by words, as it is stated: 'Take with you words and return to the Lord'. Not only that, He counts it as a favor, as it is stated: 'and take good'. Not only that, the verse counts it as if he had offered bulls, as it is stated: 'and let us pay for bulls with our lips'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l23",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l23",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l23",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l26a",
+            type: "answer",
+            label: "Not obligatory bulls",
+            text: "Lest you say obligatory bulls, the verse states: 'I will heal their backsliding, I will love them freely'. Rashi: a freewill offering is accepted with more favor than an obligatory one.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l23",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l26b",
+            type: "claim",
+            label: "R. Meir: the whole world is forgiven for one",
+            text: "A baraita: R. Meir would say, great is repentance, for because of one individual who repented the whole world is forgiven, as it is stated: 'I will heal their backsliding, I will love them freely, for My anger has turned back from him'. It does not say 'from them' but 'from him'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l26",
                 vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l26",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l26",
+                vilnaLine: 28
               }
             ]
           }
@@ -251763,37 +253249,75 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "Appeasing God for a private sin requires the same effort as appeasing an offended person.",
-            correction: "Unlike a human, who may refuse or demand more than words, God is appeased for a private sin by words alone, and even credits the repentance as a freewill offering.",
-            correctedByStepId: "step-02"
+            misconception: "The verse counts words of return as the obligatory bulls a person owes.",
+            correction: "The saying rules this out: 'lest you say obligatory bulls, the verse states: I will love them freely'."
+          },
+          {
+            misconception: "R. Meir says that only the one who repented is forgiven.",
+            correction: "He says the whole world is forgiven because of the one individual who repented."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            type: "action",
-            item: "Rabbi Yitzchak's contrast between human and divine forgiveness, and Rabbi Meir's one-penitent teaching"
+            item: "One who provokes his fellow with words: doubtful whether he will be appeased, and doubtful whether by words. One who sins in secret: God is appeased by words",
+            type: "contrast"
+          },
+          {
+            item: "The steps about God: appeased by words, counts it as a favor, as if he had offered bulls, and not obligatory bulls ('I will love them freely')",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the central contrast Rabbi Yitzchak draws between God and a human you have wronged?",
-            answer: "A wronged human may refuse to be appeased, or may demand more than words. God, for a private sin against Him, is appeased by words alone and even treats the repentance as a favor and a freewill offering."
+            question: "What two doubts are raised about a person who was provoked with words?",
+            answer: "Whether he will be appeased at all, and, if he will be, whether he will be appeased by words.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l20",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l20",
+                vilnaLine: 23
+              }
+            ]
           },
           {
-            question: "What does Rabbi Meir derive from 'My anger has turned away from him' (singular)?",
-            answer: "That the entire world can be forgiven because of one individual who repents. The verse says 'from him,' not 'from them,' teaching that one person's repentance brings healing to all."
+            question: "Why does the saying bring 'I will love them freely' after 'let us pay for bulls with our lips'?",
+            answer: "So that you do not say that it counts as obligatory bulls.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l23",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            question: "Which word does R. Meir's teaching rest on?",
+            answer: "'From him': the verse does not say 'from them', so the forgiveness of the whole world comes because of one individual.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l26",
+                vilnaLine: 28
+              }
+            ]
           }
         ],
-        finalRuling: "For a private sin against God, mere words of repentance suffice as full atonement, more readily than a human being would forgive an offense even after receiving much more than words; and the merit of a single individual's genuine repentance is described as bringing forgiveness to the whole world.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "divine-forgiveness",
-          "rabbi-yitzchak",
-          "rabbi-meir",
-          "teshuva",
-          "one-penitent"
+          "repentance",
+          "appeasement",
+          "flesh-and-blood",
+          "words",
+          "freewill-offering",
+          "rabbi-meir"
         ],
         review: "draft"
       },
@@ -251806,24 +253330,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-086b-l28",
           endLineId: "yoma-086b-l29",
           startVilnaLine: 28,
-          endVilnaLine: 29
+          endVilnaLine: 32
         },
         display: {
-          whats: "Rav Yehuda defines complete repentance as resisting the identical temptation a second time, and rules on when a sin should be publicized versus kept private",
-          hint: "What test does Rav Yehuda propose to prove that a person's repentance is genuine, and how does he resolve the apparent contradiction between hiding a sin and confessing it openly?",
-          title: "The Proof of Complete Repentance"
+          title: "Who is a penitent, and may a sin stay covered?",
+          whats: "What is a penitent (baal teshuva) like? Rav Yehuda: for instance, one to whose hand a matter of transgression came a first time and a second time, and he was saved from it. He pointed to the same woman, the same time, the same place. Rav Yehuda then reports a contradiction that Rav raised between 'Fortunate is he whose sin is covered' and 'He who covers his transgressions will not succeed'. One answer: a publicized sin and a sin that is not publicized. Rav Zutra bar Toviya in the name of Rav Nachman gives another: sins between a person and his fellow, and sins between a person and God.",
+          hint: "One verse praises the person whose sin is covered, and another says that one who covers his transgressions will not succeed. How can both stand?"
         },
         learning: {
-          ahaMoment: "Repentance isn't proven by regret or resolution alone, it is proven only when the identical opportunity to sin recurs and is refused; until that moment recurs, the repentance remains untested.",
-          memoryAnchor: "Rav Yehuda's test: same woman, same time, same place, and this time he resists. That is what proves teshuva is complete.",
-          learnerQuestion: "What specific behaviors constitute chilul Hashem for a Torah scholar?",
-          coreTension: "Between two verses that seem to contradict: 'fortunate is he whose sin is hidden' favors concealment, while 'he who conceals his transgressions shall not prosper' favors disclosure.",
-          coreMove: "Rav Yehuda first defines proof of complete repentance as resisting the exact same temptation under the exact same conditions that led to the original sin. He then resolves the apparent contradiction about publicizing sin: a sin that is already publicly known should have its repentance publicized too, while a private sin should stay private; Rav Nachman adds that sins against another person should be made public so the community can press the offender's victim to forgive, while sins against God alone need not be publicized.",
+          learnerQuestion: "What is a penitent like, and when is it good for a sin to stay covered?",
+          coreTension: "'Fortunate is he whose transgression is forgiven, whose sin is covered' stands against 'He who covers his transgressions will not succeed'.",
+          coreMove: "Each answer gives the two verses two different cases. In Rav's contradiction the answer is whether the sin is publicized. Rav Nachman's answer is whether the sin is against a fellow person or against God.",
+          resolution: "The contradiction is answered in two ways, and the Gemara does not decide between them.",
           takeaway: {
-            type: "legal_principle",
-            text: "Whether a confessed sin should be publicized depends on whether the sin itself was already public and on whom it wronged, not on a single blanket rule."
+            type: "conceptual",
+            text: "The two verses about covering a sin are given different cases: publicized or not publicized, or, for Rav Nachman, between a person and his fellow or between a person and God."
           },
-          learningBlocker: "Students may see 'fortunate is he whose sin is hidden' and 'he who conceals shall not prosper' as flatly contradictory; Rav Yehuda's resolution shows both verses apply, each to a different case, already-public sins versus private ones."
+          ahaMoment: "Rashi explains each side. For a publicized sin it is better that he admit it and be ashamed and not deny it. For a sin that is not publicized he should not reveal it, because a sin done in public lessens the honor of Heaven.",
+          learningBlocker: "Learners may join the two answers into one rule. Rav Nachman's 'here ... here' is a second way to settle the same two verses.",
+          memoryAnchor: "Same woman, same time, same place, and he was saved."
         },
         lines: [
           { id: "yoma-086b-l28", kind: "gemara", he: "הֵיכִי דָּמֵי בַּעַל תְּשׁוּבָה? אָמַר רַב יְהוּדָה: כְּגוֹן שֶׁבָּאת לְיָדוֹ דְּבַר עֲבֵירָה פַּעַם\nרִאשׁוֹנָה וּשְׁנִיָּה וְנִיצַּל הֵימֶנָּה. מַחְוֵי רַב יְהוּדָה: בְּאוֹתָהּ אִשָּׁה, בְּאוֹתוֹ פֶּרֶק, בְּאוֹתוֹ מָקוֹם.",
@@ -251835,11 +253360,10 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
+            id: "yoma-086b-l28a",
             type: "question",
-            label: "What proves repentance is complete?",
-            speaker: "Rav Yehuda",
-            text: "What demonstrates complete repentance? Rav Yehuda: when the same temptation comes to a person's hand a first and second time and he resists. He illustrated: the same woman, same time, same place as the original sin, everything aligned - and this time he overcomes his urge. That proves the repentance is real.",
+            label: "What is a penitent like?",
+            text: "The Gemara asks: what is a penitent like (היכי דמי בעל תשובה)?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -251849,16 +253373,74 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-02",
-            type: "analysis",
-            label: "When to publicize a sin",
-            speaker: "Rav / Rav Nachman",
-            text: "Rav Yehuda cited a contradiction: 'fortunate is he whose sin is hidden' (Psalms 32:1) versus 'he who conceals his transgressions shall not prosper' (Proverbs 28:13). Resolution: a publicized sin should have its repentance publicized too; a private sin should not be publicized. Rav Zutra (Rav Nachman): sins against another person should be made public so people can press the victim to forgive; sins against God need not be publicized.",
+            id: "yoma-086b-l28b",
+            type: "answer",
+            label: "Rav Yehuda: it came to his hand and he was saved",
+            text: "Rav Yehuda: for instance, a matter of transgression came to his hand a first time and a second time, and he was saved from it. Rashi: he had already stumbled in it. Rav Yehuda pointed: with the same woman, at the same time, in the same place.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l28",
+                vilnaLine: 29
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l29",
+            type: "objection",
+            label: "Rav sets two verses against each other",
+            text: "Rav Yehuda said that Rav raised a contradiction. It is written: 'Fortunate is he whose transgression is forgiven, whose sin is covered', and it is written: 'He who covers his transgressions will not succeed'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l29",
                 vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l29",
+                vilnaLine: 30
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l30",
+            type: "answer",
+            label: "Publicized or not publicized",
+            text: "It is not difficult: this is a publicized sin, and that is a sin that is not publicized. Rashi: with a publicized sin it is better that he admit it and be ashamed and not deny it; with one that is not publicized, he should not reveal his sin.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l29",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l29",
+                vilnaLine: 31
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l31",
+            type: "answer",
+            label: "Rav Nachman: against a fellow, or against God",
+            text: "Rav Zutra bar Toviya said in the name of Rav Nachman: here it is transgressions between a person and his fellow, here it is transgressions between a person and God. Rashi on the first: he should reveal it to many, so that they will ask of the other to forgive him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l29",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l29",
+                vilnaLine: 32
               }
             ]
           }
@@ -251868,37 +253450,85 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "All sins should be confessed publicly, or all kept private.",
-            correction: "The Gemara distinguishes: a public sin or one against another person warrants public repentance, while a private sin against God should be kept hidden.",
-            correctedByStepId: "step-02"
+            misconception: "'Fortunate is he whose sin is covered' means that every sin should be hidden.",
+            correction: "Another verse says 'He who covers his transgressions will not succeed', and the answers here give each verse its own case."
+          },
+          {
+            misconception: "The answer about publicized sins is Rav Nachman's.",
+            correction: "It is the answer to the contradiction that Rav raised, as Rav Yehuda reports. Rav Nachman's distinction is between sins against a fellow and sins against God."
           }
         ],
-        relatedSugyot: [],
+        relatedSugyot: [
+          {
+            daf: "86b",
+            sugyaId: "yoma-086b-s05"
+          }
+        ],
         visualizableElements: [
           {
-            type: "action",
-            item: "Rav Yehuda's test for complete repentance and his ruling on publicizing a sin"
+            item: "The two verses and the two answers: publicized or not publicized (on Rav's contradiction), and between a person and his fellow or between a person and God (Rav Nachman)",
+            type: "table"
+          },
+          {
+            item: "Rav Yehuda's example: the same woman, the same time and the same place, and he was saved from the transgression",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "By Rav Yehuda's standard, what proves a person's repentance is complete?",
-            answer: "Facing the very same temptation - same person, same time, same place as the original sin - and resisting it. Overcoming the identical situation proves the repentance is genuine."
+            question: "What does Rav Yehuda's example of a penitent describe?",
+            answer: "A matter of transgression came to his hand a first time and a second time and he was saved from it: with the same woman, at the same time, in the same place.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l28",
+                vilnaLine: 29
+              }
+            ]
           },
           {
-            question: "When should one publicize a sin, and when keep it private?",
-            answer: "A sin already public, or one committed against another person, should have its repentance publicized (so people can urge the victim to forgive). A private sin against God should not be publicized, per 'fortunate is he whose sin is hidden.'"
+            question: "How does Rav Nachman settle the two verses?",
+            answer: "One is about transgressions between a person and his fellow, and the other about transgressions between a person and God.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l29",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l29",
+                vilnaLine: 32
+              }
+            ]
+          },
+          {
+            question: "According to Rashi, why should one reveal a sin against a fellow person to many?",
+            answer: "So that they will ask the other person to forgive him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l29",
+                vilnaLine: 31
+              }
+            ]
           }
         ],
-        finalRuling: "A person's repentance is proven complete only when the same temptation, under the same conditions as the original sin, recurs and is resisted; and whether a confessed sin should be publicized depends on whether it was already publicly known and on whom it wronged, not on a single blanket rule.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "proof-of-repentance",
+          "baal-teshuva",
           "rav-yehuda",
-          "publicizing-sin",
-          "confession",
-          "teshuva"
+          "publicized-sin",
+          "covered-sin",
+          "sins-against-a-fellow",
+          "sins-against-god"
         ],
         review: "draft"
       },
@@ -251911,24 +253541,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-086b-l32",
           endLineId: "yoma-086b-l34",
           startVilnaLine: 32,
-          endVilnaLine: 34
+          endVilnaLine: 36
         },
         display: {
-          whats: "R. Yosei bar Yehuda: baalei teshuva and their elevated standing",
-          hint: "R. Yosei bar Yehuda teaches that baalei teshuva (penitents) have an especially elevated standing - in some ways they stand higher than the completely righteous.",
-          title: "Baalei Teshuva: Elevated Beyond the Righteous"
+          title: "Forgiven three times and not the fourth",
+          whats: "A baraita of R. Yosei bar Yehuda: a person commits a transgression a first time and is forgiven, a second time and is forgiven, a third time and is forgiven; the fourth time he is not forgiven. He brings 'For three transgressions of Israel, and for four I will not turn it back', and 'God does all these things twice, three times, with a man'. The Gemara asks why the second verse is needed: so that you do not say this holds for a community but not for an individual.",
+          hint: "If the verse about the transgressions of Israel already speaks of three and four, why is a second verse brought?"
         },
         learning: {
-          ahaMoment: "The elevation comes from the return, not the sin. The baal teshuva knows from experience what it cost them to return, and that knowledge is a form of intimacy with God unavailable to those who never had to fight their way back.",
-          memoryAnchor: "Baal teshuva stands where the perfectly righteous cannot reach: the depth of return exceeds the depth of constancy.",
-          learnerQuestion: "In what sense do penitents (baalei teshuva) have higher standing than those who were never sinful?",
-          coreTension: "Between the intuition that those who never sinned are 'more righteous' and R. Yosei bar Yehuda's teaching that baalei teshuva actually stand higher in some respect.",
-          coreMove: "R. Yosei bar Yehuda teaches that baalei teshuva reach a place that even the entirely righteous cannot attain, because the depth of the return process - the shattering and rebuilding - produces a relationship to God that the never-tested cannot access. The difficulty of return is itself the elevation.",
+          learnerQuestion: "How many times is a person forgiven for a transgression, and why are two verses brought?",
+          coreTension: "The first verse speaks of 'the transgressions of Israel', so one might say that the teaching holds for a community and not for an individual.",
+          coreMove: "The Gemara asks 'What is \"and it says\"?', that is, why add a verse. It answers that the second verse, 'twice, three times, with a man', shows that it holds for an individual too.",
+          resolution: "The question about the second verse is answered. The closing words repeat that from here on he is not forgiven, with the verse 'and for four I will not turn it back'.",
           takeaway: {
-            type: "conceptual",
-            text: "Baalei teshuva reach a level inaccessible to those who never sinned because the depth of the return process - having fallen and chosen to rise - creates a quality of relationship with God that comes only through the experience of genuine return."
+            type: "derivation_principle",
+            text: "R. Yosei bar Yehuda teaches that a person is forgiven the first, second and third time and not the fourth, and the verse 'with a man' shows that this is said of an individual as well as a community."
           },
-          learningBlocker: "Students may find this counterintuitive - why should sinners have an advantage? The key is that it is not the sin but the return that produces the elevation."
+          ahaMoment: "The second verse is brought for its last words, 'with a man': they answer the thought that only a community is meant.",
+          learningBlocker: "Learners may think the second verse is where the limit of the fourth time comes from. That limit is in 'and for four I will not turn it back'; the second verse adds that an individual is included.",
+          memoryAnchor: "First, second, third: forgiven. Fourth: not forgiven. 'With a man': an individual too."
         },
         lines: [
           { id: "yoma-086b-l32", kind: "gemara", he: "תַּנְיָא, רַבִּי יוֹסֵי בַּר יְהוּדָה אוֹמֵר: אָדָם עוֹבֵר עֲבֵירָה פַּעַם רִאשׁוֹנָה — מוֹחֲלִין לוֹ,\nשְׁנִיָּה — מוֹחֲלִין לוֹ, שְׁלִישִׁית — מוֹחֲלִין לוֹ, רְבִיעִית — אֵין מוֹחֲלִין לוֹ, שֶׁנֶּאֱמַר: ״כֹּה אָמַר ה׳ עַל שְׁלֹשָׁה פִּשְׁעֵי יִשְׂרָאֵל וְעַל\nאַרְבָּעָה לֹא אֲשִׁיבֶנּוּ״, (וְנֶאֱמַר:) ״הֵן כׇּל אֵלֶּה יִפְעַל אֵל פַּעֲמַיִם שָׁלֹשׁ עִם גָּבֶר״.",
@@ -251940,25 +253571,33 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
-            type: "case",
-            label: "Forgiven three times, not the fourth",
-            speaker: "R. Yosei bar Yehuda",
-            text: "Rabbi Yosei bar Yehuda: a person who transgresses is forgiven a first, second, and third time, but not the fourth - 'for three transgressions of Israel, but for four I will not reverse it' (Amos 2:6). Repeated, unrepented sin eventually exhausts forgiveness.",
+            id: "yoma-086b-l32",
+            type: "claim",
+            label: "R. Yosei bar Yehuda: three times, not the fourth",
+            text: "A baraita: R. Yosei bar Yehuda says, a person commits a transgression a first time, he is forgiven; a second time, he is forgiven; a third time, he is forgiven; a fourth time, he is not forgiven. As it is stated: 'Thus said the Lord: for three transgressions of Israel, and for four I will not turn it back', and it is stated: 'God does all these things twice, three times, with a man'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l32",
                 vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l32",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l32",
+                vilnaLine: 34
               }
             ]
           },
           {
-            id: "step-02",
-            type: "analysis",
-            label: "Why the second proof-verse?",
-            speaker: "Gemara",
-            text: "The Gemara asks why a second verse ('all these things God does twice or three times with a man,' Job 33:29) was needed. Answer: lest you think God's patience for three offenses applies only to a community and not to an individual, the Job verse extends it to the individual too. After that, forgiveness ceases.",
+            id: "yoma-086b-l34a",
+            type: "question",
+            label: "Why the second verse?",
+            text: "The Gemara asks: what is 'and it says'?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -251966,46 +253605,97 @@ const DAF_CONTENT = {
                 vilnaLine: 34
               }
             ]
+          },
+          {
+            id: "yoma-086b-l34b",
+            type: "answer",
+            label: "So that you do not say: a community, not an individual",
+            text: "Lest you say that this holds for a community but not for an individual, come and hear: 'God does all these things twice, three times, with a man'. From here on he is not forgiven, as it is stated: 'For three transgressions of Israel, and for four I will not turn it back'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l34",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l34",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l34",
+                vilnaLine: 36
+              }
+            ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [
-          "Background knowledge of baalei teshuva context",
-          "Understanding of Yom Kippur halachic framework"
-        ],
+        prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "God's threefold patience applies only to the nation as a whole.",
-            correction: "The Job verse ('twice or three times with a man') extends the same threefold patience to an individual, after which forgiveness for the unrepented sin ceases.",
-            correctedByStepId: "step-02"
+            misconception: "The teaching applies only to a community, because the verse says 'the transgressions of Israel'.",
+            correction: "The Gemara rejects this with the second verse: 'twice, three times, with a man'."
+          },
+          {
+            misconception: "A person is not forgiven once he commits a transgression a third time.",
+            correction: "R. Yosei bar Yehuda says that the third time he is forgiven; it is the fourth time that he is not forgiven."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            type: "action",
-            item: "R. Yosei bar Yehuda: baalei teshuva and their elev"
+            item: "First time forgiven, second time forgiven, third time forgiven, fourth time not forgiven",
+            type: "sequence"
+          },
+          {
+            item: "The two verses: 'three transgressions of Israel' (a community) and 'twice, three times, with a man' (an individual)",
+            type: "comparison"
           }
         ],
         quizSeeds: [
           {
-            question: "How many times is a repeat transgressor forgiven according to Rabbi Yosei bar Yehuda, and what is the source?",
-            answer: "Three times; not the fourth. From 'for three transgressions of Israel, but for four I will not reverse it' (Amos 2:6)."
+            question: "According to R. Yosei bar Yehuda, which time is a person not forgiven?",
+            answer: "The fourth. The first, second and third time he is forgiven.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l32",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l32",
+                vilnaLine: 33
+              }
+            ]
           },
           {
-            question: "Why does the Gemara cite the second verse from Job (33:29)?",
-            answer: "To extend the three-chances principle from a community to an individual. Without it, one might think only a community gets three forgivenesses; Job's 'with a man' shows the same applies to an individual."
+            question: "What would one have said without the verse 'twice, three times, with a man'?",
+            answer: "That the teaching holds for a community but not for an individual.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l34",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l34",
+                vilnaLine: 35
+              }
+            ]
           }
         ],
-        finalRuling: "Rabbi Yosei bar Yehuda teaches that a person who repeats the same sin is forgiven the first, second, and third time, but not the fourth, and the Gemara extends this pattern of limited forgiveness to an individual, not only to the community.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "baalei teshuva",
-          "R. Yosei bar Yehuda",
-          "penitents",
-          "elevation"
+          "forgiveness",
+          "three-times",
+          "rabbi-yosei-bar-yehuda",
+          "community-and-individual"
         ],
         review: "draft"
       },
@@ -252021,21 +253711,22 @@ const DAF_CONTENT = {
           endVilnaLine: 53
         },
         display: {
-          whats: "A baraita on not re-confessing already-forgiven sins, the debate over whether to specify the sin in confession, and the contrasting examples of Moses and David on disclosing versus concealing wrongdoing",
-          hint: "Why does the baraita say a forgiven sin should not be confessed again the next Yom Kippur unless it was repeated, and how do Moses and David model two different approaches to disclosing one's own wrongdoing?",
-          title: "Rules of Confession: Re-Confessing, Detailing Sin, and Moses vs. David"
+          title: "Confessing again, naming the sin, Moses and David, and sayings on hypocrites and authority",
+          whats: "A baraita: sins confessed on this Yom Kippur are not confessed on another, unless he repeated them. R. Eliezer ben Yaakov calls one who confesses them again all the more praiseworthy. R. Yehuda ben Bava says one must detail the sin; R. Akiva answers with 'whose sin is covered'. Two good leaders arose for Israel: Moses asked that his wrongdoing be written, and David asked that his not be written, with a parable of two women who were lashed. Then come sayings on exposing hypocrites, on the repentance of the utterly wicked, on the ease of the wicked and on authority, and what Rav would say when he went out to judge. Rava's words are cut off at the foot of the amud.",
+          hint: "Is one who confesses again a sin he has confessed and not repeated like a dog that returns to its vomit, or is he praiseworthy?"
         },
         learning: {
-          ahaMoment: "Confession has its own internal logic distinct from the sin itself: whether to repeat a confession, whether to name the sin, and whether to conceal or disclose it all depend on factors like recurrence and audience, not on the severity of the sin alone.",
-          memoryAnchor: "Baraita: don't re-confess a forgiven sin unless repeated; Rabbi Yehuda ben Bava says detail it, like Moses; Rabbi Akiva says don't, like David; the two women's parable explains why Moses chose disclosure.",
-          learnerQuestion: "What does the Tosefta teach about transgressions against teachers and communal forms of chilul Hashem?",
-          coreTension: "Between Moses, who asked that his sin be recorded explicitly, and David, who asked that his be concealed, both drawing on real values, transparency versus a preference for hidden sin.",
-          coreMove: "The baraita first rules that a sin already forgiven need not be re-confessed unless repeated. It then debates whether confession must specify the sin, contrasting Moses, who named his, with the general preference for concealment. The parable of the two flogged women resolves the contrast: the one convicted of a lesser-looking offense asks for publicity so onlookers don't assume the worse, and Moses similarly wanted his actual, lesser sin publicized so people would not suspect him of the community's graver sins, the golden calf or the spies.",
+          learnerQuestion: "Should a sin already confessed be confessed again, and must a confession name the sin?",
+          coreTension: "Two disputes about confession. The baraita applies 'as a dog that returns to its vomit' to one who confesses again without having repeated the sin, and R. Eliezer ben Yaakov calls him praiseworthy. R. Yehuda ben Bava requires detailing the sin, and R. Akiva brings 'Fortunate is he whose sin is covered'.",
+          coreMove: "In each dispute the second view must explain the first view's verse. R. Eliezer ben Yaakov's side reads the dog verse in line with Rav Huna: once a person commits a transgression and repeats it, it becomes to him as if permitted. R. Akiva's side reads Moses' words 'they made themselves a god of gold' in line with R. Yannai: the silver and gold that God gave Israel in abundance caused it.",
+          resolution: "Neither dispute about confession is decided here. The amud ends in the middle of what Rava would say when he went out to judge.",
           takeaway: {
-            type: "legal_principle",
-            text: "Disclosure of a sin is not a fixed rule but a case-by-case judgment: publicizing it can protect a person's reputation from worse suspicion, just as concealing it can spare an already-forgiven sin from redundant confession."
+            type: "conceptual",
+            text: "The amud records two undecided disputes: whether to confess again a sin that was confessed and not repeated, and whether a confession must detail the sin."
           },
-          learningBlocker: "Students may assume 'fortunate is he whose sin is hidden' is a universal instruction to conceal all wrongdoing; the Moses/David contrast and the parable of the two women show that public disclosure can itself be the more protective, praiseworthy choice in the right circumstance."
+          ahaMoment: "Moses' words 'they made themselves a god of gold' are read in two ways. For R. Yehuda ben Bava they show that a sin must be detailed. In line with R. Yannai, Moses is saying that the abundance of silver and gold caused it; Rashi: he mentioned the sin only to lessen it.",
+          learningBlocker: "Learners may run together the two places where Moses appears. In the dispute about detailing, the sin he names is the people's, the god of gold. In the passage about the two leaders, he asks that his own wrongdoing be written.",
+          memoryAnchor: "Moses: let it be written. David: let it not be written."
         },
         lines: [
           { id: "yoma-086b-l36", kind: "gemara", he: "תָּנוּ רַבָּנַן: עֲבֵירוֹת שֶׁהִתְוַדָּה עֲלֵיהֶן יוֹם הַכִּפּוּרִים זֶה, לֹא יִתְוַדֶּה עֲלֵיהֶן יוֹם\nהַכִּפּוּרִים אַחֵר. וְאִם שָׁנָה בָּהֶן — צָרִיךְ לְהִתְוַדּוֹת יוֹם הַכִּפּוּרִים אַחֵר. וְאִם לֹא שָׁנָה בָּהֶן, וְחָזַר וְהִתְוַדָּה — עֲלֵיהֶן עָלָיו הַכָּתוּב\nאוֹמֵר: ״כְּכֶלֶב שָׁב עַל קִיאוֹ כְּסִיל שׁוֹנֶה בְּאִוַּלְתּוֹ״.",
@@ -252065,109 +253756,233 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
-            type: "case",
-            label: "Do not re-confess a forgiven sin",
-            speaker: "Baraita",
-            text: "The Sages taught: a sin confessed one Yom Kippur is not re-confessed the next, since it is already forgiven. But if he repeated the sin during the year, he confesses it again. And if he did not repeat it yet confesses it anyway, of him it says 'as a dog returns to its vomit, so a fool repeats his folly' (Proverbs 26:11).",
+            id: "yoma-086b-l36",
+            type: "ruling",
+            label: "Baraita: do not confess them again on another Yom Kippur",
+            text: "The Sages taught: sins that he confessed on this Yom Kippur he shall not confess on another Yom Kippur. If he repeated them, he must confess on another Yom Kippur. If he did not repeat them and confessed them again, of him the verse says: 'As a dog that returns to its vomit, a fool repeats his folly'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l36",
                 vilnaLine: 36
-              }
-            ]
-          },
-          {
-            id: "step-02",
-            type: "analysis",
-            label: "R. Eliezer ben Yaakov: re-confessing is praiseworthy",
-            speaker: "R. Eliezer ben Yaakov",
-            text: "Rabbi Eliezer ben Yaakov: one who re-confesses earlier sins is all the more praiseworthy, recalling them with humility - 'my sin is ever before me' (Psalms 51:5). So how does he read 'a dog returns to its vomit'? Per Rav Huna: once a person repeats a sin it becomes 'as if permitted' to him - that is the fool's folly, not the act of re-confessing.",
-            sourceRefs: [
+              },
               {
                 sourceType: "gemara",
-                lineId: "yoma-086b-l38",
+                lineId: "yoma-086b-l36",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l36",
                 vilnaLine: 38
               }
             ]
           },
           {
-            id: "step-03",
-            type: "analysis",
-            label: "Detail the sin, or not?",
-            speaker: "R. Yehuda ben Bava / R. Akiva",
-            text: "Must one specify the sin in confession? Rabbi Yehuda ben Bava: yes - Moses said 'they made themselves a god of gold' (Exodus 32:31), detailing it. Rabbi Akiva: no - 'fortunate is he whose sin is hidden' (Psalms 32:1). And Moses' words, per Rabbi Yannai, were really a defense: it was the abundance of gold You gave Israel that led to the calf.",
+            id: "yoma-086b-l38",
+            type: "dispute",
+            label: "R. Eliezer ben Yaakov: all the more praiseworthy",
+            text: "R. Eliezer ben Yaakov says: all the more so is he praiseworthy, as it is stated: 'For I know my transgressions, and my sin is always before me'. Rashi: I do not think that You have atoned for me, and it is as though the sin always stands before me.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l38",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l38",
+                vilnaLine: 39
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l39",
+            type: "answer",
+            label: "The dog verse is read with Rav Huna",
+            text: "Then how do I uphold 'As a dog that returns to its vomit'? In line with Rav Huna, who said: once a person commits a transgression and repeats it, it is permitted to him. Can it enter your mind that it is permitted to him? Rather say: it becomes to him as if permitted.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l38",
+                vilnaLine: 39
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l38",
+                vilnaLine: 40
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l41",
+            type: "ruling",
+            label: "R. Yehuda ben Bava: he must detail the sin",
+            text: "He must detail the sin, as it is stated: 'Please, this people has sinned a great sin, and they made themselves a god of gold'. These are the words of R. Yehuda ben Bava. Rashi: when he confesses he says, 'I sinned such and such a sin'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-086b-l41",
                 vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l41",
+                vilnaLine: 42
               }
             ]
           },
           {
-            id: "step-04",
-            type: "case",
-            label: "Moses vs. David on recording disgrace",
-            speaker: "Gemara",
-            text: "Two great leaders: Moses asked that his sin be written explicitly ('because you did not believe in Me,' Numbers 20:12); David asked that his not be written ('fortunate is he whose sin is hidden').",
+            id: "yoma-086b-l42",
+            type: "dispute",
+            label: "R. Akiva: 'whose sin is covered'",
+            text: "R. Akiva says: 'Fortunate is he whose transgression is forgiven, whose sin is covered'. Then what of Moses' words 'they made themselves a god of gold'? They are read in line with R. Yannai: Moses said before the Holy One, Blessed be He, 'Master of the universe, the silver and gold that You gave Israel in abundance, until they said enough, caused them to make a god of gold'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-086b-l44",
+                lineId: "yoma-086b-l41",
+                vilnaLine: 42
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l41",
+                vilnaLine: 43
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l41",
                 vilnaLine: 44
               }
             ]
           },
           {
-            id: "step-05",
-            type: "analysis",
-            label: "The parable of the two flogged women",
-            speaker: "Gemara",
-            text: "A parable: two women flogged in court, one for forbidden relations, one for eating Sabbatical-year unripe figs. The fig-eater asked the court to publicize her lighter offense so people would not assume she sinned as gravely as the other. So Moses had his sin publicized so people would not think he committed the graver sins of his generation - the calf or the spies.",
+            id: "yoma-086b-l44",
+            type: "claim",
+            label: "Two good leaders: Moses and David",
+            text: "Two good leaders arose for Israel, Moses and David. Moses said: let my wrongdoing be written, as it is stated: 'Because you did not believe in Me, to sanctify Me'. David said: let my wrongdoing not be written, as it is stated: 'Fortunate is he whose transgression is forgiven, whose sin is covered'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-086b-l46",
+                lineId: "yoma-086b-l44",
+                vilnaLine: 44
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l44",
+                vilnaLine: 45
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l44",
                 vilnaLine: 46
               }
             ]
           },
           {
-            id: "step-06",
-            type: "case",
-            label: "Exposing hypocrites",
-            speaker: "Gemara",
-            text: "One exposes hypocrites because of the chilul Hashem - so people do not mistake them for the righteous and imitate them, 'when a righteous man turns and commits iniquity, I will lay a stumbling block before him' (Ezekiel 3:20). A hidden wicked person leads others astray; revealing him prevents that desecration.",
+            id: "yoma-086b-l46",
+            type: "claim",
+            label: "A parable: two women who were lashed",
+            text: "To what may it be compared? To two women who were lashed in court. One went wrong (Rashi: forbidden relations), and one ate unripe figs of the Sabbatical Year. The second asked them to make known what she was lashed for, so that people would not say she was lashed for what the other was. They hung such figs on her neck and announced before her that she was lashed over the Sabbatical Year. Rashi applies it to Moses: he did not want it said that he too went wrong like the generation of the wilderness, who believed the spies.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-086b-l49",
+                lineId: "yoma-086b-l46",
+                vilnaLine: 46
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l46",
+                vilnaLine: 47
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l46",
+                vilnaLine: 48
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l46",
                 vilnaLine: 49
               }
             ]
           },
           {
-            id: "step-07",
-            type: "analysis",
-            label: "The danger of authority and ease",
-            speaker: "Gemara",
-            text: "The tranquility of the wicked leads to their ruin, as in their ease they dwell on forbidden things. Authority buries the one who holds it: naked he entered power and naked he leaves - if only his exit were as clean as his entrance, without added sin.",
+            id: "yoma-086b-l49",
+            type: "claim",
+            label: "Hypocrites are exposed because of the desecration of the Name",
+            text: "Hypocrites are exposed because of the desecration of the Name, as it is stated: 'When a righteous man turns from his righteousness and does wrong, I will place a stumbling block before him'. Rashi: hypocrites are wicked people who present themselves as righteous, and people learn from their deeds. On the verse Rashi says: I bring to his hand a sin visible to all, and they will know his deeds.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-086b-l51",
+                lineId: "yoma-086b-l49",
+                vilnaLine: 49
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l49",
+                vilnaLine: 50
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l50",
+            type: "claim",
+            label: "The repentance of the utterly wicked holds back punishment",
+            text: "The repentance of the utterly wicked (Rashi's reading of המוחלטין) holds back punishment, even though a decree of punishment was sealed against them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l49",
+                vilnaLine: 50
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l49",
                 vilnaLine: 51
               }
             ]
           },
           {
-            id: "step-08",
-            type: "case",
-            label: "Rav and Rava's words before judging",
-            speaker: "Rav / Rava",
-            text: "When Rav went to judge he would say of himself: of his own will he goes to die (a judge who errs is liable to Heaven), he does not do his household's will, and he returns empty-handed - if only his entrance were like his exit, free of sin. Rava, going to judge, would say his own version (continued on 87a).",
+            id: "yoma-086b-l51",
+            type: "claim",
+            label: "The ease of the wicked, and authority",
+            text: "The ease of the wicked ends in a stumbling. Rashi: in their ease they sit and think of transgressions. And authority buries those who hold it: naked one enters it and naked one leaves it, and would that the leaving be like the entering. Rashi: leaving it without sin.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l51",
+                vilnaLine: 51
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l51",
+                vilnaLine: 52
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l52",
+            type: "claim",
+            label: "What Rav would say when he went out to judge",
+            text: "When Rav went out to judge a case he would say this: by his own will he goes out to death, the will of his household he does not do, and empty he goes to his house; and would that the coming in be like the going out.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l51",
+                vilnaLine: 52
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l51",
+                vilnaLine: 53
+              }
+            ]
+          },
+          {
+            id: "yoma-086b-l53",
+            type: "claim",
+            label: "Rava's words begin",
+            text: "When Rava went out to judge he would say this. His words are cut off at the foot of the amud and continue on the next.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -252179,49 +253994,177 @@ const DAF_CONTENT = {
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Unripe figs of the Sabbatical Year: Rashi here explains that they are figs that have not fully ripened, and that the verse gives the land's Sabbath produce 'to eat', and not to waste."
+        ],
         misconceptions: [
           {
-            misconception: "Re-confessing a past sin is always wrong, 'like a dog returning to its vomit.'",
-            correction: "Rabbi Eliezer ben Yaakov holds re-confessing is praiseworthy humility. The 'dog' verse is reinterpreted to describe a sin one has repeated until it feels permitted - not the act of recalling a forgiven sin.",
-            correctedByStepId: "step-02"
+            misconception: "Everyone on this amud agrees that confessing a past sin again is like a dog returning to its vomit.",
+            correction: "The baraita's first view says so of one who did not repeat the sin. R. Eliezer ben Yaakov says he is all the more praiseworthy, and reads the dog verse in line with Rav Huna."
+          },
+          {
+            misconception: "Rav Huna says that a sin becomes permitted once it has been repeated.",
+            correction: "The Gemara asks 'Can it enter your mind?' and corrects the wording: it becomes to him as if permitted."
+          },
+          {
+            misconception: "David, like Moses, asked that his wrongdoing be written.",
+            correction: "David said 'let my wrongdoing not be written', and the verse is 'Fortunate is he whose sin is covered'."
           }
         ],
-        relatedSugyot: [],
+        relatedSugyot: [
+          {
+            daf: "86b",
+            sugyaId: "yoma-086b-s03"
+          }
+        ],
         visualizableElements: [
           {
-            type: "action",
-            item: "Baraita on confession rules, the detail-the-sin debate, and the Moses/David contrast"
+            item: "The two disputes on confession: confessing again (the baraita's first view and R. Eliezer ben Yaakov) and detailing the sin (R. Yehuda ben Bava and R. Akiva), each with its verse",
+            type: "table"
+          },
+          {
+            item: "Moses: 'let my wrongdoing be written'. David: 'let my wrongdoing not be written'",
+            type: "contrast"
+          },
+          {
+            item: "The parable: the woman who ate Sabbatical Year figs, with the figs hung on her neck and the announcement made before her",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "Should one re-confess on Yom Kippur a sin already confessed the previous year? Whose views differ?",
-            answer: "The baraita says no - it is already forgiven, and re-confessing is 'like a dog returning to its vomit.' Rabbi Eliezer ben Yaakov says re-confessing is praiseworthy as an act of humility, reading the 'dog' verse instead per Rav Huna's idea that a repeated sin feels 'as if permitted.'"
+            question: "When does the baraita require a person to confess again on another Yom Kippur?",
+            answer: "When he repeated the sins.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l36",
+                vilnaLine: 37
+              }
+            ]
           },
           {
-            question: "What does the parable of the two flogged women teach about Moses?",
-            answer: "The woman flogged for the lighter sin wanted it publicized so people would not assume she committed the graver one. Likewise Moses had his sin written explicitly so people would not think he was guilty of the calf or the spies."
+            question: "How is 'As a dog that returns to its vomit' upheld for R. Eliezer ben Yaakov?",
+            answer: "In line with Rav Huna: once a person commits a transgression and repeats it, it becomes to him as if permitted.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l38",
+                vilnaLine: 39
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l38",
+                vilnaLine: 40
+              }
+            ]
           },
           {
-            question: "Why does one expose hypocrites, according to the sugya?",
-            answer: "Because of the chilul Hashem they cause: if people mistake a secretly wicked person for righteous and imitate him, they are led astray. Exposing him prevents that desecration of God's name."
+            question: "In the parable, why does the woman who ate Sabbatical Year figs want her offense made known?",
+            answer: "So that people will not say that she was lashed for the same thing as the other woman.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l46",
+                vilnaLine: 47
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l46",
+                vilnaLine: 48
+              }
+            ]
+          },
+          {
+            question: "For what reason are hypocrites exposed?",
+            answer: "Because of the desecration of the Name.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-086b-l49",
+                vilnaLine: 49
+              }
+            ]
           }
         ],
-        finalRuling: "A sin already forgiven need not be confessed again unless repeated; whether to name a sin in confession is disputed, but the parable of the two flogged women shows that publicizing one's own lesser wrongdoing can protect against being suspected of worse, which is why Moses, unlike David, asked that his sin be recorded explicitly.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "confession",
-          "re-confession",
+          "yom-kippur",
+          "detailing-the-sin",
           "moses-and-david",
-          "detailing-sin",
-          "chilul-hashem"
+          "sabbatical-year-figs",
+          "hypocrites",
+          "desecration-of-the-name",
+          "authority"
         ],
         review: "draft"
       }
     ],
-    glossary: [],
+    glossary: [
+      {
+        he: "תְּשׁוּבָה",
+        translit: "teshuva",
+        en: "Repentance, literally return; the sayings that open the amud begin 'Great is repentance'."
+      },
+      {
+        he: "זְדוֹנוֹת",
+        translit: "zedonot",
+        en: "Deliberate sins; Reish Lakish says that through repentance they become like unwitting ones, and in another saying like merits."
+      },
+      {
+        he: "שְׁגָגוֹת",
+        translit: "shegagot",
+        en: "Unwitting sins."
+      },
+      {
+        he: "זְכִיּוֹת",
+        translit: "zechuyot",
+        en: "Merits."
+      },
+      {
+        he: "בַּעַל תְּשׁוּבָה",
+        translit: "baal teshuva",
+        en: "A penitent; Rav Yehuda's example is one to whose hand a transgression came a first and a second time and who was saved from it."
+      },
+      {
+        he: "חֵטְא מְפוּרְסָם",
+        translit: "chet mefursam",
+        en: "A publicized sin; Rashi says it is better that he admit it and not deny it."
+      },
+      {
+        he: "לִפְרוֹט אֶת הַחֵטְא",
+        translit: "lifrot et hachet",
+        en: "To detail the sin; R. Yehuda ben Bava requires it. Rashi: he says 'I sinned such and such a sin'."
+      },
+      {
+        he: "סוּרְחָנִי",
+        translit: "surchani",
+        en: "My wrongdoing; Moses asked that his be written and David that his not be written."
+      },
+      {
+        he: "פַּגֵּי שְׁבִיעִית",
+        translit: "pagei shevi'it",
+        en: "Unripe figs of the Sabbatical Year; Rashi: figs that have not fully ripened."
+      },
+      {
+        he: "חֲנֵפִין",
+        translit: "chanefin",
+        en: "Hypocrites; Rashi: wicked people who present themselves as righteous."
+      },
+      {
+        he: "הַמּוּחְלָטִין",
+        translit: "hamuchlatin",
+        en: "Rashi: the utterly wicked; their repentance holds back punishment."
+      },
+      {
+        he: "רְשׁוּת",
+        translit: "reshut",
+        en: "Authority; Rashi: holding office. It 'buries those who hold it'."
+      }
+    ],
     rashiLines: [
       {
         id: "rashi-yoma-086b-001",
@@ -255356,7 +257299,7 @@ const DAF_CONTENT = {
   "87b": {
     canonicalRef: "Yoma 87b",
     daf: "87b",
-    summary: "Tractate Yoma daf 87b covers: Rav offended Rabbi Chanina bar Chama by not restarting his reading, and Chanina refused thirteen years of appeasement because his dream showed Rav destined to lead a yeshiva elsewhere; the core mitzva of Yom Kippur confession is at nightfall, with the Sages adding further confessions before and after the pre-fast meal and at every prayer of the day; whether ne'ila is a full added Amida or only a confession, and whether it can exempt the evening prayer.",
+    summary: "Rav returns to the beginning of the portion as R. Chiyya, bar Kappara and R. Shimon son of Rabbi come in, but not when R. Chanina bar Chama comes. R. Chanina is offended, and Rav goes to him on thirteen Yom Kippur eves without his being appeased. The Gemara asks how each could act so: Rav is different (Rashi: he was stringent with himself), and R. Chanina had seen in a dream that Rav was hung on a palm tree, a sign that he would be a head, and was not appeased so that Rav would go and study Torah in Babylonia. A baraita then puts the mitzva of confession on Yom Kippur eve with nightfall; the Sages add confession before the meal and after it, and he confesses again at shacharit, musaf, mincha and ne'ila. Several sages give the words of the confession, and Mar Zutra says that one who said 'But we have sinned' needs nothing more. On ne'ila, Rav says it is an added prayer and Shmuel says it is 'What are we, what is our life'; Shmuel is refuted. Rav also says that ne'ila exempts one from the evening prayer. The Gemara answers a contradiction with Rav's ruling that the evening prayer is optional, and then raises an objection from a teaching that lists both ne'ila and the evening prayer; the amud ends in the middle of that teaching.",
     sugyot: [
       {
         id: "yoma-087b-s01",
@@ -255367,24 +257310,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-087b-l01",
           endLineId: "yoma-087b-l10",
           startVilnaLine: 1,
-          endVilnaLine: 10
+          endVilnaLine: 14
         },
         display: {
-          whats: "Rav offended Rabbi Chanina bar Chama by not restarting his reading, and Chanina refused thirteen years of appeasement because his dream showed Rav destined to lead a yeshiva elsewhere",
-          hint: "Whom did Rav actually offend by not restarting his Torah reading, and why did that person refuse to forgive him despite thirteen years of repeated attempts?",
-          title: "Rabbi Chanina's Hidden Reason for Refusing Forgiveness"
+          title: "Rav, R. Chanina bar Chama, and thirteen Yom Kippur eves",
+          whats: "Rav returns to the beginning of the portion when R. Chiyya, bar Kappara and R. Shimon son of Rabbi come in, but not when R. Chanina bar Chama comes. R. Chanina is offended, and Rav goes to him on thirteen Yom Kippur eves, but he is not appeased. The Gemara asks how Rav could ask more than three times, and answers that Rav is different (Rashi: he was stringent with himself). It asks how R. Chanina could refuse, and answers with his dream: Rav hung on a palm tree, a sign that he would be a head. He was not appeased, so that Rav would go and study Torah in Babylonia.",
+          hint: "Why did Rav keep going to R. Chanina after three requests, and why was R. Chanina not appeased?"
         },
         learning: {
-          ahaMoment: "A refusal to forgive can itself be an act of care in disguise: Rabbi Chanina withholds forgiveness not from spite but because he has seen that letting Rav stay would cost Rav, and eventually the Jewish community in Babylonia, the leadership Rav is destined for.",
-          memoryAnchor: "Rav restarted his reading for Rabbi Chiyya, Bar Kappara, and Rabbi Shimon son of Rabbi, but not for Rabbi Chanina bar Chama, who arrived last. Chanina, offended, refused Rav's appeasement for thirteen years, because his dream showed Rav destined to lead, and two heads cannot share one place.",
-          learnerQuestion: "What does the story of Rav seeking appeasement from his uncle R. Hiyya teach about the practice of interpersonal repair?",
-          coreTension: "Between the halachic rules that cap appeasement at three requests and hold that forgoing one's honor earns forgiveness of all one's own sins, and the fact that Rabbi Chanina, an exceptionally pious sage, neither limited Rav's attempts nor accepted his apology.",
-          coreMove: "The Gemara first raises two objections: how could Rav exceed the three-attempt limit, and how could the pious Rabbi Chanina refuse an apology when forgiving is itself rewarded? It resolves both by revealing Rabbi Chanina's hidden reasoning: he had dreamed that Rav was destined to become a head of a yeshiva, and since two leaders cannot hold the same position at once, he deliberately withheld forgiveness so that Rav would leave for Babylonia and found a yeshiva there, fulfilling the dream without displacing Chanina.",
+          learnerQuestion: "How could Rav ask R. Chanina bar Chama for forgiveness more than three times, and how could R. Chanina not be appeased?",
+          coreTension: "R. Yosei bar Chanina says that one who seeks forgiveness from his fellow should not ask more than three times, yet Rav went on thirteen Yom Kippur eves. Rava says that whoever forgoes his due has all his sins passed over, yet R. Chanina was not appeased.",
+          coreMove: "The Gemara gives each sage his own answer. Rav is different; Rashi: he was stringent with himself. R. Chanina saw in a dream that Rav was hung on a palm tree, and there is a tradition that whoever is hung on a palm tree becomes a head. He said: learn from this that Rav is to exercise authority; and he was not appeased, so that Rav would go and study Torah in Babylonia. Rashi: R. Chanina was the head of the yeshiva, and he feared he would die, since one dominion does not touch another; so he would push Rav away to Babylonia, where Rav would be head.",
+          resolution: "Both questions are answered: Rav is different, and R. Chanina acted because of his dream about Rav.",
           takeaway: {
             type: "conceptual",
-            text: "An apparent violation of halachic norms, such as refusing an apology or exceeding the standard limit on seeking forgiveness, can conceal a deeper, more considered motive that the Gemara insists on uncovering rather than leaving unexplained."
+            text: "In this story both Rav's going again and again and R. Chanina's refusal are questioned from what other sages said, and each gets its own answer: Rav is different, and R. Chanina acted on a dream that Rav would be a head."
           },
-          learningBlocker: "Students may assume Rabbi Chanina is Rabbi Chiyya, since Chiyya appears earlier in the story as one of the scholars for whom Rav restarted; Chiyya is not the offended party. They may also miss that Chanina's refusal is deliberate and purposeful, not simple stubbornness."
+          ahaMoment: "The Gemara does not explain R. Chanina's refusal by the slight. He was not appeased so that Rav would go and study Torah in Babylonia, after a dream that Rav would be a head.",
+          learningBlocker: "Several sages come in one after another, and it is easy to mix them up. Rav went back to the beginning for R. Chiyya, bar Kappara and R. Shimon son of Rabbi; R. Chanina bar Chama is the one for whom he did not go back, and the one who was offended.",
+          memoryAnchor: "Back to the beginning for R. Chiyya, bar Kappara and R. Shimon son of Rabbi, not for R. Chanina; thirteen Yom Kippur eves; a palm tree in a dream; Rav to Babylonia."
         },
         lines: [
           { id: "yoma-087b-l01", kind: "gemara", he: "אֲתָא רַבִּי חִיָּיא — הֲדַר לְרֵישָׁא. עֲיַיל בַּר קַפָּרָא\n— הֲדַר לְרֵישָׁא. אֲתָא רַבִּי שִׁמְעוֹן בְּרַבִּי — הֲדַר לְרֵישָׁא.\nאֲתָא רַבִּי חֲנִינָא (בַּר) חָמָא, אָמַר: כּוּלֵּי הַאי\nנֶהְדַּר וְנֵיזִיל? לָא הֲדַר. אִיקְּפִיד רַבִּי חֲנִינָא, אֲזַל רַב\nלְגַבֵּיהּ תְּלֵיסַר מַעֲלֵי יוֹמֵי דְּכִפּוּרֵי וְלָא אִיפַּיַּיס.",
@@ -255399,84 +257343,245 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
+            id: "yoma-087b-l01",
             type: "case",
-            label: "Rav restarts the reading; Rabbi Chanina is slighted",
-            speaker: "Gemara",
-            text: "As Rav read before Rabbi, he restarted the portion each time a senior arrived - for Rabbi Chiyya, bar Kappara, and Rabbi Shimon son of Rabbi. When Rabbi Chanina bar Chama then arrived, Rav thought 'shall I keep going back?' and continued without restarting. Rabbi Chanina was offended at being ranked below the others, and Rav went to appease him every Yom Kippur eve for thirteen years, but he would not relent.",
+            label: "Rav goes back for three sages, not for R. Chanina",
+            text: "R. Chiyya came, and he went back to the beginning (Rashi: of the portion); bar Kappara came in, and he went back to the beginning; R. Shimon son of Rabbi came, and he went back to the beginning. When R. Chanina bar Chama came he said, 'Shall we go back so much?' and did not go back.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-087b-l01",
                 vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 4
               }
             ]
           },
           {
-            id: "step-02",
-            type: "challenge",
-            label: "Two objections from the rules of appeasement",
-            speaker: "Gemara",
-            text: "The Gemara objects two ways. How could Rav ask more than the three times Rabbi Yosei bar Chanina prescribed? Answer: Rav was exceptionally pious and went beyond the letter of the law. And how could Rabbi Chanina refuse, when Rava taught that whoever forgoes his honor and forgives has all his sins pardoned?",
+            id: "yoma-087b-l04",
+            type: "case",
+            label: "R. Chanina is offended and is not appeased",
+            text: "R. Chanina was offended. Rav went to him on thirteen Yom Kippur eves, and he was not appeased.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 5
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l06",
+            type: "objection",
+            label: "How could Rav ask so many times?",
+            text: "How could Rav do this? R. Yosei bar Chanina said: whoever seeks forgiveness from his fellow should not ask him more than three times.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-087b-l06",
                 vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l06",
+                vilnaLine: 8
               }
             ]
           },
           {
-            id: "step-03",
-            type: "resolution",
-            label: "Rabbi Chanina's hidden motive",
-            speaker: "Gemara",
-            text: "The resolution: Rabbi Chanina had dreamt Rav was hanged on a palm tree, a tradition signaling Rav would become head of a yeshiva. Knowing two reigns cannot overlap, he deliberately withheld forgiveness so Rav would leave for Babylonia and head a yeshiva there - fulfilling the dream without costing Rabbi Chanina his own position.",
+            id: "yoma-087b-l08",
+            type: "answer",
+            label: "Rav is different",
+            text: "Rav is different. Rashi: he was stringent with himself.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l06",
+                vilnaLine: 8
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l08b",
+            type: "objection",
+            label: "How could R. Chanina refuse?",
+            text: "And how could R. Chanina do this? Rava said: whoever forgoes his due has all his sins passed over.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l06",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l06",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l06",
+                vilnaLine: 10
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l10",
+            type: "answer",
+            label: "R. Chanina's dream about Rav",
+            text: "Rather, R. Chanina saw in a dream that Rav was hung on a palm tree, and there is a tradition that whoever is hung on a palm tree becomes a head. He said: learn from this that he is to exercise authority; and he was not appeased, so that Rav would go and study Torah in Babylonia. Rashi: R. Chanina feared he would die, since one dominion does not touch another, and so he would push Rav away to Babylonia, to be head there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-087b-l10",
-                vilnaLine: 10
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l10",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l10",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l10",
+                vilnaLine: 14
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Background from 87a: Rav was reciting a portion before Rabbi when the sages named at the opening of this amud began to come in."
+        ],
         misconceptions: [
           {
-            misconception: "Rabbi Chanina simply held a grudge and violated the duty to forgive.",
-            correction: "His refusal was strategic and providential: he foresaw Rav's destined leadership and withheld forgiveness so Rav would relocate to Babylonia to head a yeshiva there, not out of mere resentment.",
-            correctedByStepId: "step-03"
+            misconception: "R. Chiyya is the sage who was offended and was not appeased.",
+            correction: "Rav went back to the beginning for R. Chiyya. The one for whom he did not go back, who was offended and was not appeased, is R. Chanina bar Chama."
+          },
+          {
+            misconception: "The Gemara answers that the limit of three requests does not really hold.",
+            correction: "The Gemara does not reject R. Yosei bar Chanina's words. It answers that Rav is different; Rashi: he was stringent with himself."
+          },
+          {
+            misconception: "R. Chanina was not appeased only because he was still hurt.",
+            correction: "The Gemara's explanation is his dream: Rav was to exercise authority, and R. Chanina was not appeased so that Rav would go and study Torah in Babylonia."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            type: "action",
-            item: "Rabbi Chanina's dream-based reason for refusing Rav's thirteen years of appeasement attempts"
+            item: "The sages coming in one after another: R. Chiyya, bar Kappara and R. Shimon son of Rabbi (back to the beginning each time), then R. Chanina bar Chama (no going back)",
+            type: "sequence"
+          },
+          {
+            item: "R. Chanina's dream: Rav hung on a palm tree, a sign that he would be a head",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "Why did Rav appease Rabbi Chanina for thirteen years when the rule is to ask only three times?",
-            answer: "Because Rav was exceptionally pious and acted beyond the letter of the law (lifnim mishurat hadin). The three-time limit is a floor of obligation, not a ceiling on devotion."
+            question: "For which sages did Rav go back to the beginning, and for whom did he not?",
+            answer: "He went back for R. Chiyya, bar Kappara and R. Shimon son of Rabbi. He did not go back for R. Chanina bar Chama, who was offended.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l01",
+                vilnaLine: 4
+              }
+            ]
           },
           {
-            question: "What was Rabbi Chanina's real reason for never forgiving Rav?",
-            answer: "He had dreamt Rav would head a yeshiva, and knowing two reigns cannot overlap, he withheld forgiveness so Rav would go to Babylonia and lead a yeshiva there - fulfilling the dream without Rabbi Chanina losing his own position."
+            question: "How does the Gemara answer that Rav asked more than three times?",
+            answer: "'Rav is different.' Rashi: he was stringent with himself.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l06",
+                vilnaLine: 8
+              }
+            ]
+          },
+          {
+            question: "Why was R. Chanina not appeased, according to the Gemara?",
+            answer: "He dreamed that Rav was hung on a palm tree, a sign that he would be a head, and understood that Rav was to exercise authority. He was not appeased, so that Rav would go and study Torah in Babylonia.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l10",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l10",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l10",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l10",
+                vilnaLine: 14
+              }
+            ]
           }
         ],
-        finalRuling: "Rabbi Chanina deliberately withheld forgiveness from Rav for thirteen years, not from simple stubbornness but because his dream revealed Rav was destined to head a yeshiva, and since two leaders cannot hold the same position, he wanted Rav to leave for Babylonia and fulfill that role there.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "rabbi-chanina",
           "rav",
+          "rabbi-chanina-bar-chama",
           "appeasement",
+          "three-requests",
+          "forgoing-ones-due",
           "dream",
-          "two-leaders"
+          "yom-kippur-eve"
         ],
         review: "draft"
       },
@@ -255489,24 +257594,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-087b-l15",
           endLineId: "yoma-087b-l35",
           startVilnaLine: 15,
-          endVilnaLine: 35
+          endVilnaLine: 41
         },
         display: {
-          whats: "The core mitzva of Yom Kippur confession is at nightfall, with the Sages adding further confessions before and after the pre-fast meal and at every prayer of the day",
-          hint: "When is the core mitzva of Yom Kippur confession performed, and why do the Sages add still more occasions for confessing throughout the day?",
-          title: "Layered Confession Through the Day of Yom Kippur"
+          title: "When one confesses, and what one says",
+          whats: "A baraita: the mitzva of confession is on Yom Kippur eve with nightfall. But the Sages said he confesses before he eats and drinks, lest his mind become confused at the meal, and again after it, lest something went wrong at the meal (Rashi: a sin). Though he confessed in the evening he confesses at shacharit, and so on at musaf, mincha and ne'ila. An individual says it after his prayer, and the prayer leader in the middle. Rav, Shmuel, Levi, R. Yochanan, R. Yehuda and Rav Hamnuna each give words for it. Mar Zutra: this is only if he did not say 'But we have sinned'; if he said it, he needs nothing more.",
+          hint: "If the mitzva of confession is at nightfall, why confess before the meal and again after it, and which words are the main confession?"
         },
         learning: {
-          ahaMoment: "One confession isn't insurance enough: the Sages layer confession at multiple points, before the last meal, after it, and at every prayer of the day, precisely because so many things could still go wrong between one confession and Yom Kippur's actual close.",
-          memoryAnchor: "Core vidui: nightfall, as Yom Kippur begins. Sages add: before the pre-fast meal, lest the meal confuse the mind, again after it, and again at every prayer, evening through ne'ila.",
-          learnerQuestion: "When is the primary time for the vidui (confession) on Yom Kippur, and is it permitted to confess earlier?",
-          coreTension: "Between the single, formally required moment of confession, nightfall as Yom Kippur begins, and the Sages' insistence on adding confession at several other points before and during the day.",
-          coreMove: "The baraita establishes the core mitzva of confession at nightfall, when Yom Kippur begins. The Sages then add a confession before the final pre-fast meal, out of concern that eating and drinking might impair the person's mind afterward, and a further confession after that meal in case something went wrong during it. Confession then recurs at every subsequent prayer of the day, evening, morning, musaf, mincha, and ne'ila, each building on the last.",
+          learnerQuestion: "When does one confess on Yom Kippur eve and Yom Kippur, where in the prayer, and with what words?",
+          coreTension: "The mitzva of confession is with nightfall, but the Sages say to confess before the meal, lest his mind become confused at it. And after many wordings of the confession are given, Mar Zutra says that one who said 'But we have sinned' needs nothing more.",
+          coreMove: "The baraita gives a reason for each confession around the meal: before it, lest his mind become confused at the meal (Rashi: from drunkenness); after it, lest something went wrong at the meal (Rashi: a sin). It then goes prayer by prayer: though he confessed at one, he confesses at the next, through ne'ila. The Gemara asks what he says, and wordings are given in the names of several sages. Mar Zutra limits this to one who did not say 'But we have sinned', and bar Hamdudei's report of Shmuel, who stood up when the prayer leader said those words, supports him.",
+          resolution: "The baraita sets the times and the place in the prayer. On the words, Mar Zutra says that one who said 'But we have sinned' needs nothing more, and bar Hamdudei says that this is the main confession.",
           takeaway: {
             type: "legal_principle",
-            text: "The core requirement to confess on Yom Kippur is met at nightfall, but the Sages layer additional confessions around it, before and after the final pre-fast meal and at every prayer of the day, treating one confession as a floor rather than a ceiling."
+            text: "The baraita puts the mitzva of confession on Yom Kippur eve with nightfall, and adds confession before the meal, after it, and at the prayers through ne'ila. Mar Zutra says that one who said 'But we have sinned' needs nothing more."
           },
-          learningBlocker: "Students may assume Minha is somehow the primary or required time for vidui; the Gemara's actual primary time is nightfall as Yom Kippur begins, and Minha is only one of several recurring confession points during the day."
+          ahaMoment: "Long and short wordings are listed, yet Mar Zutra says that the words 'But we have sinned' are enough, and bar Hamdudei learned from Shmuel's standing up at them that this is the main confession.",
+          learningBlocker: "The two confessions around the meal have two different reasons. The one before is lest his mind become confused at the meal; the one after is lest something went wrong at the meal. For confessing again at each prayer the baraita states no reason.",
+          memoryAnchor: "Before the meal: a clear mind. After the meal: something may have gone wrong. Then the evening prayer, shacharit, musaf, mincha, ne'ila. The main words: 'But we have sinned'."
         },
         lines: [
           { id: "yoma-087b-l15", kind: "gemara", he: "תָּנוּ רַבָּנַן: מִצְוַת וִידּוּי עֶרֶב יוֹם הַכִּפּוּרִים עִם חֲשֵׁכָה. אֲבָל\nאָמְרוּ חֲכָמִים: יִתְוַדֶּה קוֹדֶם שֶׁיֹּאכַל וְיִשְׁתֶּה,\nשֶׁמָּא תִּטָּרֵף דַּעְתּוֹ בִּסְעוּדָה. וְאַף עַל פִּי שֶׁהִתְוַדָּה\nקוֹדֶם שֶׁאָכַל וְשָׁתָה — מִתְוַדֶּה לְאַחַר שֶׁיֹּאכַל\nוְיִשְׁתֶּה, שֶׁמָּא אֵירַע דְּבַר קַלְקָלָה בַּסְּעוּדָה.\nוְאַף עַל פִּי שֶׁהִתְוַדָּה עַרְבִית — יִתְוַדֶּה שַׁחֲרִית.\nשַׁחֲרִית — יִתְוַדֶּה בְּמוּסָף, בְּמוּסָף — יִתְוַדֶּה בְּמִנְחָה,\nבְּמִנְחָה — יִתְוַדֶּה בִּנְעִילָה.",
@@ -255515,8 +257621,8 @@ const DAF_CONTENT = {
           { id: "yoma-087b-l22", kind: "gemara", he: "וְהֵיכָן אוֹמְרוֹ? יָחִיד\nאַחַר תְּפִלָּתוֹ, וּשְׁלִיחַ צִבּוּר אוֹמְרוֹ בָּאֶמְצַע.\nמַאי אָמַר? אָמַר רַב: ״אַתָּה יוֹדֵעַ רָזֵי עוֹלָם״.\nוּשְׁמוּאֵל אָמַר: ״מִמַּעֲמַקֵּי הַלֵּב״. וְלֵוִי אָמַר:\n״וּבְתוֹרָתְךָ כָּתוּב לֵאמֹר״. רַבִּי יוֹחָנָן אָמַר: ״רִבּוֹן\nהָעוֹלָמִים״.",
             vilna_line: 22, en: "<b>And where</b> in the Yom Kippur prayers <b>does one say</b> the confession? <b>An individual</b> says it <b>after his</b> <i>Amida</i> <b>prayer, and the prayer leader says it in the middle</b> of the <i>Amida</i> prayer. The Gemara asks: <b>What does one say;</b> what is the liturgy of the confession? <b>Rav said:</b> One says the prayer that begins: <b>You know the mysteries of the universe,</b> in accordance with the standard liturgy. <b>And Shmuel said</b> that the prayer begins with: <b>From the depths of the heart. And Levi said</b> that it begins: <b>And in your Torah it is written, saying,</b> and one then recites the forgiveness achieved by Yom Kippur as stated in the Torah. <b>Rabbi Yoḥanan said</b> that it begins: <b>Master of the Universe.</b>", en_lit: "And where does one say An individual after his prayer, and the prayer leader says it in the middle What does one say; Rav said: You know the mysteries of the universe, And Shmuel said From the depths of the heart. And Levi said And in your Torah it is written, saying, Rabbi Yoḥanan said Master of the Universe.",
             sefaria_ref: "Yoma.87b.5", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-087b-l26", kind: "gemara", he: "רַבִּי\nיְהוּדָה אָמַר: ״כִּי עֲוֹנוֹתֵינוּ רַבּוּ\nמִלִּמְנוֹת וְחַטֹּאתֵינוּ עָצְמוּ מִסַּפֵּר״. רַב הַמְנוּנָא\nאָמַר: ״אֱלֹהַי, עַד שֶׁלֹּא נוֹצַרְתִּי אֵינִי כְּדַאי.\nעַכְשָׁיו שֶׁנּוֹצַרְתִּי, כְּאִילּוּ לֹא נוֹצַרְתִּי. עָפָר אֲנִי\nבְּחַיַּי, קַל וָחוֹמֶר בְּמִיתָתִי. הֲרֵי אֲנִי לְפָנֶיךָ כִּכְלִי מָלֵא\nבּוּשָׁה וּכְלִימָּה. יְהִי רָצוֹן מִלְּפָנֶיךָ שֶׁלֹּא אֶחֱטָא,\nוּמַה שֶׁחָטָאתִי — מְרוֹק בְּרַחֲמֶיךָ, אֲבָל לֹא עַל יְדֵי\nיִסּוּרִין״. וְהַיְינוּ וִידּוּיָא דְרָבָא כּוּלַּהּ שַׁתָּא, וּדְרַב\nהַמְנוּנָא זוּטָא בְּיוֹמָא דְכִפּוּרֵי.",
-            vilna_line: 26, en: "<b>Rabbi Yehuda said</b> that one says: <b>For our iniquities are too many to count and our sins are too great to number. Rav Hamnuna said:</b> This is the liturgy of the confession: <b>My God, before I was formed I was unworthy. Now that I have been formed, it is as if I had not been formed. I am dust while alive, how much more so when I am dead. See, I am before You like a vessel filled with shame and disgrace. May it be Your will that I may sin no more, and as for</b> the sins <b>I have committed before You, erase</b> them <b>in Your compassion, but not by suffering.</b> The Gemara comments: <b>This is the confession that Rava</b> used <b>all year</b> long; <b>and</b> it was the confession <b>that Rav Hamnuna Zuta</b> used <b>on Yom Kippur.</b>", en_lit: "Rabbi Yehuda said For our iniquities are too many to count and our sins are too great to number. Rav Hamnuna said: My God, before I was formed I was unworthy. Now that I have been formed, it is as if I had not been formed. I am dust while alive, how much more so when I am dead. See, I am before You like a vessel filled with shame and disgrace. May it be Your will that I may sin no more, and as for I have committed before You, erase in Your compassion, but not by suffering. This is the confession that Rava all year and that Rav Hamnuna Zuta on Yom Kippur.",
+          { id: "yoma-087b-l27", kind: "gemara", he: "רַבִּי יְהוּדָה אָמַר: ״כִּי עֲוֹנוֹתֵינוּ רַבּוּ\nמִלִּמְנוֹת וְחַטֹּאתֵינוּ עָצְמוּ מִסַּפֵּר״. רַב הַמְנוּנָא\nאָמַר: ״אֱלֹהַי, עַד שֶׁלֹּא נוֹצַרְתִּי אֵינִי כְּדַאי.\nעַכְשָׁיו שֶׁנּוֹצַרְתִּי, כְּאִילּוּ לֹא נוֹצַרְתִּי. עָפָר אֲנִי\nבְּחַיַּי, קַל וָחוֹמֶר בְּמִיתָתִי. הֲרֵי אֲנִי לְפָנֶיךָ כִּכְלִי מָלֵא\nבּוּשָׁה וּכְלִימָּה. יְהִי רָצוֹן מִלְּפָנֶיךָ שֶׁלֹּא אֶחֱטָא,\nוּמַה שֶׁחָטָאתִי — מְרוֹק בְּרַחֲמֶיךָ, אֲבָל לֹא עַל יְדֵי\nיִסּוּרִין״. וְהַיְינוּ וִידּוּיָא דְרָבָא כּוּלַּהּ שַׁתָּא, וּדְרַב\nהַמְנוּנָא זוּטָא בְּיוֹמָא דְכִפּוּרֵי.",
+            vilna_line: 27, en: "<b>Rabbi Yehuda said</b> that one says: <b>For our iniquities are too many to count and our sins are too great to number. Rav Hamnuna said:</b> This is the liturgy of the confession: <b>My God, before I was formed I was unworthy. Now that I have been formed, it is as if I had not been formed. I am dust while alive, how much more so when I am dead. See, I am before You like a vessel filled with shame and disgrace. May it be Your will that I may sin no more, and as for</b> the sins <b>I have committed before You, erase</b> them <b>in Your compassion, but not by suffering.</b> The Gemara comments: <b>This is the confession that Rava</b> used <b>all year</b> long; <b>and</b> it was the confession <b>that Rav Hamnuna Zuta</b> used <b>on Yom Kippur.</b>", en_lit: "Rabbi Yehuda said For our iniquities are too many to count and our sins are too great to number. Rav Hamnuna said: My God, before I was formed I was unworthy. Now that I have been formed, it is as if I had not been formed. I am dust while alive, how much more so when I am dead. See, I am before You like a vessel filled with shame and disgrace. May it be Your will that I may sin no more, and as for I have committed before You, erase in Your compassion, but not by suffering. This is the confession that Rava all year and that Rav Hamnuna Zuta on Yom Kippur.",
             sefaria_ref: "Yoma.87b.6", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-087b-l35", kind: "gemara", he: "אָמַר מָר זוּטְרָא:\nלָא אֲמַרַן, אֶלָּא דְּלָא אָמַר: ״אֲבָל אֲנַחְנוּ חָטָאנוּ״,\nאֲבָל אָמַר: ״אֲבָל אֲנַחְנוּ חָטָאנוּ״ — תּוּ לָא צְרִיךְ.\nדְּאָמַר בַּר הַמְדּוּדֵי: הֲוָה קָאֵימְנָא קַמֵּיהּ דִּשְׁמוּאֵל,\nוַהֲוָה יָתֵיב, וְכִי מְטָא שְׁלִיחָא דְצִבּוּרָא וְאָמַר:\n״אֲבָל אֲנַחְנוּ חָטָאנוּ״, קָם מֵיקָם, אֲמַר: שְׁמַע מִינַּהּ\nעִיקַּר וִידּוּי הַאי הוּא.",
             vilna_line: 35, en: "<b>Mar Zutra said: We said only</b> that one must follow all these versions <b>when he did not say</b> the words: <b>But we have sinned. However,</b> if <b>he said</b> the words: <b>But we have sinned, he need not</b> say <b>anything further</b> because that is the essential part of the confession. <b>As bar Hamdudei said: I was standing before Shmuel and he was sitting; and when the prayer leader reached</b> the words: <b>But we have sinned,</b> Shmuel <b>stood.</b> Bar Hamdudei <b>said: Learn from here that this is the main</b> part of <b>the confession,</b> and Shmuel stood up to emphasize the significance of these words.", en_lit: "Mar Zutra said: We said only when he did not say But we have sinned. However, he said But we have sinned, he need not anything further As bar Hamdudei said: I was standing before Shmuel and he was sitting; and when the prayer leader reached But we have sinned, stood. said: Learn from here that this is the main the confession,",
@@ -255524,11 +257630,10 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
-            type: "case",
-            label: "The timing of Yom Kippur confession",
-            speaker: "Baraita",
-            text: "The Sages taught: the core confession is at nightfall as Yom Kippur begins. But the Sages added one should also confess before the pre-fast meal, lest the food and drink confuse him afterward. And though he confessed before eating, he confesses again after, in case he sinned during the meal. And he confesses at each prayer - evening, morning, musaf, mincha, and ne'ila - layering confession through the day.",
+            id: "yoma-087b-l15",
+            type: "ruling",
+            label: "The mitzva of confession: with nightfall",
+            text: "The Rabbis taught: the mitzva of confession is on Yom Kippur eve with nightfall. Rashi: after eating, once he has accepted Yom Kippur upon himself.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -255538,44 +257643,201 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-02",
-            type: "analysis",
-            label: "Where in the prayer, and what text",
-            speaker: "Gemara / Amoraim",
-            text: "An individual says the confession after his Amida; the prayer leader says it within the Amida. As for the text: Rav opens 'You know the mysteries of the universe'; Shmuel, 'From the depths of the heart'; Levi, 'And in Your Torah it is written'; Rabbi Yochanan, 'Master of the Universe' - a range of received openings.",
+            id: "yoma-087b-l16",
+            type: "ruling",
+            label: "Before the meal and after it",
+            text: "But the Sages said: he confesses before he eats and drinks, lest his mind become confused at the meal (Rashi: from drunkenness). And though he confessed before he ate and drank, he confesses after he eats and drinks, lest something went wrong at the meal (Rashi: a sin).",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-087b-l22",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 19
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l20",
+            type: "ruling",
+            label: "Again at each prayer",
+            text: "Though he confessed in the evening, he confesses at shacharit; at shacharit, he confesses at musaf; at musaf, he confesses at mincha; at mincha, he confesses at ne'ila.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
                 vilnaLine: 22
               }
             ]
           },
           {
-            id: "step-03",
-            type: "case",
-            label: "Rav Hamnuna's confession",
-            speaker: "R. Yehuda / Rav Hamnuna",
-            text: "Rabbi Yehuda's text: 'our iniquities are too many to count, our sins too great to number.' Rav Hamnuna's: 'My God, before I was formed I was unworthy... I am dust in life, all the more so in death... a vessel full of shame... may I sin no more, and erase my sins in Your compassion, not through suffering.' This was Rava's confession all year and Rav Hamnuna Zuta's on Yom Kippur.",
+            id: "yoma-087b-l22",
+            type: "ruling",
+            label: "Where in the prayer",
+            text: "Where does he say it? An individual says it after his prayer, and the prayer leader says it in the middle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-087b-l26",
+                lineId: "yoma-087b-l22",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l22",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l24",
+            type: "question",
+            label: "What does he say?",
+            text: "What does he say? Rav: 'You know the mysteries of the universe'. Shmuel: 'From the depths of the heart' (Rashi: it is a prayer). Levi: 'And in Your Torah it is written, saying' (Rashi: 'for on this day He shall atone'). R. Yochanan: 'Master of the worlds' (Rashi: 'for not because of our righteousness').",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l22",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l22",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l22",
                 vilnaLine: 26
               }
             ]
           },
           {
-            id: "step-04",
-            type: "resolution",
-            label: "The essential phrase: 'aval anachnu chatanu'",
-            speaker: "Mar Zutra",
-            text: "Mar Zutra: all these texts are needed only if one did not say 'but we have sinned (aval anachnu chatanu)' - that phrase is the essence of the confession and suffices on its own. Bar Hamdudei testified that Shmuel stood when the leader reached those words, marking them as the heart of the vidui.",
+            id: "yoma-087b-l27",
+            type: "claim",
+            label: "R. Yehuda and Rav Hamnuna",
+            text: "R. Yehuda: 'For our iniquities are too many to count and our sins too great to number'. Rav Hamnuna: 'My God, before I was formed I was not worthy; now that I have been formed, it is as if I had not been formed. I am dust in my life, all the more so in my death. I am before You like a vessel full of shame and disgrace. May it be Your will that I not sin, and what I have sinned, cleanse in Your compassion, but not through suffering'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 33
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l34",
+            type: "claim",
+            label: "Rava's confession and Rav Hamnuna Zuta's",
+            text: "This, Rav Hamnuna's wording, is the confession of Rava all year, and of Rav Hamnuna Zuta on Yom Kippur.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l27",
+                vilnaLine: 35
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l35",
+            type: "ruling",
+            label: "Mar Zutra: 'But we have sinned'",
+            text: "Mar Zutra: we said this only if he did not say 'But we have sinned'; but if he said 'But we have sinned', he needs nothing more.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-087b-l35",
-                vilnaLine: 35
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 37
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l38",
+            type: "proof",
+            label: "Bar Hamdudei's report of Shmuel",
+            text: "For bar Hamdudei said: I was standing before Shmuel, and he was sitting; when the prayer leader reached the words 'But we have sinned', he stood up. Bar Hamdudei said: learn from this that this is the main confession.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 39
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 40
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 41
               }
             ]
           }
@@ -255585,37 +257847,115 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "One only confesses once on Yom Kippur, at the start of the fast.",
-            correction: "The confession is layered: before and after the pre-fast meal, and at every one of the day's prayers - evening, morning, musaf, mincha, and ne'ila - to cover sins committed at each stage.",
-            correctedByStepId: "step-01"
+            misconception: "One who confessed before the meal does not need to confess after it.",
+            correction: "The baraita says that though he confessed before he ate and drank, he confesses after he eats and drinks, lest something went wrong at the meal."
+          },
+          {
+            misconception: "One must say all of the wordings listed.",
+            correction: "Each wording is given in the name of a different sage. Mar Zutra says that one who said 'But we have sinned' needs nothing more."
+          },
+          {
+            misconception: "An individual and the prayer leader say the confession at the same point in the prayer.",
+            correction: "An individual says it after his prayer; the prayer leader says it in the middle."
           }
         ],
-        relatedSugyot: [],
+        relatedSugyot: [
+          {
+            daf: "87b",
+            sugyaId: "yoma-087b-s03"
+          }
+        ],
         visualizableElements: [
           {
-            type: "action",
-            item: "The layered confession schedule: nightfall, before and after the pre-fast meal, and at every prayer of the day"
+            item: "Timeline of the confessions in the baraita: before the meal, after the meal, in the evening, then shacharit, musaf, mincha and ne'ila",
+            type: "sequence"
+          },
+          {
+            item: "Some of the openings of the confession, by speaker: Rav, 'You know the mysteries of the universe'; Shmuel, 'From the depths of the heart'; Levi, 'And in Your Torah it is written, saying'; R. Yochanan, 'Master of the worlds'",
+            type: "comparison"
           }
         ],
         quizSeeds: [
           {
-            question: "Why did the Sages add a confession before the pre-Yom-Kippur meal in addition to the one at nightfall?",
-            answer: "Lest the abundance of food and drink at the meal leave a person confused and unable to confess afterward. He confesses before the meal as a safeguard, then again after it in case he sinned during the meal."
+            question: "Why do the Sages say to confess before the meal, and why again after it?",
+            answer: "Before it, lest his mind become confused at the meal (Rashi: from drunkenness). After it, lest something went wrong at the meal (Rashi: a sin).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l15",
+                vilnaLine: 19
+              }
+            ]
           },
           {
-            question: "According to Mar Zutra, what is the essential part of the confession?",
-            answer: "The phrase 'but we have sinned' (aval anachnu chatanu). The various longer texts are needed only if one did not say it; that phrase alone suffices, which is why Shmuel would stand when the leader reached it."
+            question: "Where in the prayer does an individual say the confession, and where does the prayer leader?",
+            answer: "The individual says it after his prayer; the prayer leader says it in the middle.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l22",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l22",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            question: "What does Mar Zutra say about 'But we have sinned', and what did bar Hamdudei see?",
+            answer: "If one said 'But we have sinned', he needs nothing more. Bar Hamdudei saw Shmuel, who was sitting, stand up when the prayer leader said those words, and said that this is the main confession.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 40
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l35",
+                vilnaLine: 41
+              }
+            ]
           }
         ],
-        finalRuling: "The essential obligation to confess on Yom Kippur is fulfilled at nightfall as the day begins; the Sages layer additional confessions before the final pre-fast meal, after it, and at each subsequent prayer through ne'ila, so that no single moment is relied upon exclusively.",
+        finalRuling: "The baraita: the mitzva of confession is on Yom Kippur eve with nightfall, but the Sages said he confesses before he eats and drinks and again after, and though he confessed in the evening he confesses again at shacharit, musaf, mincha and ne'ila. Mar Zutra: if he said 'But we have sinned', he needs nothing more.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "vidui",
+          "yom-kippur-eve",
           "nightfall",
-          "pre-fast-meal",
-          "layered-confession",
-          "yom-kippur"
+          "meal-before-the-fast",
+          "wording-of-confession",
+          "mar-zutra",
+          "shmuel"
         ],
         review: "draft"
       },
@@ -255628,24 +257968,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-087b-l41",
           endLineId: "yoma-087b-l54",
           startVilnaLine: 41,
-          endVilnaLine: 54
+          endVilnaLine: 56
         },
         display: {
-          whats: "Ne'ila: is it a full added Amida or only a confession, and can it exempt the evening prayer?",
-          hint: "The Mishnah lists ne'ila among the times the priests bless four times a day - why do Rav and Shmuel disagree about whether ne'ila is a full Amida or only a confession, how is that dispute resolved, and why does the Gemara then question whether reciting ne'ila can exempt a person from the evening prayer?",
-          title: "Is Ne'ila a Full Prayer or Just a Confession?"
+          title: "What is ne'ila, and does it exempt one from the evening prayer?",
+          whats: "A mishnah lists the closing of the gates (ne'ila) among the times in the day when the priests raise their hands. What is it? Rav: an added prayer. Shmuel: 'What are we, what is our life'. A teaching that has seven blessings and confession at ne'ila is raised as an objection, a baraita of R. Meir and the Sages is cited, and Shmuel is refuted. Rav then says that ne'ila exempts one from the evening prayer. The Gemara asks from Rav's ruling that the evening prayer is optional, and answers that he spoke according to the one who says it is obligatory. An objection from a teaching that lists an evening prayer after ne'ila is left in the middle at the foot of the amud.",
+          hint: "Is ne'ila a prayer of its own, and if so, does one who prayed it still need the evening prayer?"
         },
         learning: {
-          ahaMoment: "Ne'ila turns out to be a full seven-blessing Amida, not a mere closing confession; the real dispute was always about whether confession must be appended to it, not whether the prayer itself is complete.",
-          memoryAnchor: "Ne'ila: full Amida, not just confession - Shmuel's view is refuted; whether it exempts ma'ariv stays contested.",
-          learnerQuestion: "Is ne'ila only a closing confession, or a complete prayer in its own right - and does reciting it exempt you from praying ma'ariv that evening?",
-          coreTension: "Between treating ne'ila as a minor add-on confession and recognizing it as a full seven-blessing Amida whose relationship to the evening prayer is itself disputed.",
-          coreMove: "The Gemara reframes the Rav-Shmuel dispute: since a baraita shows ne'ila has its own seven blessings, everyone agrees it is a complete Amida - Shmuel's 'confession only' position is refuted, and the real tannaitic dispute is merely whether concluding with confession is required. Rav then extends this by saying ne'ila's recitation near nightfall can exempt one from ma'ariv, but the Gemara and a baraita challenge whether that exemption actually holds, leaving the ma'ariv question open into 88a.",
+          learnerQuestion: "What is 'the closing of the gates', and does one who prayed it still need to pray the evening prayer?",
+          coreTension: "Rav says that ne'ila is an added prayer, and Shmuel says that it is 'What are we, what is our life' (Rashi: he says this and does not pray). And Rav says that ne'ila exempts one from the evening prayer, while he also said that the halakha follows the one who says that the evening prayer is optional.",
+          coreMove: "The Gemara raises a teaching in which he prays seven and confesses at ne'ila too, and then says that it is a dispute of tannaim, citing a baraita: R. Meir says he prays seven, confesses, and ends with confession; the Sages say he prays seven, and if he wished to end with confession, he ends with it. Both have him pray seven, and Shmuel is refuted. Rav's statement that ne'ila exempts one from the evening prayer follows his own view: it is an added prayer, and since he prayed it he needs no more. The Gemara explains that he spoke according to the one who says the evening prayer is obligatory, and then raises an objection from a teaching that lists both ne'ila and the evening prayer.",
+          resolution: "Shmuel's view of ne'ila is refuted, and the question from Rav's own ruling is answered. The last objection, from the teaching that lists an evening prayer after ne'ila, is not answered on this amud; it is cut off mid sentence and continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "Ne'ila is conclusively established as a full Amida rather than a bare confession; whether reciting it can exempt a worshipper from a separate evening prayer remains a live, contested question that the Gemara does not fully resolve here."
+            text: "Shmuel's view of ne'ila is refuted from sources in which one prays seven blessings at it. Whether ne'ila exempts one from the evening prayer, as Rav says, is still under objection at the foot of this amud."
           },
-          learningBlocker: "Students may assume the dispute is really about whether ne'ila fully replaces ma'ariv; in fact ne'ila's status as a complete Amida is settled, while its ability to exempt ma'ariv is the part still under debate."
+          ahaMoment: "R. Meir and the Sages differ on ending with confession, but both say that he prays seven. That shared point is what counts against Shmuel; Rashi: in any case it teaches that at ne'ila he prays seven and confesses.",
+          learningBlocker: "Rav's 'exempts' seems to clash with his ruling that the evening prayer is optional. The Gemara answers that he said it according to the one who says that the evening prayer is obligatory.",
+          memoryAnchor: "Rav: an added prayer. Shmuel: 'What are we', refuted. Rav: ne'ila exempts the evening prayer, for the one who says it is obligatory."
         },
         lines: [
           { id: "yoma-087b-l41", kind: "gemara", he: "תְּנַן הָתָם: בִּשְׁלֹשָׁה\nפְּרָקִים בַּשָּׁנָה כֹּהֲנִים נוֹשְׂאִין אֶת כַּפֵּיהֶן אַרְבָּעָה\nפְּעָמִים בַּיּוֹם: בְּשַׁחֲרִית, בְּמוּסָף, בְּמִנְחָה, וּבִנְעִילַת\nשְׁעָרִים. וְאֵלּוּ הֵן שְׁלֹשָׁה פְּרָקִים: בְּתַעֲנִיּוֹת,\nוּבְמַעֲמָדוֹת, וּבְיוֹם הַכִּפּוּרִים.",
@@ -255672,53 +258013,138 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
+            id: "yoma-087b-l41",
             type: "case",
-            label: "When the priestly blessing is said four times a day",
-            speaker: "Mishnah (Ta'anit)",
-            text: "A Mishnah in Ta'anit: three times a year the priests bless four times in one day - shacharit, musaf, mincha, and ne'ila. These three occasions are communal fasts for rain (which have ne'ila), non-priestly watches (ma'amadot), and Yom Kippur. This introduces ne'ila as a distinct prayer.",
+            label: "Three times in the year, four times in the day",
+            text: "We learned there in a mishnah: at three times in the year the priests raise their hands four times in the day: at shacharit, musaf, mincha and the closing of the gates. These are the three times: fasts, ma'amadot and Yom Kippur. Rashi: the fasts are for rain, and only some of these occasions have four times in a day.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-087b-l41",
                 vilnaLine: 41
-              }
-            ]
-          },
-          {
-            id: "step-02",
-            type: "question",
-            label: "Is ne'ila a full Amida or just a confession?",
-            speaker: "Rav / Shmuel",
-            text: "What is ne'ila? Rav: an added (full) Amida prayer. Shmuel: not a full prayer, only a confession beginning 'what are we, what are our lives?' A baraita listing seven blessings 'and confesses' at ne'ila supports Rav that it is a full Amida.",
-            sourceRefs: [
+              },
               {
                 sourceType: "gemara",
-                lineId: "yoma-087b-l45",
+                lineId: "yoma-087b-l41",
+                vilnaLine: 42
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l41",
+                vilnaLine: 43
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l41",
+                vilnaLine: 44
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l41",
                 vilnaLine: 45
               }
             ]
           },
           {
-            id: "step-03",
-            type: "analysis",
-            label: "The dispute refined; Shmuel refuted",
-            speaker: "Gemara",
-            text: "The Gemara recasts it: all agree ne'ila is a full prayer; the tannaitic dispute is only whether one must confess at ne'ila (Rabbi Meir requires ending with confession; the Rabbis make it optional). Since all hold ne'ila is a complete prayer, Shmuel's view that it is merely a confession is conclusively refuted.",
+            id: "yoma-087b-l45",
+            type: "question",
+            label: "What is the closing of the gates?",
+            text: "What is the closing of the gates?",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-087b-l49",
+                lineId: "yoma-087b-l45",
+                vilnaLine: 45
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l45",
+                vilnaLine: 46
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l46",
+            type: "dispute",
+            label: "Rav and Shmuel",
+            text: "Rav: an added prayer (Rashi: he prays seven blessings, as in the other prayers). Shmuel: 'What are we, what is our life' (Rashi: he says this and does not pray).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l45",
+                vilnaLine: 46
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l45",
+                vilnaLine: 47
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l47",
+            type: "objection",
+            label: "Seven blessings at ne'ila too",
+            text: "An objection is raised: on the night of Yom Kippur he prays seven and confesses; at shacharit he prays seven and confesses; at musaf he prays seven and confesses; at mincha he prays seven and confesses; at ne'ila he prays seven and confesses.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l45",
+                vilnaLine: 47
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l45",
+                vilnaLine: 48
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l45",
                 vilnaLine: 49
               }
             ]
           },
           {
-            id: "step-04",
+            id: "yoma-087b-l49",
+            type: "dispute",
+            label: "R. Meir and the Sages on ending with confession",
+            text: "It is a matter of tannaim, as taught in a baraita: Yom Kippur with nightfall, he prays seven, confesses, and ends with confession; these are the words of R. Meir. The Sages say: he prays seven, and if he wished to end with confession, he ends with it. Rashi: this is about ne'ila.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l49",
+                vilnaLine: 49
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l49",
+                vilnaLine: 50
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l50",
+            type: "resolution",
+            label: "Shmuel is refuted",
+            text: "The refutation of Shmuel is a refutation. Rashi: in any case it teaches that at ne'ila he prays seven and confesses.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l49",
+                vilnaLine: 50
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l49",
+                vilnaLine: 51
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l51",
             type: "case",
-            label: "Ulla bar Rav leads ne'ila",
-            speaker: "Gemara",
-            text: "Ulla bar Rav led ne'ila before Rava, opening 'You have chosen us' and closing 'what are we, what are our lives?' - and Rava praised him. Rav Huna son of Rav Natan adds that an individual says the confession after his Amida, not within it as the leader does.",
+            label: "Ulla bar Rav before Rava",
+            text: "Ulla bar Rav went down before Rava (Rashi: at ne'ila). He opened with 'You have chosen us' and ended with 'What are we, what is our life', and Rava praised him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -255728,44 +258154,105 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-05",
-            type: "case",
-            label: "Rav: ne'ila exempts the evening prayer",
-            speaker: "Rav",
-            text: "Rav: reciting ne'ila exempts one from the evening (ma'ariv) prayer, since the added prayer is recited as darkness falls and serves as the evening prayer - consistent with Rav's view that ne'ila is an added Amida.",
+            id: "yoma-087b-l51b",
+            type: "claim",
+            label: "Rav Huna son of Rav Natan: the individual",
+            text: "Rav Huna son of Rav Natan said: and an individual says it after his prayer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-087b-l52",
+                lineId: "yoma-087b-l51",
+                vilnaLine: 51
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l51",
                 vilnaLine: 52
               }
             ]
           },
           {
-            id: "step-06",
-            type: "challenge",
-            label: "But Rav said ma'ariv is optional!",
-            speaker: "Gemara",
-            text: "Objection: didn't Rav rule that the evening prayer is optional? Then why say ne'ila 'exempts' it - one is exempt anyway? Answer: Rav's statement here follows the opinion that ma'ariv is mandatory; even on that view, ne'ila fulfills the evening obligation.",
+            id: "yoma-087b-l52",
+            type: "ruling",
+            label: "Rav: ne'ila exempts the evening prayer",
+            text: "Rav: the prayer of ne'ila exempts one from that of the evening. The Gemara: Rav follows his own view, for he said that it is an added prayer, and since he prayed it he needs no more. Rashi: from when it became dark.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-087b-l53",
+                lineId: "yoma-087b-l52",
+                vilnaLine: 52
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l52",
                 vilnaLine: 53
               }
             ]
           },
           {
-            id: "step-07",
-            type: "challenge",
-            label: "A baraita adds an abridged evening Amida",
-            speaker: "Gemara",
-            text: "A further baraita is raised: after Yom Kippur one prays the seven blessings of each service and confesses, and then an abridged eighteen-blessing evening Amida - implying ne'ila does NOT exempt ma'ariv. Rabbi Chanina ben Gamliel in his ancestors' name says one prays the full eighteen as usual, the discussion continuing on 88a regarding havdala.",
+            id: "yoma-087b-l53",
+            type: "objection",
+            label: "But Rav said the evening prayer is optional",
+            text: "Did Rav say this? But Rav said: the halakha follows the one who says that the evening prayer is optional. Rashi: then what is the 'exempts' that he says?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l53",
+                vilnaLine: 53
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l53",
+                vilnaLine: 54
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l54",
+            type: "answer",
+            label: "For the one who says it is obligatory",
+            text: "He said it according to the one who says that it is obligatory. Rashi: for this one exempts it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l53",
+                vilnaLine: 54
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l54b",
+            type: "objection",
+            label: "A teaching with both ne'ila and the evening prayer",
+            text: "An objection is raised: on the night of Yom Kippur he prays seven and confesses; at shacharit seven and confesses; at musaf seven and confesses; at ne'ila he prays seven and confesses; in the evening he prays seven resembling the eighteen. Rashi: it teaches ne'ila and it teaches the evening prayer; the seven are the first three blessings, the last three, and Havinenu in the middle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-087b-l54",
                 vilnaLine: 54
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l54",
+                vilnaLine: 55
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l54",
+                vilnaLine: 56
+              }
+            ]
+          },
+          {
+            id: "yoma-087b-l56",
+            type: "claim",
+            label: "R. Chanina ben Gamliel: the full eighteen",
+            text: "R. Chanina ben Gamliel, in the name of his fathers: he prays the full eighteen. The sentence is cut off at the foot of the amud and continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l54",
+                vilnaLine: 56
               }
             ]
           }
@@ -255775,41 +258262,153 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "Ne'ila is essentially just the closing confession of Yom Kippur.",
-            correction: "That was Shmuel's view, but it is conclusively refuted. All the tannaim treat ne'ila as a full seven-blessing Amida; they dispute only whether a confession must be appended to it.",
-            correctedByStepId: "step-03"
+            misconception: "Ne'ila is only the words 'What are we, what is our life'.",
+            correction: "That is Shmuel's view, and the Gemara says that he is refuted. The sources cited have him pray seven blessings at ne'ila."
+          },
+          {
+            misconception: "R. Meir and the Sages differ on whether one prays seven blessings at ne'ila.",
+            correction: "Both say that he prays seven. R. Meir says that he ends with confession; the Sages say that he ends with it if he wished."
+          },
+          {
+            misconception: "Rav's 'exempts' means that he holds the evening prayer is obligatory.",
+            correction: "Rav said that the halakha follows the one who says it is optional. The Gemara explains that he said 'exempts' according to the one who says it is obligatory."
           }
         ],
-        relatedSugyot: [],
+        relatedSugyot: [
+          {
+            daf: "87b",
+            sugyaId: "yoma-087b-s02"
+          }
+        ],
         visualizableElements: [
           {
-            item: "Ne'ila: the full-Amida-vs-confession dispute, and whether it exempts the evening prayer",
-            type: "action"
+            item: "Rav: ne'ila is an added prayer of seven blessings (Rashi). Shmuel: he says 'What are we, what is our life' and does not pray (Rashi). Shmuel is refuted.",
+            type: "comparison"
+          },
+          {
+            item: "The prayers in the last teaching: the night of Yom Kippur, shacharit, musaf and ne'ila, each with seven and confession, then the evening prayer with seven resembling the eighteen (R. Chanina ben Gamliel differs on this last one)",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the dispute between Rav and Shmuel about the nature of ne'ila, and how is it resolved?",
-            answer: "Rav holds ne'ila is a full added Amida; Shmuel holds it is only a confession ('what are we, what are our lives?'). Shmuel is conclusively refuted: all the tannaim treat ne'ila as a complete prayer, disputing only whether confession at ne'ila is required."
+            question: "What is the closing of the gates according to Rav, and what is it according to Shmuel?",
+            answer: "Rav: an added prayer. Shmuel: 'What are we, what is our life' (Rashi: he says this and does not pray).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l45",
+                vilnaLine: 46
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l45",
+                vilnaLine: 47
+              }
+            ]
           },
           {
-            question: "How does Rav reconcile saying ne'ila 'exempts' the evening prayer with his view that ma'ariv is optional?",
-            answer: "His statement that ne'ila exempts ma'ariv is made according to the opinion that the evening prayer is mandatory. Even on that view, reciting ne'ila as darkness falls fulfills the evening obligation."
+            question: "On what do R. Meir and the Sages differ, and what do both say?",
+            answer: "R. Meir says that he ends with confession; the Sages say that he ends with it if he wished. Both say that he prays seven.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l49",
+                vilnaLine: 49
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l49",
+                vilnaLine: 50
+              }
+            ]
+          },
+          {
+            question: "Rav said that the evening prayer is optional. How does the Gemara explain his saying that ne'ila exempts one from it?",
+            answer: "He said it according to the one who says that the evening prayer is obligatory.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l53",
+                vilnaLine: 53
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l53",
+                vilnaLine: 54
+              }
+            ]
+          },
+          {
+            question: "What objection to Rav's 'exempts' stands at the foot of the amud?",
+            answer: "A teaching that has him pray seven and confess at ne'ila, and then pray in the evening seven resembling the eighteen. Rashi: it teaches ne'ila and it teaches the evening prayer.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l54",
+                vilnaLine: 55
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-087b-l54",
+                vilnaLine: 56
+              }
+            ]
           }
         ],
-        finalRuling: "Ne'ila is a full seven-blessing Amida, not merely a confession, since all tannaim agree it is a complete prayer; whether reciting it can also discharge the obligation to pray the evening service remains a disputed, unresolved question.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "neila",
-          "amida",
-          "vidui",
-          "maariv"
+          "added-prayer",
+          "priestly-blessing",
+          "seven-blessings",
+          "confession",
+          "evening-prayer",
+          "rav",
+          "shmuel"
         ],
         review: "draft"
       }
     ],
-    glossary: [],
+    glossary: [
+      {
+        he: "וִידּוּי",
+        translit: "vidui",
+        en: "Confession; the baraita puts its mitzva on Yom Kippur eve with nightfall."
+      },
+      {
+        he: "רְשׁוּתָא",
+        translit: "reshuta",
+        en: "Authority; R. Chanina concludes from his dream that Rav is to exercise it."
+      },
+      {
+        he: "נְעִילַת שְׁעָרִים",
+        translit: "ne'ilat she'arim",
+        en: "The closing of the gates, listed in the mishnah after mincha. Rav says it is an added prayer; Rashi cites a dispute in the Yerushalmi whether the gates are those of Heaven or of the Temple courtyard."
+      },
+      {
+        he: "צְלוֹתָא יַתִּירְתָּא",
+        translit: "tzelota yatirta",
+        en: "An added prayer: Rav's explanation of ne'ila (Rashi: he prays seven blessings, as in the other prayers)."
+      },
+      {
+        he: "מַעֲמָדוֹת",
+        translit: "ma'amadot",
+        en: "One of the three occasions in the mishnah. Rashi: four days in each week when the men of the watch of Israel gather in their towns, fast, and read the account of Creation."
+      },
+      {
+        he: "תְּיוּבְתָּא",
+        translit: "tiyuvta",
+        en: "Refutation; the Gemara says it of Shmuel's view of ne'ila."
+      },
+      {
+        he: "הביננו",
+        translit: "Havinenu",
+        en: "In Rashi: the short middle blessing, with the essence of thirteen blessings, said in the 'seven resembling eighteen'."
+      }
+    ],
     rashiLines: [
       {
         id: "rashi-yoma-087b-001",
@@ -256623,7 +259222,7 @@ const DAF_CONTENT = {
   "88a": {
     canonicalRef: "Yoma 88a",
     daf: "88a",
-    summary: "Tractate Yoma daf 88a covers: A ba'al keri's immersion timing tied to whether ne'ila is a day or night prayer, and the resolution of Rabbi Yosei's apparently contradictory rulings; Seminal emission (keri) on Yom Kippur: whether immersion is required.",
+    summary: "The amud opens with the end of a reason, 'because he must say havdala in Chonen HaDaat', and the Gemara answers that it is a matter of tannaim (Rashi: whether ne'ila exempts the evening prayer or not). In the baraita it cites, a ba'al keri immerses on Yom Kippur until mincha, and Rabbi Yosei says the whole day. A second baraita has him immerse the whole day, and there Rabbi Yosei says that from mincha onward he cannot immerse. The Gemara answers: one is where he prayed ne'ila and one is where he did not. The Rabbis who let him immerse even after he prayed ne'ila hold that immersion at its proper time is a mitzva. This implies that Rabbi Yosei holds it is not, and a baraita about one with the Name written on his flesh is raised against that; the answer is that 'that one' is Rabbi Yosei bar Yehuda, who says it is enough for the immersion to be at the end. A further baraita on immersing and rubbing is corrected to say that he rubs from the evening before. The amud then turns to what an emission on Yom Kippur says about the person: his sins are forgiven, or 'arranged', which is explained as arranged to be forgiven; the school of Rabbi Yishmael says he should worry the whole year, but if the year passes for him he is assured that he is a son of the World to Come; and Rav Dimi says his life is lengthened and he increases. The chapter and Tractate Yoma end here.",
     sugyot: [
       {
         id: "yoma-088a-s01",
@@ -256634,24 +259233,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-088a-l01",
           endLineId: "yoma-088a-l22",
           startVilnaLine: 1,
-          endVilnaLine: 22
+          endVilnaLine: 25
         },
         display: {
-          whats: "The Gemara opens with why havdala in the Havdil blessing requires the full evening Amida after Yom Kippur, then turns to when a ba'al keri (who had a seminal emission) may immerse, and resolves an apparent contradiction in Rabbi Yosei's rulings on the timing.",
-          hint: "Why does a ba'al keri's permitted timing for immersion after Yom Kippur depend on whether ne'ila is a day or a night prayer, and how does the Gemara resolve Rabbi Yosei's apparently contradictory rulings on this?",
-          title: "Havdalah After Yom Kippur"
+          title: "Until when may a ba'al keri immerse on Yom Kippur?",
+          whats: "After the closing words of a reason about havdala, the Gemara says the matter is one of tannaim (Rashi: whether ne'ila exempts the evening prayer) and cites a baraita: a ba'al keri immerses until mincha; Rabbi Yosei says the whole day. A second baraita has the views the other way: he immerses the whole day, and Rabbi Yosei says that from mincha onward he cannot. The answer: one is where he prayed ne'ila and one is where he did not. The Rabbis who permit it even when he prayed hold that immersion at its proper time is a mitzva. Does Rabbi Yosei then hold that it is not? A baraita about the Name written on one's flesh is raised against this, and the Gemara answers that 'that one' is Rabbi Yosei bar Yehuda. The topic ends with a baraita on rubbing, corrected to 'from the evening before'.",
+          hint: "If a ba'al keri has already prayed ne'ila, what reason could there be to let him immerse on Yom Kippur?"
         },
         learning: {
-          ahaMoment: "YK's Havdalah paralleling Shabbat's is a halakhic statement about YK's nature: 'Shabbat Shabbaton' is not just rhetoric - it carries structural consequences in how the day is concluded.",
-          memoryAnchor: "Havdalah after YK: same structure as Shabbat Havdalah, reflecting YK's Shabbat-level sacred status.",
-          learnerQuestion: "Where and how is Havdalah recited at the conclusion of Yom Kippur?",
-          coreTension: "Between the structure of Shabbat Havdalah (recited at the end of Shabbat) and the question of how Yom Kippur's conclusion is marked when YK does not have the same Havdalah as Shabbat.",
-          coreMove: "The Gemara discusses where the Havdalah blessing marking the conclusion of YK is recited: in the Atah Chonantanu blessing of the first weekday Amidah (just as after Shabbat), and separately over a flame. The close parallel to Shabbat Havdalah reflects YK's status as 'Shabbat Shabbaton.'",
+          learnerQuestion: "Until when on Yom Kippur may a ba'al keri immerse, and why do two baraitot report Rabbi Yosei's view in opposite ways?",
+          coreTension: "In one baraita Rabbi Yosei says a ba'al keri immerses the whole day; in the other he says that from mincha onward he cannot immerse. Rashi: Rabbi Yosei contradicts Rabbi Yosei, and the Rabbis contradict the Rabbis.",
+          coreMove: "The Gemara separates two cases: he prayed ne'ila, or he did not pray it. Rashi: Rabbi Yosei forbids immersion from mincha onward where he had prayed ne'ila by day before he saw the emission, and permits it the whole day where he had not prayed it when he saw the emission. For the Rabbis who permit immersion even when he prayed, the Gemara gives a reason: immersion at its proper time is a mitzva.",
+          resolution: "The implied view that immersion at its proper time is not a mitzva is assigned to Rabbi Yosei bar Yehuda, who says it is enough for the immersion to be at the end. Rashi: the Rabbi Yosei of the reed is Rabbi Yosei ben Chalafta. The Gemara answers the contradictions but does not say which view on the ba'al keri is followed.",
           takeaway: {
-            type: "legal_principle",
-            text: "Havdalah after YK parallels Havdalah after Shabbat, reflecting YK's halakhic status as 'Shabbat Shabbaton'; the blessing is inserted in the first Amidah of the new day, marking the transition from the sacred day back to ordinary time."
+            type: "conceptual",
+            text: "The Gemara explains the second baraita as a case where he already prayed ne'ila: the Rabbis there still let him immerse because they hold that immersion at its proper time is a mitzva, and the view that he cannot immerse from mincha onward is that of Rabbi Yosei bar Yehuda."
           },
-          learningBlocker: "Students may not realize YK has its own Havdalah form; understanding the parallel to Shabbat Havdalah explains why and how it is done."
+          ahaMoment: "Rashi says the Rabbis of the two baraitot are not the same Rabbis, and that there are two disputes: the first baraita is about the time of ne'ila, night or day, and the later one is about whether immersion at its proper time is a mitzva.",
+          learningBlocker: "Learners take 'the Rabbis' and 'Rabbi Yosei' as the same people all through the topic. Rashi separates the Rabbis of the first baraita from those of the later one, and the Gemara says that 'that one' is Rabbi Yosei bar Yehuda.",
+          memoryAnchor: "Prayed ne'ila or not? If he prayed, the question left is whether immersion at its proper time is a mitzva."
         },
         lines: [
           { id: "yoma-088a-l01", kind: "gemara", he: "מִפְּנֵי שֶׁצָּרִיךְ לוֹמַר הַבְדָּלָה בְּחוֹנֵן הַדָּעַת!\nתַּנָּאֵי הִיא. דְּתַנְיָא: כׇּל חַיָּיבֵי טְבִילוֹת — טוֹבְלִין\nכְּדַרְכָּן בְּיוֹם הַכִּפּוּרִים. נִדָּה וְיוֹלֶדֶת — טוֹבְלוֹת\nכְּדַרְכָּן בְּלֵילֵי יוֹם הַכִּפּוּרִים.",
@@ -256684,11 +259284,11 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
-            type: "analysis",
-            label: "Why havdala forces a full evening Amida",
-            speaker: "Gemara",
-            text: "The reason for the full eighteen-blessing evening Amida after Yom Kippur: one must say havdala in the blessing 'who graciously grants knowledge,' and an abridged Amida has no place to insert it. This shows the tannaim who require the full Amida hold that ne'ila does NOT exempt the evening prayer - turning the dispute into one about immersion timing.",
+            id: "yoma-088a-l01",
+            type: "claim",
+            label: "The end of a reason: havdala",
+            speaker: "Rabbi Chanina ben Gamliel, in the name of his fathers (continued from 87b)",
+            text: "The amud opens with the closing words of a reason: because he must say havdala in Chonen HaDaat ('who graciously grants knowledge').",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -256698,53 +259298,92 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-02",
-            type: "case",
-            label: "Who immerses on Yom Kippur",
-            speaker: "Baraita",
-            text: "A baraita: anyone needing immersion immerses normally on Yom Kippur, since this is not the forbidden 'washing.' A niddah and a new mother, who immerse at night, immerse on the night of Yom Kippur in the usual way.",
+            id: "yoma-088a-l02",
+            type: "answer",
+            label: "It is a matter of tannaim",
+            speaker: "Gemara, citing a baraita",
+            text: "The Gemara answers: it is a matter of tannaim (Rashi: whether ne'ila exempts the evening prayer or not), as taught in a baraita: all who are obligated in immersion immerse in their usual way on Yom Kippur; a niddah and a woman who gave birth immerse in their usual way on the night of Yom Kippur.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l01",
+                vilnaLine: 3
+              }
+            ]
+          },
+          {
+            id: "yoma-088a-l04",
+            type: "dispute",
+            label: "A ba'al keri: until mincha, or the whole day",
+            speaker: "Baraita: first view and Rabbi Yosei",
+            text: "The baraita goes on: a ba'al keri immerses until mincha; Rabbi Yosei says the whole day. Rashi: the Rabbis hold that ne'ila is at night, so one who saw an emission from mincha onward waits until dark, and according to them ne'ila exempts the evening prayer. Rabbi Yosei holds that the time of ne'ila is not at night, so he immerses by day in order to pray it, and according to him it does not exempt the evening prayer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-088a-l04",
                 vilnaLine: 4
-              }
-            ]
-          },
-          {
-            id: "step-03",
-            type: "case",
-            label: "Seminal emission and the timing of immersion",
-            speaker: "Baraita",
-            text: "One who had a seminal emission on Yom Kippur before mincha may immerse any time until mincha so he can pray it (per Ezra's decree that a ba'al keri immerse before praying or learning). If it happened after mincha, he waits until nightfall to immerse - showing ne'ila is a nighttime prayer, so it exempts ma'ariv. But Rabbi Yosei says he may immerse any time in the day - holding ne'ila is daytime, so it does NOT exempt ma'ariv.",
-            sourceRefs: [
+              },
               {
                 sourceType: "gemara",
-                lineId: "yoma-088a-l05",
+                lineId: "yoma-088a-l04",
                 vilnaLine: 5
               }
             ]
           },
           {
-            id: "step-04",
-            type: "challenge",
-            label: "A contradiction in Rabbi Yosei",
-            speaker: "Gemara",
-            text: "A second baraita has Rabbi Yosei say a ba'al keri may NOT immerse from mincha onward - the opposite of the first. The Gemara reconciles: the 'may not immerse' case is where he already prayed ne'ila before noticing the emission; the 'may immerse' case is where he had not yet prayed ne'ila and immerses in order to pray it.",
+            id: "yoma-088a-l05",
+            type: "objection",
+            label: "A second baraita says the opposite",
+            speaker: "Gemara, citing a baraita",
+            text: "The Gemara raises a contradiction: the zav and zava, the male and female metzora, one who had relations with a niddah and one impure through a corpse immerse in their usual way on Yom Kippur; a niddah and a woman who gave birth, on the night of Yom Kippur; a ba'al keri immerses the whole day; Rabbi Yosei says that from mincha onward he cannot immerse. Rashi: Rabbi Yosei contradicts Rabbi Yosei, and the Rabbis contradict the Rabbis.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-088a-l10",
-                vilnaLine: 10
+                lineId: "yoma-088a-l05",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l05",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l05",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l05",
+                vilnaLine: 9
               }
             ]
           },
           {
-            id: "step-05",
-            type: "analysis",
-            label: "Why the Rabbis permit immersion even after ne'ila",
+            id: "yoma-088a-l10",
+            type: "answer",
+            label: "He prayed ne'ila, or he did not",
             speaker: "Gemara",
-            text: "If he already prayed ne'ila, why do the Rabbis still let him immerse on Yom Kippur, seemingly pointlessly? Because the Rabbis hold immersion at its proper time is itself a mitzva, even without a prayer to enable - so when the time falls on Yom Kippur, he immerses regardless.",
+            text: "It is not difficult: this is where he prayed the ne'ila prayer, and this is where he did not. Rashi: where Rabbi Yosei says he cannot immerse from mincha onward, he had prayed ne'ila by day before he saw the emission; where he says the whole day, he had not prayed ne'ila when he saw it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l10",
+                vilnaLine: 11
+              }
+            ]
+          },
+          {
+            id: "yoma-088a-l12",
+            type: "question",
+            label: "If he prayed, why do the Rabbis permit it?",
+            speaker: "Gemara",
+            text: "If he prayed, what is the reason of the Rabbis? The Rabbis hold that immersion at its proper time is a mitzva. Rashi: these are the Rabbis of the later baraita, who say the whole day; the proper time is by day, as it is written 'and it shall be, toward evening, he shall bathe', and so the immersion overrides the washing prohibition of Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -256754,25 +259393,45 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-06",
-            type: "challenge",
-            label: "Does Rabbi Yosei reject immersion-at-its-time as a mitzva?",
-            speaker: "Gemara",
-            text: "By inference Rabbi Yosei holds immersion at its proper time is not a mitzva. But a baraita about a divine name written in ink on the flesh seems to show the opposite: one may not wash or smear it lest it be erased, yet if the time for a mitzva-immersion comes he wraps a reed over the name and immerses. The Gemara must square this with Rabbi Yosei's view.",
+            id: "yoma-088a-l13",
+            type: "objection",
+            label: "Does Rabbi Yosei hold it is not a mitzva?",
+            speaker: "Gemara, citing a baraita",
+            text: "This implies that Rabbi Yosei holds it is not a mitzva. But it was taught: one who had the Name written on his flesh may not wash, may not anoint himself and may not stand in a filthy place. If an immersion of mitzva came his way, he wraps a reed over it, goes down and immerses. Rabbi Yosei says: he goes down and immerses in his usual way, provided that he does not rub.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-088a-l13",
-                vilnaLine: 13
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l13",
+                vilnaLine: 15
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l13",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l13",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l13",
+                vilnaLine: 18
               }
             ]
           },
           {
-            id: "step-07",
-            type: "challenge",
-            label: "The reed dispute over immersion-at-its-time",
+            id: "yoma-088a-l19a",
+            type: "claim",
+            label: "What the reed dispute is about",
             speaker: "Gemara",
-            text: "In that baraita the Rabbis and Rabbi Yosei disagree precisely over tevila bizmanah. The Rabbis say immersion at its proper time is not a mitzva, so without a reed one waits even until the next day rather than risk erasing the name. Rabbi Yosei says it is a mitzva, so one immerses at the proper time even without covering the name - the opposite of the inference drawn above.",
+            text: "And we hold that they disagree about whether immersion at its proper time is a mitzva. This completes the objection, since there Rabbi Yosei would hold that it is. Rashi: we hold this in Tractate Shabbat; for the Rabbis there immersion at its proper time is not a mitzva, and one who has no reed waits until the next day and looks for one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -256782,74 +259441,175 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-08",
-            type: "resolution",
-            label: "Reattributing the baraita to Rabbi Yosei bar Yehuda",
-            speaker: "Gemara",
-            text: "The resolution: the 'Rabbi Yosei' of that reed baraita is actually Rabbi Yosei bar Yehuda, who taught 'it suffices that the immersion be at the end' - one need only immerse once when surely pure, not repeatedly to hit the exact proper time. So he too holds immersion-at-its-time is not a binding mitzva, removing the contradiction.",
+            id: "yoma-088a-l19b",
+            type: "answer",
+            label: "'That one' is Rabbi Yosei bar Yehuda",
+            speaker: "Gemara, citing a baraita of Rabbi Yosei bar Yehuda",
+            text: "The Gemara answers: that one is Rabbi Yosei bar Yehuda, as taught: Rabbi Yosei bar Yehuda says it is enough for the immersion to be at the end. Rashi: 'that one' is the statement that from mincha onward he may not immerse, because immersion at its proper time is not a mitzva; the Rabbi Yosei of the reed is Rabbi Yosei ben Chalafta.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-088a-l19b",
-                vilnaLine: 19
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l19b",
+                vilnaLine: 21
               }
             ]
           },
           {
-            id: "step-09",
-            type: "case",
-            label: "Rubbing the skin before immersion",
+            id: "yoma-088a-l22",
+            type: "ruling",
+            label: "He immerses, and in the evening he rubs",
             speaker: "Baraita",
-            text: "The Sages taught: one who sees an emission on Yom Kippur immerses, and 'in the evening rubs his skin' to remove interpositions. The Gemara objects: why rub afterward - what's done is done. Rather, he should rub from the eve of Yom Kippur, in case he must immerse during the day. This Master holds rubbing to remove interpositions is itself a mitzva.",
+            text: "The Sages taught: one who sees an emission on Yom Kippur goes down and immerses, and in the evening he rubs himself. Rashi: because of an interposition.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-088a-l22",
                 vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l22",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-088a-l23",
+            type: "objection",
+            label: "In the evening? What was, was",
+            speaker: "Gemara",
+            text: "The Gemara asks: in the evening? What was, was! Rashi: once he has immersed and come up, what does rubbing help him?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l22",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-088a-l24",
+            type: "answer",
+            label: "Read: from the evening before",
+            speaker: "Gemara",
+            text: "Rather, say: he rubs from the evening before. Rashi: the day before, every person should rub himself with hot water, so that if he sees an emission the next day he can immerse without an interposition. Words printed in parentheses add: he holds that it is a mitzva to rub.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l22",
+                vilnaLine: 24
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Background from 87b: Rav said that the ne'ila prayer exempts one from the evening prayer. A baraita was raised against him in which the evening prayer is still said after ne'ila, and in it Rabbi Chanina ben Gamliel says in the name of his fathers that one prays a full eighteen blessings; this amud opens with his reason.",
+          "A ba'al keri is one who had a seminal emission. Rashi: he is forbidden to engage in words of Torah, since Ezra instituted immersion for such people."
+        ],
         misconceptions: [
           {
-            misconception: "Whether to immerse on Yom Kippur is just about being clean for prayer.",
-            correction: "The deeper dispute is whether immersion at its proper time (tevila bizmanah) is an independent mitzva. The Rabbis say yes, so one immerses even with no prayer to enable; Rabbi Yosei bar Yehuda effectively says no.",
-            correctedByStepId: "step-05"
+            misconception: "A ba'al keri immerses on Yom Kippur only so that he can pray.",
+            correction: "That is Rashi's explanation of the first baraita. In the second baraita the Rabbis let him immerse even where he has already prayed ne'ila, and the Gemara gives their reason: immersion at its proper time is a mitzva."
+          },
+          {
+            misconception: "The Rabbi Yosei who immerses in his usual way with the Name on his flesh is Rabbi Yosei bar Yehuda.",
+            correction: "Rashi says the reverse: Rabbi Yosei bar Yehuda is the one who says that from mincha onward he may not immerse, and the Rabbi Yosei of the reed is Rabbi Yosei ben Chalafta."
+          },
+          {
+            misconception: "One who immersed on Yom Kippur can rub himself in the evening afterward to repair the immersion.",
+            correction: "The Gemara rejects this: 'What was, was.' It corrects the baraita to say that he rubs from the evening before."
           }
         ],
-        relatedSugyot: [],
+        relatedSugyot: [
+          {
+            daf: "88a",
+            sugyaId: "yoma-088a-s02"
+          }
+        ],
         visualizableElements: [
           {
-            type: "action",
-            item: "The ba'al keri's immersion timing tied to ne'ila, and the resolution of Rabbi Yosei's apparent contradiction"
+            item: "The two baraitot side by side. First: a ba'al keri immerses until mincha; Rabbi Yosei says the whole day. Second: he immerses the whole day; Rabbi Yosei says that from mincha onward he cannot",
+            type: "comparison"
+          },
+          {
+            item: "A man with the Name written on his flesh who comes to immerse: in one view he wraps a reed over it; Rabbi Yosei says he immerses in his usual way, provided that he does not rub",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "Why does the need to say havdala require a full evening Amida after Yom Kippur?",
-            answer: "Havdala is inserted into the blessing 'who graciously grants knowledge,' and an abridged Amida has no place to put it. So those tannaim require the full eighteen blessings, implying ne'ila does not exempt the evening prayer."
+            question: "How does the Gemara answer the contradiction between the two baraitot about a ba'al keri?",
+            answer: "One is where he prayed the ne'ila prayer and one is where he did not. Rashi: Rabbi Yosei says he cannot immerse from mincha onward where he had prayed ne'ila before he saw the emission, and says the whole day where he had not prayed it when he saw the emission.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l10",
+                vilnaLine: 11
+              }
+            ]
           },
           {
-            question: "How does the Gemara resolve the two contradictory baraitot about whether Rabbi Yosei lets a ba'al keri immerse after mincha?",
-            answer: "The 'may not immerse' case is where he already prayed ne'ila before noticing the emission; the 'may immerse' case is where he had not yet prayed ne'ila and needs to immerse in order to pray it. The timing relative to ne'ila reconciles them."
+            question: "If he already prayed ne'ila, why do the Rabbis of the second baraita let him immerse?",
+            answer: "The Gemara says they hold that immersion at its proper time is a mitzva. Rashi: so it overrides the washing prohibition of Yom Kippur.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l12",
+                vilnaLine: 12
+              }
+            ]
           },
           {
-            question: "Why do the Rabbis permit immersion on Yom Kippur even after one has already prayed ne'ila?",
-            answer: "Because they hold that immersion at its proper time is itself a mitzva, independent of needing to pray. So when the proper time falls on Yom Kippur, the person immerses regardless of whether an immediate prayer requires it."
+            question: "Who is 'that one' in the Gemara's answer, and what does he say about immersion?",
+            answer: "Rabbi Yosei bar Yehuda, who says it is enough for the immersion to be at the end. Rashi: he is the one who says that from mincha onward one may not immerse, because immersion at its proper time is not a mitzva.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l19b",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l19b",
+                vilnaLine: 21
+              }
+            ]
+          },
+          {
+            question: "Why does the Gemara change 'in the evening he rubs' to 'from the evening before'?",
+            answer: "Because after the immersion 'what was, was'. Rashi: once he has immersed and come up, rubbing does not help; rubbing the day before lets him immerse without an interposition.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l22",
+                vilnaLine: 24
+              }
+            ]
           }
         ],
-        finalRuling: "A ba'al keri who has a seminal emission before mincha on Yom Kippur may immerse anytime until mincha in order to pray it; if it happens after mincha, he waits until nightfall to immerse, since ne'ila is a night prayer that exempts ma'ariv. Rabbi Yosei's two apparently contradictory statements are reconciled: he permits immersion only when ne'ila has not yet been prayed, and forbids it once it has. The Rabbis hold that immersion at its proper time is itself a mitzva even without a prayer to enable it, so it is permitted on Yom Kippur regardless; the reed baraita's 'Rabbi Yosei,' who disagrees, is reattributed to Rabbi Yosei bar Yehuda, who held that a single immersion whenever one is surely pure suffices.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "baal-keri",
-          "immersion-timing",
+          "immersion-on-yom-kippur",
           "neila",
+          "immersion-at-its-proper-time",
           "rabbi-yosei",
-          "havdalah"
+          "rabbi-yosei-bar-yehuda",
+          "name-written-on-flesh"
         ],
         review: "draft"
       },
@@ -256862,24 +259622,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-088a-l25",
           endLineId: "yoma-088a-l34",
           startVilnaLine: 25,
-          endVilnaLine: 34
+          endVilnaLine: 35
         },
         display: {
-          whats: "Seminal emission (keri) on Yom Kippur: whether immersion is required",
-          hint: "The Gemara discusses whether a man who experiences a seminal emission on Yom Kippur is required to immerse in a mikveh. The discussion touches on the broader question of immersion for keri on Shabbat ...",
-          title: "Seminal Emission on Yom Kippur: Is Immersion Required?"
+          title: "What an emission on Yom Kippur says about the person",
+          whats: "A tanna recited before Rav Nachman: one who sees an emission on Yom Kippur (Rashi: not intentionally), his sins are forgiven. But a baraita says his sins are 'arranged'; the Gemara explains: arranged to be forgiven. The school of Rabbi Yishmael taught that he should worry the whole year, and if the year passes for him he is assured that he is a son of the World to Come. Rav Nachman bar Yitzchak adds a support: the whole world is hungry and he is satiated. When Rav Dimi came, he said: his life is lengthened, and he increases and causes increase. Then the chapter and the tractate close.",
+          hint: "Should one who sees an emission on Yom Kippur be glad or worried?"
         },
         learning: {
-          ahaMoment: "The question reveals the purpose-based nature of YK's bathing prohibition: if the water contact serves purity (a mitzvah) rather than pleasure, it may be categorically different from what the prohibition targets.",
-          memoryAnchor: "Seminal emission on YK: immersion for purity vs. bathing for pleasure - purpose determines whether the act is prohibited.",
-          learnerQuestion: "If a man experiences a seminal emission on Yom Kippur, must he immerse in a mikveh?",
-          coreTension: "Between the general requirement of immersion after seminal emission (talmud Torah and prayer require a state of purity) and the YK prohibitions that may restrict immersion as a form of bathing.",
-          coreMove: "The Gemara debates whether immersion in a mikveh on YK for this purpose constitutes the prohibited bathing. The resolution involves the distinction between bathing for pleasure or cleanliness (prohibited) and immersion for ritual purity purposes (potentially permitted even on YK).",
+          learnerQuestion: "What do the sages on this page say an emission on Yom Kippur means for the person who sees it?",
+          coreTension: "One teaching says his sins are 'forgiven', while a baraita says his sins are 'arranged', which sounds as if they are laid out against him.",
+          coreMove: "The Gemara asks how 'his sins are forgiven' fits with a baraita that says 'his sins are arranged', and explains 'arranged' as arranged to be forgiven. The school of Rabbi Yishmael joins worry to assurance: he worries the whole year, but if the year passes for him he is assured that he is a son of the World to Come.",
+          resolution: "The clash between 'forgiven' and 'arranged' is answered. The teaching of the school of Rabbi Yishmael and the statement of Rav Dimi are set down after it; the page does not present them as a dispute.",
           takeaway: {
-            type: "legal_principle",
-            text: "Immersion for ritual purity purposes may be distinguishable from prohibited bathing on Yom Kippur because the operative distinction is the purpose of the water contact; ritual immersion serves purity, not comfort or cleanliness."
+            type: "conceptual",
+            text: "The page reports that his sins are forgiven, that he should worry for the year and is assured of the World to Come if it passes, and that his life is lengthened."
           },
-          learningBlocker: "Students may assume any immersion is prohibited because of the bathing prohibition; the distinction between purpose-of-purification and purpose-of-pleasure is the key to understanding when immersion might be permitted."
+          ahaMoment: "Being 'satiated' when the whole world is hungry is the ground for the worry in Rashi, and also what Rav Nachman bar Yitzchak points to for the assurance. Rashi: he was satiated without his will and the year still passed for him, so one must know that he is a completely righteous person.",
+          learningBlocker: "Learners hear 'his sins are arranged' as an accusation. The Gemara explains it as arranged to be forgiven.",
+          memoryAnchor: "Arranged to be forgiven; worry for a year; then a son of the World to Come."
         },
         lines: [
           { id: "yoma-088a-l25", kind: "gemara", he: "תָּנֵי תַּנָּא קַמֵּיהּ דְּרַב נַחְמָן:\nהָרוֹאֶה קֶרִי בְּיוֹם הַכִּפּוּרִים — עֲוֹנוֹתָיו מְחוּלִין לוֹ.\nוְהָתַנְיָא: עֲוֹנוֹתָיו סְדוּרִין! מַאי סְדוּרִין — סְדוּרִין\nלִימָּחֵל.",
@@ -256894,92 +259655,261 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "step-01",
-            type: "case",
-            label: "A seminal emission on Yom Kippur: sins forgiven",
-            speaker: "Baraita / Rav Nachman",
-            text: "A baraita taught before Rav Nachman: one who has a seminal emission on Yom Kippur - his sins are forgiven. The Gemara contrasts another baraita saying his sins are 'arranged before him,' and reconciles: 'arranged' means arranged to be forgiven. The involuntary emission is read as a favorable sign.",
+            id: "yoma-088a-l25",
+            type: "claim",
+            label: "His sins are forgiven",
+            speaker: "A tanna, reciting before Rav Nachman",
+            text: "A tanna recited before Rav Nachman: one who sees an emission on Yom Kippur, his sins are forgiven. Rashi: this is where it was not intentional, and it is a good sign, 'he shall see offspring and prolong his days'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-088a-l25",
                 vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l25",
+                vilnaLine: 26
               }
             ]
           },
           {
-            id: "step-02",
-            type: "analysis",
-            label: "The school of Rabbi Yishmael: worry, then reassurance",
-            speaker: "Tanna of R. Yishmael",
-            text: "The school of Rabbi Yishmael: such a person should worry the whole year that perhaps his fast was rejected. But if he survives the year, he is assured his merits protected him and earned him a share in the World to Come. Rav Nachman bar Yitzchak adds: while the whole world is 'hungry' (abstaining from relations on Yom Kippur), he is 'satisfied' - a sign of divine compassion for the involuntary event.",
+            id: "yoma-088a-l27",
+            type: "objection",
+            label: "But his sins are 'arranged'",
+            speaker: "Gemara, citing a baraita",
+            text: "But it was taught in a baraita: his sins are arranged!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l25",
+                vilnaLine: 27
+              }
+            ]
+          },
+          {
+            id: "yoma-088a-l27b",
+            type: "answer",
+            label: "Arranged to be forgiven",
+            speaker: "Gemara",
+            text: "What is 'arranged'? Arranged to be forgiven.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l25",
+                vilnaLine: 27
+              }
+            ]
+          },
+          {
+            id: "yoma-088a-l28",
+            type: "claim",
+            label: "A year of worry, then assurance",
+            speaker: "The school of Rabbi Yishmael",
+            text: "One who sees an emission on Yom Kippur should worry the whole year, and if the year passes for him he is assured that he is a son of the World to Come. Rashi: he worries that perhaps his fast was not accepted, like a servant who pours a cup for his master and has a pitcher poured on his face; if the year passed and he did not die, he has good deeds that protected him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-088a-l28",
                 vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 30
               }
             ]
           },
           {
-            id: "step-03",
-            type: "resolution",
-            label: "Rav Dimi: a sign of long life",
-            speaker: "Rav Dimi",
-            text: "When Rav Dimi came from Eretz Yisrael he said: a seminal emission on Yom Kippur is a sign one will live long, grow, and raise others, alluding to 'that he might see his seed and prolong his days' (Isaiah 53:10). The chapter closes on this reassuring, redemptive note.",
+            id: "yoma-088a-l31",
+            type: "claim",
+            label: "The whole world is hungry and he is satiated",
+            speaker: "Rav Nachman bar Yitzchak",
+            text: "Know that it is so, for the whole world is hungry and he is satiated. Rashi: hungry for marital relations; he was satiated without his will, and nevertheless the year passed for him, so one must know that he is a completely righteous person.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-088a-l34",
-                vilnaLine: 34
+                lineId: "yoma-088a-l28",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 32
+              }
+            ]
+          },
+          {
+            id: "yoma-088a-l32",
+            type: "claim",
+            label: "Long life and increase",
+            speaker: "Rav Dimi",
+            text: "When Rav Dimi came, he said: his life is lengthened, and he increases and causes increase. Rashi: this is said of the one who saw an emission on Yom Kippur, and the increase is in children and grandchildren, for so is the sign: 'he shall see offspring, he shall prolong his days' (Isaiah 53).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 33
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [
-          "Background knowledge of keri context",
-          "Understanding of Yom Kippur halachic framework"
-        ],
+        prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "A seminal emission on Yom Kippur is purely a bad omen of a rejected fast.",
-            correction: "Although Rabbi Yishmael's school says one should worry that year, the prevailing reading is favorable: the involuntary emission is a sign of divine compassion, forgiveness, and even long life per Rav Dimi.",
-            correctedByStepId: "step-01"
+            misconception: "'His sins are arranged' means they are lined up to accuse him.",
+            correction: "The Gemara asks what 'arranged' means and answers: arranged to be forgiven."
+          },
+          {
+            misconception: "The school of Rabbi Yishmael sees only a bad sign in the emission.",
+            correction: "It says he should worry the whole year, but also that if the year passes for him he is assured that he is a son of the World to Come."
+          },
+          {
+            misconception: "Rav Dimi himself quotes the verse about seeing offspring and prolonging days.",
+            correction: "In the Gemara Rav Dimi says only that his life is lengthened and that he increases and causes increase. It is Rashi who connects this with the verse in Isaiah."
           }
         ],
-        relatedSugyot: [],
+        relatedSugyot: [
+          {
+            daf: "88a",
+            sugyaId: "yoma-088a-s01"
+          }
+        ],
         visualizableElements: [
           {
-            type: "action",
-            item: "Seminal emission (keri) on Yom Kippur: whether imm"
+            item: "The year after the emission according to the school of Rabbi Yishmael: worry the whole year, and, if the year passes for him, assurance that he is a son of the World to Come",
+            type: "timeline"
+          },
+          {
+            item: "Rashi's image for a fast that was not accepted: a servant pours a cup for his master, and a pitcher is poured on the servant's face",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "How does the Gemara reconcile that one who has an emission on Yom Kippur has 'his sins forgiven' with the source saying his sins are 'arranged before him'?",
-            answer: "'Arranged' (mesudarin) is read as 'arranged to be forgiven.' Both sources agree the involuntary emission is a favorable sign pointing toward forgiveness, not condemnation."
+            question: "How does the Gemara fit 'his sins are arranged' with 'his sins are forgiven'?",
+            answer: "It explains 'arranged' (sedurin) as arranged to be forgiven.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l25",
+                vilnaLine: 27
+              }
+            ]
           },
           {
-            question: "What does Rav Dimi say a seminal emission on Yom Kippur signifies, and what verse alludes to it?",
-            answer: "That the person will live long, grow, and raise others - a sign of long life - alluding to 'that he might see his seed and prolong his days' (Isaiah 53:10)."
+            question: "According to the school of Rabbi Yishmael, what is he assured of if the year passes for him?",
+            answer: "That he is a son of the World to Come. Rashi: he did not die, so he has good deeds that protected him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 30
+              }
+            ]
+          },
+          {
+            question: "What does Rav Nachman bar Yitzchak point to when he says 'know that it is so'?",
+            answer: "That the whole world is hungry and he is satiated. Rashi: he was satiated without his will and nevertheless the year passed for him, so one must know that he is a completely righteous person.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 32
+              }
+            ]
+          },
+          {
+            question: "What does Rav Dimi say about one who saw an emission on Yom Kippur?",
+            answer: "That his life is lengthened, and he increases and causes increase. Rashi: in children and grandchildren.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-088a-l28",
+                vilnaLine: 33
+              }
+            ]
           }
         ],
-        finalRuling: "An involuntary seminal emission on Yom Kippur is read as a favorable sign: a baraita's statement that such a person's sins are forgiven is reconciled with a second baraita that his sins are merely arranged to be forgiven. The school of Rabbi Yishmael holds he should worry throughout the following year that his fast may have been rejected, but if he survives the year unharmed he may be confident his merits protected him and earned him a share in the World to Come. Rav Dimi adds that such an emission is a sign of long life, of seeing and raising one's own children.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "keri",
-          "seminal emission",
-          "immersion",
-          "YK",
-          "mikveh"
+          "yom-kippur",
+          "forgiveness",
+          "world-to-come",
+          "long-life",
+          "school-of-rabbi-yishmael",
+          "rav-dimi"
         ],
         review: "draft"
       }
     ],
-    glossary: [],
+    glossary: [
+      {
+        he: "בַּעַל קֶרִי",
+        translit: "ba'al keri",
+        en: "One who had a seminal emission. Rashi: he is forbidden to engage in words of Torah, and Ezra instituted immersion for such people."
+      },
+      {
+        he: "תְּפִלַּת נְעִילָה",
+        translit: "tefillat ne'ila",
+        en: "The ne'ila prayer of Yom Kippur. Rashi: in the first baraita the Rabbis hold that it is at night, and Rabbi Yosei holds that it is by day."
+      },
+      {
+        he: "טְבִילָה בִּזְמַנָּהּ",
+        translit: "tevila bizmanah",
+        en: "Immersion at its proper time; the Gemara says the Rabbis who let a ba'al keri immerse even after he prayed ne'ila hold that it is a mitzva."
+      },
+      {
+        he: "חוֹנֵן הַדָּעַת",
+        translit: "Chonen HaDaat",
+        en: "'Who graciously grants knowledge', the blessing in which, on the amud's opening line, he must say havdala."
+      },
+      {
+        he: "גֶּמִי",
+        translit: "gemi",
+        en: "A reed, wrapped over the Name written on one's flesh before immersing. Rashi: to protect it from the flow of the water."
+      },
+      {
+        he: "חציצה",
+        translit: "chatzitza",
+        en: "An interposition (in Rashi): the reason for rubbing oneself in connection with immersion."
+      },
+      {
+        he: "סְדוּרִין",
+        translit: "sedurin",
+        en: "'Arranged', said of the sins of one who sees an emission on Yom Kippur; the Gemara explains: arranged to be forgiven."
+      }
+    ],
     rashiLines: [
       {
         id: "rashi-yoma-088a-001",

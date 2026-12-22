@@ -1,0 +1,804 @@
+{
+ "reviewId": "mc1-86b-d2",
+ "daf": "86b",
+ "pageReading": "1-6 R. Yochanan: repentance overrides a Torah prohibition (Jer 3:1). 6-9 R. Yonatan: brings redemption. 9-17 Reish Lakish: deliberate sins become errors, or merits; love versus fear. 17-20 R. Shmuel bar Nachmani in R. Yonatan's name: lengthens life. 20-26 R. Yitzchak, West, in Rabba bar Mari's name: God versus flesh and blood. 26-28 baraita, R. Meir: the world is forgiven for one penitent. 28-29 who is a penitent: Rav Yehuda. 29-32 Rav Yehuda: Rav's contradiction, public/private sin; alternative of Rav Zutra bar Toviya in Rav Nachman's name. 32-36 baraita R. Yosei bar Yehuda: three pardons, not a fourth; Gemara on the second verse. 36-40 baraita on re-confession; R. Eliezer ben Yaakov; Rav Huna. 41-44 detailing the sin: R. Yehuda ben Bava, R. Akiva, R. Yannai. 44-49 Moses and David, two women. 49-50 exposing hypocrites. 50-51 repentance of the wicked delays punishment. 51-53 ease of the wicked, authority; Rav before judging; Rava begins, cut off; 54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 mistranslation",
+   "quote": "that had not fully ripened, and the Torah said,",
+   "problem": "The English belongs to another line (entry 37); this line says his inclination overpowers him and says to him, look.",
+   "fix": "his inclination already overpowers him and says to him: look,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "כבר יצרו מתגבר עליו ואומר לו ראה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 mistranslation",
+   "quote": "his inclination already overpowers him and says to him: look,",
+   "problem": "The English belongs to entry 10; this line says the figs had not fully ripened and the Torah said.",
+   "fix": "that had not fully ripened, and the Torah said,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "שלא בישלו כל צרכן ורחמנא אמר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 mistranslation",
+   "quote": "as though it stands before me. 'and he must specify'",
+   "problem": "The English belongs to entry 22; this line is about revealing the sin to the public so they ask him to forgive.",
+   "fix": "and his fellow' - he should reveal it publicly, so that they will seek from him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "לחבירו. יגלה לרבים שיבקשו ממנו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 mistranslation",
+   "quote": "and his fellow' - he should reveal it publicly, so that they will seek from him",
+   "problem": "The English belongs to entry 19; this line says as though it stands before me, and he must specify.",
+   "fix": "as though it stands before me. 'and he must specify'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "כאילו הוא נגדי עומד: וצריך לפרט"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].display.title",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].topicTags",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "baalei teshuva and their elevated standing",
+   "problem": "The topic teaches that penitents stand higher than the fully righteous; the page says nothing of the kind, only that a transgression is forgiven three times and not a fourth.",
+   "fix": "Rewrite these fields around Rabbi Yosei bar Yehuda: forgiven the first, second and third time, not the fourth.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אדם עובר עבירה פעם ראשונה מוחלין לו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number in quotation",
+   "quote": "for four transgressions of Israel, but for four I will not reverse it",
+   "problem": "The verse says for three transgressions and for four; the English says four twice.",
+   "fix": "for three transgressions of Israel, but for four I will not reverse it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "על שלשה פשעי ישראל ועל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Forgiven four times, not the fourth",
+   "problem": "He is forgiven three times, not four.",
+   "fix": "Forgiven three times, not the fourth",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "רביעית אין מוחלין לו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].quizSeeds[1].answer",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twice or four times",
+   "problem": "Job 33:29 as quoted says twice or three times, and the threefold pardon is turned into four offences or four forgivenesses.",
+   "fix": "'all these things God does twice or three times with a man'; three forgivenesses extend to an individual.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "פעמים שלש עם גבר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yosei bar Yehuda",
+   "problem": "The question why a second verse is cited and its answer are the Gemara's, not Rabbi Yosei bar Yehuda's.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מאי ואומר וכי תימא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added condition",
+   "quote": "unrepented sin",
+   "problem": "The page says nothing about the sin being unrepented.",
+   "fix": "a repeated transgression is not forgiven the fourth time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שלישית מוחלין לו רביעית אין מוחלין לו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "problem": "The contrast between God and flesh and blood is said by Rabbi Yitzchak in the name of Rabba bar Mari, not by Rabbi Meir.",
+   "fix": "Attribute the contrast to Rabbi Yitzchak, citing the West in the name of Rabba bar Mari.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "אמר ר' יצחק אמרי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak",
+   "problem": "The teaching that the whole world is forgiven for one penitent is Rabbi Meir's in a baraita, not Rabbi Yitzchak's.",
+   "fix": "Attribute the one-penitent teaching to Rabbi Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "היה ר\"מ אומר גדולה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 by analogy: continued statement labelled Gemara",
+   "quote": "Gemara",
+   "problem": "These words continue Rabbi Yitzchak's report of Rabba bar Mari; they are not the anonymous Gemara.",
+   "fix": "R. Yitzchak (in the name of Rabba bar Mari)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "הקב\"ה אדם עובר עבירה בסתר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page derives no rule about treating doubts stringently.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ספק מתפייס בדברים ספק אין מתפייס בדברים"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 distorts the case",
+   "quote": "a person may withhold forgiveness even after being appeased",
+   "problem": "The page says that even if he can be appeased, it is doubtful whether words suffice; not that he withholds forgiveness after being appeased.",
+   "fix": "even a person who can be appeased may not be appeased by words alone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "וא\"ת מתפייס הימנו ספק מתפייס בדברים"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 added detail",
+   "quote": "much more than words",
+   "problem": "The page never speaks of gifts or of more than words being offered and refused (memoryAnchor says 'even after words and gifts').",
+   "fix": "a human may or may not be appeased, and may not be appeased by words alone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ספק אין מתפייס בדברים"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "cancel their evil decree",
+   "problem": "Nothing on this page speaks of cancelling a decree before the New Year.",
+   "fix": "Why is God appeased by words when a person may not be?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "אמר ר' יצחק אמרי במערבא משמיה דרבה בר מרי"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].topicTags[2]",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "divine decree",
+   "problem": "Rabbi Yochanan says repentance overrides a Torah prohibition (the remarried divorcee), not a divine decree of punishment.",
+   "fix": "repentance overrides a prohibition of the Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "גדולה תשובה שדוחה את לא תעשה שבתורה"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 aggadic topic must have no bottom line",
+   "quote": "Rabbi Yochanan teaches that repentance is so powerful it overrides even an explicit Torah prohibition",
+   "problem": "An aggadic teaching is given as a ruling.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "גדולה תשובה שדוחה את"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "mere words of repentance suffice as full atonement",
+   "problem": "Aggadic topic given a bottom line, with 'full atonement' added.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "מתפייס ממנו בדברים"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "A person's repentance is proven complete only when the same temptation",
+   "problem": "An aggadic definition and two alternative answers are fused into a ruling.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "היכי דמי בעל תשובה"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "a person who repeats the same sin is forgiven the first, second, and third time",
+   "problem": "Aggadic teaching given as a bottom line.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אדם עובר עבירה פעם ראשונה מוחלין לו"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 one side of a dispute",
+   "quote": "A sin already forgiven need not be confessed again unless repeated",
+   "problem": "The baraita records Rabbi Eliezer ben Yaakov disputing this (re-confessing is praiseworthy), yet one side is given as the ruling.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "רבי אליעזר בן יעקב אומר"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 speaker: transmitter credited with Rav's teaching",
+   "quote": "Rav Yehuda",
+   "problem": "The contradiction and its answer about publicizing sin are Rav's, reported by Rav Yehuda; the English presents them as Rav Yehuda's own ruling.",
+   "fix": "Rav (as reported by Rav Yehuda) raises and resolves the contradiction.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "א\"ר יהודה רב רמי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 alternative answers presented as one rule",
+   "quote": "against another person",
+   "problem": "Rav Nachman's distinction is an alternative resolution of the same contradiction, not an addition to Rav's public/private distinction; the English merges them.",
+   "fix": "Present two answers: Rav: publicized versus unpublicized sin; Rav Nachman: sins against a person versus against God.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "רב זוטרא בר טוביה אמר רב נחמן כאן"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The Rambam is not on the page or in its Rashi.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "כאן בעבירות שבין אדם לחבירו"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "What specific behaviors constitute chilul Hashem for a Torah scholar?",
+   "problem": "The topic is about proof of repentance and publicizing sin; chilul Hashem of a scholar is on the previous amud.",
+   "fix": "What shows that a person has truly repented?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "היכי דמי בעל תשובה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Why does the Mishnah say",
+   "problem": "The source is a baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "Why does the baraita say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "ת\"ר עבירות שהתודה עליהן"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "transgressions against teachers and individual forms of chilul Hashem",
+   "problem": "The page teaches nothing about transgressions against teachers or forms of chilul Hashem.",
+   "fix": "What does the baraita teach about confessing a sin a second time?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "עבירות שהתודה עליהן יוה\"כ זה"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "contrasting Moses, who named his",
+   "problem": "In the detail-the-sin debate Moses names the people's sin of the golden calf, not his own.",
+   "fix": "citing Moses, who specified the people's sin,",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אנא חטא העם הזה חטאה גדולה"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "concealing it can spare an already-forgiven sin from redundant confession",
+   "problem": "The page does not link concealment to avoiding repeated confession.",
+   "fix": "Delete the clause.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "יוה\"כ זה לא יתודה עליהן"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[3].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-086b-l23",
+   "problem": "The lemma 'mitpayes heimenu' is the human case in segment l20; l23 (God, 'mimenu') is not what it explains.",
+   "fix": "Link yoma-086b-l09 and yoma-086b-l20.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מתפייס הימנו. מקבל הימנו פיוסים"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 shared line",
+   "quote": "yoma-086b-l53",
+   "problem": "The step includes Rav's words, which are in segment l51; the link opens only Rava's segment.",
+   "fix": "Add a link to yoma-086b-l51."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "resolution",
+   "problem": "A further teaching, not a resolution.",
+   "fix": "proof"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail omitted",
+   "quote": "The tranquility of the wicked leads to their ruin",
+   "problem": "No step states that the repentance of the thoroughly wicked holds back punishment (lines 50-51).",
+   "fix": "Add that teaching."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S3",
+   "rule": "P1/P13",
+   "quote": "his own version",
+   "problem": "The page does not show what Rava said.",
+   "fix": "Rava began to say (continued on 87a)."
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added word",
+   "quote": "individual leadership",
+   "problem": "Rashi says only leadership (rabbanut).",
+   "fix": "'and authority' - leadership."
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 loose word",
+   "quote": "committed adultery",
+   "problem": "A lashed woman sinned by forbidden relations; adultery carries death.",
+   "fix": "'one sinned' - she had illicit relations"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 actor dropped",
+   "quote": "that I have been atoned",
+   "problem": "Rashi says 'that You have atoned for me'.",
+   "fix": "I do not assume that You have atoned for me"
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge"
+   ],
+   "severity": "S3",
+   "rule": "filler",
+   "quote": "Background knowledge of R. Yochanan context",
+   "problem": "Empty filler items.",
+   "fix": "Remove."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Printed Vilna layout against a scan",
+  "Verse numbering beyond memory of the Hebrew Bible"
+ ]
+}

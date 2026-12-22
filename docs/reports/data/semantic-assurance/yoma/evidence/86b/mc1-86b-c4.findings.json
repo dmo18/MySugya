@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-86b-c4",
+ "daf": "86b",
+ "pageReading": "Lines 1-6 R. Yochanan: repentance overrides a Torah prohibition (Jer 3:1). 6-9 R. Yonatan: brings redemption near. 9-17 Reish Lakish: deliberate sins become like unwitting; objection from his saying that they become like merits; answer love vs fear. 17-20 R. Shmuel bar Nachmani in name of R. Yonatan: lengthens years. 20-26 R. Yitzchak in name of Rabba bar Mari (said in the West): flesh and blood vs God. 26-28 baraita R. Meir: one individual's repentance pardons the world. 28-29 who is a penitent (Rav Yehuda). 29-32 Rav's two verses; publicized or not; Rav Nachman: against fellow or God. 32-36 baraita R. Yosei bar Yehuda: three times, not fourth; second verse shows individual too. 36-41 confession again: baraita vs R. Eliezer ben Yaakov, Rav Huna. 41-44 detailing the sin: R. Yehuda ben Bava vs R. Akiva, R. Yannai. 44-49 Moses and David, parable. 49-52 hypocrites, repentance of utterly wicked, ease of wicked, authority. 52-53 Rav going to judge; Rava begins, cut off; 54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Shmuel bar Nachmani: deliberate sins become like unwitting ones",
+   "problem": "Reish Lakish and R. Shmuel bar Nachmani are exchanged through the topic. Reish Lakish says both sayings about deliberate sins; R. Shmuel bar Nachmani in the name of R. Yonatan says repentance lengthens a person's years.",
+   "fix": "Give the unwitting-sins and merits sayings (and the objection and answer) to Reish Lakish, and the length-of-years saying to R. Shmuel bar Nachmani in the name of R. Yonatan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     14
+    ],
+    "quote": "ריש לקיש גדולה תשובה שזדונות נעשות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is a run of aggadic sayings; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "גדולה תשובה שדוחה את לא תעשה שבתורה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (communal / individual)",
+   "quote": "because of one communal who repented",
+   "problem": "R. Meir speaks of an individual (yachid), the opposite of communal.",
+   "fix": "because of one individual who repented, the whole world is forgiven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שבשביל יחיד שעשה תשובה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah: R. Meir would say",
+   "problem": "The source introduces this with תניא, so it is a baraita, not a Mishnah.",
+   "fix": "A baraita: R. Meir would say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "תניא היה ר\"מ אומר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or in its Rashi speaks of the Rambam or says which answer is followed; it also contradicts the topic's statement that the Gemara does not decide.",
+   "fix": "Delete the sentence about the Rambam.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "כאן בעבירות שבין אדם לחבירו כאן בעבירות שבין אדם למקום"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "problem": "Only two verses are brought (Amos and Job); the question and answer are about why the second is needed. The visual item says 'three verses' and lists two.",
+   "fix": "why are two verses brought / The two verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מאי ואומר וכי תימא הני מילי בציבור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The text presents two undecided disputes and calls that a halachic conclusion; no ruling is stated, and the topic's resolution says neither dispute is decided.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "וצריך לפרוט את החטא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "deny it. 'regarding a sin that is not public'",
+   "problem": "The helper English of Rashi 2 and Rashi 15 is exchanged: each shows the other line's text.",
+   "fix": "rashi 2: your sin is accounted as a mere stumbling, which is unwitting. 'for them, he shall live' - for everything. rashi 15: deny it. 'regarding a sin that is not public' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "יחשב כמכשול שהיא שגגה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between lines)",
+   "quote": "public sin - it is better for him to confess and be embarrassed",
+   "problem": "The helper English of Rashi 3 and Rashi 14 is exchanged: each shows the other line's text.",
+   "fix": "rashi 3: he did, even for the transgressions. 'he is appeased by him' - he accepts placations from him. rashi 14: public sin - it is better for him to confess and be embarrassed, and not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שעשה ואף על העבירות"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "from the communal",
+   "problem": "Rashi says 'from the individual', the opposite of communal.",
+   "fix": "'I will heal their backsliding' - from the individual:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ארפא משובתם. מן היחיד"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "glossary[10].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 attribution wording",
+   "quote": "Rashi: the utterly wicked; their repentance holds back punishment.",
+   "problem": "Rashi only glosses the word as completely wicked; that their repentance holds back punishment is the Gemara's statement.",
+   "fix": "Rashi: the utterly wicked. The Gemara says their repentance holds back punishment."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added clarifying word",
+   "quote": "communal leadership",
+   "problem": "Rashi's word is הרבנות (holding authority); 'communal' is added.",
+   "fix": "'and authority' - holding office."
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[5].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside the named segment",
+   "quote": "yoma-086b-l17",
+   "problem": "The step's links start at line 18, but the saying and its speaker begin on line 17.",
+   "fix": "Add vilnaLine 17 for yoma-086b-l17."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 307,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse wording and numbering checked from memory, not from a Tanakh text.",
+  "The verse form cited on line 20 (chayo yichyeh) against the Ezekiel reference in the shown English could not be settled from the packet."
+ ]
+}

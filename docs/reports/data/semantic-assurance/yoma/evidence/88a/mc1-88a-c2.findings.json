@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-88a-c2",
+ "daf": "88a",
+ "pageReading": "L1-2: end of the reason (havdala in Chonen HaDaat, speaker on 87b); tannaim dispute. L2-5: baraita: those obligated immerse on Yom Kippur, niddah and yoledet at night, ba'al keri until mincha, R. Yosei all day. L5-10: contrary baraita: ba'al keri all day, R. Yosei not from mincha on. L11: prayed ne'ila or not. L12-13: if prayed, Rabbis hold immersion in its time is a mitzva. L13-19: does R. Yosei hold not? baraita on the Name written on flesh. L19-22: we hold they dispute that; 'that one' is R. Yosei bar Yehuda. L22-25: baraita on immersing and rubbing, corrected to from the evening before. L25-28: tanna before Rav Nachman: sins forgiven; 'arranged' means to be forgiven. L28-31: school of R. Yishmael: worry a year, then World to Come. L31-32: Rav Nachman bar Yitzchak's support. L32-33: Rav Dimi: long life and increase. L34-35: hadran and end of tractate.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "Only two baraitot about a ba'al keri contradict each other (the third baraita is about the Name on the flesh); coreMove names only two cases and Rashi says there are two disputes, yet the text says three.",
+   "fix": "two baraitot; two cases; two disputes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ותרתי פלוגתא נינהו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "one pure through a corpse",
+   "problem": "The Hebrew says one impure through a corpse.",
+   "fix": "one impure through a corpse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "וטמא מת טובלין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "problem": "The statement is recited by a tanna before Rav Nachman; Rav Nachman bar Yitzchak does not say it.",
+   "fix": "A tanna, reciting before Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תני תנא קמיה דרב נחמן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Gemara, citing a baraita",
+   "problem": "The statement is Rav Dimi's, not a baraita cited by the Gemara; the step's own text says Rav Dimi.",
+   "fix": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "כי אתא רב דימי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "It is Rashi who connects this with the Mishnah in Isaiah.",
+   "problem": "Isaiah 53 is a verse of Scripture, not a Mishnah.",
+   "fix": "It is Rashi who connects this with the verse in Isaiah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "יראה זרע יאריך ימים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi says anything about the Rambam or any ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר מפיש חיי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is aggadic and the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "ידאג כל השנה כולה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "all those exempt in immersions",
+   "problem": "חייבי means those obligated, not exempt.",
+   "fix": "all those obligated in immersions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "כל חייבי עבילות"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that it does not liable",
+   "problem": "The Hebrew says it does not exempt; 'does not liable' is wrong.",
+   "fix": "that it does not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "דקתני אינה פוטרת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "that we cite in Tractate Niddah, in the Gemara of HaMapelet (29b): a woman",
+   "problem": "This is the translation of Rashi line 52, not of this line.",
+   "fix": "and the metzora and metzora'at, and one who had relations with a niddah,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "והמצורע והמצורעת ובועל נדה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "and the metzora and metzora'at, and one who had relations with a niddah,",
+   "problem": "This is the translation of Rashi line 19, not of this line.",
+   "fix": "that we cite in Tractate Niddah, in the Gemara of HaMapelet (29b): a woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "במסכת נדה בגמרא דהמפלת"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l19b].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 ambiguous added gloss",
+   "quote": "This</b> Rabbi Yosei mentioned in the <i>baraita</i>",
+   "problem": "The gloss does not say which baraita; a reader may take it as the reed baraita, whose Rabbi Yosei Rashi identifies as ben Chalafta.",
+   "fix": "That Rabbi Yosei, who forbids immersion from mincha onward, is Rabbi Yosei bar Yehuda.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's verse and tractate references were not checked against outside texts beyond what the page shows."
+ ]
+}

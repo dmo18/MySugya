@@ -1,0 +1,355 @@
+{
+ "reviewId": "mc1-26b-c8",
+ "daf": "26b",
+ "pageReading": "L1: end of Rava's statement: that tanna follows neither R. Eliezer b. Yaakov nor R. Yehuda. L2-10 Mishnah: tamid by 9 to 12 priests; festival water +1; afternoon two logs by two; Shabbat two bowls by two; Shabbat of festival water +1. L10-15 R. Abba/Rami bar Hama/R. Yochanan: water only with the morning tamid, proven from the count. L15-18 Rav Ashi: pourer pelted with etrogim. L18-23 baraita R. Shimon b. Yochai: two logs by two priests in the afternoon. L24-29 challenge both verses morning, rejected from the two verbs. L30-32 R. Chiyya 13 to 16; baraita of 17 is R. Yehuda. L32-40 Mishnah: ram 11, bull 24, communal only; individual may offer as he wishes; flaying and cutting equal. L40-42 Gemara: valid by a non-priest; Chizkiya's verse. L43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three logs for the afternoon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ושנים בידם שני גזירי"
+   },
+   "problem": "The topic says three logs, carried by three priests, for the afternoon (and 'one then three'). The Mishnah and R. Shimon ben Yochai say two logs by two priests.",
+   "fix": "Read two logs, two priests (one, then two) in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three bowls of frankincense",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ושנים בידם שני בזיכי לבונה"
+   },
+   "problem": "On Shabbat two priests hold two bowls of frankincense, not three.",
+   "fix": "two hold two bowls of frankincense"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different verbs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "מאי ובער וערכו"
+   },
+   "problem": "The Gemara contrasts two verbs, u-vier and ve-archu, not three.",
+   "fix": "the two different verbs"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "on the festival there are three libations, of wine and of water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שצריך שני נסכין אחד"
+   },
+   "problem": "Rashi says two libations are needed on the festival, one of wine and one of water.",
+   "fix": "on the festival two libations are needed, one of wine and one of water"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי אליעזר"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא דלא כרבי אליעזר"
+   },
+   "problem": "Line 1 only says which tannaim a view does not follow; no ruling is stated, and the topic is analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah names the sons of Aaron the priest for putting fire on the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "שנאמר ונתנו בני אהרן"
+   },
+   "problem": "It is the verse Chizkiya quotes (Leviticus 1:7), not the Mishnah, that names the sons of Aaron.",
+   "fix": "the verse names the sons of Aaron the priest for putting fire on the altar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the Mishnah itself says the counts are for individual offerings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "בקרבנות ציבור אבל בקרבן יחיד"
+   },
+   "problem": "The counts are stated for communal offerings, not individual ones.",
+   "fix": "the counts are for communal offerings"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "flaying and cutting are equally invalid by a non-priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "להפשט וניתוח ששוה בזר"
+   },
+   "problem": "Chizkiya sources that flaying and cutting are valid by a non-priest.",
+   "fix": "equally valid by a non-priest"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed term",
+   "quote": "being invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "להיות כשירין בזר"
+   },
+   "problem": "Rashi says they are equally valid (כשירין) by a non-priest.",
+   "fix": "being valid by a non-priest"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong translation (English of line 30)",
+   "quote": "he poured it on his feet - he did not pour the flask",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ופייס דמן הכבש למזבח"
+   },
+   "problem": "This line is about R. Yehuda and the ramp-to-altar lottery not following R. Eliezer ben Yaakov.",
+   "fix": "follow Rabbi Yehuda, and a lottery for the one from the ramp to the altar, which does not follow Rabbi Eliezer ben Yaakov."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong translation (English of line 2)",
+   "quote": "follow Rabbi Yehuda, and a lottery for the one from the ramp to the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "נסך על רגליו"
+   },
+   "problem": "This line says he poured on his feet and did not pour the flask.",
+   "fix": "he poured on his feet - he did not pour the flask"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong translation (English of line 54)",
+   "quote": "who says there was no lottery for the fire-pan; and by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "בפייס שני"
+   },
+   "problem": "This line says thirteen priests win in the second lottery.",
+   "fix": "in the second lottery thirteen priests merit through it."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 wrong translation (English of line 44)",
+   "quote": "in the second lottery thirteen priests merit through it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דאמר לא היה פייס למחתה"
+   },
+   "problem": "This line says: who says there was no lottery for the fire-pan; and by (necessity).",
+   "fix": "who says there was no lottery for the fire-pan; and by"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[18].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 link on a shared line",
+   "quote": "yoma-026b-l10",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הרי שנים עשר"
+   },
+   "problem": "Line 18 opens with the last word of the comment on the Mishnah (l05) but is linked only to l10, unlike lines 42, 48 and 58.",
+   "fix": "Also link yoma-026b-l05.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links",
+    "rashi[37].links",
+    "rashi[38].links",
+    "rashi[39].links",
+    "rashi[40].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 Rashi placement",
+   "quote": "yoma-026b-l24",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "דנעביד חד ונעביד תרי"
+   },
+   "problem": "The comment's lemma words דנעביד חד stand in l26, but lines 36 to 40 are shown only under l24 (which raises the same idea).",
+   "fix": "Also link yoma-026b-l26.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim (ids and content not in the packet)",
+  "verse chapter numbers in the shown English checked from memory only"
+ ]
+}

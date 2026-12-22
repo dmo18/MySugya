@@ -1,0 +1,173 @@
+{
+  "reviewId": "mc1-25a-c1",
+  "daf": "25a",
+  "pageReading": "Lines 1-3: continuing Rav Nachman's proof from 24b (the attendants stripped them leaving only trousers), the Gemara asks: is it not about those who won the lottery? Rav Huna bar Yehuda in Rav Sheshet's name: no, about those who did not win. Lines 3-7: so too it stands to reason, since otherwise they were left with only (non-sacred) trousers, yet a baraita derives from 'and linen trousers shall be on his flesh' that nothing precedes the trousers. Lines 7-10: the other side (Rav Nachman) answers: while the non-sacred clothes were still on they dressed them in sacred trousers, then stripped the non-sacred clothes. Lines 10-16: Rav Sheshet's proof from a baraita: the Chamber of Hewn Stone was like a large basilica, lottery in its east, an elder sitting in its west, priests in a circle like a kulyar, the appointee takes the mitre off one priest's head to mark the start; is there a mitre among non-sacred garments? Lines 17-19: yes, as Rav Yehuda (or Rav Shmuel bar Yehuda) taught, a priest whose mother made him a tunic may serve in it an individual service. Garments dispute left undecided. Lines 19-35: Abaye: the chamber was half in the sacred, half in the non-sacred area, and had two doorways, one to each: not wholly sacred (no sitting in the courtyard except Davidic kings), not wholly non-sacred (the lottery needs 'in the house of God we walk with the throng'); one door to the sacred side makes it all sacred (mishna), one door to the non-sacred side makes it all non-sacred, so two doors. Lines 35-42: Mishnah: the second lottery, who slaughters, sprinkles, clears the inner altar, the candelabrum, brings limbs to the ramp (head and leg, two forelegs, tail and leg, breast and gerah, two flanks, innards, flour, chavitin, wine); thirteen priests won by it. Ben Azzai before Rabbi Akiva in the name of Rabbi Yehoshua: it was offered in the way it walks. Lines 42-48: Gemara: one lottery for one service or a lottery per service? Proof: four lotteries were there; Rav Nachman bar Yitzchak: four gatherings, each with many lotteries. Line 49: catchword תא, left open.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.hint", "sugyot[0].learning.coreMove", "sugyot[0].learning.resolution", "sugyot[0].argumentFlow[6].label", "sugyot[0].argumentFlow[6].text", "sugyot[0].argumentFlow[10].text", "sugyot[0].misconceptions[3].correction"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three doorways",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "שני פתחים היו לה"},
+      "problem": "Abaye says the chamber had two doorways (שני פתחים), one to each side; the write-up says three, while listing only two.",
+      "fix": "two doorways"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove", "sugyot[0].quizSeeds[2].question", "sugyot[0].argumentFlow[5].text"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "Abaye then draws three facts from the same baraita",
+      "hebrew": {"src": "g", "lines": [19, 22], "quote": "שמע מינה לשכת הגזית חציה בקדש"},
+      "problem": "Abaye draws two conclusions (two שמע מינה) from two features (elder sits, lottery held); the garments dispute has two views (Rav Nachman, Rav Sheshet). The write-up says three facts, three features, and three views, while naming only two in each place.",
+      "fix": "two facts; Which two features; between the two views"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 added general rule beyond the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [27, 28], "quote": "אלא שמע מינה חציה בקדש וחציה בחול"},
+      "problem": "Nothing on the page derives a rule about doubts being treated stringently; Abaye's inference is about the chamber's location and doors only.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 later practice/ruling beyond the page",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [19, 21], "quote": "אמר אביי שמע מינה"},
+      "problem": "A later codifier's ruling is not on the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [33, 35], "quote": "אלא לאו ש\"מ שני פתחים היו לה"},
+      "problem": "The topic is analytical (a garments dispute left open and Abaye's inference about a building); no ruling is stated in so many words, so finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].quizSeeds[1].answer"],
+      "severity": "S1",
+      "rule": "S1 reversed term (individual/communal)",
+      "quote": "may serve in it an communal service",
+      "hebrew": {"src": "g", "lines": [19, 19], "quote": "עובד בה עבודת יחיד"},
+      "problem": "The teaching says he may serve an individual service (עבודת יחיד), not a communal one.",
+      "fix": "may serve in it an individual service"
+    },
+    {
+      "id": "F7",
+      "layer": "rashiEn",
+      "paths": ["rashi[22].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "an communal service in it",
+      "hebrew": {"src": "r", "lines": [22, 22], "quote": "בה עבודת יחיד"},
+      "problem": "Rashi line reads עבודת יחיד, an individual service.",
+      "fix": "an individual service in it. There is no sitting in the Courtyard -"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[4].en"],
+      "severity": "S1",
+      "rule": "P7 English not of this line",
+      "quote": "therefore it is called griddle-cakes. And the wine - three logs",
+      "hebrew": {"src": "r", "lines": [4, 4], "quote": "קדש על מכנסי חול ואח\"כ פושטין מכנסי חול"},
+      "problem": "This line is about dressing in sacred garments over non-sacred trousers and then changing trousers; the English belongs to Rashi 46.",
+      "fix": "of holiness over the ordinary breeches, and afterward remove the ordinary breeches and put on the sacred breeches;"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[46].en"],
+      "severity": "S1",
+      "rule": "P7 English not of this line",
+      "quote": "of holiness over the ordinary breeches, and afterward remove the ordinary breeches and put on the sacred breeches",
+      "hebrew": {"src": "r", "lines": [46, 46], "quote": "לכך קרוי חביתין"},
+      "problem": "This line says 'therefore it is called chavitin. And the wine - three logs'; the English belongs to Rashi 4.",
+      "fix": "therefore it is called griddle-cakes. And the wine - three logs"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[18].en"],
+      "severity": "S1",
+      "rule": "P7 English not of this line",
+      "quote": "and the heart, and the breast and the gerah go to a fourth priest",
+      "hebrew": {"src": "r", "lines": [18, 18], "quote": "לבניהם משלהם כמין בגדי כהונה"},
+      "problem": "This line says the mothers made for their sons, at their own expense, something like priestly garments; the English belongs to Rashi 38.",
+      "fix": "for their sons, at their own expense, a garment like the priestly vestments,"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[38].en"],
+      "severity": "S1",
+      "rule": "P7 English not of this line",
+      "quote": "for their sons, at their own expense, a garment like the priestly vestments",
+      "hebrew": {"src": "r", "lines": [38, 38], "quote": "והלב והחזה והגרה בכהן רביעי"},
+      "problem": "This line says the heart, and the breast and gerah go to a fourth priest; the English belongs to Rashi 18.",
+      "fix": "and the heart, and the breast and the gerah go to a fourth priest."
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].argumentFlow[2].text", "sugyot[1].misconceptions[2].correction"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Ben Azzai said before Rabbi Akiva in the name of Rav Nachman bar Yitzchak",
+      "hebrew": {"src": "g", "lines": [40, 41], "quote": "לפני ר' עקיבא משום ר' יהושע"},
+      "problem": "Ben Azzai speaks in the name of Rabbi Yehoshua, not Rav Nachman bar Yitzchak (a later amora).",
+      "fix": "in the name of Rabbi Yehoshua"
+    },
+    {
+      "id": "F13",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].learning.coreMove", "sugyot[1].learning.resolution", "sugyot[1].learning.takeaway.text", "sugyot[1].learning.ahaMoment", "sugyot[1].argumentFlow[5].label", "sugyot[1].argumentFlow[5].text", "sugyot[1].misconceptions[1].correction", "sugyot[1].quizSeeds[1].question"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Rabbi Yehoshua: four gatherings",
+      "hebrew": {"src": "g", "lines": [46, 47], "quote": "אמר רב נחמן בר יצחק הכי קאמר"},
+      "problem": "The answer that 'four lotteries' means four gatherings is said by Rav Nachman bar Yitzchak, not Rabbi Yehoshua.",
+      "fix": "Rav Nachman bar Yitzchak: four gatherings (and likewise in every listed field)"
+    },
+    {
+      "id": "F14",
+      "layer": "writeup",
+      "paths": ["sugyot[1].prerequisiteKnowledge[1]"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "as the Mishnah earlier on this amud describes",
+      "hebrew": {"src": "g", "lines": [11, 14], "quote": "והכהנים מוקפין ועומדין כמין"},
+      "problem": "The priests standing in a circle is described on this amud in a baraita cited by Rav Sheshet (דתניא, line 11), not in a Mishnah.",
+      "fix": "as the baraita earlier on this amud describes"
+    },
+    {
+      "id": "F15",
+      "layer": "layout",
+      "paths": ["segments[yoma-025a-l37].layout", "segments[yoma-025a-l40].layout"],
+      "severity": "S3",
+      "rule": "S3 layout",
+      "quote": "",
+      "problem": "Segments l37 and l40 are Mishnah text (the list of parts, thirteen priests, Ben Azzai) but are marked kind gemara; the write-up correctly cites them as mishnah.",
+      "fix": "Mark both segments as mishna (owner layer)."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 70, "rashiLinesChecked": 61, "segmentsChecked": 12},
+  "notChecked": ["The exact sense of kulyar (Sefaria 'bracelet', Rashi 'circle') beyond Rashi on the page; not judged.", "Verse numbers in Rashi 23 and 26 (chapter only given) were not verified beyond chapter."]
+}

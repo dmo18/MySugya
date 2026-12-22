@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-42a-c2",
+ "daf": "42a",
+ "pageReading": "L1-3 (continuing Ravin/R. Yonatan from 41b): strips of heifer 10 zuz, goat 2 sela, leper a shekel. L3-6 R. Yochanan: R. Shimon b. Chalafta and Rabbis dispute the heifer's strip, ten or a shekel; mnemonic. L6-10 R. Yirmeya of Difti to Ravina: the dispute is about the goat; Ravya bar Kisi died that day, mnemonic. L10-13 R. Yitzchak: two slaughters (heifer, his bull), one valid by a non-priest, one not, unknown which. L13-16 Rav and Shmuel, opposite views. L16-19 Rav is the one invalidating the heifer (R. Zeira, Rav: Elazar and statute). L19-22 the bull has Aaron and statute: slaughter is not a service; heifer differs, Temple upkeep sanctity. L22-25 a fortiori objection; Rav Shisha b. R. Idi: appearances of plagues. L25-29 for Shmuel: the heifer has Elazar and statute; 'before him' means a non-priest slaughters and Elazar watches. L29-31 Rav: no diverting attention; Shmuel learns that from 'he shall burn before his eyes'. L31-36 Rav: one for slaughter, one for burning, both needed (anonymous). L36-37 what is excluded: gathering ash and filling water, cut off. L38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yitzchak of Difti",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ר' ירמיה מדיפתי לרבינא"
+   },
+   "problem": "The two names are exchanged: R. Yirmeya of Difti says the dispute is about the goat's strip, and R. Yitzchak (lines 10-11) is the one who heard of two slaughters.",
+   "fix": "R. Yirmeya of Difti for the goat's strip; R. Yitzchak for the two slaughters."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "what in the Mishnahs separates the two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דכתיב אלעזר וחוקה"
+   },
+   "problem": "What separates the two animals on this amud is the wording of Torah verses and the reasoning about them, not any Mishnah.",
+   "fix": "what in the verses separates the two"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "ורב שלא יסיח דעתו"
+   },
+   "problem": "Nothing on the amud or its Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (reversed term)",
+   "quote": "Rav accepts the heifer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דרב הוא דאמר פרה פסולה"
+   },
+   "problem": "Rav invalidates a non-priest's slaughter of the heifer; he accepts the bull.",
+   "fix": "Slaughter by a non-priest: Rav rejects the heifer, Shmuel rejects the bull."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "וצריכא דאי כתב רחמנא"
+   },
+   "problem": "The explanation of why both verses are needed is the anonymous Gemara, given for Rav's reading; Rav and Shmuel do not speak it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "slaughter of the heifer by a non-priest is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שחיטת פרה בזר פסולה"
+   },
+   "problem": "R. Zeira says the slaughter by a non-priest is invalid.",
+   "fix": "R. Zeira said that slaughter of the heifer by a non-priest is invalid, ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רב ושמואל חד אמר"
+   },
+   "problem": "The amud records a dispute of Rav and Shmuel and states no halachic ruling; the field also presents both opposed views as 'the halacha'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two Rashi lines exchanged)",
+   "quote": "'And the filling of water' - to place into the ash for sprinkling.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "אלעזר כתיב בה ונתתם"
+   },
+   "problem": "Entries 20 and 50 carry each other's English: 20 is about 'Elazar and statute', 50 about the filling of water.",
+   "fix": "Swap the English of rashi 20 and rashi 50."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two Rashi lines exchanged)",
+   "quote": "'And he shall slaughter it before him' - from the fact that it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "בדק הבית היא כלומר אין בה קדושת"
+   },
+   "problem": "Entries 31 and 41 carry each other's English: 31 is about Temple upkeep sanctity, 41 quotes 'he shall slaughter it before him'.",
+   "fix": "Swap the English of rashi 31 and rashi 41."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "a impure man shall gather",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "ואסף איש טהור"
+   },
+   "problem": "The verse Rashi quotes (Numbers 19:9) says a pure man gathers the ash.",
+   "fix": "'and a pure man shall gather,' etc."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse and tractate citations (Numbers 19, Leviticus 13 and 16, Menachot 110a, Moed Katan 28a) checked from memory only; no outside text was opened."
+ ]
+}

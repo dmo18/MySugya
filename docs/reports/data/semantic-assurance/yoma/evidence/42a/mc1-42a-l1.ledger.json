@@ -1,0 +1,4674 @@
+{
+ "module": "yoma",
+ "daf": "42a",
+ "candidateFingerprint": "57ad02f48bf124e61969ab60d0a0aa3b518775f0f9a46ad1dbb4615e7b11f509",
+ "topics": [
+  {
+   "sugyaId": "yoma-042a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 37
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "41b",
+    "startVilnaLine": 51,
+    "endVilnaLine": 54,
+    "justification": "41b ends with Ravin explaining the three weights in the name of R. Yonatan, broken after the first word, and 42a line 1 continues that statement."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines 1-37 and Rashi; no leftover wrong reading found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked step speakers: Ravin (continued), R. Yochanan, R. Yirmeya, R. Yitzchak, Rav and Shmuel, Rav Shisha and anonymous Gemara."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across summary, steps, misconceptions, quizzes and the background item; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Hint, takeaway, memory anchor and visual items all give Rav heifer invalid and Shmuel bull invalid."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says which view is whose without ruling, and leaves the exclusion question open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Step l36, summary, whats and resolution stop at the first suggestion and give no 42b answer."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each claim against the Gemara lines and Rashi; only the background item rests on 41b."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "All four quiz questions and answers match lines 16-19, 22-25, 26-29 and 32-34."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The final ruling is empty, as the amud states no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary and whats follow the order of lines 1-37."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked question, tension, move, aha, blocker, anchor, resolution and takeaway; only an S3 wording point in coreTension."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "All three corrections match lines 4-8, 14-16 and 28-29."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The related sugya list is empty."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The three visual items match lines 1-3, 14-16 and 28-29."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Each step and quiz source line was compared with the words it cites."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All references fall within lines 1-37."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The red heifer. Rashi: it is made only for its ash.",
+     "claims": [
+      {
+       "claim": "parah is the red heifer whose strip opens the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "של פרה משקל"
+       }
+      },
+      {
+       "claim": "Rashi: the heifer is made only for its ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "עצמה אינה עשויה אלא לאפרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "פָּרָה",
+     "claims": [
+      {
+       "claim": "the term para",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "פרה פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "parah",
+     "claims": [
+      {
+       "claim": "transliteration of para",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "'His bull'. Rashi: the High Priest's bull of Yom Kippur.",
+     "claims": [
+      {
+       "claim": "his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' יצחק שתי שחיטות שמעתי אחת של פרה ואחת של פרו"
+       }
+      },
+      {
+       "claim": "Rashi: his bull is the High Priest's Yom Kippur bull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פר כהן גדול של יוה\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "פָּרוֹ",
+     "claims": [
+      {
+       "claim": "the term paro",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אחת של פרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "paro",
+     "claims": [
+      {
+       "claim": "transliteration of paro",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וחד אמר פרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The goat that is sent away; its strip weighs two sela in the statement that opens the amud.",
+     "claims": [
+      {
+       "claim": "the goat sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "בשעיר המשתלח"
+       }
+      },
+      {
+       "claim": "the goat sent away's strip weighs two sela",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושל שעיר המשתלח משקל שני סלעים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "שָׂעִיר הַמִּשְׁתַּלֵּחַ",
+     "claims": [
+      {
+       "claim": "the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "בשעיר המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "sa'ir hamishtaleach",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "כשעיר המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "A leper; his strip weighs a shekel in the statement that opens the amud.",
+     "claims": [
+      {
+       "claim": "the leper's strip weighs a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ושל מצורע משקל שקל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "מְצוֹרָע",
+     "claims": [
+      {
+       "claim": "the term metzora",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ושל מצורע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "metzora",
+     "claims": [
+      {
+       "claim": "transliteration metzora",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מצורע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "A non-priest. The dispute here is whether his slaughter of the red heifer, or of the High Priest's bull, is valid.",
+     "claims": [
+      {
+       "claim": "zar: non-priest slaughter, valid or invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחת כשרה בזר ואחת פסולה בזר"
+       }
+      },
+      {
+       "claim": "dispute concerns heifer and bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה ופרו רב ושמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "זָר",
+     "claims": [
+      {
+       "claim": "the term zar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בזר פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "zar",
+     "claims": [
+      {
+       "claim": "transliteration zar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בזר פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "'Statute', a word written about both the heifer and the High Priest's bull. Rashi: wherever it is written, it means the matter is indispensable.",
+     "claims": [
+      {
+       "claim": "statute written for heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "statute written for heifer and bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אהרן וחוקה"
+       }
+      },
+      {
+       "claim": "Rashi: wherever statute is written it is indispensable",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "חוקה עיכובא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "חוּקָּה",
+     "claims": [
+      {
+       "claim": "statute written for heifer and bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אהרן וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "chukah",
+     "claims": [
+      {
+       "claim": "transliteration chukah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אלעזר וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "Things with the sanctity of Temple upkeep. The Gemara says the red heifer is one of them; Rashi: it has only monetary sanctity, not the sanctity of the altar.",
+     "claims": [
+      {
+       "claim": "the heifer is different, having the sanctity of Temple upkeep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שאני פרה דקדשי בדק הבית היא"
+       }
+      },
+      {
+       "claim": "Rashi: only monetary sanctity, not altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "המזבח אלא קדושת דמים בעלמא"
+       }
+      },
+      {
+       "claim": "Rashi: no altar sanctity",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כלומר אין בה קדושת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "קׇדְשֵׁי בֶּדֶק הַבַּיִת",
+     "claims": [
+      {
+       "claim": "term kodshei bedek habayit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "דקדשי בדק הבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "kodshei bedek habayit",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "דקדשי בדק הבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].en",
+     "class": "SEMANTIC",
+     "value": "Divert his attention. Rav reads 'before him' as saying that Elazar should not do this; Rashi: from guarding the heifer.",
+     "claims": [
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "Rashi: not divert attention from guarding it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "שלא יסיח דעתו משמירתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].he",
+     "class": "SEMANTIC",
+     "value": "יַסִּיחַ דַּעְתּוֹ",
+     "claims": [
+      {
+       "claim": "term yasiach daato",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "יסיח דעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].translit",
+     "class": "SEMANTIC",
+     "value": "yasiach daato",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "יסיח דעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the weights of three strips: ten zuz for the red heifer, two sela for the goat sent away and a shekel for the leper. R. Yochanan reports that R. Shimon ben Chalafta and the Rabbis disagree about the heifer's strip, ten zuz or a shekel; R. Yirmeya of Difti tells Ravina that the disagreement is about the goat's strip. R. Yitzchak then heard that a non-priest's slaughter is valid for one of two animals, the red heifer and the High Priest's bull, and invalid for the other, but he does not know which. Rav and Shmuel dispute it. The Gemara concludes that Rav is the one who invalidates the heifer, from 'Elazar' and 'statute', and it takes Shmuel as the one who invalidates the bull. It asks each of them why the other animal differs. For Rav, slaughter is not a service, and the heifer, which has the sanctity of Temple upkeep, is compared by Rav Shisha to the appearances of leprous marks. For Shmuel, 'he shall slaughter it before him' means that a non-priest slaughters and Elazar watches. Rav takes 'before him' to mean that Elazar must not divert his attention from the heifer. He applies one verse to the slaughter and one to the burning, and the Gemara explains why both are needed. It then asks what is excluded, and the amud ends in the middle of the first suggestion.",
+     "claims": [
+      {
+       "claim": "the heifer's strip weighs ten zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "של פרה משקל עשרה זוז"
+       }
+      },
+      {
+       "claim": "the goat sent away's strip weighs two sela",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושל שעיר המשתלח משקל שני סלעים"
+       }
+      },
+      {
+       "claim": "the leper's strip weighs a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ושל מצורע משקל שקל"
+       }
+      },
+      {
+       "claim": "R. Yochanan reports a dispute of R. Shimon ben Chalafta and the Rabbis about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אמר ר' יוחנן פליגי בה ר\"ש בן חלפתא ורבנן בפרה"
+       }
+      },
+      {
+       "claim": "one said ten and one said a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "חד אמר משקל עשרה וחד אמר משקל שקל"
+       }
+      },
+      {
+       "claim": "R. Yirmeya of Difti told Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה ר' ירמיה מדיפתי לרבינא"
+       }
+      },
+      {
+       "claim": "the dispute is not about the heifer but about the goat sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא בפרה פליגי אלא בשעיר המשתלח פליגי"
+       }
+      },
+      {
+       "claim": "R. Yitzchak heard of two slaughters, one of the heifer and one of his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' יצחק שתי שחיטות שמעתי אחת של פרה ואחת של פרו"
+       }
+      },
+      {
+       "claim": "one is valid by a non-priest and one invalid, and he does not know which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחת כשרה בזר ואחת פסולה בזר ולא ידענא הי מינייהו"
+       }
+      },
+      {
+       "claim": "Rav and Shmuel dispute the slaughter of the heifer and his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה ופרו רב ושמואל"
+       }
+      },
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      },
+      {
+       "claim": "Rav said about it: we learned Elazar and statute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואמר רב עלה אלעזר וחוקה שנינו בה"
+       }
+      },
+      {
+       "claim": "Shmuel is the one who invalidates his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ולשמואל דאמר פרו פסולה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פרו נמי הא כתיב אהרן וחוקה"
+       }
+      },
+      {
+       "claim": "the heifer too has Elazar and statute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "פרה נמי הא כתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "slaughter is not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שחיטה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "the heifer is different, having the sanctity of Temple upkeep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שאני פרה דקדשי בדק הבית היא"
+       }
+      },
+      {
+       "claim": "Rav Shisha son of Rav Idi answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר רב שישא בריה דרב אידי"
+       }
+      },
+      {
+       "claim": "like leprous appearances, not a service yet need priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מידי דהוה אמראות נגעים דלאו עבודה היא ובעיא כהונה"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      },
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "Rashi: for Rav Elazar himself slaughtered it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לעולם אלעזר שחטה"
+       }
+      },
+      {
+       "claim": "Rav: one verse for slaughter and one for burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ורב חד בשחיטה וחד בשריפה"
+       }
+      },
+      {
+       "claim": "had it been written of slaughter only: it is the start of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "דאי כתב רחמנא בשחיטה משום דתחילת עבודה היא"
+       }
+      },
+      {
+       "claim": "had it been written of burning only: now the heifer becomes fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואי כתב רחמנא בשריפה משום דהשתא הוא דמתכשרא פרה"
+       }
+      },
+      {
+       "claim": "the Gemara asks what is excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למעוטי מאי"
+       }
+      },
+      {
+       "claim": "first suggestion: excluding gathering ash and filling water for sanctification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אילימא למעוטי אסיפת אפרה ומילוי מים לקידוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l01].label",
+     "class": "SEMANTIC",
+     "value": "Three strips, three weights",
+     "claims": [
+      {
+       "claim": "the heifer's strip weighs ten zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "של פרה משקל עשרה זוז"
+       }
+      },
+      {
+       "claim": "the goat sent away's strip weighs two sela",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושל שעיר המשתלח משקל שני סלעים"
+       }
+      },
+      {
+       "claim": "the leper's strip weighs a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ושל מצורע משקל שקל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l01].speaker",
+     "class": "SEMANTIC",
+     "value": "Ravin in the name of R. Yonatan (continued from 41b)",
+     "claims": [
+      {
+       "claim": "Ravin explained it in the name of R. Yonatan and his words continue",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         53,
+         54
+        ],
+        "quote": "כי אתא רבין פירשה משמיה דרבי יונתן של"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Rests on 41b (P15): the amud opens inside Ravin's explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l01].text",
+     "class": "SEMANTIC",
+     "value": "The heifer's weighs ten zuz, the goat's that is sent away two sela, and the leper's a shekel. Rashi: the heifer's needs heaviness; the goat's needs dividing, and two sela is enough for it; the leper's needs neither, so a shekel is enough.",
+     "claims": [
+      {
+       "claim": "the heifer's strip weighs ten zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "של פרה משקל עשרה זוז"
+       }
+      },
+      {
+       "claim": "the goat sent away's strip weighs two sela",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושל שעיר המשתלח משקל שני סלעים"
+       }
+      },
+      {
+       "claim": "the leper's strip weighs a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ושל מצורע משקל שקל"
+       }
+      },
+      {
+       "claim": "Rashi: heifer's strip needs heaviness",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דבעיא כובד"
+       }
+      },
+      {
+       "claim": "Rashi: goat's needs dividing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דבעיא חלוקה"
+       }
+      },
+      {
+       "claim": "Rashi: two sela suffices for it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "משקל שני סלעים ודייה בכך"
+       }
+      },
+      {
+       "claim": "Rashi: leper's needs neither",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דלא הא ולא הא"
+       }
+      },
+      {
+       "claim": "Rashi: so a shekel suffices",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ליה בשקל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l01].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1-3 state three weights as a reported teaching with no question or dispute, so teaching fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l03].label",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan: the dispute is about the heifer's strip",
+     "claims": [
+      {
+       "claim": "R. Yochanan reports a dispute of R. Shimon ben Chalafta and the Rabbis about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אמר ר' יוחנן פליגי בה ר\"ש בן חלפתא ורבנן בפרה"
+       }
+      },
+      {
+       "claim": "one said ten and one said a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "חד אמר משקל עשרה וחד אמר משקל שקל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l03].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan",
+     "claims": [
+      {
+       "claim": "speaker is R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אמר ר' יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l03].text",
+     "class": "SEMANTIC",
+     "value": "R. Shimon ben Chalafta and the Rabbis disagree about the heifer: one said a weight of ten and one said a weight of a shekel. R. Yochanan does not say which side said which. The mnemonic is 'both the one who gives more and the one who gives less'. Rashi: it reminds you that one gave the largest measure and the other the smallest, and the middle one was not mentioned.",
+     "claims": [
+      {
+       "claim": "R. Yochanan reports a dispute of R. Shimon ben Chalafta and the Rabbis about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אמר ר' יוחנן פליגי בה ר\"ש בן חלפתא ורבנן בפרה"
+       }
+      },
+      {
+       "claim": "one said ten and one said a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "חד אמר משקל עשרה וחד אמר משקל שקל"
+       }
+      },
+      {
+       "claim": "the mnemonic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "וסימניך אחד המרבה ואחד הממעיט"
+       }
+      },
+      {
+       "claim": "Rashi: the sign reminds which measures were held",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "תזכור לומר שהאחד"
+       }
+      },
+      {
+       "claim": "Rashi: one gave a measure larger than all",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "המרבה מכולן"
+       }
+      },
+      {
+       "claim": "Rashi: the other a smaller one than all, not middle",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וקא ממעט מכולן אבל שיעור בינוני"
+       }
+      },
+      {
+       "claim": "Rashi: the middle was not mentioned",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לא הוזכר כאן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l03].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3-5 report that two parties disagree, one saying ten and one a shekel, so dispute fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l06].label",
+     "class": "SEMANTIC",
+     "value": "R. Yirmeya of Difti: the dispute is about the goat's strip",
+     "claims": [
+      {
+       "claim": "R. Yirmeya of Difti told Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה ר' ירמיה מדיפתי לרבינא"
+       }
+      },
+      {
+       "claim": "the dispute is not about the heifer but about the goat sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא בפרה פליגי אלא בשעיר המשתלח פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l06].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yirmeya of Difti",
+     "claims": [
+      {
+       "claim": "R. Yirmeya of Difti told Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה ר' ירמיה מדיפתי לרבינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l06].text",
+     "class": "SEMANTIC",
+     "value": "He told Ravina: they do not disagree about the heifer but about the goat sent away. That day Ravya bar Kisi died, and they made it a mnemonic: Ravya bar Kisi atones like the goat sent away. Rashi: 'that day' is the day they disputed it, and the death of the righteous atones.",
+     "claims": [
+      {
+       "claim": "R. Yirmeya of Difti told Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה ר' ירמיה מדיפתי לרבינא"
+       }
+      },
+      {
+       "claim": "the dispute is not about the heifer but about the goat sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא בפרה פליגי אלא בשעיר המשתלח פליגי"
+       }
+      },
+      {
+       "claim": "Ravya bar Kisi died that day and they made a mnemonic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וההוא יומא נח נפשיה דרביא בר קיסי ואנחו בה סימנא"
+       }
+      },
+      {
+       "claim": "Ravya bar Kisi atones like the goat sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "קיסי מכפר כשעיר המשתלח"
+       }
+      },
+      {
+       "claim": "Rashi: that day is when they disputed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "וההוא יומא. דאיפליגי"
+       }
+      },
+      {
+       "claim": "Rashi: the death of the righteous atones",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מיתת צדיקים מכפרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l06].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yirmeya rejects the premise that the dispute concerns the heifer (lines 7-8), so challenge is a reasonable label."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l10].label",
+     "class": "SEMANTIC",
+     "value": "R. Yitzchak: two slaughters, one valid by a non-priest",
+     "claims": [
+      {
+       "claim": "R. Yitzchak heard of two slaughters, one of the heifer and one of his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' יצחק שתי שחיטות שמעתי אחת של פרה ואחת של פרו"
+       }
+      },
+      {
+       "claim": "one is valid by a non-priest and one invalid, and he does not know which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחת כשרה בזר ואחת פסולה בזר ולא ידענא הי מינייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l10].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yitzchak",
+     "claims": [
+      {
+       "claim": "speaker R. Yitzchak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "אמר ר' יצחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l10].text",
+     "class": "SEMANTIC",
+     "value": "I heard of two slaughters, one of the heifer and one of his bull; one is valid by a non-priest and one is invalid by a non-priest, and I do not know which is which. Rashi: 'his bull' is the High Priest's bull of Yom Kippur.",
+     "claims": [
+      {
+       "claim": "R. Yitzchak heard of two slaughters, one of the heifer and one of his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' יצחק שתי שחיטות שמעתי אחת של פרה ואחת של פרו"
+       }
+      },
+      {
+       "claim": "one is valid by a non-priest and one invalid, and he does not know which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחת כשרה בזר ואחת פסולה בזר ולא ידענא הי מינייהו"
+       }
+      },
+      {
+       "claim": "Rashi: his bull is the High Priest's Yom Kippur bull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פר כהן גדול של יוה\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l10].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yitzchak passes on what he heard about two slaughters (lines 11-13), which is a reported teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l13].label",
+     "class": "SEMANTIC",
+     "value": "Rav and Shmuel: heifer or bull",
+     "claims": [
+      {
+       "claim": "Rav and Shmuel dispute the slaughter of the heifer and his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה ופרו רב ושמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l13].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav and Shmuel",
+     "claims": [
+      {
+       "claim": "Rav and Shmuel dispute the slaughter of the heifer and his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה ופרו רב ושמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l13].text",
+     "class": "SEMANTIC",
+     "value": "On the slaughter of the heifer and of his bull, one said the heifer is invalid and his bull is valid, and one said his bull is invalid and the heifer is valid. At this point the Gemara has not yet said which of them holds which view.",
+     "claims": [
+      {
+       "claim": "Rav and Shmuel dispute the slaughter of the heifer and his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה ופרו רב ושמואל"
+       }
+      },
+      {
+       "claim": "one view: heifer invalid, bull valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרה פסולה פרו כשרה"
+       }
+      },
+      {
+       "claim": "other view: bull invalid, heifer valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l13].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14-16 set out Rav and Shmuel's two opposite positions, so dispute fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l16].label",
+     "class": "SEMANTIC",
+     "value": "Rav is the one who invalidates the heifer",
+     "claims": [
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l16].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara concludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l16].text",
+     "class": "SEMANTIC",
+     "value": "Conclude that it is Rav who said the heifer is invalid, since R. Zeira said that slaughter of the heifer by a non-priest is invalid, and Rav said about it: we learned 'Elazar' and 'statute' about it. Rashi: wherever 'statute' is written, it is indispensable.",
+     "claims": [
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      },
+      {
+       "claim": "R. Zeira said a non-priest's slaughter of the heifer is invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דאמר ר' זירא שחיטת פרה בזר פסולה"
+       }
+      },
+      {
+       "claim": "Rav said about it: we learned Elazar and statute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואמר רב עלה אלעזר וחוקה שנינו בה"
+       }
+      },
+      {
+       "claim": "Rashi: wherever statute is written it is indispensable",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "חוקה עיכובא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l16].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16-19 use Rav's comment on R. Zeira to prove which side Rav holds, so proof fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l19].label",
+     "class": "SEMANTIC",
+     "value": "To Rav: the bull has the same two words",
+     "claims": [
+      {
+       "claim": "Elazar and statute are written about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דכתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פרו נמי הא כתיב אהרן וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l19].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question to Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ורב מאי שנא פרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l19].text",
+     "class": "SEMANTIC",
+     "value": "What is different about the heifer? 'Elazar' and 'statute' are written about it. But about his bull too, 'Aaron' and 'statute' are written.",
+     "claims": [
+      {
+       "claim": "what is different about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "מאי שנא פרה"
+       }
+      },
+      {
+       "claim": "Elazar and statute are written about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דכתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פרו נמי הא כתיב אהרן וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l19].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 19-20 object that the bull has the same kind of wording as the heifer, so objection fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l21].label",
+     "class": "SEMANTIC",
+     "value": "Slaughter is not a service, but the heifer is different",
+     "claims": [
+      {
+       "claim": "slaughter is not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שחיטה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "the heifer is different, having the sanctity of Temple upkeep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שאני פרה דקדשי בדק הבית היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l21].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "slaughter is not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שחיטה לאו עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l21].text",
+     "class": "SEMANTIC",
+     "value": "Slaughter is not a service. If so, the heifer too should be valid. The heifer is different, because it has the sanctity of Temple upkeep. Rashi: 'statute' does not apply to slaughter; the heifer has only monetary sanctity, not the sanctity of the altar, so its services are not divided and all of them are equal.",
+     "claims": [
+      {
+       "claim": "slaughter is not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שחיטה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "if so the heifer too should be valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אי הכי פרה נמי"
+       }
+      },
+      {
+       "claim": "the heifer is different, having the sanctity of Temple upkeep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שאני פרה דקדשי בדק הבית היא"
+       }
+      },
+      {
+       "claim": "Rashi: and it does not apply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ולא קיימא"
+       }
+      },
+      {
+       "claim": "Rashi: statute does not apply to slaughter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "חוקה אשחיטה"
+       }
+      },
+      {
+       "claim": "Rashi: no altar sanctity",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כלומר אין בה קדושת"
+       }
+      },
+      {
+       "claim": "Rashi: only monetary sanctity, not altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "המזבח אלא קדושת דמים בעלמא"
+       }
+      },
+      {
+       "claim": "Rashi: no divided services in it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "אין צד עבודות נחלקות בה"
+       }
+      },
+      {
+       "claim": "Rashi: all services are equal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "העבודות שוות בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l21].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 21-22 answer the objection, meet a follow-up and answer again, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l22].label",
+     "class": "SEMANTIC",
+     "value": "Is it not all the more so? The appearances of leprous marks",
+     "claims": [
+      {
+       "claim": "objection: is it not all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ולאו כל דכן הוא"
+       }
+      },
+      {
+       "claim": "like leprous appearances, not a service yet need priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מידי דהוה אמראות נגעים דלאו עבודה היא ובעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l22].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Shisha son of Rav Idi, answering the Gemara",
+     "claims": [
+      {
+       "claim": "Rav Shisha son of Rav Idi answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר רב שישא בריה דרב אידי"
+       }
+      },
+      {
+       "claim": "objection: is it not all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ולאו כל דכן הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l22].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara objects: is it not all the more so, that the heifer should be valid by a non-priest? Rav Shisha son of Rav Idi: it is like the appearances of leprous marks, which are not a service and need the priesthood. Rashi cites for this the verse 'he shall be brought to Aaron the priest'.",
+     "claims": [
+      {
+       "claim": "objection: is it not all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ולאו כל דכן הוא"
+       }
+      },
+      {
+       "claim": "Rav Shisha son of Rav Idi answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר רב שישא בריה דרב אידי"
+       }
+      },
+      {
+       "claim": "like leprous appearances, not a service yet need priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מידי דהוה אמראות נגעים דלאו עבודה היא ובעיא כהונה"
+       }
+      },
+      {
+       "claim": "Rashi cites: and he shall be brought to Aaron the priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "והובא אל אהרן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l22].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 22-25 raise an a fortiori difficulty that Rav Shisha resolves, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l25].label",
+     "class": "SEMANTIC",
+     "value": "To Shmuel: the heifer has the same two words",
+     "claims": [
+      {
+       "claim": "Shmuel is the one who invalidates his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ולשמואל דאמר פרו פסולה"
+       }
+      },
+      {
+       "claim": "the heifer too has Elazar and statute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "פרה נמי הא כתיב אלעזר וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l25].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question to Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ולשמואל דאמר פרו פסולה מאי שנא פרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l25].text",
+     "class": "SEMANTIC",
+     "value": "For Shmuel, who said his bull is invalid, what is different about his bull? 'Aaron' and 'statute' are written about it. But about the heifer too, 'Elazar' and 'statute' are written.",
+     "claims": [
+      {
+       "claim": "Shmuel is the one who invalidates his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ולשמואל דאמר פרו פסולה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מאי שנא פרו דכתיב אהרן וחוקה"
+       }
+      },
+      {
+       "claim": "the heifer too has Elazar and statute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "פרה נמי הא כתיב אלעזר וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l25].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 25-27 object to Shmuel from the heifer's matching wording, so objection fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l28].label",
+     "class": "SEMANTIC",
+     "value": "For Shmuel: 'he shall slaughter it before him'",
+     "claims": [
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l28].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l28].text",
+     "class": "SEMANTIC",
+     "value": "There it is different, because it is written 'he shall slaughter it before him': a non-priest slaughters and Elazar watches. Rashi: 'before him' implies that the slaughter is not said of Elazar; another person slaughters in front of him.",
+     "claims": [
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      },
+      {
+       "claim": "Rashi: before him implies slaughter is not said of Elazar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "מכלל דהשחיטה לאו אאלעזר"
+       }
+      },
+      {
+       "claim": "Rashi: another slaughters it before Elazar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "קאי אלא ושחט אותה אחר לפני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l28].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 27-29 resolve the difficulty for Shmuel with the words before him, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l29].label",
+     "class": "SEMANTIC",
+     "value": "Rav and Shmuel on not diverting attention",
+     "claims": [
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "Shmuel's source for not diverting attention",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושמואל שלא יסיח דעתו מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l29].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושמואל שלא יסיח דעתו מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l29].text",
+     "class": "SEMANTIC",
+     "value": "And Rav? 'Before him' means that he should not divert his attention from it. Rashi: Elazar slaughters it himself. From where does Shmuel know not to divert attention? From 'he shall burn the heifer in his sight'.",
+     "claims": [
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "Rashi: for Rav Elazar himself slaughtered it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לעולם אלעזר שחטה"
+       }
+      },
+      {
+       "claim": "Shmuel's source for not diverting attention",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושמואל שלא יסיח דעתו מנא ליה"
+       }
+      },
+      {
+       "claim": "he derives it from: he shall burn the heifer before his eyes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "מושרף את הפרה לעיניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l29].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29-31 explain how each side reads the verses on attention, so explanation fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l31].label",
+     "class": "SEMANTIC",
+     "value": "Rav: one verse for slaughter, one for burning",
+     "claims": [
+      {
+       "claim": "Rav: one verse for slaughter and one for burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ורב חד בשחיטה וחד בשריפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l31].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ורב חד בשחיטה וחד בשריפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l31].text",
+     "class": "SEMANTIC",
+     "value": "And Rav? One verse is about the slaughter and one is about the burning.",
+     "claims": [
+      {
+       "claim": "Rav: one verse for slaughter and one for burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ורב חד בשחיטה וחד בשריפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l31].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 31-32 explains what Rav does with the two verses, so explanation fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l32].label",
+     "class": "SEMANTIC",
+     "value": "Why both verses are needed",
+     "claims": [
+      {
+       "claim": "necessity of both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "וצריכא דאי כתב רחמנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l32].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "וצריכא דאי כתב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l32].text",
+     "class": "SEMANTIC",
+     "value": "Had it been written only about slaughter, one could say it is because that is the beginning of the service, but burning does not need it. Had it been written only about burning, one could say it is because only now does the heifer become fit, but slaughter does not need it. So both are needed. Rashi on 'become fit': the heifer is made only for its ash.",
+     "claims": [
+      {
+       "claim": "had it been written of slaughter only: it is the start of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "דאי כתב רחמנא בשחיטה משום דתחילת עבודה היא"
+       }
+      },
+      {
+       "claim": "but burning one might say not, so it is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אבל שריפה אימא לא צריכא"
+       }
+      },
+      {
+       "claim": "had it been written of burning only: now the heifer becomes fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואי כתב רחמנא בשריפה משום דהשתא הוא דמתכשרא פרה"
+       }
+      },
+      {
+       "claim": "but slaughter one might say not, so it is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אבל שחיטה אימא לא צריכא"
+       }
+      },
+      {
+       "claim": "Rashi: the heifer is made only for its ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "עצמה אינה עשויה אלא לאפרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l32].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 32-36 show why neither verse alone would suffice, so explanation fits."
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l36].label",
+     "class": "SEMANTIC",
+     "value": "What is excluded?",
+     "claims": [
+      {
+       "claim": "the Gemara asks what is excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למעוטי מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l36].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks what is excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למעוטי מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l36].text",
+     "class": "SEMANTIC",
+     "value": "What does this exclude? 'If you say it excludes gathering its ash and filling water for sanctification', and here the amud ends mid-sentence. Rashi: the question is which acts of the heifer are not disqualified by diverting attention.",
+     "claims": [
+      {
+       "claim": "the Gemara asks what is excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למעוטי מאי"
+       }
+      },
+      {
+       "claim": "first suggestion: excluding gathering ash and filling water for sanctification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אילימא למעוטי אסיפת אפרה ומילוי מים לקידוש"
+       }
+      },
+      {
+       "claim": "Rashi: which act is not disqualified",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "למעוטי מאי. דלא פסיל בה היסח"
+       }
+      },
+      {
+       "claim": "Rashi: diversion of attention among heifer acts",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "הדעת במעשה פרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-042a-l36].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 36 asks what is being excluded and the amud breaks off on the first suggestion, so question fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The amud runs a chain of objections and a necessity argument over two disputes, which is a middle level of difficulty."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "A priest's name and the word 'statute' are written about both the red heifer and the High Priest's bull, so why do Rav and Shmuel each invalidate a non-priest's slaughter of only one of them?",
+     "claims": [
+      {
+       "claim": "Elazar and statute are written about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דכתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פרו נמי הא כתיב אהרן וחוקה"
+       }
+      },
+      {
+       "claim": "one view: heifer invalid, bull valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרה פסולה פרו כשרה"
+       }
+      },
+      {
+       "claim": "other view: bull invalid, heifer valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Strip weights, and a non-priest's slaughter of the red heifer or the High Priest's bull",
+     "claims": [
+      {
+       "claim": "the heifer's strip weighs ten zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "של פרה משקל עשרה זוז"
+       }
+      },
+      {
+       "claim": "the goat sent away's strip weighs two sela",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושל שעיר המשתלח משקל שני סלעים"
+       }
+      },
+      {
+       "claim": "R. Yitzchak heard of two slaughters, one of the heifer and one of his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' יצחק שתי שחיטות שמעתי אחת של פרה ואחת של פרו"
+       }
+      },
+      {
+       "claim": "one is valid by a non-priest and one invalid, and he does not know which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחת כשרה בזר ואחת פסולה בזר ולא ידענא הי מינייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Three strips are weighed: the red heifer's at ten zuz, the goat's at two sela, the leper's at a shekel. R. Yochanan reports a dispute about the heifer's strip, ten zuz or a shekel; R. Yirmeya of Difti says the dispute is about the goat's. Then slaughter: R. Yitzchak heard that a non-priest's slaughter is valid for one of the red heifer and the High Priest's bull and invalid for the other, but he does not know which. Rav invalidates the heifer and validates the bull; Shmuel holds the reverse. Both animals have a priest's name and 'statute' written about them, so the Gemara asks each side why it treats them differently. For Rav, slaughter is not a service, but the heifer is different. For Shmuel, 'he shall slaughter it before him' means that a non-priest slaughters while Elazar watches. Rav reads 'before him' as a rule that Elazar must not divert his attention, and applies one verse to the slaughter and one to the burning. The Gemara asks what is excluded, and the amud ends mid-sentence.",
+     "claims": [
+      {
+       "claim": "the heifer's strip weighs ten zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "של פרה משקל עשרה זוז"
+       }
+      },
+      {
+       "claim": "the goat sent away's strip weighs two sela",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושל שעיר המשתלח משקל שני סלעים"
+       }
+      },
+      {
+       "claim": "the leper's strip weighs a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ושל מצורע משקל שקל"
+       }
+      },
+      {
+       "claim": "R. Yochanan reports a dispute of R. Shimon ben Chalafta and the Rabbis about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אמר ר' יוחנן פליגי בה ר\"ש בן חלפתא ורבנן בפרה"
+       }
+      },
+      {
+       "claim": "one said ten and one said a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "חד אמר משקל עשרה וחד אמר משקל שקל"
+       }
+      },
+      {
+       "claim": "the dispute is not about the heifer but about the goat sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא בפרה פליגי אלא בשעיר המשתלח פליגי"
+       }
+      },
+      {
+       "claim": "R. Yitzchak heard of two slaughters, one of the heifer and one of his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' יצחק שתי שחיטות שמעתי אחת של פרה ואחת של פרו"
+       }
+      },
+      {
+       "claim": "one is valid by a non-priest and one invalid, and he does not know which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחת כשרה בזר ואחת פסולה בזר ולא ידענא הי מינייהו"
+       }
+      },
+      {
+       "claim": "one view: heifer invalid, bull valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרה פסולה פרו כשרה"
+       }
+      },
+      {
+       "claim": "other view: bull invalid, heifer valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      },
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      },
+      {
+       "claim": "Elazar and statute are written about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דכתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פרו נמי הא כתיב אהרן וחוקה"
+       }
+      },
+      {
+       "claim": "slaughter is not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שחיטה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "the heifer is different, having the sanctity of Temple upkeep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שאני פרה דקדשי בדק הבית היא"
+       }
+      },
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      },
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "Rav: one verse for slaughter and one for burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ורב חד בשחיטה וחד בשריפה"
+       }
+      },
+      {
+       "claim": "the Gemara asks what is excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למעוטי מאי"
+       }
+      },
+      {
+       "claim": "first suggestion: excluding gathering ash and filling water for sanctification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אילימא למעוטי אסיפת אפרה ומילוי מים לקידוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A non-priest. The dispute here is whether his slaughter of the red heifer, or of the High Priest's bull, is valid.",
+     "claims": [
+      {
+       "claim": "zar: non-priest slaughter, valid or invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחת כשרה בזר ואחת פסולה בזר"
+       }
+      },
+      {
+       "claim": "dispute concerns heifer and bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה ופרו רב ושמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "זָר",
+     "claims": [
+      {
+       "claim": "the term zar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בזר פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "zar",
+     "claims": [
+      {
+       "claim": "transliteration zar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בזר פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "'Statute', a word written about both the heifer and the High Priest's bull. Rashi: wherever it is written, it means the matter is indispensable.",
+     "claims": [
+      {
+       "claim": "statute written for heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "statute written for heifer and bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אהרן וחוקה"
+       }
+      },
+      {
+       "claim": "Rashi: wherever statute is written it is indispensable",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "חוקה עיכובא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "חוּקָּה",
+     "claims": [
+      {
+       "claim": "statute written for heifer and bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אהרן וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "chukah",
+     "claims": [
+      {
+       "claim": "transliteration chukah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אלעזר וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Things with the sanctity of Temple upkeep. The Gemara says the red heifer is one of them; Rashi: it has only monetary sanctity, not the sanctity of the altar.",
+     "claims": [
+      {
+       "claim": "the heifer is different, having the sanctity of Temple upkeep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שאני פרה דקדשי בדק הבית היא"
+       }
+      },
+      {
+       "claim": "Rashi: only monetary sanctity, not altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "המזבח אלא קדושת דמים בעלמא"
+       }
+      },
+      {
+       "claim": "Rashi: no altar sanctity",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כלומר אין בה קדושת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "קׇדְשֵׁי בֶּדֶק הַבַּיִת",
+     "claims": [
+      {
+       "claim": "term kodshei bedek habayit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "דקדשי בדק הבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "kodshei bedek habayit",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "דקדשי בדק הבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Divert his attention. Rav reads 'before him' as saying that Elazar should not do this; Rashi: from guarding the heifer.",
+     "claims": [
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "Rashi: not divert attention from guarding it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "שלא יסיח דעתו משמירתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "יַסִּיחַ דַּעְתּוֹ",
+     "claims": [
+      {
+       "claim": "term yasiach daato",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "יסיח דעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "yasiach daato",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "יסיח דעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The words 'before him' serve both sides. Shmuel takes them to show that someone other than Elazar slaughters. Rav, as Rashi explains, says Elazar slaughters the heifer himself, and the words tell him not to divert his attention from guarding it.",
+     "claims": [
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      },
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "Rashi: for Rav Elazar himself slaughtered it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לעולם אלעזר שחטה"
+       }
+      },
+      {
+       "claim": "Rashi: not divert attention from guarding it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "שלא יסיח דעתו משמירתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks each side about the animal it validates. For Rav: the bull too has 'Aaron' and 'statute'. Answer: slaughter is not a service. Then the heifer should be valid too. Answer: the heifer is different, since it has the sanctity of Temple upkeep. The Gemara objects that this should make it valid all the more, and Rav Shisha son of Rav Idi answers from the appearances of leprous marks, which are not a service and still need a priest. For Shmuel: the heifer too has 'Elazar' and 'statute'. Answer: 'he shall slaughter it before him' means that a non-priest slaughters and Elazar watches. Rav takes 'before him' as a rule not to divert attention from the heifer; Shmuel learns that rule from 'he shall burn the heifer in his sight'; and Rav applies one verse to the slaughter and one to the burning.",
+     "claims": [
+      {
+       "claim": "Elazar and statute are written about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דכתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פרו נמי הא כתיב אהרן וחוקה"
+       }
+      },
+      {
+       "claim": "slaughter is not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שחיטה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "if so the heifer too should be valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אי הכי פרה נמי"
+       }
+      },
+      {
+       "claim": "the heifer is different, having the sanctity of Temple upkeep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שאני פרה דקדשי בדק הבית היא"
+       }
+      },
+      {
+       "claim": "objection: is it not all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ולאו כל דכן הוא"
+       }
+      },
+      {
+       "claim": "Rav Shisha son of Rav Idi answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר רב שישא בריה דרב אידי"
+       }
+      },
+      {
+       "claim": "like leprous appearances, not a service yet need priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מידי דהוה אמראות נגעים דלאו עבודה היא ובעיא כהונה"
+       }
+      },
+      {
+       "claim": "the heifer too has Elazar and statute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "פרה נמי הא כתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      },
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "he derives it from: he shall burn the heifer before his eyes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "מושרף את הפרה לעיניו"
+       }
+      },
+      {
+       "claim": "Rav: one verse for slaughter and one for burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ורב חד בשחיטה וחד בשריפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The heifer has 'Elazar' and 'statute' written about it, and the bull has 'Aaron' and 'statute'. The same pair of words stands in both places, yet Rav invalidates a non-priest's slaughter only for the heifer and Shmuel only for the bull.",
+     "claims": [
+      {
+       "claim": "Elazar and statute are written about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דכתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פרו נמי הא כתיב אהרן וחוקה"
+       }
+      },
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      },
+      {
+       "claim": "Shmuel is the one who invalidates his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ולשמואל דאמר פרו פסולה"
+       }
+      },
+      {
+       "claim": "one view: heifer invalid, bull valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרה פסולה פרו כשרה"
+       }
+      },
+      {
+       "claim": "other view: bull invalid, heifer valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: It says the same pair of words stands in both places, but the Hebrew has Elazar and statute for the heifer and Aaron and statute for the bull, so only the pattern of a priest's name with statute is shared (the previous sentence states the names correctly).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Minor wording or link point; logged."
+     }
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If a non-priest slaughters the red heifer or the High Priest's bull, which slaughter is invalid, and what in the verses separates the two?",
+     "claims": [
+      {
+       "claim": "R. Yitzchak heard of two slaughters, one of the heifer and one of his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' יצחק שתי שחיטות שמעתי אחת של פרה ואחת של פרו"
+       }
+      },
+      {
+       "claim": "one is valid by a non-priest and one invalid, and he does not know which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחת כשרה בזר ואחת פסולה בזר ולא ידענא הי מינייהו"
+       }
+      },
+      {
+       "claim": "Elazar and statute are written about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דכתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "Aaron and statute are written about his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פרו נמי הא כתיב אהרן וחוקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is easy to hear 'slaughter is not a service' as the reason a non-priest may slaughter the heifer. In the Gemara it explains why Rav validates the bull; Rav still invalidates the heifer, and Shmuel's reason for validating the heifer is the verse 'he shall slaughter it before him'.",
+     "claims": [
+      {
+       "claim": "slaughter is not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שחיטה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      },
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Strips: heifer ten zuz, goat two sela, leper a shekel. Slaughter by a non-priest: Rav rejects the heifer, Shmuel rejects the bull.",
+     "claims": [
+      {
+       "claim": "the heifer's strip weighs ten zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "של פרה משקל עשרה זוז"
+       }
+      },
+      {
+       "claim": "the goat sent away's strip weighs two sela",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושל שעיר המשתלח משקל שני סלעים"
+       }
+      },
+      {
+       "claim": "the leper's strip weighs a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ושל מצורע משקל שקל"
+       }
+      },
+      {
+       "claim": "one view: heifer invalid, bull valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרה פסולה פרו כשרה"
+       }
+      },
+      {
+       "claim": "other view: bull invalid, heifer valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      },
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara settles who holds which view, not which view is right: Rav invalidates the heifer and Shmuel the bull, and each view is explained. The last question, what is excluded from the rule against diverting attention, is still open when the amud ends mid-sentence.",
+     "claims": [
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      },
+      {
+       "claim": "Shmuel is the one who invalidates his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ולשמואל דאמר פרו פסולה"
+       }
+      },
+      {
+       "claim": "slaughter is not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שחיטה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "the Gemara asks what is excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למעוטי מאי"
+       }
+      },
+      {
+       "claim": "first suggestion: excluding gathering ash and filling water for sanctification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אילימא למעוטי אסיפת אפרה ומילוי מים לקידוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav invalidates a non-priest's slaughter of the red heifer and validates it for the High Priest's bull; Shmuel holds the reverse. One point between them is 'he shall slaughter it before him': for Shmuel it means a non-priest slaughters while Elazar watches, and for Rav it means Elazar must not divert his attention from the heifer.",
+     "claims": [
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      },
+      {
+       "claim": "other view: bull invalid, heifer valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      },
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      },
+      {
+       "claim": "Rav reads it as not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ורב שלא יסיח דעתו ממנה"
+       }
+      },
+      {
+       "claim": "Rashi: for Rav Elazar himself slaughtered it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לעולם אלעזר שחטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway is how two amoraim read verses, not a practical ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It is about two slaughters, the heifer's and the High Priest's bull's (שחיטת פרה ופרו). Rav invalidates the heifer and validates the bull; Shmuel holds the reverse.",
+     "claims": [
+      {
+       "claim": "Rav and Shmuel dispute the slaughter of the heifer and his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה ופרו רב ושמואל"
+       }
+      },
+      {
+       "claim": "one view: heifer invalid, bull valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרה פסולה פרו כשרה"
+       }
+      },
+      {
+       "claim": "other view: bull invalid, heifer valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      },
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The dispute of Rav and Shmuel about a non-priest's slaughter is only about the red heifer.",
+     "claims": [
+      {
+       "claim": "Rav and Shmuel dispute the slaughter of the heifer and his bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שחיטת פרה ופרו רב ושמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "For Shmuel it means that a non-priest slaughters and Elazar watches (שיהא זר שוחט ואלעזר רואה). It is Rav who, as Rashi explains, says that Elazar slaughters it.",
+     "claims": [
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      },
+      {
+       "claim": "Rashi: for Rav Elazar himself slaughtered it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לעולם אלעזר שחטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "For Shmuel, 'before him' means that Elazar slaughters the heifer himself.",
+     "claims": [
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      },
+      {
+       "claim": "Rashi: for Rav Elazar himself slaughtered it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לעולם אלעזר שחטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan reports that R. Shimon ben Chalafta and the Rabbis disagree about it: one said ten and one said a shekel. R. Yirmeya of Difti says their disagreement is about the goat's strip, not the heifer's.",
+     "claims": [
+      {
+       "claim": "R. Yochanan reports a dispute of R. Shimon ben Chalafta and the Rabbis about the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אמר ר' יוחנן פליגי בה ר\"ש בן חלפתא ורבנן בפרה"
+       }
+      },
+      {
+       "claim": "one said ten and one said a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "חד אמר משקל עשרה וחד אמר משקל שקל"
+       }
+      },
+      {
+       "claim": "the dispute is not about the heifer but about the goat sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא בפרה פליגי אלא בשעיר המשתלח פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Everyone agrees that the heifer's strip weighs ten zuz.",
+     "claims": [
+      {
+       "claim": "one said ten and one said a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "חד אמר משקל עשרה וחד אמר משקל שקל"
+       }
+      },
+      {
+       "claim": "the dispute is not about the heifer but about the goat sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא בפרה פליגי אלא בשעיר המשתלח פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "On 41b, Rav Dimi reported in the name of R. Yochanan that there are three strips of crimson, for the red heifer, for the goat sent away and for the leper, with weights of ten zuz, two sela and a shekel, but he could not say which weight belongs to which. Ravin then came and explained it in the name of R. Yonatan; his words continue at the top of this amud.",
+     "claims": [
+      {
+       "claim": "Rav Dimi reported in the name of R. Yochanan three strips: heifer, goat sent away",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         51,
+         52
+        ],
+        "quote": "כי אתא רב דימי א\"ר יוחנן שלש לשונות שמעתי אחת של פרה ואחת של שעיר המשתלח"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the third is the leper's; weights ten zuz and two sela",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ואחת של מצורע אחת משקל עשרה זוז ואחת משקל שני סלעים"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "a shekel, and he could not assign them",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "ואחת משקל שקל ואין לי לפרש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Ravin explained it in the name of R. Yonatan, continuing onto this amud",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         53,
+         54
+        ],
+        "quote": "כי אתא רבין פירשה משמיה דרבי יונתן של"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "R. Zeira said that slaughter of the heifer by a non-priest is invalid, and Rav said about it: we learned 'Elazar' and 'statute' about it.",
+     "claims": [
+      {
+       "claim": "R. Zeira said a non-priest's slaughter of the heifer is invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דאמר ר' זירא שחיטת פרה בזר פסולה"
+       }
+      },
+      {
+       "claim": "Rav said about it: we learned Elazar and statute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ואמר רב עלה אלעזר וחוקה שנינו בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara conclude that Rav is the one who invalidates a non-priest's slaughter of the red heifer?",
+     "claims": [
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "It is like the appearances of leprous marks, which are not a service and still need the priesthood.",
+     "claims": [
+      {
+       "claim": "like leprous appearances, not a service yet need priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מידי דהוה אמראות נגעים דלאו עבודה היא ובעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks why, for Rav, the heifer should not be valid all the more. What does Rav Shisha son of Rav Idi answer?",
+     "claims": [
+      {
+       "claim": "objection: is it not all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ולאו כל דכן הוא"
+       }
+      },
+      {
+       "claim": "Rav Shisha son of Rav Idi answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר רב שישא בריה דרב אידי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "Because it is written 'he shall slaughter it before him', which means that a non-priest slaughters and Elazar watches.",
+     "claims": [
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "'Elazar' and 'statute' are written about the heifer. Why does Shmuel still validate its slaughter by a non-priest?",
+     "claims": [
+      {
+       "claim": "the heifer too has Elazar and statute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "פרה נמי הא כתיב אלעזר וחוקה"
+       }
+      },
+      {
+       "claim": "Shmuel validates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "Because one could say that slaughter needs it since it is the beginning of the service.",
+     "claims": [
+      {
+       "claim": "had it been written of slaughter only: it is the start of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "דאי כתב רחמנא בשחיטה משום דתחילת עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "If the rule not to divert attention had been written only about the slaughter, why might one have thought that the burning does not need it?",
+     "claims": [
+      {
+       "claim": "had it been written of slaughter only: it is the start of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "דאי כתב רחמנא בשחיטה משום דתחילת עבודה היא"
+       }
+      },
+      {
+       "claim": "but burning one might say not, so it is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אבל שריפה אימא לא צריכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The three weights that open the amud: heifer ten zuz, goat sent away two sela, leper a shekel",
+     "claims": [
+      {
+       "claim": "the heifer's strip weighs ten zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "של פרה משקל עשרה זוז"
+       }
+      },
+      {
+       "claim": "the goat sent away's strip weighs two sela",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושל שעיר המשתלח משקל שני סלעים"
+       }
+      },
+      {
+       "claim": "the leper's strip weighs a shekel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ושל מצורע משקל שקל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1-3 set three different weights side by side, which is a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Slaughter by a non-priest: Rav - heifer invalid, High Priest's bull valid; Shmuel - bull invalid, heifer valid",
+     "claims": [
+      {
+       "claim": "one view: heifer invalid, bull valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרה פסולה פרו כשרה"
+       }
+      },
+      {
+       "claim": "other view: bull invalid, heifer valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "פרו פסולה פרה כשרה"
+       }
+      },
+      {
+       "claim": "it is Rav who invalidates the heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14-16 give two mirror-image positions, which is a contrast."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Shmuel's reading of 'before him': a non-priest slaughters the heifer while Elazar watches",
+     "claims": [
+      {
+       "claim": "there it is different: it is written he shall slaughter it before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שאני התם דכתיב ושחט אותה לפניו"
+       }
+      },
+      {
+       "claim": "a non-priest slaughters and Elazar watches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שיהא זר שוחט ואלעזר רואה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 28-29 describe one person slaughtering while another watches, which is an action."
+    }
+   ]
+  }
+ ]
+}

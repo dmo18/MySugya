@@ -1,0 +1,451 @@
+{
+ "reviewId": "mc1-25a-d2",
+ "daf": "25a",
+ "pageReading": "Lines 1-3: Gemara (continuing Rav Nahman's proof from the mishna on 24b) asks whether the stripping is of lottery winners; Rav Huna bar Yehuda in Rav Sheshet's name: no, the non-winners (sacred garments, then only trousers). Lines 3-7: so too reasonable, else baraita 'trousers upon his flesh' is contradicted; 7-10: the other (Rav Nahman) says the mishna means sacred trousers go on while non-sacred garments are still on. Lines 10-17: Rav Sheshet proves sacred garments by baraita: Chamber of Hewn Stone, lottery in east, Elder west, mitre taken; 17-19: answer: yes there is a non-sacred mitre, like a mother-made tunic (Rav Yehuda / Rav Shmuel bar Yehuda). 19-35: Abaye: the Chamber was half sacred, half non-sacred with two doors (Elder sits, lottery in house of God, chambers mishna). 35-42: Mishna, second lottery tasks, limbs, thirteen priests; Ben Azzai in R. Yehoshua's name: in the way it walked. 42-49: Gemara: lottery for one service or each; four lotteries; Rav Nahman bar Yitzhak answers. Catchword on 49.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "In the manner of its walking - while alive it would draw near",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "לבניהם משלהם כמין בגדי כהונה"
+   },
+   "problem": "Rashi 18 Hebrew says mothers made for their sons a garment like priestly vestments; the English is the translation of a Rashi line on the limbs (Rashi 50).",
+   "fix": "for their sons, of their own, a garment like the priestly vestments,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "for their sons, at their own expense, a garment like the priestly vestments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "כדרך הילוכו בחייו היה קרב"
+   },
+   "problem": "Rashi 50 Hebrew explains 'in the way it walks, while alive it would be offered'; the English shows the mothers-garment comment (Rashi 18).",
+   "fix": "here. In the manner of its walking - while alive it would draw near the daily-offering, and the Gemara explains it. Gemara -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "And the two flanks - to a fifth priest. And the innards",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וכמה הן מהדרות מצות"
+   },
+   "problem": "Rashi 20 Hebrew is about how greatly the mothers beautify the mitzvah; the English translates the limbs comment of Rashi 39.",
+   "fix": "and how greatly they beautified the mitzvah, as it teaches: a priest"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "and how greatly they beautified the mitzvah, as it teaches: a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ושני הדפנות בחמישי והקרבים"
+   },
+   "problem": "Rashi 39 Hebrew says the two flanks go to a fifth priest and the intestines to a sixth; the English is the mitzvah comment of Rashi 20.",
+   "fix": "And the two flanks - to a fifth priest. And the innards -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term (individual/communal)",
+   "quote": "an communal service in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "בה עבודת יחיד"
+   },
+   "problem": "The Hebrew is עבודת יחיד, an individual service (also the Gemara's wording); the English says communal.",
+   "fix": "an individual service in it"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "שמע מינה לשכת הגזית"
+   },
+   "problem": "No Rambam or any halachic ruling appears on this amud; the sentence is added to a topic that states none.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "דרך הלוכו"
+   },
+   "problem": "Nothing on the page speaks of later practice or acceptance; on the second topic it also presents Ben Azzai's tradition as accepted although the page leaves it as his statement.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim; misleading gloss",
+   "quote": "the eastern precinct of the Temple where daily service began at dawn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "פייס במזרחה"
+   },
+   "problem": "במזרחה in the baraita is the east side of the Chamber of Hewn Stone (Rashi 9-10), where the lottery stood, not an eastern Temple precinct where the service began at dawn.",
+   "fix": "East; the eastern side of the Chamber of Hewn Stone, where the lottery was held."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Sacred precincts require sacred garments; if the chamber where the lottery convened touches that precinct, the priests' attire while inside it needs explaining.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "שמע מינה לשכת הגזית"
+   },
+   "problem": "Abaye's proof rests on an Elder sitting in the west (no sitting in the courtyard) and on the verse 'in the house of God' for the lottery in the east; it does not derive from garments, and the page gives no reasoning that the chamber's location needs explaining the priests' attire.",
+   "fix": "State Abaye's two reasons (Elder sits; lottery in the House of God) and the doorway conclusion."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "because in a Temple where dress is governed by zone, pinning down the zone pins down the dress requirement too",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "שמע מינה לשכת הגזית"
+   },
+   "problem": "The page does not say Abaye's location proof settles any dress requirement; invented link between zone and dress.",
+   "fix": "Delete the clause."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "lottery garment Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "שמע מינה לשכת הגזית"
+   },
+   "problem": "Abaye deduces from the baraita (the Chamber of Hewn Stone, Elder in the west), not from the Mishnah; the Mishnah is the one cited on 24b.",
+   "fix": "What architectural fact does Abaye deduce from the baraita about the lottery?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The practical question of whether failures to follow garment protocol invalidate service remains unresolved.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "פתחים היו לה"
+   },
+   "problem": "No ruling on this topic's lines; the first sentence restates Abaye's inference and the second raises a question about invalidating service that the page never asks.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added case",
+   "quote": "incense",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לעבודה אחת מפייסין"
+   },
+   "problem": "The Gemara's dilemma is whether one lottery serves one service (the rest following) or each service has its own lottery; incense is not mentioned anywhere on the page.",
+   "fix": "Ask whether the priests hold a lottery for one service or for each and every service."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 undecided presented as decided",
+   "quote": "operative practice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "יהושע דרך הלוכו"
+   },
+   "problem": "The page does not state which order is the operative practice; Ben Azzai's statement is not followed by any ruling and the Mishnah's list is of who carries which part. The write-up decides an open matter.",
+   "fix": "Say only that Ben Azzai said in R. Yehoshua's name that it was offered in the way it walks."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P1 says what the next amud does",
+   "quote": "debate continued on 25b",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "יהושע דרך הלוכו"
+   },
+   "problem": "Only the next amud shows what follows; and the Gemara question that follows on this page is about the lottery, not a debate on Ben Azzai's tradition.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "P1 says what the next amud does",
+   "quote": "carries the question forward into the next daf",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "יהושע דרך הלוכו"
+   },
+   "problem": "States that the next daf continues a question about Ben Azzai's order, which this amud does not show; the invented question about historical change in practice is not on the page.",
+   "fix": "Delete the claim about the next daf."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose",
+   "quote": "resolving that non-lottery-winners shed their sacred garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא באותן שלא"
+   },
+   "problem": "Rav Sheshet's reading is given, then the Gemara (l17) answers that a non-sacred mitre exists, so the garments question is not shown as resolved.",
+   "fix": "presenting Rav Sheshet's reading that ...",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 candidate beyond page",
+   "quote": "Sanhedrin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לשכת הגזית כמין"
+   },
+   "problem": "Nothing on this amud says the Chamber was the Sanhedrin's seat; only an Elder of the court sits in its west.",
+   "fix": "Delete the Sanhedrin reference.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The garments the priests wore reveal the precise architectural layout of the Temple precinct.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "שמע מינה לשכת הגזית"
+   },
+   "problem": "Not a question, and overstates: Abaye's inference is from the Elder and the verse, not from garments.",
+   "fix": "Ask a question."
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[4].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "sacred breeches over the ordinary breeches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "קדש על מכנסי חול"
+   },
+   "problem": "Rashi 3 ends 'בגדי' and Rashi 4 continues 'קדש על מכנסי חול': sacred garments over the ordinary breeches, not sacred breeches (the sacred breeches are put on afterward).",
+   "fix": "sacred garments over the ordinary breeches",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Yoma.25a.2",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לא באותן שלא"
+   },
+   "problem": "Rav Sheshet's answer stands in Yoma.25a.1 (lines 1-3); 25a.2 begins on shared line 3.",
+   "fix": "Yoma.25a.1",
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Did the priests who won the lottery wear sacred or non-sacred garments during the lottery ceremony?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מאי לאו באותן שזכו"
+   },
+   "problem": "The Hebrew asks whether the mishna's stripping refers to those who won the lottery.",
+   "fix": "Is the mishna's stripping about those who won the lottery?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "topic tags and visualizableElements only loosely"
+ ]
+}

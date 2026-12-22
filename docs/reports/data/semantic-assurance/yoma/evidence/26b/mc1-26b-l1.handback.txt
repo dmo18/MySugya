@@ -1,0 +1,5 @@
+Ledger at /tmp/rv/mc1-26b-l1/ledger.json is filled. I ran check_ledger.sh and its only PROBLEM lines are the one defect I recorded, so it still prints FAIL until the lead rules on it.
+I filled s01's topic-level `continuity` slot myself (26a lines 33 to 38), because the checker demanded it and the packet shows none. dafEndState is COMPLETE for all three topics, and the stale-content sweep has no hits.
+The one defect is S3 on s01 `argumentFlow[yoma-026b-l01].label`: it names Rava, who appears only on 26a (lines 35 to 38), and the checker lets only background fields rest on the previous amud. The "continued from 26a" mark is as P15 asks.
+Not quoted: the closing catchword האי (line 43) is outside s03's range and too short, so I left it as a note. Owner layers, report only: Rashi 36 to 40 sit under l24 though its lemma words stand in l26, and segment l05 is Mishnah text typed `gemara`.
+mc1-26b-l1: entries=151 claims=347 defects S1=0 S2=0 S3=1

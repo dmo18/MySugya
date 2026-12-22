@@ -1,0 +1,835 @@
+{
+ "reviewId": "mc1-26b-d1",
+ "daf": "26b",
+ "pageReading": "L1-2a: end of Rava's statement begun on 26a: a tanna counting five lotteries follows neither R. Eliezer ben Yaakov nor R. Yehuda (Rashi 1-2: fire-pan lottery against R. Yehuda, ramp-to-altar against REBY). L2-10 Mishnah: tamid offered by 9, 10, 11 or 12, no fewer or more; itself by 9; on Sukkot one more with a flask of water = 10; afternoon 11 (9 plus two carrying two logs); Shabbat 11 (9 plus two with the two frankincense bowls of the showbread); Shabbat of Sukkot one more with water (12). L10-15 Gemara: R. Abba, or Rami bar Hama, or R. Yochanan: water is poured on Sukkot only with the morning tamid; proof: the mishna gives 12 only on Shabbat of Sukkot, else a weekday afternoon of Sukkot would reach 12. L15-18 Rav Ashi supports from the mishna: the pourer is told to raise his hand, since once one poured on his feet and the people pelted him with etrogim (Rashi: a Sadducee; etrogim show it was morning, at the lulav). L18-23 baraita R. Shimon ben Yochai: source that the afternoon tamid needs two logs by two priests: 've-archu etzim'; not needed for the morning since 'u-vier aleha ha-kohen etzim ba-boker' is written, so apply it to the afternoon. L24-26 challenge: both for the morning, do and do again; answer: then write u-vier u-vier; L26-27 rebuttal: u-vier twice would mean one priest not two, so the change teaches one then two; L28-29: then write u-vier/u-viaru or va-arach/ve-archu; why u-vier and ve-archu? as we said. L30-32 R. Chiyya: lottery sometimes 13, 14, 15, 16; objection: a baraita says 17; answer: that follows R. Yehuda, not REBY. L32-40 Mishnah: ram by 11 (flesh 5, innards, flour, wine two each); bull by 24 (head 1, leg 2; tail 2, leg 2; breast 1, neck 3; forelegs 2; flanks 2; innards, flour, wine 3 each); this for communal offerings; an individual may offer alone if he wishes; flaying and cutting of both are equal. L40-42 Gemara: taught: equal in being valid by a non-priest; Hizkiya: from 'the sons of Aaron the priest shall put fire': fire needs priesthood, flaying and cutting do not. L43 catchword האי; the next amud asks whether the verse is needed for itself.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara discusses when wine libations were offered, citing a dispute about whether water libations were used only on Sukkot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   },
+   "problem": "The Gemara (R. Abba, or Rami bar Hama, or R. Yochanan) states that the WATER libation on Sukkot is poured only with the morning tamid. Nothing on the page is about when wine libations were offered and there is no dispute about water libations being limited to Sukkot; the three names are alternative attributions of one statement.",
+   "fix": "The Gemara cites R. Abba (some say Rami bar Hama, some say R. Yochanan) that on Sukkot the water libation is poured only with the morning tamid, proven from the mishna and supported by Rav Ashi."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ההוא דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"
+   },
+   "problem": "Line 1 says nothing about the Rambam or any later ruling; the sentence adds a claim about later codification that the page does not contain.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Transitional.",
+   "problem": "finalRuling holds a non-ruling label; the topic is a closing clause with no ruling, so the field should be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis / P16 placement",
+   "quote": "it adds no new content",
+   "problem": "Line 1 does state content: a tanna who counts five lotteries follows neither R. Eliezer ben Yaakov nor R. Yehuda (Rashi 1-2: a lottery for the fire-pan and one for ramp-to-altar). The topic never says what the line says and tells the learner not to look for a teaching in it.",
+   "fix": "Say that line 1 completes the statement: such a tanna follows neither R. Eliezer ben Yaakov nor R. Yehuda.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "proving the afternoon tamid from a doubled word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+   },
+   "problem": "R. Shimon ben Yochai's baraita proves that the afternoon tamid needs two logs carried by two priests, from the plural 've-archu etzim' and the change of verb (u-vier vs ve-archu). It does not prove the afternoon tamid itself, and there is no doubled word.",
+   "fix": "...: counting priests, and deriving the afternoon's two logs by two priests from 've-archu etzim'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara asks when wine libations were offered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   },
+   "problem": "The Gemara's statement concerns the water libation on Sukkot (only with the morning tamid), not wine libations.",
+   "fix": "The Gemara teaches that on Sukkot the water libation was poured only with the morning tamid."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "derives the source for the afternoon offering from doubled biblical language",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+   },
+   "problem": "What is derived is the two logs by two priests at the afternoon tamid, from 've-archu' (plural) set against 'u-vier' (Leviticus 6:5); not the afternoon offering from doubled language.",
+   "fix": "and derives the afternoon tamid's two logs by two priests from the plural 've-archu etzim'."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Gemara",
+   "quote": "because libations and wood-carrying require extra hands after midday",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   },
+   "problem": "The two extra afternoon priests carry the two logs only (lines 6-7). The Gemara states the water libation is poured only with the morning tamid, so libations are not an afternoon addition.",
+   "fix": "Why does the afternoon tamid need two more priests than the morning, and what do they carry?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three more priests than the morning tamid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "בין הערבים באחד עשר הוא עצמו בתשעה ושנים בידם"
+   },
+   "problem": "The afternoon tamid has eleven against nine: two more priests, the two who carry the logs. The topic's own memoryAnchor says 'The extra 2', so the screen also contradicts itself.",
+   "fix": "two more priests (the two who carry the two logs)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "why does the Torah need a doubled phrase to even establish that an afternoon offering is required at all",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+   },
+   "problem": "The baraita does not establish that an afternoon offering exists; it asks the source for two logs by two priests at the afternoon tamid. coreTension builds on the same misreading.",
+   "fix": "what verse requires two logs carried by two priests at the afternoon tamid?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content / wrong verse",
+   "quote": "doubled phrase 'in the morning, in the morning' in Leviticus 6",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "שנאמר וערכו עצים אם אינו ענין לתמיד של שחר"
+   },
+   "problem": "R. Shimon ben Yochai's source is 've-archu etzim' (they shall lay out wood, Leviticus 1:7), assigned to the afternoon because Leviticus 6:5 already covers the morning. The 'ba-boker ba-boker' doubling plays no role; the later argument turns on the two different verbs u-vier / ve-archu.",
+   "fix": "R. Shimon ben Yochai derives two logs by two priests at the afternoon tamid from 've-archu etzim'; since Leviticus 6:5 ('u-vier... ba-boker') covers the morning, the plural verse is applied to the afternoon."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Torah's explicit doubling is necessary precisely because the afternoon offering's existence is not derivable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מאי ובער וערכו שמע מינה כדקא אמרינן"
+   },
+   "problem": "The resolution is that the Torah used two different verbs (u-vier singular, ve-archu plural) rather than u-vier/u-viaru or va-arach/ve-archu, so the plural verse refers to another time, the afternoon. It is not about the afternoon offering's existence or a doubling.",
+   "fix": "Since the Torah wrote 'u-vier' and 've-archu', two different verbs, the plural verse refers to the afternoon: the afternoon tamid has two logs carried by two priests."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The doubled expression 'in the morning, in the morning' (Leviticus 6)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שנאמר וערכו עצים"
+   },
+   "problem": "RSBY's source is 've-archu etzim' and the question is about two logs by two priests, not the afternoon tamid obligation.",
+   "fix": "'Ve-archu etzim' (plural), applied to the afternoon because Leviticus 6:5 covers the morning: two logs by two priests."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content / P3",
+   "quote": "The afternoon service is biblically mandated from the doubled morning phrase.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מניין לתמיד של בין הערבים שטעון שני גזירי עצים בשני כהנים"
+   },
+   "problem": "No line says this; the derivation is of two logs by two priests from 've-archu'.",
+   "fix": "Keep only the mishna's count, named as the mishna's: nine, ten, eleven or twelve priests."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Leviticus 6's 'in the morning, in the morning' as source for the afternoon tamid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שנאמר וערכו עצים"
+   },
+   "problem": "Same misreading of the derivation.",
+   "fix": "'Ve-archu etzim' (Leviticus 1:7) as source for two logs by two priests at the afternoon tamid"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Mishnah",
+   "quote": "additional lamp-related work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ושנים בידם שני גזירי עצים"
+   },
+   "problem": "The page names the added afternoon task: two priests carrying two logs of wood. Nothing about lamps appears; the topic invents lamp clearing as the reason.",
+   "fix": "the two extra priests carry the two logs of wood for the afternoon arrangement"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the Mishna implies that wine libations were added on festival days, confirming water libations were unique to Sukkot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מנסכין מים בחג אלא בתמיד של שחר"
+   },
+   "problem": "The statement is that the water libation on Sukkot is poured only with the morning tamid, proven because the mishna gives twelve only on Shabbat of Sukkot (otherwise a weekday afternoon of Sukkot would also reach twelve). Wine libations accompany every tamid (Rashi 4-5 counts one for wine daily; Rashi 7-8: on the festival two libations, wine and water); the misconception correction therefore teaches a falsehood.",
+   "fix": "R. Abba (some say Rami bar Hama, some say R. Yochanan): on Sukkot water is poured only with the morning tamid; otherwise twelve priests would occur on a weekday afternoon too."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah describe the morning offering twice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ואימא אידי ואידי בתמיד של שחר ואמר רחמנא"
+   },
+   "problem": "The challenge is about the two Torah verses (Leviticus 1:7 and 6:5): 'Rachmana' said do and do again. It is not about the Mishnah.",
+   "fix": "perhaps both verses refer to the morning offering: the Torah says do it and do it again"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "perhaps both references to 'morning'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ואימא אידי ואידי בתמיד של שחר"
+   },
+   "problem": "The two items are the two verses (u-vier... and ve-archu...), both proposed to refer to the morning tamid; they are not two references to the word 'morning'.",
+   "fix": "perhaps both verses refer to the morning tamid"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The doubled 'in the morning' teaches that an afternoon service is also required.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אי כתב רחמנא ובער הוה אמינא חד אין תרי לא"
+   },
+   "problem": "Lines 26-29: had the Torah written u-vier twice, one would say one priest and not two; the Gemara answers that it should then have written u-vier/u-viaru or va-arach/ve-archu; the use of two different verbs proves the plural verse is the afternoon's two logs. The step instead states a 'morning would be sufficient' reading and a doubling proof that are not on the page.",
+   "fix": "The Gemara: two different verbs (u-vier, ve-archu) rather than one verb in singular and plural show the verses describe two times; so two priests bring two logs at the afternoon tamid."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "for tasks involving the wine libation (the extra three beyond the standard eleven)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "תני ר' חייא פייס פעמים י\"ג פעמים י\"ד"
+   },
+   "problem": "R. Chiyya teaches the lottery (the second lottery, Rashi 42-44) covers sometimes 13, 14, 15 or 16 priests; 13 is the ordinary count, 14 adds the water on Sukkot, 15 Shabbat, 16 Shabbat of Sukkot (Rashi 45-48). Nothing about wine or 'three beyond eleven'.",
+   "fix": "R. Chiyya: the lottery assigns sometimes 13, 14, 15 or 16 priests."
+  },
+  {
+   "id": "F22",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[6].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "תני ר' חייא פייס"
+   },
+   "problem": "The step is R. Chiyya's teaching (segment Yoma.26b.10, line 30), but it links Yoma.26b.11, the objection 'but it was taught seventeen' on line 31.",
+   "fix": "Yoma.26b.10"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and wrong tanna",
+   "quote": "The contradictory baraita saying fourteen priests follows a different tanna, not R. Eliezer ben Yaakov.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "והתניא י\"ז ההיא דלא כר\"א בן יעקב אלא כרבי יהודה"
+   },
+   "problem": "The baraita says seventeen, and the Gemara says it follows R. Yehuda (not R. Eliezer ben Yaakov). The label also calls it a Mishnah.",
+   "fix": "The baraita that counts seventeen follows R. Yehuda, not R. Eliezer ben Yaakov."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail",
+   "quote": "one for each of the major tasks listed",
+   "problem": "The mishna says only 'itself by nine' (every day, not only morning) and lists no tasks; the breakdown is Rashi's (Rashi 4-5).",
+   "fix": "The tamid itself is offered by nine priests every day (Rashi: five for limbs, innards, flour, griddle-cakes, wine)."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 step left out",
+   "quote": "",
+   "problem": "Rav Ashi's supporting proof (lines 15-18: raise your hand; the Sadducee pelted with etrogim, so the libation was in the morning) has no step.",
+   "fix": "Add a proof step for Rav Ashi, Yoma.26b.5."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Hizkiya derives the equality of individual and communal offerings for flaying from a verse-to-verse comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מניין להפשט וניתוח ששוה בזר שנאמר ונתנו בני אהרן"
+   },
+   "problem": "Hizkiya derives that flaying and cutting are valid by a non-priest (placing fire needs priesthood, flaying and cutting do not). The topic never mentions the non-priest teaching and presents Hizkiya as deriving individual-communal equality.",
+   "fix": "Hizkiya derives from 'the sons of Aaron the priest shall put fire' that placing fire needs a priest, but flaying and cutting are valid by a non-priest."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "special rules for slaughter and blood-sprinkling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בקרבנות ציבור אבל בקרבן יחיד אם רצה להקריב מקריב"
+   },
+   "problem": "Slaughter and blood-sprinkling are not mentioned anywhere on the page. The difference the mishna states is the number of priests and lottery: communal offerings need the listed priests; an individual offering may be offered by one priest if he wishes.",
+   "fix": "Communal offerings follow the set distribution of priests; an individual's offering may be offered by one priest alone; flaying and cutting are the same for both and valid by a non-priest."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "A single offering can be communal for some halakhic purposes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בקרבנות ציבור אבל בקרבן יחיד"
+   },
+   "problem": "The mishna compares two kinds of offerings (communal and individual); it never says one offering has mixed status, and 'possibly slaughter/sprinkling rules' is not on the page.",
+   "fix": "Communal offerings require the set priests; individual ones may be done by one priest; flaying and cutting are the same for both."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 reversed sense",
+   "quote": "would be liable from that same differentiation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "של אלו ואלו שוין"
+   },
+   "problem": "The point is that flaying and cutting are exempt from (not subject to) the communal-individual difference; 'liable from' reverses or garbles this.",
+   "fix": "why the physical butchering steps would be exempt from that same differentiation",
+   "doubt": true
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Eleven priests for individual ram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "בד\"א בקרבנות ציבור"
+   },
+   "problem": "The eleven-priest distribution applies to communal offerings; an individual's offering may be done by one priest.",
+   "fix": "Eleven priests for the communal ram"
+  },
+  {
+   "id": "F32",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "איל קרב באחד עשר הבשר בחמשה"
+   },
+   "problem": "The limb distribution is in Yoma.26b.13 (lines 32-39); the step links Yoma.26b.14, the 'when is this said' clause on line 39. Also the detailed limb division is for the bull, not the ram.",
+   "fix": "Yoma.26b.13"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong layer emphasis",
+   "quote": "The Gemara establishes that flaying and cutting are equal for individual and communal offerings",
+   "problem": "The equality is the Mishnah's (line 40); the Gemara adds that flaying and cutting are valid by a non-priest.",
+   "fix": "The Mishnah says flaying and cutting are the same for both; the Gemara adds they are valid by a non-priest."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 loosely supported",
+   "quote": "is not simply borrowed from the tamid's task division",
+   "problem": "Rashi 58 says the flesh by five is like the tamid lamb, so the ram's count does build on the tamid's.",
+   "fix": "Note that the flesh by five follows the tamid lamb, with the flour, wine and innards doubled."
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "applies only at the time of taking the lulav.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "בן יעקב היא דלית ליה חד להעלות"
+   },
+   "problem": "The line says '(R. Eliezer) ben Yaakov, who does not hold one (priest) to bring up'; the English belongs to Rashi 35.",
+   "fix": "ben Yaakov, who does not hold there is one extra (priest) to bring up"
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "ben Yaakov, who does not hold there is one extra for bringing up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אינו אלא בשעת נטילת לולב"
+   },
+   "problem": "The line says the water libation is only at the time of taking the lulav; the English belongs to Rashi 6.",
+   "fix": "applies only at the time of taking the lulav."
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Yehuda - that tanna holds there is also another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "ובער ובערו יכתוב שניהן בלשון"
+   },
+   "problem": "The line is the lemma 'u-vier u-viaru: let it write both in the same (wording)'; the English belongs to Rashi 50.",
+   "fix": "And he shall kindle, and they shall kindle - let it write both in the same"
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "And he shall kindle, and they shall kindle - let it write both in the same",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ההוא תנא אית ליה עוד"
+   },
+   "problem": "The line says 'Yehuda. That tanna holds there is another'; the English belongs to Rashi 41.",
+   "fix": "Yehuda - that tanna holds there is also another"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "being invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "שוין להיות כשירין בזר"
+   },
+   "problem": "Rashi says flaying and cutting are equal in being VALID by a non-priest (כשירין בזר), as the Gemara says.",
+   "fix": "being valid when done by a non-priest"
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "like the daily-offering's ramp-carrying count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "הבשר בחמשה ככבש התמיד"
+   },
+   "problem": "ככבש התמיד here is 'like the lamb (keves) of the tamid': the ram's flesh is carried by five priests as with the tamid lamb. It is not about carrying on the ramp.",
+   "fix": "like the lamb of the daily-offering",
+   "doubt": true
+  },
+  {
+   "id": "F41",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links",
+    "rashi[37].links",
+    "rashi[38].links",
+    "rashi[39].links",
+    "rashi[40].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 link placement",
+   "quote": "",
+   "problem": "The comment's lemma דנעביד חד and its 'one priest then two priests' explain segment l26 (lines 26-27: דנעביד חד ונעביד תרי), but the lines show only under l24.",
+   "fix": "Link Rashi 36-40 to yoma-026b-l26 (with l24 if kept).",
+   "doubt": true
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 clarifying wording",
+   "quote": "plural, twice",
+   "problem": "שנים here means 'two' (two priests, from the plural verb), not 'twice'.",
+   "fix": "'and they shall arrange,' plural: two."
+  },
+  {
+   "id": "F43",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-026b-l05].layout",
+    "segments[yoma-026b-l39].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 layout label",
+   "quote": "",
+   "problem": "Segments l05 (lines 5-10) and l39 (lines 39-40) are Mishnah text but are marked kind 'gemara' in the packet.",
+   "fix": "Mark them as mishna.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "relatedSugyot targets (26a, 25a, 27a topic ids) cannot be checked from this packet",
+  "Whether Sefaria's 'daily morning offering' gloss for the Shabbat frankincense case (segment l05) is right cannot be settled from the page",
+  "topicTags and display.hint format (contract rules, not this standard)"
+ ]
+}

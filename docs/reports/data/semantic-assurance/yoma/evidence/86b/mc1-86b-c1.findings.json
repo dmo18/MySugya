@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-86b-c1",
+ "daf": "86b",
+ "pageReading": "Lines 1-20: sayings opening 'Great is repentance'. R. Yochanan (1-6): it overrides a Torah prohibition, Jeremiah 3:1. R. Yonatan (6-9): it brings redemption near, Isaiah 59:20. Reish Lakish (9-13): deliberate sins become like unwitting ones; objection from his other saying, like merits (13-16); answer, here from love, here from fear (16-17), without saying which is which. R. Shmuel bar Nachmani in the name of R. Yonatan (17-20): it lengthens years.\nLines 20-26: R. Yitzchak, in the West in the name of Rabba bar Mari: a person provoked with words may not be appeased, or not by words; God is appeased by words for a secret sin, counts it a favor, as if bulls were offered, and as a freewill offering, not an obligation. Lines 26-28: baraita of R. Meir, one individual repents and the whole world is forgiven, 'from him' and not 'from them'.\nLines 28-29: Rav Yehuda's example of a penitent. Lines 29-32: Rav sets two verses against each other; two answers, publicized or not, and Rav Nachman's, against a fellow or against God.\nLines 32-36: baraita of R. Yosei bar Yehuda, forgiven three times and not the fourth; the second verse includes the individual.\nLines 36-38: baraita, do not confess again on another Yom Kippur unless repeated. Lines 38-40: R. Eliezer ben Yaakov calls the one who confesses again all the more praiseworthy and reads the dog verse in line with Rav Huna, that a repeated sin becomes as if permitted. Lines 41-44: R. Yehuda ben Bava requires detailing the sin; R. Akiva brings Psalms 32:1 and reads Moses' words in line with R. Yannai. Lines 44-49: Moses and David, and the parable of the two lashed women. Lines 49-52: hypocrites, the utterly wicked, the ease of the wicked, authority. Lines 52-53: Rav's words when going to judge. Lines 53-54: Rava's words are cut off at the foot of the page. No dispute is ruled on.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "גדולה תשובה שמארכת שנותיו של אדם"
+   },
+   "problem": "The page gives only sayings and verses about what repentance does. It says nothing about later generations or an accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In these sayings repentance overrides a prohibition of the Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "גדולה תשובה שדוחה את לא תעשה שבתורה"
+   },
+   "problem": "The topic is a run of aggadic sayings. No line states a ruling or says that the halacha follows anything.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "because of one communal who repented, the whole world is forgiven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שבשביל יחיד שעשה תשובה מוחלין לכל העולם כולו"
+   },
+   "problem": "R. Meir speaks of one individual (yachid), not of anything communal. The wrong word reverses the point of the teaching.",
+   "fix": "because of one individual who repented, the whole world is forgiven"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Each answer gives the three verses three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "כתיב אשרי נשוי פשע כסוי חטאה וכתיב מכסה פשעיו לא יצליח"
+   },
+   "problem": "Rav sets two verses against each other (Psalms 32 and Proverbs 28), and two answers are given: publicized or not, and against a fellow or against God. The write-up says three verses, three cases, three answers and three ways.",
+   "fix": "Say two verses, two different cases, two answers and answered in two ways throughout."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "If the Mishnah about the transgressions of Israel already speaks of three and four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שנאמר כה אמר ה' על שלשה פשעי ישראל ועל ארבעה"
+   },
+   "problem": "What speaks of three and four transgressions of Israel is a verse (Amos 2:6) quoted in a baraita. There is no Mishnah here.",
+   "fix": "If the verse about the transgressions of Israel already speaks of three and four, why is a second verse brought?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: R. Yosei bar Yehuda teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "תניא ר' יוסי בר יהודה אומר אדם עובר עבירה פעם ראשונה מוחלין לו"
+   },
+   "problem": "The page reports a teaching of R. Yosei bar Yehuda about Divine forgiveness and never says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].argumentFlow[1].label",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[2].label",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna says: all the more so is he praiseworthy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "רבי אליעזר בן יעקב אומר כ\"ש שהוא משובח"
+   },
+   "problem": "The two sages are exchanged through the topic. R. Eliezer ben Yaakov calls one who confesses again all the more praiseworthy, and he reads the dog verse in line with Rav Huna, who said that a repeated transgression becomes as if permitted. The page summary has it right.",
+   "fix": "Exchange the names back: R. Eliezer ben Yaakov says he is all the more praiseworthy; the dog verse is in line with Rav Huna."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in the wilderness, since they believed the spies. Moshe died",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "שימחול לו: וחטאתי נגדי תמיד"
+   },
+   "problem": "The Hebrew ends the comment on sins against a fellow ('to forgive him') and opens the comment on 'my sin is always before me'. The English belongs to line 33.",
+   "fix": "that he forgive him. 'and my sin is always before me' -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in the wilderness, on account of saying listen now, you rebels - he said,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "כאילו הוא נגדי עומד: וצריך לפרט"
+   },
+   "problem": "The Hebrew says 'as though it stands before me' and opens 'and he must specify'. The English belongs to line 34.",
+   "fix": "as though it stands before me. 'and he must specify'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he forgive him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "במדבר שהאמינו למרגלים (משה) מת"
+   },
+   "problem": "The Hebrew says the generation died in the wilderness because they believed the spies, and Moses died. The English belongs to line 20.",
+   "fix": "in the wilderness, since they believed the spies. Moshe died"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "as though it stands before me. 'and he must specify'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "במדבר על שמעו נא המורים אמר"
+   },
+   "problem": "The Hebrew says Moses died in the wilderness over 'listen now, you rebels'. The English belongs to line 22.",
+   "fix": "in the wilderness, on account of saying listen now, you rebels - he said,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "she had permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "זנתה והתרו בה למלקות"
+   },
+   "problem": "Rashi says she committed forbidden relations and was warned about lashes. The English says the opposite, that the relations were permitted.",
+   "fix": "she had forbidden relations, and they had warned her regarding lashes"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086b-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "the Golden Calf and the report of the spies",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "כך דור המדבר מתו במדבר שהאמינו למרגלים"
+   },
+   "problem": "The added explanation names the Golden Calf as well. Rashi on these lines names only the generation that died in the wilderness for believing the spies.",
+   "fix": "i.e., believing the report of the spies",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 322,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: no print in the packet.",
+  "Verse references were checked from memory only, as no other source may be opened."
+ ]
+}

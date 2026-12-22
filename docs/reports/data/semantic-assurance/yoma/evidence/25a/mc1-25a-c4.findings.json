@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-25a-c4",
+ "daf": "25a",
+ "pageReading": "Lines 1-3: the question begun on 24b (mai lav, about the winners?) is answered by Rav Huna bar Yehuda in Rav Sheshet's name: about the losers. Lines 3-10: support from the baraita that nothing precedes the trousers; reply: sacred trousers go on while non-sacred clothes are still on. Lines 10-17: Rav Sheshet's baraita on the Chamber of Hewn Stone and the mitre; 17-19: answered by Rav Yehuda (or Rav Shmuel bar Yehuda) on a mother's tunic. Lines 19-35: Abaye: chamber half sacred, half non-sacred, with two doorways. Lines 35-42: Mishnah of the second lottery, thirteen priests, Ben Azzai. Lines 42-48: one lottery or one per service; proof from four lotteries answered by Rav Nachman bar Yitzchak; line 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].misconceptions[3].correction",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three doorways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שני פתחים היו לה אחד פתוח בקדש"
+   },
+   "problem": "Abaye infers two doorways, not three; the same topic also says 'three facts', 'three views' and 'Which three features' where there are two.",
+   "fix": "two doorways, one opening to the sacred area and one to the non-sacred area; two facts, two views, two features"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "ארבע פעמים נכנסין להפיס"
+   },
+   "problem": "Neither topic's lines state any halachic ruling; the first is an analysis of the chamber's layout and the second leaves the dilemma unresolved.",
+   "fix": "Leave finalRuling empty on both topics."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "חציה בקדש וחציה בחול"
+   },
+   "problem": "The page says nothing about the Rambam; a later authority's ruling is added (in the second topic there is not even a view to rule by).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita lists four tasks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "הפייס השני מי שוחט מי"
+   },
+   "problem": "The list of tasks of the second lottery is the Mishnah, not a baraita.",
+   "fix": "The Mishnah lists four tasks"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[3].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the head goes with the right leg and the tail with the left leg",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "והרגל ושתי הידים העוקץ והרגל"
+   },
+   "problem": "The Gemara on this amud says only 'the leg'; which leg goes with which is stated by Rashi.",
+   "fix": "Rashi explains that the head goes with the right leg and the tail with the left leg."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines exchanged)",
+   "quote": "and how greatly they beautified the mitzvah, as it teaches: a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "עגול שקורין"
+   },
+   "problem": "The helper English of Rashi 13 and Rashi 20 is exchanged: 13 is about the round shape and where the count begins, 20 about beautifying the mitzvah.",
+   "fix": "13: a circle which they call 'nushka.' From whom it begins - ; 20: and how greatly they beautified the mitzvah, as it teaches: a priest"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines exchanged)",
+   "quote": "the priests standing in a circle to his right follow after him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בר יהודה"
+   },
+   "problem": "The helper English of Rashi 16 and Rashi 55 is exchanged.",
+   "fix": "16: bar Yehuda taught - further on, in chapter three (35b), ; 55: the priests standing in a circle to his right follow after him"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "an communal service in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "בה עבודת יחיד"
+   },
+   "problem": "Rashi says an individual's service, the opposite of communal.",
+   "fix": "an individual service in it. There is no sitting in the Courtyard -"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose step type",
+   "quote": "objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אין כדתני רב יהודה"
+   },
+   "problem": "This step is the reply that answers Rav Sheshet's mitre proof, typed as an objection.",
+   "fix": "answer",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor coordinate",
+   "quote": "Rashi on line 37",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "והיין שלשה עשר כהנים"
+   },
+   "problem": "The lamb of the daily offering is mentioned in Rashi on the wine, which stands on line 40; line 37 is only where that segment starts.",
+   "fix": "Rashi on the wine",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory only, not against an outside text.",
+  "Related sugyot on other pages could not be checked from the packet."
+ ]
+}

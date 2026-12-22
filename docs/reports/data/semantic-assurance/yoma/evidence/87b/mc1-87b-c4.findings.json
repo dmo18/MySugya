@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-87b-c4",
+ "daf": "87b",
+ "pageReading": "L1-5: Rav goes back to the start for R. Chiyya, bar Kappara, R. Shimon b. Rabbi, not for R. Chanina, who is offended; 13 Yom Kippur eves without appeasement. L6-10: objections (R. Yosei b. Chanina, three times; Rava on forgoing). L10-14: R. Chanina's dream. L15-22: baraita on confession times. L22-35: place and wordings (Rav, Shmuel, Levi, R. Yochanan, R. Yehuda, Rav Hamnuna; Rava all year). L35-41: Mar Zutra, bar Hamdudei. L41-45: mishnah on priestly blessing. L45-51: ne'ila, Rav vs Shmuel, baraita of R. Meir and Sages, Shmuel refuted. L51-52: Ulla bar Rav; individual. L52-54: Rav, ne'ila exempts arvit. L54-56: objection baraita, left open; L57 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "more than four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אל יבקש ממנו יותר משלש פעמים"
+   },
+   "problem": "R. Yosei bar Chanina's limit is three times, not four ('four requests', 'after four requests' too).",
+   "fix": "more than three times / the limit of three requests"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava: 'For our iniquities are too many to count",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר' יהודה אמר כי עונותינו רבו"
+   },
+   "problem": "R. Yehuda and Rava are exchanged: R. Yehuda gives 'For our iniquities'; Rav Hamnuna's wording is Rava's all year (lines 34-35).",
+   "fix": "R. Yehuda: 'For our iniquities...'; Rav Hamnuna's wording is the confession of Rava all year and of Rav Hamnuna Zuta on Yom Kippur."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah sets the times and the place in the prayer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מצות וידוי ערב"
+   },
+   "problem": "The times and place come from a baraita, not a Mishnah.",
+   "fix": "The baraita sets the times and the place in the prayer."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "citing a Mishnah: R. Meir says he prays seven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "דתניא יום הכפורים"
+   },
+   "problem": "The R. Meir and Sages source is a baraita (דתניא), not a Mishnah.",
+   "fix": "citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "תיובתא דשמואל תיובתא"
+   },
+   "problem": "Nothing on the page states or concerns a rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rav Huna son of Rav Natan: the communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "ויחיד אומרה אחר תפלתו"
+   },
+   "problem": "The statement is about the individual, not the communal recitation.",
+   "fix": "Rav Huna son of Rav Natan: the individual"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "תיובתא דשמואל תיובתא"
+   },
+   "problem": "The lines state no halakhic ruling in these words; the field is derived by the write-up and includes a question the topic leaves unresolved.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one said: the closing of the gates of Heaven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "במנחה ויש מהן ארבע פעמים"
+   },
+   "problem": "English belongs to another line (rashi 44); this line says 'at Mincha, and some of them have four times'.",
+   "fix": "at Mincha, and some of them have four times"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "at Mincha, and some of them have four times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "חד אמר נעילת שערי שמים"
+   },
+   "problem": "English belongs to rashi 27; this line is the Yerushalmi opinion about the gates of Heaven.",
+   "fix": "Yerushalmi: one said: the closing of the gates of Heaven,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he wishes to conclude with confession he may conclude - and regarding Ne'ila",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "שזקוק לשבע אף בשאר התפלות"
+   },
+   "problem": "English belongs to rashi 39; this line says one is required to say seven, even in the other prayers, if.",
+   "fix": "one is required to say seven blessings, even in the other prayers, if"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one is required to say seven blessings, even in the other prayers, if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "רצה לחתום בוידוי חותם ואנעילה"
+   },
+   "problem": "English belongs to rashi 35; this line says he may conclude with confession, and regarding Ne'ila.",
+   "fix": "he wishes to conclude with confession he may conclude - and regarding Ne'ila"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they forbidden fulfilling it with this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "התירו לצאת בה מפני הטורח"
+   },
+   "problem": "התירו means they permitted; the English reverses it.",
+   "fix": "they permitted fulfilling the obligation with it, because of the exertion."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[43].links",
+    "rashi[44].links"
+   ],
+   "severity": "S3",
+   "rule": "S2 Rashi shown under a line it does not explain (doubtful)",
+   "doubt": true,
+   "quote": "yoma-087b-l51",
+   "problem": "Rashi's note on the term ne'ila (the Yerushalmi dispute) shows under the Ulla bar Rav segment, while the words it explains, נעילת שערים, stand in l45. It does continue the preceding 'בנעילה' comment.",
+   "fix": "Consider also linking to yoma-087b-l45."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Rashi's cited Ketubot, Ta'anit and Yerushalmi references against their sources",
+  "Hebrew letters against a printed Vilna"
+ ]
+}

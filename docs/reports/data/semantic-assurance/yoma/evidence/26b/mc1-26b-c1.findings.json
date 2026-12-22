@@ -1,0 +1,159 @@
+{
+  "reviewId": "mc1-26b-c1",
+  "daf": "26b",
+  "pageReading": "L1-2: end of Rava's statement begun on 26a: a tanna who teaches five lotteries follows neither R. Eliezer ben Yaakov nor R. Yehuda (Rashi 1-2: fire-pan lottery is against R. Yehuda, ramp-to-altar lottery against REBY). L2-10 Mishnah: tamid offered by 9, 10, 11 or 12, no fewer, no more. Itself by 9; on the festival one more with a flask of water: 10. Afternoon 11: 9 plus two with two logs. Shabbat 11: 9 plus two with two bowls of frankincense of the showbread. Shabbat within the festival: one more with a flask of water (Rashi: 12). L10-15 Gemara: R. Abba, or Rami bar Hama, or R. Yochanan: water is poured on the festival only with the morning tamid, proved from the Mishnah's need for Shabbat within the festival to reach 12; otherwise a weekday afternoon would have 12. L15-18 Rav Ashi supports it: the pourer is told raise your hand, since once one poured on his feet and all the people pelted him with their etrogim; 'learn from it' (Rashi: etrogim show it is at the time of lulav taking). L18-23 Baraita, R. Shimon ben Yochai: the afternoon tamid needs two logs by two priests from 've-archu etzim' (Lev 1:7), since the morning is covered by 'u-vier aleha ha-kohen etzim ba-boker' (Lev 6:5). L24-29: challenge, both morning, do and do again; if so say u-vier u-vier; reply: then one yes two no, it teaches one then two; rejoinder: then say u-vier u-vieru or ve-arach ve-archu; the different verbs prove as stated. L30-32: R. Chiyya: lottery sometimes 13, 14, 15, 16; but a baraita says 17: that follows R. Yehuda, not REBY. L32-40 Mishnah: ram by 11 (flesh 5; innards, flour, wine two each); bull by 24 (head 1, leg 2; tail 2, leg 2; breast 1, neck 3; two forelegs 2; two flanks 2; innards, flour, wine three each). This is for communal offerings; with an individual offering, if he wishes to offer he offers; flaying and cutting of both are equal. L40-42 Gemara: taught: equal in being valid by a non-priest; Chizkiya derives from 'and the sons of Aaron the priest shall put fire on the altar': fire requires priesthood, flaying and cutting do not. L43: catchword.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].learning.coreMove", "sugyot[1].learning.resolution", "sugyot[1].learning.takeaway.text", "sugyot[1].learning.learningBlocker", "sugyot[1].argumentFlow[2].label", "sugyot[1].argumentFlow[2].text", "sugyot[1].argumentFlow[4].label", "sugyot[1].argumentFlow[4].text", "sugyot[1].misconceptions[0].correction", "sugyot[1].misconceptions[2].correction", "sugyot[1].quizSeeds[0].question", "sugyot[1].quizSeeds[1].answer", "sugyot[1].finalRuling"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+      "quote": "R. Shimon ben Yochai (some say Rami bar Hama, some say R. Yochanan): on the festival water is poured only with the morning tamid",
+      "hebrew": {"src": "g", "lines": [10, 11], "quote": "אמר ר' אבא ואיתימא רמי בר"},
+      "problem": "The water-libation statement is R. Abba's (some say Rami bar Hama, some say R. Yochanan), and the baraita deriving two logs by two priests is R. Shimon ben Yochai's (line 18, תניא רשב\"י אומר). The topic exchanges the two names throughout, against the summary and misconceptions[1].",
+      "fix": "R. Abba (some say Rami bar Hama, some say R. Yochanan): water only with the morning tamid; a baraita of R. Shimon ben Yochai derives the two logs by two priests. Apply in every listed field."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].argumentFlow[0].text", "sugyot[2].argumentFlow[1].text", "sugyot[2].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "the innards, the fine flour and the wine by three each. A bull by twenty-four: the head by one and the leg by three; the tail by three and the leg by three",
+      "hebrew": {"src": "g", "lines": [34], "quote": "והסולת והיין בשנים שנים"},
+      "problem": "For the ram the innards, flour and wine are by two each (and Rashi 58-59: two tenths, two priests); for the bull the leg is by two, tail by two, leg by two, and there are two forelegs by two and two flanks by two (lines 35-38). The write-up says three in each of these places, which also no longer adds up to eleven and twenty-four.",
+      "fix": "Ram: innards, fine flour and wine by two each (Rashi: two tenths, two priests). Bull: head by one and leg by two; tail by two and leg by two; breast by one and neck by three; the two forelegs by two and the two flanks by two; innards, flour and wine by three each."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.coreTension"],
+      "severity": "S1",
+      "rule": "S1 reversed term (communal / individual)",
+      "quote": "yet says an communal who wishes to offer may offer",
+      "hebrew": {"src": "g", "lines": [39], "quote": "אבל בקרבן יחיד"},
+      "problem": "The Mishnah says that with an individual offering, if he wishes to offer he offers; the fixed counts are for communal offerings.",
+      "fix": "yet says that with an individual offering, if he wishes to offer, he offers"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [1], "quote": "ההוא דלא כרבי אליעזר"},
+      "problem": "Nothing on the page speaks of later practice; line 1 only classifies a tanna's view.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 added general rule not on the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [1], "quote": "ההוא דלא כרבי אליעזר"},
+      "problem": "Line 1 says nothing about doubts or stringency; the sentence invents a rule.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+      "quote": "as The Gemara states",
+      "hebrew": {"src": "r", "lines": [1, 2], "quote": "דחשיב פייס למחתה"},
+      "problem": "The Gemara on line 1 only says the tanna follows neither; tying each tanna to a specific lottery is Rashi's explanation (Rashi 1-2).",
+      "fix": "as Rashi explains"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on an analytical topic",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [1], "quote": "ההוא דלא כרבי אליעזר"},
+      "problem": "Line 1 is an analytical classification of a tanna's view; no ruling is stated, and the topic's own takeaway is conceptual. finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[2].en", "rashi[10].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "In the afternoon - that every day two have in their hands",
+      "hebrew": {"src": "r", "lines": [2, 10], "quote": "ופייס דמן הכבש למזבח"},
+      "problem": "Rashi 2 says 'follow R. Yehuda, and a lottery for the one from the ramp to the altar, which does not follow REBY'; Rashi 10 says 'In the afternoon: that every day two have in their hands'. The two English lines are exchanged.",
+      "fix": "rashi[2].en: 'follow Rabbi Yehuda, and a lottery for the one from the ramp to the altar, which does not follow Rabbi Eliezer ben Yaakov.' rashi[10].en: 'In the afternoon - that every day two have in their hands'."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en", "rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "With their citrons - why do I need it to teach 'with their citrons'",
+      "hebrew": {"src": "r", "lines": [5, 33], "quote": "ואחד לחביתין ואחד ליין"},
+      "problem": "Rashi 5 says 'and one for the chavitin and one for the wine, and this is R. Eliezer'; Rashi 33 says 'with their etrogim: why teach with their etrogim'. The English of the two lines is exchanged.",
+      "fix": "rashi[5].en: 'one for the griddle-cakes, and one for the wine; and this follows Rabbi Eliezer'. rashi[33].en: 'With their citrons - why do I need it to teach with their citrons'."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[60].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew",
+      "quote": "being invalid by a non-priest",
+      "hebrew": {"src": "r", "lines": [60], "quote": "להיות כשירין בזר"},
+      "problem": "Rashi says flaying and cutting are equal in being valid (כשירין) by a non-priest, as the Gemara on line 40 teaches.",
+      "fix": "being valid by a non-priest"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiLink",
+      "paths": ["rashi[36].links"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "S3 link incomplete",
+      "quote": "",
+      "hebrew": {"src": "r", "lines": [36], "quote": "דנעביד חד כהן אחד"},
+      "problem": "Rashi 36-40 explain דנעביד חד ונעביד תרי, which stands in segment l26 (line 27), but the entry is linked only to l24. The comment also fits the hypothesis on line 24, so this is minor; consider linking l26 as well.",
+      "fix": "Link rashi[36] to yoma-026b-l24 and yoma-026b-l26."
+    },
+    {
+      "id": "F12",
+      "layer": "rashiLink",
+      "paths": ["rashi[18].links"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "S3 link incomplete (printed line ends a comment on the previous segment)",
+      "quote": "",
+      "hebrew": {"src": "r", "lines": [17, 18], "quote": "הרי שנים עשר"},
+      "problem": "Rashi 18 opens with עשר, the end of the comment on the Mishnah (l05) begun on Rashi 17, but is linked only to l10, unlike other lines on this page that end one comment and begin another (Rashi 42, 48, 58).",
+      "fix": "Link rashi[18] to yoma-026b-l05 and yoma-026b-l10."
+    },
+    {
+      "id": "F13",
+      "layer": "layout",
+      "paths": ["segments[yoma-026b-l05].layout", "segments[yoma-026b-l39].layout"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "owner layer: segment kind",
+      "quote": "",
+      "hebrew": {"src": "g", "lines": [39], "quote": "בד\"א בקרבנות ציבור"},
+      "problem": "Segments l05 (lines 5-10, before גמ׳) and l39 (lines 39-40, before גמ׳) are Mishnah text but carry kind 'gemara' in the packet. If the app labels segments by kind, a learner sees Mishnah text marked as Gemara. The write-up's sourceType correctly says mishnah.",
+      "fix": "Set kind to mishna for yoma-026b-l05 and yoma-026b-l39 (owner decision)."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 61, "segmentsChecked": 16},
+  "notChecked": [
+    "Sefaria gloss on segment l05 that the morning two logs were assigned in the first lottery: depends on earlier amudim, not checkable from this packet.",
+    "Sefaria gloss on segment l40 that the teaching is from the Tosefta: not checkable from the page.",
+    "Rashi helper English line breaks were read against the printed lines only; no edition comparison."
+  ]
+}

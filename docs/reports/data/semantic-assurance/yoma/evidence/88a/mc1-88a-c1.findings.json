@@ -1,0 +1,338 @@
+{
+ "reviewId": "mc1-88a-c1",
+ "daf": "88a",
+ "pageReading": "Line 1: end of the reason of R. Chanina ben Gamliel from 87b (havdala in Chonen HaDaat). Lines 2-5: it is a dispute of tannaim; first baraita: all obligated in immersion immerse on Yom Kippur, niddah and yoledet at night, baal keri until mincha, R. Yosei the whole day. Lines 5-10: contradiction from a second baraita: zav, zava, metzora, metzoraat, boel niddah and tamei met; baal keri the whole day, R. Yosei: not from mincha onward. Lines 10-11: one where he prayed neila, one where he did not. Lines 12-13: if he prayed, the Rabbis' reason is that immersion at its time is a mitzva. Lines 13-19: so R. Yosei holds it is not; objection from the Name on the flesh (reed; R. Yosei: as usual, without rubbing), where we hold that they dispute immersion at its time. Lines 19-22: that one is R. Yosei bar Yehuda, immersion at the end is enough (Rashi: the mincha statement is his; the reed R. Yosei is ben Chalafta). Lines 22-25: he immerses and rubs in the evening; corrected to the evening before. Lines 25-28: tanna before Rav Nachman: sins forgiven; arranged means arranged to be forgiven. Lines 28-30: school of R. Yishmael: worry all year, if he survives he is a son of the World to Come. Lines 31-32: Rav Nachman bar Yitzchak: the world is hungry and he is satiated. Lines 32-33: Rav Dimi: long life and increase. Lines 34-35: close of chapter and tractate. No ruling between the views is stated.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ותרתי פלוגתא נינהו"
+   },
+   "problem": "The contradiction is between two baraitot, the Gemara's answer separates two cases (prayed ne'ila or did not), and Rashi says there are two disputes. The write-up says three baraitot, three cases and three disputes, while listing only two of each.",
+   "fix": "Read 'two baraitot', 'two cases' and 'two disputes' in all five fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "רבי יוסי בר יהודה היא"
+   },
+   "problem": "No ruling of the Rambam is on this page, in Gemara or Rashi, and the topic's own resolution says the Gemara does not say which view is followed.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed or wrong term",
+   "quote": "according to him it does not obligated the evening prayer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ולדידיה אינה פוטרת את של ערבית"
+   },
+   "problem": "Rashi says that for Rabbi Yosei ne'ila does not exempt the evening prayer. 'Obligated' replaces 'exempt' and changes the sense.",
+   "fix": "according to him it does not exempt the evening prayer"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one pure through a corpse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "וטמא מת טובלין"
+   },
+   "problem": "The baraita lists one who is impure through a corpse, not pure.",
+   "fix": "one impure through a corpse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "לא קשיא הא דצלי תפלת נעילה הא דלא צלי"
+   },
+   "problem": "The topic's lines state no ruling between the views; this is an analytical reconciliation presented as halacha, and it contradicts learning.resolution, which says the Gemara does not say which view is followed.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רב נחמן בר יצחק תדע שכל העולם"
+   },
+   "problem": "'Know, for the whole world is hungry and he is satiated' is said by Rav Nachman bar Yitzchak. Rav Dimi speaks only in the next step.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "It is Rashi who connects this with the Mishnah in Isaiah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "שכך הסימן יראה זרע יאריך ימים"
+   },
+   "problem": "Rashi quotes a verse of Isaiah 53, not a Mishnah.",
+   "fix": "It is Rashi who connects this with the verse in Isaiah."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "all those exempt in immersions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "כל חייבי עבילות טובלין"
+   },
+   "problem": "The Hebrew speaks of all who are obligated in immersions (the Gemara: כל חייבי טבילות), not those exempt.",
+   "fix": "in the Tosefta: all those obligated in immersions immerse in their usual way on Yom Kippur; the niddah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and seeks one. 'that ruling' - that which we said above, 'Rabbi Yosei says: from Mincha onward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "בזמן תפלת נעילה דלרבנן בלילה"
+   },
+   "problem": "The English belongs to entry 49. This line says the dispute is about the time of ne'ila, which for the Rabbis is at night.",
+   "fix": "about the time of the Ne'ila prayer, since the Rabbis hold it is at night"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "about the time of the Ne'ila prayer, since the Rabbis hold it is at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "דאמרי' לעיל ר' יוסי אומר מן המנחה ולמעלה"
+   },
+   "problem": "The English belongs to entry 39. This line ends 'and seeks it' and then explains 'that one' as the statement of Rabbi Yosei from mincha onward.",
+   "fix": "and seeks one. 'that ruling' - that which we said above, 'Rabbi Yosei says: from Mincha onward"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "in sons and grandchildren, for thus is the sign",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "ולר' יוסי ביום ורבנן דהתם"
+   },
+   "problem": "The English belongs to entry 67. This line says that for Rabbi Yosei ne'ila is by day, and begins to speak of the Rabbis there.",
+   "fix": "and Rabbi Yosei holds it is during the day; and the Rabbis mentioned there"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and Rabbi Yosei holds it is during the day; and the Rabbis mentioned there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "בבנים ובני בנים שכך הסימן"
+   },
+   "problem": "The English belongs to entry 40. This line explains the increase as children and grandchildren and quotes Isaiah 53.",
+   "fix": "in sons and grandchildren, for thus is the sign: 'he shall see offspring, he shall prolong his days' (Yeshayahu 53)."
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "vilnaLine 4",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "רבי יוסי אומר כל היום כולו"
+   },
+   "problem": "The step also reports Rabbi Yosei's view, which stands on line 5, but links only line 4. It names the right segment, and line 5 is shared with the next segment.",
+   "fix": "Add line 5 if the checker allows it."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6: bold words the Hebrew does not have",
+   "quote": "washing. A menstruating woman",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-088a-l01",
+    "quote": "נִדָּה וְיוֹלֶדֶת"
+   },
+   "problem": "'Washing' ends an added explanation but is printed in bold as if it translated a Hebrew word.",
+   "fix": "Take 'washing.' out of the bold.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6: bold words the Hebrew does not have",
+   "quote": "When Rav Dimi came from Eretz Yisrael",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-088a-l28",
+    "quote": "כִּי אֲתָא רַב דִּימִי"
+   },
+   "problem": "The Hebrew says only 'when Rav Dimi came'; 'from Eretz Yisrael' is an added explanation printed in bold.",
+   "fix": "Take 'from Eretz Yisrael' out of the bold.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-088a-l19b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear reference",
+   "quote": "Rabbi Yosei mentioned in the <i>baraita</i>",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "דאמרי' לעיל ר' יוסי אומר מן המנחה ולמעלה"
+   },
+   "problem": "Right after the reed baraita, 'the baraita' can be read as that one. Rashi says 'that one' is the earlier statement that from mincha onward he may not immerse, and that the Rabbi Yosei of the reed is Rabbi Yosei ben Chalafta.",
+   "fix": "Name the earlier baraita, in which Rabbi Yosei says that from the afternoon prayer onward he may not immerse.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 290,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's citations of Bava Kamma 82a, Shabbat and Niddah 29b were not compared with those pages, which are not in the packet.",
+  "The Hebrew was not compared with a printed Vilna page.",
+  "The closing segment yoma-088a-l34 has no English shown, so there was none to check."
+ ]
+}

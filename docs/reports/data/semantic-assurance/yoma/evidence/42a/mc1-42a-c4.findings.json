@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-42a-c4",
+ "daf": "42a",
+ "pageReading": "L1-3: end of Ravin's explanation (from 41b): heifer strip ten zuz, sent goat two sela, leper a shekel. L3-6: R. Yochanan: R. Shimon ben Chalafta and the Rabbis dispute the heifer's (ten or a shekel), with a mnemonic. L6-10: R. Yirmeya of Difti to Ravina: the dispute is about the goat's; Ravya bar Kisi died that day. L10-13: R. Yitzchak: of the slaughters of the heifer and his bull, one is valid by a non-priest, one not, he does not know which. L13-16: Rav and Shmuel dispute it. L16-19: Rav is the one who invalidates the heifer. L19-25: objection to Rav from the bull; slaughter is not a service; the heifer differs (Temple upkeep); Rav Shisha from leprous marks. L25-29: objection to Shmuel; a non-priest slaughters while Elazar watches. L29-36: Rav: no diverting attention; Shmuel learns it from the burning verse; Rav: one for slaughter, one for burning, both needed. L36-37: what is excluded, cut off; L38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it means the matter is dispensable",
+   "problem": "Rashi says that wherever 'statute' is written the requirement is indispensable (עיכובא); the glossary says the opposite, and contradicts the page glossary.",
+   "fix": "Rashi: wherever it is written, it means the matter is indispensable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וכל היכא דכתי' חוקה עיכובא הוא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is dispensable",
+   "problem": "עיכובא means the requirement is indispensable, not dispensable.",
+   "fix": "the word 'statute' is written, it is indispensable. 'Aaron and a statute' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "חוקה עיכובא הוא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "A sentence about later halachic practice that nothing on the page or in Rashi states.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שלא יסיח דעתו ממנה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "A sentence about later halachic practice that nothing on the page or in Rashi states.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שלא יסיח דעתו ממנה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page records a dispute of Rav and Shmuel and gives no halachic ruling; the field presents one.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "חד אמר פרה פסולה פרו כשרה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin in the name of R. Yonatan (continued from 41b)",
+   "problem": "The statement on these lines is R. Yirmeya of Difti speaking to Ravina, not Ravin.",
+   "fix": "R. Yirmeya of Difti, to Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אמר ליה ר' ירמיה מדיפתי לרבינא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Conclude that it is Rav who said the heifer is valid",
+   "problem": "The Gemara concludes that Rav said the heifer is invalid.",
+   "fix": "Conclude that it is Rav who said the heifer is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "תסתיים דרב הוא דאמר פרה פסולה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi cites for this the Mishnah 'he shall be brought to Aaron the priest'",
+   "problem": "The words are a verse (Leviticus 13) that Rashi cites with דכתיב, not a Mishnah.",
+   "fix": "Rashi cites for this the verse 'he shall be brought to Aaron the priest' (Leviticus 13).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "דכתיב (ויקרא יג)"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "regarding the strip of the heifer. 'And that day' - when they disputed",
+   "problem": "The English does not translate this line (it belongs to another line); the ten zuz, the need for heaviness, the goat and its dividing are all missing.",
+   "fix": "Of the heifer, the weight is ten zuz, since it requires heaviness. Of the goat, since it requires dividing,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "של פרה משקל עשר זוז. דבעיא כובד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "Of the heifer, the weight is ten zuz, since it requires heaviness. Of the goat, since it requires dividing,",
+   "problem": "The English belongs to Rashi line 1; this line says 'the strip of the heifer. And that day, when they disputed'.",
+   "fix": "regarding the strip of the heifer. 'And that day' - when they disputed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "בלשון של פרה: וההוא יומא. דאיפליגי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "since it is slaughtered on the Mount of Anointing; therefore",
+   "problem": "The English belongs to Rashi line 33; this line says to let the Mishnah serve as a sign, as we learned in Menachot.",
+   "fix": "let this Mishnah serve you as a sign, for we learned in tractate Menachot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "משנה זו תהא לך סימן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "let this Mishnah serve you as a sign, for we learned in tractate Menachot",
+   "problem": "The English belongs to Rashi line 5; this line says the heifer is slaughtered on the Mount of Anointing.",
+   "fix": "since it is slaughtered on the Mount of Anointing; therefore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "שהרי שחיטתה בהר המשחה הלכך"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The same pair of words stands in both places",
+   "problem": "The pairs differ in one word ('Elazar' for the heifer, 'Aaron' for the bull), so it is not the same pair.",
+   "fix": "A priest's name and 'statute' stand in both places"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse numbers and Menachot/Moed Katan citations were checked from memory only; the source texts are not in the packet."
+ ]
+}

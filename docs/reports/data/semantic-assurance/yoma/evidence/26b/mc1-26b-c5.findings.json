@@ -1,0 +1,130 @@
+{
+  "reviewId": "mc1-26b-c5",
+  "daf": "26b",
+  "pageReading": "L1-2: end of Rava's statement begun on 26a: a tanna who counts five lotteries is neither R. Eliezer ben Yaakov nor R. Yehuda (Rashi 1-2: fire-pan lottery against R. Yehuda, ramp-to-altar lottery against R. Eliezer ben Yaakov). L2-10: Mishnah: tamid offered by 9, 10, 11, 12, no fewer, no more; itself 9; festival +1 flask of water = 10; afternoon 11 (9 + two with two logs); Shabbat 11 (9 + two with two bowls of frankincense of the showbread); Shabbat within the festival +1 flask (Rashi 17: twelve). L10-15: Gemara: R. Abba / Rami bar Hama / R. Yochanan: water libation on the festival only with the morning tamid, proven from the Mishnah's Shabbat-within-festival clause, else twelve would be found on a weekday afternoon. L15-18: Rav Ashi supports from 'raise your hand', the pourer pelted with etrogim; shema minah. L18-23: baraita, R. Shimon ben Yochai: the afternoon tamid needs two logs by two priests from 've-archu etzim', since 'u-vier aleha ha-kohen ... ve-arach' covers the morning. L24-29: challenge: both for the morning, do and do again; reply: then u-vier u-vier; counter: then one priest only, so the change teaches one then two; reply: then u-vier u-viaru or ve-arach ve-archu; the two different verbs prove it, as we said. L30-32: R. Chiyya: the lottery sometimes 13, 14, 15, 16; a baraita of 17 is not R. Eliezer ben Yaakov but R. Yehuda. L32-40: Mishnah: ram by 11 (flesh 5; innards, flour, wine 2 each); bull by 24 (head 1, leg 2; tail 2, leg 2; breast 1, neck 3; forelegs 2; flanks 2; innards, flour, wine 3 each); said of communal offerings; individual offering, if he wishes to offer he offers; flaying and cutting of both equal. L40-42: Gemara: taught, flaying and cutting are equal (valid) by a non-priest; Chizkiya derives from 'and the sons of Aaron the priest shall put fire on the altar': fire requires priesthood, flaying and cutting do not. L43: catchword האי (27a continues 'this is needed for itself').",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreTension", "sugyot[0].learning.ahaMoment"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three tannaim",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "דלא כרבי אליעזר בן יעקב ודלא כר' יהודה"},
+      "problem": "Line 1 names two tannaim (R. Eliezer ben Yaakov and R. Yehuda), not three.",
+      "fix": "two tannaim"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.resolution"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "the baraita on the number of priests begins on line 2",
+      "hebrew": {"src": "g", "lines": [2], "quote": "מתני' תמיד קרב בתשעה"},
+      "problem": "What begins on line 2 is the Mishnah (מתני'), not a baraita.",
+      "fix": "the Mishnah on the number of priests begins on line 2"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [1], "quote": "ההוא דלא כרבי אליעזר"},
+      "problem": "The page says nothing about later practice; line 1 only classifies one tanna's view.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [1], "quote": "ההוא דלא כרבי אליעזר"},
+      "problem": "The topic is purely analytical (which tanna a view matches); no ruling is stated, so finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [10, 11], "quote": "אמר ר' אבא ואיתימא רמי בר"},
+      "problem": "Nothing on the page speaks of later generations' practice.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[0].label"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "baraita: a ram by eleven",
+      "hebrew": {"src": "g", "lines": [32, 33], "quote": "מתני' איל קרב באחד עשר"},
+      "problem": "The ram count is the Mishnah (מתני'), not a baraita; the step's own sourceType is mishnah.",
+      "fix": "Mishnah: a ram by eleven"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.learningBlocker"],
+      "severity": "S1",
+      "rule": "S1 reversed term (communal / individual)",
+      "quote": "the Mishnah itself says the counts are for individual offerings",
+      "hebrew": {"src": "g", "lines": [39], "quote": "בד\"א בקרבנות ציבור אבל בקרבן יחיד"},
+      "problem": "The Mishnah says the counts apply to communal offerings; with an individual offering he may offer as he wishes.",
+      "fix": "the Mishnah itself says the counts are for communal offerings"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[7].en", "rashi[42].en"],
+      "severity": "S1",
+      "rule": "P7 (Rashi English exchanged between lines)",
+      "quote": "wording. Sometimes thirteen - priests occupied",
+      "hebrew": {"src": "r", "lines": [7], "quote": "מכבש למזבח: בחג. שצריך שני"},
+      "problem": "Rashi 7 and 42 have each other's English. Rashi 7 says 'from the ramp to the altar. On the festival - for it needs two'; Rashi 42 (אחד: פעמים י\"ג. כהנים עסוקין) says 'wording. Sometimes thirteen - priests occupied'.",
+      "fix": "rashi[7].en: 'from the ramp to the altar. On the festival - for it needs two'; rashi[42].en: '(the same) wording. Sometimes thirteen - priests occupied'"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en", "rashi[58].en"],
+      "severity": "S1",
+      "rule": "P7 (Rashi English exchanged between lines)",
+      "quote": "from a verse, that in the afternoon the daily-offering requires",
+      "hebrew": {"src": "r", "lines": [13], "quote": "מקרא שבין הערבים צריך התמיד"},
+      "problem": "Rashi 13 and 58 have each other's English. Rashi 13 (מקרא שבין הערבים צריך התמיד) is 'from a verse, that in the afternoon the daily-offering requires'; Rashi 58 (להעלות איברים מכבש למזבח ... הבשר בחמשה. ככבש התמיד: הסולת) is the text now shown at 13.",
+      "fix": "Swap the two English lines back."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[60].en"],
+      "severity": "S1",
+      "rule": "P7, S1 reversed term (valid / invalid)",
+      "quote": "being invalid by a non-priest",
+      "hebrew": {"src": "r", "lines": [60], "quote": "שוין להיות כשירין בזר"},
+      "problem": "Rashi says flaying and cutting are equal in being valid (כשירין) by a non-priest.",
+      "fix": "being valid by a non-priest"
+    },
+    {
+      "id": "F11",
+      "layer": "layout",
+      "paths": ["segments[yoma-026b-l05].layout", "segments[yoma-026b-l39].layout"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "S3 layout (segment kind)",
+      "quote": "",
+      "problem": "Segments l05 (lines 5-10) and l39 (lines 39-40) are Mishnah text but carry kind 'gemara'. If the app labels by kind, the learner sees Mishnah words marked as Gemara.",
+      "fix": "kind: mishna for both segments (owner layer)."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 61, "segmentsChecked": 17},
+  "notChecked": ["Whether the app displays the segment 'kind' field (affects F11 only).", "Absent speaker fields on argumentFlow steps of sugyot[1] and sugyot[2]: the packet carries none, so I could not check them."]
+}

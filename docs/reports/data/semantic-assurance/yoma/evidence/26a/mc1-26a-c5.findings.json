@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-26a-c5",
+ "daf": "26a",
+ "pageReading": "Lines 1-3: Gemara asks what the other mention of pedar (continued from 25b) comes for; a baraita: he places the fat over the place of slaughter and brings it up so, the respectful way on high (Rashi: the cut is soiled with blood; head needed its own mention per Chullin 27a). Lines 3-6: Mishnah: third lottery, new ones to the incense; fourth, new with old, who brings the limbs from the ramp to the altar. Lines 6-7: tanna: no one ever did the incense twice; R. Chanina: it enriches. Lines 7-11: Rav Pappa to Abaye: Deut 33:10-11 also names the burnt offering; Abaye: frequent vs infrequent. Lines 11-18: Rava: a young scholar who rules comes only from Levi or Issachar (two verses); Gemara asks Judah; answer: I meant bringing teaching out per halakha. Lines 18-22: R. Yochanan: no lottery for afternoon tamid; objection from a baraita (afternoon lottery), answered: incense. Lines 22-23: second baraita 'lo', answered read 'lah'. Lines 24-28: third baraita lo and lah; Rav Shmuel bar Rav Yitzchak: Shabbat, watches renewed. Lines 28-31: Gemara: on the first assumption lotteries too many; answer: all came in the morning and lots cast for both. Lines 31-34: Mishnah's fourth lottery not like R. Eliezer ben Yaakov (same priest ramp and altar). Lines 34-35: dispute grounds: king's glory vs not proper in place of Shechina. Lines 35-37: Rava: R. Eliezer ben Yaakov and R. Yehuda do not share views, else too few lotteries. Line 37: 'and if you find a tanna who teaches five' cut off; line 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].misconceptions[2].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[2].question",
+    "sugyot[3].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8): two sages exchanged through the topic",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     35
+    ],
+    "quote": "מתניתין דלא כרבי אליעזר"
+   },
+   "problem": "Throughout the topic Rava and R. Eliezer ben Yaakov are exchanged. The Hebrew says the Mishnah is not like R. Eliezer ben Yaakov, who holds the one who brings the limbs to the ramp brings them to the altar (lines 32 to 34), and it is Rava (line 35, אמר רבא לא רבי אליעזר בן יעקב) who says R. Eliezer ben Yaakov and R. Yehuda do not hold each other's view.",
+   "fix": "Swap back: the Mishnah is not like R. Eliezer ben Yaakov; Rava says R. Eliezer ben Yaakov does not hold R. Yehuda's view nor R. Yehuda his. Title: 'The fourth lottery is not like R. Eliezer ben Yaakov; Rava on R. Yehuda'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     24
+    ],
+    "quote": "והתניא כשם שמפייסין"
+   },
+   "problem": "Three baraitot are raised against R. Yochanan (מיתיבי line 20, והתניא line 22, והתניא line 24), each answered once. The topic's own whats, coreMove and visualizable element say three; these fields say four.",
+   "fix": "three baraitot (and 'three baraitot, three answers')"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three tribes does Rava name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "משבט לוי או משבט יששכר"
+   },
+   "problem": "Rava names two tribes, Levi and Issachar; Judah is raised by the Gemara's question and set aside. The answer itself lists two.",
+   "fix": "Which two tribes does Rava name, and how is the question from Judah answered?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (rule unrelated to the page)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וזה הוא דרך כבוד של מעלה"
+   },
+   "problem": "The baraita speaks only of placing the fat over the place of slaughter as the respectful way. Nothing on the page concerns doubts or stringency; the sentence is invented and false as a derivation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice / ruling added beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אסוקי שמעתא אליבא דהילכתא"
+   },
+   "problem": "The page has no codifier's ruling; Rava's statement is aggadic about tribes, and nothing here says the Rambam rules on it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[3].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita says the fourth was for new together with old.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "והרביעי חדשים עם ישנים"
+   },
+   "problem": "The fourth lottery for new with old is stated in the Mishnah (מתני׳ line 3), not a baraita.",
+   "fix": "The Mishnah says the fourth was for new together with old."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הכא בשבת עסקינן"
+   },
+   "problem": "The topic is an analytical reconciliation of R. Yochanan with baraitot; the page states no halachic ruling, and the write-up's own derivation is presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged between lines)",
+   "quote": "in the afternoon as well, they would have many lotteries.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "והא כתיב וכליל על מזבחך"
+   },
+   "problem": "Rashi 13 reads 'והא כתיב וכליל על מזבחך. בההוא' but its English is the translation of Rashi 25 ('בין הערבים נפישי להו פייסות'); Rashi 25 carries Rashi 13's English.",
+   "fix": "rashi[13].en: 'But is it not written, and whole upon Your altar - in that very'; rashi[25].en: 'in the afternoon as well, they would have many lotteries.'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged between lines)",
+   "quote": "are placed from the midpoint of the ramp downward, on the east.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ומשמרות מתחדשות. ומשמר שעבד"
+   },
+   "problem": "Rashi 22 is about the watches being renewed, but its English belongs to Rashi 36 (ניתנין מחצי כבש ולמטה במזרח); Rashi 36 carries Rashi 22's English about the watches.",
+   "fix": "rashi[22].en: 'the priestly watches are renewed, and a watch that served'; rashi[36].en: 'are placed from the midpoint of the ramp downward, on the east.'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged between lines)",
+   "quote": "the place where the limbs are, he takes them; and thus we learned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "מי יזכה לשל שחרית"
+   },
+   "problem": "Rashi 27 reads 'מי יזכה לשל שחרית ומי לשל בין' but its English is Rashi 34's (למקום שהאיברים שם נוטלן והכי תנן); Rashi 34 carries Rashi 27's English.",
+   "fix": "rashi[27].en: 'for who shall merit the morning one and who the'; rashi[34].en: 'the place where the limbs are, he takes them; and thus we learned'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Exact Tosefta source for the 'taught' gloss in segment l06 English not verifiable from the packet",
+  "Verse numbers checked from memory of the Hebrew Bible numbering only (Deut 33:10-11, I Chr 12:33, Ps 60:9, Prov 14:28); no outside lookup permitted"
+ ]
+}
