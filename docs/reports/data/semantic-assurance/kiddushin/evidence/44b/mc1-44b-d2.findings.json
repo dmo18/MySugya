@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-44b-d2",
+ "daf": "44b",
+ "pageReading": "Lines 1-5: Rava's question to Rav Nachman (continued from 44a): can a na'arah appoint an agent to receive her get; is she like her father's hand or his courtyard. 6-14: Gemara challenges from Rava's sleeping slave ruling, so she is like his hand; the question is whether it is strong enough to appoint an agent. 14-15: he answers no. 15-25: Rava objects from the minor mishna; answered no father; challenged from the seifa; mishna read with words added. 26-29: minor betrothed without father's knowledge: Shmuel get and miun; Karna objects. 29-32: sent to Rav with names switched; Rav requires both. 32-36: Rav Acha b. Rav Ika's reason. 36-37: Rav Nachman: when arranged. 37-39: Ulla: not even miun, two versions. 39-42: Rav Kahana objects from the co-wives mishna and resolves it (orphan in father's lifetime). 42-43: Rav Hamnuna objects from selling to relatives; cut off. 44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Hamnuna objects from a mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מתיב רב כהנא וכולן"
+   },
+   "problem": "Rav Kahana and Rav Hamnuna are exchanged throughout the topic. Rav Kahana objects from the co-wives mishna and resolves it; Rav Hamnuna (line 43) objects from the teaching about selling a daughter to relatives.",
+   "fix": "Rav Kahana for the first objection and its resolution; Rav Hamnuna for the second objection."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "כיד אביה דמיא או כחצר אביה"
+   },
+   "problem": "The question has two sides, her father's hand or his courtyard. There is no third.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אלא לעולם פשיטא ליה"
+   },
+   "problem": "These words are the Gemara's reformulation of Rava's question, speaking of him in the third person ('it is clear to him ... his question'). Rava does not say them.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Ulla agrees and says that she does not need even refusal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "עולא אמר אפילו מיאון אינה צריכה"
+   },
+   "problem": "Ulla disagrees with Shmuel and Rav, who require a bill of divorce and refusal.",
+   "fix": "Ulla disagrees and says that she does not need even refusal."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rav was Shmuel's friend",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "ומשום דרב אוהבו של שמואל היה"
+   },
+   "problem": "The Gemara on the page does not say Rav was Shmuel's friend; Rashi says it.",
+   "fix": "Rashi explains that Rav was Shmuel's friend"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "עולא אמר אפילו מיאון"
+   },
+   "problem": "The page states no halachic decision; Ulla disputes the ruling. The field turns a derived general principle into the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "כגון שנעשה לה מעשה"
+   },
+   "problem": "Nothing on the page states or derives a rule that doubts are treated stringently, and this topic is not about a doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of one line given for another",
+   "quote": "is nothing in her father's lifetime. And the Gemara wonders",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "נערה התקבל לבתי"
+   },
+   "problem": "The helper English of Rashi lines 26 and 58 is exchanged. Line 26 reads 'a na'arah, receive it for my daughter, etc. And now there is no'; line 58 reads 'is nothing in her father's lifetime ...'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of one line given for another",
+   "quote": "their co-wives, and the co-wives of their co-wives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "לקבלם ולא ידע"
+   },
+   "problem": "The helper English of Rashi lines 30 and 61 is exchanged. Line 30 is 'to accept it and did not know; and about a minor all concede'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the fifteen forbidden women that we learned in Yevamot, who obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "ששנינו ביבמות שפוטרות"
+   },
+   "problem": "שפוטרות means they exempt their co-wives, not obligate them.",
+   "fix": "the fifteen forbidden women that we learned in Yevamot, who exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside the named segment",
+   "quote": "Asleep or awake",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "לה חצר משתמרת שלא לדעתה"
+   },
+   "problem": "The quoted answer stands on line 9, while the link gives line 8.",
+   "fix": "vilnaLine 9"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Related and prerequisite links to 43b could not be checked from the packet.",
+  "Tractate page reference Gittin 65a in the shown English was not verified against an outside source."
+ ]
+}

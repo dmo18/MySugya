@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-44b-c2",
+ "daf": "44b",
+ "pageReading": "L1-5: end of Rava's question to Rav Nachman, begun on 44a: can a na'arah appoint an agent to receive her get; is she like her father's hand or courtyard. L6-12: objection from Rava's sleeping-slave ruling, so she cannot be like a courtyard. L12-15: rather she is like the hand, question is its strength; answer: she does not appoint an agent. L15-25: Rava objects from a mishna; answered (no father), challenged from the seifa, mishna emended. L26-29: Shmuel: minor betrothed without father's knowledge needs get and refusal; Karna objects. L29-32: sent to Rav with names switched; Rav: both. L32-36: Rav Acha b. Rav Ika's reason. L36-37: Rav Nachman: when arranged. L37-39: Ulla: not even refusal, two versions. L39-42: Rav Kahana objects from the co-wives mishna and resolves (orphan in father's lifetime). L42-43: Rav Hamnuna objects from a baraita on selling to relatives (tanna kamma vs in the name of R. Elazar), cut off; L44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Two objections to Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "עולא אמר אפילו מיאון אינה צריכה"
+   },
+   "problem": "The two objections are raised against Ulla, who says she does not need even refusal, not against Rabbi Elazar.",
+   "fix": "Two objections to Ulla"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "how can Rabbi Elazar say that she does not need even refusal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "עולא אמר אפילו מיאון אינה צריכה"
+   },
+   "problem": "The statement that she does not need even refusal is Ulla's.",
+   "fix": "how can Ulla say that she does not need even refusal?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "name of Ulla they said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "משום ר' אלעזר אמרו מוכרה לקרובים"
+   },
+   "problem": "The permissive view on selling to relatives is stated in the name of Rabbi Elazar, not Ulla.",
+   "fix": "In the name of Rabbi Elazar they said: he may sell her to relatives."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hamnuna, citing a tannaitic teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מתיב רב כהנא וכולן אם מתו"
+   },
+   "problem": "The objection from the mishna about co-wives is raised by Rav Kahana, not Rav Hamnuna.",
+   "fix": "Rav Kahana, citing a mishna"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מותיב לה והוא מפרק לה"
+   },
+   "problem": "Nothing on the page states or derives a general rule about doubts; these lines only say Rav Kahana raised and resolved the objection.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A source that seems to contradict a ruling may be speaking of a special case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "יתומה בחיי האב מתיב רב המנונא"
+   },
+   "problem": "No ruling is stated; the amud ends inside an unresolved objection, and the text is a study principle presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "Ulla agrees and says that she does not need even refusal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "עולא אמר אפילו מיאון אינה צריכה"
+   },
+   "problem": "Ulla disagrees with Shmuel: she needs neither, not even refusal.",
+   "fix": "Ulla disagrees and says that she does not need even refusal."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Rav was Shmuel's friend",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ומשום דרב אוהבו של שמואל היה"
+   },
+   "problem": "The friendship, and the purpose of switching the names, are Rashi's explanation; the Gemara does not say this.",
+   "fix": "Rashi explains that Rav was Shmuel's friend..."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number (label only)",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "כיד אביה דמיא או כחצר אביה דמיא"
+   },
+   "problem": "The question has two sides (her father's hand or his courtyard), as the step itself says.",
+   "fix": "The two sides",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"A minor who was betrothed without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לרבנן דאמרי מקבלת את גיטה"
+   },
+   "problem": "The English belongs to another line (rashi 28); this line says that according to the Rabbis, who say she receives her get, can she appoint another as agent to receive.",
+   "fix": "\"A na'arah\" - according to the Rabbis, who say that she receives her bill of divorce, can she appoint another person as an agent to receive"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "according to the Rabbis, who say that she receives her bill of divorce, can she appoint another person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אב קאי קטנה שנתקדשה שלא"
+   },
+   "problem": "The English belongs to rashi 1; this line ends the previous comment (father) and opens 'A minor who was betrothed without'.",
+   "fix": "father. \"A minor who was betrothed without"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the fifteen permitted women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "ט\"ו עריות ששנינו ביבמות"
+   },
+   "problem": "עריות are forbidden relatives, not permitted women.",
+   "fix": "the fifteen forbidden relations that we learned in Yevamot"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "did not obligated her co-wives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ולא פטרה ערוה צרותיה"
+   },
+   "problem": "Rashi says the forbidden woman did not exempt her co-wives.",
+   "fix": "did not exempt her co-wives"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-044b-l37].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts Rashi",
+   "quote": "According to this opinion, Ulla stated his <i>halakha</i> only in a case where the match was not arranged.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "מאן דמתני פלוגתא דעולא אדשמואל לא מתני אדשמואל האי פירושא"
+   },
+   "problem": "Per Rashi, the one who teaches Ulla's dispute does not teach Rav Nachman's limitation, so Ulla disputes even where a match was arranged; the sentence reads as saying the opposite for that opinion.",
+   "fix": "The one who reports Ulla's dispute does not report Rav Naḥman's limitation; according to that one, Ulla's ruling applies even where the match was arranged.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Contents of 43b and 44a sugyot referenced by requiresUnderstanding and relatedSugyot",
+  "Verse and cross-reference texts outside the packet (Yevamot, Kiddushin 19b, Moed Katan 16b)"
+ ]
+}

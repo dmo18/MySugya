@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-44b-c1",
+ "daf": "44b",
+ "pageReading": "Lines 1-5: Rava's question (opened at the foot of 44a, to Rav Nachman): can a na'arah appoint an agent to receive her get, being like her father's hand (then she can, as he can) or like his courtyard (then only when it reaches her own hand)? Lines 6-12: the Gemara objects that Rava's ruling about a get placed in the hand of her slave (asleep and guarded by her valid, awake invalid because he is a courtyard not guarded with her knowledge) means that if she were her father's courtyard she would not be divorced even when it reached her. Lines 12-15: so she is like his hand, and the question is whether she is strong enough to appoint an agent; answer: she does not. Lines 15-18: objection from the mishna about a minor, implying that a na'arah can; answer: she has no father. Lines 18-25: the last clause speaks of a father; the mishna is filled in. Lines 26-29: a minor betrothed without her father's knowledge: Shmuel requires get and refusal; Karna is puzzled. Lines 29-32: they switched the names and sent it to Rav, who swears she needs both and defends the offspring of Abba bar Abba. Lines 32-36: Rav Acha son of Rav Ika: get in case the father was content, refusal in case he was not and people would say betrothal does not take hold with her sister. Lines 36-37: Rav Nachman: when they arranged the match. Lines 37-39: Ulla: not even refusal; two versions. Lines 39-42: Rav Kahana objects from the mishna that co-wives are permitted if the forbidden woman refused, and himself answers: an orphan in her father's lifetime. Lines 42-43: Rav Hamnuna objects from a teaching: he may not sell her to relatives; in the name of Rabbi Elazar: he may. Cut off; line 44 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "אלא לעולם פשיטא ליה דכי יד אביה דמיא"
+   },
+   "problem": "The page and its Rashi never mention the Rambam or any later ruling. Lines 6-15 only show that Rava takes her to be like her father's hand.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "כיד אביה דמיא או כחצר אביה דמיא"
+   },
+   "problem": "The question has two sides: like her father's hand or like her father's courtyard. There is no third side.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "their co-wives are forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "צרותיהן מותרות"
+   },
+   "problem": "The mishna says the co-wives are permitted. The text says the opposite, against its own source note and display.whats.",
+   "fix": "their co-wives are permitted."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hamnuna, citing a tannaitic teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מתיב רב כהנא"
+   },
+   "problem": "The objection from the mishna about co-wives is raised by Rav Kahana. Rav Hamnuna raises the later objection on lines 42-43.",
+   "fix": "Rav Kahana, citing a mishna"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar objects from a teaching that a father may not sell his daughter to relatives, while in the name of Rav Hamnuna they said that he may ... Rabbi Elazar's objection continues on the next amud ... Rabbi Elazar, citing a tannaitic teaching ... In the name of Rav Hamnuna they said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "מתיב רב המנונא אין מוכרה לקרובים משום ר' אלעזר אמרו מוכרה לקרובים"
+   },
+   "problem": "The two names are exchanged. Rav Hamnuna raises the objection, and the view that he may sell her to relatives is said in the name of Rabbi Elazar. The page summary names Rav Hamnuna correctly, so the screen also contradicts itself.",
+   "fix": "Rav Hamnuna objects ...; in the name of Rabbi Elazar they said that he may. Speaker: Rav Hamnuna, citing a tannaitic teaching. Resolution: Rav Hamnuna's objection continues on the next amud."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that her father is alive, but she was married by him and then widowed or divorced as a minor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     66
+    ],
+    "quote": "כגון שהשיאה אביה לאחר ונתארמלה או נתגרשה בקטנותה"
+   },
+   "problem": "The Gemara says only that she had become an orphan in her father's lifetime. That he married her off and she was widowed or divorced as a minor is Rashi's explanation, as the learningBlocker on the same topic says.",
+   "fix": "Rashi explains that her father is alive, but she was married by him and then widowed or divorced as a minor, so he has no authority over her."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A source that seems to contradict a ruling may be speaking of a special case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     44
+    ],
+    "quote": "מתיב רב המנונא אין מוכרה לקרובים"
+   },
+   "problem": "These lines state no halachic ruling. The text is the write-up's own takeaway presented as halacha, and the topic is cut off in the middle of an open objection.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that is to say, but if she has a father, she does have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "אביה. של קטנה: אם רצה הבעל"
+   },
+   "problem": "This is the English of Rashi line 23. Line 16 says: her father, of a minor; if the husband wants.",
+   "fix": "said to him\" - of a minor. \"If the husband wants"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "said to him\" - of a minor. \"If the husband wants",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "כלומר אבל יש לה אב שייך בה"
+   },
+   "problem": "This is the English of Rashi line 16. Line 23 says: that is to say, but if she has a father, there does apply to her (agency by her father).",
+   "fix": "that is to say, but if she has a father, she does have"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the co-wife of a forbidden woman, and the forbidden woman did not exempt her co-wives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "דבר זה כלומר יש תשובה ותימה"
+   },
+   "problem": "This is the English of Rashi line 63. Line 35 says only: this matter, that is to say, there is an objection and a wonder (about Shmuel's words).",
+   "fix": "this matter, that is to say, there is an objection and a wonder"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "this matter, that is to say, there is an objection and a wonder",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "צרת ערוה היתה ולא פטרה ערוה צרותיה ומותרות ליבם"
+   },
+   "problem": "This is the English of Rashi line 35. Line 63 explains why the co-wives are permitted for levirate marriage and that the mishna counts his daughter among the fifteen.",
+   "fix": "the co-wife of a forbidden woman, and the forbidden woman did not exempt her co-wives, and they are permitted for levirate marriage. And it teaches his daughter among those fifteen, and it says that if she refused in the lifetime of her father's brother, who is"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "a permitted woman who comes for levirate marriage before a relative",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "שהערוה הנופלת ליבום לפני קרוב שהיא עליו בכרת פטורה ופוטרת"
+   },
+   "problem": "ערוה is a forbidden woman, not a permitted one. The same line says that she is forbidden to him under karet.",
+   "fix": "a forbidden woman who comes for levirate marriage before a relative"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 421,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot reason about 43b: the packet does not show 43b",
+  "the continuation on the next amud: no next-amud lines in the packet",
+  "Hebrew letters against a printed Vilna"
+ ]
+}
