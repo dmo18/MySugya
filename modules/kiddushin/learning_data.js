@@ -88,7 +88,7 @@ const DAF_CONTENT = {
             type: "derivation_principle",
             text: "A verse that is not needed for the case it describes can be applied to a case it does not describe."
           },
-          ahaMoment: "The words \"a man\" are claimed for three teachings here: agency, the rule that a man acquires and a minor does not, and slaughtering for an individual. The Gemara has to find a place for each before the source for agency holds.",
+          ahaMoment: "The words \"a man\" are claimed for three teachings here: agency, the rule that a man acquires and a minor does not, and slaughtering for an individual. The Gemara takes the second from another verse, and says about the third that this view does not hold it.",
           learningBlocker: "It is easy to miss that there are two verses with the words \"a man\" in play. One is \"they shall take for themselves, each man, a lamb\"; the other is \"each man according to his eating\".",
           memoryAnchor: "Partner in the first verse, partner in the second verse, so the second verse is moved to the agent who is no partner."
         },
@@ -165,7 +165,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l05",
-                vilnaLine: 5,
+                vilnaLine: 6,
                 note: "He has partnership"
               }
             ]
@@ -180,7 +180,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l06",
-                vilnaLine: 6,
+                vilnaLine: 7,
                 note: "\"Each man, a lamb\""
               }
             ]
@@ -210,7 +210,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l06",
-                vilnaLine: 9,
+                vilnaLine: 10,
                 note: "Apply it where he has no share"
               }
             ]
@@ -225,7 +225,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l11",
-                vilnaLine: 11,
+                vilnaLine: 12,
                 note: "Rabbi Yitzchak: a man, not a minor"
               }
             ]
@@ -255,7 +255,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l13",
-                vilnaLine: 13,
+                vilnaLine: 14,
                 note: "Slaughtering for an individual"
               }
             ]
@@ -270,7 +270,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l13",
-                vilnaLine: 14,
+                vilnaLine: 15,
                 note: "One does not slaughter for an individual"
               }
             ]
@@ -308,7 +308,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l05",
-                vilnaLine: 5,
+                vilnaLine: 6,
                 note: "He has partnership"
               }
             ]
@@ -393,7 +393,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l16",
-                vilnaLine: 16,
+                vilnaLine: 17,
                 note: "A person's agent is like himself"
               },
               {
@@ -477,7 +477,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l27",
-                vilnaLine: 27,
+                vilnaLine: 30,
                 note: "A steward for orphans"
               }
             ]
@@ -492,7 +492,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l27",
-                vilnaLine: 30,
+                vilnaLine: 31,
                 note: "In order to benefit"
               }
             ]
@@ -549,7 +549,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l27",
-                vilnaLine: 30,
+                vilnaLine: 31,
                 note: "In order to benefit"
               }
             ]
@@ -626,7 +626,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042a-l32",
-                vilnaLine: 32,
+                vilnaLine: 34,
                 note: "The steward and the fine portion"
               },
               {
@@ -720,11 +720,6 @@ const DAF_CONTENT = {
             daf: "42b",
             sugyaId: "kiddushin-042b-s01",
             reason: "It gives the explanation that this amud leaves for the next one."
-          },
-          {
-            daf: "42b",
-            sugyaId: "kiddushin-042b-s02",
-            reason: "It returns to the same mishna about the judges' appraisal."
           }
         ],
         visualizableElements: [
