@@ -1,0 +1,151 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "yoma",
+ "daf": "24a",
+ "candidateFingerprint": "99e81aa05d2d9ed9636da264491903e68de73dddaaf9c47cf716efe795702713",
+ "layerFingerprints": {
+  "writeup": "8cf7d935b70662c2720319a3e8051ce078507d53d09533e382b735b6b557f88e",
+  "rashiEn": "241baaa47665991422e9cf300371b5da0cba7817e1d851b9d4d61d1df106ac53",
+  "rashiLink": "878fb22b95877db2a85dbec43ee80ee53acf955c46d1e3d94681eb46af4f4045",
+  "segmentEn": "b764c909c9ad982ec9d6bd1769af6b614a4bceae49fdcabc12adafa8dfe538a5",
+  "layout": "8abf55eadbad3fca73a10be0d7bbb23f7fe67f81323c2840440656a2d7b78f76",
+  "rashiHe": "8ca312ef7d2477407d9eb1792feae4124c4a916783e892858d52f50a0f7b4861"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-24a-d1",
+   "contextId": "afddb5f6b749bb091",
+   "role": "discovery",
+   "candidateFingerprint": "66f708e431ac30745f36445ee5d7706527d00f32d3fd6fd988f64a96e1e6cd6f",
+   "reviewerModel": "opus",
+   "agentId": "afddb5f6b749bb091",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 16,
+    "S2": 17,
+    "S3": 4
+   },
+   "evidence": {
+    "findings": "5015e217ce259ca96f2dfab5e7ea42d48871c933c135eafb4c841418852f11c9",
+    "handback": "9e1aec1a844676f78498be407a0b89c5d68e2023636854589900a64e3f7cafa9",
+    "key": "5d4f9f08b9894ab72bee96042472d05014248e7e561128d4e735a49921219a35"
+   }
+  },
+  {
+   "reviewId": "mc1-24a-d2",
+   "contextId": "a2726e17b122c18a6",
+   "role": "discovery",
+   "candidateFingerprint": "66f708e431ac30745f36445ee5d7706527d00f32d3fd6fd988f64a96e1e6cd6f",
+   "reviewerModel": "sonnet",
+   "agentId": "a2726e17b122c18a6",
+   "seeds": {
+    "planted": 10,
+    "caught": 5
+   },
+   "confirmed": {
+    "S1": 8,
+    "S2": 4,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "0564c03de11f2bd4ea5df694025c74ea1e3893057ebc637f76a34b4ceb7fa491",
+    "handback": "c3e81ff1f4af76a653b94bdb97c19884dafb8e51187fd510463987342c2e804b",
+    "key": "dd236f578ae5d03e7212fc46583d106795b55c94a94c166abb093962b207e9bf"
+   }
+  },
+  {
+   "reviewId": "mc1-24a-c1",
+   "contextId": "ae59dd09b81569912",
+   "role": "confirmation",
+   "candidateFingerprint": "99e81aa05d2d9ed9636da264491903e68de73dddaaf9c47cf716efe795702713",
+   "reviewerModel": "opus",
+   "agentId": "ae59dd09b81569912",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "c64450ad4e88ef0009ca8d1611982ee464780467e9e1b77dea971e15bb32e812",
+    "handback": "2733c85a6e94929ffe2ee9aa35905294e4e69893edf343f54b8b06b5afc6063c",
+    "key": "a1a5fa26aa6cc461655980151f8337740e68dba5881eaa82eca569720984ddf6"
+   }
+  },
+  {
+   "reviewId": "mc1-24a-c2",
+   "contextId": "a0ef6411613b99e04",
+   "role": "confirmation",
+   "candidateFingerprint": "99e81aa05d2d9ed9636da264491903e68de73dddaaf9c47cf716efe795702713",
+   "reviewerModel": "sonnet",
+   "agentId": "a0ef6411613b99e04",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "671a741a31e132dfd80fa38e20a9b2b741d6b20b86cb2d7dad3c6bed5120ea14",
+    "handback": "bca79f024090da371e2be6d30af773469f00a361de652c2af7edbc3b73a27a2f",
+    "key": "0b612df06c382900b7c0e525c4a526afd77f0ab8d4f5e84c92a45b7161b43f4b"
+   }
+  },
+  {
+   "reviewId": "mc1-24a-l1",
+   "contextId": "a1dc1ffae84ee4582",
+   "role": "ledger",
+   "candidateFingerprint": "99e81aa05d2d9ed9636da264491903e68de73dddaaf9c47cf716efe795702713",
+   "reviewerModel": "sonnet",
+   "agentId": "a1dc1ffae84ee4582",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "b741c8561252b1de337d79974eec1a5cdbdadb55230eef59a9b0df9789391018",
+    "handback": "88ee6951ebd0cda535756dbb9cb0be2efbf56144a1c8b4d9c4e9b48401b71ef4"
+   },
+   "ledgerEntries": 159,
+   "ledgerClaims": 405,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "cc75e70639d8762748b6a89e49d7f0b6d3ec3a87e3b017c79c437cc0cdab2c3c",
+ "independentRulingsSha256": "84db574582bbc8ed375ce8ab35d6f0351b5f1ec1c68d83e0bb362176918061ab",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 4
+ },
+ "ownerLayerFlags": [
+  "segments[yoma-024a-l08].en: The gloss says learning from terumat maaser would give one hundredth. Rashi says the comparison gives an estimated one tenth of the ash on the pile (the Levite lifts 'a tenth of the tithe', Num 18:26: the ratio of what is lifted to what it is lifted from). Rabbeinu Chananel ('חלק אחד מעשרה'), Ritva ('שהיא אחת מעשר') ... Ruled minor by the lead: the reading is held by a recognised commentator, so it was left as is."
+ ],
+ "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
+  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
+  "segments[yoma-024a-l08].en (one hundredth from terumat maaser) conflicts with Rashi's one tenth; outside research called it an error, but the lead ruled it minor because Steinsaltz and Soncino both read it that way (a reading a recognised commentator holds is not an error under the correction procedure). Logged as an owner flag."
+ ]
+}

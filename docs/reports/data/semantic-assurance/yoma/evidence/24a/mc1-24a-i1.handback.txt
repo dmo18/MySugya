@@ -1,0 +1,5 @@
+Wrote /tmp/adj/24a/rulings.json with 41 rulings plus 1 ledger ruling.
+The d1 and d2 findings on the v1 packet: planted-only changes were rejected, and the real v1 errors were confirmed (F31 S1, F36 raised to S1, F16 raised to S2, F7 raised to S2).
+The c1 and c2 findings on the v2 packet: F1 to F11 of c1 and F1 to F8 of c2 describe only planted changes and were rejected. The two segments[yoma-024a-l08].en findings (c1 F12 and c2 F10) are confirmed S3 with ownerLayer true, and c2 F9 is confirmed S3 under P11.
+Ledger: yoma-024a-s02|finalRuling is S3 under P11 (it cites line 13, where בקומצו stands, outside the declared range 8 to 12).
+mc1-24a-i1: CONFIRMED=11 REJECTED=30 SPILLOVER=0 LEDGER S1=0 S2=0 S3=1 NONE=0

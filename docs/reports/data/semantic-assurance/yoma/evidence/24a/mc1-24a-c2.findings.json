@@ -1,0 +1,118 @@
+{
+ "reviewId": "mc1-24a-c2",
+ "daf": "24a",
+ "pageReading": "L1-4: end of Rebbi's reading (from 23b) 'he shall wear' includes worn garments; baraita: 'and he shall leave them there' means garments need geniza, R. Dosa: fit for an ordinary priest, verse means not used on another Yom Kippur. L4-8: Gemara suggests R. Yehuda/R. Dosa (Rashi) differ whether lifting the ash is a service; L6-8 rejected: all agree it is a service, they differ whether a verse is needed to include it. L8-13: R. Avin asks how much terumat hadeshen: from terumat maaser or Midian; come and hear, R. Chiyya taught: 'and he shall take up' here and there, as there with the handful, so here. L13-16: Rav: four services liable to death for a non-priest (zricha, haktara, water and wine libation); Levi adds terumat hadeshen. L16-22: Rav's reason Num 18:7 (avodat matana not silluk; avoda tama). L22-25: Levi includes from 'lechol davar hamizbeach'; Rav uses it for seven inner sprinklings and the leper. L25-26: Levi from 'davar' and 'kol davar', Rav does not expound. L26-29: challenge klal uferat, only matana included; L29 'amar kra' left open, continues on 24b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": ["sugyot[1].display.title", "sugyot[1].display.whats", "sugyot[1].learning.resolution", "sugyot[1].learning.takeaway.text", "sugyot[1].learning.memoryAnchor", "sugyot[1].argumentFlow[0].label", "sugyot[1].argumentFlow[0].text", "sugyot[1].argumentFlow[1].label", "sugyot[1].argumentFlow[1].text", "sugyot[1].misconceptions[0].correction", "sugyot[1].quizSeeds[0].question", "sugyot[1].quizSeeds[1].question", "sugyot[1].glossary[0].en", "sugyot[1].finalRuling", "sugyot[1].visualizableElements[0].item"],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8 (R. Avin and R. Chiyya exchanged through the whole topic)",
+   "quote": "R. Chiyya asks: the lifting of the ash, how much?",
+   "hebrew": {"src": "g", "lines": [8, 9], "quote": "בעי ר' אבין"},
+   "problem": "The Hebrew says R. Avin asks the question (בעי רבי אבין) and R. Chiyya taught the baraita (דתני ר' חייא, line 11). The topic gives the question to R. Chiyya and the baraita to R. Avin in every field; the page summary has it right, so the screen contradicts itself.",
+   "fix": "R. Avin asks; R. Chiyya's baraita answers, in all listed fields."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": ["rashi[2].en", "rashi[43].en"],
+   "severity": "S1",
+   "rule": "P7 Rashi English of one line given to another (exchanged)",
+   "quote": "as it is written (Leviticus 14), 'and he shall sprinkle from the oil with his finger,' etc. - for you might think",
+   "hebrew": {"src": "r", "lines": [2], "quote": "קאמר בזבחים"},
+   "problem": "Rashi 2 (Hebrew: so it says in Zevachim, and R. Dosa follows his reasoning, does not belong here) has the English of Rashi 43 (Leviticus 14 verse, you might think), and Rashi 43 has the Zevachim/R. Dosa English that belongs to Rashi 2.",
+   "fix": "Exchange the English of rashi[2] and rashi[43]."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": ["rashi[9].en", "rashi[46].en"],
+   "severity": "S1",
+   "rule": "P7 Rashi English of one line given to another (exchanged)",
+   "quote": "from it - terumat hadeshen, and from the extra word 'any' he derives from it the inner sprinkling.",
+   "hebrew": {"src": "r", "lines": [9], "quote": "ומר סבר לא צריכא לרבויי"},
+   "problem": "Rashi 9 (Hebrew: and the other holds it does not need to include it) shows the English of Rashi 46 (terumat hadeshen and the inner sprinkling), and Rashi 46 shows 'a service. And the other holds it does not need to include it'.",
+   "fix": "Exchange the English of rashi[9] and rashi[46]."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": ["rashi[42].en"],
+   "severity": "S1",
+   "rule": "P7 anything added that is wrong",
+   "quote": "for an unwitting individual sin",
+   "hebrew": {"src": "r", "lines": [42], "quote": "העלם דבר ופר משיח"},
+   "problem": "Rashi says the bull of 'unwitting matter' (פר העלם דבר), the communal bull; 'individual' is added and wrong. The write-up (sugyot[2].argumentFlow[2]) correctly says communal.",
+   "fix": "for an unwitting [communal] matter / communal sin"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": ["sugyot[2].misconceptions[0].correction"],
+   "severity": "S1",
+   "rule": "S1 reversed term (forbidden / permitted)",
+   "quote": "Rashi: all the services are permitted to a non-priest",
+   "hebrew": {"src": "r", "lines": [26], "quote": "מוזהר עליהן זר"},
+   "problem": "Rashi says all four services are forbidden to a non-priest (מוזהר), with death only for these; the correction says permitted, contradicting the misconception it corrects and the topic's own argumentFlow and learningBlocker.",
+   "fix": "Rashi: all the services are forbidden to a non-priest; Rav lists only those for which he is liable to death."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": ["sugyot[0].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {"src": "g", "lines": [6, 7], "quote": "לא דכולי עלמא עבודה היא"},
+   "problem": "The topic is a purely analytical Gemara conclusion; no ruling is stated in so many words, yet the field claims the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": ["sugyot[2].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {"src": "g", "lines": [29], "quote": "אמר קרא"},
+   "problem": "The topic's own resolution says it is unresolved and the challenge to Levi is open at the foot of the amud, yet finalRuling says the halacha follows this conclusion and presents one side of the Rav/Levi dispute as ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.ahaMoment"],
+   "severity": "S2",
+   "rule": "S2 beyond the page (general rule not on the page)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {"src": "g", "lines": [6, 7], "quote": "לא דכולי עלמא עבודה היא"},
+   "problem": "Nothing in the Hebrew or Rashi on this page states or derives a rule that a doubt is treated stringently; the sentence adds a general rule from outside the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "lineRange",
+   "paths": ["sugyot[0].lineRange"],
+   "severity": "S3",
+   "rule": "P11 line range edges",
+   "quote": "",
+   "problem": "Topic 0 ends at line 7 but its last words (לרבויי ומר סבר לא צריכא קרא לרבויי) stand at the head of line 8, which topic 1 starts on.",
+   "fix": "Declare line 8 or leave as shared-line convention."
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": ["segments[yoma-024a-l08].en"],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P10 same-screen agreement",
+   "quote": "one hundredth of the total is separated",
+   "problem": "Shown English says terumat maaser is one hundredth; Rashi 16-17 on the same lines says an estimated one part in ten of the ash. Not decidable from this page.",
+   "fix": "Owner/English-correction review."
+  }
+ ],
+ "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 47, "segmentsChecked": 10},
+ "notChecked": ["Verse text of Numbers 18:7 / 31:28 / Leviticus 16:23 only read as quoted, not looked up", "Pointed-text letter accuracy against Vilna print"]
+}

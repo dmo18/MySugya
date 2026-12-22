@@ -1,0 +1,926 @@
+{
+ "reviewId": "mc1-24a-d1",
+ "daf": "24a",
+ "pageReading": "Lines 1-3 (l01a,l01b): line 1 completes Rabbi's statement begun on 23b ('he shall wear' includes worn garments; Rashi 1: valid if not torn). Then a baraita: 'and shall leave them there' teaches the Yom Kippur linen garments need storing away; R. Dosa: fit for a common priest, the verse only bars use on another Yom Kippur. Lines 4-6 (l04): Gemara suggests R. Yehuda and R. Dosa dispute whether ash removal is avodah. Lines 6-8 (l06): rejected; all agree it is avodah; they differ whether a verse is needed to include mitre and belt (Rashi 10-13: R. Dosa's verse includes the Yom Kippur garments). Lines 8-13 (l08): R. Avin asks how much terumat hadeshen, from terumat maaser or the Midian levy; R. Chiya's baraita: gezera shava 'vehe-rim', a handful (Rashi: at least, may add). Lines 13-16 (l13): Rav: four services carry death for a non-priest (sprinkling, burning, water and wine libation); Levi adds terumat hadeshen and taught so in his baraita. Lines 16-22 (l16): Rav's source Num 18:7, service of gift not removal, complete service not one followed by another. Lines 22-24 (l22): Levi from 'every matter of the altar'; Rav uses it for the seven inner sprinklings and the leper's. Lines 25-26 (l25): Levi expounds 'matter'/'every matter', Rav does not. Lines 26-29 (l26): challenge to Levi from klal u-prat; 'the verse says' begins the answer, continued on 24b. Line 30: catchword. The write-up of all three topics describes content not on this page (quarter-size garments, golden pan, R. Elazar on slaughter and wood carrying).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "they are one-quarter the size of the regular four garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "Nothing on the page gives any size for the worn garments; lines 1-8 are about worn garments being included by 'he shall wear', the storage of the Yom Kippur garments (R. Dosa disagreeing) and whether the Yehuda/Dosa dispute is about ash removal being a service.",
+   "fix": "(1) 'He shall wear' includes worn garments; a baraita disputes whether the High Priest's Yom Kippur linen garments need storing away (R. Dosa: fit for a common priest); the Gemara rejects reading the R. Yehuda/R. Dosa dispute as whether ash removal is a service: all agree it is, and they differ on whether a verse is needed to include the mitre and belt."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "enough to fill the golden pan used for the ash, but not so much that the pile overflows",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "מה להלן בקומצו אף כאן בקומצו"
+   },
+   "problem": "Lines 8-13 give R. Avin's question (terumat maaser or the Midian levy) and R. Chiya's baraita: a handful (kometz), by gezera shava of 'and he shall take up'. No golden pan or overflow appears; Rashi 21-22 says one may add more.",
+   "fix": "(2) R. Avin asks how much ash is taken up; R. Chiya's baraita derives a handful from the meal-offering's 'and he shall take up'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speakers and subject",
+   "quote": "a dispute between R. Elazar and R. Shimon bar R. Yosi about non-priests performing ancillary Temple tasks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ארבע עבודות זר חייב עליהן מיתה"
+   },
+   "problem": "Lines 13-29 are Rav and Levi: Rav lists four services for which a non-priest incurs death; Levi adds terumat hadeshen; the verse Numbers 18:7 and the klal-u-prat challenge to Levi. R. Elazar and R. Shimon do not appear.",
+   "fix": "(3) Rav: a non-priest incurs death for four services (sprinkling, burning, water and wine libations); Levi adds ash removal. Their sources in Numbers 18:7, and a generalization-specification challenge to Levi that the next amud answers."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "just smaller",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "The page never says the ash-removal garments are smaller; it includes worn (shechakim) garments.",
+   "fix": "Priestly garments; 'he shall wear' includes even worn ones, so long as not torn (Rashi)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Golden pan; dedicated vessel for collecting the morning ash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "מה להלן בקומצו אף כאן בקומצו"
+   },
+   "problem": "No golden pan (machta) is mentioned anywhere on this amud.",
+   "fix": "Replace with kometz (handful), the term the page uses."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "may perform some Temple support tasks but not formal avodah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ארבע עבודות זר חייב עליהן מיתה"
+   },
+   "problem": "The page says a non-priest incurs death for four services (Levi: five); it says nothing about support tasks a non-priest may do.",
+   "fix": "Non-priest; liable to death for performing the four services Rav lists (Levi adds ash removal).",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en",
+    "sugyot[2].glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "distinct from logistical support",
+   "problem": "The page's distinction is between gift and removal services and complete versus preparatory services, not logistics.",
+   "fix": "Temple service; Rav distinguishes a service of gift from one of removal."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "one-quarter the fabric",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "The whole topic is built on a 'one-quarter the fabric' size rule and a set of five garments that the page never states. Line 1 says only that 'he shall wear' includes worn garments (Rashi 1: valid if not torn).",
+   "fix": "Rewrite the topic from lines 1-8: worn garments included; baraita on storing away the Yom Kippur garments with R. Dosa's dissent; the Gemara's suggestion (avodah or not) and its rejection (verse needed or not)."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and content",
+   "quote": "same 4 types, same verse, one-quarter fabric",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "No size on the page; also contradicts the topic's own 'five garments' elsewhere on the same screen.",
+   "fix": "Worn garments included by 'he shall wear'; R. Yehuda and R. Dosa both treat ash removal as a service."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of lines",
+   "quote": "the same type of garments as regular priestly service, establishing that both the ash removal and regular services require proper linen vestments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "והניחם שם מלמד שטעונין גניזה"
+   },
+   "problem": "Step 1 sources Yoma.24a.2, which is a baraita on 'and shall leave them there' (Lev 16:23): the Yom Kippur garments need storing away, and R. Dosa says they are fit for a common priest but not for another Yom Kippur. The step states nothing of this.",
+   "fix": "Baraita: 'and shall leave them there' teaches the Yom Kippur linen garments require storing away; R. Dosa: they are fit for a common priest, only not for another Yom Kippur."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of lines",
+   "quote": "the ash removal garments must be kosher priestly garments - not ordinary clothes. They are the smallest acceptable set",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "מאי לאו בהא קא מיפלגי"
+   },
+   "problem": "Lines 4-6 are the Gemara's suggestion that R. Yehuda and R. Dosa disagree on whether ash removal is a service (avodah). No 'smallest set' is on the page.",
+   "fix": "The Gemara suggests R. Yehuda (avodah, needs mitre and belt) and R. Dosa (not avodah) disagree on whether ash removal is a service."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of lines",
+   "quote": "The tradition suggests the KG used his previous year's garments for ash removal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "צריכא קרא לרבויי"
+   },
+   "problem": "Lines 6-8 reject the suggestion: all agree ash removal is a service; one holds a verse is needed to include (mitre and belt), the other holds it is not needed (Rashi 10-13: his verse includes the Yom Kippur garments). Nothing about wear through prior years.",
+   "fix": "Rejection: all agree it is a service; they differ on whether a verse is needed to include the mitre and belt."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 one side of a dispute presented as the Gemara's account",
+   "quote": "The Gemara's own account is that they were the kohen gadol's prior years' garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "ראוין הן לכהן הדיוט"
+   },
+   "problem": "That the High Priest's Yom Kippur garments go to a common priest is R. Dosa's view, disputed by the first tanna (require storing away); and the page never says the worn garments are those, or that they are worn through prior years.",
+   "fix": "Drop; or state R. Dosa's view as his, against the first tanna who requires storing away."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 general rule beyond the page",
+   "quote": "A garment's priestly validity depends on its type and verse-derived source, not on its size or condition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "General rule about size not on the page.",
+   "fix": "Even worn priestly garments are valid, included by 'he shall wear' (Rashi: if not torn)."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "No rule about doubts appears on the page; the sentence is unrelated to either topic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "only a quantity downgrade",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "No quantity downgrade is stated on the page.",
+   "fix": "Worn garments remain valid for service."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 false premise",
+   "quote": "If the ash-removal garments are smaller and visibly worn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "The page never says smaller.",
+   "fix": "Why may worn garments be used, and why do the Yom Kippur garments need storing away?"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "only smaller and worn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לרבות את השחקים"
+   },
+   "problem": "Smaller is not on the page.",
+   "fix": "Worn, not torn."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 hint contract",
+   "quote": "The one-quarter size detail is important",
+   "problem": "display.hint is a paragraph, not a question (besides the false content filed above).",
+   "fix": "Use a question."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "golden pan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "מה להלן בקומצו אף כאן בקומצו"
+   },
+   "problem": "The topic says the handful is put into a golden pan from the top of the heap without overflowing; none of this is on lines 8-13. The page is R. Avin's question and R. Chiya's gezera shava of 'and he shall take up' giving a handful.",
+   "fix": "R. Avin: is the amount learned from terumat maaser or the Midian levy? R. Chiya's baraita: 'and he shall take up' here and by the meal-offering; as there a handful, so here a handful."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].finalRuling",
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "The quantity is halakhically fixed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ואם רצה להוסיף יוסיף"
+   },
+   "problem": "Rashi 20-24 says the handful is a minimum by estimate: not less than a full handful, and if he wishes to add he may, since one cannot scoop exactly among hot coals. The write-up calls the quantity exact and fixed.",
+   "fix": "At least an estimated full handful; he may take more (Rashi)."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 question and derivation omitted; ruling put in the Gemara's mouth",
+   "quote": "The priest takes a full fistful of ash from the top of the altar heap",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתרומת מעשר ילפינן לה"
+   },
+   "problem": "The step omits R. Avin's question and R. Chiya's derivation, which is the whole unit, and states details (top of heap) not on the page.",
+   "fix": "R. Avin asks; R. Chiya's baraita answers: a handful."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "the top ash is lighter and cleaner",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "מה להלן בקומצו אף כאן בקומצו"
+   },
+   "problem": "Invented reason; nothing about top or sides.",
+   "fix": "Is the measure of ash learned from terumat maaser, the Midian levy, or the handful of a meal-offering?"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "מה להלן בקומצו אף כאן בקומצו"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "golden vessel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "מה להלן בקומצו אף כאן בקומצו"
+   },
+   "problem": "Built on a golden pan that is not on the page.",
+   "fix": "Ask why the amount is learned from a handful rather than a percentage."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The fistful must be taken specifically from the top of the accumulated ash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     13
+    ],
+    "quote": "מה להלן בקומצו אף כאן בקומצו"
+   },
+   "problem": "Not on the page.",
+   "fix": "Correction: the amount is a handful, learned from the meal-offering, not a fixed fraction (one in ten or one in five hundred)."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "golden pan",
+   "problem": "Tags golden pan and machta are not on the page.",
+   "fix": "gezera-shava, kometz, rabbi-avin"
+  },
+  {
+   "id": "F28",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "P11 owns lines with none of its words",
+   "quote": "49",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ארבע עבודות זר חייב עליהן מיתה"
+   },
+   "problem": "The amud has 30 lines (line 30 is the catchword); the topic claims through line 49.",
+   "fix": "endVilnaLine 29 (or 30 with the catchword)."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ארבע עבודות זר חייב עליהן מיתה"
+   },
+   "problem": "Lines 13-29 name only Rav and Levi. R. Elazar and R. Shimon do not appear; line 22-24 is Levi's source ('for everything of the altar') and Rav's use of it for the seven inner sprinklings and the leper's.",
+   "fix": "Levi: 'for every matter of the altar' includes ash removal. Rav: that phrase includes the seven sprinklings inside and those of the leper."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "may be performed by any Israelite",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ארבע עבודות זר חייב עליהן מיתה"
+   },
+   "problem": "Step l13 is Rav: four services for which a non-priest is liable to death (sprinkling, burning, water and wine libations); Levi adds ash removal. The page says nothing about who may slaughter; Rashi 34-35 cites slaughter only as an example of a non-complete service.",
+   "fix": "Rav: a non-priest is liable to death for four services: sprinkling, burning, water libation, wine libation. Levi: also terumat hadeshen, and so he taught in his baraita."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Slaughter: invalid by any Israelite",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ארבע עבודות זר חייב עליהן מיתה"
+   },
+   "problem": "Label says invalid while its own text says may be performed by any Israelite; and neither is the content of Rav's statement on these lines.",
+   "fix": "Rav: four services carry death for a non-priest"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].display.hint",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "blood reception",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כגון שחיטה וקבלה והולכה שיש אחריה זריקה"
+   },
+   "problem": "The topic draws its line at 'sanctification' with receiving the blood priests-only and slaughter open. Rav's criteria on lines 19-22 are a service of gift (not removal) and a complete service; Rashi 34-35 groups receiving (kabbala) with slaughter as services followed by another, for which a non-priest is not liable to death.",
+   "fix": "Rav: death only for a service of gift that is complete (sprinkling, burning, the libations), not for removal or for preparatory acts such as slaughter, receiving and carrying the blood (Rashi)."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of lines",
+   "quote": "some hold carrying wood to the altar fire is formal service requiring priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "עבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "Lines 16-22 are Rav's reason from Numbers 18:7: 'service of gift' not removal, 'and you shall serve' a complete service. No wood carrying.",
+   "fix": "Rav's source: Numbers 18:7; 'a service of gift', not of removal; 'and you shall serve', a complete service, not one followed by another."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of lines",
+   "quote": "Logistical support potentially open to non-priests: slaughter, wood carrying, final ash removal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ולוי נפקא ליה מדבר וכל דבר"
+   },
+   "problem": "Line 25-26: Levi derives both inclusions from 'matter' and 'every matter'; Rav does not expound that difference.",
+   "fix": "Levi derives ash removal from 'matter' and the inner sprinklings from 'every'; Rav does not expound 'matter' and 'every matter'."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].type"
+   ],
+   "severity": "S2",
+   "rule": "P4 / P1 claims a conclusion on a challenge cut off at the foot of the page",
+   "quote": "Summary of non-priest eligibility",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "כלל ופרט אין בכלל אלא מה שבפרט"
+   },
+   "problem": "Lines 26-29 are a challenge to Levi (generalization and specification: only gift services), with the answer beginning 'the verse says' and continuing on the next amud. The step calls it a conclusion.",
+   "fix": "type challenge: But say 'every matter of the altar' is a generalization and 'service of gift' a specification, so only gift services; the Gemara begins to answer from the verse (continued on the next amud)."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled; also contradicts the topic's own step",
+   "quote": "R. Elazar forbids non-priests once the formal mitzvah is complete",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ולוי אמר אף תרומת הדשן"
+   },
+   "problem": "No ruling is stated; Rav and Levi dispute and the challenge to Levi is left open. 'Forbids' also reverses the topic's own step l22 and quiz answer which say non-priests may carry.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The dispute about wood-carrying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ארבע עבודות זר חייב עליהן מיתה"
+   },
+   "problem": "No wood-carrying dispute on the page.",
+   "fix": "Misconception: Rav and Levi disagree whether ash removal is a service at all. Correction: they disagree about death for a non-priest; Rav excludes it as a removal service."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "R. Elazar",
+   "problem": "Tags name R. Elazar, slaughter and wood carrying, none on the page.",
+   "fix": "rav, levi, death-penalty, non-priest"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "Four services, etc. - although they are all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "ומר סבר לא צריכא לרבויי"
+   },
+   "problem": "Rashi 9's English belongs to Rashi 25.",
+   "fix": "a service. And the other holds it does not need to include it from Scripture"
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "a service. And the other holds it does not need to include it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "ארבע עבודות"
+   },
+   "problem": "English belongs to Rashi 9; this line is the heading 'Four services' and 'although they are all'.",
+   "fix": "Four services, etc. - although they are all"
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "one after which another service still follows, such as slaughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "דמהרמת קומץ ילפינן"
+   },
+   "problem": "Rashi 20's English belongs to Rashi 34.",
+   "fix": "hear - we derive it from the removal of the handful, that it must not be less"
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "hear - we derive it from the removal of the handful",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "שיש אחריה עבודה כגון שחיטה"
+   },
+   "problem": "Rashi 34's English belongs to Rashi 20.",
+   "fix": "one after which another service still follows, such as slaughter"
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "permitted to a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "מוזהר עליהן זר"
+   },
+   "problem": "Muzhar means warned against, i.e. forbidden; the English says permitted.",
+   "fix": "forbidden to a non-priest, the penalty of death applies only"
+  },
+  {
+   "id": "F44",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "Does the verse need to include it",
+   "problem": "The heading quotes 'a verse is needed to include' (a statement of one view), rendered as a question.",
+   "fix": "A verse is needed to include it -",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids (yoma-023b-s02): the packet does not show that topic.",
+  "argumentFlow steps carry no speaker field, so speakers could not be checked per step; steps l01 (continuing Rabbi from 23b), l13 (Rav and Levi) and l22 (Levi, Rav) would need them.",
+  "Sefaria English: checked all ten segments; verse citations (Lev 16:23, Lev 6:3, Lev 6:8, Num 31:28, Num 18:7) match; no finding."
+ ]
+}
