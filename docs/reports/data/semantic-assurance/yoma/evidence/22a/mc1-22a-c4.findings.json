@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-22a-c4",
+ "daf": "22a",
+ "pageReading": "Lines 1-12: Mishnah. Priests race up the ramp to reach the four cubits; if equal the appointee says extend fingers, one or two, no thumb (5-6); a priest pushed another who broke his leg, court instituted lotteries, four lotteries, first (7-12). Gemara 12-18: why no lottery at first; night service not valued; limbs and fats are end of a daytime service. 18-21: objection from Rabbi Yochanan on sanctifying hands, reworded. 22-27: some say, pull of sleep; lying down differs from rising. 27-30: baraita, winner of ash removal gets woodpile and two logs. 30-36: Rav Ashi, two enactments. 36-40: Rav Pappa, four cubits not on ground, not the first, not in between, but next to altar; asks whether with base and surround cubits; ends mid question (line 41 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "as Rav Ashi said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "דאמר ר' יוחנן"
+   },
+   "problem": "The statement about sanctifying the hands is Rabbi Yochanan's (line 19), not Rav Ashi's; the write-up also calls the reworded statement Rav Ashi's.",
+   "fix": "Replace Rav Ashi with R. Yochanan in these fields (as R. Yochanan said; Reword R. Yochanan)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[2].correction",
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yochanan: two enactments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר רב אשי שתי תקנות"
+   },
+   "problem": "The two enactments are Rav Ashi's (line 30). The write-up gives them to R. Yochanan in the title, step, resolution, takeaway and other fields, while the summary correctly says Rav Ashi.",
+   "fix": "Replace R. Yochanan with Rav Ashi for the two enactments in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita allows one or two fingers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ומה הן מוציאין אחת או שתים"
+   },
+   "problem": "The finger rule is in the Mishnah (line 1 to 12 is the Mishnah), not a baraita; the baraita on this page is the woodpile one (line 28).",
+   "fix": "Say: The Mishnah allows one or two fingers."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "within thirty-three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "בתוך שלשים"
+   },
+   "problem": "Rashi 61 (and Rashi 4) gives the ramp as thirty-two cubits, not thirty-three.",
+   "fix": "within thirty-two"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "together with those three cubits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "בהדי אמה יסוד ואמה סובב"
+   },
+   "problem": "Rashi 64 names two cubits, the base cubit and the surround cubit, not three.",
+   "fix": "together with those two cubits"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בעי רב פפא ארבע אמות"
+   },
+   "problem": "No ruling that the halacha follows is on the lines; Rav Pappa states what is obvious to him and the question stays open. The bottom line should be empty or name Rav Pappa's statement only.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P5 / beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "פשיטא לי ארבע אמות"
+   },
+   "problem": "A later ruling by the Rambam appears nowhere on the page or in Rashi.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "P5 attribution",
+   "quote": "The Gemara states it is easier to stay awake",
+   "problem": "The Gemara says only that lying down differs from rising; the ease explanation is Rashi's.",
+   "fix": "Say 'Rashi explains it is easier'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 swapped Rashi English",
+   "quote": "and he watches for whom it will end, thi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אומר לכולם הצביעו"
+   },
+   "problem": "The English does not translate this line; it is from the later comment (lines 29 and 31) about the officer watching for whom the count ends. The line says the officer tells everyone to extend fingers.",
+   "fix": "The officer says to all of them: 'extend your fingers.' Put out"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 swapped Rashi English",
+   "quote": "says to all of them: 'put out ",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ויביט למי יכלה"
+   },
+   "problem": "The English is the translation of line 12; the line says he watches for whom the count will end, this one standing before him puts out.",
+   "fix": "and he watches for whom it will end, this one standing before him would put out"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 swapped Rashi English",
+   "quote": "four times a day they would ga",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אדם וימהר המנין לכלות"
+   },
+   "problem": "The English belongs to line 36 and does not translate this line.",
+   "fix": "and speed the count to end upon him, and the officer"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 swapped Rashi English",
+   "quote": "and thereby speed the count to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "פעמים ביום נאספים לפייס"
+   },
+   "problem": "The English belongs to line 31 and does not translate this line.",
+   "fix": "four times a day they would gather for the lottery."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "it becomes invalid at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "הואיל והוכשר בלילה"
+   },
+   "problem": "והוכשר means it is fit (valid) at night, the opposite of invalid.",
+   "fix": "since it is valid at night"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Rashi 12/29/31/36 English swaps may partly be line-offset artifacts; reported as found"
+ ]
+}

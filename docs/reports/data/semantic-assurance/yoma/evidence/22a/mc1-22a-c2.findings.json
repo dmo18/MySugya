@@ -1,0 +1,263 @@
+{
+ "reviewId": "mc1-22a-c2",
+ "daf": "22a",
+ "pageReading": "Lines 1-12: Mishnah of ch.2: originally whoever wished removed the ashes; when many, race up the ramp, first into four cubits wins; if equal, appointee says extend fingers, one or two, no thumb; incident of broken leg, court instituted lottery, first of four. Lines 12-36: Gemara asks why no lottery originally; night service unimportant; limbs and fats are end of daytime service; R. Yochanan sanctification objection reworded (18-22); some say sleep, lying down vs rising (22-27); baraita winner also gets woodpile and two logs (27-30); Rav Ashi two enactments (30-36). Lines 36-41: Rav Pappa rules out ground, first four, middle; four by altar; asks whether with base and surround cubits, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for line",
+   "quote": "like the fingers of two men. Except by lottery -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "בכניסתן אין אחד מהן זוכה"
+   },
+   "problem": "English belongs to Rashi 34 (end of the thumb explanation); Hebrew says in their entry neither gains the right to remove.",
+   "fix": "in their entry, neither one gains the right to remove the ashes,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for line",
+   "quote": "in their entry, neither one gains the right to remove the ashes,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "כאצבעות ב' בני אדם"
+   },
+   "problem": "English belongs to Rashi 9; Hebrew says they appear like the fingers of two people, except by lottery.",
+   "fix": "like the fingers of two men. Except by lottery -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for line",
+   "quote": "for a person to keep sleep from his eyes, not going to sleep until the end of the night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ויביט למי יכלה יוציא זה העומד לפניו"
+   },
+   "problem": "English is Rashi 55's (sleep, lying down); this line is about the thumb-and-finger counting.",
+   "fix": "and he watches for whom it will end, this one standing before him would put out"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for line",
+   "quote": "and he watches for whom it will end, this one standing before him would put out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "לו לאדם לנדד שינה"
+   },
+   "problem": "English is Rashi 29's; Hebrew is about keeping sleep from one's eyes and the ordinance for this side.",
+   "fix": "for a person to keep sleep from his eyes, not going to sleep until the end of the night, than to stand up from his bed early, which is the removal of the ashes. And was that ordinance for this side -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "since it becomes invalid at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "הואיל והוכשר בלילה"
+   },
+   "problem": "הוכשר means became valid/fit; English says invalid (and Rashi 45 says valid all night).",
+   "fix": "since it is valid at night"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "to pick four cubits within thirty-three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "ארבע אמות בתוך שלשים"
+   },
+   "problem": "Rashi says thirty-two cubits (also Rashi 4), not thirty-three.",
+   "fix": "within thirty-two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "together with those three cubits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "בהדי אמה יסוד ואמה סובב"
+   },
+   "problem": "Rashi names two cubits, the base and the surround; 'three' is wrong.",
+   "fix": "together with those two cubits"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "permits extending a thumb in the Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואין מוציאין אגודל"
+   },
+   "problem": "Mishnah says they do NOT extend a thumb; correction says it permits it.",
+   "fix": "forbids extending a thumb in the Temple"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P5 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר רב אשי שתי תקנות"
+   },
+   "problem": "Claim about later practice is not on the page.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P5 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "בעי רב פפא ארבע אמות"
+   },
+   "problem": "A general halakhic rule not on the page; the question is left open.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Mishnah (lines 28 to 30): whoever wins the ash removal also wins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "גיסא הואי דתניא"
+   },
+   "problem": "Lines 28 to 30 are a baraita, not the Mishnah.",
+   "fix": "The baraita (lines 28 to 30): ..."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Gemara states it is easier to stay awake until late than to get up early",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "שאני מיגנא ממיקם"
+   },
+   "problem": "The Gemara says only lying down differs from rising; the easier-to-stay-awake explanation is Rashi's.",
+   "fix": "Rashi explains it is easier ..."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "בעי רב פפא ארבע אמות שאמרו"
+   },
+   "problem": "Page states no halakhic ruling and the topic ends in an open question; finalRuling should be empty.",
+   "fix": "empty"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Rashi verses beyond those quoted; Hebrew letters against print"
+ ]
+}

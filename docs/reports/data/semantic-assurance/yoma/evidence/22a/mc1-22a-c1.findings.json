@@ -1,0 +1,152 @@
+{
+  "reviewId": "mc1-22a-c1",
+  "daf": "22a",
+  "pageReading": "Lines 1-12 Mishnah (chapter 2 opens): at first any priest who wished removed the ashes; when many, they ran up the ramp and whoever got ahead into the four cubits won; if even, the appointee said 'extend fingers', one or two, no thumb in the Temple (l.5-7). Incident (l.7-9): two even, one pushed the other, his leg broke; court instituted a lottery (l.9-11); four lotteries, this the first (l.11-12). Gemara l.12-15: why no lottery at first? Night service, not valued, they would not come; when they came and came to danger, a lottery. l.16-18 objection from limbs and fats (night, yet lottery); answer: end of a daytime service. l.18-21 then this too is the start of a daytime service, per R. Yochanan on sanctifying hands; l.21-22 reword: 'already sanctified at the outset for the service'. l.22-27 Some say: pull of sleep; objection limbs and fats; answer: lying down differs from rising. l.27-30 objection: the enactment was for another reason, baraita (דתניא): winner of ash removal wins woodpile and two logs. l.30-36 Rav Ashi: two enactments, lottery for danger, then added services so priests would come. l.36-40 Rav Pappa on 'when they were many': obvious not ground, not first four, not in between; the four next to the altar (Mishnah, תנן). l.40 Rav Pappa asks whether with the base cubit and surround cubit, or ... cut off (l.41 catchword או). Rashi: ramp 32 cubits; finger lottery mechanics; thumb because of cheaters; limbs valid all night; ramp juts one cubit over base and one over surround.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule not on the page)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [30, 31], "quote": "שתי תקנות הוו"},
+      "problem": "Nothing on the page derives any rule about doubts being treated stringently; Rav Ashi's statement is a history of two enactments.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreTension"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "and a Mishnah gives the winner of the ash removal the woodpile and the two logs as well",
+      "hebrew": {"src": "g", "lines": [28, 29], "quote": "דתניא מי שזכה בתרומת הדשן"},
+      "problem": "The source is a baraita (דתניא), not a Mishnah.",
+      "fix": "and a baraita gives the winner of the ash removal the woodpile and the two logs as well"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later codifier's ruling added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [30, 31], "quote": "אמר רב אשי שתי תקנות"},
+      "problem": "The page says nothing about the Rambam or any later ruling.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].misconceptions[1].correction"],
+      "severity": "S1",
+      "rule": "S1 reversed term (forbids/permits)",
+      "quote": "permits extending a thumb in the Temple",
+      "hebrew": {"src": "g", "lines": [6, 7], "quote": "ואין מוציאין אגודל במקדש"},
+      "problem": "The Mishnah says they do not extend a thumb in the Temple; the correction says it is permitted, contradicting its own Hebrew quote.",
+      "fix": "does not allow extending a thumb in the Temple"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[2].text"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "together with those three cubits",
+      "hebrew": {"src": "g", "lines": [40], "quote": "בהדיה אמה יסוד ואמה סובב"},
+      "problem": "Rav Pappa and Rashi speak of two cubits, the base cubit and the surround cubit, not three.",
+      "fix": "together with those two cubits"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[1].text"],
+      "severity": "S1",
+      "rule": "S1 wrong number (Rashi)",
+      "quote": "to pick four cubits within thirty-three",
+      "hebrew": {"src": "r", "lines": [61, 62], "quote": "בתוך שלשים ושתים"},
+      "problem": "Rashi says the ramp is thirty-two cubits, not thirty-three.",
+      "fix": "to pick four cubits within thirty-two"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "Rav Pappa reads the baraita's order of words",
+      "hebrew": {"src": "g", "lines": [38], "quote": "רצין ועולין בכבש תנן"},
+      "problem": "Rav Pappa reads the Mishnah (תנן), not a baraita.",
+      "fix": "Rav Pappa reads the Mishnah's order of words"
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 (analytical topic with an open question; halachic ruling not on the page)",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [40], "quote": "בעי רב פפא ארבע אמות"},
+      "problem": "The topic is an analytical reading of the Mishnah that ends in an unresolved question; no halachic ruling is stated, and the resolution field says it is unanswered on this amud. finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[20].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "also the one who arranges it, and since all these fall to one priest, these are significant services, and originally they required a lottery. The two logs of wood - two long split logs, the size of the width of",
+      "hebrew": {"src": "r", "lines": [20], "quote": "מפיו מנין או מאה או ששים"},
+      "problem": "The English belongs to Rashi 57; line 20 says the officer states aloud a number, a hundred or sixty, much more.",
+      "fix": "aloud from his mouth a number, either a hundred or sixty, considerably"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[57].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "aloud from his mouth a number, either a hundred or sixty, considerably",
+      "hebrew": {"src": "r", "lines": [57], "quote": "וכיון דכולן בכהן אחד יש כאן עבודות חשובות"},
+      "problem": "The English belongs to Rashi 20; line 57 is about the one who arranges, the services being important, and the two logs.",
+      "fix": "also the one who arranges it, and since all these fall to one priest, these are significant services, and originally they required a lottery. The two logs of wood - two long split logs, the size of the width of"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[22].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "Gemara: but this - this service, of removing",
+      "hebrew": {"src": "r", "lines": [22], "quote": "למנות מזה שנטל מראשו המצנפת"},
+      "problem": "The English belongs to Rashi 37; line 22 says he begins counting from the one whose turban he took.",
+      "fix": "to count from this one who had the turban taken from his head,"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[37].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "to count from this one who had the turban taken from his head,",
+      "hebrew": {"src": "r", "lines": [37], "quote": "עבודה זו של תרומת"},
+      "problem": "The English belongs to Rashi 22; line 37 is the Gemara lemma 'but this', this service of removing [the ashes].",
+      "fix": "Gemara: but this - this service, of removing"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[45].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English says the opposite (valid/invalid)",
+      "quote": "which is invalid",
+      "hebrew": {"src": "r", "lines": [45, 46], "quote": "שהוא כשר כל הלילה"},
+      "problem": "Rashi says the burning of the limbs is valid all night, not invalid.",
+      "fix": "which is valid"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 70, "rashiLinesChecked": 65, "segmentsChecked": 13},
+  "notChecked": ["Shown Sefaria English compared only against the Hebrew on the page; no comparison with Sefaria itself was possible.", "Verse and cross-references in Rashi (Zevachim 19b, 62b; 25a, 26b) checked for form only, not looked up outside the packet."]
+}

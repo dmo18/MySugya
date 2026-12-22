@@ -1,0 +1,1241 @@
+{
+ "reviewId": "mc1-22a-d1",
+ "daf": "22a",
+ "pageReading": "Lines 1-12 Mishnah (start of chapter 2): at first whoever wished removed the ashes; when many wished they ran up the ramp and whoever first reached within four cubits won; if two were equal the appointee said 'extend fingers' (one or two, never the thumb in the Temple). Incident: two equal ran up, one shoved the other, he fell and broke his leg; the court instituted the lottery; four lotteries, this the first. Lines 12-16 Gemara: why no lottery at first? Night service, they thought priests would not come; when they came and danger arose, a lottery. 16-18: objection from limbs and fats (night, yet lottery); answer: end of day service. 18-21: objection, ash removal is start of day service per R. Yochanan (sanctified hands need not re-sanctify next day); 21-22 emend: 'already sanctified at the outset for the service'. 22-27 Some say: they feared sleep; objection limbs and fats; answer: staying up late differs from rising (Rashi 54-55). 27-30 objection: the enactment was for the other side, baraita: winner of ash removal also wins the arrangement and two logs. 30-36 Rav Ashi: two enactments, lottery for danger, then bundled privileges so priests would come. 36-40 Rav Papa on the Mishnah's four cubits: not ground, not first, not middle (unmarked), obviously by the altar; dilemma whether measured with the base cubit and surround cubit, continuing on 22b (line 41 catchword או). The write-up describes almost entirely other material (Saul and David; a stabbing and a father's knife) that is not on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of the page",
+   "quote": "the incident of a priest stabbing a competitor while running up the ramp, shocking the court into reform",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ודחף אחד מהן את חבירו ונפל ונשברה רגלו"
+   },
+   "problem": "The incident on this page is a shove: one priest pushed the other, he fell and broke his leg. No stabbing is on this amud. Also the second section is Rav Papa on which four cubits count (lines 36-40), not background to the lottery.",
+   "fix": "The Mishnah tells of one priest shoving another on the ramp so that he fell and broke his leg; the court then instituted a lottery. The Gemara asks why there was no lottery at first (Rav Ashi: two enactments), and Rav Papa asks which four cubits the Mishnah means."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the stabbing incident",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ודחף אחד מהן את חבירו ונפל ונשברה רגלו"
+   },
+   "problem": "The ramp incident on this page is a shove and a broken leg, not a stabbing.",
+   "fix": "Altar ramp; site of the priestly race and of the incident in which a priest was shoved and broke his leg."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "after the stabbing incident",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "ונפל ונשברה רגלו וכיון שראו בית דין"
+   },
+   "problem": "The lottery replaced the race after a priest was pushed and broke his leg (lines 7-11), not after a stabbing.",
+   "fix": "Lottery; instituted by the court after a priest was shoved on the ramp and broke his leg."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "glossary[4].en",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Corpse impurity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מעשה שהיו שניהם שוין"
+   },
+   "problem": "No corpse impurity, father or knife appears anywhere on this amud; the glossary term rests on another amud.",
+   "fix": "Remove this glossary entry from 22a."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 term not on page",
+   "quote": "Count-off",
+   "problem": "The word mispar is not on this amud; the tie-break is the appointee's call to extend fingers (הצביעו), which Rashi calls the lottery itself.",
+   "fix": "Use הצביעו / payis: the finger-count lottery used to break a tie.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of topic",
+   "quote": "From a footrace up the ramp to Saul and David: why one word triggers a digression about royal punishment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והא מעיקרא מאי טעמא לא תקינו לה רבנן פייסא"
+   },
+   "problem": "There is no Saul and David digression on this amud. After the Mishnah the Gemara asks why no lottery was instituted from the start, and answers with night service, sleep and Rav Ashi's two enactments.",
+   "fix": "From a footrace up the ramp to a lottery: why the Sages did not institute the lottery from the start"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the Gemara asks why Saul and David are discussed in this context - and a lengthy digression on biblical narrative begins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי שתי תקנות הוו"
+   },
+   "problem": "The Gemara on lines 12-36 discusses why the lottery came late (night service, sleep, the arrangement and two logs, Rav Ashi's two enactments). The incident is in this topic's own Mishnah (lines 7-12), not in s02, and was a shove and a broken leg, not violence discussed later.",
+   "fix": "The Mishnah: priests raced up the ramp; whoever first reached the four cubits won; if two were equal, the appointee said 'extend fingers'. After one priest shoved another and broke his leg, the court instituted a lottery. The Gemara asks why the lottery was not instituted from the start; Rav Ashi: two enactments."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואם היו שניהן שוין"
+   },
+   "problem": "The Mishnah speaks of two priests being equal (שניהן), not three.",
+   "fix": "If the two were equal"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "they raced or had a count-off",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הממונה אומר להן הצביעו"
+   },
+   "problem": "On a tie the appointee tells them to extend fingers; there is no second race and no race from the start of the courtyard on the page. Line 5-6 asks which fingers are put out: one or two, never the thumb.",
+   "fix": "If two reached the four cubits together, the appointee said 'extend your fingers'; they put out one or two fingers, never the thumb in the Temple."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "suddenly turn into a lengthy comparison of Saul's and David's very different fates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+   },
+   "problem": "The discussion does not turn to Saul and David on this amud; the Gemara asks why the lottery was not there from the start.",
+   "fix": "If a lottery was the remedy, why did the Sages not institute one for removing the ashes from the start, as for other services?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "That single shared word seems like a thin thread to justify a long digression about why Saul lost his kingdom",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "והרי איברים ופדרים דעבודת לילה היא"
+   },
+   "problem": "No such digression is on the page. The tension on the page is that limbs and fats are also burned at night yet had a lottery from the start.",
+   "fix": "Burning limbs and fats is also night work and also costs sleep, yet it had a lottery from the start; why not ash removal?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara follows the verbal link from mispar to Saul's counting of Israel's troops in Samuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "סוף עבודה דיממא היא האי נמי"
+   },
+   "problem": "The Gemara's moves on this amud are: night service not valued; limbs and fats are the end of day service; ash removal is the start of day service per R. Yochanan, answered by emending him; alternative: fear of sleep, answered by lying down versus rising; objection from the baraita; Rav Ashi's two enactments.",
+   "fix": "Rewrite from lines 12-36 as above."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong resolution",
+   "quote": "Saul lost the kingdom not because his sin was objectively worse than David's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     34
+    ],
+    "quote": "כיון דתקינו לה פייסא לא אתו"
+   },
+   "problem": "The resolution on the page is Rav Ashi's: two enactments, first the lottery against danger, then the bundling of the arrangement and two logs with ash removal so priests would come to the lottery.",
+   "fix": "Rav Ashi: two enactments. The lottery stopped the danger; when priests then stopped coming, the winner was also given the arrangement and the two logs so they would come."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Consequences for wrongdoing can track the completeness of repentance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "כי היכי דניתו וניפייסו"
+   },
+   "problem": "The topic teaches nothing about repentance; its point is that the lottery was paired with extra privileges so priests would come.",
+   "fix": "An enactment that solves one problem (danger) can create another (no one comes), which a second enactment fixes."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמרי מי יימר דמתרמי לן"
+   },
+   "problem": "No rule about doubts is stated or derived on this page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "as the stabbing incident (s02) proved",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ונפל ונשברה רגלו"
+   },
+   "problem": "The incident is in this topic's Mishnah and is a shove and a broken leg, not a stabbing in s02.",
+   "fix": "as the shove that broke a priest's leg proved"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "התקינו שלא יהו תורמין את המזבח אלא בפייס"
+   },
+   "problem": "The page says the race was replaced by a lottery; it says nothing about the race becoming later accepted practice, and in fact it was abolished.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the trigger here is purely verbal, the shared word mispar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+   },
+   "problem": "There is no verbal trigger or digression on this amud.",
+   "fix": "Learners may assume the lottery existed from the start; the Gemara shows it was instituted in two steps."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "That word triggers the Saul digression",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי שתי תקנות הוו"
+   },
+   "problem": "No Saul digression; also ties were broken by extending fingers, not by a race.",
+   "fix": "Race up the ramp; shove, broken leg; lottery; then the arrangement and two logs added so priests would come (Rav Ashi)."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail",
+   "quote": "whoever arrived at the top first performed the service",
+   "problem": "The Mishnah says whoever first reached within four cubits won, and the race applied only when many wanted the task; before that whoever wished removed the ashes.",
+   "fix": "At first whoever wished removed the ashes; when many wished, they raced up the ramp and whoever first reached the four cubits won."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "How did the count-off work?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מעשה שהיו שניהם שוין ורצין ועולין בכבש"
+   },
+   "problem": "Segment Yoma.22a.3 (lines 7-12) is the incident: one priest shoved another who broke his leg, the court instituted the lottery, four lotteries, this is the first. It is not a question about how the count-off worked.",
+   "fix": "Incident: one priest shoved another on the ramp and broke his leg; the court instituted that ashes be removed only by lottery. There were four lotteries; this is the first."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "Biblical digression: Saul and the count",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+   },
+   "problem": "Lines 12-16 ask why no lottery at first and answer that night service was not valued, so priests were not expected.",
+   "fix": "Gemara: why no lottery at first? It is night service, so they thought priests would not care and would not come; when they came and danger arose, a lottery was instituted."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "Saul and David: narrative details",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "והרי איברים ופדרים דעבודת לילה היא"
+   },
+   "problem": "Lines 16-18 object from limbs and fats, a night service that had a lottery, and answer that it is the end of the day service.",
+   "fix": "Objection: limbs and fats are night service yet had a lottery. Answer: they are the end of the day's service."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar: Saul uprooted a word of Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דאמר ר' יוחנן קידש ידיו לתרומת הדשן"
+   },
+   "problem": "The sage quoted on lines 18-21 is Rabbi Yochanan, and his statement is about sanctifying hands for ash removal, not about Saul.",
+   "fix": "Objection: ash removal too is the start of the day's service, as R. Yochanan said: one who sanctified his hands for ash removal need not sanctify again the next day, for he sanctified at the start of the service."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "Saul's sin vs. David's sin: the severity question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תחלת עבודה דיממא היא"
+   },
+   "problem": "Lines 18-21 bring R. Yochanan to argue ash removal is the start of day service.",
+   "fix": "Ash removal as start of day service (R. Yochanan)"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "Amalek command and Saul's partial compliance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אימא שכבר קידש מתחילה לעבודה"
+   },
+   "problem": "Lines 21-22 emend R. Yochanan: say he already sanctified at the outset for the service.",
+   "fix": "Answer: read R. Yochanan as 'for he already sanctified at the outset for the service'."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "Samuel's response to Saul's partial compliance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מעיקרא סבור כיון דאיכא אונס שינה"
+   },
+   "problem": "Lines 22-27 give the other version: fear of sleep; objection from limbs and fats; answer that lying down late differs from rising early.",
+   "fix": "Some say: they thought sleep would keep priests away; limbs and fats also cost sleep; answer: staying up late is easier than rising early."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "David's sin with Bathsheba: the comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מי שזכה בתרומת הדשן (יזכה) בסידור מערכה"
+   },
+   "problem": "Lines 27-30 object that the lottery was for another reason: the baraita that the ash remover also wins the arrangement and two logs.",
+   "fix": "Objection: the enactment was for the other side, as the baraita teaches that the winner of ash removal also wins the arrangement and the two logs."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "Resolution: repentance and the nature of the sin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי שתי תקנות הוו"
+   },
+   "problem": "Lines 30-36 are Rav Ashi: there were two enactments.",
+   "fix": "Rav Ashi: two enactments. Lottery against danger; then, when priests stopped coming, the winner also got the arrangement and two logs so they would come."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S2",
+   "rule": "S2 / P4 tags claim content not on page",
+   "quote": "Saul",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+   },
+   "problem": "Tags Saul, David, Amalek, repentance, kingship (s01) and violence in Temple, knife impurity (s02) name content not on this amud.",
+   "fix": "Use tags such as night-service, limbs-and-fats, rav-ashi-two-enactments, four-cubits.",
+   "doubt": true
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Saul-David comparison is meant to excuse or minimize David's sin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והא מעיקרא מאי טעמא"
+   },
+   "problem": "No Saul-David comparison on this amud.",
+   "fix": "Replace with a misconception about the page, e.g. that the lottery existed from the start."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Mishnah and Rashi",
+   "quote": "priests extended any number of fingers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ומה הן מוציאין אחת או שתים"
+   },
+   "problem": "The Mishnah limits it to one or two fingers and no thumb; and Rashi (entries 10-12) says this finger count is the lottery itself, not a forerunner of a later lottery.",
+   "fix": "Priests extended one or two fingers (never the thumb); the appointee counted to a number; this finger count was the lottery (payis)."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Saul vs. David",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי שתי תקנות"
+   },
+   "problem": "Not on this amud.",
+   "fix": "Rav Ashi's two enactments: lottery, then bundled privileges."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "what triggers the digression about Saul and David",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+   },
+   "problem": "There is no digression on this amud.",
+   "fix": "Ask why the Sages did not institute a lottery from the start (night service / sleep), with Rav Ashi's answer."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Why did Saul lose the kingdom",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי שתי תקנות"
+   },
+   "problem": "Not on this amud.",
+   "fix": "Ask what Rav Ashi's two enactments were."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "A count-off resolved ties. The system was later replaced by lottery after an incident of violence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "התקינו שלא יהו תורמין את המזבח אלא בפייס"
+   },
+   "problem": "The finalRuling is a narrative summary written by the write-up, not a ruling stated in so many words; it also calls a shove 'violence' and ties were broken by extending fingers.",
+   "fix": "Empty, or: Mishnah: the court instituted that ashes be removed only by lottery."
+  },
+  {
+   "id": "F37",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "P11 topic owns lines with none of its words",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "בעי רב פפא ארבע אמות"
+   },
+   "problem": "The amud ends at line 40 (line 41 is the catchword או). Lines 42-49 do not exist.",
+   "fix": "startVilnaLine 36, endVilnaLine 41 (or 40)."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The stabbing on the ramp",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב פפא פשיטא לי ארבע אמות דארעא לא"
+   },
+   "problem": "Lines 36-40 are Rav Papa on which four cubits of the ramp count; no stabbing on this amud.",
+   "fix": "Which four cubits? Rav Papa on the race's finish line"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "once two priests were racing up the ramp and one pushed the other off, then stabbed him with a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "פשיטא לי דגבי מזבח תנן"
+   },
+   "problem": "This topic is Rav Papa: not ground, not first, not middle cubits but those by the altar; then his question whether they include the cubit of the base and of the surround, left open at the foot of the page.",
+   "fix": "Rav Papa: the four cubits are not on the ground, not the first on the ramp, not the middle, but those by the altar. He asks whether they are measured with the base cubit and the surround cubit; the question continues on the next amud."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added ruling beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "No Rambam and no ruling on this page; Rav Papa's question is left open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The stabbing incident is shocking because it occurred in the Temple itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב פפא פשיטא לי"
+   },
+   "problem": "No stabbing on this amud.",
+   "fix": "Which four cubits of a thirty-two-cubit ramp decide the race?"
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "What happened that was severe enough to scrap it entirely",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "קמייתא נמי לא"
+   },
+   "problem": "This topic does not tell of an event; it defines the four cubits of the Mishnah.",
+   "fix": "Which four cubits does the Mishnah mean?"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Two priests racing up the ramp ended in one pushing the other and stabbing him with a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "דביני ביני נמי לא דלא מסיימא מילתא"
+   },
+   "problem": "Lines 36-40 are Rav Papa's elimination of the ground, first and middle cubits.",
+   "fix": "Rav Papa rules out the ground (the Mishnah says on the ramp), the first four (the race comes first), and the middle (no marker), leaving the four by the altar."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong resolution",
+   "quote": "The Sages abolished the competitive race entirely",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "בעי רב פפא ארבע אמות שאמרו"
+   },
+   "problem": "The topic ends with Rav Papa's open question, cut off at the foot of the page.",
+   "fix": "Rav Papa settles that the four cubits are by the altar; his question about the base and surround cubits is still open at the end of the amud."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "A single severe incident can discredit an entire procedural system",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "פשיטא לי דגבי מזבח תנן"
+   },
+   "problem": "Not about this topic's lines.",
+   "fix": "A Mishnah's term is defined by eliminating readings the wording excludes."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the knife from becoming pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "Even on its own story the concern is impurity, not purity; and nothing about a knife is on this amud.",
+   "fix": "Remove; the topic is Rav Papa's four cubits."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The father's bizarre halachic concern mid-tragedy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "פשיטא לי ארבע אמות דארעא"
+   },
+   "problem": "No father or knife on this amud.",
+   "fix": "Rewrite from Rav Papa's lines."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Priest stabbed on ramp",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "פשיטא לי דגבי מזבח תנן"
+   },
+   "problem": "Not on this amud.",
+   "fix": "Four cubits: not ground, not first, not middle, by the altar; with base and surround? open."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "The pusher then stabbed the fallen priest with a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "פשיטא לי ארבע אמות דארעא לא"
+   },
+   "problem": "Segment Yoma.22a.11 is Rav Papa: not the ground cubits, not the first four on the ramp.",
+   "fix": "Rav Papa: obvious the four cubits are not on the ground, since the Mishnah says they run up the ramp, and not the first four, since 'whoever precedes' comes after the running."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of step lines",
+   "quote": "The father's reaction: knife impurity concern",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "פשיטא לי דגבי מזבח תנן"
+   },
+   "problem": "Segment Yoma.22a.12 says not the middle cubits, since they are unmarked; obviously the cubits by the altar.",
+   "fix": "Not the middle cubits, which are unmarked; obviously the Mishnah means the four by the altar."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content; P4 ruling type on an open question",
+   "quote": "The Sages institute the lottery",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה אמה יסוד ואמה סובב"
+   },
+   "problem": "Segment Yoma.22a.13 is Rav Papa's dilemma whether the four cubits include the base and surround cubits; it is unresolved on this amud.",
+   "fix": "type question: Rav Papa asks whether the four cubits are counted with the base cubit and the surround cubit (continues on the next amud)."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The father abandoned his dying son to save a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "Neither misconception concerns this topic's lines.",
+   "fix": "Misconceptions about Rav Papa's four cubits (e.g. that they are the first four on the ramp)."
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "stabbing him with a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "Stabbing, father, chamber of hewn stone are not on this amud.",
+   "fix": "Diagram of the 32-cubit ramp with the ground, first, middle and top four cubits, and the base and surround cubits."
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "What incident caused the Sages to abolish the ramp race entirely",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "פשיטא לי ארבע אמות דארעא לא"
+   },
+   "problem": "The quiz tests material not on this amud; the incident on this amud (a broken leg) belongs to s01.",
+   "fix": "Which four cubits does the Mishnah mean, and why not the first four on the ramp?"
+  },
+  {
+   "id": "F55",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "After the stabbing incident on the altar ramp, the Sages instituted the lottery system for all Temple service assignments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "בעי רב פפא ארבע אמות"
+   },
+   "problem": "This topic ends on Rav Papa's open dilemma; the bottom line must be empty. Its content is also off the page.",
+   "fix": "Empty."
+  },
+  {
+   "id": "F56",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "it is a difficulty: is it, then, because of the mishap",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     56
+    ],
+    "quote": "הסמוכות לראש המזבח זכה לתרום"
+   },
+   "problem": "The English of entries 7 and 56 are exchanged. Entry 7 says 'adjoining the top of the altar, gains the right to remove'; entry 56 is the question 'is it because of the mishap...? for the arrangement and two logs'.",
+   "fix": "rashi[7]: adjoining the top of the altar, gained the right to remove the ashes. rashi[56]: it is a difficulty: is it, then, because of the mishap ... since the one who removes the ashes is"
+  },
+  {
+   "id": "F57",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "he did not leave the Temple, and even according to Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     53
+    ],
+    "quote": "מתחיל לימנות ומוציא כל אחד ואחד"
+   },
+   "problem": "The English of entries 17 and 53 are exchanged.",
+   "fix": "rashi[17]: begins to be counted, and he brings out each one's. rashi[53]: if he did not leave the Temple, and even according to Rabbi ... lodging overnight does not"
+  },
+  {
+   "id": "F58",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "the woodpile, and he places them atop the wood of the arrangement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     58
+    ],
+    "quote": "כל הלילה ותנן גבי פייסות דמתני"
+   },
+   "problem": "The English of entries 46 and 58 are exchanged.",
+   "fix": "rashi[46]: the entire night, and we learned regarding the lotteries in the mishnah. rashi[58]: the woodpile, and he places them atop the wood of the arrangement ... meaning two"
+  },
+  {
+   "id": "F59",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "since it becomes invalid at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "הואיל והוכשר בלילה"
+   },
+   "problem": "Rashi says that since it is valid (הוכשר) at night, it was not considered important; the English reverses it to invalid.",
+   "fix": "since it is valid at night, it was not considered"
+  },
+  {
+   "id": "F60",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "priestly division",
+   "problem": "בית אב is the family ward serving that day within the division (mishmar), not the division itself.",
+   "fix": "any priest of that father's house (day ward)"
+  },
+  {
+   "id": "F61",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "rather than to go to sleep until the end of the night",
+   "problem": "Rashi: it is easier to keep sleep from one's eyes, not going to sleep until late at night, than to get up early. The double 'rather than ... than' garbles it.",
+   "fix": "for a person to keep sleep from his eyes, not going to bed until late in the night, than to get up from his bed early",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 70,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids (other amudim not in packet)",
+  "Shown Sefaria English checked against Hebrew; no finding raised"
+ ]
+}
