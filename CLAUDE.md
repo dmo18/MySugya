@@ -72,7 +72,9 @@ MySugya/
     semantic_self_heal.py       Live semantic state and next-action queue
     semantic_review_state.py    Safe review-state transitions and fingerprint stamping
     measured_cert.py            Measured certification: packets, planted errors, claim ledger, assurance records
-    measured_pr.py              Builds a measured page's write-up PR and record PR branches from one work folder
+    measured_pr.py              Lands measured pages: `batch` builds one PR from many finished work folders
+    test_measured_batch.py      Proves a measured batch is as strict as its pages landed one by one
+    test_ci_workflow.py         Proves the required build check runs every gate and waits for its background suites
     content_lints.py            Regression lints for defect classes found on certified pages
     sefaria_en_audit.py         Candidate finder for errors in Sefaria's Gemara English (docs/sefaria-english-corrections.md)
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
@@ -126,7 +128,7 @@ This section governs learning-enrichment meaning. It is separate from source pro
 
 A record is semantically trusted only when the live registry computes it as `CERTIFIED` and its page has a `MEASURED` assurance record (next section). The stored label is insufficient by itself. Certification requires both the exact live `sourceFingerprint` and `semanticFingerprint`, a source-first first pass, and an independent source-first second pass with a different review id and `CONFIRMED` verdict.
 
-A certificate is bookkeeping, not proof that anyone read the page: no gate in this repository can prove a review took place (process review finding C3). The ratchet only limits a pull request to certifying the one daf its manifest declares. Evidence of accuracy comes from the measured record and from outside-witness audits.
+A certificate is bookkeeping, not proof that anyone read the page: no gate in this repository can prove a review took place (process review finding C3). The ratchet only limits a pull request to certifying the daf its manifest declares: one, or the pages of a measured batch, each of which must be `MEASURED` in the same pull request. Evidence of accuracy comes from the measured record and from outside-witness audits.
 
 Certificates issued by a run the owner does not trust (see `scripts/semantic_trust_policy.json`; for Yoma only `rv3` and, from 2026-12-10, measured-certification `mc1` review ids are trusted) compute as `CERTIFIED_LEGACY_UNTRUSTED`, never as `CERTIFIED`, and need a fresh source-first review.
 
@@ -178,7 +180,7 @@ Use `scripts/semantic_review_state.py` to record review transitions. Do not hand
 
 Fix the full contaminated semantic record in one source-driven pass. Do not split one semantic defect into repeated display-only, learning-only, quiz-only, and argumentFlow-only jobs.
 
-Create a semantic repair manifest with `scripts/make_semantic_repair_manifest.py`. A semantic repair PR is limited to one daf and explicit target sugyot. If the shared daf summary or source coordinates change, include every sugya on the daf. Raw source and `rashiTranslations` remain protected.
+Create a semantic repair manifest with `scripts/make_semantic_repair_manifest.py`. A semantic repair PR is limited to one daf and explicit target sugyot, or is a measured batch: many finished pages in one PR, each checked as if it were alone and each `MEASURED` (`measured_pr.py batch`, `docs/operator-recipes.md`). If the shared daf summary or source coordinates change, include every sugya on the daf. Raw source and `rashiTranslations` remain protected.
 
 CI routes those PRs through `semantic_repair_scope_v2.py` and then through the semantic certification ratchet. All ordinary existing validators still run.
 
@@ -263,7 +265,7 @@ npm run test:browser
 
 `npm run check:deploy-html` fails if `dist/index.html` contains development-only loader tokens such as `text/babel`, `babel.min.js`, `react.development.js`, or `react-dom.development.js`.
 
-GitHub Pages deployment lives at `.github/workflows/deploy-pages.yml`. It runs on pull requests, pushes to `main`, and manual dispatch. On pushes to `main`, it uploads and deploys `dist/` to GitHub Pages after build and tests pass.
+GitHub Pages deployment lives at `.github/workflows/deploy-pages.yml`. Its two slowest suites run in the background beside the other gates (`scripts/ci_background.sh`), and the required `build` check waits for both. It runs on pull requests, pushes to `main`, and manual dispatch. On pushes to `main`, it uploads and deploys `dist/` to GitHub Pages after build and tests pass.
 
 The workflow uses minimal permissions. The top-level `permissions: contents: read` applies to all jobs by default. The deploy job adds only `pages: write`, `id-token: write`, and `deployments: write` for the GitHub Pages OIDC deploy step. The upload artifact step uses `name: github-pages` and the deploy step uses `artifact_name: github-pages` to match the Pages infrastructure requirement.
 

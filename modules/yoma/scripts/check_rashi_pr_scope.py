@@ -126,6 +126,22 @@ FORBIDDEN_PREFIXES = (".github/workflows/",)
 MUTABLE_KEYS = {"en", "linkedGemaraLineIds"}
 
 
+MEASURED_BATCH = "measured-batch"
+ASSURANCE_PREFIX = "docs/reports/data/semantic-assurance/yoma/"
+
+
+def semantic_pages(sm_data):
+    """The one-daf manifests of the semantic manifest: itself, or the pages of
+    a measured batch (same rule as semantic_repair_scope_v2.page_manifests)."""
+    if not isinstance(sm_data, dict):
+        return []
+    if sm_data.get("type") != MEASURED_BATCH:
+        return [sm_data]
+    pages = sm_data.get("pages")
+    return [p for p in (pages if isinstance(pages, list) else [])
+            if isinstance(p, dict) and p.get("module") == sm_data.get("module")]
+
+
 def run(args, **kw):
     return subprocess.run(args, capture_output=True, text=True, **kw)
 
@@ -291,24 +307,34 @@ def main():
     # which CI runs for every PR that carries the semantic manifest.
     catchword_row_ok = False
     cohort_rename_ok = False
+    assurance_ok = False
     _sm = Path(SEMANTIC_MANIFEST_PATH)
     if _sm.exists() and SEMANTIC_MANIFEST_PATH in changed:
-        try:
-            _row = json.loads(_sm.read_text()).get("catchwordRow") or {}
-        except (OSError, json.JSONDecodeError):
-            _row = {}
-        catchword_row_ok = _row.get("authorization") == "ownerApprovedCatchwordRow"
+        # A measured batch holds the same blocks on at most one of its pages.
         # Owner decision 2026-12-10: the same hand-off for an authorized
         # segmentPlacement (a segment moves topic, its printed line number or
         # a display break changes; no Hebrew or English letter may change).
         # semantic_repair_scope_v2.py proves the shape of the change.
         try:
-            _placement = json.loads(_sm.read_text()).get("segmentPlacement") or {}
+            _sm_data = json.loads(_sm.read_text())
         except (OSError, json.JSONDecodeError):
-            _placement = {}
-        if isinstance(_placement, dict) and _placement.get("authorization") == "ownerApprovedSegmentPlacement":
-            catchword_row_ok = True
-        cohort_rename_ok = placement_declares_renames(_placement)
+            _sm_data = {}
+        for _page in semantic_pages(_sm_data):
+            _row = _page.get("catchwordRow") or {}
+            _placement = _page.get("segmentPlacement") or {}
+            if isinstance(_row, dict) and _row.get("authorization") == "ownerApprovedCatchwordRow":
+                catchword_row_ok = True
+            if isinstance(_placement, dict) and _placement.get("authorization") == "ownerApprovedSegmentPlacement":
+                catchword_row_ok = True
+            # A declared topic structure change regroups segments in the source
+            # store; semantic_repair_scope_v2.py proves no letter changed.
+            _structure = _page.get("sugyaStructure") or {}
+            if isinstance(_structure, dict) and _structure.get("authorization") == "sugyaStructureChange":
+                catchword_row_ok = True
+            cohort_rename_ok = cohort_rename_ok or placement_declares_renames(_placement)
+        # A measured batch lands each page's assurance record with its
+        # write-up; semantic_repair_scope_v2.py limits them to its own pages.
+        assurance_ok = isinstance(_sm_data, dict) and _sm_data.get("type") == MEASURED_BATCH
 
     # 1. File-set rules
     for p in changed:
@@ -328,6 +354,7 @@ def main():
             or p.startswith(RASHI_STEP6_RECORDS_PREFIX)
             or (p == "modules/yoma/source_store.js" and catchword_row_ok)
             or (p == RASHI_PILOT_COHORT and cohort_rename_ok)
+            or (p.startswith(ASSURANCE_PREFIX) and assurance_ok)
         )
         if not allowed and not any(p.startswith(fp) for fp in FORBIDDEN_PREFIXES):
             errors.append(f"file-set: {p} is outside the allowed content-PR file set")
@@ -374,8 +401,8 @@ def main():
         structure_daf = set()
 
     # A fresh semantic-repair/certify manifest defers per-file FIELD rules for
-    # its one target daf to semantic_repair_scope_v2.py (which runs in the
-    # same CI job, must also pass, and independently requires
+    # its target daf (or a measured batch's pages) to
+    # semantic_repair_scope_v2.py (which runs in the same CI job, must also pass, and independently requires
     # rashiTranslations to stay byte-identical). This is the same hand-off
     # pattern as the worker-manifest deferral above, keyed off the semantic
     # system's own manifest instead. Without a fresh manifest naming this
@@ -389,11 +416,13 @@ def main():
             sm_data = json.loads(sm.read_text())
         except json.JSONDecodeError:
             sm_data = {}
-        if (sm_fresh
-                and sm_data.get("module") == "yoma"
-                and sm_data.get("type") in {"semantic-daf-repair", "semantic-daf-certify"}
-                and isinstance(sm_data.get("daf"), str)):
-            semantic_deferred_daf = {sm_data["daf"]}
+        if sm_fresh:
+            semantic_deferred_daf = {
+                page["daf"] for page in semantic_pages(sm_data)
+                if page.get("module") == "yoma"
+                and page.get("type") in {"semantic-daf-repair", "semantic-daf-certify"}
+                and isinstance(page.get("daf"), str)}
+        if semantic_deferred_daf:
             print(f"NOTE: fresh {sm_data['type']} manifest present; deferring field "
                   f"rules for daf {sorted(semantic_deferred_daf)} to "
                   f"semantic_repair_scope_v2.py (which must also pass).")

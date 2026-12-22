@@ -44,6 +44,7 @@ from semantic_certification import (
     raw_dir,
     semantic_payload,
 )
+from semantic_repair_scope_v2 import page_manifests
 
 CERT_REGISTRY_REL = "docs/reports/data/{module}-semantic-certifications.json"
 SCHEMA_MIGRATION_KINDS = {"requires-understanding", "visualizable-elements", "difficulty", "related-sugyot"}
@@ -398,21 +399,26 @@ def active_manifest(base: str, name: str) -> Dict[str, Any] | None:
 
 
 def declared_structure_change(base: str) -> Dict[str, Any] | None:
-    """The sugyaStructure block of this branch's semantic repair manifest, if any."""
-    data = active_manifest(base, ".semantic-repair-manifest.json")
-    block = data.get("sugyaStructure") if data else None
-    if not isinstance(block, dict):
-        return None
-    return {"module": data.get("module"), "daf": data.get("daf"),
-            "removed": set(block.get("removedSugyaIds") or [])}
+    """The sugyaStructure block of this branch's semantic repair manifest, if any.
+
+    A measured batch may hold at most one page that changes the source store
+    (semantic_repair_scope_v2.py enforces it), so there is at most one block."""
+    for data in page_manifests(active_manifest(base, ".semantic-repair-manifest.json")):
+        block = data.get("sugyaStructure")
+        if isinstance(block, dict):
+            return {"module": data.get("module"), "daf": data.get("daf"),
+                    "removed": set(block.get("removedSugyaIds") or [])}
+    return None
 
 
 def authorized_certification_dafs(module: str, base: str) -> set[str]:
-    """The daf this pull request declares it is certifying or repairing."""
+    """The daf this pull request declares it is certifying or repairing: one,
+    or the pages a measured-batch manifest lists. semantic_repair_scope_v2.py
+    refuses a batch page whose assurance record is not MEASURED."""
     out: set[str] = set()
-    semantic = active_manifest(base, ".semantic-repair-manifest.json")
-    if semantic and semantic.get("module") == module and isinstance(semantic.get("daf"), str):
-        out.add(semantic["daf"])
+    for semantic in page_manifests(active_manifest(base, ".semantic-repair-manifest.json")):
+        if semantic.get("module") == module and isinstance(semantic.get("daf"), str):
+            out.add(semantic["daf"])
     worker = active_manifest(base, ".worker-manifest.json")
     if worker and worker.get("module") == module:
         out.update(t for t in (worker.get("targets") or []) if isinstance(t, str))
@@ -464,7 +470,7 @@ def undeclared_certification_failures(module: str, base: str, base_reg: Any, reg
     listing = "; ".join(f"{daf}: {len(ids)}" for daf, ids in sorted(stray.items()))
     return out + [
         "new or rewritten certificates compute as CERTIFIED on pages this pull request does not declare "
-        f"({listing}). A pull request may certify only the daf named in its own semantic repair manifest "
+        f"({listing}). A pull request may certify only the daf its own semantic repair manifest names "
         f"(or worker manifest targets); declared here: {sorted(allowed) or 'none'}"
     ]
 

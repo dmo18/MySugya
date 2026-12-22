@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Tests for the measured batch: many finished pages in one pull request.
+
+A batch must be exactly as strict as the same pages landed one by one, plus
+one rule of its own: every page in it is MEASURED. The checks run against
+real measured pages of the live tree; nothing is written outside a temporary
+folder."""
+from __future__ import annotations
+
+import copy
+import importlib.util
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import measured_cert as mc  # noqa: E402
+import measured_pr  # noqa: E402
+import semantic_repair_scope_v2 as scope  # noqa: E402
+import validate_semantic_certification as ratchet  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+failures = 0
+
+
+def check(cond, name, detail=""):
+    global failures
+    print(("  ok   " if cond else "  FAIL ") + name + ("" if cond else f" ({str(detail)[:600]})"))
+    failures += 0 if cond else 1
+
+
+def page(daf: str) -> dict:
+    ids = [s["id"] for s in mc.learning_doc("yoma", daf)["sugyot"]]
+    return {"schemaVersion": "1.0", "type": "semantic-daf-repair", "module": "yoma", "daf": daf,
+            "sugyaIds": ids, "firstReviewId": f"mc1-{daf}-d1"}
+
+
+def batch_of(*pages) -> dict:
+    return {"schemaVersion": "1.0", "type": "measured-batch", "module": "yoma", "pages": list(pages)}
+
+
+def load(doc) -> list:
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "m.json"
+        path.write_text(json.dumps(doc), encoding="utf-8")
+        return scope.load_manifests(path)
+
+
+def refused(doc, needle: str) -> bool:
+    try:
+        load(doc)
+    except ValueError as exc:
+        return needle in str(exc)
+    return False
+
+
+def has(errors, needle: str) -> bool:
+    return any(needle in e for e in errors)
+
+
+def main() -> int:
+    adir = ROOT / "docs/reports/data/semantic-assurance/yoma"
+    measured = []
+    for path in sorted(adir.glob("*.json"), key=lambda p: mc.daf_sort_key(p.stem)):
+        if mc.validate_record("yoma", json.loads(path.read_text(encoding="utf-8")))[0] == "MEASURED":
+            measured.append(path.stem)
+        if len(measured) == 2:
+            break
+    # None once every page is measured; one check then has no page to use.
+    unmeasured = next((d for d in reversed(mc.all_dafs("yoma")) if not (adir / f"{d}.json").exists()), None)
+    a, b = (page(d) for d in measured)
+
+    print("manifest")
+    check(load(a) == (False, [a]), "a one-daf manifest is still a single page")
+    check(load(batch_of(a, b)) == (True, [a, b]), "a batch lists its pages")
+    check(refused(batch_of(), "nonempty"), "an empty batch is refused")
+    check(refused(batch_of(a, a), "only once"), "a daf named twice is refused")
+    check(refused(batch_of(a, dict(b, module="kiddushin")), "batch's module"), "a page of another module is refused")
+    check(refused(batch_of(a, {k: v for k, v in b.items() if k != "sugyaIds"}), "sugyaIds"), "a page without topics is refused")
+    check(refused(batch_of(a, dict(b, type="measured-batch")), "unsupported"), "a batch inside a batch is refused")
+    check(refused(batch_of(dict(a, catchwordRow={}), dict(b, segmentPlacement={})), "source store"),
+          "two pages that change the source store are refused")
+
+    other = unmeasured or "99a"
+
+    print("which files a batch may touch")
+    learning = "modules/yoma/assets/learning/yoma/{}.learning.json".format
+    allowed = lambda path: any(scope.path_allowed(path, p, None, None) for p in (a, b))  # noqa: E731
+    check(allowed(learning(a["daf"])) and allowed(learning(b["daf"])), "each named page's learning file")
+    check(not allowed(learning(other)), "not the learning file of a page it does not name")
+    for path in ("modules/yoma/source_store.js", "scripts/measured_cert.py", ".github/workflows/deploy-pages.yml",
+                 "modules/yoma/assets/en_corrections.json"):
+        check(not allowed(path), f"not {path}")
+
+    print("the batch's own rules, on live pages")
+    root = "docs/reports/data/semantic-assurance/yoma"
+    files = [f"{root}/{d}.json" for d in measured] + [f"{root}/ledgers/{measured[0]}.json", f"{root}/evidence/{measured[1]}/x.json"]
+    ok = scope.batch_errors("HEAD", files, [a, b])
+    check(ok == [], "two measured pages pass", ok)
+    check(has(scope.batch_errors("HEAD", files[1:], [a, b]), "does not write"), "a page whose record is not in the pull request fails")
+    for stray in (f"{root}/{other}.json", f"{root}/evidence/{other}/k.json", f"{root}/ledgers/{other}.json",
+                  "docs/reports/data/semantic-assurance/kiddushin/42a.json", f"{root}/evidence/{measured[0]}/../{other}/k.json"):
+        check(has(scope.batch_errors("HEAD", files + [stray], [a, b]), "does not name"), f"stray assurance file {stray[len(root) - 5:]} fails")
+    if unmeasured:
+        check(has(scope.batch_errors("HEAD", files + [f"{root}/{unmeasured}.json"], [a, b, page(unmeasured)]), "no assurance record"),
+              "a page that was never measured fails")
+    short = dict(b, sugyaIds=b["sugyaIds"][:-1])
+    check(has(scope.batch_errors("HEAD", files, [a, short]), "every sugya"), "a page that leaves out a topic fails")
+    real = mc.learning_doc
+    try:
+        def edited(module, daf):
+            doc = copy.deepcopy(real(module, daf))
+            if daf == b["daf"]:
+                doc["summary"] = str(doc.get("summary")) + " One changed word."
+            return doc
+        mc.learning_doc = edited
+        errs = scope.batch_errors("HEAD", files, [a, b])
+        check(has(errs, f"{b['daf']}: assurance record is STALE") and not has(errs, f"{a['daf']}: assurance"),
+              "one page whose text differs from what was measured fails, by name", errs)
+    finally:
+        mc.learning_doc = real
+
+    print("certification ratchet and Rashi scope read the same pages")
+    keep = ratchet.active_manifest
+    try:
+        ratchet.active_manifest = lambda base, name: batch_of(a, b) if name.startswith(".semantic") else None
+        check(ratchet.authorized_certification_dafs("yoma", "HEAD") == set(measured), "the ratchet allows exactly the named pages")
+        check(ratchet.authorized_certification_dafs("kiddushin", "HEAD") == set(), "and none of another module")
+        moved = dict(b, sugyaStructure={"removedSugyaIds": ["x"]})
+        ratchet.active_manifest = lambda base, name: batch_of(a, moved)
+        got = ratchet.declared_structure_change("HEAD")
+        check(got == {"module": "yoma", "daf": b["daf"], "removed": {"x"}}, "a topic structure change is tied to its own page", got)
+    finally:
+        ratchet.active_manifest = keep
+    sys.path.insert(0, str(ROOT / "modules/yoma/scripts"))
+    spec = importlib.util.spec_from_file_location("rashi_scope", ROOT / "modules/yoma/scripts/check_rashi_pr_scope.py")
+    rashi = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rashi)
+    for doc in (a, batch_of(a, b), batch_of(a, dict(b, module="kiddushin")), {"type": "measured-batch", "pages": "x"}, None):
+        check(rashi.semantic_pages(doc) == scope.page_manifests(doc), f"same page list for {str(doc)[:60]}")
+
+    print("known-finding lists")
+    keep_root = measured_pr.ROOT
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            measured_pr.ROOT = Path(tmp)
+            rel = "verification/yoma/structure_exceptions.json"
+            row = lambda n: {"kind": "k", "key": n, "finding": f"{n}: something", "reason": "r"}  # noqa: E731
+            dest = Path(tmp) / rel
+            dest.parent.mkdir(parents=True)
+            main_rows = [row("yoma-025a-s01"), row("yoma-025b-l10"), row("yoma-125a-s01")]
+            dest.write_text(json.dumps({"_comment": "c", "exceptions": main_rows}, indent=1), encoding="utf-8")
+            src = Path(tmp) / "old.json"
+            # An older copy: 25a and 25b both retired there, and one entry main has already dropped.
+            src.write_text(json.dumps({"_comment": "c", "exceptions": [row("yoma-024a-s01"), row("yoma-125a-s01")]}), encoding="utf-8")
+            measured_pr.apply_known_finding_removals(src, rel, "25a")
+            left = [r["key"] for r in json.loads(dest.read_text(encoding="utf-8"))["exceptions"]]
+            check(left == ["yoma-025b-l10", "yoma-125a-s01"], "only this page's own retired entry goes, and none comes back", left)
+        finally:
+            measured_pr.ROOT = keep_root
+
+    print("measured batch tests: " + ("FAILED" if failures else "OK"))
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

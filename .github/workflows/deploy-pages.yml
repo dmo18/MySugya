@@ -53,6 +53,30 @@ jobs:
           done
           exit 1
 
+      # The two slowest suites start here on their own copies of the checkout
+      # and run beside the gates below; their results are collected further
+      # down, and the job fails when either of them does. One machine does it
+      # all, because separate jobs would each wait for a free runner
+      # (2026-12-22: 16 minutes one after another).
+      - name: Start the worker pipeline integration test
+        run: scripts/ci_background.sh start integration "npm run test:worker-pipeline-integration"
+
+      - name: Start the browser tests and module proofs
+        # Every daf, not the default sample of 8: a field of the wrong type
+        # can blank a single page (React error 31) while every validator and
+        # the sampled run stay green. Then every authored field and every
+        # Rashi association on all six Kiddushin pages.
+        # Phase 3 row 34: the fixture-onboarding proof keeps the
+        # module-agnostic resolver/build/render chain enforced on every PR.
+        # Phase 3 row 23: the scaffold proof shows that a module can be
+        # produced from an empty directory and pass through the same chain.
+        run: |
+          scripts/ci_background.sh start browser "
+            SCHEMA_FIELDS_DAF=all npm run test:browser
+            npm run test:browser:kiddushin
+            npm run test:fixture-onboarding
+            npm run test:module-scaffold"
+
       - name: Yoma offline validation gates
         run: npm run validate:offline:yoma
 
@@ -73,6 +97,7 @@ jobs:
       - name: Measured certification tests, content lints and assurance records
         run: |
           python3 scripts/test_measured_cert.py
+          python3 scripts/test_measured_batch.py
           python3 scripts/content_lints.py --module yoma
           python3 scripts/content_lints.py --module kiddushin
           python3 scripts/measured_cert.py validate --module yoma
@@ -143,32 +168,15 @@ jobs:
       - name: Verify deployable HTML
         run: npm run check:deploy-html
 
-      - name: Run smoke test
-        run: npm test
+      - name: Run smoke and unit tests
+        # npm test is this and the integration test started above.
+        run: npm run test:quick
 
-      - name: Run browser smoke test
-        # Every daf, not the default sample of 8: a field of the wrong type
-        # can blank a single page (React error 31) while every validator and
-        # the sampled run stay green. Costs about 100 seconds.
-        run: SCHEMA_FIELDS_DAF=all npm run test:browser
+      - name: Browser tests and module proofs passed
+        run: scripts/ci_background.sh wait browser
 
-      - name: Run the Kiddushin browser checks
-        # Every authored field and every Rashi association on all six pages.
-        run: npm run test:browser:kiddushin
-
-      - name: Run fixture onboarding proof
-        # Phase 3 row 34: the fixture-onboarding proof (Step 6) was
-        # previously only run manually/on-demand. Wiring it into the
-        # required build check means the platform's module-agnostic
-        # resolver/build/render chain is actually enforced on every PR,
-        # not just proven once and left to bit-rot.
-        run: npm run test:fixture-onboarding
-
-      - name: Run module scaffold proof
-        # Phase 3 row 23: proves a module can be produced from an empty
-        # directory and pass through the same generic chain, not just
-        # that the already-committed fixture resolves correctly.
-        run: npm run test:module-scaffold
+      - name: Worker pipeline integration test passed
+        run: scripts/ci_background.sh wait integration
 
       - name: Rebuild the deployable site (published tractates only)
         # npm test, the browser suite and the proofs above rebuild dist/ with

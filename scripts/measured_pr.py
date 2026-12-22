@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Turn a measured page into its two pull request branches.
 
-The measured process (docs/certification-standard.md) ends with two pull
-requests per amud, merged one after the other: the write-up repair with its
-new certificates, then the assurance record with its evidence. This script
-builds both branches from one work folder, the way 16a to 20b were done
-(2026-12-17). It records decisions; it never makes them. Every review,
-ruling and hand-back must already exist in the work folder.
+The measured process (docs/certification-standard.md) ends with the write-up
+repair and its new certificates, then the assurance record with its evidence.
+`batch` lands both for any number of finished pages in ONE pull request
+(2026-12-22; the usual path). `content` and `record` build the older two pull
+requests for a single page. It records decisions; it never makes them. Every
+review, ruling and hand-back must already exist in the work folder.
 
 Work folder layout (one per amud, WORK/<daf>/), every name fixed:
 
@@ -26,7 +26,10 @@ Work folder layout (one per amud, WORK/<daf>/), every name fixed:
   packet-<name>.json        the clean packet of each reviewed version
   files/<repo path>         any other file the write-up PR carries, copied as
                             is (for example verification/<module>/structure_exceptions.json
-                            when a repair removes a listed finding)
+                            when a repair removes a listed finding; only the
+                            removals about this daf are applied, so the copy
+                            may be older than main)
+  mc1-<daf>-x<n>.*          escalation or cap-ruling files, copied to the evidence
 
 PLAN (plan.json):
 
@@ -54,8 +57,18 @@ Usage:
   python3 scripts/measured_pr.py record --work WORK/18a --branch <branch>
   (open the PR, let CI pass, merge; then the next amud)
 
-Both start from a fresh origin/main (use --base to change that), refuse to
-run on a dirty tree, and bump VERSION as their last commit.
+  python3 scripts/measured_pr.py batch --work WORK/25a --work WORK/25b ... --branch <branch>
+  python3 scripts/measured_pr.py batch --ready /mnt/project-files/measured/ready/yoma --branch <branch>
+  (one pull request for all of them)
+
+All start from a fresh origin/main (use --base to change that), refuse to
+run on a dirty tree, and bump VERSION as their last commit. `batch` builds the
+pages one after another, each with the same steps and commits as `content` and
+`record`; a page that fails any of them is taken out whole, reported, and the
+others go on. It then writes one measured-batch manifest and runs the pull
+request checks. `--ready DIR` takes every page folder in DIR whose certificate
+work is finished (it holds plan.json and a READY file) and that main does not
+have as MEASURED yet.
 """
 from __future__ import annotations
 
@@ -65,6 +78,8 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -114,26 +129,30 @@ def unchanged_topics(module: str, daf: str, doc: dict, cand: dict, work: Path, p
     return same
 
 
-def check_known_finding_removals(dest: Path, daf: str) -> None:
-    """A write-up PR may only remove known findings about its own daf.
+def apply_known_finding_removals(src: Path, rel: str, daf: str) -> None:
+    """Take from the work folder's known-finding list only this daf's removals.
 
-    Copying a known-finding list from a worktree where several pages were
-    repaired at once removes the other pages' entries too; those pages'
-    data is still unrepaired on main, so the gate fails (20a carried 20b's
-    lineRange removal on 2026-12-18). Refuse instead of landing that.
-    """
-    rel = str(dest.relative_to(ROOT))
-    if not KNOWN_FINDING_LIST.match(rel):
-        return
-    base = json.loads(sh("git", "show", f"HEAD:{rel}"))
+    The copy usually comes from a worktree where several pages were repaired
+    at once, or from before other pages landed. Copying it whole would drop
+    another page's entries (20a carried 20b's lineRange entry on 2026-12-18)
+    or bring back entries main has already retired. So main's list stays the
+    base, and an entry goes only when it is about this daf and the work
+    folder's list no longer has it."""
+    dest = ROOT / rel
     now = json.loads(dest.read_text(encoding="utf-8"))
-    removed = _entries(base, set()) - _entries(now, set())
+    kept = _entries(json.loads(src.read_text(encoding="utf-8")), set())
     m = re.match(r"^0*(\d+)([ab])$", daf)
     own = re.compile(r"(?<![0-9])0*%s%s(?![0-9a-z])" % (m.group(1), m.group(2))) if m else re.compile(re.escape(daf))
-    foreign = sorted(e for e in removed if not own.search(e))
-    if foreign:
-        raise SystemExit(f"files/{rel} removes known findings that are not about {daf}; keep them for their own page's PR:\n  "
-                         + "\n  ".join(foreign))
+    key = "exceptions" if "exceptions" in now else "differences"
+
+    def stays(row: dict) -> bool:
+        text = json.dumps(row, sort_keys=True, ensure_ascii=False)
+        return text in kept or not own.search(text)
+
+    rows = [r for r in now[key] if stays(r)]
+    if len(rows) != len(now[key]):
+        now[key] = rows
+        write_json(dest, now, json_indent(dest))
 
 
 def sh(*cmd: str) -> str:
@@ -179,7 +198,7 @@ def json_indent(path: Path) -> int:
     return len(m.group(1)) if m else 1
 
 
-def content(work: Path, plan: dict, module: str, base: str) -> None:
+def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | None = None) -> None:
     daf = plan["daf"]
     agents = plan["agents"]
     learning = ROOT / "modules" / module / "assets" / "learning" / module / f"{daf}.learning.json"
@@ -205,8 +224,14 @@ def content(work: Path, plan: dict, module: str, base: str) -> None:
         verdict, evidence = ("VERIFIED", "first-verified.json") if s in same else ("REPAIR_REQUIRED", "first.json")
         sh("python3", "scripts/semantic_review_state.py", "first", "--module", module, "--sugya", s, "--review-id", first,
            "--reviewer-context-id", agents[first]["agentId"], "--verdict", verdict, "--evidence-file", str(tmp / evidence))
-    sh("python3", "scripts/make_semantic_repair_manifest.py", "--module", module, "--daf", daf, "--type", "semantic-daf-repair",
+    sh("python3", "scripts/make_semantic_repair_manifest.py", "--module", module, "--daf", daf, "--type", "semantic-daf-certify" if same == set(sids) else "semantic-daf-repair",
        "--review-id", first, "--all-sugyot", "--out", ".semantic-repair-manifest.json")
+    if batch_pages is not None:
+        # The manifest on the branch always names every page built so far, so
+        # the pre-commit scope check passes on each commit of the batch.
+        manifest = ROOT / ".semantic-repair-manifest.json"
+        batch_pages.append(json.loads(manifest.read_text(encoding="utf-8")))
+        write_json(manifest, {"schemaVersion": "1.0", "type": "measured-batch", "module": module, "pages": batch_pages}, 2)
     # A module's first page creates its registry, which git does not track yet.
     registry = ROOT / "docs" / "reports" / "data" / f"{module}-semantic-certifications.json"
     commit(f"{TITLE} {daf}: first pass on the page as found ({first})", (registry,))
@@ -218,18 +243,20 @@ def content(work: Path, plan: dict, module: str, base: str) -> None:
     if extra.exists():
         for f in extra.rglob("*"):
             if f.is_file():
-                dest = ROOT / f.relative_to(extra)
-                dest.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy(f, dest)
-                if sh("git", "ls-files", str(dest.relative_to(ROOT))).strip() == "":
-                    raise SystemExit(f"files/{f.relative_to(extra)} is not a tracked file; the write-up PR only changes existing files")
-                check_known_finding_removals(dest, daf)
+                rel = str(f.relative_to(extra))
+                if sh("git", "ls-files", rel).strip() == "":
+                    raise SystemExit(f"files/{rel} is not a tracked file; the write-up PR only changes existing files")
+                if KNOWN_FINDING_LIST.match(rel):
+                    apply_known_finding_removals(f, rel, daf)
+                else:
+                    shutil.copy(f, ROOT / rel)
     sh("npm", "run", "-s", f"build:{module}")
-    commit(f"{TITLE} {daf}: repair of the write-up from the measured certification")
-    ref = sh("git", "rev-parse", "HEAD").strip()
-    for s in (x for x in sids if x not in same):
-        sh("python3", "scripts/semantic_review_state.py", "repaired", "--module", module, "--sugya", s, "--repair-ref", ref)
-    commit(f"{TITLE} {daf}: record repaired state")
+    if same != set(sids):
+        commit(f"{TITLE} {daf}: repair of the write-up from the measured certification")
+        ref = sh("git", "rev-parse", "HEAD").strip()
+        for s in (x for x in sids if x not in same):
+            sh("python3", "scripts/semantic_review_state.py", "repaired", "--module", module, "--sugya", s, "--repair-ref", ref)
+        commit(f"{TITLE} {daf}: record repaired state")
 
     final = plan["versions"][-1]["reviews"]
     other = [r for r in final if r != second]
@@ -252,11 +279,12 @@ def content(work: Path, plan: dict, module: str, base: str) -> None:
         sh("python3", "scripts/semantic_review_state.py", "final-audit", "--module", module, "--sugya", s, "--review-id", led,
            "--auditor-context-id", agents[led]["agentId"], "--audit-file", str(fa / f"{s}-final-audit.json"), "--commit-ref", "HEAD")
     commit(f"{TITLE} {daf}: record final audits from the checked ledger ({led})")
-    bump_version(daf)
-    print(sh("python3", "scripts/semantic_repair_scope_v2.py", "--base", base))
+    if batch_pages is None:
+        bump_version(daf)
+        print(sh("python3", "scripts/semantic_repair_scope_v2.py", "--base", base))
 
 
-def record(work: Path, plan: dict, module: str, base: str) -> None:
+def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) -> None:
     daf = plan["daf"]
     agents = plan["agents"]
     adir = ROOT / "docs" / "reports" / "data" / "semantic-assurance" / module
@@ -311,6 +339,8 @@ def record(work: Path, plan: dict, module: str, base: str) -> None:
             rul[a["ledgerReview"]] = r["ledgerRulings"]
         ind.append({"adjudicatorId": aid, "adjudicatorModel": agents[aid]["model"], "agentId": agents[aid]["agentId"], "rulings": rul})
         shutil.copy(work / f"{aid}.handback.txt", ev / f"{aid}.handback.txt")
+    for f in sorted(work.glob(f"mc1-{daf}-x*")):
+        shutil.copy(f, ev / f.name)
     write_json(ev / "independent-rulings.json", {"module": module, "daf": daf, "adjudications": ind})
     meta = {"reviews": reviews}
     meta.update(plan.get("meta") or {})
@@ -323,19 +353,96 @@ def record(work: Path, plan: dict, module: str, base: str) -> None:
     print("\n".join(line))
     if out.returncode or not line or "MEASURED" not in line[0]:
         raise SystemExit(out.stdout[-3000:] + out.stderr[-2000:])
-    sh("python3", "scripts/worker_pipeline.py", "manifest", "--type", "docs-tooling", "--module", module,
-       "--purpose", f"{TITLE} {daf} measured assurance record", "--out", ".worker-manifest.json")
+    if finish:
+        sh("python3", "scripts/worker_pipeline.py", "manifest", "--type", "docs-tooling", "--module", module,
+           "--purpose", f"{TITLE} {daf} measured assurance record", "--out", ".worker-manifest.json")
     commit(f"{TITLE} {daf}: measured assurance record", (ev, adir / f"{daf}.json", adir / "ledgers" / f"{daf}.json"))
+    if not finish:
+        return
     bump_version(daf)
     sh("python3", "scripts/worker_pipeline.py", "ci-check", "--base", base)
     sh("python3", "scripts/measured_cert.py", "history-check", "--module", module, "--base", base)
 
 
+def daf_key(daf: str) -> tuple:
+    m = re.match(r"^(\d+)([ab])$", daf)
+    return (int(m.group(1)), m.group(2)) if m else (10**6, daf)
+
+
+def ready_works(ready: Path, module: str) -> list:
+    """Finished page folders that the checked-out tree does not hold as MEASURED yet."""
+    status = sh("python3", "scripts/measured_cert.py", "status", "--module", module)
+    measured = {x.split()[0] for x in status.splitlines() if "MEASURED" in x.split()[1:2]}
+    out, tmp = [], Path(tempfile.mkdtemp(prefix="measured-ready-"))
+    for d in sorted((x for x in ready.iterdir() if x.is_dir()), key=lambda x: daf_key(x.name)):
+        if not (d / "plan.json").exists() or not (d / "READY").exists():
+            print(f"  {d.name}: skipped, no READY file yet")
+        elif d.name in measured:
+            print(f"  {d.name}: already MEASURED on the base")
+        else:
+            # Build from a private copy: the shared folder may still change,
+            # and the build writes scratch files beside its input.
+            out.append(Path(shutil.copytree(d, tmp / d.name)))
+    return out
+
+
+def batch(works: list, module: str, base: str) -> int:
+    """Every finished page as one pull request; see the module docstring."""
+    done, dropped, pages = [], [], []
+    adir = f"docs/reports/data/semantic-assurance/{module}"
+    for work in works:
+        plan = json.loads((work / "plan.json").read_text(encoding="utf-8"))
+        daf = plan["daf"]
+        if daf in done:
+            raise SystemExit(f"{daf} is named twice")
+        mark = sh("git", "rev-parse", "HEAD").strip()
+        try:
+            content(work, plan, module, base, batch_pages=pages)
+            record(work, plan, module, base, finish=False)
+        except (SystemExit, KeyError, OSError, ValueError) as exc:
+            pages = [p for p in pages if p["daf"] != daf]
+            # Back to the tree before this page, its new evidence files included.
+            sh("git", "reset", "-q", "--hard", mark)
+            sh("git", "clean", "-fdq", "--", f"{adir}/evidence/{daf}", f"{adir}/{daf}.json", f"{adir}/ledgers/{daf}.json")
+            dropped.append((daf, f"{type(exc).__name__}: {exc}"))
+            print(f"  {daf}: TAKEN OUT OF THE BATCH\n{exc}", flush=True)
+            continue
+        done.append(daf)
+        print(f"  {daf}: built, {len(pages[-1]['sugyaIds'])} topic(s) certified, MEASURED", flush=True)
+    if not done:
+        raise SystemExit("no page could be built")
+    bump_version(f"{done[0]} to {done[-1]}" if len(done) > 1 else done[0])
+    checks = [
+        ["python3", "scripts/semantic_repair_scope_v2.py", "--base", base],
+        ["python3", "scripts/validate_semantic_certification.py", "--module", module, "--ratchet", "--base", base],
+        ["python3", "scripts/measured_cert.py", "validate", "--module", module],
+        ["python3", "scripts/measured_cert.py", "history-check", "--module", module, "--base", base],
+        ["python3", "scripts/content_lints.py", "--module", module],
+        ["npm", "run", "-s", f"validate:offline:{module}"],
+    ]
+    if module == "yoma":
+        checks.append(["npm", "run", "-s", "check:rashi-pr-scope:yoma", "--", "--base", base])
+    with ThreadPoolExecutor(3) as pool:
+        results = list(pool.map(lambda c: subprocess.run(c, cwd=ROOT, capture_output=True, text=True), checks))
+    failed = 0
+    for cmd, r in zip(checks, results):
+        print(("ok    " if r.returncode == 0 else "FAILED ") + " ".join(cmd))
+        if r.returncode:
+            failed = 1
+            print(r.stdout[-3000:] + r.stderr[-2000:])
+    print(f"\nIn the batch ({len(done)}): {', '.join(done)}")
+    for daf, why in dropped:
+        print(f"Taken out: {daf}: {why.splitlines()[0][:300]}")
+    print(f"Suggested title: {TITLE} {', '.join(done)}: measured write-ups, certificates and assurance records")
+    return failed
+
+
 def main() -> int:
     global TRAILER, TITLE, ROOT
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=("content", "record"))
-    ap.add_argument("--work", required=True, help="the amud's work folder")
+    ap.add_argument("cmd", choices=("content", "record", "batch"))
+    ap.add_argument("--work", action="append", default=[], help="the amud's work folder; repeat it for a batch")
+    ap.add_argument("--ready", help="batch: a folder of finished work folders, each with a READY file")
     ap.add_argument("--branch", required=True)
     ap.add_argument("--base", default="origin/main")
     ap.add_argument("--module", default="yoma")
@@ -345,7 +452,19 @@ def main() -> int:
     TRAILER = ("\n\n" + args.trailer.strip()) if args.trailer.strip() else ""
     TITLE = args.module.capitalize()
     ROOT = Path(args.repo).resolve()
-    work = Path(args.work).resolve()
+    works = [Path(w).resolve() for w in args.work]
+    if args.cmd == "batch":
+        if bool(works) == bool(args.ready):
+            raise SystemExit("batch needs either --work (one or more) or --ready")
+        start(args.branch, args.base)
+        if args.ready:
+            works = ready_works(Path(args.ready).resolve(), args.module)
+        if not works:
+            raise SystemExit("no finished page to land")
+        return batch(works, args.module, args.base)
+    if len(works) != 1 or args.ready:
+        raise SystemExit(f"{args.cmd} takes exactly one --work")
+    work = works[0]
     plan = json.loads((work / "plan.json").read_text(encoding="utf-8"))
     start(args.branch, args.base)
     (content if args.cmd == "content" else record)(work, plan, args.module, args.base)

@@ -867,13 +867,13 @@
       ]
     },
     "english-correction": {
-      "description": "Owner-approved correction of the Sefaria English shown for single Gemara lines, as an overlay. Adds or updates entries in modules/<module>/assets/en_corrections.json (lineId, Sefaria's exact English, corrected English, reason, at least 2 outside sources, approval) and the regenerated learning_data.js. source_store.js and every line's en stay verbatim Sefaria; the app shows the correction marked as ours, and the build fails if Sefaria's text for a listed line changes. One daf per PR. Requires --authorize ownerApprovedEnglishCorrection, issued only after the owner approves the specific correction and 2 blind outside sources confirm it.",
+      "description": "Owner-approved correction of the Sefaria English shown for single Gemara lines, as an overlay. Adds or updates entries in modules/<module>/assets/en_corrections.json (lineId, Sefaria's exact English, corrected English, reason, at least 2 outside sources, approval) and the regenerated learning_data.js. source_store.js and every line's en stay verbatim Sefaria; the app shows the correction marked as ours, and the build fails if Sefaria's text for a listed line changes. Up to 20 daf per PR, every correction confirmed on its own. Requires --authorize ownerApprovedEnglishCorrection, issued only after the owner approves the specific correction and 2 blind outside sources confirm it.",
       "workerRole": "bounded-implementation-worker",
       "escalationRole": "project-lead",
       "lifecycle": "pr",
       "requiresTarget": true,
       "paused": false,
-      "maxBatch": 1,
+      "maxBatch": 20,
       "allowedFiles": [
         "modules/<module>/assets/en_corrections.json",
         "modules/<module>/learning_data.js",
