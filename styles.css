@@ -2387,6 +2387,11 @@ html.on-landing, html.on-landing body {
   transform: translateY(-2px); gap: 12px;
   box-shadow: 0 14px 34px rgba(0,0,0,0.28);
 }
+.lcta-outline {
+  background: transparent; color: inherit;
+  box-shadow: inset 0 0 0 1.5px currentColor;
+}
+.lcta-outline:hover { transform: translateY(-2px); }
 .lcta-ghost {
   color: var(--accent);
   background: transparent;
