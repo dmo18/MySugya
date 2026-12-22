@@ -39,6 +39,7 @@ test('the header names the tractate and nothing spills sideways', async ({ page 
 
 test('the sugya buttons stay on screen, follow the reader and jump', async ({ page }) => {
   await page.goto(DAF('2a'));
+  await expect(page.locator('.sugya').first()).toBeVisible();
   const count = await page.evaluate(() => DAF_CONTENT['2a'].sugyot.length);
   const buttons = page.locator('.sugya-bar .sb-btn');
   await expect(buttons).toHaveCount(count);
@@ -53,6 +54,7 @@ test('the sugya buttons stay on screen, follow the reader and jump', async ({ pa
 
 test('Rashi: a readable button of tap size, one switch for all, and still there without English', async ({ page }) => {
   await page.goto(DAF('2a'));
+  await expect(page.locator('.sugya').first()).toBeVisible();
   const badges = page.locator('.rashi-badge');
   const n = await badges.count();
   expect(n).toBeGreaterThan(1);

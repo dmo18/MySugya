@@ -12,6 +12,7 @@ const appGlobals = {
   // concatenated into one scope by the build / dev shell.
   useTweaks: "readonly",
   groupRashiByLinkedId: "readonly",
+  applyPrintedLineKinds: "readonly",
   buildRashiPassages: "readonly",
 };
 
@@ -71,7 +72,7 @@ export default [
     languageOptions: { globals: appGlobals },
   },
   {
-    files: ["shared/raw_data_view.jsx"],
+    files: ["shared/raw_data_view.jsx", "shared/daf_picker.jsx"],
     languageOptions: { sourceType: "script", globals: { LEARNING_SCHEMA_MAP: "readonly" } },
   },
 ];

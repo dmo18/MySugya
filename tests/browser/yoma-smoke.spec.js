@@ -64,7 +64,8 @@ test.describe('Yoma daf smoke test', () => {
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
     expect(overflow).toBe(false);
 
-    // Design is locked to Mist; a stale dark-mode localStorage entry must not override it.
+    // The theme follows the device or the reader's choice in Display settings;
+    // the retired `mode` entry must not override it.
     await page.addInitScript(() => {
       localStorage.setItem('mysugya:tweaks', JSON.stringify({ mode: 'dark' }));
     });

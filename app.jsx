@@ -28,6 +28,105 @@ function tractatePerek(dafId) {
   const entry = DAF_INDEX.find(d => d.id === dafId);
   return entry ? PERAKIM.find(p => p.n === entry.perek) : PERAKIM[0];
 }
+// ---- One daf at a time ------------------------------------------------------
+// The built site holds each tractate twice: as one complete learning_data.js,
+// and as index.json plus daf/<daf>.json (scripts/split_module_data.mjs). The
+// reader uses the parts when the manifest entry says they exist. ?data=full
+// loads the complete file instead (whole-tractate tests, and a fallback).
+// DAF_PARTS is the loaded index, or null when the complete file was loaded.
+let DAF_PARTS = null;
+
+function modulePartUrl(mod, daf, v, whole = "index") {
+  if (!mod || !/^[a-z0-9_-]+$/.test(mod.id || "")) throw new Error("unsafe module id");
+  if (daf != null && !/^\d+[ab]$/.test(daf)) throw new Error("unsafe daf id");
+  return "modules/" + mod.id + (daf == null ? "/" + whole + ".json" : "/daf/" + daf + ".json") + "?v=" + encodeURIComponent(v);
+}
+
+async function fetchPart(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(url + ": " + res.status);
+  return res.json();
+}
+
+const MODULE_INDEXES = new Map();
+function loadModuleIndex(mod) {
+  if (!MODULE_INDEXES.has(mod.id)) {
+    const p = fetchPart(modulePartUrl(mod, null, mod.split)).then(idx => {
+      if (!idx || idx.format !== 1 || !idx.meta || idx.meta.id !== mod.id || !Array.isArray(idx.dafIndex) || !Array.isArray(idx.perakim) || !idx.dapim) {
+        throw new Error("malformed index for " + mod.id);
+      }
+      return idx;
+    });
+    p.catch(() => MODULE_INDEXES.delete(mod.id)); // a failed download may be tried again
+    MODULE_INDEXES.set(mod.id, p);
+  }
+  return MODULE_INDEXES.get(mod.id);
+}
+
+// Fetches one daf and prepares it for display. Returns null for a daf that has
+// no content. A page opened before a new version went live asks for a key the
+// server no longer has and gets the new file: reload once rather than mix them.
+const DAF_REQUESTS = new Map();
+function loadDafPart(mod, idx, daf) {
+  const want = idx.dapim[daf];
+  if (!want) return Promise.resolve(null);
+  const key = mod.id + ":" + daf;
+  if (!DAF_REQUESTS.has(key)) {
+    // Started inside the promise, so a refused address is a failed download, not a crash.
+    const p = Promise.resolve().then(() => fetchPart(modulePartUrl(mod, daf, want.v))).then(part => {
+      if (!part || part.daf !== daf || !part.content) throw new Error("malformed daf file " + daf);
+      if (part.v !== want.v) {
+        let tried = null;
+        try { tried = sessionStorage.getItem("mysugya:reloaded"); sessionStorage.setItem("mysugya:reloaded", idx.dataVersion + part.v); } catch { tried = "1"; }
+        if (tried !== idx.dataVersion + part.v) { window.location.reload(); return new Promise(() => {}); }
+        throw new Error("daf " + daf + " is from another version");
+      }
+      applyEnCorrections(part.content, part.enCorrections);
+      applyPrintedLineKinds(part.content, part.startKind);
+      return part.content;
+    });
+    p.catch(() => DAF_REQUESTS.delete(key));
+    DAF_REQUESTS.set(key, p);
+  }
+  return DAF_REQUESTS.get(key);
+}
+
+// Makes a daf of the open tractate available in DAF_CONTENT.
+function ensureDaf(daf) {
+  if (!DAF_PARTS || DAF_CONTENT[daf] || !DAF_PARTS.dapim[daf]) return null;
+  const mod = MYSUGYA_MANIFEST.find(m => m.id === TRACTATE_META.id);
+  return loadDafPart(mod, DAF_PARTS, daf).then(content => { DAF_CONTENT[daf] = content; });
+}
+
+// Hebrew text without vowels, by sugya id: only a Hebrew search asks for it.
+function loadModuleWords(mod) {
+  if (!mod.split) return Promise.resolve({});
+  return Promise.resolve().then(() => fetchPart(modulePartUrl(mod, null, mod.split, "words"))).catch(() => ({}));
+}
+
+// What the daf picker lists for a tractate. Without the index (the development
+// shell, a failed download) it still offers every page, by number only.
+async function loadPickerIndex(mod) {
+  if (mod.split) {
+    try {
+      const idx = await loadModuleIndex(mod);
+      return { dafIndex: idx.dafIndex, perakim: idx.perakim, sugyot: Object.fromEntries(Object.entries(idx.dapim).map(([daf, d]) => [daf, d.sugyot])) };
+    } catch (err) { console.warn("[MySugya]", err && err.message); }
+  }
+  if (typeof TRACTATE_META !== "undefined" && TRACTATE_META.id === mod.id) {
+    return {
+      dafIndex: DAF_INDEX, perakim: PERAKIM,
+      sugyot: Object.fromEntries(Object.entries(DAF_CONTENT).map(([daf, c]) => [daf, (c.sugyot || []).map(s => [s.id, (s.display && s.display.title) || ""])])),
+    };
+  }
+  return { dafIndex: genAmudim(mod.dafRange.first, mod.dafRange.last).map(id => ({ id, perek: 1, topic: "" })), perakim: [], sugyot: {} };
+}
+
+function DafPicker(props) {
+  const tools = useMemo(() => ({ loadIndex: loadPickerIndex, loadWords: loadModuleWords, store: LS, gemaraId, hebrewNum }), []);
+  return <window.MySugyaPicker.DafPicker modules={MYSUGYA_MANIFEST} tools={tools} {...props}/>;
+}
+
 function dafEntry(dafId) { return DAF_INDEX.find(d => d.id === dafId); }
 function dafIdx(dafId)   { return DAF_INDEX.findIndex(d => d.id === dafId); }
 
@@ -133,7 +232,7 @@ function SugyaBar({ sugyot, currentIdx }) {
           aria-current={i === currentIdx ? "true" : undefined}
         >
           <span className="sb-num">{i + 1}</span>
-          <span className="sb-label">{sugyaNavLabel(s)}</span>
+          <span className="sb-label">{sugyaNavTitle(s).replace(/^(Mishnah|Gemara):\s*/, "")}</span>
         </button>
       ))}
     </nav>
@@ -1268,41 +1367,18 @@ function escHtml(s) {
 
 // Owner-approved corrections to Sefaria's English for single Gemara lines
 // (TRACTATE_META.enCorrections, built from modules/<id>/assets/en_corrections.json).
-// Applied once at load, before initEnCache, so every view shows the corrected
+// Applied when a daf loads, before it is shown, so every view shows the corrected
 // English. The line keeps Sefaria's wording in enCorrection for the marker.
 // A correction applies only while the line still carries the exact Sefaria
 // text it was written against.
-function applyEnCorrections() {
-  const corr = TRACTATE_META && TRACTATE_META.enCorrections;
+function applyEnCorrections(content, corr) {
   if (!corr || typeof corr !== "object") return;
-  for (const daf of Object.values(DAF_CONTENT)) {
-    for (const sugya of (daf.sugyot || [])) {
-      for (const line of (sugya.lines || [])) {
-        const c = line && Object.prototype.hasOwnProperty.call(corr, line.id) ? corr[line.id] : null;
-        if (c && typeof c.en === "string" && line.en === c.sefariaEn) {
-          line.enCorrection = { sefariaEn: c.sefariaEn, reason: c.reason || "" };
-          line.en = c.en;
-        }
-      }
-    }
-  }
-}
-
-// Mishnah and Gemara labels follow the printed headings: a line from מתני׳ on is
-// Mishnah until גמ׳ opens the Gemara, also across the foot of a page. The stored
-// kind marks only the heading's own line reliably, so a long Mishnah used to read
-// "Gemara" from its second segment on. Applied once at load, before mounting.
-// Lines before the first heading, and any other kind, keep what they carry.
-function applyPrintedLineKinds() {
-  let running = null;
-  const ids = (DAF_INDEX || []).map(d => d.id).filter(id => DAF_CONTENT[id]);
-  for (const id of ids) {
-    for (const sugya of (DAF_CONTENT[id].sugyot || [])) {
-      for (const line of (sugya.lines || [])) {
-        const opening = stripNekudot(stripHtml(line.he || "")).trim();
-        if (/^מתני[׳'’]/.test(opening)) running = "mishna";
-        else if (/^גמ[׳'’]/.test(opening)) running = "gemara";
-        if (running && (line.kind === "mishna" || line.kind === "gemara")) line.kind = running;
+  for (const sugya of (content.sugyot || [])) {
+    for (const line of (sugya.lines || [])) {
+      const c = line && Object.prototype.hasOwnProperty.call(corr, line.id) ? corr[line.id] : null;
+      if (c && typeof c.en === "string" && line.en === c.sefariaEn) {
+        line.enCorrection = { sefariaEn: c.sefariaEn, reason: c.reason || "" };
+        line.en = c.en;
       }
     }
   }
@@ -1319,21 +1395,12 @@ function shownFinalRuling(sugya) {
   return sugya ? sugya.finalRuling : "";
 }
 
-// Pre-process all en: fields once at startup into a Map<raw, linkedHtml>
-// Initialized in s.onload after learning_data.js is available.
-let EN_CACHE = null;
-function initEnCache() {
-  EN_CACHE = new Map();
-  const addStr = s => { if (s && !EN_CACHE.has(s)) EN_CACHE.set(s, linkifyEn(s)); };
-  for (const daf of Object.values(DAF_CONTENT)) {
-    for (const sugya of (daf.sugyot || [])) {
-      if (sugya.nusach)  { addStr(sugya.nusach.ashkenaz); addStr(sugya.nusach.sephardic); }
-      for (const line of (sugya.lines || [])) if (line) addStr(line.en);
-    }
-  }
+// Linked English, by its stored text.
+const EN_CACHE = new Map();
+function enHtml(s) {
+  if (!EN_CACHE.has(s)) EN_CACHE.set(s, linkifyEn(s));
+  return EN_CACHE.get(s);
 }
-
-function enHtml(s) { return EN_CACHE.get(s) ?? linkifyEn(s); }
 
 // =============================================================================
 // SHARE BUTTON
@@ -1381,13 +1448,15 @@ function lineIndex() {
   if (LINE_INDEX) return LINE_INDEX;
   const byId = new Map();
   const bySefariaRef = new Map();
-  for (const [dafId, c] of Object.entries(DAF_CONTENT)) {
-    for (const s of (c.sugyot || [])) {
-      for (const l of (s.lines || [])) {
-        if (!l || !l.id) continue;
-        byId.set(l.id, { daf: s.daf || dafId, vilnaStart: l.vilna_line });
-        if (l.sefaria_ref && !bySefariaRef.has(l.sefaria_ref)) bySefariaRef.set(l.sefaria_ref, l.id);
-      }
+  const add = (id, daf, vilnaStart, sefariaRef) => {
+    byId.set(id, { daf, vilnaStart });
+    if (sefariaRef && !bySefariaRef.has(sefariaRef)) bySefariaRef.set(sefariaRef, id);
+  };
+  if (DAF_PARTS) {
+    for (const [dafId, d] of Object.entries(DAF_PARTS.dapim)) for (const [id, vl, ref] of d.lines) add(id, dafId, vl, ref);
+  } else {
+    for (const [dafId, c] of Object.entries(DAF_CONTENT)) {
+      for (const s of (c.sugyot || [])) for (const l of (s.lines || [])) if (l && l.id) add(l.id, s.daf || dafId, l.vilna_line, l.sefaria_ref);
     }
   }
   LINE_INDEX = { byId, bySefariaRef };
@@ -1554,7 +1623,44 @@ function sugyaHref(r) {
 // AT A GLANCE: the few fields a learner needs before reading the source.
 // Prerequisites, the short summary, the question, the takeaway and the
 // bottom line (only when it passed the ruling audit, see shownFinalRuling).
-function SugyaOverview({ sugya }) {
+// The image of a sugya, when the build lists one (TRACTATE_META.sugyaImages,
+// from modules/<id>/assets/images/images.json: approved images only).
+function sugyaImage(sugyaId) {
+  const all = typeof TRACTATE_META !== "undefined" && TRACTATE_META && TRACTATE_META.sugyaImages;
+  const img = all && Object.prototype.hasOwnProperty.call(all, sugyaId) ? all[sugyaId] : null;
+  if (!img || !/^[a-z0-9-]+\.(webp|png|jpg)$/.test(img.file || "")) return null;
+  return { ...img, src: "modules/" + TRACTATE_META.id + "/assets/images/" + img.file + (img.v ? "?v=" + encodeURIComponent(img.v) : "") };
+}
+
+function SugyaImage({ image }) {
+  const [open, setOpen] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const dialogRef = useRef(null);
+  useEffect(() => {
+    const d = dialogRef.current;
+    if (open && d && !d.open) d.showModal();
+  }, [open]);
+  if (failed) return null;
+  return (
+    <figure className="sugya-figure">
+      <button type="button" className="sugya-figure-open" onClick={() => setOpen(true)} aria-label={"Enlarge image: " + image.alt}>
+        <img src={image.src} alt={image.alt} width={image.width} height={image.height}
+          loading="lazy" decoding="async" onError={() => setFailed(true)}/>
+        <span className="sugya-figure-hint" aria-hidden="true">Tap to enlarge</span>
+      </button>
+      {open && (
+        <dialog ref={dialogRef} className="sugya-lightbox" onClose={() => setOpen(false)} onClick={() => dialogRef.current?.close()}>
+          <img src={image.src} alt={image.alt}/>
+          <button type="button" className="sugya-lightbox-close" autoFocus aria-label="Close image">×</button>
+        </dialog>
+      )}
+    </figure>
+  );
+}
+
+// What the reader meets before the text: the question alone. Everything else
+// about the sugya folds into one line, so the Gemara starts soon after the title.
+function SugyaOverview({ sugya, oneLine, topicTags }) {
   const learning = sugya.learning || {};
   const display = sugya.display || {};
   const shortSummary = typeof display.shortSummary === "string" ? display.shortSummary.trim() : "";
@@ -1563,61 +1669,78 @@ function SugyaOverview({ sugya }) {
   const { learnerQuestion, takeaway } = learning;
   const hasTakeaway = !!(takeaway && takeaway.text);
   const ruling = (shownFinalRuling(sugya) || "").trim();
-  if (!shortSummary && !prereqs.length && !learnFirst.length && !learnerQuestion && !hasTakeaway && !ruling) return null;
+  const parts = [
+    (prereqs.length > 0 || learnFirst.length > 0) && "background",
+    (oneLine || shortSummary) && "summary",
+    hasTakeaway && "takeaway",
+    ruling && "bottom line",
+    topicTags.length > 0 && "topics",
+  ].filter(Boolean);
+  if (!learnerQuestion && !parts.length) return null;
+  const foldLabel = parts.join(", ");
   return (
     <section className="sg-overview" aria-label="At a glance">
-      {(prereqs.length > 0 || learnFirst.length > 0) && (
-        <div className="sg-prereq learn-prereq">
-          <span className="learn-label">Before you start</span>
-          {prereqs.length > 0 && (
-            <ul className="learn-list" data-field="prerequisiteKnowledge">
-              {prereqs.map((p, i) => <li key={i}>{p}</li>)}
-            </ul>
-          )}
-          {learnFirst.length > 0 && (
-            <ul className="learn-list learn-first" data-field="requiresUnderstanding">
-              {learnFirst.map(r => (
-                <li key={r.id}>
-                  <span className="learn-first-lead">Learn first: </span>
-                  <a data-sugya-id={r.id} href={sugyaHref(r)}>
-                    <span className="related-daf">{TRACTATE_META.title} {r.daf}</span> {r.title}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
+      {learnerQuestion && (
+        <div className="sg-question">
+          <span className="learn-label">The question</span>
+          <p className="learn-q">{learnerQuestion}</p>
         </div>
       )}
-      {shortSummary && (
-        <div className="sg-lead">
-          <span className="learn-label">In short</span>
-          <p data-field="display.shortSummary">{shortSummary}</p>
-        </div>
-      )}
-      {(learnerQuestion || hasTakeaway) && (
-        <div className="sg-overview-grid">
-          {learnerQuestion && (
-            <div className="sg-card sg-question">
-              <span className="learn-label">The question</span>
-              <p className="learn-q">{learnerQuestion}</p>
-            </div>
-          )}
-          {hasTakeaway && (
-            <div className="sg-card learn-takeaway">
-              <span className="learn-label">
-                Takeaway
-                {takeaway.type && <span className="learn-kind" data-field="learning.takeaway.type" data-value={takeaway.type}>{humanizeSlug(takeaway.type)}</span>}
-              </span>
-              <p>{takeaway.text}</p>
-            </div>
-          )}
-        </div>
-      )}
-      {ruling && (
-        <div className="learn-ruling sg-ruling">
-          <span className="learn-label">Bottom line</span>
-          <p>{ruling}</p>
-        </div>
+      {parts.length > 0 && (
+        <details className="sg-more">
+          <summary>{foldLabel.charAt(0).toUpperCase() + foldLabel.slice(1)}</summary>
+          <div className="sg-more-body">
+            {(prereqs.length > 0 || learnFirst.length > 0) && (
+              <div className="sg-prereq learn-prereq">
+                <span className="learn-label">Before you start</span>
+                {prereqs.length > 0 && (
+                  <ul className="learn-list" data-field="prerequisiteKnowledge">
+                    {prereqs.map((p, i) => <li key={i}>{p}</li>)}
+                  </ul>
+                )}
+                {learnFirst.length > 0 && (
+                  <ul className="learn-list learn-first" data-field="requiresUnderstanding">
+                    {learnFirst.map(r => (
+                      <li key={r.id}>
+                        <span className="learn-first-lead">Learn first: </span>
+                        <a data-sugya-id={r.id} href={sugyaHref(r)}>
+                          <span className="related-daf">{TRACTATE_META.title} {r.daf}</span> {r.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            )}
+            {oneLine && <p className="sugya-one-line">{oneLine}</p>}
+            {shortSummary && (
+              <div className="sg-lead">
+                <span className="learn-label">In short</span>
+                <p data-field="display.shortSummary">{shortSummary}</p>
+              </div>
+            )}
+            {hasTakeaway && (
+              <div className="sg-card learn-takeaway">
+                <span className="learn-label">
+                  Takeaway
+                  {takeaway.type && <span className="learn-kind" data-field="learning.takeaway.type" data-value={takeaway.type}>{humanizeSlug(takeaway.type)}</span>}
+                </span>
+                <p>{takeaway.text}</p>
+              </div>
+            )}
+            {ruling && (
+              <div className="learn-ruling sg-ruling">
+                <span className="learn-label">Bottom line</span>
+                <p>{ruling}</p>
+              </div>
+            )}
+            {topicTags.length > 0 && (
+              <ul className="sugya-tags" data-field="topicTags" aria-label="Topics">
+                {topicTags.map(t => <li key={t} className="sugya-tag" data-value={t}>{humanizeSlug(t)}</li>)}
+              </ul>
+            )}
+          </div>
+        </details>
       )}
     </section>
   );
@@ -1663,7 +1786,7 @@ function StudyPanel({ sugya, title }) {
     { id: "steps", label: "Argument", count: steps.length },
     { id: "mistakes", label: "Mistakes", count: mistakes.length + (learningBlocker ? 1 : 0) },
     { id: "quiz", label: "Quiz", count: quizItems.length, has: !!hint },
-    { id: "visuals", label: "Visuals", count: scenes.length, has: !!sugya.image },
+    { id: "visuals", label: "Visuals", count: scenes.length },
     { id: "related", label: "See also", count: related.length, has: nusach.length > 0 },
   ].filter(t => t.has || t.count > 0);
   if (!tabs.length) return null;
@@ -1815,14 +1938,9 @@ function StudyPanel({ sugya, title }) {
         </div>
       )}
 
-      {(scenes.length > 0 || sugya.image) && (
+      {scenes.length > 0 && (
         <div className="sg-panel sg-panel-visuals" data-panel="visuals" hidden={!shown("visuals")}>
           {active === "all" && <h4 className="sg-panel-title">Visual elements</h4>}
-          {sugya.image && (
-            <div className="sugya-image">
-              <img src={`assets/generated-images/${sugya.image}`} alt={sugya.image_alt || title} className="sugya-infographic" loading="lazy" />
-            </div>
-          )}
           {scenes.length > 0 && (
             <div className="scenes-list">
               {scenes.map((s, i) => (
@@ -1887,6 +2005,8 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLine
   const titleIsFallback = !display.title;
   const title    = display.title  || deriveFallbackTitle(display, learning);
 
+  const image = sugyaImage(sugya.id);
+
   const difficulty = typeof sugya.difficulty === "string" ? sugya.difficulty.trim() : "";
   const topicTags = useMemo(() => {
     const seen = new Set();
@@ -1922,26 +2042,18 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLine
             </p>
           )}
 
-          {oneLine && <p className="sugya-one-line">{oneLine}</p>}
-
-          {(difficulty || topicTags.length > 0) && (
+          {difficulty && (
             <div className="sugya-meta">
-              {difficulty && (
-                <span className={"sugya-level sugya-level--" + difficulty} data-field="difficulty" data-value={difficulty}
-                  title="Intended learner level for this sugya">
-                  {DIFFICULTY_LABELS[difficulty] || humanizeSlug(difficulty)}
-                </span>
-              )}
-              {topicTags.length > 0 && (
-                <ul className="sugya-tags" data-field="topicTags" aria-label="Topics">
-                  {topicTags.map(t => <li key={t} className="sugya-tag" data-value={t}>{humanizeSlug(t)}</li>)}
-                </ul>
-              )}
+              <span className={"sugya-level sugya-level--" + difficulty} data-field="difficulty" data-value={difficulty}
+                title="Intended learner level for this sugya">
+                {DIFFICULTY_LABELS[difficulty] || humanizeSlug(difficulty)}
+              </span>
             </div>
           )}
         </header>
 
-        <SugyaOverview sugya={sugya} />
+        {image && <SugyaImage key={image.src} image={image} />}
+        <SugyaOverview sugya={sugya} oneLine={oneLine} topicTags={topicTags} />
 
         <div className="lines">
           {sugya.lines.filter(Boolean).map((line, i) => {
@@ -2053,7 +2165,9 @@ function resolveRelatedSugyot(ids, selfId) {
   if (!Array.isArray(ids) || !ids.length) return [];
   if (!SUGYA_BY_ID) {
     SUGYA_BY_ID = new Map();
-    for (const [dafId, c] of Object.entries(DAF_CONTENT)) {
+    if (DAF_PARTS) {
+      for (const [dafId, d] of Object.entries(DAF_PARTS.dapim)) for (const [id, title] of d.sugyot) SUGYA_BY_ID.set(id, { id, daf: dafId, title });
+    } else for (const [dafId, c] of Object.entries(DAF_CONTENT)) {
       for (const s of (c.sugyot || [])) SUGYA_BY_ID.set(s.id, { id: s.id, daf: s.daf || dafId, title: sugyaNavTitle(s) });
     }
   }
@@ -2272,141 +2386,7 @@ function FootNav({ daf, onSelect }) {
 // =============================================================================
 // JUMP MODAL — command-palette
 // =============================================================================
-function JumpModal({ open, onClose, currentDaf, bookmarks, completed, onSelect }) {
-  const [q, setQ] = useState("");
-  const [focusIdx, setFocusIdx] = useState(0);
-  const inputRef = useRef(null);
-  const modalRef = useRef(null);
-  const prevFocusRef = useRef(null);
-
-  useEffect(() => {
-    if (!open) return;
-    prevFocusRef.current = document.activeElement;
-    return () => {
-      const el = prevFocusRef.current;
-      if (el && document.contains(el) && typeof el.focus === "function") el.focus();
-    };
-  }, [open]);
-
-  useEffect(() => {
-    if (open) {
-      setQ("");
-      const idx = DAF_INDEX.findIndex(d => d.id === currentDaf);
-      setFocusIdx(idx >= 0 ? idx : 0);
-      setTimeout(() => {
-        inputRef.current?.focus();
-        document.querySelector(".modal-row.is-active")?.scrollIntoView({ block: "center", behavior: "instant" });
-      }, 30);
-    }
-  }, [open, currentDaf]);
-
-  const filtered = useMemo(() => {
-    if (!q.trim()) return DAF_INDEX;
-    const Q = q.trim().toLowerCase();
-    return DAF_INDEX.filter(d => {
-      return d.id.toLowerCase().includes(Q)
-          || d.topic.toLowerCase().includes(Q)
-          || ("perek " + d.perek).includes(Q);
-    });
-  }, [q]);
-
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e) => {
-      if (e.key === "Escape") { onClose(); }
-      else if (e.key === "ArrowDown") { e.preventDefault(); setFocusIdx(i => Math.min(i + 1, filtered.length - 1)); }
-      else if (e.key === "ArrowUp")   { e.preventDefault(); setFocusIdx(i => Math.max(i - 1, 0)); }
-      else if (e.key === "Enter") {
-        const pick = filtered[focusIdx];
-        if (pick) { onSelect(pick.id); onClose(); }
-      } else if (e.key === "Tab") {
-        const focusable = modalRef.current?.querySelectorAll(
-          'button:not([disabled]),input:not([disabled]),[tabindex]:not([tabindex="-1"])'
-        );
-        if (!focusable?.length) { e.preventDefault(); return; }
-        const first = focusable[0], last = focusable[focusable.length - 1];
-        if (e.shiftKey) {
-          if (document.activeElement === first) { e.preventDefault(); last.focus(); }
-        } else {
-          if (document.activeElement === last) { e.preventDefault(); first.focus(); }
-        }
-      }
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [open, filtered, focusIdx, onClose, onSelect]);
-
-  if (!open) return null;
-
-  // Group by perek
-  const byPerek = {};
-  filtered.forEach(d => {
-    (byPerek[d.perek] = byPerek[d.perek] || []).push(d);
-  });
-
-  let row = 0;
-  return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div ref={modalRef} className="modal" role="dialog" aria-modal="true" aria-label="Jump to daf" onClick={e => e.stopPropagation()}>
-        <div className="modal-search">
-          <Icons.Search/>
-          <input
-            ref={inputRef}
-            value={q}
-            onChange={e => { setQ(e.target.value); setFocusIdx(0); }}
-            placeholder="Daf number or topic"
-            aria-label="Search daf by number or topic"
-          />
-          <span className="esc">esc</span>
-        </div>
-        <div className="modal-list">
-          {Object.keys(byPerek).map(pn => {
-            const perek = PEREK_BY_N[pn];
-            return (
-              <div key={pn}>
-                <div className="modal-perek">Perek {pn}</div>
-                {byPerek[pn].map(d => {
-                  const myRow = row++;
-                  const isActive = d.id === currentDaf;
-                  const isFocused = myRow === focusIdx;
-                  const isBm = bookmarks.includes(d.id);
-                  const isDone = completed.includes(d.id);
-                  return (
-                    <button
-                      key={d.id}
-                      className={"modal-row" + (isActive ? " is-active" : "") + (isFocused ? " is-focused" : "")}
-                      onClick={() => { onSelect(d.id); onClose(); }}
-                      onMouseEnter={() => setFocusIdx(myRow)}
-                    >
-                      <span className="n">{TRACTATE_META.title} {d.id} <span className="n-he" lang="he" translate="no" dir="rtl">{gemaraId(d.id)}</span></span>
-                      <span className="t">{d.topic}</span>
-                      <span className="badges">
-                        {isBm && <span className="badge bm">★</span>}
-                        {isDone && <span className="badge done">✓</span>}
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-            );
-          })}
-          {filtered.length === 0 && (
-            <div style={{padding: "24px 14px", color: "var(--ink-mute)", fontSize: "0.9rem", textAlign: "center"}}>
-              No amudim match — try a different search.
-            </div>
-          )}
-        </div>
-      </div>
-    </div>
-  );
-}
-
 // Initialized in s.onload after learning_data.js is available.
-let PEREK_BY_N = null;
-function initPerekByN() {
-  PEREK_BY_N = PERAKIM.reduce((acc, p) => { acc[p.n] = p; return acc; }, {});
-}
-
 // =============================================================================
 // APP
 // =============================================================================
@@ -2422,6 +2402,7 @@ function sugyaIdFromHash(daf) {
   let id = "";
   try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { return null; }
   if (!id) return null;
+  if (DAF_PARTS) return DAF_PARTS.dapim[daf]?.sugyot.some(s => s[0] === id) ? id : null;
   const sugyot = (DAF_CONTENT[daf] && DAF_CONTENT[daf].sugyot) || [];
   return sugyot.some(s => s.id === id) ? id : null;
 }
@@ -2441,12 +2422,12 @@ function syncUrlDaf(daf, push = false) {
 
 function App() {
   const normalizeDaf = useCallback((daf) => (
-    DAF_INDEX.some(d => d.id === daf) ? daf : DAF_INDEX[0].id
+    DAF_INDEX.some(d => d.id === daf) ? daf : (DAF_INDEX.find(d => d.status !== "title") || DAF_INDEX[0]).id
   ), []);
 
   // Persistent state
   const [currentDaf, setCurrentDaf] = useState(() =>
-    normalizeDaf(initialDafFromUrl() || LS.get(TRACTATE_META.id + ":lastDaf", "1a"))
+    normalizeDaf(initialDafFromUrl() || LS.get(TRACTATE_META.id + ":lastDaf", null))
   );
   const [bookmarks, setBookmarks]   = useState(() => LS.get(TRACTATE_META.id + ":bookmarks", []));
   const [completed, setCompleted]   = useState(() => LS.get(TRACTATE_META.id + ":completed", []));
@@ -2479,8 +2460,33 @@ function App() {
 
   useEffect(() => { setScrollPct(0); setCurrentSugyaIdx(0); }, [currentDaf]);
 
+  const content = DAF_CONTENT[currentDaf];
+
+  // Download the daf on screen, then its neighbours, so turning the page is
+  // instant. `dafLoad` only redraws; the content itself lives in DAF_CONTENT.
+  const [dafLoad, setDafLoad] = useState({ daf: null, failed: false, n: 0 });
+  const waiting = !content && !!(DAF_PARTS && DAF_PARTS.dapim[currentDaf]);
+  useEffect(() => {
+    let alive = true;
+    const neighbours = () => {
+      const i = dafIdx(currentDaf);
+      for (const d of [DAF_INDEX[i + 1], DAF_INDEX[i - 1]]) { const p = d && ensureDaf(d.id); if (p) p.catch(() => {}); }
+    };
+    const p = ensureDaf(currentDaf);
+    if (!p) { neighbours(); return; }
+    p.then(() => { if (alive) { setDafLoad(s => ({ ...s, daf: currentDaf, failed: false, n: s.n + 1 })); neighbours(); } },
+      err => { console.warn("[MySugya]", err && err.message); if (alive) setDafLoad(s => ({ ...s, daf: currentDaf, failed: true, n: s.n + 1 })); });
+    return () => { alive = false; };
+  }, [currentDaf, dafLoad.retry]);
+  const loadFailed = waiting && dafLoad.daf === currentDaf && dafLoad.failed;
+
   // localStorage syncs
   useEffect(() => { LS.set(TRACTATE_META.id + ":lastDaf", currentDaf); syncUrlDaf(currentDaf); }, [currentDaf]);
+  // For "Continue" on the home page: the page opened last, in any tractate.
+  const sugyaCount = content?.sugyot?.length || 0;
+  useEffect(() => {
+    if (sugyaCount) LS.set("mysugya:last", { module: TRACTATE_META.id, daf: currentDaf, sugya: currentSugyaIdx + 1, of: sugyaCount, at: Date.now() });
+  }, [currentDaf, currentSugyaIdx, sugyaCount]);
   useEffect(() => { LS.set("mysugya:tweaks", tweaks); }, [tweaks]);
   useEffect(() => { LS.set(TRACTATE_META.id + ":bookmarks", bookmarks); }, [bookmarks]);
   useEffect(() => { LS.set(TRACTATE_META.id + ":completed", completed); }, [completed]);
@@ -2489,6 +2495,7 @@ function App() {
   // saved position: the sugya is rendered by React after the browser's own
   // hash scroll has already run, so scroll to it explicitly.
   useEffect(() => {
+    if (waiting) return;
     const saved = LS.get(TRACTATE_META.id + ":scroll:" + currentDaf, 0);
     const target = sugyaIdFromHash(currentDaf);
     requestAnimationFrame(() => {
@@ -2505,9 +2512,18 @@ function App() {
     };
     window.addEventListener("scroll", onScroll);
     return () => { window.removeEventListener("scroll", onScroll); clearTimeout(timer); };
-  }, [currentDaf]);
+  }, [currentDaf, waiting]);
 
-  // Font sizes applied to <html>; mode/accent are locked to Mist+Gold via html attributes.
+  // Theme: follows the device unless the reader chose one in Display settings.
+  useEffect(() => {
+    applyTheme(tweaks.theme);
+    if (!DARK_QUERY || tweaks.theme === "dark" || tweaks.theme === "light") return;
+    const onChange = () => applyTheme(tweaks.theme);
+    DARK_QUERY.addEventListener("change", onChange);
+    return () => DARK_QUERY.removeEventListener("change", onChange);
+  }, [tweaks.theme]);
+
+  // Font sizes applied to <html>.
   useEffect(() => {
     const root = document.documentElement;
     root.style.setProperty("--fs-hebrew",  tweaks.fontSizeHe + "rem");
@@ -2539,7 +2555,6 @@ function App() {
 
   const entry = dafEntry(currentDaf);
   const perek = PERAKIM.find(p => p.n === entry.perek) || PERAKIM[0];
-  const content = DAF_CONTENT[currentDaf];
 
   const isBookmarked = bookmarks.includes(currentDaf);
   const isCompleted  = completed.includes(currentDaf);
@@ -2552,6 +2567,17 @@ function App() {
     const next = normalizeDaf(id);
     if (next !== currentDaf) { syncUrlDaf(next, true); setCurrentDaf(next); }
     window.scrollTo({top: 0, behavior: "auto"});
+  };
+  const closeJump = useCallback(() => setJumpOpen(false), []);
+  // A choice in the daf picker takes over the history step the picker made,
+  // so Back returns to the daf the reader came from.
+  const onPick = (mod, daf, sugyaId) => {
+    const url = "?module=" + mod.id + "&daf=" + daf + (sugyaId ? "#" + encodeURIComponent(sugyaId) : "");
+    if (mod.id !== TRACTATE_META.id) { window.location.replace(url); return; }
+    setJumpOpen(false);
+    history.replaceState({}, "", url);
+    if (daf !== currentDaf) { setCurrentDaf(daf); if (!sugyaId) window.scrollTo({ top: 0, behavior: "auto" }); }
+    else if (sugyaId) document.getElementById(sugyaId)?.scrollIntoView();
   };
   const goPrev = () => {
     const i = dafIdx(currentDaf);
@@ -2638,6 +2664,16 @@ function App() {
             ) : renderedSugyot}
             <Glossary items={content.glossary}/>
           </>
+        ) : waiting ? (
+          <div className="daf-loading" role="status">
+            <h1 className="daf-title-en">{TRACTATE_META.title} {currentDaf}</h1>
+            {loadFailed ? (
+              <>
+                <p>This daf did not load. Check your connection.</p>
+                <button type="button" className="all-rashi-btn" onClick={() => setDafLoad(s => ({ daf: null, failed: false, n: s.n + 1, retry: s.n + 1 }))}>Try again</button>
+              </>
+            ) : <p>Loading the daf…</p>}
+          </div>
         ) : (
           <PlaceholderDaf daf={currentDaf} perek={perek}/>
         )}
@@ -2645,14 +2681,7 @@ function App() {
         <FootNav daf={currentDaf} onSelect={onSelect}/>
       </main>
 
-      <JumpModal
-        open={jumpOpen}
-        onClose={() => setJumpOpen(false)}
-        currentDaf={currentDaf}
-        bookmarks={bookmarks}
-        completed={completed}
-        onSelect={onSelect}
-      />
+      <DafPicker open={jumpOpen} moduleId={TRACTATE_META.id} currentDaf={currentDaf} onClose={closeJump} onPick={onPick}/>
 
       {tweaks.pipDots && <SugyaPipDots sugyot={content?.sugyot} currentIdx={currentSugyaIdx}/>}
       {tweaks.bottomDock && <BottomDock sugyot={content?.sugyot} currentIdx={currentSugyaIdx}/>}
@@ -2671,6 +2700,7 @@ function App() {
 // =============================================================================
 
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "theme": "auto",
   "fontSizeHe": 1.4,
   "fontSizeEn": 1.0,
   "nekudot": true,
@@ -2692,7 +2722,11 @@ function MySugyaTweaksPanel({ tweaks, setTweak }) {
   const reset = () => setTweak(TWEAK_DEFAULTS);
   return (
     <TweaksPanel title="Display settings">
-      <TweakSection label="Typography">
+      <TweakSection label="Theme">
+        <TweakRadio label="Colors" value={tweaks.theme} options={[{ value: "auto", label: "Device" }, { value: "light", label: "Light" }, { value: "dark", label: "Dark" }]} onChange={v => setTweak("theme", v)}/>
+      </TweakSection>
+
+      <TweakSection label="Text size">
         <TweakSlider
           label="Hebrew size"
           value={tweaks.fontSizeHe}
@@ -2740,15 +2774,6 @@ function MySugyaTweaksPanel({ tweaks, setTweak }) {
 // LANDING PAGE — shown when no ?module= param is present
 // =============================================================================
 
-const SEDER_LABELS = {
-  Moed:    { he: "מוֹעֵד",    en: "Festivals" },
-  Nashim:  { he: "נָשִׁים",   en: "Women" },
-  Nezikin: { he: "נְזִיקִין", en: "Damages" },
-  Zeraim:  { he: "זְרָעִים",  en: "Seeds" },
-  Kodashim:{ he: "קֳדָשִׁים", en: "Holy Things" },
-  Taharot: { he: "טָהֳרוֹת",  en: "Purities" },
-};
-
 // ----- scroll reveal (fade + rise when scrolled into view) ----------------
 function Reveal({ children, className, delay, tag }) {
   const ref = useRef(null);
@@ -2768,48 +2793,12 @@ function Reveal({ children, className, delay, tag }) {
   return (
     <Tag
       ref={ref}
-      className={"reveal" + (className ? " " + className : "")}
+      className={"fade-up" + (className ? " " + className : "")}
       data-shown={shown ? "1" : "0"}
       style={delay ? { transitionDelay: delay + "ms" } : undefined}
     >
       {children}
     </Tag>
-  );
-}
-
-// ----- count-up stat (animates when scrolled into view) -------------------
-function CountUpStat({ value, label, suffix }) {
-  const ref = useRef(null);
-  const [n, setN] = useState(0);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) { setN(value); return; }
-    let fired = false;
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(en => {
-        if (en.isIntersecting && !fired) {
-          fired = true;
-          const dur = 1200, t0 = performance.now();
-          const tick = (t) => {
-            const p = Math.min(1, (t - t0) / dur);
-            const eased = 1 - Math.pow(1 - p, 3);
-            setN(Math.round(value * eased));
-            if (p < 1) requestAnimationFrame(tick);
-          };
-          requestAnimationFrame(tick);
-        }
-      });
-    }, { threshold: 0.4 });
-    io.observe(el);
-    return () => io.disconnect();
-  }, [value]);
-  return (
-    <div ref={ref} className="lsg-item">
-      <span className="lsg-num">{n.toLocaleString()}{suffix || ""}</span>
-      <span className="lsg-label">{label}</span>
-    </div>
   );
 }
 
@@ -3247,6 +3236,23 @@ function readModuleGlobals() {
   };
 }
 
+function dafOfTheDay(ids) { return ids[Math.floor(Date.now() / 86400000) % ids.length]; }
+
+// What the home page needs of one tractate: its index and today's daf. Without
+// the parts (the development shell) the complete file serves.
+async function loadHomeData(mod) {
+  if (!mod.split) { await loadModuleData(mod); return readModuleGlobals(); }
+  const idx = await loadModuleIndex(mod);
+  const full = idx.meta.fullyStructured && idx.meta.fullyStructured.length ? idx.meta.fullyStructured : Object.keys(idx.dapim);
+  const ids = full.filter(id => idx.dapim[id] && idx.dapim[id].sugyot.length);
+  if (!ids.length) return null;
+  const daf = dafOfTheDay(ids);
+  return {
+    meta: { ...idx.meta, fullyStructured: [daf] }, perakim: idx.perakim, dafIndex: idx.dafIndex,
+    dafContent: { [daf]: await loadDafPart(mod, idx, daf) }, counts: idx.counts, enrichedCount: ids.length,
+  };
+}
+
 // Pick the daf of the day deterministically, plus useful sample sugyot.
 function deriveFeatured(g) {
   if (!g || !g.dafContent || !g.meta) return null;
@@ -3255,121 +3261,18 @@ function deriveFeatured(g) {
     ? g.meta.fullyStructured
     : Object.keys(dc)).filter(id => dc[id] && dc[id].sugyot && dc[id].sugyot.length);
   if (!enriched.length) return null;
-  const epochDay = Math.floor(Date.now() / 86400000);
-  const dafId = enriched[epochDay % enriched.length];
+  const dafId = dafOfTheDay(enriched);
   const daf = dc[dafId];
   const sugyot = daf.sugyot || [];
   const heroSugya = sugyot.find(s => (s.lines || []).some(l => l.he)) || sugyot[0] || null;
   const flowSugya = sugyot.find(s => s.argumentFlow && s.argumentFlow.length >= 3) || heroSugya;
   // generic corpus counts
-  let sugyaCount = 0, rashiCount = 0;
-  for (const id of Object.keys(dc)) {
-    const d = dc[id];
-    if (d.sugyot) sugyaCount += d.sugyot.length;
-    if (d.rashiLines) rashiCount += d.rashiLines.length;
+  let { sugyot: sugyaCount, rashiLines: rashiCount } = g.counts || { sugyot: 0, rashiLines: 0 };
+  if (!g.counts) for (const d of Object.values(dc)) {
+    sugyaCount += (d.sugyot || []).length;
+    rashiCount += (d.rashiLines || []).length;
   }
-  return { dafId, daf, heroSugya, flowSugya, meta: g.meta, sugyaCount, rashiCount, enrichedCount: enriched.length };
-}
-
-// ----- Command bar: jump to any daf in any tractate -----------------------
-function CommandBar({ open, onClose }) {
-  const [q, setQ] = useState("");
-  const [sel, setSel] = useState(0);
-  const inputRef = useRef(null);
-  const panelRef = useRef(null);
-  const prevFocusRef = useRef(null);
-
-  const entries = useMemo(() => {
-    const list = [];
-    MYSUGYA_MANIFEST.forEach(mod => {
-      genAmudim(mod.dafRange.first, mod.dafRange.last).forEach(daf => {
-        list.push({ mod, daf, label: mod.title + " " + daf, he: mod.title_he });
-      });
-    });
-    return list;
-  }, []);
-
-  const results = useMemo(() => {
-    const term = q.trim().toLowerCase();
-    if (!term) return entries.slice(0, 8);
-    const toks = term.split(/\s+/);
-    return entries.filter(e => {
-      const hay = (e.mod.title + " " + e.daf + " " + e.mod.id).toLowerCase();
-      return toks.every(t => hay.includes(t));
-    }).slice(0, 8);
-  }, [q, entries]);
-
-  useEffect(() => { setSel(0); }, [q]);
-  useEffect(() => { if (open && inputRef.current) inputRef.current.focus(); }, [open]);
-
-  useEffect(() => {
-    if (!open) return;
-    prevFocusRef.current = document.activeElement;
-    return () => {
-      const el = prevFocusRef.current;
-      if (el && document.contains(el) && typeof el.focus === "function") el.focus();
-    };
-  }, [open]);
-
-  const go = (e) => { if (e) window.location.href = "?module=" + e.mod.id + "&daf=" + e.daf; };
-  const onKey = (ev) => {
-    if (ev.key === "Escape") { onClose(); }
-    else if (ev.key === "ArrowDown") { ev.preventDefault(); setSel(s => Math.min(results.length - 1, s + 1)); }
-    else if (ev.key === "ArrowUp") { ev.preventDefault(); setSel(s => Math.max(0, s - 1)); }
-    else if (ev.key === "Enter") { ev.preventDefault(); go(results[sel]); }
-    else if (ev.key === "Tab") {
-      const focusable = panelRef.current?.querySelectorAll(
-        'button:not([disabled]),input:not([disabled]),[tabindex]:not([tabindex="-1"])'
-      );
-      if (!focusable?.length) { ev.preventDefault(); return; }
-      const first = focusable[0], last = focusable[focusable.length - 1];
-      if (ev.shiftKey) {
-        if (document.activeElement === first) { ev.preventDefault(); last.focus(); }
-      } else {
-        if (document.activeElement === last) { ev.preventDefault(); first.focus(); }
-      }
-    }
-  };
-
-  if (!open) return null;
-  return (
-    <div className="cmd-overlay" onClick={onClose}>
-      <div ref={panelRef} className="cmd-panel" onClick={e => e.stopPropagation()} role="dialog" aria-label="Jump to a daf">
-        <div className="cmd-input-row">
-          <span className="cmd-icon" aria-hidden="true">⌕</span>
-          <input
-            ref={inputRef}
-            className="cmd-input"
-            placeholder="Jump to any daf -  try &quot;Yoma 28b&quot;"
-            value={q}
-            onChange={e => setQ(e.target.value)}
-            onKeyDown={onKey}
-            aria-label="Search for a daf"
-          />
-          <kbd className="cmd-kbd">esc</kbd>
-        </div>
-        <ul className="cmd-list">
-          {results.length ? results.map((e, i) => (
-            <li key={e.mod.id + e.daf}>
-              <button
-                type="button"
-                className="cmd-item"
-                data-sel={i === sel ? "1" : "0"}
-                onMouseEnter={() => setSel(i)}
-                onClick={() => go(e)}
-              >
-                <span className="cmd-item-he" lang="he" translate="no" dir="rtl">{e.he}</span>
-                <span className="cmd-item-main">{e.mod.title} <strong>{e.daf}</strong></span>
-                <span className="cmd-item-go" aria-hidden="true">↵</span>
-              </button>
-            </li>
-          )) : (
-            <li className="cmd-empty">No daf matches "{q}"</li>
-          )}
-        </ul>
-      </div>
-    </div>
-  );
+  return { dafId, daf, heroSugya, flowSugya, meta: g.meta, sugyaCount, rashiCount, enrichedCount: g.enrichedCount || enriched.length };
 }
 
 // ----- Daf of the Day -----------------------------------------------------
@@ -3406,116 +3309,6 @@ function DafOfDay({ featured }) {
         <span className="dotd-cta">Study this daf <span aria-hidden="true">→</span></span>
       </div>
     </a>
-  );
-}
-
-// ----- Peek inside: scroll-driven layer reveal of a real sugya ------------
-const PEEK_STAGES = ["Hebrew", "English", "Rashi", "Argument"];
-function PeekInside({ featured }) {
-  const sectionRef = useRef(null);
-  const [stage, setStage] = useState(0);
-  useEffect(() => {
-    const el = sectionRef.current;
-    if (!el) return;
-    let raf = 0;
-    const onScroll = () => {
-      if (raf) return;
-      raf = requestAnimationFrame(() => {
-        raf = 0;
-        const r = el.getBoundingClientRect();
-        const vh = window.innerHeight || 800;
-        const total = r.height - vh;
-        const progressed = Math.min(1, Math.max(0, -r.top / (total || 1)));
-        setStage(Math.min(PEEK_STAGES.length - 1, Math.floor(progressed * PEEK_STAGES.length * 0.999)));
-      });
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-    return () => window.removeEventListener("scroll", onScroll);
-  }, [featured]);
-
-  const sugya = featured && featured.heroSugya;
-  const lines = sugya ? (sugya.lines || []).filter(l => l.he).slice(0, 3) : [];
-  const rashi = featured && featured.daf && (featured.daf.rashiLines || []).find(r => r.he);
-  const steps = sugya && sugya.argumentFlow ? sugya.argumentFlow.slice(0, 4) : [];
-
-  return (
-    <section className="peek" ref={sectionRef}>
-      <div className="peek-sticky">
-        <div className="peek-head">
-          <p className="landing-hero-eyebrow landing-flow-eyebrow">See it in layers</p>
-          <h2 className="landing-flow-title">One page, every layer</h2>
-          <div className="peek-progress" aria-hidden="true">
-            {PEEK_STAGES.map((s, i) => (
-              <span className="peek-dot" data-on={i <= stage ? "1" : "0"} key={s}>{s}</span>
-            ))}
-          </div>
-        </div>
-        <div className="peek-folio">
-          {lines.length ? lines.map((l, i) => (
-            <div className="peek-line" key={l.id || i}>
-              <p className="peek-he" lang="he" translate="no" dir="rtl">{l.he}</p>
-              <p className="peek-en" data-on={stage >= 1 ? "1" : "0"}>{stripHtml(l.en)}</p>
-            </div>
-          )) : (
-            <p className="peek-placeholder">Loading a real daf...</p>
-          )}
-          {rashi ? (
-            <div className="peek-rashi" data-on={stage >= 2 ? "1" : "0"}>
-              <span className="peek-tag" lang="he" translate="no" dir="rtl">רש״י</span>
-              <p className="peek-rashi-he" lang="he" translate="no" dir="rtl">{rashi.he}</p>
-              {rashi.en ? <p className="peek-rashi-en">{stripHtml(rashi.en)}</p> : null}
-            </div>
-          ) : null}
-          {steps.length ? (
-            <div className="peek-args" data-on={stage >= 3 ? "1" : "0"}>
-              {steps.map((s, i) => {
-                const m = stepMetaFor(s.type);
-                return <span className="peek-arg" key={s.id || i}><span aria-hidden="true">{m.sym}</span> {m.en}</span>;
-              })}
-            </div>
-          ) : null}
-        </div>
-        <p className="peek-hint">Scroll to peel back the layers</p>
-      </div>
-    </section>
-  );
-}
-
-// ----- Continue your journey (returning visitors only) --------------------
-function ContinueJourney() {
-  const started = useMemo(() => {
-    let best = null;
-    MYSUGYA_MANIFEST.forEach(mod => {
-      const last = LS.get(mod.id + ":lastDaf", null);
-      const completed = LS.get(mod.id + ":completed", []);
-      const begun = last && last !== "1a" && last !== mod.dafRange.first;
-      if (begun || (completed && completed.length)) {
-        const pct = mod.totalDaf ? Math.round((completed.length / mod.totalDaf) * 100) : 0;
-        if (!best || completed.length > best.completed) best = { mod, last, completed: completed.length, pct };
-      }
-    });
-    return best;
-  }, []);
-  if (!started) return null;
-  const { mod, last, completed, pct } = started;
-  return (
-    <section className="journey">
-      <a className="journey-card" href={"?module=" + mod.id}>
-        <div className="journey-ring" style={{ "--pct": pct }}>
-          <span className="journey-ring-num">{pct}<small>%</small></span>
-        </div>
-        <div className="journey-text">
-          <span className="journey-kicker">Welcome back</span>
-          <span className="journey-title">Continue {mod.title}</span>
-          <span className="journey-sub">
-            {last ? <>Last at daf {last}<span lang="he" translate="no" dir="rtl"> · {hebrewizeDaf(last)}</span></> : null}
-            {completed ? " · " + completed + " complete" : ""}
-          </span>
-        </div>
-        <span className="journey-cta" aria-hidden="true">→</span>
-      </a>
-    </section>
   );
 }
 
@@ -3580,51 +3373,6 @@ function ShasMap() {
   );
 }
 
-function TractateCard({ mod }) {
-  const seder = SEDER_LABELS[mod.seder] || { he: mod.seder, en: mod.seder };
-  const url = "?module=" + mod.id;
-  const completed = LS.get(mod.id + ":completed", []);
-  const lastDaf = LS.get(mod.id + ":lastDaf", null);
-  const total = mod.totalDaf || 0;
-  const pct = total ? Math.min(100, Math.round((completed.length / total) * 100)) : 0;
-  const started = !!lastDaf && lastDaf !== "1a" && lastDaf !== mod.dafRange.first;
-  return (
-    <a className="tractate-card" href={url} aria-label={"Study " + mod.title}>
-      <div className="tc-header">
-        <span className="tc-seder-badge">
-          <span lang="he" translate="no" dir="rtl">{seder.he}</span>
-          {" · "}{mod.seder}
-        </span>
-        <span className="tc-live"><span className="tc-live-dot" aria-hidden="true" />{mod.partial ? "In part" : "Live"}</span>
-      </div>
-      <div className="tc-body">
-        <span className="tc-title-he" lang="he" translate="no" dir="rtl">{mod.title_he}</span>
-        <span className="tc-title-en">{mod.title}</span>
-        <span className="tc-subtitle">
-          Seder {mod.seder} · {seder.en}
-        </span>
-      </div>
-      <div className="tc-stats">
-        <span className="tc-stat"><strong>{mod.totalDaf}</strong> amudim</span>
-        <span className="tc-stat-sep" aria-hidden="true">·</span>
-        <span className="tc-stat">Daf {mod.dafRange.first} – {mod.dafRange.last}</span>
-      </div>
-      {pct > 0 && (
-        <div className="tc-progress" aria-label={pct + "% complete"}>
-          <span className="tc-progress-bar"><span className="tc-progress-fill" style={{ width: pct + "%" }} /></span>
-          <span className="tc-progress-label">{pct}%</span>
-        </div>
-      )}
-      <div className="tc-footer">
-        <span className="tc-cta">
-          {started ? "Resume daf " + lastDaf : "Begin studying"}
-          {" "}<span aria-hidden="true">→</span>
-        </span>
-      </div>
-    </a>
-  );
-}
-
 // ----- Help overlay: how to use the app + beta status ---------------------
 function HelpOverlay({ open, onClose }) {
   const panelRef = useRef(null);
@@ -3674,7 +3422,7 @@ function HelpOverlay({ open, onClose }) {
           Kiddushin 42a to 44b is here too. More is being added over time.
         </p>
         <ul className="help-list">
-          <li><strong>Pick a masechta</strong> from the home page, or press <kbd>/</kbd> to jump straight to any daf.</li>
+          <li><strong>Pick a masechta</strong> from the home page, or press <kbd>/</kbd> to find any daf, topic or word.</li>
           <li><strong>Read side by side.</strong> Hebrew with nekudot and elucidated English. Tap a line's Rashi button to open Rashi inline beneath it.</li>
           <li><strong>Follow the argument.</strong> Each sugya is mapped into its moves - question, proof, objection, resolution.</li>
           <li><strong>Track your place.</strong> Bookmark, mark complete, and resume where you left off - saved on your device.</li>
@@ -3689,31 +3437,96 @@ function HelpOverlay({ open, onClose }) {
   );
 }
 
+// ----- Home for a returning learner ---------------------------------------
+// The page opened last. Before "mysugya:last" existed only a daf per tractate
+// was kept: then the tractate with the most finished pages stands in for it.
+function lastOpened() {
+  const last = LS.get("mysugya:last", null);
+  const known = last && MYSUGYA_MANIFEST.find(m => m.id === last.module);
+  if (known && /^\d+[ab]$/.test(last.daf || "")) return { ...last, mod: known };
+  let best = null;
+  for (const mod of MYSUGYA_MANIFEST) {
+    const daf = LS.get(mod.id + ":lastDaf", null);
+    const done = LS.get(mod.id + ":completed", []).length;
+    if (/^\d+[ab]$/.test(daf || "") && daf !== "1a" && daf !== "1b" && (!best || done > best.done)) best = { mod, daf, done };
+  }
+  return best;
+}
+
+function whenOpened(at) {
+  if (!at) return null;
+  const day = (t) => { const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); };
+  const days = Math.round((day(Date.now()) - day(at)) / 86400000);
+  return days <= 0 ? "opened today" : days === 1 ? "opened yesterday" : "opened " + days + " days ago";
+}
+
+function ContinueCard({ last }) {
+  const { mod, daf, sugya, of, at } = last;
+  const facts = [of > 1 ? "Sugya " + sugya + " of " + of : null, whenOpened(at)].filter(Boolean);
+  return (
+    <a className="continue-card" href={"?module=" + mod.id + "&daf=" + daf}>
+      <span className="cc-kicker">Continue</span>
+      <span className="cc-title">{mod.title} {daf} <span lang="he" translate="no" dir="rtl">{mod.title_he} {gemaraId(daf)}</span></span>
+      {facts.length > 0 && <span className="cc-facts">{facts.join(" · ")}</span>}
+      <span className="cc-go">Keep learning <span aria-hidden="true">→</span></span>
+    </a>
+  );
+}
+
+// One tractate: what is here and how much of it the learner has finished.
+function TractateCard({ mod }) {
+  const done = LS.get(mod.id + ":completed", []).length;
+  const total = mod.totalDaf || 0;
+  return (
+    <a className="tractate-card" href={"?module=" + mod.id}>
+      <span className="tc-names">
+        <span className="tc-title-en">{mod.title}</span>
+        <span className="tc-title-he" lang="he" translate="no" dir="rtl">{mod.title_he}</span>
+      </span>
+      <span className="tc-range">{dafSpan(mod).replace("-", " to ")}{mod.partial ? " · In part" : ""}</span>
+      <span className="tc-bar" aria-hidden="true"><span style={{ width: (total ? Math.min(100, done / total * 100) : 0) + "%" }}/></span>
+      <span className="tc-done">{done ? done + " of " + total + " amudim done" : total + " amudim"}</span>
+    </a>
+  );
+}
+
+function SearchButton({ onClick }) {
+  return (
+    <button type="button" className="cmd-trigger" onClick={onClick}>
+      <span className="cmd-trigger-icon" aria-hidden="true">⌕</span>
+      <span className="cmd-trigger-text">Find a daf, topic or word</span>
+      <kbd className="cmd-trigger-kbd">/</kbd>
+    </button>
+  );
+}
+
 function LandingPage() {
   const firstMod = MYSUGYA_MANIFEST[0];
   const startUrl = firstMod ? "?module=" + firstMod.id : "#tractates";
   const startName = firstMod ? firstMod.title : "Yoma";
-  const amudimTotal = MYSUGYA_MANIFEST.reduce((a, m) => a + (m.totalDaf || 0), 0);
-  const liveCount = MYSUGYA_MANIFEST.filter(m => !m.partial).length;
+  const last = useMemo(lastOpened, []);
   const shasTotal = SHAS.reduce((a, s) => a + s.masechtot.length, 0);
 
   const [data, setData] = useState(null);
   const [cmdOpen, setCmdOpen] = useState(false);
   const [helpOpen, setHelpOpen] = useState(false);
+  const closePicker = useCallback(() => setCmdOpen(false), []);
+  // Takes over the history step the picker made, so Back returns here.
+  const openPage = (mod, daf, sugyaId) => window.location.replace("?module=" + mod.id + "&daf=" + daf + (sugyaId ? "#" + encodeURIComponent(sugyaId) : ""));
   const featured = useMemo(() => deriveFeatured(data), [data]);
 
   // Lazy-load the featured module's data after the hero paints, then enrich.
   useEffect(() => {
     if (!firstMod) return;
     let alive = true;
-    const run = () => loadModuleData(firstMod).then(() => { if (alive) setData(readModuleGlobals()); }).catch((err) => { console.warn("[MySugya] preview load failed:", err && err.message || err); });
+    const run = () => loadHomeData(firstMod).then(d => { if (alive) setData(d); }).catch((err) => { console.warn("[MySugya] preview load failed:", err && err.message || err); });
     const ric = window.requestIdleCallback;
     let h;
     if (ric) h = ric(run, { timeout: 2500 }); else h = setTimeout(run, 1200);
     return () => { alive = false; if (ric && window.cancelIdleCallback) window.cancelIdleCallback(h); else clearTimeout(h); };
   }, [firstMod]);
 
-  // "/" opens the command bar (jump to any daf).
+  // "/" opens the daf picker.
   useEffect(() => {
     const onKey = (e) => {
       const tag = (e.target && e.target.tagName) || "";
@@ -3722,6 +3535,19 @@ function LandingPage() {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, []);
+
+  const betaNote = (
+      <p className="landing-beta-note">
+        <span className="lbn-pill">Beta</span>
+        All of Yoma is live. Its learning notes are being re-checked against the
+        Hebrew source, page by page. Kiddushin 42a to 44b is here too, and more is
+        on the way. A section that is not yet checked says so. This is an early,
+        evolving release.
+        <button type="button" className="lbn-link" onClick={() => setHelpOpen(true)}>
+          How it works
+        </button>
+      </p>
+  );
 
   return (
     <div className="landing">
@@ -3734,74 +3560,69 @@ function LandingPage() {
           <span className="brand-beta">BETA</span>
         </div>
         <nav className="landing-nav">
-          <a className="landing-nav-link" href="#how">
-            <span className="landing-nav-ic" aria-hidden="true">✦</span>
-            <span className="landing-nav-label">Features</span>
-          </a>
+          {!last && (
+            <a className="landing-nav-link" href="#how">
+              <span className="landing-nav-ic" aria-hidden="true">✦</span>
+              <span className="landing-nav-label">Features</span>
+            </a>
+          )}
           <button type="button" className="landing-nav-link" onClick={() => setHelpOpen(true)}>
             <span className="landing-nav-ic" aria-hidden="true">?</span>
             <span className="landing-nav-label">Help</span>
           </button>
           <button type="button" className="chrome-jump" onClick={() => setCmdOpen(true)}>
-            <span aria-hidden="true">⌕</span> <span className="chrome-jump-label">Jump to a daf</span> <kbd>/</kbd>
+            <span aria-hidden="true">⌕</span> <span className="chrome-jump-label">Find a daf</span> <kbd>/</kbd>
           </button>
         </nav>
       </header>
 
-      {/* HERO */}
-      <section className="landing-hero">
-        <Reveal className="landing-hero-inner">
-          <p className="landing-hero-eyebrow">Talmud, reimagined for how you actually learn</p>
-          <h1 className="landing-hero-title">
-            Understand the Gemara.
-            <span className="lht-he" lang="he" translate="no" dir="rtl">הַגְּמָרָא</span>
-          </h1>
-          <p className="landing-hero-sub">
-            Every daf, mapped sugya by sugya. Hebrew and English side by side,
-            Rashi inline, the argument laid bare. Free, in your browser.
-          </p>
-          <div className="landing-cta-row">
-            <a className="lcta lcta-primary" href={startUrl}>
-              Begin with {startName} <span aria-hidden="true">→</span>
-            </a>
-            {MYSUGYA_MANIFEST.slice(1).map(mod => (
-              <a className="lcta lcta-outline" key={mod.id} href={"?module=" + mod.id}>
-                {mod.partial ? mod.title + " " + dafSpan(mod) : mod.title} <span aria-hidden="true">→</span>
+      {/* A returning learner starts from their place; a new visitor from the introduction. */}
+      {last ? (
+        <section className="home">
+          <h1 className="visually-hidden">My Sugya</h1>
+          <ContinueCard last={last}/>
+          <SearchButton onClick={() => setCmdOpen(true)}/>
+          <h2 className="home-title">Tractates</h2>
+          <div className="tractate-grid">
+            {MYSUGYA_MANIFEST.map(mod => <TractateCard key={mod.id} mod={mod}/>)}
+          </div>
+          <div className="home-daily"><DafOfDay featured={featured}/></div>
+          {betaNote}
+        </section>
+      ) : (
+        <section className="landing-hero">
+          <Reveal className="landing-hero-inner">
+            <p className="landing-hero-eyebrow">Talmud, reimagined for how you actually learn</p>
+            <h1 className="landing-hero-title">
+              Understand the Gemara.
+              <span className="lht-he" lang="he" translate="no" dir="rtl">הַגְּמָרָא</span>
+            </h1>
+            <p className="landing-hero-sub">
+              Every daf, mapped sugya by sugya. Hebrew and English side by side,
+              Rashi inline, the argument laid bare. Free, in your browser.
+            </p>
+            <div className="landing-cta-row">
+              <a className="lcta lcta-primary" href={startUrl}>
+                Begin with {startName} <span aria-hidden="true">→</span>
               </a>
-            ))}
-            <a className="lcta lcta-ghost" href="#how">See how it works <span aria-hidden="true">→</span></a>
-          </div>
-          <button type="button" className="cmd-trigger" onClick={() => setCmdOpen(true)}>
-            <span className="cmd-trigger-icon" aria-hidden="true">⌕</span>
-            <span className="cmd-trigger-text">Jump to any daf in any tractate</span>
-            <kbd className="cmd-trigger-kbd">/</kbd>
-          </button>
-          <div className="landing-stats-grid">
-            <CountUpStat value={amudimTotal} label="amudim" />
-            <CountUpStat value={featured ? featured.sugyaCount : 0} label="sugyot" />
-            <CountUpStat value={featured ? featured.rashiCount : 0} label="Rashi lines" />
-            <CountUpStat value={liveCount} label={"of " + shasTotal + " masechtot"} />
-          </div>
-          <p className="landing-beta-note">
-            <span className="lbn-pill">Beta</span>
-            All of Yoma is live. Its learning notes are being re-checked against the
-            Hebrew source, page by page. Kiddushin 42a to 44b is here too, and more is
-            on the way. A section that is not yet checked says so. This is an early,
-            evolving release.
-            <button type="button" className="lbn-link" onClick={() => setHelpOpen(true)}>
-              How it works
-            </button>
-          </p>
-        </Reveal>
+              {MYSUGYA_MANIFEST.slice(1).map(mod => (
+                <a className="lcta lcta-outline" key={mod.id} href={"?module=" + mod.id}>
+                  {mod.partial ? mod.title + " " + dafSpan(mod) : mod.title} <span aria-hidden="true">→</span>
+                </a>
+              ))}
+              <a className="lcta lcta-ghost" href="#how">See how it works <span aria-hidden="true">→</span></a>
+            </div>
+            <SearchButton onClick={() => setCmdOpen(true)}/>
+            {betaNote}
+          </Reveal>
 
-        <Reveal className="landing-hero-deco" delay={160}>
-          <LivingDaf featured={featured} mod={firstMod} />
-        </Reveal>
-      </section>
+          <Reveal className="landing-hero-deco" delay={160}>
+            <LivingDaf featured={featured} mod={firstMod} />
+          </Reveal>
+        </section>
+      )}
 
-      {/* CONTINUE (returning visitors only) */}
-      <ContinueJourney />
-
+      {!last && <>
       {/* DAF OF THE DAY */}
       <section className="landing-daily">
         <Reveal className="landing-section-inner landing-daily-inner">
@@ -3829,9 +3650,6 @@ function LandingPage() {
         </Reveal>
       </section>
 
-      {/* PEEK INSIDE — scroll-driven layer reveal of a real daf */}
-      <PeekInside featured={featured} />
-
       {/* TRACTATE PICKER */}
       <section className="landing-tractates" id="tractates">
         <Reveal className="landing-section-inner">
@@ -3842,21 +3660,10 @@ function LandingPage() {
           <p className="landing-section-sub">Pick a tractate and dive in. More are on the way.</p>
           <div className="tractate-grid">
             {MYSUGYA_MANIFEST.map(mod => <TractateCard key={mod.id} mod={mod}/>)}
-            <a className="tractate-card tc-more" href="#shas">
-              <div className="tc-header">
-                <span className="tc-seder-badge">The whole Shas</span>
-              </div>
-              <div className="tc-body tc-more-body">
-                <span className="tc-more-num">{shasTotal - MYSUGYA_MANIFEST.length}</span>
-                <span className="tc-more-label">more masechtot in preparation</span>
-              </div>
-              <div className="tc-footer">
-                <span className="tc-cta tc-cta--mute">See the map <span aria-hidden="true">↓</span></span>
-              </div>
-            </a>
           </div>
         </Reveal>
       </section>
+      </>}
 
       {/* MAP OF SHAS */}
       <section className="landing-shas" id="shas">
@@ -3869,6 +3676,7 @@ function LandingPage() {
         </Reveal>
       </section>
 
+      {!last && <>
       {/* FEATURES */}
       <section className="landing-how" id="how">
         <Reveal className="landing-section-inner">
@@ -3893,19 +3701,7 @@ function LandingPage() {
           </div>
         </Reveal>
       </section>
-
-      {/* CLOSING CTA */}
-      <section className="landing-cta-band">
-        <Reveal className="landing-section-inner cta-band-inner">
-          <h2 className="cta-band-title">Open the daf.</h2>
-          <p className="cta-band-sub">No account. No install. Just you and the page.</p>
-          <a className="lcta lcta-primary lcta-lg" href={startUrl}>
-            Begin with {startName} <span aria-hidden="true">→</span>
-          </a>
-          <p className="cta-band-quote" lang="he" translate="no" dir="rtl">הֲפֹךְ בָּהּ וַהֲפֹךְ בָּהּ דְּכֹלָּא בָהּ</p>
-          <p className="cta-band-quote-en">"Turn it over and over, for everything is in it." · Avot 5:22</p>
-        </Reveal>
-      </section>
+      </>}
 
       <footer className="landing-footer">
         <div className="landing-footer-inner">
@@ -3917,10 +3713,19 @@ function LandingPage() {
         </div>
       </footer>
 
-      <CommandBar open={cmdOpen} onClose={() => setCmdOpen(false)} />
+      <DafPicker open={cmdOpen} moduleId={last ? last.mod.id : null} currentDaf={null} onClose={closePicker} onPick={openPage}/>
       <HelpOverlay open={helpOpen} onClose={() => setHelpOpen(false)} />
     </div>
   );
+}
+
+// The reading theme: the reader's own choice, or the device setting.
+const DARK_QUERY = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+function applyTheme(theme, light = "mist") {
+  const dark = theme === "dark" || (theme !== "light" && !!(DARK_QUERY && DARK_QUERY.matches));
+  document.documentElement.setAttribute("data-mode", dark ? "dark" : light);
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  if (meta) meta.content = dark ? "dark" : "light";
 }
 
 // =============================================================================
@@ -3930,15 +3735,14 @@ function LandingPage() {
   const qp = new URLSearchParams(window.location.search);
   const moduleId = qp.get("module");
 
-  // The landing is its own light, designed experience. Force the root to a
-  // light scheme so a saved dark reading theme cannot bleed behind it.
-  // (Entering a module is a full page load, so this never affects the daf view.)
+  // The home page has its own colors, light and dark (styles.css, LANDING), and
+  // follows the same theme choice as the reader.
   function renderLanding() {
-    const html = document.documentElement;
-    html.setAttribute("data-mode", "light");
-    html.classList.add("on-landing");
-    const meta = document.querySelector('meta[name="color-scheme"]');
-    if (meta) meta.content = "light";
+    const theme = LS.get("mysugya:tweaks", {}).theme;
+    const paint = () => applyTheme(theme, "light");
+    paint();
+    if (DARK_QUERY && theme !== "dark" && theme !== "light") DARK_QUERY.addEventListener("change", paint);
+    document.documentElement.classList.add("on-landing");
     const rootEl = ReactDOM.createRoot(document.getElementById("root"));
     rootEl.render(<LandingPage/>);
   }
@@ -3981,27 +3785,54 @@ function LandingPage() {
     return;
   }
 
-  const s = document.createElement("script");
-  s.src = mod.dataScript + "?v=" + (mod.dataVersion || "1");
-  s.onload = function() {
-    if (typeof TRACTATE_META === "undefined" || typeof DAF_CONTENT === "undefined" ||
-        typeof PERAKIM === "undefined" || typeof DAF_INDEX === "undefined") {
-      showRootError("Module \"" + mod.id + "\" loaded but required globals are missing. Check " + mod.dataScript + ".");
-      return;
-    }
-    if (!TRACTATE_META || !TRACTATE_META.id) {
-      showRootError("Module \"" + mod.id + "\" has malformed TRACTATE_META. Check " + mod.dataScript + ".");
-      return;
-    }
-    applyEnCorrections();
-    applyPrintedLineKinds();
-    initEnCache();
-    initPerekByN();
+  // Before the data loads, so a dark screen does not flash white first.
+  applyTheme(LS.get("mysugya:tweaks", {}).theme);
+
+  function renderReader() {
     const rootEl = ReactDOM.createRoot(document.getElementById("root"));
     rootEl.render(<App/>);
-  };
-  s.onerror = function() {
-    showRootError("Failed to load module data: " + mod.dataScript);
-  };
-  document.head.appendChild(s);
+  }
+
+  function loadComplete() {
+    const s = document.createElement("script");
+    s.src = mod.dataScript + "?v=" + (mod.dataVersion || "1");
+    s.onload = function() {
+      if (typeof TRACTATE_META === "undefined" || typeof DAF_CONTENT === "undefined" ||
+          typeof PERAKIM === "undefined" || typeof DAF_INDEX === "undefined") {
+        showRootError("Module \"" + mod.id + "\" loaded but required globals are missing. Check " + mod.dataScript + ".");
+        return;
+      }
+      if (!TRACTATE_META || !TRACTATE_META.id) {
+        showRootError("Module \"" + mod.id + "\" has malformed TRACTATE_META. Check " + mod.dataScript + ".");
+        return;
+      }
+      let running = null;
+      for (const d of (DAF_INDEX || [])) {
+        const content = DAF_CONTENT[d.id];
+        if (!content) continue;
+        applyEnCorrections(content, TRACTATE_META.enCorrections);
+        running = applyPrintedLineKinds(content, running);
+      }
+      renderReader();
+    };
+    s.onerror = function() {
+      showRootError("Failed to load module data: " + mod.dataScript);
+    };
+    document.head.appendChild(s);
+  }
+
+  if (!mod.split || qp.get("data") === "full") {
+    loadComplete();
+    return;
+  }
+  loadModuleIndex(mod).then(idx => {
+    DAF_PARTS = idx;
+    // The same names the complete file defines.
+    Object.assign(window, { TRACTATE_META: idx.meta, PERAKIM: idx.perakim, DAF_INDEX: idx.dafIndex, DAF_CONTENT: {}, DATA_VERSION: idx.dataVersion });
+    renderReader();
+  }).catch(err => {
+    // The parts are an optimization: without them the complete file still works.
+    console.warn("[MySugya] index failed, loading the complete file:", err && err.message);
+    if (!DAF_PARTS) loadComplete();
+  });
 })();

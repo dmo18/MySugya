@@ -1,94 +1,140 @@
+/* global DAF_INDEX, DAF_CONTENT */
 import { test, expect } from '@playwright/test';
 
-// Deterministic coverage for the existing "Jump to daf" search modal
-// (app.jsx JumpModal, opened with Cmd/Ctrl+K). This is the real existing
-// search feature in the product boundary - a client-side filter over
-// daf number / topic / content-type, not full-text search - so this spec
-// asserts against its actual markup (.modal-search, .modal-row, the
-// "No amudim match" empty state) rather than an imagined search feature.
-const MODULE_KEY = 'yoma';
-const DAF_2A = `/index.html?module=${MODULE_KEY}&daf=2a`;
+// The daf picker (shared/daf_picker.jsx): one dialog for the home page and the
+// reader, with a grid of daf numbers and a search across every tractate.
+const DAF = (id) => `/index.html?module=yoma&daf=${id}`;
+const box = (page) => page.locator('.modal-search input');
+const rows = (page) => page.locator('.modal-row');
 
 function collectPageErrors(page) {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
-  page.on('console', message => {
-    if (message.type() === 'error') errors.push(message.text());
-  });
+  page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
   return errors;
 }
 
-async function openJumpModal(page) {
-  // Wait for the app to mount and attach its keydown listener before firing
-  // the shortcut - pressing it too early (while the script is still
-  // loading/evaluating) is a lost keystroke, not a product regression.
-  await page.locator('button[aria-label="Open daf picker"]').waitFor({ state: 'visible' });
-  const modifier = process.platform === 'darwin' ? 'Meta' : 'Control';
-  await page.keyboard.press(`${modifier}+k`);
-  await expect(page.locator('.modal-search input')).toBeVisible();
+async function openPicker(page, daf = '2a') {
+  await page.goto(DAF(daf));
+  // Wait for the page to listen for keys before pressing them.
+  await expect(page.locator('.sugya').first()).toBeVisible();
+  await page.keyboard.press(`${process.platform === 'darwin' ? 'Meta' : 'Control'}+k`);
+  await expect(box(page)).toBeVisible();
 }
 
-test.describe('Jump to daf search modal', () => {
-  test('daf-number query returns the matching row', async ({ page }) => {
-    const pageErrors = collectPageErrors(page);
-    await page.goto(DAF_2A);
-    await openJumpModal(page);
-
-    await page.locator('.modal-search input').fill('19b');
-    const rows = page.locator('.modal-row');
-    await expect(rows).toHaveCount(1);
-    await expect(rows.first()).toContainText('19b');
-
-    expect(pageErrors).toEqual([]);
-  });
-
-  test('topic query returns at least one matching row', async ({ page }) => {
-    const pageErrors = collectPageErrors(page);
-    await page.goto(DAF_2A);
-    await openJumpModal(page);
-
-    const firstTopic = await page.evaluate(() => {
-      const el = document.querySelector('.modal-row .t');
-      return el ? el.textContent : null;
+test.describe('Daf grid', () => {
+  test('lists every page once, opens on the current perek and shades finished pages', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.addInitScript(() => {
+      localStorage.setItem('yoma:completed', '["22a","22b"]');
+      localStorage.setItem('yoma:bookmarks', '["23a"]');
     });
-    expect(firstTopic).toBeTruthy();
-
-    await page.locator('.modal-search input').fill(firstTopic.slice(0, 6));
-    await expect(page.locator('.modal-row').first()).toBeVisible();
-
-    expect(pageErrors).toEqual([]);
+    await openPicker(page, '24a');
+    const want = await page.evaluate(() => DAF_INDEX.filter(d => d.status !== 'title').map(d => d.id));
+    const cells = page.locator('.picker-daf');
+    expect(await cells.evaluateAll(els => els.map(el => el.firstChild.textContent))).toEqual(want);
+    await expect(page.locator('.picker-perek[open]')).toHaveCount(1);
+    await expect(page.locator('.picker-perek[open] summary')).toContainText('2 of 13 done');
+    await expect(page.locator('.picker-daf[aria-current="page"]')).toHaveText('24a');
+    await expect(page.locator('.picker-daf[data-done]')).toHaveCount(2);
+    await expect(page.getByRole('button', { name: 'Yoma 23a, bookmarked' })).toBeVisible();
+    // The title page and the list of chapters are still reachable.
+    await expect(page.locator('.picker-front button')).toHaveCount(2);
+    expect(errors).toEqual([]);
   });
 
-  test('rows carry no content badge, since every daf would have it', async ({ page }) => {
-    await page.goto(DAF_2A);
-    await openJumpModal(page);
-    await expect(page.locator('.modal-row').first()).toBeVisible();
-    await expect(page.locator('.modal-row .badge')).toHaveCount(0);
+  test('changes tractate and opens a page there; Back returns to the page before', async ({ page }) => {
+    await openPicker(page);
+    await page.getByRole('button', { name: 'Kiddushin', exact: true }).click();
+    await expect(page.locator('.picker-daf')).toHaveText(['42a', '42b', '43a', '43b', '44a', '44b']);
+    await page.getByRole('button', { name: 'Kiddushin 43a' }).click();
+    await expect(page).toHaveURL(/module=kiddushin&daf=43a/);
+    await expect(page.locator('.sugya').first()).toBeVisible();
+    await page.goBack();
+    await expect(page).toHaveURL(/module=yoma&daf=2a/);
   });
 
-  test('no-match query shows the empty state, not stale rows', async ({ page }) => {
-    const pageErrors = collectPageErrors(page);
-    await page.goto(DAF_2A);
-    await openJumpModal(page);
+  test('Back, Escape, the cross and a click outside all close it and stay on the page', async ({ page }) => {
+    await openPicker(page, '3a');
+    const closers = [
+      () => page.goBack(),
+      () => page.keyboard.press('Escape'),
+      () => page.getByRole('button', { name: 'Close' }).click(),
+      () => page.locator('.modal-backdrop').click({ position: { x: 5, y: 5 } }),
+    ];
+    for (const close of closers) {
+      if (!await box(page).isVisible()) await page.getByRole('button', { name: 'Open daf picker' }).click();
+      await expect(box(page)).toBeVisible();
+      await close();
+      await expect(page.locator('.modal-backdrop')).toHaveCount(0);
+      await expect(page).toHaveURL(/daf=3a/);
+    }
+    // No history step is left behind: one page forward, one Back.
+    await page.getByRole('button', { name: 'Next daf' }).click();
+    await expect(page).toHaveURL(/daf=3b/);
+    await page.goBack();
+    await expect(page).toHaveURL(/daf=3a/);
+  });
+});
 
-    await page.locator('.modal-search input').fill('zzz-no-such-daf-or-topic-zzz');
-    await expect(page.locator('.modal-row')).toHaveCount(0);
-    await expect(page.getByText('No amudim match — try a different search.')).toBeVisible();
-
-    expect(pageErrors).toEqual([]);
+test.describe('Search', () => {
+  test('a daf number, in English or Hebrew, finds exactly that daf', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await openPicker(page);
+    for (const [q, want] of [['19b', ['19b']], ['yoma 19', ['19a', '19b']], ['daf 19a', ['19a']], ['Kiddushin 43b', ['43b']], ['perek 8', null]]) {
+      await box(page).fill(q);
+      if (want) await expect(rows(page).locator('.n')).toContainText(want);
+      else await expect(rows(page).first()).toContainText('74a');
+    }
+    for (const q of ['יט:', 'י״ט ע״ב', 'יומא יט:', 'דף יט עמוד ב']) {
+      await box(page).fill(q);
+      await expect(rows(page).first().locator('.n')).toContainText('Yoma 19b');
+    }
+    expect(errors).toEqual([]);
   });
 
-  test('selecting a result navigates to that daf and closes the modal', async ({ page }) => {
-    const pageErrors = collectPageErrors(page);
-    await page.goto(DAF_2A);
-    await openJumpModal(page);
-
-    await page.locator('.modal-search input').fill('19b');
-    await page.locator('.modal-row').first().click();
-
+  test('a topic word finds pages and sugyot in every tractate; choosing one opens its daf', async ({ page }) => {
+    await openPicker(page);
+    await box(page).fill('agent');
+    await expect(rows(page).filter({ hasText: 'Kiddushin' }).first()).toBeVisible();
+    await box(page).fill('lottery');
+    const texts = await rows(page).allTextContents();
+    expect(texts.length).toBeGreaterThan(5);
+    for (const t of texts) expect(t.toLowerCase()).toContain('lotter');
+    await box(page).fill('19b');
+    await rows(page).first().click();
     await expect(page.locator('.modal-backdrop')).toHaveCount(0);
     await expect(page).toHaveURL(/daf=19b/);
+    await page.goBack();
+    await expect(page).toHaveURL(/daf=2a/);
+  });
 
-    expect(pageErrors).toEqual([]);
+  test('a sugya title opens the daf at that sugya', async ({ page }) => {
+    await openPicker(page);
+    const title = await page.evaluate(() => DAF_CONTENT['2a'].sugyot[3].display.title);
+    await box(page).fill(title);
+    await expect(rows(page)).toHaveCount(1);
+    await page.keyboard.press('Enter');
+    await expect(page.locator('#yoma-002a-s04')).toBeInViewport();
+  });
+
+  test('Hebrew words are found without vowels, and only then is the Hebrew list downloaded', async ({ page }) => {
+    const seen = [];
+    page.on('request', r => { if (r.url().includes('words.json')) seen.push(r.url()); });
+    await openPicker(page);
+    await box(page).fill('lottery');
+    await expect(rows(page).first()).toBeVisible();
+    expect(seen).toEqual([]);
+    await box(page).fill('שבעת ימים קודם יום הכפורים');
+    await expect(rows(page).first().locator('.n')).toContainText('Yoma 2a');
+    await expect(rows(page).first().locator('.picker-he')).toContainText('שבעת ימים קודם יום הכפורים');
+    expect(seen.length).toBe(2);
+  });
+
+  test('no match says so', async ({ page }) => {
+    await openPicker(page);
+    await box(page).fill('zzz-no-such-daf-or-topic-zzz');
+    await expect(page.getByText('Nothing found. Try a daf number or another word.')).toBeVisible();
+    await expect(rows(page)).toHaveCount(0);
   });
 });
