@@ -324,8 +324,6 @@ TRACTATE_META.rulingHolds = [
   "yoma-026a-s04",
   "yoma-026b-s01",
   "yoma-026b-s02",
-  "yoma-029a-s01",
-  "yoma-029a-s02",
   "yoma-029b-s01",
   "yoma-030a-s01",
   "yoma-030a-s02",
@@ -72986,7 +72984,7 @@ const DAF_CONTENT = {
   "29a": {
     canonicalRef: "Yoma 29a",
     daf: "29a",
-    summary: "An extended digression discusses aggadic maxims: that sinful thoughts are worse than the sin itself (with a mnemonic about meat smell), that fever in winter is worse than in summer, and that the morning star (netz hachama) is stronger than moonlight. Rabbi Abbahu derives from Psalm 22 that Esther is compared to the morning star - the last miracle before dawn. The page then addresses what happened when the tamid was slaughtered before dawn: the ruling and a key principle about day-slaughter requirements.",
+    summary: "The amud opens inside a list of maxims, each with a mnemonic: thoughts of transgression are harder than transgression (the smell of meat), the end of summer is harder than summer (a heated oven), a winter fever is harder than a summer fever (a cold oven), and relearning old material is harder than learning new (clay made from clay). R. Abbahu gives Rabbi's reason from 'For the leader, on ayelet hashachar': as this hind's horns branch out to here and there, so the dawn spreads to here and there. R. Zeira says Esther is likened to a hind because she was dear to Ahasuerus every hour like the first; R. Asi says she is likened to the dawn because, as dawn is the end of the whole night, Esther is the end of all the miracles. To the objection from Hanukkah the Gemara answers that it speaks of miracles given to be written; for the view that Esther was not given to be written, the verse is read like R. Binyamin bar Yefet citing R. Elazar: the prayer of the righteous is likened to a hind, for as long as the righteous increase in prayer, their prayer is heard. The Gemara then quotes the mishnah's 'they slaughtered the tamid' and asks when it happened: on the other days of the year, is there no way without the High Priest? On Yom Kippur, is there moonlight? It answers that the mishnah means: and on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. The father of R. Avin taught that not only this did they say, but even the pinching of a bird and the taking of the handful of a meal-offering at night are burned. The Gemara grants the bird burnt-offering, 'what was, was', and begins 'but the handful' as the amud ends.",
     sugyot: [
       {
         id: "yoma-029a-s01",
@@ -72997,25 +72995,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-029a-l01",
           endLineId: "yoma-029a-l18",
           startVilnaLine: 1,
-          endVilnaLine: 18
+          endVilnaLine: 24
         },
         display: {
-          title: "Esther as the morning star: the last universal miracle before dawn",
-          whats: "Three aggadic maxims about things worse than their counterparts (sinful thought, winter fever, morning star). Rabbi Abbahu: Esther = the morning star, the last great miracle of the Jewish people before the 'dawn' of messianic redemption.",
-          hint: "The morning star discussion (apropos the dawn theme of the previous page) spirals into a meditation on Esther and the nature of Jewish history's last miracle before full redemption."
+          title: "Four 'harder than' maxims, and the hind of the dawn: light, Esther and the prayer of the righteous",
+          whats: "The amud opens inside a list of maxims, each with a mnemonic: thoughts of transgression are harder than transgression, and the mnemonic is the smell of meat (Rashi: the desire for women wastes the flesh more than the act); the end of summer is harder than summer, a heated oven; a winter fever is harder than a summer fever, a cold oven; relearning old material is harder than learning new, clay made from clay. R. Abbahu gives Rabbi's reason (Rashi: for saying the column of the sun's light spreads out) from 'For the leader, on ayelet hashachar': as this hind's horns branch out to here and there, so the dawn spreads to here and there. R. Zeira: Esther is likened to a hind, for as a hind's womb is narrow and she is dear to her mate every hour like the first, so Esther was dear to Ahasuerus every hour like the first (Rashi: Esther recited this psalm). R. Asi: Esther is likened to the dawn, for as dawn is the end of the whole night, so Esther is the end of all the miracles. The Gemara objects from Hanukkah and answers that it speaks of miracles given to be written. For the view that Esther was not given to be written, the verse is read like R. Binyamin bar Yefet citing R. Elazar: the prayer of the righteous is likened to a hind, for as long as a hind grows its horns branch out, and as long as the righteous increase in prayer their prayer is heard.",
+          hint: "If dawn is the end of the whole night and Esther the end of all the miracles, how does the Gemara deal with Hanukkah, and how does one who holds Esther was not given to be written read the verse?"
         },
         learning: {
-          learnerQuestion: "Why does the Gemara's discussion of dawn light lead into a teaching that Esther is the 'morning star,' and what does it mean to call her miracle the last one?",
-          coreTension: "The Gemara strings together three maxims about an intensified version outdoing its counterpart - sinful thought over the sin, winter fever over summer fever, and the morning star's light over moonlight - then uses the third maxim to launch R. Abbahu's claim that Psalm 22 was Esther's own words about herself as the 'morning star,' the last miracle performed for the Jewish people. That claim is immediately challenged: Hanukkah came after Purim, so how can Purim be the last miracle?",
-          coreMove: "The Gemara resolves the challenge by distinguishing scope rather than chronology: Purim was the last miracle performed for all Jews everywhere, while Hanukkah, though later, benefited only the Jews living in Eretz Yisrael. Purim therefore retains its status as the final universal miracle even though Hanukkah followed it in time.",
-          resolution: "Purim is identified as the last miracle performed for the Jewish people universally; Hanukkah, though later, was a local miracle limited to Eretz Yisrael, so it does not displace Purim's status as the final universal miracle.",
+          learnerQuestion: "How is the verse 'For the leader, on ayelet hashachar' read on this amud, and how can R. Asi call Esther the end of all the miracles when there is Hanukkah?",
+          coreTension: "R. Asi likens Esther to the dawn, the end of the whole night, and so calls her the end of all the miracles; the Gemara objects that there is Hanukkah. Its answer, miracles given to be written, works only for the view that Esther was given to be written, so the Gemara asks what the other view can say.",
+          coreMove: "The Gemara limits R. Asi's words to miracles given to be written. Then it asks about the view that Esther was not given to be written (Rashi: the dispute in Megillah whether Esther renders the hands impure) and answers that this view reads the verse like R. Binyamin bar Yefet citing R. Elazar. Rashi: he reads this shachar as a word for prayer, as in 'my spirit within me seeks You (ashachreka)', so the verse speaks of prayer that is like a hind: as long as a hind grows, its horns branch out, and as long as the righteous increase in prayer, their prayer is heard.",
+          resolution: "The Hanukkah objection is answered: Esther is the end of the miracles given to be written. For the view that Esther was not given to be written, the verse is read as R. Binyamin bar Yefet citing R. Elazar reads it, about the prayer of the righteous.",
           takeaway: {
             type: "conceptual",
-            text: "Esther as the 'morning star' is not just a poetic flourish - it maps her historically: just as the morning star is the last brilliant light before full dawn, Esther's miracle was being read as the last great redemption before the eventual messianic dawn."
+            text: "The words 'ayelet hashachar' carry several readings on this amud: R. Abbahu, light that spreads like a hind's horns; R. Zeira and R. Asi, Esther likened to the hind and to the dawn; and, for the view that Esther was not given to be written, R. Binyamin bar Yefet citing R. Elazar, the prayer of the righteous."
           },
-          ahaMoment: "Esther as the 'morning star' is not just a poetic comparison - it maps her historically: just as the morning star is the last brilliant light before full dawn, Esther's miracle was the last great redemption before the eventual messianic dawn.",
-          learningBlocker: "The Gemara does not explain whether 'last miracle for all Jews' is meant as a closed historical claim or simply describes Purim's status up to that point - it asserts the universal/local distinction to answer the Hanukkah challenge without addressing whether a future universal miracle could occur.",
-          memoryAnchor: "Esther = morning star = last darkness before dawn. The pattern: most intense right before the end."
+          ahaMoment: "R. Asi's 'the end of all the miracles' survives Hanukkah only because the Gemara limits it to miracles given to be written; for the view that Esther was not given to be written, the verse's shachar is read as prayer instead (Rashi).",
+          learningBlocker: "Learners take R. Abbahu as the one who likens Esther to the dawn. R. Abbahu only gives Rabbi's reason, that the dawn spreads to here and there like a hind's horns; the Esther teachings are R. Zeira's (the hind) and R. Asi's (the dawn).",
+          memoryAnchor: "Smell of meat, heated oven, cold oven, clay from clay. Hind of the dawn: horns branch and light spreads (R. Abbahu); Esther dear every hour (R. Zeira); Esther ends the miracles given to be written (R. Asi); prayer heard (R. Binyamin bar Yefet citing R. Elazar)."
         },
         lines: [
           { id: "yoma-029a-l01", kind: "gemara", he: "הִרְהוּרֵי עֲבֵירָה קָשׁוּ מֵעֲבֵירָה, וְסִימָנָיךְ: רֵיחָא\nדְבִישְׂרָא. שִׁילְהֵי דְקַיְיטָא קְשֵׁי מִקַּיְיטָא,\nוְסִימָנָיךְ: תַּנּוּרָא שְׁגִירָא.",
@@ -73040,74 +73038,205 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-029a-l01",
-            type: "claim",
-            label: "Sinful thoughts worse than sin",
-            text: "Sinful thoughts are more harmful than the sin itself - the smell of meat stimulates appetite more than the taste. The mental craving is more destructive than the act.",
+            type: "teaching",
+            label: "Rav Nachman (continued from 28b): thoughts of transgression; the end of summer",
+            text: "Thoughts of transgression are harder than transgression, and your mnemonic is the smell of meat. The end of summer is harder than summer, and your mnemonic is a heated oven. Rashi: the desire for women wastes the flesh more than the act; one who smells roasting meat craves it; in Elul the air and the body are already heated, so even slight heat harms; an oven fired two or three times in a day is easily heated with little wood.",
             sourceRefs: [
-              "Yoma.29a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l01",
+                vilnaLine: 2
+              }
             ]
           },
           {
-            id: "yoma-029a-l02",
-            type: "claim",
-            label: "Winter fever worse than summer fever",
-            text: "A fever in winter is more dangerous than in summer - heating a cold oven takes more fuel and effort, so a winter fever burns hotter inside the body.",
+            id: "yoma-029a-l03",
+            type: "teaching",
+            label: "The list goes on: a winter fever; relearning",
+            text: "A fever in winter is harder than one in summer, and your mnemonic is a cold oven. Relearning old material is harder than learning new, and your mnemonic is clay made from clay. Rashi: a cold oven needs much wood, so an illness that burns a person when the air and the body are cold is known to be severe; one who learned and forgot finds it harder to relearn than to learn what he never learned, as clay kneaded from the clay of an old wall is harder to knead than clay from fresh earth.",
             sourceRefs: [
-              "Yoma.29a.2"
-            ]
-          },
-          {
-            id: "yoma-029a-l05",
-            type: "claim",
-            label: "Morning star stronger than moonlight",
-            text: "R. Abbahu: the netz hachama (morning star's light) is stronger and more intense than moonlight, as derived from Psalm 22.",
-            sourceRefs: [
-              "Yoma.29a.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l03",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l03",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l03",
+                vilnaLine: 5
+              }
             ]
           },
           {
             id: "yoma-029a-l06",
-            type: "proof",
-            label: "Esther = morning star, last miracle",
-            text: "Psalm 22 begins 'For the choirmaster, on the morning star' - Esther recited this Psalm about herself. She was the 'morning star': the last divine miracle performed for all the Jewish people.",
+            type: "explanation",
+            label: "R. Abbahu: Rabbi's reason from 'ayelet hashachar'",
+            text: "R. Abbahu: what is Rabbi's reason (Rashi: for saying the column of the sun's light spreads out)? As it is written, 'For the leader, on ayelet hashachar': as this hind's horns branch out to here and there, so the dawn spreads to here and there. Rashi: 'this hind' is not exact, since a female has no horns.",
             sourceRefs: [
-              "Yoma.29a.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l06",
+                vilnaLine: 8
+              }
             ]
           },
           {
-            id: "yoma-029a-l08",
+            id: "yoma-029a-l09",
+            type: "teaching",
+            label: "R. Zeira: Esther likened to a hind",
+            text: "R. Zeira: why is Esther likened to a hind? As a hind's womb is narrow and she is dear to her mate every hour like the first hour, so Esther was dear to Ahasuerus every hour like the first hour. Rashi: in Megillah it is said that Esther recited this psalm, saying 'My God, my God, why have You forsaken me'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 12
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l13",
+            type: "teaching",
+            label: "R. Asi: Esther likened to the dawn",
+            text: "R. Asi: why is Esther likened to the dawn? As the dawn is the end of the whole night, so Esther is the end of all the miracles.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 15
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l15",
             type: "objection",
-            label: "What about Hanukkah?",
-            text: "The Gemara objects: Hanukkah occurred after Purim - wasn't that the 'last miracle'?",
+            label: "But there is Hanukkah",
+            text: "The Gemara objects: but there is Hanukkah!",
             sourceRefs: [
-              "Yoma.29a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 15
+              }
             ]
           },
           {
-            id: "yoma-029a-l10",
-            type: "resolution",
-            label: "Purim = last universal miracle",
-            text: "Resolution: Purim was the last miracle for all Jews everywhere. Hanukkah affected only Jews in Eretz Yisrael. Purim remains the final universal miracle.",
+            id: "yoma-029a-l16",
+            type: "answer",
+            label: "Miracles given to be written",
+            text: "We are speaking of miracles given to be written.",
             sourceRefs: [
-              "Yoma.29a.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 16
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l17",
+            type: "challenge",
+            label: "The view that Esther was not given to be written",
+            text: "That works for the one who says Esther was given to be written; but for the one who says Esther was not given to be written, what can be said? Rashi: it is a dispute in Megillah; one says Esther renders the hands impure, one says it does not, since it is not a book.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 17
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l18",
+            type: "answer",
+            label: "R. Binyamin bar Yefet citing R. Elazar: the prayer of the righteous",
+            text: "He reads it like R. Binyamin bar Yefet citing R. Elazar: why are the prayers of the righteous likened to a hind? As a hind, as long as it grows, its horns branch out, so the righteous, as long as they increase in prayer, their prayer is heard. Rashi: he reads this shachar as a word for prayer, as in 'my spirit within me seeks You' (Isaiah 26); each year one more branch is added to the horns.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l18",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l18",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l18",
+                vilnaLine: 23
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Purim story (Esther)",
-          "Psalm 22",
-          "Hanukkah vs Purim historical order"
+          "Background from 28b: Rav Nachman began this list there with two maxims about the sun, each said to be harder than the sun itself and each with a mnemonic; line 1 continues the list with no new speaker.",
+          "Background from 28b: Rabbi taught that the column of the moon's light rises straight like a stick, while the column of the sun's light spreads out to here and there; R. Abbahu on line 6 gives his reason."
         ],
         misconceptions: [
           {
-            misconception: "Hanukkah is the last miracle because it occurred after Purim.",
-            correction: "Purim is the last universal miracle (affecting all Jews); Hanukkah was local (only Eretz Yisrael)."
+            misconception: "Hanukkah does not refute R. Asi because it was a local miracle.",
+            correction: "The page's answer is that R. Asi speaks of miracles given to be written (ניתנה לכתוב קא אמרינן, line 16). Nothing is said about a local miracle."
           },
           {
-            misconception: "The morning star comparison to Esther is just poetry.",
-            correction: "The Gemara uses it to make a precise historical claim about Esther's place in Jewish history."
+            misconception: "R. Abbahu likens Esther to the dawn.",
+            correction: "R. Abbahu gives Rabbi's reason that the dawn spreads to here and there like a hind's horns (lines 6 to 8). R. Zeira likens Esther to a hind (lines 9 to 13) and R. Asi likens her to the dawn (lines 13 to 15)."
+          },
+          {
+            misconception: "A winter fever is milder than a summer fever, since the body is cold.",
+            correction: "Line 3 says the opposite: a winter fever is harder (אישתא דסיתוא קשיא מדקייטא). Rashi: since the air and the body are cold and the illness still burns him, it is known to be a severe illness, like a cold oven that needs much wood."
           }
         ],
         relatedSugyot: [
@@ -73122,38 +73251,70 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Timeline of miracles: Exodus, Temple, Purim (last universal) - then Hanukkah (local)",
-            type: "timeline",
-            label: "Jewish miracles ending with Purim"
+            item: "Four maxims with their mnemonics: thoughts of transgression and the smell of meat; the end of summer and a heated oven; a winter fever and a cold oven; relearning and clay made from clay",
+            type: "list"
           },
           {
-            item: "Morning star: more intense, last light before dawn. Moonlight: reflected, gentler",
-            type: "contrast",
-            label: "Morning star vs moonlight"
+            item: "A hind whose horns branch out to here and there beside dawn light spreading to here and there (R. Abbahu)",
+            type: "comparison"
+          },
+          {
+            item: "Dawn as the end of the whole night, Esther as the end of all the miracles given to be written (R. Asi, as the Gemara limits it)",
+            type: "comparison"
           }
         ],
         quizSeeds: [
           {
-            question: "How does the Gemara reconcile the claim that Esther's miracle was the last with the fact that Hanukkah came after?",
-            answer: "Purim was the last miracle for ALL Jews everywhere; Hanukkah was only for Jews in Eretz Yisrael. Purim is therefore the last universal Jewish miracle."
+            question: "How does the Gemara answer the objection from Hanukkah to R. Asi's claim that Esther is the end of all the miracles?",
+            answer: "It speaks of miracles given to be written. For the view that Esther was not given to be written, the verse is read like R. Binyamin bar Yefet citing R. Elazar, about the prayer of the righteous.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 16
+              }
+            ]
           },
           {
-            question: "What is the mnemonic the Gemara gives for why sinful thoughts are worse than the sin itself?",
-            answer: "The smell of meat drives the appetite more intensely than the taste - the mental stimulus (sinful thought) is more powerful than the act."
+            question: "Who likens Esther to a hind and who to the dawn, and why?",
+            answer: "R. Zeira, to a hind: as a hind is dear to her mate every hour like the first, Esther was dear to Ahasuerus every hour like the first. R. Asi, to the dawn: as dawn is the end of the whole night, Esther is the end of all the miracles.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            question: "What is the mnemonic for 'relearning old material is harder than learning new', and how does Rashi explain it?",
+            answer: "Clay made from clay (טינא בר טינא). Rashi: clay kneaded from the clay of an old wall is harder to knead than clay from fresh earth.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l03",
+                vilnaLine: 5
+              }
+            ]
           }
         ],
-        finalRuling: "Aggadic teachings: sinful thoughts are more spiritually damaging than the act itself; Esther's miracle (Purim) was the last universal miracle for all Jews.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "Esther",
-          "morning star",
-          "Purim",
-          "Hanukkah",
-          "sinful thoughts",
-          "aggadah",
-          "last miracle",
-          "Psalm 22"
+          "harder-than-maxims",
+          "mnemonics",
+          "ayelet-hashachar",
+          "esther",
+          "hanukkah",
+          "given-to-be-written",
+          "prayer-of-the-righteous",
+          "aggada"
         ],
         review: "reviewed"
       },
@@ -73166,25 +73327,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-029a-l24",
           endLineId: "yoma-029a-l28",
           startVilnaLine: 24,
-          endVilnaLine: 28
+          endVilnaLine: 31
         },
         display: {
-          title: "No repair after dawn: the tamid's premature-slaughter ruling",
-          whats: "The mishna returns to the confusion incident: they slaughtered the tamid before dawn. The ruling: the incident occurred during the rest of the year (not Yom Kippur). The father of Rabbi Avin teaches: a daily offering slaughtered before dawn is invalid.",
-          hint: "Premature slaughter before dawn disqualifies the tamid - the daytime requirement for slaughter is absolute."
+          title: "When did the tamid mistake happen? The High Priest's immersion, and a night pinching and handful",
+          whats: "The Gemara quotes the mishnah's 'they slaughtered the tamid' and asks when. Rashi: it assumes that the next words, 'they brought the High Priest down to the Hall of Immersion', belong to the day they mistakenly slaughtered the tamid at night. If on the other days of the year (Rashi: at the end of a month, when the moon rises close to dawn), is there no way without the High Priest? (Rashi: the service of other days suffices without him.) If on Yom Kippur, is there moonlight (Rashi: rising close to dawn)? The Gemara answers: this is what it says: and on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. Rashi: 'they took it out to the place of burning' concludes the incident, and the High Priest clause is a separate statement about the order of the Yom Kippur service. The father of R. Avin taught: not only this (Rashi: an offering slaughtered at night) did they say is burned, but even the pinching of a bird and the taking of the handful of a meal-offering at night are burned (Rashi: these are derived from slaughter, since they stand in its place). The Gemara grants the bird burnt-offering, 'what was, was' (Rashi: it cannot be undone), and begins 'but the handful', a sentence that breaks off at the foot of the amud and continues on the next.",
+          hint: "If the mishnah's tamid incident happened on an ordinary day, why would the High Priest be involved, and if on Yom Kippur, how could there be moonlight?"
         },
         learning: {
-          learnerQuestion: "What is the actual halachic consequence when the tamid is mistakenly slaughtered before dawn, and is there any way to fix it after the fact?",
-          coreTension: "The mishna raises the confusion incident again and asks for its ruling, but before stating the rule the Gemara first needs to pin down when the incident happened, since a Yom Kippur context could carry different stakes than an ordinary weekday.",
-          coreMove: "The Gemara clarifies that the incident occurred during the rest of the year, not on Yom Kippur, and the father of Rabbi Avin then states the underlying principle directly: a daily offering slaughtered before dawn is invalid, because the daytime requirement for slaughter is absolute and admits no after-the-fact exception.",
-          resolution: "The halacha is settled: a tamid slaughtered before dawn is invalid, full stop - the daytime requirement admits no retroactive validation even for an honest mistake.",
+          learnerQuestion: "On what day did the mistaken slaughter of the tamid happen, given that the mishnah goes on to speak of the High Priest's immersion?",
+          coreTension: "Read as one account (Rashi), the mishnah has the High Priest brought down to immerse on the day the tamid was slaughtered by mistake. But on the other days of the year there is no need for the High Priest, and on Yom Kippur there is no moonlight close to dawn.",
+          coreMove: "The Gemara reads the mishnah as two statements: the account of the mistake (Rashi: it ends with the tamid taken out to the place of burning), and a separate statement that on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. The father of R. Avin then teaches that the pinching of a bird and the taking of a handful at night are also burned, and the Gemara, granting the bird, starts to question the handful.",
+          resolution: "The question of when is answered by reading the High Priest clause as a separate statement about Yom Kippur. The father of R. Avin's baraita is stated, and the Gemara's question on its handful case is cut off at the foot of the amud; it is not resolved on this amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "Dawn functions as a hard halachic threshold, not a guideline - service performed even slightly before it is invalid regardless of intent, with no after-the-fact remedy."
+            type: "conceptual",
+            text: "The Gemara answers 'when?' by reading 'they brought the High Priest down to the Hall of Immersion' as a separate Yom Kippur statement tied to 'barak barkai', not as part of the account of the mistaken slaughter."
           },
-          ahaMoment: "The incident's halachic consequence is clear and absolute: pre-dawn slaughter equals an invalid offering. There is no retroactive validation, no repair.",
-          learningBlocker: "The sugya does not say whether, once the premature slaughter was discovered, another animal could be slaughtered immediately as a replacement, or whether the error disqualified the rest of that day's morning service.",
-          memoryAnchor: "Before dawn + slaughter = invalid tamid. No exceptions, no retroactive fix."
+          ahaMoment: "Both sides of the question fail only if the mishnah is one account; read as two statements (Rashi), the High Priest's immersion belongs to Yom Kippur, and the mistaken slaughter no longer has to fall on a day when the High Priest serves.",
+          learningBlocker: "Learners take the baraita's 'not only this' to mean the High Priest's immersion. Rashi: 'this' is an offering slaughtered at night, which they said is burned; the baraita adds a bird pinched and a handful taken at night.",
+          memoryAnchor: "Other days: why the High Priest? Yom Kippur: what moonlight? Two statements: barak barkai, then the High Priest immerses. At night: pinching and handful burned; the bird, what was was; the handful, 'but...'"
         },
         lines: [
           { id: "yoma-029a-l24", kind: "gemara", he: "שָׁחֲטוּ אֶת הַתָּמִיד. אֵימַת? אִילֵּימָא\nבִּשְׁאָר יְמוֹת הַשָּׁנָה, לָא סַגִּיא דְּלָאו כֹּהֵן גָּדוֹל?\nאֶלָּא בְּיוֹם הַכִּפּוּרִים, מְאוֹר הַלְּבָנָה מִי אִיכָּא?",
@@ -73200,47 +73361,100 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-029a-l24",
-            type: "ruling",
-            label: "Premature tamid slaughter - ruling",
-            text: "The mishna addresses the confusion incident: what is the ruling when the tamid is slaughtered before dawn?",
+            type: "question",
+            label: "When was the tamid slaughtered?",
+            text: "'They slaughtered the tamid': when? If we say on the other days of the year, is there no way without the High Priest? Rather on Yom Kippur: is there moonlight? Rashi: the Gemara assumes 'they brought the High Priest down to the Hall of Immersion' continues the account of the day they slaughtered the tamid at night by mistake; on other days the moon rises close to dawn at the end of a month, and their service suffices without the High Priest; on Yom Kippur, is there moonlight rising close to dawn?",
             sourceRefs: [
-              "Yoma.29a.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 26
+              }
             ]
           },
           {
-            id: "yoma-029a-l25",
-            type: "resolution",
-            label: "Incident was not Yom Kippur",
-            text: "The Gemara clarifies: this incident occurred on a regular weekday, not on Yom Kippur itself.",
+            id: "yoma-029a-l27",
+            type: "answer",
+            label: "This is what it says: on Yom Kippur, at 'barak barkai'",
+            text: "This is what it says: and on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. Rashi: 'they took it out to the place of burning' concludes the incident, and the High Priest clause is a separate matter that returns to the order of the Yom Kippur service: when the observer said 'barkai', they brought the High Priest down to immerse in the morning.",
             sourceRefs: [
-              "Yoma.29a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l27",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l27",
+                vilnaLine: 28
+              }
             ]
           },
           {
             id: "yoma-029a-l28",
-            type: "ruling",
-            label: "Father of R. Avin: pre-dawn tamid = invalid",
-            text: "The father of Rabbi Avin teaches: a daily offering slaughtered before dawn is invalid - the daytime requirement is absolute.",
+            type: "teaching",
+            label: "The father of R. Avin: a night pinching and a night handful are burned",
+            text: "The father of R. Avin taught: not only this did they say, but even the pinching of a bird and the taking of the handful of a meal-offering at night are to be burned. Rashi: not only an offering slaughtered at night is to be burned; pinching and taking the handful are derived from slaughter, since they stand in place of the slaughter of offerings.",
             sourceRefs: [
-              "Yoma.29a.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 30
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l31",
+            type: "challenge",
+            label: "Granted the bird; but the handful",
+            text: "Granted the bird burnt-offering: what was, was (Rashi: it cannot be undone). But the handful... The sentence breaks off at the foot of the amud and continues on the next.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 31
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid offering",
-          "dawn (shachar)",
-          "daytime requirement for slaughter"
+          "The tamid is the daily offering. On line 24 the Gemara quotes the mishnah's words 'they slaughtered the tamid'; Rashi on this amud says it was slaughtered at night by mistake and taken out to the place of burning.",
+          "Melika is the pinching of a bird offering and kemitza the taking of a handful from a meal-offering; Rashi on line 30 says both stand in place of the slaughter of offerings."
         ],
         misconceptions: [
           {
-            misconception: "An accidentally premature tamid can be validated retroactively.",
-            correction: "Pre-dawn slaughter is an absolute invalidation with no repair."
+            misconception: "The Gemara concludes that the mistaken slaughter happened on Yom Kippur.",
+            correction: "The Gemara asks of Yom Kippur 'is there moonlight?' and answers by reading the High Priest clause as a separate statement about Yom Kippur (line 27). Rashi: the account of the mistake ends with the tamid taken out to the place of burning."
           },
           {
-            misconception: "The confusion incident happened on Yom Kippur.",
-            correction: "The Gemara clarifies it occurred on a regular weekday."
+            misconception: "The father of R. Avin's baraita speaks only of an offering slaughtered at night.",
+            correction: "It adds that the pinching of a bird and the taking of the handful of a meal-offering at night are also burned (lines 29 to 30)."
+          },
+          {
+            misconception: "The Gemara accepts without question that a handful taken at night is burned.",
+            correction: "It grants only the bird ('what was, was', line 31) and opens 'but the handful' to question it; the sentence is cut off at the foot of the amud."
           }
         ],
         relatedSugyot: [
@@ -73255,50 +73469,113 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Before dawn: slaughter invalid. After dawn: slaughter valid. No middle ground.",
-            type: "contrast",
-            label: "Dawn threshold for tamid"
+            item: "The Gemara's two-sided question: the other days of the year (why the High Priest?) and Yom Kippur (is there moonlight close to dawn?)",
+            type: "contrast"
+          },
+          {
+            item: "The mishnah read as two statements, per Rashi: the mistaken slaughter, ending with the tamid taken out to be burned; and on Yom Kippur, at 'barak barkai', the High Priest brought down to the Hall of Immersion",
+            type: "sequence"
+          },
+          {
+            item: "Done at night and burned: an offering slaughtered (Rashi's 'this'), a bird pinched and a handful taken (the baraita)",
+            type: "list"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the ruling when the tamid is accidentally slaughtered before dawn?",
-            answer: "The tamid offering is invalid - pre-dawn slaughter disqualifies the offering entirely."
+            question: "What does the Gemara ask against placing the incident on the other days of the year, and against placing it on Yom Kippur?",
+            answer: "Other days: is there no way without the High Priest? (Rashi: the service of other days suffices without him.) Yom Kippur: is there moonlight? (Rashi: rising close to dawn.)",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 26
+              }
+            ]
           },
           {
-            question: "During which type of day did the confusion incident (premature tamid) occur?",
-            answer: "On a regular weekday, not on Yom Kippur."
+            question: "How does the Gemara answer, and how does Rashi divide the mishnah?",
+            answer: "This is what it says: and on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. Rashi: the account of the mistake ends with 'they took it out to the place of burning', and the High Priest clause is a separate statement about the Yom Kippur service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l27",
+                vilnaLine: 27
+              }
+            ]
+          },
+          {
+            question: "What does the father of R. Avin's baraita add, and which of its cases does the Gemara grant at once?",
+            answer: "That the pinching of a bird and the taking of the handful of a meal-offering at night are also burned. The Gemara grants the bird ('what was, was') and turns to question the handful; that sentence breaks off at the foot of the amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 31
+              }
+            ]
           }
         ],
-        finalRuling: "A tamid slaughtered before dawn is invalid. The daytime requirement for slaughter is absolute.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "premature slaughter",
           "tamid",
-          "dawn requirement",
-          "invalid offering",
-          "father of R. Avin",
-          "daytime requirement"
+          "moonlight",
+          "high-priest",
+          "barak-barkai",
+          "hall-of-immersion",
+          "melika",
+          "kemitza"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "מַחֲשֶׁבֶת עֲבֵרָה",
-        translit: "machshevet aveira",
-        en: "Sinful thought; the Gemara teaches that contemplating a sin is worse than the sin itself in some respects."
+        he: "הִרְהוּרֵי עֲבֵירָה",
+        translit: "hirhurei aveira",
+        en: "Thoughts of transgression; line 1 says they are harder than transgression. Rashi: the desire for women wastes a person's flesh more than the act itself."
       },
       {
-        he: "נֵץ הַחַמָּה",
-        translit: "netz hachama",
-        en: "Sunrise; the morning star's light, which the Gemara considers stronger and more dangerous than moonlight."
+        he: "סִימָנָיךְ",
+        translit: "simanakh",
+        en: "'Your mnemonic'; each maxim on lines 1 to 6 is given one (the smell of meat, a heated oven, a cold oven, clay made from clay)."
       },
       {
-        he: "כּוֹכָב הַשַּׁחַר",
-        translit: "kochav hashachar",
-        en: "Morning star; the bright star visible just before dawn, analogized to Esther as the last miracle."
+        he: "אַיֶּלֶת הַשַּׁחַר",
+        translit: "ayelet hashachar",
+        en: "'The hind of the dawn', words of the verse 'For the leader, on ayelet hashachar' that R. Abbahu cites on line 6. Rashi: Esther recited this psalm."
+      },
+      {
+        he: "נִיתְּנָה לִכְתּוֹב",
+        translit: "nitna lichtov",
+        en: "Given to be written; the Gemara's answer to Hanukkah is that R. Asi speaks of miracles given to be written. Rashi: whether Esther was is a dispute in Megillah over whether it renders the hands impure."
+      },
+      {
+        he: "בָּרַק בַּרְקַאי",
+        translit: "barak barkai",
+        en: "'The light has flashed'; on Yom Kippur, when this was said, they brought the High Priest down to the Hall of Immersion (line 27)."
+      },
+      {
+        he: "מְלִיקַת הָעוֹף",
+        translit: "melikat ha'of",
+        en: "The pinching of a bird offering; the baraita of the father of R. Avin says that done at night it is burned. Rashi: pinching stands in place of the slaughter of offerings."
+      },
+      {
+        he: "קְמִיצַת מִנְחָה",
+        translit: "kemitzat mincha",
+        en: "The taking of the handful of a meal-offering; the baraita says that taken at night it is burned, and the Gemara begins to question this at the foot of the amud."
       }
     ],
     rashiLines: [
