@@ -19,8 +19,10 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  build:
+  gates:
+    name: Data, scope and certification gates
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: read
     steps:
@@ -40,18 +42,6 @@ jobs:
 
       - name: Lint
         run: npm run lint
-
-      - name: Install Playwright browsers
-        # The apt step behind --with-deps fails now and then on a mirror
-        # hiccup. Retry it instead of failing the whole run (on main that
-        # would silently skip a deploy).
-        run: |
-          for attempt in 1 2 3; do
-            if npx playwright install --with-deps chromium; then exit 0; fi
-            echo "playwright install failed (attempt $attempt); retrying in 20s"
-            sleep 20
-          done
-          exit 1
 
       - name: Yoma offline validation gates
         run: npm run validate:offline:yoma
@@ -73,6 +63,7 @@ jobs:
       - name: Measured certification tests, content lints and assurance records
         run: |
           python3 scripts/test_measured_cert.py
+          python3 scripts/test_measured_batch.py
           python3 scripts/content_lints.py --module yoma
           python3 scripts/content_lints.py --module kiddushin
           python3 scripts/measured_cert.py validate --module yoma
@@ -132,6 +123,27 @@ jobs:
           python3 scripts/validate_semantic_certification.py --module yoma --ratchet --base "$MB"
           python3 scripts/validate_semantic_certification.py --module kiddushin --ratchet --base "$MB"
 
+  unit:
+    name: Smoke and unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
       - name: Build production site
         # Explicit module selection (Phase 3 Step 4A): GitHub Pages deploys
         # the tractates named in the build:site script (package.json) and
@@ -143,14 +155,111 @@ jobs:
       - name: Verify deployable HTML
         run: npm run check:deploy-html
 
-      - name: Run smoke test
-        run: npm test
+      - name: Run smoke and unit tests
+        # npm test without its longest part, which is the next job. Together the
+        # two run exactly what npm test runs (scripts/test_ci_workflow.py).
+        run: npm run test:quick
+
+      - name: Rebuild the deployable site (published tractates only)
+        # The tests rebuild dist/ with their own settings, so rebuild with the
+        # explicit module selection right before upload and check it
+        # (pipeline review 2026-12-11).
+        run: |
+          npm run build:site
+          npm run check:deploy-html
+          test "$(ls dist/modules | sort | xargs)" = "kiddushin yoma" || { echo "dist/modules is not exactly the published tractates: $(ls dist/modules)"; exit 1; }
+
+  integration:
+    name: Worker pipeline integration test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run the worker pipeline integration test
+        run: npm run test:worker-pipeline-integration
+
+  browser:
+    name: Yoma browser tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        # The apt step behind --with-deps fails now and then on a mirror
+        # hiccup. Retry it instead of failing the whole run (on main that
+        # would silently skip a deploy).
+        run: |
+          for attempt in 1 2 3; do
+            if npx playwright install --with-deps chromium; then exit 0; fi
+            echo "playwright install failed (attempt $attempt); retrying in 20s"
+            sleep 20
+          done
+          exit 1
 
       - name: Run browser smoke test
         # Every daf, not the default sample of 8: a field of the wrong type
         # can blank a single page (React error 31) while every validator and
         # the sampled run stay green. Costs about 100 seconds.
         run: SCHEMA_FIELDS_DAF=all npm run test:browser
+
+  browser-kiddushin:
+    name: Kiddushin browser tests and module proofs
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        # The apt step behind --with-deps fails now and then on a mirror
+        # hiccup. Retry it instead of failing the whole run (on main that
+        # would silently skip a deploy).
+        run: |
+          for attempt in 1 2 3; do
+            if npx playwright install --with-deps chromium; then exit 0; fi
+            echo "playwright install failed (attempt $attempt); retrying in 20s"
+            sleep 20
+          done
+          exit 1
 
       - name: Run the Kiddushin browser checks
         # Every authored field and every Rashi association on all six pages.
@@ -170,10 +279,47 @@ jobs:
         # that the already-committed fixture resolves correctly.
         run: npm run test:module-scaffold
 
+  # The one required check. The jobs above run side by side (they were one
+  # 16 minute job until 2026-12-22); this job passes only when every one of
+  # them passed. It runs always(), because a skipped required check would
+  # count as passed. Add every new check job to needs.
+  build:
+    needs: [gates, unit, integration, browser, browser-kiddushin]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Every check passed
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "results: $RESULTS"
+          for result in $RESULTS; do
+            test "$result" = "success" || { echo "a check job did not pass"; exit 1; }
+          done
+
+      - name: Checkout
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: npm ci
+
       - name: Rebuild the deployable site (published tractates only)
-        # npm test, the browser suite and the proofs above rebuild dist/ with
-        # their own settings, so rebuild with the explicit module selection
-        # right before upload and check it (pipeline review 2026-12-11).
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        # The tests rebuild dist/ with their own settings, so rebuild with the
+        # explicit module selection right before upload and check it
+        # (pipeline review 2026-12-11).
         run: |
           npm run build:site
           npm run check:deploy-html

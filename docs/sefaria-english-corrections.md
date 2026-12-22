@@ -56,12 +56,13 @@ errors on the owner's to-do list.
    docs-tooling pull request (`withdrawn: {date, reason}`), because the shown
    English is part of the measured page and a correction would make the
    record `STALE`. Several pages may be withdrawn in one pull request.
-2. One `english-correction` pull request per daf: add the entry to
+2. One `english-correction` pull request, for up to 20 daf at once: for each
+   error add the entry to
    `modules/<id>/assets/en_corrections.json` (lineId, Sefaria's exact
    English, corrected English, reason, the sources, approval), rebuild,
    and add `docs/reports/english-correction-<daf>.md`. Manifest:
    `worker_pipeline.py manifest --type english-correction --module <id>
-   --range <daf> --authorize ownerApprovedEnglishCorrection`. Sefaria's own
+   --range <daf or from-to> --authorize ownerApprovedEnglishCorrection`. Sefaria's own
    text in `source_store.js` stays verbatim; the app marks the line
    "Corrected".
 3. Measure the page again (blind reviews of the corrected page) and record

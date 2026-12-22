@@ -341,8 +341,54 @@ def catchword_row_errors(base: str, module: str, manifest: Dict[str, Any]) -> li
     return errors
 
 
-def load_manifest(path: Path) -> Dict[str, Any]:
+BATCH_TYPE = "measured-batch"
+# The blocks that let a page's pull request change the source store.
+SOURCE_BLOCKS = ("catchwordRow", "segmentPlacement", "sugyaStructure")
+
+
+def page_manifests(data: Any) -> list[Dict[str, Any]]:
+    """The one-daf manifests a semantic manifest carries.
+
+    A measured-batch manifest is a list of ordinary one-daf manifests; every
+    other semantic manifest is its own single page. Each gate that reads the
+    manifest goes through this function, so a page in a batch gets exactly the
+    rules it would get alone."""
+    if not isinstance(data, dict):
+        return []
+    if data.get("type") != BATCH_TYPE:
+        return [data]
+    pages = data.get("pages")
+    if not isinstance(pages, list):
+        return []
+    return [p for p in pages if isinstance(p, dict) and p.get("module") == data.get("module")]
+
+
+def load_manifests(path: Path) -> tuple[bool, list[Dict[str, Any]]]:
+    """(is a batch, validated one-daf manifests)."""
     data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict) or data.get("type") != BATCH_TYPE:
+        return False, [validate_manifest(data)]
+    if data.get("schemaVersion") != "1.0" or not isinstance(data.get("module"), str):
+        raise ValueError("a measured-batch manifest needs schemaVersion 1.0 and a module")
+    raw = data.get("pages")
+    if not isinstance(raw, list) or not raw:
+        raise ValueError("a measured-batch manifest needs a nonempty pages list")
+    pages = [validate_manifest(p) for p in raw]
+    if any(p["module"] != data["module"] for p in pages):
+        raise ValueError("every page of a measured batch must belong to the batch's module")
+    dafs = [p["daf"] for p in pages]
+    if len(set(dafs)) != len(dafs):
+        raise ValueError("a daf may appear only once in a measured batch")
+    moving = [p["daf"] for p in pages if any(b in p for b in SOURCE_BLOCKS)]
+    if len(moving) > 1:
+        raise ValueError(f"only one page of a batch may change the source store, found {moving}; "
+                         "the letter-for-letter proof compares everything outside one daf")
+    return True, pages
+
+
+def validate_manifest(data: Any) -> Dict[str, Any]:
+    if not isinstance(data, dict):
+        raise ValueError("a semantic manifest must be an object")
     for key in ("schemaVersion", "type", "module", "daf", "sugyaIds", "firstReviewId"):
         if key not in data:
             raise ValueError(f"missing manifest key {key}")
@@ -393,61 +439,45 @@ def sugya_map(doc: Dict[str, Any]) -> Dict[str, Any]:
     return {item.get("id"): item for item in doc.get("sugyot", []) if item.get("id")}
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--base", default="origin/main")
-    parser.add_argument("--manifest", default=str(DEFAULT_MANIFEST))
-    args = parser.parse_args()
-
-    try:
-        manifest = load_manifest(Path(args.manifest))
-    except (OSError, ValueError, json.JSONDecodeError) as exc:
-        print(f"SEMANTIC SCOPE FAIL: {exc}")
-        sys.exit(1)
-
-    try:
-        placement = load_segment_placement(manifest)
-    except ValueError as exc:
-        print(f"SEMANTIC SCOPE FAIL: {exc}")
-        sys.exit(1)
-
-    try:
-        structure = load_sugya_structure(manifest)
-    except ValueError as exc:
-        print(f"SEMANTIC SCOPE FAIL: {exc}")
-        sys.exit(1)
-
-    module = manifest["module"]
-    daf = manifest["daf"]
-    targets = set(manifest["sugyaIds"])
+def path_allowed(path: str, manifest: Dict[str, Any], placement: Dict[str, Any] | None,
+                 structure: Dict[str, Any] | None) -> bool:
+    """Whether one page's manifest lets the pull request touch this file."""
+    module, daf = manifest["module"], manifest["daf"]
     learning = f"modules/{module}/assets/learning/{module}/{daf}.learning.json"
     registry = f"docs/reports/data/{module}-semantic-certifications.json"
     generated = {f"modules/{module}/learning_data.js", f"modules/{module}/coverage.json"}
     allowed_reports_prefix = "docs/reports/semantic-"
     allowed_data_prefix = "docs/reports/data/semantic-"
+    return bool(
+        path == learning
+        or path == registry
+        or path in generated
+        or path in SUPPORT_FILES
+        # Known-finding lists of the exact gates: a repair removes the entries it fixes.
+        or path in {f"verification/{module}/{name}" for name in (
+            "source_exceptions.json", "structure_exceptions.json", "rashi_lemma_exceptions.json",
+            "rashi_differences.json", "tosafot_differences.json")}
+        or path.startswith(allowed_reports_prefix)
+        or path.startswith(allowed_data_prefix)
+        or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
+        or (path == f"modules/{module}/source_store.js" and placement is not None)
+        or (path == f"modules/{module}/source_store.js" and structure is not None)
+        or (path in RENAME_FOLLOWERS and placement is not None and placement["lineIdRenames"])
+    )
 
-    files = changed_files(args.base)
+
+def page_errors(base: str, files: list[str], manifest: Dict[str, Any], placement: Dict[str, Any] | None,
+                structure: Dict[str, Any] | None) -> list[str]:
+    """Every rule for one page. Which files the pull request may touch at all
+    is checked separately (path_allowed), because in a batch that depends on
+    all its pages."""
+    module = manifest["module"]
+    daf = manifest["daf"]
+    targets = set(manifest["sugyaIds"])
+    learning = f"modules/{module}/assets/learning/{module}/{daf}.learning.json"
+    registry = f"docs/reports/data/{module}-semantic-certifications.json"
+
     errors: list[str] = []
-
-    for path in files:
-        allowed = (
-            path == learning
-            or path == registry
-            or path in generated
-            or path in SUPPORT_FILES
-            # Known-finding lists of the exact gates: a repair removes the entries it fixes.
-            or path in {f"verification/{module}/{name}" for name in (
-                "source_exceptions.json", "structure_exceptions.json", "rashi_lemma_exceptions.json",
-                "rashi_differences.json", "tosafot_differences.json")}
-            or path.startswith(allowed_reports_prefix)
-            or path.startswith(allowed_data_prefix)
-            or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
-            or (path == f"modules/{module}/source_store.js" and placement is not None)
-            or (path == f"modules/{module}/source_store.js" and structure is not None)
-            or (path in RENAME_FOLLOWERS and placement is not None and placement["lineIdRenames"])
-        )
-        if not allowed:
-            errors.append(f"{path}: outside one-daf semantic scope")
 
     protected_prefixes = (
         f"modules/{module}/assets/talmuddev/",
@@ -466,19 +496,19 @@ def main() -> None:
             errors.append("catchwordRow is only valid on a semantic-daf-repair manifest")
         if source_store not in files:
             errors.append("catchwordRow manifest but source_store.js did not change")
-        errors.extend(catchword_row_errors(args.base, module, manifest))
+        errors.extend(catchword_row_errors(base, module, manifest))
     if placement is not None:
         if source_store not in files:
             errors.append("segmentPlacement is declared but the source store did not change")
         else:
-            old_store = run("git", "show", f"{args.base}:{source_store}")
+            old_store = run("git", "show", f"{base}:{source_store}")
             new_store = (ROOT / source_store).read_text(encoding="utf-8")
             errors.extend(segment_placement_errors(
                 old_store.stdout if old_store.returncode == 0 else None, new_store, daf))
         for follower in RENAME_FOLLOWERS:
             if follower not in files:
                 continue
-            old_doc = git_json(args.base, follower)
+            old_doc = git_json(base, follower)
             new_doc = json.loads((ROOT / follower).read_text(encoding="utf-8"))
             if _apply_renames(old_doc, placement["lineIdRenames"]) != new_doc:
                 errors.append(f"{follower}: changed beyond the declared line id renames")
@@ -486,7 +516,7 @@ def main() -> None:
         if source_store not in files:
             errors.append("sugyaStructure is declared but the source store did not change")
         else:
-            old_store = run("git", "show", f"{args.base}:{source_store}")
+            old_store = run("git", "show", f"{base}:{source_store}")
             new_store = (ROOT / source_store).read_text(encoding="utf-8")
             errors.extend(sugya_structure_source_errors(
                 old_store.stdout if old_store.returncode == 0 else None, new_store, daf))
@@ -501,12 +531,12 @@ def main() -> None:
     # R4-03).
     for npm_file in ("package.json", "package-lock.json"):
         if npm_file in files:
-            before = git_json(args.base, npm_file)
+            before = git_json(base, npm_file)
             after = json.loads((ROOT / npm_file).read_text(encoding="utf-8"))
             if _without_version(before) != _without_version(after):
                 errors.append(f"{npm_file}: only the version may change in a semantic repair PR")
 
-    old_doc = git_json(args.base, learning)
+    old_doc = git_json(base, learning)
     head_path = ROOT / learning
 
     if manifest["type"] == "semantic-daf-certify":
@@ -596,22 +626,99 @@ def main() -> None:
         errors.append("semantic certification registry must change")
     if ".semantic-repair-manifest.json" not in files:
         errors.append("semantic repair manifest must change in this PR")
+    return errors
 
-    if errors:
-        print(f"SEMANTIC SCOPE FAIL ({daf})")
-        for item in errors:
-            print(f"  ERROR {item}")
+
+def batch_errors(base: str, files: list[str], pages: list[Dict[str, Any]]) -> list[str]:
+    """Extra rules for a pull request that carries several measured pages.
+
+    A batch is one pull request, not a lighter check: every page must arrive
+    complete, with every topic re-certified and its assurance record
+    validating as MEASURED, and nothing may ride along for a page the
+    manifest does not name."""
+    import measured_cert as mc
+    from worker_pipeline import known_findings_growth
+
+    errors: list[str] = []
+    module = pages[0]["module"]
+    dafs = {p["daf"] for p in pages}
+    root = "docs/reports/data/semantic-assurance/"
+    for path in files:
+        if path.startswith(root):
+            m = re.fullmatch(re.escape(f"{root}{module}/") + r"(?:evidence/([^/]+)/[^/]+|(?:ledgers/)?([^/]+)\.json)", path)
+            if not m or (m.group(1) or m.group(2)) not in dafs:
+                errors.append(f"{path}: assurance file of a page this batch does not name")
+    for path, rows in known_findings_growth(base, files).items():
+        errors.append(f"{path}: {len(rows)} known finding(s) added or changed; in a batch the list may only shrink")
+    for page in pages:
+        daf = page["daf"]
+        on_page = {s.get("id") for s in mc.learning_doc(module, daf).get("sugyot") or []}
+        if set(page["sugyaIds"]) != on_page:
+            errors.append(f"{daf}: a batch page must name every sugya on the daf")
+        rel = f"{root}{module}/{daf}.json"
+        path = ROOT / rel
+        if not path.exists():
+            errors.append(f"{daf}: no assurance record ({rel}); a page may join a batch only when it is measured")
+            continue
+        if rel not in files:
+            errors.append(f"{daf}: the batch does not write this page's assurance record")
+        state, problems = mc.validate_record(module, json.loads(path.read_text(encoding="utf-8")))
+        if state != "MEASURED":
+            errors.append(f"{daf}: assurance record is {state}, not MEASURED: {'; '.join(problems)[:600]}")
+        if json.loads(path.read_text(encoding="utf-8")).get("daf") != daf:
+            errors.append(f"{daf}: {rel} records another page")
+    return errors
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--base", default="origin/main")
+    parser.add_argument("--manifest", default=str(DEFAULT_MANIFEST))
+    args = parser.parse_args()
+
+    try:
+        is_batch, manifests = load_manifests(Path(args.manifest))
+        pages = [(m, load_segment_placement(m), load_sugya_structure(m)) for m in manifests]
+    except (OSError, ValueError, json.JSONDecodeError) as exc:
+        print(f"SEMANTIC SCOPE FAIL: {exc}")
         sys.exit(1)
 
-    print(f"OK: semantic scope limited to {daf}, {len(targets)} target sugya(s)")
-    if placement is not None:
-        print("OK: owner-approved segment placement; source store Hebrew and English are unchanged letter for letter")
-        for change in placement["changes"]:
-            print(f"  placement: {change}")
-    if structure is not None:
-        print("OK: topic set change; source store segments are unchanged letter for letter and in the same order")
-        print(f"  added: {sorted(structure['addedSugyaIds'])}  removed: {sorted(structure['removedSugyaIds'])}")
-        print(f"  reason: {structure['reason']}")
+    files = changed_files(args.base)
+    scope = "the batch's declared pages" if is_batch else "one-daf semantic scope"
+    errors = [f"{path}: outside {scope}" for path in files
+              if not any(path_allowed(path, *page) for page in pages)]
+    if is_batch:
+        errors.extend(batch_errors(args.base, files, manifests))
+    failed = [("batch" if is_batch else manifests[0]["daf"], errors)]
+    source_page = next((m["daf"] for m in manifests if any(b in m for b in SOURCE_BLOCKS)), None)
+    for manifest, placement, structure in pages:
+        # The one page that may change the source store proves that change; the
+        # other pages of the batch are not blamed for it.
+        page_files = files
+        if source_page is not None and manifest["daf"] != source_page:
+            page_files = [f for f in files if f != f"modules/{manifest['module']}/source_store.js"]
+        failed.append((manifest["daf"], page_errors(args.base, page_files, manifest, placement, structure)))
+
+    if any(items for _, items in failed):
+        for name, items in failed:
+            if items:
+                print(f"SEMANTIC SCOPE FAIL ({name})")
+            for item in items:
+                print(f"  ERROR {item}")
+        sys.exit(1)
+
+    if is_batch:
+        print(f"OK: measured batch of {len(pages)} page(s), each MEASURED and inside its own scope")
+    for manifest, placement, structure in pages:
+        print(f"OK: semantic scope limited to {manifest['daf']}, {len(manifest['sugyaIds'])} target sugya(s)")
+        if placement is not None:
+            print("OK: owner-approved segment placement; source store Hebrew and English are unchanged letter for letter")
+            for change in placement["changes"]:
+                print(f"  placement: {change}")
+        if structure is not None:
+            print("OK: topic set change; source store segments are unchanged letter for letter and in the same order")
+            print(f"  added: {sorted(structure['addedSugyaIds'])}  removed: {sorted(structure['removedSugyaIds'])}")
+            print(f"  reason: {structure['reason']}")
     print("Meaning is not certified by this scope check. The semantic certification ratchet must pass separately.")
 
 
