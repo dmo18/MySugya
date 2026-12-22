@@ -1,0 +1,5930 @@
+{
+ "module": "kiddushin",
+ "daf": "42b",
+ "candidateFingerprint": "bd0ea067988414584f03eb5f6196d6ebdcdd1b8d68883936ebac7dff04301c29",
+ "topics": [
+  {
+   "sugyaId": "kiddushin-042b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 2
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "42a",
+    "startVilnaLine": 32,
+    "endVilnaLine": 42,
+    "justification": "42a lines 32-41 set Shmuel's and Rav Nachman's rulings on orphans' protest against the judges' appraisal mishna; the reply opens there with לא קשיא and the word הא on lines 41-42, and 42b line 1 is that reply's text."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read all fields against lines 1-2; the only loose word is 'father' in the aha field, recorded there as S3, not a false statement."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked the three step speakers: all anonymous Gemara, and the first is marked as continued from 42a."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives lines 1-2 to a named sage, so the steps and the overview agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The aha, blocker, anchor and takeaway all end where the text ends, at a protest about locations."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution says only how the two rulings are told apart; it does not decide whether orphans can protest."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing here depends on 43a; the topic closes at the colon on line 2."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "South, north and the mother's field are all in Rashi 1-3 and credited to Rashi."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz items match line 2 and Rashi 2-3."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The bottom line is empty, which suits an explanation of two rulings."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's first sentence matches the erred and did-not-err split and the word ברוחות."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The tension and move fields follow the order question, then locations."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception is the assumption of 'if they did not err, what is there', and line 2 corrects it."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The reason for 42a-s03 fits: the objection from the judges' appraisal is on 42a lines 37-41."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The two-fields picture agrees with Rashi: portion south, own field north."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "All five links name segment l01, on lines 1 or 2, where the noted words are."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links stay on lines 1-2; 42a appears in background, related and the continued label, apart from the S3 noted on the aha field."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Purchasers. Brothers who divide an inheritance are treated like people who bought from one another.",
+     "claims": [
+      {
+       "claim": "Brothers who divide are treated like purchasers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "האחין שחלקו הרי הן כלקוחות"
+       }
+      },
+      {
+       "claim": "Rashi: the set law of purchasers applies to them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כך דינן של לקוחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "לקוחות",
+     "claims": [
+      {
+       "claim": "The term for purchasers as Rashi writes it without the prefix",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "של לקוחות קצוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "lekochot",
+     "claims": [
+      {
+       "claim": "Pointed kelakochot, so lekochot is the base form",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042b-l02",
+        "quote": "הֲרֵי הֵן כְּלָקוֹחוֹת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Overcharge: an error in price, which is returned when it is exactly a sixth.",
+     "claims": [
+      {
+       "claim": "At exactly a sixth the overcharge is returned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתות קנה ומחזיר אונאה"
+       }
+      },
+      {
+       "claim": "It is an error in money price: no one can set the money exactly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אין כל אדם יכול לצמצם הדמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "אונאה",
+     "claims": [
+      {
+       "claim": "The term ona'ah in Rav Nachman's third rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומחזיר אונאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "ona'ah",
+     "claims": [
+      {
+       "claim": "Pointed ona'ah",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042b-l02",
+        "quote": "וּמַחְזִיר אוֹנָאָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "There is no agent for a matter of transgression.",
+     "claims": [
+      {
+       "claim": "There is no agent for a matter of transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאין שליח לדבר עבירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "אין שליח לדבר עבירה",
+     "claims": [
+      {
+       "claim": "The Hebrew phrase as it recurs in the objection from misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אין שליח לדבר עבירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "ein shaliach lidvar aveirah",
+     "claims": [
+      {
+       "claim": "Pointed ein shaliach lidvar aveirah",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042b-l23",
+        "quote": "דְּאֵין שָׁלִיחַ לִדְבַר עֲבֵירָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Misuse of consecrated property.",
+     "claims": [
+      {
+       "claim": "Me'ilah concerns consecrated property",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "גבי הקדש קאי שהיו אצלו מעות הקדש"
+       }
+      },
+      {
+       "claim": "The Gemara's name for the category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "שאני מעילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "מעילה",
+     "claims": [
+      {
+       "claim": "The word me'ilah on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מלמדין מעילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "me'ilah",
+     "claims": [
+      {
+       "claim": "Pointed me'ilah",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042b-l30",
+        "quote": "שָׁאנֵי מְעִילָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Literally \"putting forth a hand\": misappropriating a deposit.",
+     "claims": [
+      {
+       "claim": "It concerns a deposit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "שליחות יד. בפקדון"
+       }
+      },
+      {
+       "claim": "The literal sense, putting a hand to it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שישלח בו יד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "שליחות יד",
+     "claims": [
+      {
+       "claim": "The Hebrew term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ושליחות יד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "shelichut yad",
+     "claims": [
+      {
+       "claim": "Pointed shelichut yad",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042b-l32",
+        "quote": "שְׁלִיחוּת יָד מַאי הִיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Two verses that come as one. The Gemara here says that such verses do not teach about other cases.",
+     "claims": [
+      {
+       "claim": "Two verses that come as one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "שני כתובים הבאים כאחד"
+       }
+      },
+      {
+       "claim": "Such verses do not teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "וכל שני כתובים הבאים כאחד אין מלמדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "שני כתובים הבאים כאחד",
+     "claims": [
+      {
+       "claim": "The Hebrew phrase of the rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שני כתובים הבאים כאחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "shnei ketuvim haba'im ke'echad",
+     "claims": [
+      {
+       "claim": "Pointed shnei ketuvim haba'im ke'echad",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042b-l32",
+        "quote": "שְׁנֵי כְּתוּבִים הַבָּאִים כְּאֶחָד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with an answer that separates a case where an error was made from a case where it was not, and says that where no error was made, a protest can still be about location. Rav Nachman then rules that brothers who divide are like purchasers, with the rules for an error of less than a sixth, more than a sixth, and exactly a sixth, and Rava limits each rule. The Gemara turns to a mishna about sending a fire through another person and teaches that there is no agent for a matter of transgression. A baraita about misuse of consecrated property seems to disagree. Misuse is learned from teruma, and nothing more general is learned from it, because misuse and misappropriating a deposit are two verses that come as one. This works for Beit Hillel, and the amud ends in the middle of the question according to Beit Shammai.",
+     "claims": [
+      {
+       "claim": "An error case is separated from a no-error case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דטעו הא דלא טעו"
+       }
+      },
+      {
+       "claim": "Without an error the protest can be about location",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "יכולים למחות ברוחות"
+       }
+      },
+      {
+       "claim": "Rav Nachman: dividing brothers are like purchasers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אמר רב נחמן האחין שחלקו הרי הן כלקוחות"
+       }
+      },
+      {
+       "claim": "Rule for less than a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "פחות משתות נקנה מקח"
+       }
+      },
+      {
+       "claim": "Rule for more than a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "יתר על שתות בטל מקח"
+       }
+      },
+      {
+       "claim": "Rule for exactly a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתות קנה ומחזיר אונאה"
+       }
+      },
+      {
+       "claim": "Rava limits the rules",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "אמר רבא הא דאמרן פחות משתות נקנה מקח לא אמרן אלא"
+       }
+      },
+      {
+       "claim": "A mishna about sending a fire through another person",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "והא דתנן השולח את הבעירה ביד"
+       }
+      },
+      {
+       "claim": "The teaching of no agent for transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאין שליח לדבר עבירה"
+       }
+      },
+      {
+       "claim": "A baraita about misuse seems to disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         30
+        ],
+        "quote": "מעל אמאי נימא אין שליח לדבר עבירה"
+       }
+      },
+      {
+       "claim": "Misuse is learned from teruma",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דילפא חטא חטא מתרומה"
+       }
+      },
+      {
+       "claim": "Misuse and misappropriation are two verses as one and teach nothing further",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "דהוי מעילה ושליחות יד שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין"
+       }
+      },
+      {
+       "claim": "It works for Beit Hillel, and Beit Shammai's side is then opened",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "הניחא לב\"ה אלא לב\"ש"
+       }
+      },
+      {
+       "claim": "The amud stops before that sentence is finished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "במחשבה כמעשה נילף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Two different cases",
+     "claims": [
+      {
+       "claim": "Two contrasted cases",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דטעו הא דלא טעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Erred, or did not err",
+     "claims": [
+      {
+       "claim": "Erred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דטעו"
+       }
+      },
+      {
+       "claim": "Did not err",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דלא טעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara (continued from 42a)",
+     "claims": [
+      {
+       "claim": "The anonymous opening words answer; the last word of 42a already begins them, so \"continued\" fits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דטעו הא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "One ruling is about a case where they erred, and the other about a case where they did not err.",
+     "claims": [
+      {
+       "claim": "One ruling: they erred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דטעו"
+       }
+      },
+      {
+       "claim": "The other ruling: they did not err",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דלא טעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 resolves a difficulty by assigning the two rulings to an error case and a no-error case, which is an answer."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Then what is the protest?",
+     "claims": [
+      {
+       "claim": "The no-error case prompts the question of what the protest is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אי דלא טעו מאי יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "What can they protest?",
+     "claims": [
+      {
+       "claim": "What does the protest consist of",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מאי יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The question comes with no named speaker, so it is the Gemara's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אי דלא טעו מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "If they did not err, what does \"they can protest\" mean?",
+     "claims": [
+      {
+       "claim": "If they did not err",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אי דלא טעו"
+       }
+      },
+      {
+       "claim": "What does \"they can protest\" mean",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מאי יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The clause \"if they did not err, what is 'can protest'\" on lines 1-2 uses the asking word מאי, so it is a question."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "They can protest about the locations",
+     "claims": [
+      {
+       "claim": "The protest is about locations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "יכולים למחות ברוחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Protest about locations",
+     "claims": [
+      {
+       "claim": "The words \"protest about locations\" stand on line 2",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "למחות ברוחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The reply is unattributed Gemara text; a named speaker appears only afterwards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "יכולים למחות ברוחות אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "They can protest about the locations. Rashi explains that one whose portion fell in the south says that a portion in the north suits him, because he has a field next to it.",
+     "claims": [
+      {
+       "claim": "They can protest about the locations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "יכולים למחות ברוחות"
+       }
+      },
+      {
+       "claim": "Rashi: his portion fell in the south and one in the north suits him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מי שנפל לו חלק בדרום אומר נוח לי חלק בצפון"
+       }
+      },
+      {
+       "claim": "Rashi: because he has a field next to it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שהיתה לו שם שדה סמוכה לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The single word ברוחות on line 2 replies directly to \"what can they protest\", so answer is right."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic is two Vilna lines with one distinction, one question and one reply, so an introductory level fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the division was accurate, what could an heir still object to?",
+     "claims": [
+      {
+       "claim": "The hint asks what is open to protest when there was no error",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אי דלא טעו מאי יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "What is left to protest?",
+     "claims": [
+      {
+       "claim": "The title restates the Gemara's own question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מאי יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara explains that one ruling speaks of a case where they erred and the other of a case where they did not err. This raises a question: if they did not err, what does it mean that they can protest? The answer is that they can protest about the locations. Rashi gives an example: a brother whose portion fell in the south says that a portion in the north suits him better, because he has a field next to it that came to him from his mother.",
+     "claims": [
+      {
+       "claim": "One ruling concerns an error, the other no error",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דטעו הא דלא טעו"
+       }
+      },
+      {
+       "claim": "The question this raises",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אי דלא טעו מאי יכולים למחות"
+       }
+      },
+      {
+       "claim": "The answer: the locations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "יכולים למחות ברוחות"
+       }
+      },
+      {
+       "claim": "Rashi's brother in the south prefers the north",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חלק בדרום אומר נוח לי חלק בצפון"
+       }
+      },
+      {
+       "claim": "He has a neighboring field there from his mother",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שהיתה לו שם שדה סמוכה לה שנפלה לו מאמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rashi's example turns on something outside the inheritance from the father: the heir already owns a neighboring field that came from his mother.",
+     "claims": [
+      {
+       "claim": "The heir already has a field beside the northern portion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שהיתה לו שם שדה סמוכה לה"
+       }
+      },
+      {
+       "claim": "That field came from his mother, so it is outside this division",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שנפלה לו מאמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: \"the inheritance from the father\" names the father, who appears only on 42a (its line 33); lines 1-2 and Rashi here name only the mother, though her field's contrast with the divided property makes the detail harmless.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "P16: the father is named on 42a, and the detail only sets the mother's field apart from the divided property. It is true and harmless. Logged as minor."
+     }
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara shifts the protest from the amount to the place: the portions can be correct, and an heir can still object to where his portion lies.",
+     "claims": [
+      {
+       "claim": "The amounts can be free of error",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אי דלא טעו"
+       }
+      },
+      {
+       "claim": "The protest is moved to place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "יכולים למחות ברוחות"
+       }
+      },
+      {
+       "claim": "Where the portion lies is what the heir objects to",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מי שנפל לו חלק בדרום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The answer places one ruling in a case with no error. But if nothing was wrong with the division, it is hard to see what the protest would be about.",
+     "claims": [
+      {
+       "claim": "One ruling is placed in a case with no error",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דלא טעו"
+       }
+      },
+      {
+       "claim": "It is then hard to see what the protest is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אי דלא טעו מאי יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How can there be a protest against a division in which no error was made?",
+     "claims": [
+      {
+       "claim": "How a protest is possible where there was no error",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "דלא טעו מאי יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "\"Locations\" translates a word that means winds or directions. Rashi explains it through north and south.",
+     "claims": [
+      {
+       "claim": "The word rendered \"locations\"",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042b-l01",
+        "quote": "לְמַחוֹת בְּרוּחוֹת"
+       }
+      },
+      {
+       "claim": "Rashi explains it by south and north",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ברוחות. מי שנפל לו חלק בדרום אומר נוח לי חלק בצפון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "A portion in the south, a mother's field in the north.",
+     "claims": [
+      {
+       "claim": "A portion in the south",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שנפל לו חלק בדרום"
+       }
+      },
+      {
+       "claim": "The mother's field is in the north",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "חלק בצפון שהיתה לו שם שדה סמוכה לה שנפלה לו מאמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "One ruling is about a case with an error and the other about a case without one, and where there was no error the protest is about the locations.",
+     "claims": [
+      {
+       "claim": "Error in one, none in the other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא דטעו הא דלא טעו"
+       }
+      },
+      {
+       "claim": "With no error the protest is about locations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אי דלא טעו מאי יכולים למחות יכולים למחות ברוחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "A division can be free of error and still leave an heir with something to protest: where his portion lies.",
+     "claims": [
+      {
+       "claim": "No error, yet a protest remains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "דלא טעו מאי יכולים למחות יכולים למחות ברוחות"
+       }
+      },
+      {
+       "claim": "What remains is where the portion lies",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "נוח לי חלק בצפון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway separates correctness of amount from choice of place, an idea drawn from lines 1-2 and not a rule of law, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara explains that, according to the ruling that they can protest, the protest is about the locations.",
+     "claims": [
+      {
+       "claim": "The ruling \"they can protest\" is what is being explained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מאי יכולים למחות"
+       }
+      },
+      {
+       "claim": "It is explained as about the locations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "למחות ברוחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Where no error was made in the division, there is nothing left to protest.",
+     "claims": [
+      {
+       "claim": "The mistaken thought is the assumption behind the question, which the reply removes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אי דלא טעו מאי יכולים למחות יכולים למחות ברוחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (42a): Shmuel says that orphans who grow up can protest the division made by the court, and Rav Nachman says that they cannot, because of the power of the court. The Gemara set this against Rav Nachman's ruling like the Sages, that a sale is void when the judges' appraisal was off by a sixth.",
+     "claims": [
+      {
+       "claim": "Shmuel, through Rav Nachman: orphans who came to divide",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "א\"ר נחמן אמר שמואל יתומים שבאו לחלוק"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "The court sets up a guardian and selects their portions",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "בית דין מעמידים להם אפוטרופוס ובוררים להם חלק יפה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Shmuel: grown, they can protest",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואם הגדילו יכולים למחות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav Nachman's own view: they cannot",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "His reason, the power of the court",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דא\"כ מה כח בית דין יפה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "The objection: the judges' appraisal off by a sixth is void",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "והתנן שום הדיינים שפיחתו שתות או הותירו שתות מכרן בטל"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav Nachman rules like the Sages",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רב נחמן הלכה כדברי חכמים"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The locations of the portions.",
+     "claims": [
+      {
+       "claim": "Locations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "למחות ברוחות"
+       }
+      },
+      {
+       "claim": "Of the portions, as in Rashi's case",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חלק בדרום אומר נוח לי חלק בצפון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to the Gemara, what can they protest when no error was made in the division?",
+     "claims": [
+      {
+       "claim": "The question repeats the Gemara's: no error, what protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אי דלא טעו מאי יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Protest about locations",
+     "claims": [
+      {
+       "claim": "Line 2 carries the protest about locations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "יכולים למחות ברוחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because he has a field next to it that came to him from his mother.",
+     "claims": [
+      {
+       "claim": "A field next to it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שדה סמוכה לה"
+       }
+      },
+      {
+       "claim": "From his mother",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שנפלה לו מאמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In Rashi's example, why does the heir prefer a portion in the north?",
+     "claims": [
+      {
+       "claim": "In Rashi's example the portion in the north is preferred",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אומר נוח לי חלק בצפון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Protest about locations",
+     "claims": [
+      {
+       "claim": "The line 2 word that Rashi's example explains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "למחות ברוחות"
+       }
+      },
+      {
+       "claim": "Rashi's comment is headed by that word",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ברוחות. מי שנפל לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It raises the difficulty that is answered here.",
+     "claims": [
+      {
+       "claim": "42a asks whether Rav Nachman really holds the power-of-court reason",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה והתנן שום הדיינים"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Its reply begins at the foot of 42a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "לא קשיא הא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two fields, one in the south that fell to an heir and one in the north beside the field that came to him from his mother",
+     "claims": [
+      {
+       "claim": "A portion in the south that fell to him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מי שנפל לו חלק בדרום"
+       }
+      },
+      {
+       "claim": "A northern portion beside his field",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חלק בצפון שהיתה לו שם שדה סמוכה לה"
+       }
+      },
+      {
+       "claim": "The field came from his mother",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שנפלה לו מאמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "place",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item draws where Rashi's two fields lie, south and north, so it is a picture of places."
+    }
+   ]
+  },
+  {
+   "sugyaId": "kiddushin-042b-s02",
+   "lineRange": {
+    "startVilnaLine": 2,
+    "endVilnaLine": 20
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared the three rules and the limits with lines 3-20; sizes and outcomes match."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav Nachman has the opening rules, Rava the limits and Rabba the measure rule, as the pointed text distinguishes them."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The overview, steps and correction all give the measure rule to Rabba and the limits to Rava."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The aha and anchor keep the agent and measure exceptions as Rava states them."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution reports rulings in Rav Nachman's and Rava's names, without claiming a final decision."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No link to the fire discussion or to 43a in this topic."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The rope and the reason about exact money come from Rashi 20 and 25-26, and Rashi is named for the latter."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The sixth and agent questions are answered by lines 5 and 8."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The bottom line is empty; nothing to correct."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The summary sentence on Rav Nachman and Rava covers lines 2-20 without adding to them."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The blocker reads the land rule correctly: value yes, measure no."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception overextends 'no overcharge for land' and the correction uses lines 16-20."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "42a does cite the same appraisal mishna, on its lines 38-40."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The outcome chart and the rope contrast fit lines 4-5 and 17-18."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Each of the links was matched to its line: 3, 4, 5, 7, 8, 10, 12, 13, 15, 16, 17 and 18."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links are between lines 3 and 18, inside 2-20."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Three sizes of error",
+     "claims": [
+      {
+       "claim": "Less than a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "פחות משתות"
+       }
+      },
+      {
+       "claim": "More than a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יתר על שתות"
+       }
+      },
+      {
+       "claim": "Exactly a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתות קנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Like purchasers",
+     "claims": [
+      {
+       "claim": "Like purchasers, on line 3",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הרי הן כלקוחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Less than, more than, exactly a sixth",
+     "claims": [
+      {
+       "claim": "Less than and more than, on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "פחות משתות נקנה מקח יתר על שתות"
+       }
+      },
+      {
+       "claim": "Exactly a sixth follows on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מקח שתות קנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman",
+     "claims": [
+      {
+       "claim": "Rav Nachman is named as speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אמר רב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Brothers who divided are like purchasers: less than a sixth, the purchase stands; more than a sixth, the purchase is void; a sixth, he acquires and returns the overcharge.",
+     "claims": [
+      {
+       "claim": "Brothers who divided are like purchasers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "האחין שחלקו הרי הן כלקוחות"
+       }
+      },
+      {
+       "claim": "Less: the purchase stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "פחות משתות נקנה מקח"
+       }
+      },
+      {
+       "claim": "More: void",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "יתר על שתות בטל מקח"
+       }
+      },
+      {
+       "claim": "A sixth: acquires and returns the overcharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתות קנה ומחזיר אונאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Nachman states on lines 3-5 what the law is for each size of error, with no question or proof, so ruling fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Less than a sixth: only without an agent",
+     "claims": [
+      {
+       "claim": "The less-than-a-sixth rule was said only without an agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "פחות משתות נקנה מקח לא אמרן אלא דלא שויה שליח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "No agent was appointed",
+     "claims": [
+      {
+       "claim": "Case where no agent was appointed, line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא דלא שויה שליח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "To help and not to harm",
+     "claims": [
+      {
+       "claim": "To put right I sent you, not to harm, line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לתקוני שדרתיך ולא לעוותי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava is named as the one limiting the first rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אמר רבא הא דאמרן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "We said that the purchase stands only when he did not appoint an agent. If he appointed an agent, he can say: \"I sent you to help and not to harm\".",
+     "claims": [
+      {
+       "claim": "The rule was said only with no agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא אמרן אלא דלא שויה שליח"
+       }
+      },
+      {
+       "claim": "With an agent he can say: to help and not to harm",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אבל שויה שליח אמר לתקוני שדרתיך ולא לעוותי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"We said this only where he did not appoint an agent\" on lines 6-7 narrows the first rule, so qualification fits."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "More than a sixth: only without a court's appraisal",
+     "claims": [
+      {
+       "claim": "More than a sixth is void only where he did not ask for the court's appraisal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "יתר משתות בטל מקח לא אמרן אלא דלא אמר ניפליגן בשומא דבי דינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The court's appraisal",
+     "claims": [
+      {
+       "claim": "Court's appraisal, beginning on line 10",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בשומא דבי דינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava's series goes on with the same formula and no new speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והא דאמרן יתר משתות בטל מקח לא אמרן"
+       }
+      },
+      {
+       "claim": "Rashi treats this limit as Rava's position",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ולא ס\"ל לרבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "We said that the purchase is void only when he did not say \"let us divide by the court's appraisal\". If he said this, the sale stands.",
+     "claims": [
+      {
+       "claim": "Void only when he did not say it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בטל מקח לא אמרן אלא דלא אמר"
+       }
+      },
+      {
+       "claim": "If he said it, the sale stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אבל אמר נפלוג בשומא דבי דינא מכרן קיים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 9-12 confine \"more than a sixth is void\" to a division with no agreement on a court appraisal, so qualification fits."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "The mishna on the judges' appraisal",
+     "claims": [
+      {
+       "claim": "The cited mishna concerns the judges' appraisal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דתנן שום הדיינים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The judges' appraisal",
+     "claims": [
+      {
+       "claim": "The judges' appraisal, line 12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שום הדיינים שפיחתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rabban Shimon ben Gamliel",
+     "claims": [
+      {
+       "claim": "Rabban Shimon ben Gamliel is named on line 13 and his view follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רשב\"ג אומר מכרן קיים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava, citing a mishna",
+     "claims": [
+      {
+       "claim": "The citation formula follows directly on Rava's limit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מכרן קיים דתנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "If the judges went a sixth too low or a sixth too high, their sale is void; Rabban Shimon ben Gamliel says that their sale stands. Rashi explains that Rava follows Rabban Shimon ben Gamliel.",
+     "claims": [
+      {
+       "claim": "A sixth low or high: void",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שפיחתו שתות או הותירו שתות מכרן בטל"
+       }
+      },
+      {
+       "claim": "Rabban Shimon ben Gamliel: the sale stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רשב\"ג אומר מכרן קיים"
+       }
+      },
+      {
+       "claim": "Rashi: the ruling follows Rabban Shimon ben Gamliel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דקי\"ל כרשב\"ג דאמר מכרן קיים"
+       }
+      },
+      {
+       "claim": "Rashi: Rava does not hold like the Sages here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ולא ס\"ל לרבא הא דאמר רב נחמן לעיל הלכה כדברי חכמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The word דתנן on line 12 brings the mishna as the basis for \"their sale stands\", so proof fits."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Exactly a sixth: only movable property",
+     "claims": [
+      {
+       "claim": "The exactly-a-sixth rule was said only of movable property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "שתות קנה ומחזיר אונאה לא אמרן אלא במטלטלי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Movable property",
+     "claims": [
+      {
+       "claim": "Movable property, line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא במטלטלי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "No overcharge for land",
+     "claims": [
+      {
+       "claim": "No overcharge for land, line 16",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אין אונאה לקרקעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Third limit in Rava's series, same formula, no new speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "והא דאמרן שתות קנה ומחזיר אונאה לא אמרן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "We said that he returns the overcharge only for movable property, but there is no overcharge for land.",
+     "claims": [
+      {
+       "claim": "Returning the overcharge is only for movables",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ומחזיר אונאה לא אמרן אלא במטלטלי"
+       }
+      },
+      {
+       "claim": "There is none for land",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אבל במקרקעי אין אונאה לקרקעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14-16 restrict the returning of the overcharge to movables and take land out of it, so qualification fits."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "Land divided by value or by measure",
+     "claims": [
+      {
+       "claim": "Land divided by value",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ובמקרקעי לא אמרן אלא דפלוג בעילויא"
+       }
+      },
+      {
+       "claim": "Land divided by measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל פלוג במשחתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "By value, not by measure",
+     "claims": [
+      {
+       "claim": "By value, line 17",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דפלוג בעילויא"
+       }
+      },
+      {
+       "claim": "The contrast with measure runs into line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל פלוג במשחתא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava's words continue until Rabba is quoted in support",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "ובמקרקעי לא אמרן אלא דפלוג בעילויא אבל פלוג במשחתא לא כדרבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "For land, too, we said this only when they divided by value, but not when they divided by measure.",
+     "claims": [
+      {
+       "claim": "Said of land only when divided by value",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ובמקרקעי לא אמרן אלא דפלוג בעילויא"
+       }
+      },
+      {
+       "claim": "Not when divided by measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל פלוג במשחתא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16-18 set two ways of dividing land against each other, by value and by measure, with different results, so distinction fits."
+    },
+    {
+     "path": "argumentFlow[step-07].label",
+     "class": "SEMANTIC",
+     "value": "Measure, weight and number",
+     "claims": [
+      {
+       "claim": "Measure, weight and number",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שבמדה ושבמשקל ושבמנין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabba's rule",
+     "claims": [
+      {
+       "claim": "Rabba's statement is introduced on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "דאמר רבה כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabba",
+     "claims": [
+      {
+       "claim": "Rabba is the named speaker, a different sage from Rava",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042b-l14",
+        "quote": "כִּדְרַבָּה דְּאָמַר רַבָּה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].text",
+     "class": "SEMANTIC",
+     "value": "Anything set by measure, by weight or by number goes back even when the error is less than an overcharge. Rashi explains that no one can set a price exactly, but an error in measuring is a mistake.",
+     "claims": [
+      {
+       "claim": "Whatever is set by measure, weight or number",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "כל דבר שבמדה ושבמשקל ושבמנין"
+       }
+      },
+      {
+       "claim": "Even under an overcharge it goes back",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אפילו פחות מכדי אונאה נמי חוזר"
+       }
+      },
+      {
+       "claim": "Rashi: no one can fix the money exactly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אין כל אדם יכול לצמצם הדמים"
+       }
+      },
+      {
+       "claim": "Rashi: an error in measure is a mistake",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אבל טועה במדה טעות הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The word כדרבה on line 18 leans Rava's exception for measured land on Rabba's statement, so support fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three rules, four limits, a cited mishna and Rabba's statement are packed into lines 2-20, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When does a small mistake in dividing an inheritance still undo or change the division?",
+     "claims": [
+      {
+       "claim": "Even a small error matters when an agent was used",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אבל שויה שליח אמר לתקוני שדרתיך"
+       }
+      },
+      {
+       "claim": "Even a small error goes back when it is in measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אפילו פחות מכדי אונאה נמי חוזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Brothers who divide are like purchasers, and Rava's limits",
+     "claims": [
+      {
+       "claim": "Brothers who divide are like purchasers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "האחין שחלקו הרי הן כלקוחות"
+       }
+      },
+      {
+       "claim": "Rava's limits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "אמר רבא הא דאמרן פחות משתות נקנה מקח לא אמרן אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman rules that brothers who divide property are like purchasers. With an error of less than a sixth, the purchase stands; with more than a sixth, it is void; with exactly a sixth, it stands and the overcharge is returned. Rava then limits each rule. The first applies only when the brother did not appoint an agent. The second applies only when they did not say \"let us divide by the court's appraisal\". The third applies only to movable property, since there is no overcharge for land. For land, too, this is so only when they divided by value; if they divided by measure, the rule is like Rabba's, that anything set by measure, weight or number goes back even when the error is smaller than an overcharge.",
+     "claims": [
+      {
+       "claim": "Rav Nachman: like purchasers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רב נחמן האחין שחלקו הרי הן כלקוחות"
+       }
+      },
+      {
+       "claim": "Less than a sixth stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "פחות משתות נקנה מקח"
+       }
+      },
+      {
+       "claim": "More than a sixth is void",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "יתר על שתות בטל מקח"
+       }
+      },
+      {
+       "claim": "Exactly a sixth stands with return of the overcharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתות קנה ומחזיר אונאה"
+       }
+      },
+      {
+       "claim": "First limit: no agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא אמרן אלא דלא שויה שליח"
+       }
+      },
+      {
+       "claim": "Second limit: no request for a court appraisal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "לא אמרן אלא דלא אמר ניפליגן בשומא דבי דינא"
+       }
+      },
+      {
+       "claim": "Third limit: movables, not land",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לא אמרן אלא במטלטלי אבל במקרקעי אין אונאה לקרקעות"
+       }
+      },
+      {
+       "claim": "The land rule holds only for division by value",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ובמקרקעי לא אמרן אלא דפלוג בעילויא"
+       }
+      },
+      {
+       "claim": "By measure it follows Rabba",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל פלוג במשחתא לא כדרבה"
+       }
+      },
+      {
+       "claim": "Measured, weighed or counted things go back even below an overcharge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "כל דבר שבמדה ושבמשקל ושבמנין אפילו פחות מכדי אונאה נמי חוזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The size of the error is not the whole story. An error of less than a sixth, which stands in an ordinary purchase, does not bind a brother who acted through an agent, and it goes back when the mistake was in the measuring.",
+     "claims": [
+      {
+       "claim": "Less than a sixth stands in an ordinary purchase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "פחות משתות נקנה מקח"
+       }
+      },
+      {
+       "claim": "It does not bind one who acted through an agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אבל שויה שליח אמר לתקוני שדרתיך ולא לעוותי"
+       }
+      },
+      {
+       "claim": "It goes back when the mistake was in the measuring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אפילו פחות מכדי אונאה נמי חוזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rava goes through Rav Nachman's three rules in order and says of each one, \"we said this only when...\".",
+     "claims": [
+      {
+       "claim": "First of the three rules limited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "הא דאמרן פחות משתות נקנה מקח לא אמרן אלא"
+       }
+      },
+      {
+       "claim": "Second limited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והא דאמרן יתר משתות בטל מקח לא אמרן אלא"
+       }
+      },
+      {
+       "claim": "Third limited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "והא דאמרן שתות קנה ומחזיר אונאה לא אמרן אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The rules for purchasers let small errors stand. But some divisions are made through an agent, some by a court's appraisal, some are of land, and some are by measure, and the ordinary rule does not fit all of them.",
+     "claims": [
+      {
+       "claim": "The purchasers' rule lets a small error stand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כלקוחות פחות משתות נקנה מקח"
+       }
+      },
+      {
+       "claim": "Division through an agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אבל שויה שליח"
+       }
+      },
+      {
+       "claim": "Division by a court's appraisal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "נפלוג בשומא דבי דינא"
+       }
+      },
+      {
+       "claim": "Division of land",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אבל במקרקעי אין אונאה"
+       }
+      },
+      {
+       "claim": "Division by measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "פלוג במשחתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does the ordinary law of price errors apply when brothers divide an inheritance?",
+     "claims": [
+      {
+       "claim": "Brothers dividing are put under the purchasers' law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "האחין שחלקו הרי הן כלקוחות"
+       }
+      },
+      {
+       "claim": "Rashi: the law of purchasers is the fixed one in HaZahav",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דינן של לקוחות קצוב בפרק הזהב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "\"There is no overcharge for land\" does not mean that every mistake about land stands. Rava says it applies when the division was by value, and not when it was by measure.",
+     "claims": [
+      {
+       "claim": "The phrase \"no overcharge for land\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אין אונאה לקרקעות"
+       }
+      },
+      {
+       "claim": "It applies when the division was by value",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לא אמרן אלא דפלוג בעילויא"
+       }
+      },
+      {
+       "claim": "And not when by measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל פלוג במשחתא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"I sent you to help me, not to harm me.\"",
+     "claims": [
+      {
+       "claim": "The sender's words to the agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לתקוני שדרתיך ולא לעוותי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Brothers are like purchasers, within Rava's limits: an agent who erred can be told \"I sent you to help and not to harm\", a division agreed on by the court's appraisal stands, and an error in measuring land goes back even when it is small.",
+     "claims": [
+      {
+       "claim": "Brothers are like purchasers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הרי הן כלקוחות"
+       }
+      },
+      {
+       "claim": "The agent can be told he was sent to help",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שליח אמר לתקוני שדרתיך ולא לעוותי"
+       }
+      },
+      {
+       "claim": "A division by the court's appraisal stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "נפלוג בשומא דבי דינא מכרן קיים"
+       }
+      },
+      {
+       "claim": "A small measuring error in land goes back",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         20
+        ],
+        "quote": "אבל פלוג במשחתא לא כדרבה דאמר רבה כל דבר שבמדה ושבמשקל ושבמנין אפילו פחות מכדי אונאה נמי חוזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Brothers who divide are like purchasers, but the rule for an error depends on how they divided: through an agent, by a court's appraisal, by value, or by measure.",
+     "claims": [
+      {
+       "claim": "Brothers are like purchasers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שחלקו הרי הן כלקוחות"
+       }
+      },
+      {
+       "claim": "Through an agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אבל שויה שליח אמר"
+       }
+      },
+      {
+       "claim": "By a court's appraisal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "בשומא דבי דינא מכרן קיים"
+       }
+      },
+      {
+       "claim": "By value or by measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דפלוג בעילויא אבל פלוג במשחתא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states Rav Nachman's law of dividing brothers together with the limits Rava sets, which is a legal principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rava says this only where the land was divided by value. Where it was divided by measure, it goes back even for a small error, as Rabba said.",
+     "claims": [
+      {
+       "claim": "Only where the land was divided by value",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ובמקרקעי לא אמרן אלא דפלוג בעילויא"
+       }
+      },
+      {
+       "claim": "By measure a small error goes back, as Rabba said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         20
+        ],
+        "quote": "אבל פלוג במשחתא לא כדרבה דאמר רבה כל דבר שבמדה ושבמשקל ושבמנין אפילו פחות מכדי אונאה נמי חוזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Because there is no overcharge for land, an error in dividing land always stands.",
+     "claims": [
+      {
+       "claim": "The mistaken \"always\" starts from the true rule on land",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אין אונאה לקרקעות"
+       }
+      },
+      {
+       "claim": "Measured land refutes \"always\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל פלוג במשחתא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He acquires, and the overcharge is returned.",
+     "claims": [
+      {
+       "claim": "He acquires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתות קנה"
+       }
+      },
+      {
+       "claim": "The overcharge is returned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומחזיר אונאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does Rav Nachman rule when the error in the brothers' division is exactly a sixth?",
+     "claims": [
+      {
+       "claim": "The question asks for Rav Nachman's exactly-a-sixth rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בטל מקח שתות קנה"
+       }
+      },
+      {
+       "claim": "Rav Nachman speaks of brothers who divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רב נחמן האחין שחלקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Less than, more than, exactly a sixth",
+     "claims": [
+      {
+       "claim": "Exactly a sixth is on the cited line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתות קנה ומחזיר אונאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "He can say, \"I sent you to help and not to harm\".",
+     "claims": [
+      {
+       "claim": "He can say: to help and not to harm",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לתקוני שדרתיך ולא לעוותי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does an error of less than a sixth not bind a brother who appointed an agent?",
+     "claims": [
+      {
+       "claim": "The question's case: less than a sixth, with an agent appointed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "פחות משתות נקנה מקח לא אמרן אלא דלא שויה שליח אבל שויה שליח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "To help and not to harm",
+     "claims": [
+      {
+       "claim": "The quoted words are on the cited line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שדרתיך ולא לעוותי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It cites the same mishna about the judges' appraisal.",
+     "claims": [
+      {
+       "claim": "The mishna here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דתנן שום הדיינים שפיחתו שתות או הותירו שתות מכרן בטל"
+       }
+      },
+      {
+       "claim": "The same mishna on 42a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "והתנן שום הדיינים שפיחתו שתות או הותירו שתות מכרן בטל"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Three outcomes side by side for an error of less than a sixth, more than a sixth, and exactly a sixth",
+     "claims": [
+      {
+       "claim": "Less than a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "פחות משתות נקנה מקח"
+       }
+      },
+      {
+       "claim": "More than a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "יתר על שתות בטל מקח"
+       }
+      },
+      {
+       "claim": "Exactly a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתות קנה ומחזיר אונאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three results from the same rule are to be shown next to each other, by size of error on lines 4-5, so comparison fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Land divided by value beside land divided with a measuring rope",
+     "claims": [
+      {
+       "claim": "Land divided by value",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ובמקרקעי לא אמרן אלא דפלוג בעילויא"
+       }
+      },
+      {
+       "claim": "Land divided by measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל פלוג במשחתא"
+       }
+      },
+      {
+       "claim": "Rashi supplies the rope",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "שלא חלקום בחבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item opposes valued land to roped land, the two sides of Rava's line 17-18 distinction, so contrast fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "kiddushin-042b-s03",
+   "lineRange": {
+    "startVilnaLine": 20,
+    "endVilnaLine": 46
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Fire, misuse, teruma and deposit statements were each compared with lines 20-46; none is reversed."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Mishnah, baraita and Gemara layers are labelled as the formulas דתנן and דתניא require."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The slave-or-agent reading is Beit Hillel's in the label, the resolution and the last step alike."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The takeaway and anchor keep the master-and-student reason; the exceptions appear in the blocker."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution keeps Beit Shammai's side open and the last step says the amud ends mid-question."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The 43a pair of slaughter and sale is not mentioned anywhere; only that the question goes on."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The sender's liability, the consecrated money and the 'sin' verses rest on Rashi 28, 32-33 and 41-44."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The two questions are answered by lines 25-26 and 33-35."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The bottom line is empty, right for a discussion cut off at the foot."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The closing sentences of the summary match lines 30-46, including the unfinished Beit Shammai question."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The aha field states the paired-verses effect in the direction of line 34-35: they do not teach."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception ignores 'liable in the law of Heaven' and the correction restores it."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The 43a reason says only that the question continues; the 42a reason matches its lines 16-17."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The fire picture gives each messenger the outcome of lines 21-23."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "All links name the right segment; two give a neighbouring line within it and are recorded as S3 on their notes."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "The links run from line 21 to line 45, inside 20-46."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Sending a fire",
+     "claims": [
+      {
+       "claim": "Sending a fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "השולח את הבעירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Sending a fire",
+     "claims": [
+      {
+       "claim": "Line 21 opens the case of sending the fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "השולח את הבעירה ביד חרש שוטה וקטן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Through a competent person",
+     "claims": [
+      {
+       "claim": "Line 22 holds only the verb; \"through a competent person\" is on line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שילח ביד פיקח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the link gives line 22, but the words \"through a competent person\" stand on line 23, the last and shared line of the same segment (precedent P2).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "P2: the link is in the right segment; ביד פיקח stands on its last line, 23, not 22. Logged as minor."
+     }
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah, cited by the Gemara",
+     "claims": [
+      {
+       "claim": "A mishna is cited with the formula \"that which we learned\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "והא דתנן השולח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "One who sends a fire through a deaf-mute, a person lacking competence, or a minor is exempt in human law and liable in the law of Heaven. If he sent it through a competent person, the competent person is liable.",
+     "claims": [
+      {
+       "claim": "Sending through a deaf-mute, one lacking competence or a minor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "השולח את הבעירה ביד חרש שוטה וקטן"
+       }
+      },
+      {
+       "claim": "Exempt in human law, liable in Heaven's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "פטור מדיני אדם וחייב בדיני שמים"
+       }
+      },
+      {
+       "claim": "Through a competent person, that person is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שילח ביד פיקח פיקח חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20-23 lay out the mishna's situation of the fire and its outcomes before anything is asked, so case fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "His agent should be like himself",
+     "claims": [
+      {
+       "claim": "A person's agent should be like himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "נימא שלוחו של אדם כמותו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Let us say that his agent is like himself",
+     "claims": [
+      {
+       "claim": "The words begin on line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ואמאי נימא שלוחו של אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The challenge has no named speaker and is the Gemara's own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמאי נימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Why? Let us say that a person's agent is like himself. Rashi explains that then the sender would be liable and not the agent.",
+     "claims": [
+      {
+       "claim": "Why? Let us say his agent is like himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ואמאי נימא שלוחו של אדם כמותו"
+       }
+      },
+      {
+       "claim": "Rashi: the sender liable and not the agent",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יתחייב שולחו ולא השליח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words ואמאי נימא on line 23 press the general agency rule against the mishna, so challenge fits."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "No agent for transgression",
+     "claims": [
+      {
+       "claim": "No agent for transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאין שליח לדבר עבירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "No agent for transgression",
+     "claims": [
+      {
+       "claim": "Line 24 has \"there is no agent for a matter of\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "שאני התם דאין שליח לדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The master and the student",
+     "claims": [
+      {
+       "claim": "The master and the student, line 25",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דברי הרב ודברי תלמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The reply is unattributed, in the collective \"as we say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "שאני התם דאין שליח לדבר עבירה דאמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "It is different there, because there is no agent for a matter of transgression, as we say: the words of the master and the words of the student, whose words does one obey?",
+     "claims": [
+      {
+       "claim": "It is different there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "שאני התם"
+       }
+      },
+      {
+       "claim": "No agent for a matter of transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאין שליח לדבר עבירה"
+       }
+      },
+      {
+       "claim": "Master and student: whose words does one obey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דאמרינן דברי הרב ודברי תלמיד דברי מי שומעים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The opening שאני התם on line 24 replies to the challenge by setting the fire case apart, so answer fits."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "The householder committed misuse",
+     "claims": [
+      {
+       "claim": "The householder committed misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בעל הבית מעל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The agent committed misuse",
+     "claims": [
+      {
+       "claim": "The agent committed misuse, line 27",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שליח מעל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The householder committed misuse",
+     "claims": [
+      {
+       "claim": "The householder committed misuse, line 28",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "עשה שליחותו בעל הבית מעל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "A baraita is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "והדתניא שליח שלא עשה שליחותו"
+       }
+      },
+      {
+       "claim": "The Gemara then asks from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אמאי נימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "An agent who did not carry out his agency: the agent committed misuse. If he carried out his agency, the householder committed misuse. Why? Let us say that there is no agent for a matter of transgression.",
+     "claims": [
+      {
+       "claim": "Agency not carried out: the agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "שליח שלא עשה שליחותו שליח מעל"
+       }
+      },
+      {
+       "claim": "Agency carried out: the householder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "עשה שליחותו בעל הבית מעל"
+       }
+      },
+      {
+       "claim": "Why? Say there is no agent for transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אמאי נימא אין שליח לדבר עבירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita on lines 26-30 is brought against the new principle with אמאי נימא, so challenge fits."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Misuse is learned from teruma",
+     "claims": [
+      {
+       "claim": "Misuse is learned from teruma",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "מעילה דילפא חטא חטא מתרומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Sin\" and \"sin\", from teruma",
+     "claims": [
+      {
+       "claim": "\"Sin\", \"sin\", from teruma, line 31",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "חטא חטא מתרומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Unattributed reply to the Gemara's own difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "שאני מעילה דילפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Misuse is different, because it is learned from teruma through the word \"sin\" that appears in both: just as with teruma one appoints an agent, so with misuse one appoints an agent.",
+     "claims": [
+      {
+       "claim": "Misuse is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "שאני מעילה"
+       }
+      },
+      {
+       "claim": "Learned through \"sin\" and \"sin\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דילפא חטא חטא מתרומה"
+       }
+      },
+      {
+       "claim": "Rashi: the word is written about misuse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "כתיב הכא וחטאה בשגגה"
+       }
+      },
+      {
+       "claim": "Rashi: and written about teruma",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         44
+        ],
+        "quote": "וכתיב בתרומה באוכלה בשוגג ולא ישאו עליו חטא"
+       }
+      },
+      {
+       "claim": "As teruma allows an agent, so does misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "מה תרומה משוי שליח אף מעילה משוי שליח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 30-32 give the source that makes misuse an exception, removing the baraita's difficulty, so answer fits."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "Then learn from misuse",
+     "claims": [
+      {
+       "claim": "Learn from misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ונילף מינה"
+       }
+      },
+      {
+       "claim": "Rashi's heading takes \"it\" as a source for all transgression",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ונילף מינה. לכל דבר עבירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Let us derive from it",
+     "claims": [
+      {
+       "claim": "The words are on line 32",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שליח ונילף מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The suggestion is raised without a named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ונילף מינה משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "Let us derive other cases from it. Rashi explains: every matter of transgression, that there is an agent for it.",
+     "claims": [
+      {
+       "claim": "Let us derive from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ונילף מינה"
+       }
+      },
+      {
+       "claim": "Rashi: every transgression has an agent",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "לכל דבר עבירה דיש שליח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "ונילף מינה on line 32 asks why the misuse rule is not carried further, which works as a question."
+    },
+    {
+     "path": "argumentFlow[step-07].label",
+     "class": "SEMANTIC",
+     "value": "Two verses that come as one",
+     "claims": [
+      {
+       "claim": "Two verses that come as one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "שני כתובים הבאים כאחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Misuse and misappropriation",
+     "claims": [
+      {
+       "claim": "Misuse and misappropriation, line 33",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דהוי מעילה ושליחות יד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "They do not teach",
+     "claims": [
+      {
+       "claim": "\"Do not teach\": the word אין is on line 34 and מלמדין on 35",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "הבאים כאחד אין מלמדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The reason משום is the anonymous Gemara's reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "משום דהוי מעילה ושליחות יד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].text",
+     "class": "SEMANTIC",
+     "value": "Misuse and misappropriating a deposit are two verses that come as one, and two verses that come as one do not teach.",
+     "claims": [
+      {
+       "claim": "Misuse and misappropriation are two verses as one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "דהוי מעילה ושליחות יד שני כתובים הבאים כאחד"
+       }
+      },
+      {
+       "claim": "Rashi: the second is about a deposit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "שליחות יד. בפקדון"
+       }
+      },
+      {
+       "claim": "Two such verses do not teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "וכל שני כתובים הבאים כאחד אין מלמדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The clause beginning משום on line 32 states why nothing is derived from misuse, so answer fits."
+    },
+    {
+     "path": "argumentFlow[step-08].label",
+     "class": "SEMANTIC",
+     "value": "The verse about a deposit",
+     "claims": [
+      {
+       "claim": "The verse that sources misappropriation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "שליחות יד מאי היא דתניא על כל דבר פשע"
+       }
+      },
+      {
+       "claim": "It speaks of a deposit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "לשלוח יד בפקדון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"For every matter of trespass\"",
+     "claims": [
+      {
+       "claim": "The verse is on line 36",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "על כל דבר פשע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Beit Hillel: until he puts forth his hand",
+     "claims": [
+      {
+       "claim": "Beit Hillel begin on line 37 and the hand is on line 38",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ובה\"א אינו חייב עד שישלח בו יד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita: Beit Shammai and Beit Hillel",
+     "claims": [
+      {
+       "claim": "The source is a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היא דתניא"
+       }
+      },
+      {
+       "claim": "Beit Shammai speak in it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בש\"א לחייב"
+       }
+      },
+      {
+       "claim": "Beit Hillel speak in it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ובה\"א אינו חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].text",
+     "class": "SEMANTIC",
+     "value": "\"For every matter of trespass\": Beit Shammai say that this makes him liable for the thought as for the deed. Beit Hillel say that he is not liable until he puts forth his hand to it, as it says \"if he did not put forth his hand\".",
+     "claims": [
+      {
+       "claim": "Beit Shammai: liable for the thought as for the deed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "על כל דבר פשע בש\"א לחייב על המחשבה כמעשה"
+       }
+      },
+      {
+       "claim": "Beit Hillel: not until he puts forth his hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ובה\"א אינו חייב עד שישלח בו יד"
+       }
+      },
+      {
+       "claim": "Beit Hillel's verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שנאמר אם לא שלח ידו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "דתניא on line 36 supplies the text behind the claim that misappropriation also has a verse, so proof fits."
+    },
+    {
+     "path": "argumentFlow[step-09].label",
+     "class": "SEMANTIC",
+     "value": "Beit Hillel's use of the verse",
+     "claims": [
+      {
+       "claim": "Beit Hillel use the verse for the slave or agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר לעבדו ולשלוחו מנין ת\"ל על כל דבר פשע"
+       }
+      },
+      {
+       "claim": "The Gemara says the scheme works for Beit Hillel, so this is their reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "הניחא לב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Why is the verse needed?",
+     "claims": [
+      {
+       "claim": "Why the verse is needed, line 42",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "על כל דבר פשע למה לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "His slave or his agent",
+     "claims": [
+      {
+       "claim": "His slave or his agent, line 43",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "אמר לעבדו ולשלוחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita: Beit Shammai and Beit Hillel",
+     "claims": [
+      {
+       "claim": "Beit Shammai address Beit Hillel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אמרו ב\"ש לב\"ה א\"כ"
+       }
+      },
+      {
+       "claim": "The reply within the baraita is given for Beit Hillel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "שיכול אין לי אלא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].text",
+     "class": "SEMANTIC",
+     "value": "Beit Shammai ask why, if so, \"for every matter of trespass\" is needed. The baraita explains: I might have thought that he is liable only when he acts himself. If he told his slave or his agent, from where do we know? The verse says \"for every matter of trespass\".",
+     "claims": [
+      {
+       "claim": "Beit Shammai ask why the verse is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אמרו ב\"ש לב\"ה א\"כ על כל דבר פשע למה לי"
+       }
+      },
+      {
+       "claim": "One might think only he himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "שיכול אין לי אלא הוא"
+       }
+      },
+      {
+       "claim": "Slave or agent: from where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "אמר לעבדו ולשלוחו מנין"
+       }
+      },
+      {
+       "claim": "The verse teaches it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ת\"ל על כל דבר פשע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 42-44 say what the phrase \"every matter of trespass\" adds on Beit Hillel's view, so explanation fits."
+    },
+    {
+     "path": "argumentFlow[step-10].label",
+     "class": "SEMANTIC",
+     "value": "And for Beit Shammai?",
+     "claims": [
+      {
+       "claim": "The turn to Beit Shammai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אלא לב\"ש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-10].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "This works for Beit Hillel",
+     "claims": [
+      {
+       "claim": "Works for Beit Hillel, line 44",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "הניחא לב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-10].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "But for Beit Shammai",
+     "claims": [
+      {
+       "claim": "\"But for Beit Shammai\" is on line 44; line 45 gives how they read the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "אלא לב\"ש דמוקמי ליה להאי קרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the link gives line 45, but the words \"but for Beit Shammai\" stand on line 44 of the same segment (precedent P2); line 45 holds only their reading of the verse.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "P2: the link is in the right segment; אלא לב\"ש stands on line 44, not 45. Logged as minor."
+     }
+    },
+    {
+     "path": "argumentFlow[step-10].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The closing objection has no named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "הניחא לב\"ה אלא לב\"ש דמוקמי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-10].text",
+     "class": "SEMANTIC",
+     "value": "This works for Beit Hillel. But according to Beit Shammai, who explain this verse as making the thought like the deed, the question remains. The amud ends in the middle of this question.",
+     "claims": [
+      {
+       "claim": "This works for Beit Hillel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "פשע הניחא לב\"ה"
+       }
+      },
+      {
+       "claim": "Beit Shammai read the verse as thought like deed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "אלא לב\"ש דמוקמי ליה להאי קרא במחשבה כמעשה"
+       }
+      },
+      {
+       "claim": "The question returns with \"let us derive\" and is cut off there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "נילף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-10].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The pattern הניחא and אלא on line 44 objects that the answer fails for Beit Shammai, so objection fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20-46 run through two challenges, a word analogy, a rule about paired verses and a dispute between the schools, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a person's agent is like himself, why is the competent person who was sent with the fire the one who is liable?",
+     "claims": [
+      {
+       "claim": "The agency rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "שלוחו של אדם כמותו"
+       }
+      },
+      {
+       "claim": "The competent person who was sent is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שילח ביד פיקח פיקח חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "There is no agent for a matter of transgression",
+     "claims": [
+      {
+       "claim": "The title is the Gemara's principle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אין שליח לדבר עבירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A mishna teaches that one who sends a fire through a deaf-mute, a person lacking competence, or a minor is exempt in human law and liable in the law of Heaven, but if he sends it through a competent person, the competent person is liable. The Gemara asks why a person's agent is not like himself here, and answers that there is no agent for a matter of transgression: when the words of the master and the words of the student conflict, whose words does one obey? Yet a baraita says that when an agent carried out his agency, the householder has committed misuse of consecrated property. Misuse is different, because it is learned from teruma. The Gemara asks why this is not applied everywhere, and answers that misuse and misappropriating a deposit are two verses that come as one, which do not teach. This works for Beit Hillel, but for Beit Shammai the question is raised again as the amud ends.",
+     "claims": [
+      {
+       "claim": "Fire through the three: exempt in human law, liable in Heaven's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "השולח את הבעירה ביד חרש שוטה וקטן פטור מדיני אדם וחייב בדיני שמים"
+       }
+      },
+      {
+       "claim": "Through a competent person, he is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שילח ביד פיקח פיקח חייב"
+       }
+      },
+      {
+       "claim": "Why is his agent not like himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ואמאי נימא שלוחו של אדם כמותו"
+       }
+      },
+      {
+       "claim": "No agent for a matter of transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "שאני התם דאין שליח לדבר עבירה"
+       }
+      },
+      {
+       "claim": "Master and student: whose words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דברי הרב ודברי תלמיד דברי מי שומעים"
+       }
+      },
+      {
+       "claim": "Baraita: agency carried out, the householder misused",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "והדתניא שליח שלא עשה שליחותו שליח מעל עשה שליחותו בעל הבית מעל"
+       }
+      },
+      {
+       "claim": "Misuse is of consecrated property",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "גבי הקדש קאי"
+       }
+      },
+      {
+       "claim": "Misuse is different, from teruma",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "שאני מעילה דילפא חטא חטא מתרומה"
+       }
+      },
+      {
+       "claim": "Why not apply it everywhere",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "ונילף מינה. לכל דבר עבירה דיש שליח"
+       }
+      },
+      {
+       "claim": "Two verses as one do not teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "דהוי מעילה ושליחות יד שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין"
+       }
+      },
+      {
+       "claim": "Works for Beit Hillel, but for Beit Shammai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "הניחא לב\"ה אלא לב\"ש"
+       }
+      },
+      {
+       "claim": "The earlier question's word stands again at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "נילף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Having two verses makes the lesson narrower and not wider. Because the Torah teaches agency for a transgression in two places, the Gemara says that it does not extend to others.",
+     "claims": [
+      {
+       "claim": "Agency for transgression is taught in two places",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "מעילה ושליחות יד שני כתובים"
+       }
+      },
+      {
+       "claim": "Two verses do not extend to other cases",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "וכל שני כתובים הבאים כאחד אין מלמדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives a reason why agency fails for transgression, treats misuse as an exception learned from teruma, and keeps the exception from spreading because a second verse, about a deposit, teaches the same thing.",
+     "claims": [
+      {
+       "claim": "The reason agency fails",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דברי הרב ודברי תלמיד דברי מי שומעים"
+       }
+      },
+      {
+       "claim": "Misuse is an exception from teruma",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "שאני מעילה דילפא חטא חטא מתרומה"
+       }
+      },
+      {
+       "claim": "A second verse keeps it from spreading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         35
+        ],
+        "quote": "משום דהוי מעילה ושליחות יד שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין"
+       }
+      },
+      {
+       "claim": "That verse concerns a deposit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "שליחות יד. בפקדון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The rule that a person's agent is like himself would make the sender liable. The mishna about the fire makes the messenger liable, and the baraita about misuse makes the sender liable.",
+     "claims": [
+      {
+       "claim": "Agent like himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "נימא שלוחו של אדם כמותו"
+       }
+      },
+      {
+       "claim": "That would make the sender liable",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "יתחייב שולחו"
+       }
+      },
+      {
+       "claim": "The fire mishna: the messenger is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "פיקח פיקח חייב"
+       }
+      },
+      {
+       "claim": "The misuse baraita: the sender is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "עשה שליחותו בעל הבית מעל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When someone sends another person to do something forbidden, who is responsible?",
+     "claims": [
+      {
+       "claim": "Whether the sender or the agent bears it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יתחייב שולחו ולא השליח"
+       }
+      },
+      {
+       "claim": "The forbidden act",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "שליח לדבר עבירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The words \"a person's agent is like himself\" are not rejected here. The Gemara limits them: they do not apply to a matter of transgression, except where a verse says so.",
+     "claims": [
+      {
+       "claim": "The words are raised, not denied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "נימא שלוחו של אדם כמותו שאני התם"
+       }
+      },
+      {
+       "claim": "They do not apply to transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאין שליח לדבר עבירה"
+       }
+      },
+      {
+       "claim": "A verse makes the exception for misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         32
+        ],
+        "quote": "שאני מעילה דילפא חטא חטא מתרומה מה תרומה משוי שליח אף מעילה משוי שליח"
+       }
+      },
+      {
+       "claim": "A verse makes the exception for a deposit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר לעבדו ולשלוחו מנין ת\"ל על כל דבר פשע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The words of the master and the words of the student: whose words does one obey?",
+     "claims": [
+      {
+       "claim": "Master, student, whose words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דברי הרב ודברי תלמיד דברי מי שומעים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "On Beit Hillel's reading, there is no agent for a matter of transgression apart from the cases the verses teach. On Beit Shammai's reading, the verse about a deposit teaches something else, and the question is left open at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "No agent for transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאין שליח לדבר עבירה"
+       }
+      },
+      {
+       "claim": "The two verse-taught cases do not extend",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "דהוי מעילה ושליחות יד שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין"
+       }
+      },
+      {
+       "claim": "This holds on Beit Hillel's reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "הניחא לב\"ה"
+       }
+      },
+      {
+       "claim": "Beit Shammai's verse teaches something else",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "לב\"ש דמוקמי ליה להאי קרא במחשבה כמעשה"
+       }
+      },
+      {
+       "claim": "The question is open at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "כמעשה נילף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "There is no agent for a matter of transgression: when the words of the master and the words of the student conflict, whose words does one obey?",
+     "claims": [
+      {
+       "claim": "No agent for a matter of transgression",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אין שליח לדבר עבירה"
+       }
+      },
+      {
+       "claim": "Master and student: whose words does one obey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דאמרינן דברי הרב ודברי תלמיד דברי מי שומעים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway quotes the principle of lines 24-26 about responsibility for a sent transgression, so legal principle fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The mishna exempts him in human law but says that he is liable in the law of Heaven.",
+     "claims": [
+      {
+       "claim": "Exempt in human law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "פטור מדיני אדם"
+       }
+      },
+      {
+       "claim": "Liable in the law of Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "וחייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "One who sends a fire through a deaf-mute, a person lacking competence, or a minor bears no liability at all.",
+     "claims": [
+      {
+       "claim": "The mistaken \"no liability at all\" overlooks half of the ruling on these three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ביד חרש שוטה וקטן פטור מדיני אדם וחייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "When the words of the master and the words of the student conflict, whose words does one obey?",
+     "claims": [
+      {
+       "claim": "Master and student, whose words does one obey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ודברי תלמיד דברי מי שומעים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What reason does the Gemara give for saying that there is no agent for a matter of transgression?",
+     "claims": [
+      {
+       "claim": "The reason is attached to the principle by \"as we say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאין שליח לדבר עבירה דאמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The master and the student",
+     "claims": [
+      {
+       "claim": "The cited line 25 names both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דאמרינן דברי הרב ודברי תלמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because misuse and misappropriating a deposit are two verses that come as one, and such verses do not teach.",
+     "claims": [
+      {
+       "claim": "Misuse and misappropriation are two verses as one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "מעילה ושליחות יד שני כתובים הבאים כאחד"
+       }
+      },
+      {
+       "claim": "Such verses do not teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "שני כתובים הבאים כאחד אין מלמדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara not learn from misuse that every transgression can have an agent?",
+     "claims": [
+      {
+       "claim": "The question: derive from misuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ונילף מינה"
+       }
+      },
+      {
+       "claim": "For every transgression, per Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "לכל דבר עבירה דיש שליח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "They do not teach",
+     "claims": [
+      {
+       "claim": "The clause starts on the cited line 34 and ends on 35",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "וכל שני כתובים הבאים כאחד אין מלמדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It continues the question according to Beit Shammai.",
+     "claims": [
+      {
+       "claim": "The question about Beit Shammai is unfinished here, so it continues past this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         46
+        ],
+        "quote": "אלא לב\"ש דמוקמי ליה להאי קרא במחשבה כמעשה נילף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "It cites the teaching that a person's agent is like himself.",
+     "claims": [
+      {
+       "claim": "42a cites that a person's agent is like himself",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אמר רב גידל אמר רב מנין ששלוחו של אדם כמותו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "The same teaching is used here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "שלוחו של אדם כמותו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A sender handing fire to a competent person, who is liable, beside a sender handing it to a minor, where the sender is liable only in the law of Heaven",
+     "claims": [
+      {
+       "claim": "Handing fire to a competent person, who is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שילח ביד פיקח פיקח חייב"
+       }
+      },
+      {
+       "claim": "Handing it to a minor among the three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "השולח את הבעירה ביד חרש שוטה וקטן"
+       }
+      },
+      {
+       "claim": "Then the sender is liable only in Heaven's law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "פטור מדיני אדם וחייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets the competent messenger's liability against the minor's sender's liability from lines 21-23, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The word \"sin\" written about misuse of consecrated property and about teruma",
+     "claims": [
+      {
+       "claim": "The word \"sin\" links misuse to teruma",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "חטא חטא מתרומה"
+       }
+      },
+      {
+       "claim": "Rashi: written about misuse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "כתיב הכא וחטאה בשגגה מקדשי ה'"
+       }
+      },
+      {
+       "claim": "Rashi: written about teruma",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         44
+        ],
+        "quote": "וכתיב בתרומה באוכלה בשוגג ולא ישאו עליו חטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item shows one written word standing in two verses, the basis of the line 31 analogy, so text fits."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-42b-c3",
+ "daf": "42b",
+ "pageReading": "Lines 1-2: the answer begun on 42a: one ruling is where they erred, the other where they did not; if not, what is the protest? About locations (Rashi: south or north, next to his mother's field). Lines 2-5: Rav Nachman: brothers who divided are like purchasers: under a sixth stands, over a sixth void, exactly a sixth acquired and the overcharge returned. Lines 5-20: Rava limits each: under a sixth only if no agent was appointed; over a sixth only if they did not agree on a court's appraisal (mishna: judges off by a sixth, sale void; Rabban Shimon ben Gamliel, valid; Rashi: Rava follows him); a sixth only for movables, no ona'ah for land, and that only if divided by value, not by measure, like Rabba's rule on measure, weight and number. Lines 20-26: mishna: fire sent with a deaf-mute, shoteh or minor: sender exempt in human law, liable in Heaven's; with a competent person, that person is liable. Why not agency? No agent for transgression: the master's words or the student's? Lines 26-32: baraita: agent who carried out his agency, the householder committed misuse; misuse differs, learned 'sin' 'sin' from teruma. Lines 32-36: Gemara: derive from it? Misuse and misappropriation are two verses as one and do not teach. Lines 36-44: baraita on 'for every matter of trespass': Beit Shammai, thought like deed; Beit Hillel, only when he puts forth his hand, and the verse adds his slave or agent. Lines 44-46: fine for Beit Hillel, but for Beit Shammai the sentence is cut off; line 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "יכולים למחות ברוחות"
+   },
+   "problem": "Nothing on lines 1-2 or in Rashi there speaks of doubt or stringency; the lines only say the protest is about locations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב נחמן האחין שחלקו"
+   },
+   "problem": "The ruling that brothers who divide are like purchasers, with its three rules, is by Rav Nachman, not Rabba. It also contradicts the page summary and the English shown.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "כדרבה דאמר רבה"
+   },
+   "problem": "The rule that anything set by measure, weight or number goes back is by Rabba, not Rav Nachman. The step's own source note says \"Rabba's rule\".",
+   "fix": "Rabba (in display.whats: \"the rule is like Rabba's\"; in the correction: \"as Rabba said\")"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Nachmann Shimon ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "מכרן בטל רשב\"ג"
+   },
+   "problem": "The tanna in the mishna is Rabban Shimon ben Gamliel (רבן שמעון בן גמליאל in the pointed text). The name printed, twice, is a garbled name mixing in Rav Nachman.",
+   "fix": "Rabban Shimon ben Gamliel (both times)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Brothers who divide are like purchasers, but the rule for an error depends on how they divided",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר רבא הא דאמרן"
+   },
+   "problem": "No line says that the halacha follows this. Lines 2-20 give Rav Nachman's statement and Rava's limits; the bottom line is the write-up's own takeaway recast as a halachic decision.",
+   "fix": "Leave empty, or state only a ruling the lines give, attributed to its speaker."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is obligated in human law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "פטור מדיני אדם"
+   },
+   "problem": "The mishna says he is exempt in human law and liable only in the law of Heaven. It also contradicts step-01 and the misconception correction.",
+   "fix": "is exempt in human law"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כאחד אין מלמדין"
+   },
+   "problem": "The lines say only that two verses that come as one do not teach about other cases. Nothing on the page derives a rule about doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that then the sender would be liable and not the agent.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "יתחייב שולחו ולא השליח"
+   },
+   "problem": "The Gemara only says \"let us say that a person's agent is like himself\". The statement that the sender and not the agent would be liable is Rashi's explanation.",
+   "fix": "Rashi explains that then the sender would be liable and not the agent."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Beit Shammai and Beit Hillel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ונילף מינה"
+   },
+   "problem": "The question \"let us derive from it\" is the anonymous Gemara's. The baraita of Beit Shammai and Beit Hillel begins only on line 36.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "stands, for we hold like Rabban Shimon ben Gamliel, who said that their sale stands,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לא אמרן אלא דלא אמר נפלוג"
+   },
+   "problem": "The English is not of this line: it translates Rashi 12. This line quotes the Gemara, \"the purchase, we said it only where he did not say, let us divide\".",
+   "fix": "is the purchase, we said it only where he did not say, let us divide"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is the purchase, we said it only where he did not say, let us divide",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "קיים דקי\"ל כרשב\"ג דאמר מכרן קיים"
+   },
+   "problem": "The English is not of this line: it translates Rashi 5. This line gives the reason: we hold like Rabban Shimon ben Gamliel.",
+   "fix": "stands, for we hold like Rabban Shimon ben Gamliel, who said that their sale stands,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "liable until now except for negligence. \"I have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "השולחו שבדבר זה אינו שלוחו"
+   },
+   "problem": "The English is not of this line: it translates Rashi 54, about an unpaid guardian. This line says the sender did not commit misuse, since in this matter the other is not his agent.",
+   "fix": "the one who sent him, for in this matter he is not his agent. But"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the one who sent him, for in this matter he is not his agent. But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "חייב עד עכשיו אלא בפשיעה"
+   },
+   "problem": "The English is not of this line: it translates Rashi 36. This line says that the unpaid guardian was liable until now only for negligence.",
+   "fix": "liable until now except for negligence. \"I have"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "To make him exempt for the thought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "לחייב על המחשבה"
+   },
+   "problem": "לחייב means to make liable. The English says the opposite, and contradicts Rashi 52 (\"to be liable for all accidents\").",
+   "fix": "\"To make him liable for the thought\""
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S3",
+   "rule": "P13",
+   "quote": "the question remains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אלא לב\"ש דמוקמי ליה"
+   },
+   "problem": "The sentence is cut off before its main clause; the page shows the objection opening but not the words \"the question remains\". This only names the kind of move the opening signals.",
+   "fix": "But according to Beit Shammai, who explain this verse as making the thought like the deed, an objection begins here, and the amud ends in the middle of it.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 326,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's and the shown English's cross-references to other tractates (Bava Metzia, Ketubot, Bava Kamma, Me'ila) were not opened; verse numbers were checked from memory only.",
+  "Hebrew letters were not compared with a printed Vilna.",
+  "Claims about 43a and the related topics on 42a were checked only against the context lines."
+ ]
+}

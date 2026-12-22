@@ -1,0 +1,7 @@
+1. Entries filled: 209 of 209 across the 3 topics (178 SEMANTIC, 31 METADATA). All 48 sweep notes are written, all `found: false`. `dafEndState` is MID_QUESTION on every topic, because I read it as how the amud's last line ends. I added a continuity declaration to s01 (42a lines 32 to 42), which the checker requires for the 42a background quotes.
+2. Claims quoted: 335. The checker reports no quote problems.
+3. Defects: S1 0, S2 0, S3 5.
+   - Four are in s01: `display.title`, `display.whats`, `learning.coreTension` and `quizSeeds[0].question`. Each says "orphans", a word that stands only on 42a. The background item on the same screen supplies it correctly. I rated these S3 under P16, but its S2 wording ("content found only on the previous amud") is close, so please rule on the level.
+   - One is in s03: `relatedSugyot[1].reason` says the 43a topic is about an agent told to kill. Nothing on 42b, or in the 43a lines in the packet, shows this.
+4. Checker result: FAIL, only on those five defects plus `importsNextDafConclusion` on the same 43a link. I set that flag to true because the brief says to for anything only the next amud shows. A lead ruling alone may not clear the flag, so that link may need a repair. I wrote no `leadRuling`, and the sweep notes mention these S3s openly. I found nothing to report in the Sefaria English or the Hebrew layout, but I did not audit them line by line.
+5. Ledger: /tmp/mc/42b/mc1-42b-l1/ledger.json. Auditor: mc1-42b-l1

@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-42b-c4",
+ "daf": "42b",
+ "pageReading": "Lines 1-2: end of the previous question's answer: one ruling where they erred, one where not; if not, the protest is about locations. Lines 2-5: Rav Nachman: brothers who divide are purchasers (under a sixth stands, over is void, a sixth stands and overcharge returned). Lines 5-20: Rava limits each (no agent; no agreement to court appraisal, citing the mishna of shum hadayanim; movables only; land only by value, by measure per Rabba). Lines 20-26: mishna on sending a fire; why not agent like himself; no agent for transgression. Lines 26-32: baraita on me'ilah; learned from teruma. Lines 32-44: not generalized, me'ilah and shelichut yad are two verses as one; baraita of Beit Shammai and Beit Hillel on al kol devar pesha. Lines 44-46: fine for Beit Hillel, but for Beit Shammai; cut off, catchword nilaf.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "יכולים למחות ברוחות"
+   },
+   "problem": "Neither the Gemara nor Rashi states any rule about doubts or says this case is its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A division can be free of error and still leave an heir with something to protest: where his portion lies.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "יכולים למחות יכולים למחות ברוחות"
+   },
+   "problem": "The page states no halachic ruling here; it only explains what the protest would be.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states it through north and south.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "למחות ברוחות"
+   },
+   "problem": "The Gemara says only ברוחות; the north and south illustration is Rashi's.",
+   "fix": "Rashi illustrates it with north and south."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב נחמן"
+   },
+   "problem": "The rule that brothers who divide are like purchasers, with the three sizes of error, is Rav Nachman's; Rava's words begin on line 5-6.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "דתנן שום הדיינים"
+   },
+   "problem": "The step is a mishna cited within Rava's statement, not words of Rav Nachman.",
+   "fix": "Mishnah, cited by Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted / forbidden)",
+   "quote": "to do something permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דאין שליח לדבר עבירה"
+   },
+   "problem": "The topic asks who is responsible when an agent is sent to commit a transgression, not a permitted act.",
+   "fix": "When someone sends another person to commit a transgression, who is responsible?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שני כתובים הבאים כאחד"
+   },
+   "problem": "The Gemara says two verses that come as one (me'ilah and shelichut yad), not three; the summary and glossary say two.",
+   "fix": "two verses that come as one (and 'in two places' in the ahaMoment)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "where they did not stipulate from the start that the appraisal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "חלק בדרום אומר נוח לי"
+   },
+   "problem": "The English does not translate this line, which is about a portion in the south and one in the north.",
+   "fix": "a portion in the south says: a portion in the north suits me, for he had there a field next to it"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "a portion in the south says: a portion in the north suits me, for he had there a field next to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "שלא התנו מתחילה להיות שומת"
+   },
+   "problem": "The English does not translate this line, which says they did not stipulate from the start that the appraisal be...",
+   "fix": "except where they did not stipulate from the start that the appraisal"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable / exempt)",
+   "quote": "to be exempt for all accidents that happen to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "להתחייב בכל אונסין"
+   },
+   "problem": "Rashi says he becomes liable for all accidents, not exempt.",
+   "fix": "to become liable for all accidents that happen to it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable / exempt)",
+   "quote": "that he becomes exempt for accidents by putting forth a hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "שנתחייב באונסין בשליחות יד"
+   },
+   "problem": "Rashi says that he becomes liable for accidents through misappropriation.",
+   "fix": "that he becomes liable for accidents by putting forth a hand"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The content of the 42a-s02 and 43a-s01 related topics, which are outside the packet",
+  "Lineation of Rashi against a printed page beyond the packet"
+ ]
+}

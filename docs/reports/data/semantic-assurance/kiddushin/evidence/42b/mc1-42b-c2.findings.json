@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-42b-c2",
+ "daf": "42b",
+ "pageReading": "Lines 1-2: end of the answer begun on 42a (one case erred, one did not; protest is about locations). Lines 2-5: Rav Nachman, brothers who divide are like purchasers (under a sixth stands, over is void, a sixth returns). Lines 5-20: Rava limits each (no agent; no agreement on court appraisal, with mishna and RSbG; movables only; land by value not by measure, per Rabba). Lines 20-26: mishna of sending a fire; no agent for transgression. Lines 26-35: baraita on misuse; learned from teruma; not extended since misuse and deposit are two verses as one. Lines 35-44: baraita of Beit Shammai and Beit Hillel on 'every matter of trespass'. Lines 44-46: works for Beit Hillel; for Beit Shammai, let us derive (cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "if he carried out his agency, the householder committed misuse",
+   "problem": "The English belongs to another line; this line speaks of the property being appraised by three, who are a court.",
+   "fix": "of the property would be by three, who are a court; but if they accepted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "הנכסים בשלשה שהן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of the property would be by three, who are a court; but if they accepted",
+   "problem": "The English belongs to another line; this line says that if the agent carried out his agency, the householder committed misuse.",
+   "fix": "if he carried out his agency, the householder committed misuse.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "אם עשה שליחותו בעל הבית מעל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Catchword: 'Let us derive' - printed at the foot of the page to show how the next amud begins",
+   "problem": "The line is a comment, not the catchword.",
+   "fix": "his hand\" it is written. \"To make him liable for the thought\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ידו כתיב לחייב על המחשבה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P1",
+   "quote": "his hand\" it is written. \"To make him liable for the thought\" -",
+   "problem": "The line is only the catchword 'Let us derive'.",
+   "fix": "Catchword: 'Let us derive' - the first word of the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "ניליף"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to be exempt for all accidents that happen to it",
+   "problem": "Rashi says he becomes liable for all accidents, not exempt.",
+   "fix": "to be liable for all accidents that happen to it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "להתחייב בכל אונסין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubt or a rule of stringency in doubt; Rabba's rule concerns errors of measure, weight or number.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "דבר שבמדה ושבמשקל ושבמנין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "why is the competent person who was sent with the fire the one who is exempt?",
+   "problem": "The competent person is liable, not exempt.",
+   "fix": "why is the competent person who was sent with the fire the one who is liable?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ביד פיקח פיקח חייב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "problem": "The Gemara says two verses come as one (misuse and misappropriation), not three; the aha moment also says three verses and three places.",
+   "fix": "two verses that come as one; ahaMoment: 'Having two verses... in two places'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שני כתובים הבאים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page does not mention the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דאין שליח לדבר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita, cited by the Gemara",
+   "problem": "The source is a mishna (דתנן), not a baraita; the topic's own misconception calls it a mishna.",
+   "fix": "Mishnah, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "והא דתנן השולח את הבעירה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling in these words; the line is the Gemara's answer to a difficulty, which is then challenged and left open for Beit Shammai at the foot of the amud.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דאין שליח לדבר עבירה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 attribution loose",
+   "quote": "Rava",
+   "problem": "The step's text is Rabba's rule, which is cited by name; the speaker shows only Rava.",
+   "fix": "Rava, citing Rabba",
+   "doubt": true,
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "כדרבה דאמר רבה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Content of the related sugyot on 43a beyond the first context lines"
+ ]
+}

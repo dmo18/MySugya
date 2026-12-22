@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-42b-d2",
+ "daf": "42b",
+ "pageReading": "Lines 1-2: continuation from 42a: one ruling where they erred, one where not; if not, the protest is about locations. Lines 2-5: Rav Nachman: brothers who divided are like purchasers (under, over, exactly a sixth). Lines 5-20: Rava limits each: no agent; did not say divide by the court's appraisal (mishna of the judges, Rabban Shimon ben Gamliel); movables only, and land only when divided by value, not by measure (Rabba). Lines 20-26: mishna of the fire; why not agency; no agent for transgression. Lines 26-32: baraita of misuse; learned from teruma. Lines 32-36: why not generalize: two verses that come as one. Lines 36-44: baraita, Beit Shammai and Beit Hillel on 'every matter of trespass'. Lines 44-46: fine for Beit Hillel, but for Beit Shammai the question is open; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "problem": "The Gemara says two verses that come as one (misuse and misappropriating a deposit), not three; ahaMoment also says the Torah teaches it in three places.",
+   "fix": "two verses (two places)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "שני כתובים הבאים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is obligated in human law",
+   "problem": "The mishna exempts the sender in human law.",
+   "fix": "is exempt in human law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "פטור מדיני אדם"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to a competent person, who is exempt",
+   "problem": "The competent person who was sent is liable; the phrase says that this person is exempt.",
+   "fix": "to a competent person, who is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "פיקח חייב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halakhic ruling, and the topic's own resolution says the question according to Beit Shammai is left open.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "הניחא לב\"ה אלא לב\"ש"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi says anything about the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "כדרבה דאמר רבה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita, cited by the Gemara",
+   "problem": "The source is introduced by ditnan, a Mishnah, not a baraita; the step's own label also calls it a mishna.",
+   "fix": "Mishnah, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "דתנן שום הדיינים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "problem": "The step reports the opinions of Beit Shammai and Beit Hillel from a baraita, but credits them to the Gemara.",
+   "fix": "Baraita: Beit Shammai and Beit Hillel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דתניא על כל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "be exempt",
+   "problem": "Rashi says let the sender be liable.",
+   "fix": "let the one who sent him be liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "יתחייב שולחו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "it is not a comment of its own",
+   "problem": "This line's English is that of the catchword entry and translates nothing on the line.",
+   "fix": "in the chapter HaZahav (Bava Metzia 49b). This is the reading: \"And that which we said, more than a sixth, void",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בפרק הזהב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "in the chapter HaZahav (Bava Metzia 49b)",
+   "problem": "This entry is the one-word catchword, but its English translates a different Rashi line.",
+   "fix": "Catchword: 'Let us derive', printed at the foot of the page to show how the next amud begins.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ניליף"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "in error in the holy things of the Lord",
+   "problem": "The English belongs to another Rashi line (entry 42).",
+   "fix": "where they did not stipulate from the start that the appraisal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שלא התנו מתחילה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "where they did not stipulate from the start that the appraisal",
+   "problem": "The English belongs to another Rashi line (entry 8).",
+   "fix": "\"in error in the holy things of the Lord\" [Leviticus 5:15], and it is written about teruma,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "בשגגה מקדשי"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 segment first line instead of the quoted words' line",
+   "quote": "20",
+   "problem": "The words about sending a fire stand on line 21, not line 20.",
+   "fix": "21",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "השולח את הבעירה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 387,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "relatedSugyot targets and requiresUnderstanding ids on other amudim (only context lines available)",
+  "content of 43a-s02 about telling an agent to kill"
+ ]
+}
