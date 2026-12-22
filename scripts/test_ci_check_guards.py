@@ -83,6 +83,14 @@ try:
         wp.sh = fake_base({store: old})
         (Path(tmp) / store).write_text(old.replace("const c = 3", "const c = 4"))
         check(wp.changed_source_store_daf("mb", store) == ["60a"], "a source store edit is located on its daf")
+        headed = "/* store */\n" + old
+        wp.sh = fake_base({store: headed})
+        (Path(tmp) / store).write_text(headed.replace("store", "changed"))
+        check(wp.changed_source_store_daf("mb", store) == [wp.STORE_HEADER],
+              "an edit above the first page of an existing source store is reported")
+        wp.sh = fake_base({})
+        check(wp.changed_source_store_daf("mb", store) == ["30a", "30b", "60a"],
+              "a new source store is located on its daf only")
 
     check(wp.guarded_paths(["modules/yoma/learning_data.js", "modules/yoma/scripts/build_learning_data.py",
                             "scripts/validate_source_exact.py", "verification/yoma/sefaria/2a.json", "app.jsx",

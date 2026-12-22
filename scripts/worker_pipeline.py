@@ -3366,10 +3366,16 @@ def known_findings_growth(mb, changed):
     return grown
 
 
+STORE_HEADER = "(before the first page)"
+
+
 def changed_source_store_daf(mb, path):
-    """Daf whose section of a source store differs between mb and HEAD."""
+    """Daf whose section of a source store differs between mb and HEAD.
+
+    A change above the first page of an existing store is reported as
+    STORE_HEADER, which is never a target, so it is refused."""
     def sections(text):
-        out, cur = {}, None
+        out, cur = {}, STORE_HEADER
         for line in text.splitlines():
             m = re.match(r"\s*// [A-Z]+ (\d+[ab])\b", line)
             if m:
@@ -3379,6 +3385,8 @@ def changed_source_store_daf(mb, path):
     base = sh(["git", "show", f"{mb}:{path}"])
     old = sections(base.stdout if base.returncode == 0 else "")
     new = sections((REPO / path).read_text(encoding="utf-8") if (REPO / path).exists() else "")
+    if base.returncode != 0:
+        new.pop(STORE_HEADER, None)  # a new store has to bring its own header
     return sorted(k for k in set(old) | set(new) if old.get(k) != new.get(k))
 
 
