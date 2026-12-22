@@ -3042,7 +3042,7 @@ const DAF_CONTENT = {
   "43a": {
     canonicalRef: "Kiddushin 43a",
     daf: "43a",
-    summary: "The amud completes the question about misuse of consecrated property and answers it with a second pair of verses: misuse, and the slaughter or sale of a stolen animal. For the view that two such verses do teach about other cases, the Gemara finds a verse about offerings slaughtered outside that teaches \"he and not his agent\". A baraita then discusses one who tells his agent to kill a person: the first opinion exempts the sender, and Shammai the Elder, in the name of the prophet Haggai, holds him liable, from the verse \"him you killed with the sword of the children of Ammon\". The Gemara offers several explanations, and Rava limits Shammai's view. The last topic is whether an agent can also be a witness, which Rav and the school of Rabbi Sheila dispute. The Gemara rules that an agent can become a witness, and Rav Nachman's ruling that two agents are themselves the witnesses begins at the foot of the amud.",
+    summary: "The amud completes the question about misuse of consecrated property and answers it with a pair of verses: misuse, and the slaughter or sale of a stolen animal. For the view that two such verses do teach about other cases, the Gemara finds a verse about offerings slaughtered outside that teaches \"he and not his agent\". A baraita then discusses one who tells his agent to kill a person: the first opinion exempts the sender, and Shammai the Elder, in the name of the prophet Haggai, holds him liable, from the verse \"him you killed with the sword of the children of Ammon\". The Gemara offers several explanations, and Rava limits Shammai's view. The last topic is whether an agent can also be a witness, which Rav and the school of Rabbi Sheila dispute. The Gemara rules that an agent can become a witness, and Rav Nachman's ruling that two agents are themselves the witnesses begins at the foot of the amud.",
     sugyot: [
       {
         id: "kiddushin-043a-s01",
@@ -3115,7 +3115,7 @@ const DAF_CONTENT = {
           {
             id: "step-02",
             type: "answer",
-            label: "Another pair of verses",
+            label: "Two verses that come as one",
             speaker: "Gemara",
             text: "Misuse and the slaughter or sale of a stolen animal are two verses that come as one, and two verses that come as one do not teach.",
             sourceRefs: [
@@ -3239,7 +3239,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-043a-l13",
-                vilnaLine: 13,
+                vilnaLine: 14,
                 note: "Learn from those"
               }
             ]
@@ -3411,7 +3411,7 @@ const DAF_CONTENT = {
             text: "The Gemara measures the sender's responsibility in more than one way: in human law, in the law of Heaven, and as a great or a small judgment."
           },
           ahaMoment: "Both sides use the same verse. For Shammai it says that the sender killed. For the other opinion it compares the death to the sword of Ammon: as one is not punished for that, so one is not punished for Uriah.",
-          learningBlocker: "The statement that the sender is exempt does not mean that he has no share in the act. The Gemara is surprised at the thought that the first opinion exempts him even in the law of Heaven, and says that they differ over a great or a small judgment.",
+          learningBlocker: "The statement that the sender is exempt can sound as if he has no share in the act at all. When Shammai's \"liable\" is explained as the law of Heaven, the Gemara is surprised at the thought that the first opinion exempts the sender even there, and says that they differ over a great or a small judgment.",
           memoryAnchor: "\"Him you killed with the sword of the children of Ammon.\""
         },
         lines: [
@@ -3923,7 +3923,7 @@ const DAF_CONTENT = {
           {
             daf: "43b",
             sugyaId: "kiddushin-043b-s01",
-            reason: "It continues Rav Nachman's ruling with monetary law."
+            reason: "The sentence that begins with the last word of this amud continues there."
           }
         ],
         visualizableElements: [
