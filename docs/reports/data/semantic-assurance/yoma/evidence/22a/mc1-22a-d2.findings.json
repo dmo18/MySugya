@@ -1,0 +1,567 @@
+{
+ "reviewId": "mc1-22a-d2",
+ "daf": "22a",
+ "pageReading": "Lines 1-12 Mishna: originally any priest who wished removed the ashes; when many, they race up the ramp and whoever first comes within four cubits wins; if two are equal the appointed priest says extend fingers (one or two, never a thumb); an incident, one shoved another, leg broken; court decreed lottery only; four lotteries, this the first. Lines 12-18 Gemara: why no lottery initially? They thought a night service would not draw priests; limbs and fats are night service yet had a lottery: end of a daytime service. 18-21 this one too is start of day service per Rabbi Yohanan's sanctified hands; emended: already sanctified at start for service. 22-27 another version: sleep, lying down differs from rising. 27-30 was the decree for this reason? No, the baraita: the one who removes ashes also gets the woodpile and two logs. 30-36 Rav Ashi: two ordinances. 36-41 Rav Pappa: the four cubits are not on the ground, not the first at the ramp foot, not the middle, but next to the altar; dilemma whether they include the cubit of base and ledge, left open, continues next amud. The write-up instead tells of Saul and David and a stabbing with a knife, none of which is on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "the incident of a priest stabbing a competitor while running up the ramp",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ודחף אחד מהן את חבירו"
+   },
+   "problem": "The page says one priest pushed another and he fell and broke his leg. No stabbing, knife or father appears anywhere on this amud. The summary also leaves out the Gemara (why no lottery at first, Rav Ashi's two ordinances, Rav Pappa on the four cubits).",
+   "fix": "Rewrite the summary from lines 1-41: the mishna's race, the finger lottery for ties, the broken leg, the first of four lotteries, then the Gemara."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "glossary[4].en",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "what the father feared the knife would contract",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ונפל ונשברה רגלו"
+   },
+   "problem": "No father, knife or corpse impurity on this page.",
+   "fix": "Remove the term or replace it with a term from this page."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[0].glossary[1].en",
+    "glossary[3].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "Count-off; the tie-breaking method before the lottery.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "הצביעו ומה הן"
+   },
+   "problem": "The page names no mispar or count-off. The tie-break is a finger lottery (הצביעו). Glossary 3 says the lottery replaced racing after a stabbing incident, which the page does not say.",
+   "fix": "Gloss hatzbaa, extending fingers, and drop mispar."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "From a footrace up the ramp to Saul and David: why one word triggers a digression about royal punishment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והא מעיקרא מאי טעמא"
+   },
+   "problem": "Nothing about Saul, David or royal punishment is on this amud. The topic is the race for ash removal and the Gemara asking why no lottery was set up at first.",
+   "fix": "Title the topic on the ash removal race and why a lottery came only later."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "If three were tied, they raced or had a count-off.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואם היו שניהן"
+   },
+   "problem": "The mishna says if TWO were equal the appointed priest says 'extend fingers'. No third, no further race. The Saul and David digression is not on the page.",
+   "fix": "Two tied: the appointed priest says 'extend fingers', a lottery."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "The violence of the incident was not accidental - it was the natural outcome of a competitive system with high stakes and zealous priests.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ודחף אחד מהן את חבירו"
+   },
+   "problem": "Says the violence came from high stakes and zealous priests. The mishna states a single incident, and no cause. Also ahaMoment refers to a stabbing incident that is not on the page.",
+   "fix": "State only the incident and the court's reaction."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "Why does a discussion of how priests broke a tie in the ash removal race suddenly turn into a lengthy comparison of Saul's and David's very different fates?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והא מעיקרא מאי טעמא"
+   },
+   "problem": "The whole learning block is about Saul, David, Amalek and repentance with the shared word mispar. None of this is on 22a. The Gemara actually asks why no lottery was set up first (lines 12-18), then Rabbi Yohanan on sanctifying hands, then Rav Ashi's two ordinances.",
+   "fix": "Rebuild the learning block from lines 12-35."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "התקינו שלא יהו תורמין"
+   },
+   "problem": "A claim about later practice that nothing on this amud says.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three priests reached the top of the ramp at the same time, they had a count-off (mispar), or alternatively, they raced from the start of the Temple courtyard.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואם היו שניהן"
+   },
+   "problem": "Mishna: two who are equal, then the appointed priest says 'extend fingers'. No three, no alternative race, no mispar.",
+   "fix": "If both were equal, the appointed priest says 'extend fingers', and they extend one or two, never a thumb."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The officer named a number higher than the participants; each priest extended fingers, and they were counted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מוציאין אחת או שתים"
+   },
+   "problem": "Step sits on lines 7-11 (the incident, the court's decree, four lotteries) but describes a counting method not on the page. The lines say a priest shoved another and broke his leg, and the court instituted a lottery.",
+   "fix": "Describe the incident, the court's decree and the first of four lotteries."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "launching a lengthy biblical narrative digression about Saul and David",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והא מעיקרא מאי טעמא"
+   },
+   "problem": "Lines 12-18 are the Gemara asking why no lottery was instituted at first. No Saul.",
+   "fix": "Gemara asks why no lottery originally; answer: they thought few would come at night."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[9].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "R. Elazar: Saul uprooted a word of Torah (he killed the priests of Nov); David repented and was forgiven.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דאמר ר' יוחנן"
+   },
+   "problem": "Speaker is Rabbi Yohanan on lines 18-20 (sanctified hands for the ash removal need not sanctify the next day), not R. Elazar. Saul, Amalek, Samuel, Bathsheba are not on the page. Steps 4 to 9 (l16 to l30) hide the real moves: the burning of limbs objection, Rabbi Yohanan, the emendation, the second version, the baraita, Rav Ashi.",
+   "fix": "Rebuild steps from lines 16-35."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "whoever arrived at the top first performed the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כל הקודם את"
+   },
+   "problem": "Mishna: whoever precedes another within four cubits (of the top) wins, not whoever arrives at the top first. Four cubits is the very question Rav Pappa raises.",
+   "fix": "Whoever first reaches within four cubits of the altar.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "The Saul-David comparison is meant to excuse or minimize David's sin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והא מעיקרא מאי טעמא"
+   },
+   "problem": "No Saul-David comparison on the page.",
+   "fix": "Replace with a real misconception from this amud."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].topicTags[3]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "priests extended any number of fingers, the officer named a total in advance, and whoever's count landed on that total won",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מוציאין אחת או שתים"
+   },
+   "problem": "Mishna: they extend ONE or TWO fingers only, and not a thumb. 'Any number', a named total and a mispar are not on the page.",
+   "fix": "They extend one or two fingers, not a thumb."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].topicTags[4]",
+    "sugyot[0].topicTags[5]",
+    "sugyot[0].topicTags[6]",
+    "sugyot[0].topicTags[7]",
+    "sugyot[0].topicTags[8]"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "Why did Saul lose the kingdom for sparing Agag and the best sheep, while David kept the throne despite adultery and arranging a man's death?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והא מעיקרא מאי טעמא"
+   },
+   "problem": "Quiz and tags are about Saul, David, Amalek, kingship, repentance. None on the page.",
+   "fix": "Replace with a question on this page."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content; P3",
+   "quote": "A count-off resolved ties.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואם היו שניהן"
+   },
+   "problem": "Ties are resolved by the finger lottery the appointed priest calls. The bottom line also states the system was replaced by a lottery 'after an incident of violence' while saying the original is a race, and omits that the Gemara debates the reason (Rav Ashi) and the four cubits.",
+   "fix": "State the mishna's rule: a tie goes to the finger lottery, and after the broken leg a lottery was used for removing ashes."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "The pusher then stabbed the fallen priest with a knife while he lay on the ground.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ונפל ונשברה רגלו"
+   },
+   "problem": "Mishna: one pushed the other, he fell and his leg broke. No knife, no stabbing, no father, no impurity. Lines 36-41 of this topic are Rav Pappa on the four cubits, not the incident. The incident is in the mishna lines 7-12, topic 1.",
+   "fix": "Retitle and rewrite topic 2 as Rav Pappa's inquiry on where the four cubits fall."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].topicTags[3]"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content",
+   "quote": "The wounded priest's father ran up and pulled out the knife - not to help his son, but because he was concerned the knife would become impure if his son died while still impaled.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ונפל ונשברה רגלו"
+   },
+   "problem": "The father, the knife and corpse impurity are not on the page.",
+   "fix": "Remove."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].finalRuling",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].topicTags[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "instituted the lottery (goralot) system for assigning all Temple services",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אלא בפייס ארבע פייסות היו"
+   },
+   "problem": "Mishna says the court decreed that the ash removal be done only by lottery and that four lotteries existed. Not that this one incident created the lottery for all services; and it is given as the content of lines 36-41, which is Rav Pappa. Chamber of hewn stone is not on page.",
+   "fix": "Use the mishna's wording."
+  },
+  {
+   "id": "F21",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "49",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "End line 49, but this amud's last Gemara line is 40 (41 is the catchword).",
+   "fix": "Set the end to 41 or 40."
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 swapped Rashi English",
+   "quote": "more than the priests present there, and he begins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מעל ראש של אחד מהן"
+   },
+   "problem": "English of entries 16 and 21 is exchanged. Entry 16 is 'from the head of one of them, and from him the lottery', entry 21 is 'more than the priests present there, and he begins'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 swapped Rashi English",
+   "quote": "They said, who can say that it will happen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "גמ' והא. עבודה"
+   },
+   "problem": "Entry 37's Hebrew opens the Gemara comment, but its English is the later comment on אמרי מי יימר and דארעא. Entry 60's English is 'Gemara: but this - this service, of removing'.",
+   "fix": "Swap the English of 37 and 60."
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 swapped Rashi English",
+   "quote": "disqualify it. From the start of the service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "מי מעלה איברים"
+   },
+   "problem": "Entry 47 is the citation 'further on 25a: who brings the limbs up', and entry 54 is the part on 'disqualify it, from the start of the service'. Exchanged.",
+   "fix": "Swap the English of 47 and 54."
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "since it becomes invalid at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "הואיל והוכשר בלילה"
+   },
+   "problem": "הוכשר means it is valid or fit at night, as Rashi 45 says kasher all night. English says invalid.",
+   "fix": "since it is valid at night"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot targets (other pages)",
+  "Zevachim and Samuel/other citations in Rashi checked only as shown in the packet"
+ ]
+}

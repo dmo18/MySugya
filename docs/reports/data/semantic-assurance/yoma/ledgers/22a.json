@@ -1,0 +1,4817 @@
+{
+ "module": "yoma",
+ "daf": "22a",
+ "candidateFingerprint": "8e18e3c868a279e0651eafd9e08fffe7af441ac3440c4241717d0497a150fd79",
+ "topics": [
+  {
+   "sugyaId": "yoma-022a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 36
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field against lines 1 to 36 and the Rashi under them; none keeps an earlier wrong reading."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked R. Yochanan (line 19), the baraita (line 28), Rav Ashi (line 30) and 'some say' (line 22); each is named as the Hebrew names them."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives a statement to a different speaker than another field does; Rav Ashi's answer is the same in every field."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, quiz and aha fields with Rav Ashi's lines 30 to 36; all give the two-enactment answer."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic does end with an answer (Rav Ashi) on line 36 and the write-up does not claim more than that."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing in topic 1 states what the next amud shows; the last line 36 is a complete sentence."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every sentence was quoted to a Gemara or Rashi line; no unsupported claim found (one wording difference logged as S3)."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The three quiz seeds ask about the first version, the some-say version and Rav Ashi; each answer matches lines 14 to 36."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling names the Mishnah's thumb rule, the court's lottery and the baraita, each stated on lines 6 to 11 and 28 to 30."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The summary's order matches the lines: Mishnah, the two versions, the baraita, Rav Ashi, then Rav Pappa."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read ahaMoment, coreMove, coreTension, learnerQuestion, blocker, anchor, resolution, takeaway against lines 12 to 36; none is stale."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The three misconceptions are each contradicted by lines 1 to 11, 6 to 7 and 30 to 36 as their corrections say."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Topic 1 has no related-sugya field in the ledger; nothing to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The four visual elements match the push on the ramp, the finger circle, Rav Ashi's order and the two versions' contrast."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step ids l01 to l30 are the segments that begin on the lines each step quotes."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every cited line (1 to 36) and every Rashi entry (1 to 60) sits in range 1 to 36; the closing 'lines 28 to 30' and 'lines 30 to 36' references are inside it."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Removing the ashes from the altar; the service the priests raced for, and later assigned by the first lottery.",
+     "claims": [
+      {
+       "claim": "term names removing the ashes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "קידש ידיו לתרומת הדשן"
+       }
+      },
+      {
+       "claim": "priests raced for it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תורם ובזמן שהן מרובין רצין ועולין בכבש"
+       }
+      },
+      {
+       "claim": "later assigned by the first lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "בפייס ארבע פייסות היו שם וזה הפייס הראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "תְּרוּמַת הַדֶּשֶׁן",
+     "claims": [
+      {
+       "claim": "the term stands in the Gemara on this line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לתרומת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "terumat hadeshen",
+     "claims": [
+      {
+       "claim": "transliterates the term as the baraita words it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "בתרומת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The ramp up to the altar; the priests ran up it, and on it one priest pushed another, who fell and broke his leg. Rashi: it was thirty-two cubits long.",
+     "claims": [
+      {
+       "claim": "the ramp the priests ran up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רצין ועולין בכבש"
+       }
+      },
+      {
+       "claim": "one priest pushed another who fell and broke his leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודחף אחד מהן את חבירו ונפל ונשברה רגלו"
+       }
+      },
+      {
+       "claim": "Rashi gives its length as thirty-two cubits",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שהיא שלשים ושתים אורך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "כֶּבֶשׁ",
+     "claims": [
+      {
+       "claim": "the word appears as the ramp in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ורצין ועולין בכבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "kevesh",
+     "claims": [
+      {
+       "claim": "transliterated word is the ramp of the push incident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ועולין בכבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Lottery; the court instituted it for the ash removal after the incident on the ramp. The Mishnah says there were four lotteries and this was the first.",
+     "claims": [
+      {
+       "claim": "lottery is what the court instituted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "וכיון שראו בית דין שבאין לידי סכנה התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      },
+      {
+       "claim": "four lotteries, this the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ארבע פייסות היו שם וזה הפייס הראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "פַּיִיס",
+     "claims": [
+      {
+       "claim": "the term in the Mishnah's count of lotteries",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "וזה הפייס הראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "payis",
+     "claims": [
+      {
+       "claim": "the term as the Gemara words the lottery question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לא תקינו לה רבנן פייסא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "'Extend [fingers]'; the appointee's call when two priests were even. They extended one or two fingers, never a thumb in the Temple; Rashi explains the counting of the fingers.",
+     "claims": [
+      {
+       "claim": "appointee's call when two were even",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ואם היו שניהן שוין הממונה אומר להן הצביעו"
+       }
+      },
+      {
+       "claim": "one or two fingers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מוציאין אחת או שתים"
+       }
+      },
+      {
+       "claim": "never a thumb in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואין מוציאין אגודל במקדש"
+       }
+      },
+      {
+       "claim": "Rashi explains the counting of fingers",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מתחיל לימנות ומוציא כל אחד ואחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "הַצְבִּיעוּ",
+     "claims": [
+      {
+       "claim": "the call as the Mishnah gives it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אומר להן הצביעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "hatzbi'u",
+     "claims": [
+      {
+       "claim": "the appointee says the word to the priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "הממונה אומר להן הצביעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Arranging the woodpile and placing the two logs; the baraita and Rav Ashi give these to the priest who won the ash removal.",
+     "claims": [
+      {
+       "claim": "woodpile arranging and two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בסידור מערכה ובשני גזירי עצים"
+       }
+      },
+      {
+       "claim": "the baraita gives them to the ash-removal winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שזכה בתרומת הדשן"
+       }
+      },
+      {
+       "claim": "Rav Ashi's enactment gives them to the winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מי שזכה בתרומת הדשן יזכה בסידור מערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "סִידּוּר מַעֲרָכָה וּשְׁנֵי גְּזִירֵי עֵצִים",
+     "claims": [
+      {
+       "claim": "the phrase as Rav Ashi states the enactment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "יזכה בסידור מערכה ובשני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "siddur ma'arachah ushnei gezirei etzim",
+     "claims": [
+      {
+       "claim": "the phrase as the baraita states it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בסידור מערכה ובשני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "The cubit of the base and the cubit of the surround of the altar; Rav Pappa asks whether the Mishnah's four cubits include them. Rashi: the ramp juts a cubit over each.",
+     "claims": [
+      {
+       "claim": "the cubit of base and cubit of surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "Rav Pappa asks about the four cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו"
+       }
+      },
+      {
+       "claim": "Rashi: the ramp juts a cubit over each",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "שהכבש פורח אמה על כניסת היסוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "אַמָּה יְסוֹד וְאַמָּה סוֹבֵב",
+     "claims": [
+      {
+       "claim": "the phrase as Rav Pappa's question words it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "amah yesod ve'amah sovev",
+     "claims": [
+      {
+       "claim": "the phrase in the final line of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with a Mishnah: at first any priest who wished removed the ashes from the altar. When many wished, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won; if two were even, the appointee told them to extend fingers, one or two, and no thumb was extended in the Temple. Once, when two were even, one pushed the other on the ramp and he fell and broke his leg; when the court saw that they were coming to danger, it instituted that the ashes be removed only by lottery. There were four lotteries, and this was the first. The Gemara asks why there was no lottery for this service from the start. One version: as a night service it was thought unimportant, so priests would not come; the burning of the limbs and fats, also at night, had a lottery because it is the end of a daytime service. The objection that the ash removal is likewise the start of a daytime service, as R. Yochanan said about sanctifying the hands, is answered by rewording his statement. Another version: they thought priests would not come because of the pull of sleep; lying down late differs from rising early. A baraita, that the winner of the ash removal also wins the arranging of the woodpile and the two logs, suggests the lottery had another basis; Rav Ashi answers that there were two enactments, first the lottery because of the danger, then the added services so that priests would come to the lottery. Rav Pappa then rules that the Mishnah's four cubits are not on the ground, not the first on the ramp and not in between, but those next to the altar, and asks whether they include the cubit of the base and the cubit of the surround. The amud ends in the middle of his question.",
+     "claims": [
+      {
+       "claim": "opens with Mishnah: at first any priest who wished removed the ashes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בראשונה כל מי שרוצה לתרום את המזבח תורם"
+       }
+      },
+      {
+       "claim": "when many wished they ran up the ramp, first ahead into the four cubits won",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "ובזמן שהן מרובין רצין ועולין בכבש כל הקודם את חבירו בארבע אמות זכה"
+       }
+      },
+      {
+       "claim": "if two were even the appointee said extend fingers, one or two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "ואם היו שניהן שוין הממונה אומר להן הצביעו ומה הן מוציאין אחת או שתים"
+       }
+      },
+      {
+       "claim": "no thumb in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואין מוציאין אגודל במקדש"
+       }
+      },
+      {
+       "claim": "once two were even, a push, a fall, a broken leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "מעשה שהיו שניהם שוין ורצין ועולין בכבש ודחף אחד מהן את חבירו ונפל ונשברה רגלו"
+       }
+      },
+      {
+       "claim": "the court saw danger and instituted lottery only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "וכיון שראו בית דין שבאין לידי סכנה התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      },
+      {
+       "claim": "four lotteries and this was the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ארבע פייסות היו שם וזה הפייס הראשון"
+       }
+      },
+      {
+       "claim": "the Gemara asks why no lottery from the start",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "והא מעיקרא מאי טעמא לא תקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "one version: night service unimportant so priests would not come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מעיקרא סבור כיון דעבודת לילה היא לא חשיבא להו ולא אתו"
+       }
+      },
+      {
+       "claim": "limbs and fats at night had a lottery as the end of a daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "objection: ash removal also start of daytime service per R. Yochanan on sanctifying hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "האי נמי תחלת עבודה דיממא היא דאמר ר יוחנן קידש ידיו לתרומת הדשן"
+       }
+      },
+      {
+       "claim": "answered by rewording his statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אימא שכבר קידש מתחילה לעבודה"
+       }
+      },
+      {
+       "claim": "another version: the pull of sleep would keep priests away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "איכא דאמרי מעיקרא סבור כיון דאיכא אונס שינה לא אתו"
+       }
+      },
+      {
+       "claim": "lying down late differs from rising early",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "שאני מיגנא ממיקם"
+       }
+      },
+      {
+       "claim": "baraita: winner of ash removal also wins woodpile and two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         29
+        ],
+        "quote": "תקנתא להאי גיסא הואי דתניא מי שזכה בתרומת הדשן"
+       }
+      },
+      {
+       "claim": "the baraita suggests another basis for the lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "ותקנתא להך גיסא הואי תקנתא להאי גיסא הואי"
+       }
+      },
+      {
+       "claim": "Rav Ashi: two enactments, first the lottery because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         32
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו מעיקרא סבור לא אתו כיון דחזו דקאתו ואתו נמי לידי סכנה תקינו לה פייסא"
+       }
+      },
+      {
+       "claim": "then added services so priests would come to the lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "הדר תקינו להו מי שזכה בתרומת הדשן יזכה בסידור מערכה ובשני גזירי עצים כי היכי דניתו וניפייסו"
+       }
+      },
+      {
+       "claim": "Rav Pappa: four cubits not on the ground, not the first on the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "פשיטא לי ארבע אמות דארעא לא רצין ועולין בכבש תנן קמייתא נמי לא"
+       }
+      },
+      {
+       "claim": "not in between, but next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "דביני ביני נמי לא דלא מסיימא מילתא פשיטא לי דגבי מזבח תנן"
+       }
+      },
+      {
+       "claim": "he asks whether they include the cubit of base and surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "the amud ends in the middle of the question: the line stops after the base and surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l01].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: at first, whoever wished; when many, a race",
+     "claims": [
+      {
+       "claim": "at first whoever wished removed the ashes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "כל מי שרוצה לתרום את המזבח תורם"
+       }
+      },
+      {
+       "claim": "when many, a race up the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ובזמן שהן מרובין רצין ועולין בכבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l01].text",
+     "class": "SEMANTIC",
+     "value": "At first, whoever wished to remove the ashes from the altar removed them. When they were many, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won. Rashi: the upper four cubits of the ramp, next to the top of the altar. If two were even, the appointee said to them: extend [fingers].",
+     "claims": [
+      {
+       "claim": "at first whoever wished removed them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בראשונה כל מי שרוצה לתרום את המזבח תורם"
+       }
+      },
+      {
+       "claim": "when many they ran, and the first ahead into four cubits won",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "רצין ועולין בכבש כל הקודם את חבירו בארבע אמות זכה"
+       }
+      },
+      {
+       "claim": "Rashi: the upper four cubits next to the top of the altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ארבע אמות עליונות של כבש הסמוכות לראש המזבח"
+       }
+      },
+      {
+       "claim": "if two were even the appointee said extend",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ואם היו שניהן שוין הממונה אומר להן הצביעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l01].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Teaching fits: lines 1 to 5 state the Mishnah's rule plainly, with no question, objection or answer."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l05].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: one or two fingers, no thumb",
+     "claims": [
+      {
+       "claim": "one or two fingers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומה הן מוציאין אחת או שתים"
+       }
+      },
+      {
+       "claim": "no thumb",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואין מוציאין אגודל במקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l05].text",
+     "class": "SEMANTIC",
+     "value": "What do they extend? One or two fingers, and they do not extend a thumb in the Temple. Rashi: because of cheaters, since a thumb held far from a finger looks like the fingers of two people and would hurry the count to end on him.",
+     "claims": [
+      {
+       "claim": "what do they extend: one or two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומה הן מוציאין אחת או שתים"
+       }
+      },
+      {
+       "claim": "they do not extend a thumb in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואין מוציאין אגודל במקדש"
+       }
+      },
+      {
+       "claim": "Rashi: because of cheaters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מפני הרמאין כשיקרב המנין לכלות"
+       }
+      },
+      {
+       "claim": "a thumb held far from a finger looks like two people's fingers",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "אגודל מן האצבע הרבה ונראין כאצבעות"
+       }
+      },
+      {
+       "claim": "it would hurry the count to end on him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "כדי שימנה בשני בני אדם וימהר המנין לכלות בו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l05].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Teaching fits: the Mishnah answers its own question 'what do they extend' with the rule, as a plain statement."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l07].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: the broken leg and the court's enactment",
+     "claims": [
+      {
+       "claim": "the broken leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודחף אחד מהן את חבירו ונפל ונשברה רגלו"
+       }
+      },
+      {
+       "claim": "the court's enactment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l07].text",
+     "class": "SEMANTIC",
+     "value": "Once two were even as they ran up the ramp, and one pushed the other, and he fell and his leg broke. When the court saw that they were coming to danger, they instituted that the altar ashes be removed only by lottery. There were four lotteries there, and this was the first.",
+     "claims": [
+      {
+       "claim": "two even running up the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מעשה שהיו שניהם שוין ורצין ועולין בכבש"
+       }
+      },
+      {
+       "claim": "one pushed the other, he fell, his leg broke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודחף אחד מהן את חבירו ונפל ונשברה רגלו"
+       }
+      },
+      {
+       "claim": "court saw danger, instituted lottery only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "וכיון שראו בית דין שבאין לידי סכנה התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      },
+      {
+       "claim": "four lotteries, this the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ארבע פייסות היו שם וזה הפייס הראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l07].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Narrative fits: lines 7 to 11 tell an incident ('מעשה') and the court's response, not an argument move."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l12].label",
+     "class": "SEMANTIC",
+     "value": "Why no lottery at first? A night service was not valued",
+     "claims": [
+      {
+       "claim": "why no lottery at first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "והא מעיקרא מאי טעמא לא תקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "a night service was not valued",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "כיון דעבודת לילה היא לא חשיבא להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l12].text",
+     "class": "SEMANTIC",
+     "value": "Why did the Rabbis not institute a lottery for it at first? They thought that since it is a night service it would not be important to the priests and they would not come. When they saw that they came and came to danger, they instituted a lottery.",
+     "claims": [
+      {
+       "claim": "why did the Rabbis not institute a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "they thought a night service unimportant so priests would not come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מעיקרא סבור כיון דעבודת לילה היא לא חשיבא להו ולא אתו"
+       }
+      },
+      {
+       "claim": "when they saw they came and came to danger, they instituted a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כיון דחזו דקאתו ואתו לידי סכנה תקינו לה פייסא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l12].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits: lines 14 to 16 give the reason the Gemara offers to its own question on line 13."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l16].label",
+     "class": "SEMANTIC",
+     "value": "Limbs and fats: the end of a daytime service",
+     "claims": [
+      {
+       "claim": "limbs and fats are a night service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "איברים ופדרים דעבודת לילה היא"
+       }
+      },
+      {
+       "claim": "the end of a daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סוף עבודה דיממא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l16].text",
+     "class": "SEMANTIC",
+     "value": "But the limbs and fats are a night service, and the Rabbis instituted a lottery for them! Answer: that is the end of a daytime service. Rashi: it completes an offering slaughtered by day whose blood was thrown by day, so the priests value it.",
+     "claims": [
+      {
+       "claim": "limbs and fats are a night service and got a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "והרי איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "answer: end of a daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "Rashi: completes an offering slaughtered and thrown by day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "שהוא גמרו של קרבן שנשחט ביום ונזרק דמו ביום"
+       }
+      },
+      {
+       "claim": "so the priests value it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "חשובה בעיני הכהנים לבא לריב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l16].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits: the line opens with 'והרי' and raises a case that seems to contradict the night-service answer."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l18].label",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan: the ash removal is the start of the service",
+     "claims": [
+      {
+       "claim": "R. Yochanan on sanctifying hands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "יוחנן קידש ידיו לתרומת הדשן"
+       }
+      },
+      {
+       "claim": "ash removal as the start of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "האי נמי תחלת עבודה דיממא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l18].text",
+     "class": "SEMANTIC",
+     "value": "This too is the start of a daytime service, as R. Yochanan said: if a priest sanctified his hands for the ash removal, the next day he need not sanctify them, for he already sanctified at the start of the service. Rashi: if he did not leave the Temple.",
+     "claims": [
+      {
+       "claim": "this too is the start of a daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "האי נמי תחלת עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "R. Yochanan: sanctified hands for the ash removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "יוחנן קידש ידיו לתרומת הדשן"
+       }
+      },
+      {
+       "claim": "next day need not sanctify, already sanctified at the start of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "למחר אין צריך לקדש שכבר קידש מתחילת עבודה"
+       }
+      },
+      {
+       "claim": "Rashi: if he did not leave the Temple",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         53
+        ],
+        "quote": "אם לא יצא מן המקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l18].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits: the Gemara turns the answer of line 18 against itself by citing R. Yochanan."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l21].label",
+     "class": "SEMANTIC",
+     "value": "Reword R. Yochanan",
+     "claims": [
+      {
+       "claim": "say instead: sanctified at the outset for the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אימא שכבר קידש מתחילה לעבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l21].text",
+     "class": "SEMANTIC",
+     "value": "Say instead: 'for he already sanctified at the outset for the service' (Rashi: for the sake of the service). In this wording R. Yochanan does not call the ash removal the start of the service.",
+     "claims": [
+      {
+       "claim": "the reworded statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אימא שכבר קידש מתחילה לעבודה"
+       }
+      },
+      {
+       "claim": "Rashi: for the sake of the service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "לשם עבודה"
+       }
+      },
+      {
+       "claim": "the new wording drops 'start of the service' (wording is the write-up's inference)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "שכבר קידש מתחילה לעבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l21].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits: 'אימא' offers a reworded reading that resolves the objection of line 18."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l22].label",
+     "class": "SEMANTIC",
+     "value": "Some say: the pull of sleep",
+     "claims": [
+      {
+       "claim": "some say, the pull of sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "איכא דאמרי מעיקרא סבור כיון דאיכא אונס שינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l22].text",
+     "class": "SEMANTIC",
+     "value": "Some say: at first they thought that because of the pull of sleep the priests would not come; when they saw that they came and also came to danger, the Rabbis instituted a lottery. But the limbs and fats also involve the pull of sleep, and the Rabbis instituted a lottery for them! Lying down is different from rising. Rashi: it is easier to keep sleep away until late at night than to get up early from one's bed, as the ash removal requires.",
+     "claims": [
+      {
+       "claim": "some say: because of sleep they would not come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "איכא דאמרי מעיקרא סבור כיון דאיכא אונס שינה לא אתו"
+       }
+      },
+      {
+       "claim": "they saw they came and also came to danger, so lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "כיון דחזו דאתו וקאתו נמי לידי סכנה תקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "limbs and fats also involve sleep and had a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "והרי איברים ופדרים דאיכא אונס שינה ותקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "lying down is different from rising",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שאני מיגנא ממיקם"
+       }
+      },
+      {
+       "claim": "Rashi: easier to keep sleep away until late than to rise early",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "לנדד שינה מעיניו מלילך לישן עד סוף הלילה מלהיות עומד ממטתו בהשכמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l22].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits: lines 22 to 27 give the second version's reason and resolve its own objection with 'שאני'."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l27].label",
+     "class": "SEMANTIC",
+     "value": "The baraita: the winner also arranges the woodpile",
+     "claims": [
+      {
+       "claim": "the baraita: the winner also arranges",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דתניא מי שזכה בתרומת הדשן"
+       }
+      },
+      {
+       "claim": "the woodpile",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בסידור מערכה ובשני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l27].text",
+     "class": "SEMANTIC",
+     "value": "Was the enactment for that reason? It was for this other reason, as a baraita teaches: whoever won the ash removal wins the arranging of the woodpile and the two logs. Rashi: since all these fall to one priest, they are important services and needed a lottery from the start.",
+     "claims": [
+      {
+       "claim": "was the enactment for that reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "ותקנתא להך גיסא הואי"
+       }
+      },
+      {
+       "claim": "it was for this other reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "תקנתא להאי גיסא הואי"
+       }
+      },
+      {
+       "claim": "baraita: the winner of ash removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דתניא מי שזכה בתרומת הדשן"
+       }
+      },
+      {
+       "claim": "wins the woodpile and two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בסידור מערכה ובשני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rashi: these fall to one priest, important services needing a lottery from the start",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "וכיון דכולן בכהן אחד יש כאן עבודות חשובות ומעיקרא בעו פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l27].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits: 'ותקנתא להך גיסא הואי' challenges the Mishnah's stated reason by citing a baraita."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l30].label",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: two enactments",
+     "claims": [
+      {
+       "claim": "Rav Ashi: two enactments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l30].text",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: there were two enactments. At first they thought the priests would not come; when they saw that they came and also came to danger, they instituted a lottery. Once there was a lottery the priests did not come, saying, 'Who says it will fall to us?' Then they instituted that whoever won the ash removal also wins the woodpile and the two logs, so that they would come and take part in the lottery.",
+     "claims": [
+      {
+       "claim": "Rav Ashi: two enactments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      },
+      {
+       "claim": "at first they thought priests would not come, saw they came and danger, lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "מעיקרא סבור לא אתו כיון דחזו דקאתו ואתו נמי לידי סכנה תקינו לה פייסא"
+       }
+      },
+      {
+       "claim": "once a lottery existed priests did not come: who says it will fall to us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "כיון דתקינו לה פייסא לא אתו אמרי מי יימר דמתרמי לן"
+       }
+      },
+      {
+       "claim": "then the winner of the ash removal also wins woodpile and two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "הדר תקינו להו מי שזכה בתרומת הדשן יזכה בסידור מערכה ובשני גזירי עצים"
+       }
+      },
+      {
+       "claim": "so that they would come and take part in the lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "כי היכי דניתו וניפייסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l30].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits: Rav Ashi answers the baraita's challenge by splitting the history into two enactments."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate: a Mishnah plus a chain of Gemara versions, objections and Rav Ashi's reconciliation across lines 12 to 36."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the lottery came only after a priest broke his leg on the ramp, why had the Rabbis not set a lottery for removing the ashes from the start, as they did for burning the limbs and fats?",
+     "claims": [
+      {
+       "claim": "lottery came only after a priest broke his leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         10
+        ],
+        "quote": "ודחף אחד מהן את חבירו ונפל ונשברה רגלו וכיון שראו בית דין שבאין לידי סכנה התקינו"
+       }
+      },
+      {
+       "claim": "why no lottery from the start",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "as they did for the limbs and fats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "From a race to a lottery: why the ash removal had no lottery at first, and Rav Ashi's two enactments",
+     "claims": [
+      {
+       "claim": "a race becomes a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "רצין ועולין בכבש כל הקודם את חבירו"
+       }
+      },
+      {
+       "claim": "why the ash removal had no lottery at first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "Rav Ashi's two enactments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: at first any priest who wished removed the ashes. When many wished, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won (Rashi: the upper four cubits of the ramp, next to the top of the altar). If two were even, the appointee said 'extend fingers': one or two, and no thumb in the Temple. Once, two were even, one pushed the other, and he fell and broke his leg; the court, seeing they were coming to danger, instituted that the ashes be removed only by lottery. There were four lotteries, and this was the first. The Gemara asks why there was no lottery from the start. First version: as a night service it was not important to the priests, so they would not come; the limbs and fats, also burned at night, had a lottery because that is the end of a daytime service. Against the claim that the ash removal is then the start of a daytime service, as R. Yochanan's statement on sanctifying the hands implies, his words are reworded. Some say: they thought the pull of sleep would keep priests away; lying down late differs from rising early. A baraita, that the winner of the ash removal also wins the arranging of the woodpile and the two logs, implies the lottery was needed for another reason. Rav Ashi: there were two enactments, first the lottery because of the danger, then the added services so that priests would come to the lottery.",
+     "claims": [
+      {
+       "claim": "at first any priest who wished removed the ashes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בראשונה כל מי שרוצה לתרום את המזבח תורם"
+       }
+      },
+      {
+       "claim": "when many wished they ran up the ramp, the first ahead into the four cubits won",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "ובזמן שהן מרובין רצין ועולין בכבש כל הקודם את חבירו בארבע אמות זכה"
+       }
+      },
+      {
+       "claim": "Rashi: upper four cubits next to the top of the altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ארבע אמות עליונות של כבש הסמוכות לראש המזבח"
+       }
+      },
+      {
+       "claim": "if two were even, extend fingers: one or two, no thumb",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         7
+        ],
+        "quote": "הממונה אומר להן הצביעו ומה הן מוציאין אחת או שתים ואין מוציאין אגודל במקדש"
+       }
+      },
+      {
+       "claim": "once two were even, a push and a broken leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "מעשה שהיו שניהם שוין ורצין ועולין בכבש ודחף אחד מהן את חבירו ונפל ונשברה רגלו"
+       }
+      },
+      {
+       "claim": "the court instituted lottery only, seeing danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "וכיון שראו בית דין שבאין לידי סכנה התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      },
+      {
+       "claim": "four lotteries, this the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ארבע פייסות היו שם וזה הפייס הראשון"
+       }
+      },
+      {
+       "claim": "the Gemara asks why no lottery from the start",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי טעמא לא תקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "first version: night service not important so they would not come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "כיון דעבודת לילה היא לא חשיבא להו ולא אתו"
+       }
+      },
+      {
+       "claim": "limbs and fats had a lottery as the end of a daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "והרי איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "R. Yochanan's statement on sanctifying the hands implies ash removal is the start of a daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         21
+        ],
+        "quote": "האי נמי תחלת עבודה דיממא היא דאמר ר יוחנן קידש ידיו לתרומת הדשן למחר אין צריך לקדש"
+       }
+      },
+      {
+       "claim": "his words are reworded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אימא שכבר קידש מתחילה לעבודה"
+       }
+      },
+      {
+       "claim": "some say: the pull of sleep would keep priests away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "איכא דאמרי מעיקרא סבור כיון דאיכא אונס שינה לא אתו"
+       }
+      },
+      {
+       "claim": "lying down late differs from rising early",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "שאני מיגנא ממיקם"
+       }
+      },
+      {
+       "claim": "a baraita: the winner of ash removal also wins the woodpile and two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דתניא מי שזכה בתרומת הדשן"
+       }
+      },
+      {
+       "claim": "that implies the lottery was needed for another reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "ותקנתא להך גיסא הואי תקנתא להאי גיסא הואי"
+       }
+      },
+      {
+       "claim": "Rav Ashi: two enactments, first the lottery because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         32
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו מעיקרא סבור לא אתו כיון דחזו דקאתו ואתו נמי לידי סכנה תקינו לה פייסא"
+       }
+      },
+      {
+       "claim": "then added services so priests would come to the lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "הדר תקינו להו מי שזכה בתרומת הדשן יזכה בסידור מערכה ובשני גזירי עצים כי היכי דניתו וניפייסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's rule (lines 6 to 11): no thumb is extended in the Temple when the priests extend fingers, and the court instituted that the altar ashes be removed only by lottery. The baraita (lines 28 to 30): whoever wins the ash removal also wins the arranging of the woodpile and the two logs.",
+     "claims": [
+      {
+       "claim": "Mishnah: no thumb extended in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואין מוציאין אגודל במקדש"
+       }
+      },
+      {
+       "claim": "Mishnah: court instituted ash removal only by lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      },
+      {
+       "claim": "baraita: the ash-removal winner also wins woodpile and two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דתניא מי שזכה בתרומת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Removing the ashes from the altar; the service the priests first raced for and that later went by lottery.",
+     "claims": [
+      {
+       "claim": "the service priests first raced for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תורם ובזמן שהן מרובין רצין ועולין בכבש"
+       }
+      },
+      {
+       "claim": "it later went by lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "תְּרוּמַת הַדֶּשֶׁן",
+     "claims": [
+      {
+       "claim": "the term on this page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "קידש ידיו לתרומת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "terumat hadeshen",
+     "claims": [
+      {
+       "claim": "the term as Rav Ashi's line words it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מי שזכה בתרומת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The pull of sleep; in the 'some say' version, why the Rabbis first thought priests would not come to the ash removal.",
+     "claims": [
+      {
+       "claim": "the pull of sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא אונס שינה"
+       }
+      },
+      {
+       "claim": "some say version: why priests would not come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "איכא דאמרי מעיקרא סבור כיון דאיכא אונס שינה לא אתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "אוֹנֶס שֵׁינָה",
+     "claims": [
+      {
+       "claim": "the term in the objection of the second version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דאיכא אונס שינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "ones sheinah",
+     "claims": [
+      {
+       "claim": "the term in the some-say version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "כיון דאיכא אונס שינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The limbs and fats burned on the altar at night; the Gemara's objection, since they had a lottery.",
+     "claims": [
+      {
+       "claim": "limbs and fats burned at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "איברים ופדרים דעבודת לילה היא"
+       }
+      },
+      {
+       "claim": "the objection since they had a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ותקינו לה רבנן פייסא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "אֵיבָרִים וּפְדָרִים",
+     "claims": [
+      {
+       "claim": "the term as the second version raises it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "והרי איברים ופדרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "eivarim ufedarim",
+     "claims": [
+      {
+       "claim": "the term as the first version raises it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "איברים ופדרים דעבודת לילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The baraita that seemed to contradict the Mishnah becomes, for Rav Ashi, the second step of the same history: the lottery fixed the danger but kept priests away, and the added services brought them back.",
+     "claims": [
+      {
+       "claim": "the baraita is raised against the Mishnah's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "תקנתא להאי גיסא הואי דתניא"
+       }
+      },
+      {
+       "claim": "for Rav Ashi the lottery fixed danger but priests stopped coming",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "כיון דתקינו לה פייסא לא אתו"
+       }
+      },
+      {
+       "claim": "added services brought them back",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "הדר תקינו להו מי שזכה בתרומת הדשן יזכה בסידור מערכה ובשני גזירי עצים כי היכי דניתו וניפייסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives two versions of what the Rabbis first expected. In the first, a night service was not important to the priests, so few would come; the limbs and fats are no objection, being the end of a daytime service. When the ash removal is said to be the start of a daytime service, from R. Yochanan's words 'he already sanctified at the start of the service', the Gemara rewords him: 'he already sanctified at the outset for the service' (Rashi: for the sake of the service). In the second version, the pull of sleep would keep them away; the limbs and fats are no objection, since lying down late differs from rising early (Rashi: it is easier to keep sleep from one's eyes than to get up early). Then the baraita on the woodpile and two logs is raised, and Rav Ashi answers that there were two enactments.",
+     "claims": [
+      {
+       "claim": "first version: a night service not important to the priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "כיון דעבודת לילה היא לא חשיבא להו ולא אתו"
+       }
+      },
+      {
+       "claim": "limbs and fats are the end of a daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "R. Yochanan: he already sanctified at the start of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "למחר אין צריך לקדש שכבר קידש מתחילת עבודה"
+       }
+      },
+      {
+       "claim": "the Gemara rewords him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אימא שכבר קידש מתחילה לעבודה"
+       }
+      },
+      {
+       "claim": "Rashi: for the sake of the service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "לשם עבודה"
+       }
+      },
+      {
+       "claim": "second version: the pull of sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "כיון דאיכא אונס שינה לא אתו"
+       }
+      },
+      {
+       "claim": "lying down late differs from rising early",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "שאני מיגנא ממיקם"
+       }
+      },
+      {
+       "claim": "Rashi: easier to keep sleep from one's eyes than to rise early",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "לנדד שינה מעיניו מלילך לישן עד סוף הלילה מלהיות עומד ממטתו בהשכמה"
+       }
+      },
+      {
+       "claim": "then the baraita on the woodpile and logs is raised",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דתניא מי שזכה בתרומת הדשן"
+       }
+      },
+      {
+       "claim": "Rav Ashi answers two enactments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: 'so few would come' softens the Hebrew לא אתו (they would not come), which the other fields give correctly.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "'so few would come' softens לא אתו (they did not come) on line 6; the step and the rest of the topic state that the priests did not come, so the learner is not misled about the argument. Wording, S3, logged for the next opening."
+     }
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rashi notes that the other services in the mishna were by lottery from the start. The limbs and fats are burned at night like the ash removal, yet they had a lottery; and a baraita gives the winner of the ash removal the woodpile and the two logs as well, services that Rashi says are important and needed a lottery from the start, not because of an accident.",
+     "claims": [
+      {
+       "claim": "Rashi: the other services in the mishna were by lottery from the start",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "שכל תחילתן בפייס היתה"
+       }
+      },
+      {
+       "claim": "limbs and fats are burned at night yet had a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "והרי איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "a baraita gives the ash-removal winner the woodpile and logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דתניא מי שזכה בתרומת הדשן"
+       }
+      },
+      {
+       "claim": "Rashi: these are important services needing a lottery from the start",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "יש כאן עבודות חשובות ומעיקרא בעו פייס"
+       }
+      },
+      {
+       "claim": "the enactment was for this other reason, not because of an accident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "תקנתא להאי גיסא הואי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why did the ash removal begin as a free race and get a lottery only after someone was hurt, when the burning of the limbs and fats had a lottery from the start?",
+     "claims": [
+      {
+       "claim": "ash removal began as a free race",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ובזמן שהן מרובין רצין ועולין בכבש"
+       }
+      },
+      {
+       "claim": "lottery only after someone was hurt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         11
+        ],
+        "quote": "ונפל ונשברה רגלו וכיון שראו בית דין שבאין לידי סכנה התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      },
+      {
+       "claim": "limbs and fats had a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "והרי איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא"
+       }
+      },
+      {
+       "claim": "Rashi: lotteries of the Mishnah include the limbs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "ותנן גבי פייסות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners take the night-service answer as the Gemara's only explanation. The Gemara also brings a second version ('some say') based on the pull of sleep, and the question is finally answered by Rav Ashi's two enactments.",
+     "claims": [
+      {
+       "claim": "the night-service answer comes first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "כיון דעבודת לילה היא לא חשיבא להו ולא אתו"
+       }
+      },
+      {
+       "claim": "second version: some say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "איכא דאמרי מעיקרא סבור כיון דאיכא אונס שינה"
+       }
+      },
+      {
+       "claim": "answered by Rav Ashi's two enactments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Race up the ramp, a broken leg, a lottery; then no one came ('who says it will fall to us?'), so the woodpile and two logs went to the winner.",
+     "claims": [
+      {
+       "claim": "race up the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ובזמן שהן מרובין רצין ועולין בכבש"
+       }
+      },
+      {
+       "claim": "a broken leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ונפל ונשברה רגלו"
+       }
+      },
+      {
+       "claim": "a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      },
+      {
+       "claim": "no one came: who says it will fall to us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "לא אתו אמרי מי יימר דמתרמי לן"
+       }
+      },
+      {
+       "claim": "woodpile and two logs to the winner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מי שזכה בתרומת הדשן יזכה בסידור מערכה ובשני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: at first the Rabbis thought priests would not come. When they saw that they did come and came to danger, they instituted a lottery. Once there was a lottery the priests did not come, saying, 'Who says it will fall to us?' So the Rabbis instituted that the winner of the ash removal also wins the arranging of the woodpile and the two logs, so that they would come and take part in the lottery.",
+     "claims": [
+      {
+       "claim": "Rav Ashi: at first they thought priests would not come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מעיקרא סבור לא אתו"
+       }
+      },
+      {
+       "claim": "they saw they came and came to danger, lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "כיון דחזו דקאתו ואתו נמי לידי סכנה תקינו לה פייסא"
+       }
+      },
+      {
+       "claim": "once a lottery existed priests did not come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "כיון דתקינו לה פייסא לא אתו אמרי מי יימר דמתרמי לן"
+       }
+      },
+      {
+       "claim": "winner of the ash removal also wins woodpile and logs so they would come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "הדר תקינו להו מי שזכה בתרומת הדשן יזכה בסידור מערכה ובשני גזירי עצים כי היכי דניתו וניפייסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this page the lottery for the ash removal came in two stages, according to Rav Ashi: first because the race led to danger, and then the woodpile and two logs were joined to it so that priests would still come to the lottery.",
+     "claims": [
+      {
+       "claim": "according to Rav Ashi, two stages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      },
+      {
+       "claim": "first because the race led to danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "כיון דחזו דקאתו ואתו נמי לידי סכנה תקינו לה פייסא"
+       }
+      },
+      {
+       "claim": "then woodpile and logs joined so priests would come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "יזכה בסידור מערכה ובשני גזירי עצים כי היכי דניתו וניפייסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits: the takeaway explains how Rav Ashi's two stages fit together rather than stating a ruling or a text."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says that at first whoever wished removed the ashes, and when many wished they raced up the ramp; the court instituted the lottery only after a priest was pushed and broke his leg (lines 1 to 11).",
+     "claims": [
+      {
+       "claim": "at first whoever wished removed the ashes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בראשונה כל מי שרוצה לתרום את המזבח תורם"
+       }
+      },
+      {
+       "claim": "when many they raced up the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ובזמן שהן מרובין רצין ועולין בכבש"
+       }
+      },
+      {
+       "claim": "lottery only after a priest was pushed and broke his leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         11
+        ],
+        "quote": "ודחף אחד מהן את חבירו ונפל ונשברה רגלו וכיון שראו בית דין שבאין לידי סכנה התקינו שלא יהו תורמין את המזבח אלא בפייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The ash removal was assigned by lottery from the very beginning.",
+     "claims": [
+      {
+       "claim": "the Hebrew contradicts a lottery from the very beginning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בראשונה כל מי שרוצה לתרום את המזבח תורם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah allows one or two fingers and forbids extending a thumb in the Temple (אחת או שתים ואין מוציאין אגודל במקדש, lines 5 to 7).",
+     "claims": [
+      {
+       "claim": "one or two fingers, no thumb in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אחת או שתים ואין מוציאין אגודל במקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "In the finger lottery each priest could extend as many fingers as he liked.",
+     "claims": [
+      {
+       "claim": "the Hebrew limits the fingers to one or two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מוציאין אחת או שתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi reconciles them as two enactments: first the lottery because of the danger, then the added services so that priests would come to the lottery (lines 30 to 36).",
+     "claims": [
+      {
+       "claim": "Rav Ashi: two enactments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      },
+      {
+       "claim": "first the lottery because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "דחזו דקאתו ואתו נמי לידי סכנה תקינו לה פייסא"
+       }
+      },
+      {
+       "claim": "added services so priests would come to the lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "יזכה בסידור מערכה ובשני גזירי עצים כי היכי דניתו וניפייסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita about the woodpile and two logs refutes the Mishnah's account of the incident.",
+     "claims": [
+      {
+       "claim": "the Hebrew shows Rav Ashi reconciling the baraita, not refuting the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Being a night service, it was thought unimportant to the priests, so they would not come. The limbs and fats, though burned at night, are the end of a daytime service, so they had a lottery.",
+     "claims": [
+      {
+       "claim": "night service thought unimportant so priests would not come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "כיון דעבודת לילה היא לא חשיבא להו ולא אתו"
+       }
+      },
+      {
+       "claim": "limbs and fats are the end of a daytime service so had a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא סוף עבודה דיממא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to the first version, why was there no lottery for the ash removal at first, and how does the Gemara answer the objection from the limbs and fats?",
+     "claims": [
+      {
+       "claim": "first version: why no lottery at first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "מאי טעמא לא תקינו לה רבנן פייסא מעיקרא סבור כיון דעבודת לילה היא"
+       }
+      },
+      {
+       "claim": "the objection from limbs and fats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "והרי איברים ופדרים דעבודת לילה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The pull of sleep. Lying down differs from rising: Rashi explains it is easier to stay awake until late than to get up early, as the ash removal requires.",
+     "claims": [
+      {
+       "claim": "the pull of sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "דאיכא אונס שינה לא אתו"
+       }
+      },
+      {
+       "claim": "lying down differs from rising",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שאני מיגנא ממיקם"
+       }
+      },
+      {
+       "claim": "Rashi: easier to stay awake until late than to get up early",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "לנדד שינה מעיניו מלילך לישן עד סוף הלילה מלהיות עומד ממטתו בהשכמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In the 'some say' version, what kept the priests away, and what is the difference between the ash removal and the limbs and fats?",
+     "claims": [
+      {
+       "claim": "some say: what kept priests away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "איכא דאמרי מעיקרא סבור כיון דאיכא אונס שינה לא אתו"
+       }
+      },
+      {
+       "claim": "difference between ash removal and limbs and fats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "דאיכא אונס שינה ותקינו לה רבנן פייסא שאני מיגנא ממיקם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "First a lottery, because priests came and came to danger. Then, since priests stopped coming ('who says it will fall to us?'), the winner of the ash removal was also given the arranging of the woodpile and the two logs, so that they would come and take part in the lottery.",
+     "claims": [
+      {
+       "claim": "first a lottery because priests came and came to danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "דחזו דקאתו ואתו נמי לידי סכנה תקינו לה פייסא"
+       }
+      },
+      {
+       "claim": "then priests stopped coming: who says it will fall to us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "כיון דתקינו לה פייסא לא אתו אמרי מי יימר דמתרמי לן"
+       }
+      },
+      {
+       "claim": "the winner also given woodpile and two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מי שזכה בתרומת הדשן יזכה בסידור מערכה ובשני גזירי עצים"
+       }
+      },
+      {
+       "claim": "so that they would come and take part",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "כי היכי דניתו וניפייסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What were Rav Ashi's two enactments, and why was the second needed?",
+     "claims": [
+      {
+       "claim": "Rav Ashi's two enactments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר רב אשי שתי תקנות הוו"
+       }
+      },
+      {
+       "claim": "why the second was needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "לא אתו אמרי מי יימר דמתרמי לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Priests running up the altar ramp; one pushes another, who falls and breaks his leg",
+     "claims": [
+      {
+       "claim": "priests run up the ramp, one pushes another who falls and breaks his leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "ורצין ועולין בכבש ודחף אחד מהן את חבירו ונפל ונשברה רגלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Action fits: the element shows a physical event, running, pushing and falling (lines 7 to 9)."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Priests standing in a circle with fingers extended while the appointee counts around to a number he named (Rashi)",
+     "claims": [
+      {
+       "claim": "fingers extended",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומה הן מוציאין אחת או שתים"
+       }
+      },
+      {
+       "claim": "Rashi: standing in a circle",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מקיפין ועומדין בעגולה"
+       }
+      },
+      {
+       "claim": "Rashi: the appointee counts to a number he names",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ומוציא מפיו מנין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Action fits: the element shows the priests extending fingers while the appointee counts, a physical procedure."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi's two enactments in order: the race leads to danger, a lottery is set, priests stop coming, the woodpile and two logs are joined to the ash removal",
+     "claims": [
+      {
+       "claim": "race leads to danger, a lottery is set",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "כיון דחזו דקאתו ואתו נמי לידי סכנה תקינו לה פייסא"
+       }
+      },
+      {
+       "claim": "priests stop coming",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "כיון דתקינו לה פייסא לא אתו אמרי מי יימר דמתרמי לן"
+       }
+      },
+      {
+       "claim": "woodpile and two logs joined to the ash removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "הדר תקינו להו מי שזכה בתרומת הדשן יזכה בסידור מערכה ובשני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Sequence fits: Rav Ashi's two enactments come in a fixed order, shown by הדר at line 34."
+    },
+    {
+     "path": "visualizableElements[3].item",
+     "class": "SEMANTIC",
+     "value": "Why the limbs and fats had a lottery though burned at night: in the first version they are the end of a daytime service; in the second, staying up late is easier than rising early for the ash removal",
+     "claims": [
+      {
+       "claim": "first version: limbs and fats are the end of a daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "איברים ופדרים דעבודת לילה היא ותקינו לה רבנן פייסא סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "second version: lying down differs from rising",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ותקינו לה רבנן פייסא שאני מיגנא ממיקם"
+       }
+      },
+      {
+       "claim": "Rashi: staying up late easier than rising early",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "מלהיות עומד ממטתו בהשכמה שהיא תרומת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[3].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits: the element sets the two versions' answers to the same limbs-and-fats objection side by side."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-022a-s02",
+   "lineRange": {
+    "startVilnaLine": 36,
+    "endVilnaLine": 40
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read topic 2's fields against lines 36 to 40 and Rashi 60 to 65; no earlier wrong reading remains."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav Pappa is named on lines 37 and 40 and is the speaker of every step."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives Rav Pappa's reasoning to another speaker."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The resolution and takeaway say the question on base and surround is open, as does the quiz; none states an answer."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The write-up says the question is not answered; the Hebrew stops in the question on line 40."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The write-up says the question continues on the next amud (P1) and states no content of the continuation; the 'or ...' reflects the printed catchword."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every sentence was quoted to lines 36 to 40 or Rashi 60 to 65."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz seeds match lines 37 to 40 and say the question is unanswered."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "This topic carries no finalRuling field and none is stated."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's last sentences match this topic: three exclusions, the altar, then the open question."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked the learning fields against lines 37 to 40; each repeats the three exclusions and the open question."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions are corrected by the text of lines 38 to 40."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Topic 2 has no related-sugya field in the ledger; nothing to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The two visual elements match the four candidate stretches and Rashi's cubits."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step ids l36, l39 and l40 are the segments beginning on lines 36, 39 and 40, which they quote."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "The cited lines 36 to 40 and Rashi 60 to 65 are inside range 36 to 40; the Mishnah's own words quoted are on lines 36 to 39."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-022a-l36].label",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: not the ground, not the first four",
+     "claims": [
+      {
+       "claim": "Rav Pappa says it is obvious to him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אמר רב פפא פשיטא לי ארבע אמות"
+       }
+      },
+      {
+       "claim": "not the ground",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ארבע אמות דארעא לא"
+       }
+      },
+      {
+       "claim": "not the first four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "קמייתא נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l36].text",
+     "class": "SEMANTIC",
+     "value": "On 'when they were many': Rav Pappa says it is obvious to him that the four cubits of the ground are not meant, since we learned 'they run and go up the ramp'. The first ones are not meant either, since we learned 'they run and go up the ramp' and then 'whoever gets ahead of his fellow'. Rashi: the ground is the four cubits before going up the ramp; the first ones are the four at the foot of the ramp.",
+     "claims": [
+      {
+       "claim": "on 'when they were many'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ובזמן שהן מרובין"
+       }
+      },
+      {
+       "claim": "the ground not meant since we learned they run and go up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "פשיטא לי ארבע אמות דארעא לא רצין ועולין בכבש תנן"
+       }
+      },
+      {
+       "claim": "first ones not meant since they run, then whoever gets ahead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "קמייתא נמי לא רצין ועולין בכבש תנן והדר כל הקודם את חבירו"
+       }
+      },
+      {
+       "claim": "Rashi: the ground is four cubits before going up",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         61
+        ],
+        "quote": "ארבע אמות קרקע הסמוכות קודם עלות לכבש"
+       }
+      },
+      {
+       "claim": "Rashi: the first ones are at the foot of the ramp",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "ארבע ראשונות שברגל הכבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l36].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation fits: Rav Pappa explains from the Mishnah's wording why two options are excluded, with no objection or question."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l39].label",
+     "class": "SEMANTIC",
+     "value": "Not in between; the four next to the altar",
+     "claims": [
+      {
+       "claim": "not in between",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דביני ביני נמי לא"
+       }
+      },
+      {
+       "claim": "the four next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l39].text",
+     "class": "SEMANTIC",
+     "value": "Those in between are not meant either, since the matter is not defined (Rashi: to pick four cubits within thirty-two, there would be no marker). It is obvious to him that we learned next to the altar.",
+     "claims": [
+      {
+       "claim": "in between not meant since not defined",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דביני ביני נמי לא דלא מסיימא מילתא"
+       }
+      },
+      {
+       "claim": "Rashi: to pick four cubits within thirty-two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "לברור ארבע אמות בתוך שלשים"
+       }
+      },
+      {
+       "claim": "Rashi: no marker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "לא יהא בהן סימן"
+       }
+      },
+      {
+       "claim": "obvious to him that we learned next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l39].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation fits: lines 39 to 40 give Rav Pappa's reason for excluding the middle and stating his conclusion."
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l40].label",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa asks: with the base and surround cubits?",
+     "claims": [
+      {
+       "claim": "Rav Pappa asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו"
+       }
+      },
+      {
+       "claim": "with the base and surround cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l40].text",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa asked: the four cubits they spoke of, are they with the cubit of the base and the cubit of the surround, or ... The amud ends in the middle of the question, which continues on the next amud. Rashi: the ramp juts a cubit over the base and a cubit over the surround, and he asks whether the Mishnah's four cubits are reckoned to the top of the altar, together with those two cubits.",
+     "claims": [
+      {
+       "claim": "Rav Pappa asked about the four cubits they spoke of",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו"
+       }
+      },
+      {
+       "claim": "with the cubit of the base and the cubit of the surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "the question stops at the end of the line, cut off at the amud's end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "Rashi: the ramp juts a cubit over the base and surround",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "שהכבש פורח אמה על כניסת היסוד ואמה הסובב"
+       }
+      },
+      {
+       "claim": "Rashi: whether the four are reckoned to the top of the altar with those two cubits",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "לגג המזבח נקט להו דהיינו בהדי אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-022a-l40].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits: 'בעי רב פפא' on line 40 opens a dilemma that this amud leaves unanswered."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate: a short passage of three lines, but the reasoning rests on the Mishnah's wording and on Rashi's cubit measures."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Which four cubits does the Mishnah mean when it says the priest who got ahead into the four cubits won, and what does Rav Pappa still ask about them?",
+     "claims": [
+      {
+       "claim": "which four cubits the Mishnah means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "פשיטא לי ארבע אמות"
+       }
+      },
+      {
+       "claim": "the priest who got ahead of his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "והדר כל הקודם את חבירו"
+       }
+      },
+      {
+       "claim": "what Rav Pappa still asks about them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: which four cubits decide the race up the ramp",
+     "claims": [
+      {
+       "claim": "Rav Pappa: which four cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אמר רב פפא פשיטא לי ארבע אמות"
+       }
+      },
+      {
+       "claim": "the race up the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "רצין ועולין בכבש תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "On the Mishnah's 'when they were many', Rav Pappa says it is obvious to him that the four cubits are not on the ground, since the Mishnah says 'they run and go up the ramp'; not the first four on the ramp, since it says 'they run and go up the ramp' and only then 'whoever gets ahead of his fellow'; and not somewhere in between, since that would not be defined (Rashi: there would be no marker among them). It is obvious to him that the Mishnah means the four cubits next to the altar. Rav Pappa then asks whether those four cubits are counted together with the cubit of the base and the cubit of the surround. Rashi: the ramp juts a cubit over the base and a cubit over the surround. The amud ends in the middle of his question, which continues on the next amud.",
+     "claims": [
+      {
+       "claim": "on the Mishnah's 'when they were many'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ובזמן שהן מרובין"
+       }
+      },
+      {
+       "claim": "not on the ground, since the Mishnah says they run and go up the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "פשיטא לי ארבע אמות דארעא לא רצין ועולין בכבש תנן"
+       }
+      },
+      {
+       "claim": "not the first four on the ramp, since run and go up, then whoever gets ahead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "קמייתא נמי לא רצין ועולין בכבש תנן והדר כל הקודם את חבירו"
+       }
+      },
+      {
+       "claim": "not in between since not defined",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דביני ביני נמי לא דלא מסיימא מילתא"
+       }
+      },
+      {
+       "claim": "Rashi: no marker among them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "לא יהא בהן סימן"
+       }
+      },
+      {
+       "claim": "the Mishnah means next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      },
+      {
+       "claim": "Rav Pappa asks whether counted with base and surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "Rashi: the ramp juts a cubit over base and surround",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "שהכבש פורח אמה על כניסת היסוד ואמה הסובב"
+       }
+      },
+      {
+       "claim": "the amud ends in the middle of the question: the line ends in the list of the two cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The four cubits of the Mishnah's race; Rav Pappa says they are the four next to the altar.",
+     "claims": [
+      {
+       "claim": "the four cubits of the Mishnah's race",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ארבע אמות דארעא לא רצין ועולין בכבש תנן"
+       }
+      },
+      {
+       "claim": "Rav Pappa: the four next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "אַרְבַּע אַמּוֹת",
+     "claims": [
+      {
+       "claim": "the term as Rav Pappa first states it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "פשיטא לי ארבע אמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "arba amot",
+     "claims": [
+      {
+       "claim": "the term as the question words it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ארבע אמות שאמרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The cubit of the base and the cubit of the surround of the altar; Rav Pappa asks whether the four cubits include them. Rashi: the ramp juts a cubit over each.",
+     "claims": [
+      {
+       "claim": "cubit of base and cubit of surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "Rav Pappa asks whether the four cubits include them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה"
+       }
+      },
+      {
+       "claim": "Rashi: ramp juts a cubit over each",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "שהכבש פורח אמה על כניסת היסוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "אַמָּה יְסוֹד וְאַמָּה סוֹבֵב",
+     "claims": [
+      {
+       "claim": "the phrase as it stands in the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "amah yesod ve'amah sovev",
+     "claims": [
+      {
+       "claim": "the phrase closing the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa finds the place of the four cubits in the order of the Mishnah's own words: the race up the ramp comes first, and only then the winning.",
+     "claims": [
+      {
+       "claim": "race up the ramp comes first, then the winning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "קמייתא נמי לא רצין ועולין בכבש תנן והדר כל הקודם את חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa rules out the options from the Mishnah's own words. Not the ground, because the Mishnah says they run and go up the ramp; not the first four of the ramp, because the race is mentioned first and only then 'whoever gets ahead'; not cubits in between, because nothing would mark which ones. So the Mishnah means the four cubits next to the altar. He then asks whether these include the cubit of the base and the cubit of the surround, which Rashi says the ramp juts over.",
+     "claims": [
+      {
+       "claim": "not the ground, since they run and go up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ארבע אמות דארעא לא רצין ועולין בכבש תנן"
+       }
+      },
+      {
+       "claim": "not the first four, race first then whoever gets ahead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "והדר כל הקודם את חבירו"
+       }
+      },
+      {
+       "claim": "not in between, nothing would mark which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דביני ביני נמי לא דלא מסיימא מילתא"
+       }
+      },
+      {
+       "claim": "so the four next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      },
+      {
+       "claim": "then he asks whether these include base and surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "Rashi says the ramp juts over them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "שהכבש פורח אמה על כניסת היסוד ואמה הסובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah names four cubits without saying where they are: on the ground before the ramp, at the foot of the ramp, somewhere along it, or next to the altar.",
+     "claims": [
+      {
+       "claim": "the Mishnah names four cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "פשיטא לי ארבע אמות"
+       }
+      },
+      {
+       "claim": "on the ground before the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ארבע אמות דארעא לא"
+       }
+      },
+      {
+       "claim": "at the foot of the ramp",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "ארבע ראשונות שברגל הכבש"
+       }
+      },
+      {
+       "claim": "somewhere along it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דביני ביני נמי לא"
+       }
+      },
+      {
+       "claim": "or next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "דגבי מזבח תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says the priest who got ahead of his fellow into the four cubits won; which four cubits does it mean?",
+     "claims": [
+      {
+       "claim": "which four cubits the Mishnah means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אמר רב פפא פשיטא לי ארבע אמות"
+       }
+      },
+      {
+       "claim": "the priest who got ahead of his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "והדר כל הקודם את חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners assume the four cubits are simply the last stretch of the ramp, with nothing left to ask. Rashi shows why Rav Pappa asks: the ramp juts a cubit over the base and a cubit over the surround, so it matters where the four are counted from.",
+     "claims": [
+      {
+       "claim": "the four cubits are not simply the last stretch: Rav Pappa still asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן בעי רב פפא"
+       }
+      },
+      {
+       "claim": "Rashi: the ramp juts a cubit over the base and surround",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "שהכבש פורח אמה על כניסת היסוד ואמה הסובב"
+       }
+      },
+      {
+       "claim": "so it matters where the four are counted from",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "לגג המזבח נקט להו דהיינו בהדי אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Not the ground, not the first, not the middle: the four by the altar. With the base and surround cubits, or ...? (continues on the next amud).",
+     "claims": [
+      {
+       "claim": "not the ground",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ארבע אמות דארעא לא"
+       }
+      },
+      {
+       "claim": "not the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "קמייתא נמי לא"
+       }
+      },
+      {
+       "claim": "not the middle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דביני ביני נמי לא"
+       }
+      },
+      {
+       "claim": "the four by the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      },
+      {
+       "claim": "with the base and surround cubits, or",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa settles that the four cubits are those next to the altar. His further question, whether they include the base and surround cubits, is not answered on this amud; it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Rav Pappa settles the four are next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      },
+      {
+       "claim": "his further question about base and surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "not answered on this amud: the line ends inside the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa reads the Mishnah's order of words ('they run and go up the ramp', then 'whoever gets ahead') to place the four cubits next to the altar, and leaves open on this amud whether the base and surround cubits are counted in them.",
+     "claims": [
+      {
+       "claim": "order of the Mishnah's words places the cubits next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         40
+        ],
+        "quote": "והדר כל הקודם את חבירו דביני ביני נמי לא דלא מסיימא מילתא פשיטא לי דגבי מזבח תנן"
+       }
+      },
+      {
+       "claim": "open whether base and surround are counted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits: the takeaway is about how Rav Pappa reasons from the order of words, not a ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa rules that out: the Mishnah first says 'they run and go up the ramp' and only then 'whoever gets ahead of his fellow' (lines 38 to 39). He concludes it means the four cubits next to the altar.",
+     "claims": [
+      {
+       "claim": "the Mishnah says run and go up first, then whoever gets ahead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "רצין ועולין בכבש תנן והדר כל הקודם את חבירו"
+       }
+      },
+      {
+       "claim": "he concludes it means the four next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The four cubits that decide the race are the first four cubits at the foot of the ramp.",
+     "claims": [
+      {
+       "claim": "the Hebrew excludes the first four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "קמייתא נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "He only asks it (בעי רב פפא, line 40); the amud ends in the middle of the question, which continues on the next amud.",
+     "claims": [
+      {
+       "claim": "he only asks it: בעי רב פפא",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו"
+       }
+      },
+      {
+       "claim": "the amud ends in the middle of the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa decides on this amud that the four cubits include the base and surround cubits.",
+     "claims": [
+      {
+       "claim": "the Hebrew on this amud has only a question, no decision",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The ground, because the Mishnah says they run and go up the ramp; the first four of the ramp, because the race comes first and only then 'whoever gets ahead'; and those in between, because the matter would not be defined (Rashi: no marker). He concludes the Mishnah means the four next to the altar.",
+     "claims": [
+      {
+       "claim": "the ground, because they run and go up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ארבע אמות דארעא לא רצין ועולין בכבש תנן"
+       }
+      },
+      {
+       "claim": "the first four, race first then whoever gets ahead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "קמייתא נמי לא רצין ועולין בכבש תנן והדר כל הקודם את חבירו"
+       }
+      },
+      {
+       "claim": "in between, not defined",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דביני ביני נמי לא דלא מסיימא מילתא"
+       }
+      },
+      {
+       "claim": "Rashi: no marker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "לא יהא בהן סימן"
+       }
+      },
+      {
+       "claim": "he concludes next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Which four cubits does Rav Pappa rule out, and on what grounds?",
+     "claims": [
+      {
+       "claim": "which four cubits Rav Pappa rules out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רב פפא פשיטא לי ארבע אמות דארעא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Whether they are counted together with the cubit of the base and the cubit of the surround. It is not answered here: the amud ends in the middle of the question.",
+     "claims": [
+      {
+       "claim": "whether counted with base and surround",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      },
+      {
+       "claim": "not answered here, the amud ends in the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does Rav Pappa ask about the four cubits next to the altar, and is it answered on this amud?",
+     "claims": [
+      {
+       "claim": "what Rav Pappa asks about the four cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בעי רב פפא ארבע אמות שאמרו בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The ramp marked with four candidate stretches: the ground before it, the first four cubits, the middle, and the four next to the altar (Rav Pappa)",
+     "claims": [
+      {
+       "claim": "the ground before the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ארבע אמות דארעא לא"
+       }
+      },
+      {
+       "claim": "the first four cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "קמייתא נמי לא"
+       }
+      },
+      {
+       "claim": "the middle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דביני ביני נמי לא"
+       }
+      },
+      {
+       "claim": "the four next to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "פשיטא לי דגבי מזבח תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits: the element sets Rav Pappa's four candidate stretches against one another."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The top of the ramp jutting a cubit over the altar's base and a cubit over the surround (Rashi)",
+     "claims": [
+      {
+       "claim": "Rashi: the ramp juts a cubit over the base and the surround",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "שהכבש פורח אמה על כניסת היסוד ואמה הסובב"
+       }
+      },
+      {
+       "claim": "the base and surround cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהדיה אמה יסוד ואמה סובב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "place",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Place fits: the element shows where the ramp meets the altar's base and surround, a spatial setting."
+    }
+   ]
+  }
+ ]
+}

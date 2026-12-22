@@ -1,0 +1,152 @@
+{
+  "reviewId": "mc1-22a-c3",
+  "daf": "22a",
+  "pageReading": "Lines 1-12: Mishnah (opening of the chapter). At first whoever wished removed the ashes (terumat hadeshen); when many, they ran up the ramp and whoever got ahead within four cubits won; if even, the appointee said hatzbi'u; one or two fingers, no thumb in the Temple (5-7). Incident: two even, one pushed the other, he fell and broke his leg; the court, seeing danger, instituted removal only by lottery; four lotteries, this the first (7-12). Gemara (12-22): why no lottery at first? Night service, not valued, they would not come; when they came and came to danger, a lottery. Objection (16-18): limbs and fats are night service and had a lottery; answer: end of a daytime service. Objection (18-21): this too is the start of a daytime service, per R. Yochanan on sanctifying hands; answer (21-22): reword 'already sanctified at the outset for the service'. Ikka de'amri (22-27): pull of sleep; objection from limbs and fats; answer: lying down differs from rising. Gemara (27-30): was the enactment for that reason? It was for this reason, as a baraita teaches the ash-removal winner also wins the woodpile and two logs. Rav Ashi (30-36): two enactments, lottery for danger, then the added services so priests would come. Lines 36-41: on the Mishnah 'when they were many', Rav Pappa: obvious not the ground, not the first four (we learned run up the ramp, then whoever precedes), not in between (not defined); obvious it is next to the altar (36-40). Rav Pappa asks (40): including the base cubit and surround cubit, or (41 catchword, continues on 22b). Rashi: ramp 32 cubits; upper four cubits; finger-count procedure; night service is valid all night; limbs and fats complete a day offering; ramp juts a cubit over base and surround.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (general rule added)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [30, 31], "quote": "אמר רב אשי שתי תקנות"},
+      "problem": "Nothing on the page states or derives a general rule about doubts being treated stringently; the topic ends with Rav Ashi's two enactments.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [34, 35], "quote": "הדר תקינו להו מי שזכה בתרומת"},
+      "problem": "The page says nothing about practice in later generations.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].misconceptions[0].correction"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The baraita says that at first whoever wished removed the ashes",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "בראשונה כל מי שרוצה לתרום"},
+      "problem": "Lines 1 to 11 are the Mishnah, not a baraita; the only baraita on the page is the woodpile teaching at lines 28 to 30.",
+      "fix": "The Mishnah says that at first whoever wished removed the ashes"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].misconceptions[1].correction"],
+      "severity": "S1",
+      "rule": "S1 reversed term (permitted / forbidden)",
+      "quote": "permits extending a thumb in the Temple",
+      "hebrew": {"src": "g", "lines": [6], "quote": "ואין מוציאין אגודל"},
+      "problem": "The Mishnah forbids extending a thumb in the Temple; the correction says it permits it, contradicting the Hebrew it quotes.",
+      "fix": "forbids extending a thumb in the Temple"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [40], "quote": "בעי רב פפא"},
+      "problem": "The page states no halachic ruling; Rav Pappa's statements are his own reasoning and his question is left open on this amud, which the topic's resolution itself says, so finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "Rav Pappa reads the baraita's order of words",
+      "hebrew": {"src": "g", "lines": [38], "quote": "רצין ועולין בכבש תנן"},
+      "problem": "Rav Pappa reads the Mishnah (תנן), not a baraita; the other fields of the topic correctly say the Mishnah.",
+      "fix": "Rav Pappa reads the Mishnah's order of words"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[1].text"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "to pick four cubits within thirty-three",
+      "hebrew": {"src": "r", "lines": [61], "quote": "לברור ארבע אמות בתוך שלשים"},
+      "problem": "Rashi says within thirty-two (שלשים ושתים, entries 61 to 62, and the ramp is thirty-two cubits, entry 4).",
+      "fix": "to pick four cubits within thirty-two"
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[2].text"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "together with those three cubits",
+      "hebrew": {"src": "r", "lines": [64], "quote": "בהדי אמה יסוד ואמה סובב"},
+      "problem": "Rashi and the Gemara name two cubits, the base cubit and the surround cubit, not three.",
+      "fix": "together with those two cubits"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[43].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "since it becomes invalid at night",
+      "hebrew": {"src": "r", "lines": [43], "quote": "הואיל והוכשר בלילה"},
+      "problem": "Rashi says the service is valid (הוכשר) at night, not invalid.",
+      "fix": "since it is valid at night"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[20].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "But the burning of the limbs - which is valid",
+      "hebrew": {"src": "r", "lines": [20], "quote": "מפיו מנין או מאה"},
+      "problem": "Line 20 says the officer states a number aloud, a hundred or sixty, many; the English belongs to entry 45.",
+      "fix": "aloud from his mouth a number, either a hundred or sixty, considerably"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[45].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "aloud from his mouth a number, either a hundred or sixty, considerably",
+      "hebrew": {"src": "r", "lines": [45], "quote": "והא הקטרת איברים"},
+      "problem": "Line 45 is the lemma on the burning of the limbs, valid all night; the English belongs to entry 20.",
+      "fix": "But the burning of the limbs - which is valid"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[29].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "the ramp, before going up it. The first ones, too, not - the first four at the foot of the ramp. Those in between - to pick out four cubits within thirty-",
+      "hebrew": {"src": "r", "lines": [29], "quote": "ויביט למי יכלה"},
+      "problem": "Line 29 says the cheater watches for whom the count will end and the one standing before him puts out; the English belongs to entry 61.",
+      "fix": "and he watches for whom it will end, this one standing before him would put out"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[61].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "and he watches for whom it will end, this one standing before him would put out",
+      "hebrew": {"src": "r", "lines": [61], "quote": "קודם עלות לכבש"},
+      "problem": "Line 61 explains the ground, the first four at the foot of the ramp, and the in-between cubits; the English belongs to entry 29.",
+      "fix": "the ramp, before going up it. The first ones, too, not - the first four at the foot of the ramp. Those in between - to pick out four cubits within thirty-"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 70, "rashiLinesChecked": 65, "segmentsChecked": 13},
+  "notChecked": ["Vilna Hebrew letters against a printed edition (not in scope).", "Whether Zevachim 19b and 62b and Yoma 25a and 26b citations in Rashi are the right folios: those pages are not in the packet."]
+}
