@@ -1,14 +1,29 @@
-# Kiddushin Module - partial tractate, 42a to 44b
+# Kiddushin Module - published page by page
 
-Six pages of perek 2 (Haish Mekadesh): 42a, 42b, 43a, 43b, 44a, 44b. 17 sugyot, 134 argument
-steps, 83 Gemara segments plus 6 page-end catchwords, 348 Rashi lines, and the Tosafot column
-for the Vilna page view. The owner asked for exactly these pages on 2026-12-22 ("Add kiddushin.
-42, 43 and 44 only."). Do not add other pages without a new request. `coverage.json` and
-`module.json` hold the range; `partial: true` in `manifest.js` makes the app say "In part".
+The owner asked for 42a to 44b on 2026-12-22 and for the whole tractate later the same day ("All
+of kiddushin"). The stored text covers all 162 pages, 2a to 82b. The reader shows only the pages
+that have a file in `assets/pages/`; every script, gate and npm command takes its page list from
+those files. `partial: true` in `manifest.js` makes the app say "In part" until all are in.
+
+## Adding pages
+
+A page lands finished, in one pull request of the type `module-page-addition`:
+
+1. Read it: `python3 scripts/page_tools.py packet <daf> --out packet.json` (from this folder).
+2. Write a draft in the form given in that script's docstring, then
+   `python3 scripts/page_tools.py assemble <daf> --draft draft.json`, which writes
+   `assets/pages/<daf>.json` (chapter, topic boundaries, topic line) and the learning file.
+3. `npm run build:kiddushin`, then `npm run validate:offline:kiddushin` from the root.
+4. Certify it by the measured process, then hand over a work folder; `measured_pr.py batch` builds
+   the pull request (`docs/operator-recipes.md`, "Adding pages to a partial tractate").
+
+`scripts/check_module_pages.py` refuses a pull request that changes a page already in the reader,
+or adds a page that is not `MEASURED`. New printed text or shared tooling uses the type
+`module-source-extension`, which may not change what the reader shows.
 
 ## Status: measured certification from 2026-12-22
 
-The owner asked to certify these pages on 2026-12-22 ("Certify them"). They go through the same
+The owner asked to certify 42a to 44b on 2026-12-22 ("Certify them"). They go through the same
 measured process as Yoma (`docs/certification-standard.md`), two pull requests per page. A sugya
 shows "Not yet checked" until its page is both `CERTIFIED` in the registry and `MEASURED` in its
 assurance record. Live state, never this file:
@@ -25,6 +40,8 @@ had one blind review with no planted errors, which is less than this process and
 
 ## Files
 
+- `assets/pages/<daf>.json`: one file per page in the reader. `assets/print_placements.json`: five words
+  of the print placed by hand.
 - `source_store.js`: built by `scripts/init_source_store.py` from the stored Sefaria snapshots
   (`verification/kiddushin/sefaria/`) and the printed lines (`assets/talmuddev/`). Never hand-edit.
 - `assets/learning/kiddushin/<daf>.learning.json`: the write-up and the helper English for Rashi.
@@ -36,7 +53,7 @@ had one blind review with no planted errors, which is less than this process and
 
 ```bash
 npm run validate:offline:kiddushin              # every offline gate; also in CI and pre-commit
-npm run test:browser:kiddushin                  # every field and every Rashi link, six pages
+npm run test:browser:kiddushin                  # every field and every Rashi link, every page
 npm run snapshot:sefaria:compare:kiddushin      # has Sefaria changed since the snapshot?
 cd modules/kiddushin && python3 scripts/validate_sefaria.py && python3 scripts/validate_en.py   # live
 ```
@@ -72,5 +89,6 @@ comment that Sefaria continues on 43a). See `verification/kiddushin/*_difference
   (42b line 29). This removed four entries from Yoma's known-finding list and added none.
 - The module is published while "Not yet checked", as Yoma's unchecked pages are.
 - "Certify them" was read as the six Kiddushin pages, by the measured process.
-- 41b is not in the app, so the reviewers of 42a saw no lines of it. The two statements on 42a that
+- When 42a and 44b were first measured, 41b and 45a were not stored, so their reviewers saw no lines of
+  them. Both records are withdrawn until two new final reviews see the neighbouring lines. For 42a: the two statements on 42a that
   rest on 41b were checked against Sefaria's Hebrew of 41b by the lead and an independent adjudicator.

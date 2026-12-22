@@ -2,14 +2,14 @@
   "name": "mysugya",
   "private": true,
   "license": "UNLICENSED",
-  "version": "15.933",
+  "version": "15.934",
   "description": "My Sugya - universal Talmud study companion",
   "scripts": {
     "build": "node scripts/build.mjs",
     "lint": "eslint -c scripts/eslint.config.mjs .",
     "check:deploy-html": "node scripts/check-deploy-html.mjs",
     "test": "npm run test:quick && npm run test:worker-pipeline-integration",
-    "test:quick": "python3 modules/yoma/scripts/test_js_parser.py && npm run test:build-learning-data:yoma && npm run test:drift:yoma && npm run test:packet:yoma && npm run test:scaffold:yoma && npm run test:rashi-docs:yoma && npm run test:policy && npm run test:enrichment-contracts && npm run test:campaign-packet && npm run test:rabbi-quota-gate && npm run test:rabbi-cron-admission && npm run test:rabbi-quota-refresh && npm run test:yoma-tail-enrichment-audit-compat && npm run check:repair-queue:yoma && npm run test:module-resolver && npm run test:rashi-association-audit:yoma && npm run test:rashi:boundary:yoma && npm run test:rashi:boundary-fingerprint-ratchet:yoma && npm run test:rashi-pr-scope:yoma && npm run test:sourcerefs:yoma && npm run test:argument-taxonomy:yoma && npm run test:rashi-pilot-cohort:yoma && npm run test:rashi-pilot-packets:yoma && npm run test:rashi-full-corpus-batches:yoma && npm run test:rashi-review-records:yoma && npm run test:rashi-systemic-candidates:yoma && npm run test:rashi-batch-progress:yoma && npm run test:rashi-review-packets:yoma && npm run test:image-prompts && npm run test:sefaria-en-audit && npm run test:line-breaks-only && npm run test:print-correction && npm run test:daf-topics && npm run validate:tosafot:yoma && python3 tests/smoke/render_check.py && python3 scripts/test_ci_workflow.py && node tests/unit/rashi-association.test.mjs && node tests/unit/rashi-browser-shards.test.mjs && node tests/unit/module-resolver.test.mjs && node tests/unit/split-module-data.test.mjs",
+    "test:quick": "python3 modules/yoma/scripts/test_js_parser.py && npm run test:build-learning-data:yoma && npm run test:drift:yoma && npm run test:packet:yoma && npm run test:scaffold:yoma && npm run test:rashi-docs:yoma && npm run test:policy && npm run test:enrichment-contracts && npm run test:campaign-packet && npm run test:rabbi-quota-gate && npm run test:rabbi-cron-admission && npm run test:rabbi-quota-refresh && npm run test:yoma-tail-enrichment-audit-compat && npm run check:repair-queue:yoma && npm run test:module-resolver && npm run test:rashi-association-audit:yoma && npm run test:rashi:boundary:yoma && npm run test:rashi:boundary-fingerprint-ratchet:yoma && npm run test:rashi-pr-scope:yoma && npm run test:sourcerefs:yoma && npm run test:argument-taxonomy:yoma && npm run test:rashi-pilot-cohort:yoma && npm run test:rashi-pilot-packets:yoma && npm run test:rashi-full-corpus-batches:yoma && npm run test:rashi-review-records:yoma && npm run test:rashi-systemic-candidates:yoma && npm run test:rashi-batch-progress:yoma && npm run test:rashi-review-packets:yoma && npm run test:image-prompts && npm run test:sefaria-en-audit && npm run test:line-breaks-only && npm run test:print-correction && npm run test:daf-topics && npm run test:module-pages && npm run validate:tosafot:yoma && python3 tests/smoke/render_check.py && python3 scripts/test_ci_workflow.py && node tests/unit/rashi-association.test.mjs && node tests/unit/rashi-browser-shards.test.mjs && node tests/unit/module-resolver.test.mjs && node tests/unit/split-module-data.test.mjs",
     "test:yoma-parser": "python3 modules/yoma/scripts/test_js_parser.py",
     "test:build-learning-data:yoma": "python3 modules/yoma/scripts/test_build_learning_data.py",
     "test:drift:yoma": "cd modules/yoma && python3 scripts/test_drift_profile.py",
@@ -98,7 +98,7 @@
     "validate:learning-layer:kiddushin": "cd modules/kiddushin && python3 scripts/validate_schema_completeness.py && python3 scripts/validate_argument_taxonomy.py && python3 scripts/validate_source_refs.py --strict",
     "validate:witness:kiddushin": "python3 scripts/validate_source_exact.py --module kiddushin && python3 scripts/validate_structure_exact.py --module kiddushin && python3 scripts/validate_rashi_lemma.py --module kiddushin && python3 scripts/validate_commentary_witness.py --module kiddushin --layer rashi && python3 scripts/validate_commentary_witness.py --module kiddushin --layer tosafot",
     "validate:offline:kiddushin": "npm run check:generated:kiddushin && npm run validate:witness:kiddushin && npm run validate:source-layer:kiddushin && npm run validate:rashi-layer:kiddushin && npm run validate:learning-layer:kiddushin && npm run lint:content:kiddushin && python3 scripts/validate_enrichment_contracts.py --module kiddushin && node scripts/validate_module_schema.mjs --module kiddushin",
-    "test:browser:kiddushin": "SCHEMA_FIELDS_MODULE=kiddushin npx playwright test schema-fields && node scripts/run-rashi-association.mjs --module kiddushin --range 42a 44b",
+    "test:browser:kiddushin": "SCHEMA_FIELDS_MODULE=kiddushin npx playwright test schema-fields && node scripts/run-rashi-association.mjs --module kiddushin --every-page",
     "build:site": "node scripts/build.mjs --module yoma --module kiddushin",
     "validate:schema:yoma": "cd modules/yoma && python3 scripts/validate_schema_completeness.py",
     "build:yoma": "cd modules/yoma && python3 scripts/build_learning_data.py && python3 scripts/build_literal_layer.py --apply",
@@ -164,7 +164,8 @@
     "test:snapshot-changes": "python3 scripts/test_check_snapshot_changes.py",
     "test:ci-check-guards": "python3 scripts/test_ci_check_guards.py",
     "validate:daf-topics": "python3 scripts/validate_daf_topics.py --all",
-    "test:daf-topics": "python3 scripts/validate_daf_topics.py --self-test"
+    "test:daf-topics": "python3 scripts/validate_daf_topics.py --self-test",
+    "test:module-pages": "python3 scripts/test_check_module_pages.py"
   },
   "dependencies": {
     "react": "18.3.1",

@@ -4,18 +4,22 @@ init_source_store.py - write source_store.js from the stored Sefaria snapshots.
 
 The Hebrew and English of every segment are copied unchanged from
 verification/kiddushin/sefaria/<daf>.json (written only by
-scripts/fetch_sefaria_snapshot.py). This script adds three things and nothing
-else: which topic each segment belongs to (TOPICS below), the printed line each
-segment starts on, and the printed line breaks inside its Hebrew. The last two
-come from aligning the words to the printed line list in assets/talmuddev/.
+scripts/fetch_sefaria_snapshot.py), except that the Hebrew loses Sefaria's HTML
+tags (the large type of a heading or a chapter's opening words), as in Yoma.
+This script adds four things and nothing else: which topic each segment belongs
+to (assets/pages), whether it is Mishnah or Gemara (from the printed headings
+and the chapter openings), the printed line each segment starts on, and the
+printed line breaks inside its Hebrew. The last two come from aligning the words
+to the printed line list in assets/talmuddev/.
 
 It stops if any word cannot be placed, or if the last printed line is not the
-single catchword (the first word of the next amud).
+single catchword (the first word of the next amud; 82b, the last page, has none).
 
 Run from modules/kiddushin:
   python3 scripts/init_source_store.py          # check that the file is current
   python3 scripts/init_source_store.py --write
 """
+import functools
 import json
 import re
 import sys
@@ -25,19 +29,11 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = ROOT.parent.parent
 sys.path.insert(0, str(REPO / "scripts"))
 import vilna_break_audit as vba  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pages import CHAPTERS, TRACTATE, load_pages, perek_of  # noqa: E402
 
 SNAP = REPO / "verification" / "kiddushin" / "sefaria"
 OUT = ROOT / "source_store.js"
-
-# daf: (index line, number of Sefaria segments in each topic, in order)
-TOPICS = {
-    "42a": ("Agency for offerings derived from the Paschal lamb; the tribal princes and acting for minors; orphans dividing an estate", [5, 3, 3]),
-    "42b": ("Protesting over location; brothers who divide are like purchasers; no agency for a transgression, and the exceptions", [1, 4, 8]),
-    "43a": ("Two verses that come as one; one who sends an agent to kill; can an agent serve as a witness?", [7, 6, 5]),
-    "43b": ("Agents as witnesses in monetary cases, and the oath; may a betrothed young woman accept divorce or betrothal herself?", [6, 4]),
-    "44a": ("Levirate betrothal and the dispute of Rabbi Yochanan and Reish Lakish; whose opinion is the Mishnah; Rabbi Avin's report", [8, 6, 3]),
-    "44b": ("Can a young woman appoint an agent to receive her divorce? A minor betrothed without her father's knowledge", [5, 5, 4]),
-}
 
 HEADER = '''/* ============================================
    Kiddushin source store: the Sefaria Hebrew and English of each segment,
@@ -47,77 +43,116 @@ HEADER = '''/* ============================================
    ============================================ */
 const DATA_VERSION = "1.0";
 const DATA_SCHEMA_VERSION = "1.0";
-const PERAKIM = [
-  { n: 2, name_he: "הָאִישׁ מְקַדֵּשׁ", name_en: "HaIsh Mekadesh", topic: "Betrothal and divorce through an agent, and who may accept them", start: "42a", end: "44b" },
-];
-
-// Only the daf in scope. The chapter itself runs from 41a to 50b.
-const DAF_INDEX = [
 '''
 
 
 def place(daf, texts, printed):
     """Return [(vilna_line, he with printed breaks)] for each segment."""
+    settled = vba.load_settled("kiddushin")
     segs = [{"id": str(i), "he": re.sub(r"\s+", " ", t).strip(), "vl": 1} for i, t in enumerate(texts)]
-    _, flags = vba.audit_daf(daf, segs, printed)
+    _, flags = vba.audit_daf(daf, segs, printed, settled=settled)
     for kind, msg in flags:
         if kind == "STARTLABEL":
             m = re.match(r"(\d+) is labelled line \d+ but its first word is on printed line (\d+)", msg)
             segs[int(m.group(1))]["vl"] = int(m.group(2))
         else:
             print(f"NOTE {daf}: {kind}: {msg}")
-    changes, flags = vba.audit_daf(daf, segs, printed)
+    changes, flags = vba.audit_daf(daf, segs, printed, settled=settled)
     bad = [m for k, m in flags if k != "AMBIGUOUS"]
     if bad:
         sys.exit(f"ERROR {daf}: {bad}")
     for s, new, _ in changes:
         s["he"] = new
-    changes, flags = vba.audit_daf(daf, segs, printed)
+    changes, flags = vba.audit_daf(daf, segs, printed, settled=settled)
     if changes or flags:
         sys.exit(f"ERROR {daf}: words that could not be placed on a printed line: {flags or changes}")
     return [(s["vl"], s["he"]) for s in segs]
 
 
-def live_topic_lines():
-    """Topic lines already in the store. They change only by a
-    daf-topic-lines PR and are held to their blind check by
-    scripts/validate_daf_topics.py, so a rebuild keeps them; the lines in
-    TOPICS are used only when the store does not exist yet."""
-    if not OUT.exists():
-        return {}
-    sys.path.insert(0, str(REPO / "scripts"))
-    from validate_daf_topics import daf_topics
-    return daf_topics(OUT.read_text(encoding="utf-8"))
+def plain(he):
+    """Sefaria's Hebrew without its HTML tags; no letter or point changes."""
+    text = re.sub(r"\s+", " ", re.sub(r"<br\s*/?>", " ", he))
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", text)).strip()
+
+
+@functools.lru_cache(maxsize=None)
+def segment_kinds():
+    """{daf: [kind of each Sefaria segment]} for the whole tractate. A Mishnah
+    runs from its printed heading, or from the first words of a chapter (which
+    the print gives in large type instead of a heading), until the heading that
+    opens the Gemara, also across the foot of a page."""
+    out, running, opens = {}, "mishna", True
+    for daf in TRACTATE:
+        rows = []
+        for he in json.loads((SNAP / f"{daf}.json").read_text(encoding="utf-8"))["he"]:
+            first = re.sub(r"[\u0591-\u05c7]", "", plain(he))
+            if opens or re.match(r"מתני[׳']", first):
+                running = "mishna"
+            elif re.match(r"גמ[׳']", first):
+                running = "gemara"
+            opens = first.startswith("הדרן עלך")
+            rows.append("gemara" if opens else running)
+        out[daf] = rows
+    return out
+
+
+def perakim_block(dafs):
+    """The chapters that have a page here, with their full printed range."""
+    used = {perek_of(d) for d in dafs}
+    rows = [f'  {{ n: {c["n"]}, name_he: "{c["name_he"]}", name_en: "{c["name_en"]}", '
+            f'topic: {json.dumps(c["topic"], ensure_ascii=False)}, start: "{c["start"]}", end: "{c["end"]}" }},'
+            for c in CHAPTERS if c["n"] in used]
+    return "const PERAKIM = [\n" + "\n".join(rows) + "\n];\n"
+
+
+def is_last_page(daf):
+    return daf == TRACTATE[-1]
+
+
+def place_page(daf, counts):
+    """The rows of one page, [(vilna line, he, en, kind)], and the topic sizes. The
+    page-end catchword is a row of its own in the last topic. The last page of
+    the tractate has none: nothing follows it."""
+    snap = json.loads((SNAP / f"{daf}.json").read_text(encoding="utf-8"))
+    printed = json.loads((ROOT / "assets" / "talmuddev" / f"{daf}.json").read_text(encoding="utf-8"))["lines"]
+    if sum(counts) != len(snap["he"]):
+        sys.exit(f"ERROR {daf}: topics hold {sum(counts)} segments, Sefaria has {len(snap['he'])}")
+    counts = list(counts)
+    hebrew = [plain(h) for h in snap["he"]]
+    english = snap["en"] + [""] * (len(hebrew) - len(snap["en"]))
+    kinds = segment_kinds()[daf]
+    if is_last_page(daf):
+        placed = place(daf, hebrew, printed)
+        return [(vl, he, en, k) for (vl, he), en, k in zip(placed, english, kinds)], counts
+    if len(printed[-1].split()) != 1:
+        sys.exit(f"ERROR {daf}: last printed line {printed[-1]!r} is not a single catchword")
+    placed = place(daf, hebrew, printed[:-1])
+    rows = [(vl, he, en, k) for (vl, he), en, k in zip(placed, english, kinds)]
+    rows.append((len(printed), printed[-1], "", kinds[-1]))
+    counts[-1] += 1
+    return rows, counts
 
 
 def main():
     index, body = [], []
-    live = live_topic_lines()
-    for daf, (topic, counts) in TOPICS.items():
-        topic = live.get(daf, topic)
-        snap = json.loads((SNAP / f"{daf}.json").read_text(encoding="utf-8"))
-        printed = json.loads((ROOT / "assets" / "talmuddev" / f"{daf}.json").read_text(encoding="utf-8"))["lines"]
-        if sum(counts) != len(snap["he"]):
-            sys.exit(f"ERROR {daf}: topics hold {sum(counts)} segments, Sefaria has {len(snap['he'])}")
-        if len(printed[-1].split()) != 1:
-            sys.exit(f"ERROR {daf}: last printed line {printed[-1]!r} is not a single catchword")
-        placed = place(daf, snap["he"], printed[:-1])
-        rows = [(vl, he, en) for (vl, he), en in zip(placed, snap["en"])]
-        rows.append((len(printed), printed[-1], ""))
-        counts = counts[:-1] + [counts[-1] + 1]
-        index.append(f'  {{ id: "{daf}", perek: 2, status: "rich", topic: {json.dumps(topic, ensure_ascii=False)} }},')
+    pages = load_pages()
+    for daf, page in pages.items():
+        rows, counts = place_page(daf, page["counts"])
+        topic = json.dumps(page["topic"], ensure_ascii=False)
+        index.append(f'  {{ id: "{daf}", perek: {perek_of(daf)}, status: "rich", topic: {topic} }},')
         body.append(f'  // KIDDUSHIN {daf}\n  "{daf}": {{\n    sugyot: [')
         k = 0
         for n, c in enumerate(counts, 1):
             pad = f"{int(daf[:-1]):03d}{daf[-1]}"
             body.append(f'      {{\n        id: "kiddushin-{pad}-s{n:02d}",\n        lines: [')
-            for vl, he, en in rows[k:k + c]:
-                body.append(f'          {{ kind: "gemara", he: "{vba.encode_js(he)}",\n'
+            for vl, he, en, kind in rows[k:k + c]:
+                body.append(f'          {{ kind: "{kind}", he: "{vba.encode_js(he)}",\n'
                             f'          vilna_line: {vl}, en: "{vba.encode_js(en)}" }},')
             body.append("        ],\n      },")
             k += c
         body.append("    ],\n  },\n")
-    text = HEADER + "\n".join(index) + "\n];\n\nconst DAF_CONTENT = {\n" + "\n".join(body) + "\n};\n"
+    text = (HEADER + perakim_block(pages) + "\n// The pages of assets/pages, nothing else.\nconst DAF_INDEX = [\n"
+            + "\n".join(index) + "\n];\n\nconst DAF_CONTENT = {\n" + "\n".join(body) + "\n};\n")
     if "--write" in sys.argv:
         OUT.write_text(text, encoding="utf-8")
         print("wrote source_store.js")

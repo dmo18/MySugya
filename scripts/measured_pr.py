@@ -38,6 +38,25 @@ Work folder layout (one per amud, WORK/<daf>/), every name fixed:
                             daf's block; the rest stays as on the base
   mc1-<daf>-x<n>.*          escalation or cap-ruling files, copied to the evidence
 
+A page the reader does not have yet (a tractate added page by page, Kiddushin
+2026-12-22) adds two files, and `batch` lands it as part of a
+module-page-addition pull request:
+
+  page.json                 the page file: {"topic": "...", "counts": [5, 3]}
+  rows.json                 this page's own rows of the shared lists, all
+                            optional except dafTopic:
+                            {"dafTopic": {topic, hebrewDigest, verdict, check},
+                             "enCorrections": [...],
+                             "approvedFindings": [...]}  rows the owner approved
+                            (verification/<module>/approved_page_findings.json)
+  files/docs/reports/...    may then also hold new evidence of the English
+                            and topic line checks
+
+The write-up of a new page comes with its Rashi English in
+candidate.learning.json. Both passes of its certificate are reviews of the
+final page, on two models: firstPass and secondPass name the two reviews of
+the last version. One batch holds only new pages or only pages already there.
+
 PLAN (plan.json):
 
   {"daf": "18a",
@@ -236,6 +255,125 @@ def apply_placement(src: Path, module: str, daf: str, placement: dict) -> None:
             write_json(path, moved, json_indent(path))
 
 
+def second_and_final(work: Path, plan: dict, module: str, sids: list, tmp: Path) -> None:
+    """Record the second pass and the final audits of the page as it stands."""
+    daf, agents = plan["daf"], plan["agents"]
+    second, led = plan["secondPass"], plan["finalLedger"]
+    final = plan["versions"][-1]["reviews"]
+    other = [r for r in final if r != second]
+    write_json(tmp / "second.json", {"reviewId": second, "summary": (
+        f"Second source-first pass on the final page under the measured process. Blind reviewer {second}"
+        f" ({agents[second]['model']}) read the Hebrew first from a seeded packet of this exact page and reported no S1 or"
+        " S2 against the page as it stands" + (f"; {', '.join(f'{r} ({agents[r]['model']})' for r in other)} did the same" if other else "")
+        + ". Planted-error scores and the independent rulings are in the assurance record.")})
+    for s in sids:
+        sh("python3", "scripts/semantic_review_state.py", "second", "--module", module, "--sugya", s, "--review-id", second,
+           "--reviewer-context-id", agents[second]["agentId"], "--verdict", "CONFIRMED", "--evidence-file", str(tmp / "second.json"))
+    commit(f"{TITLE} {daf}: record second pass ({second})")
+
+    ledger = work / f"{led}.ledger.json"
+    sh("python3", "scripts/measured_cert.py", "ledger-check", "--module", module, "--daf", daf, "--ledger", str(ledger))
+    fa = tmp / "final-audit"
+    shutil.rmtree(fa, ignore_errors=True)
+    sh("python3", "scripts/measured_cert.py", "ledger-to-final-audit", "--module", module, "--daf", daf, "--ledger", str(ledger), "--out-dir", str(fa))
+    for s in sids:
+        sh("python3", "scripts/semantic_review_state.py", "final-audit", "--module", module, "--sugya", s, "--review-id", led,
+           "--auditor-context-id", agents[led]["agentId"], "--audit-file", str(fa / f"{s}-final-audit.json"), "--commit-ref", "HEAD")
+    commit(f"{TITLE} {daf}: record final audits from the checked ledger ({led})")
+
+
+def is_new_page(work: Path) -> bool:
+    return (work / "page.json").is_file()
+
+
+def merge_rows(path: Path, key: str, new) -> None:
+    """Add one page's rows to a shared list; a row that is there already is an error."""
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(doc[key], list):
+        doc[key] += [r for r in new if r not in doc[key]]
+    else:
+        for k, v in new.items():
+            if doc[key].get(k, v) != v:
+                raise SystemExit(f"{path.name} already has another entry for {k}")
+            doc[key][k] = v
+    write_json(path, doc, json_indent(path))
+
+
+def add_page(work: Path, plan: dict, module: str, added: list) -> None:
+    """Put a page the reader does not have yet into the module and certify it.
+
+    The page arrives finished: the text its two final reviews read is the text
+    that is added, so both passes stand on exactly this page. The worker
+    manifest on the branch names every page added so far."""
+    daf, agents = plan["daf"], plan["agents"]
+    first, second = plan["firstPass"], plan["secondPass"]
+    final = plan["versions"][-1]["reviews"]
+    if first == second or first not in final or second not in final:
+        raise SystemExit("a new page needs firstPass and secondPass to be two reviews of its last version")
+    if agents[first]["model"] == agents[second]["model"]:
+        raise SystemExit("the two final reviews of a new page must come from two models")
+    module_dir = ROOT / "modules" / module
+    page = module_dir / "assets" / "pages" / f"{daf}.json"
+    learning = module_dir / "assets" / "learning" / module / f"{daf}.learning.json"
+    if page.exists() or learning.exists():
+        raise SystemExit(f"{daf} is already in the module; a page readers have changes through its own repair")
+    write_json(page, json.loads((work / "page.json").read_text(encoding="utf-8")))
+    doc = json.loads((work / "candidate.learning.json").read_text(encoding="utf-8"))
+    write_json(learning, doc)
+    rows = json.loads((work / "rows.json").read_text(encoding="utf-8"))
+    unknown = set(rows) - {"dafTopic", "enCorrections", "approvedFindings"}
+    if unknown or not rows.get("dafTopic"):
+        raise SystemExit(f"rows.json: needs dafTopic; unknown keys {sorted(unknown)}")
+    witness = ROOT / "verification" / module
+    merge_rows(witness / "daf_topics.json", "topics", {daf: rows["dafTopic"]})
+    if rows.get("enCorrections"):
+        merge_rows(module_dir / "assets" / "en_corrections.json", "corrections", rows["enCorrections"])
+    if rows.get("approvedFindings"):
+        merge_rows(witness / "rashi_lemma_exceptions.json", "exceptions", rows["approvedFindings"])
+    new = [page, learning]
+    extra = work / "files"
+    for f in sorted(extra.rglob("*")) if extra.exists() else []:
+        if f.is_file():
+            rel = str(f.relative_to(extra))
+            dest = ROOT / rel
+            if not rel.startswith("docs/reports/"):
+                raise SystemExit(f"files/{rel}: a new page brings only evidence under docs/reports/; its data goes in page.json, rows.json and candidate.learning.json")
+            if dest.exists() and dest.read_bytes() != f.read_bytes():
+                raise SystemExit(f"files/{rel}: another version of this file is already there")
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(f, dest)
+            new.append(dest)
+    sh("npm", "run", "-s", f"build:{module}")
+    added.append(daf)
+    write_page_manifest(module, added)
+    commit(f"{TITLE} {daf}: new page, write-up, Rashi English and links", tuple(new))
+
+    tmp = work / "_pr"
+    tmp.mkdir(exist_ok=True)
+    sids = [s["id"] for s in doc["sugyot"]]
+    write_json(tmp / "first.json", {"reviewId": first, "summary": (
+        f"First source-first pass under the measured process. Blind reviewer {first} ({agents[first]['model']}) read the"
+        " Hebrew first from a seeded packet of this exact page, which is new in this pull request, and reported no S1 or"
+        " S2 against the page as it stands. Earlier versions, their reviews, rulings and hand-backs are in the assurance"
+        " record evidence.")})
+    for s in sids:
+        sh("python3", "scripts/semantic_review_state.py", "first", "--module", module, "--sugya", s, "--review-id", first,
+           "--reviewer-context-id", agents[first]["agentId"], "--verdict", "VERIFIED", "--evidence-file", str(tmp / "first.json"))
+    commit(f"{TITLE} {daf}: record first pass ({first})", (ROOT / "docs" / "reports" / "data" / f"{module}-semantic-certifications.json",))
+    second_and_final(work, plan, module, sids, tmp)
+
+
+def write_page_manifest(module: str, added: list) -> None:
+    """One worker manifest that names every page of the pull request."""
+    out = ROOT / ".worker-manifest.json"
+    sh("python3", "scripts/worker_pipeline.py", "manifest", "--type", "module-page-addition", "--module", module,
+       "--range", added[0], "--out", str(out))
+    doc = json.loads(out.read_text(encoding="utf-8"))
+    doc["targets"] = sorted(added, key=daf_key)
+    doc["purpose"] = f"{TITLE}: add {', '.join(doc['targets'])}"
+    write_json(out, doc, 2)
+
+
 def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | None = None) -> None:
     daf = plan["daf"]
     agents = plan["agents"]
@@ -316,27 +454,7 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
             sh("python3", "scripts/semantic_review_state.py", "repaired", "--module", module, "--sugya", s, "--repair-ref", ref)
         commit(f"{TITLE} {daf}: record repaired state")
 
-    final = plan["versions"][-1]["reviews"]
-    other = [r for r in final if r != second]
-    write_json(tmp / "second.json", {"reviewId": second, "summary": (
-        f"Second source-first pass on the final page under the measured process. Blind reviewer {second}"
-        f" ({agents[second]['model']}) read the Hebrew first from a seeded packet of this exact page and reported no S1 or"
-        " S2 against the page as it stands" + (f"; {', '.join(f'{r} ({agents[r]['model']})' for r in other)} did the same" if other else "")
-        + ". Planted-error scores and the independent rulings are in the assurance record.")})
-    for s in sids:
-        sh("python3", "scripts/semantic_review_state.py", "second", "--module", module, "--sugya", s, "--review-id", second,
-           "--reviewer-context-id", agents[second]["agentId"], "--verdict", "CONFIRMED", "--evidence-file", str(tmp / "second.json"))
-    commit(f"{TITLE} {daf}: record second pass ({second})")
-
-    ledger = work / f"{led}.ledger.json"
-    sh("python3", "scripts/measured_cert.py", "ledger-check", "--module", module, "--daf", daf, "--ledger", str(ledger))
-    fa = tmp / "final-audit"
-    shutil.rmtree(fa, ignore_errors=True)
-    sh("python3", "scripts/measured_cert.py", "ledger-to-final-audit", "--module", module, "--daf", daf, "--ledger", str(ledger), "--out-dir", str(fa))
-    for s in sids:
-        sh("python3", "scripts/semantic_review_state.py", "final-audit", "--module", module, "--sugya", s, "--review-id", led,
-           "--auditor-context-id", agents[led]["agentId"], "--audit-file", str(fa / f"{s}-final-audit.json"), "--commit-ref", "HEAD")
-    commit(f"{TITLE} {daf}: record final audits from the checked ledger ({led})")
+    second_and_final(work, plan, module, sids, tmp)
     if batch_pages is None:
         bump_version(daf)
         print(sh("python3", "scripts/semantic_repair_scope_v2.py", "--base", base))
@@ -480,9 +598,17 @@ def ready_works(ready: Path, module: str) -> list:
     return out
 
 
+def learning_topics(module: str, daf: str) -> list:
+    path = ROOT / "modules" / module / "assets" / "learning" / module / f"{daf}.learning.json"
+    return json.loads(path.read_text(encoding="utf-8"))["sugyot"]
+
+
 def batch(works: list, module: str, base: str) -> int:
     """Every finished page as one pull request; see the module docstring."""
-    done, dropped, pages = [], [], []
+    done, dropped, pages, added = [], [], [], []
+    new = [is_new_page(w) for w in works]
+    if any(new) and not all(new):
+        raise SystemExit("one batch holds only new pages or only pages already there; run it once for each kind")
     adir = f"docs/reports/data/semantic-assurance/{module}"
     for work in works:
         plan = json.loads((work / "plan.json").read_text(encoding="utf-8"))
@@ -491,22 +617,31 @@ def batch(works: list, module: str, base: str) -> int:
             raise SystemExit(f"{daf} is named twice")
         mark = sh("git", "rev-parse", "HEAD").strip()
         try:
-            content(work, plan, module, base, batch_pages=pages)
+            if any(new):
+                add_page(work, plan, module, added)
+            else:
+                content(work, plan, module, base, batch_pages=pages)
             record(work, plan, module, base, finish=False)
         except (SystemExit, KeyError, OSError, ValueError) as exc:
             pages = [p for p in pages if p["daf"] != daf]
+            added = [d for d in added if d != daf]
             # Back to the tree before this page, its new evidence files included.
             sh("git", "reset", "-q", "--hard", mark)
-            sh("git", "clean", "-fdq", "--", f"{adir}/evidence/{daf}", f"{adir}/{daf}.json", f"{adir}/ledgers/{daf}.json")
+            left = [f"{adir}/evidence/{daf}", f"{adir}/{daf}.json", f"{adir}/ledgers/{daf}.json"]
+            if any(new):
+                left += [f"modules/{module}/assets/pages/{daf}.json", f"modules/{module}/assets/learning/{module}/{daf}.learning.json",
+                         "docs/reports"]
+            sh("git", "clean", "-fdq", "--", *left)
             dropped.append((daf, f"{type(exc).__name__}: {exc}"))
             print(f"  {daf}: TAKEN OUT OF THE BATCH\n{exc}", flush=True)
             continue
         done.append(daf)
-        print(f"  {daf}: built, {len(pages[-1]['sugyaIds'])} topic(s) certified, MEASURED", flush=True)
+        print(f"  {daf}: built, {len(learning_topics(module, daf))} topic(s) certified, MEASURED", flush=True)
     if not done:
         raise SystemExit("no page could be built")
     bump_version(f"{done[0]} to {done[-1]}" if len(done) > 1 else done[0])
     checks = [
+        ["python3", "scripts/worker_pipeline.py", "ci-check", "--base", base] if any(new) else
         ["python3", "scripts/semantic_repair_scope_v2.py", "--base", base],
         ["python3", "scripts/validate_semantic_certification.py", "--module", module, "--ratchet", "--base", base],
         ["python3", "scripts/measured_cert.py", "validate", "--module", module],

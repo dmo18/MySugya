@@ -79,7 +79,19 @@ def our_lines(module: str, layer: str) -> dict[str, list[str]]:
         r = subprocess.run(["node", "-e", RASHI_JS, str(data)], capture_output=True, text=True)
         if r.returncode != 0:
             raise SystemExit(f"ERROR: could not load {data}:\n{r.stderr}")
-        return json.loads(r.stdout)
+        shipped = json.loads(r.stdout)
+        if not (REPO / "modules" / module / "assets" / "pages").is_dir():
+            return shipped
+        # A module whose pages arrive in groups stores the printed Rashi of the
+        # whole tractate from the start. That is compared, so the recorded list
+        # does not move with each group; a shipped page must equal it exactly.
+        out = {}
+        for p in (REPO / "modules" / module / "assets" / "talmuddev").glob("*.json"):
+            out[p.stem] = [l for l in json.loads(p.read_text(encoding="utf-8")).get("rashi", []) if l and l.strip()]
+        off = [d for d in shipped if shipped[d] != out.get(d)]
+        if off:
+            raise SystemExit(f"ERROR: the shipped Rashi is not the stored printed Rashi on: {', '.join(off)}")
+        return out
     out = {}
     for p in (REPO / "modules" / module / "assets" / "tosafot").glob("*.json"):
         doc = json.loads(p.read_text(encoding="utf-8"))

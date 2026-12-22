@@ -668,8 +668,18 @@ def batch_errors(base: str, files: list[str], pages: list[Dict[str, Any]]) -> li
     complete, with every topic re-certified and its assurance record
     validating as MEASURED, and nothing may ride along for a page the
     manifest does not name."""
-    import measured_cert as mc
     from worker_pipeline import known_findings_growth
+
+    errors = [f"{path}: {len(rows)} known finding(s) added or changed; in a batch the list may only shrink"
+              for path, rows in known_findings_growth(base, files).items()]
+    return errors + measured_page_errors(files, pages)
+
+
+def measured_page_errors(files: list[str], pages: list[Dict[str, Any]]) -> list[str]:
+    """Every named page is MEASURED with every topic on it, its record is part
+    of this pull request, and no assurance file belongs to another page.
+    Also used by check_module_pages.py for pages that are new."""
+    import measured_cert as mc
 
     errors: list[str] = []
     module = pages[0]["module"]
@@ -680,8 +690,6 @@ def batch_errors(base: str, files: list[str], pages: list[Dict[str, Any]]) -> li
             m = re.fullmatch(re.escape(f"{root}{module}/") + r"(?:evidence/([^/]+)/[^/]+|(?:ledgers/)?([^/]+)\.json)", path)
             if not m or (m.group(1) or m.group(2)) not in dafs:
                 errors.append(f"{path}: assurance file of a page this batch does not name")
-    for path, rows in known_findings_growth(base, files).items():
-        errors.append(f"{path}: {len(rows)} known finding(s) added or changed; in a batch the list may only shrink")
     _, details = mc.corpus_status(module)
     for page in pages:
         daf = page["daf"]

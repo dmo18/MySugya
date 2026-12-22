@@ -128,9 +128,9 @@ def check(module: str, data: dict) -> list:
     store = re.findall(rf"^\s*// {module.upper()} (\S+)",
                        (mod / "source_store.js").read_text(encoding="utf-8"), re.M)
     sys.path.insert(0, str(REPO / "scripts"))
-    from fetch_sefaria_snapshot import daf_list
+    from fetch_sefaria_snapshot import published_list
     try:
-        full = daf_list(module)
+        full = published_list(module)
     except KeyError:
         full = order
     for name, other in (("tractate page list", full), ("DAF_INDEX", data["index"]), ("learning files", learn),
@@ -144,6 +144,7 @@ def check(module: str, data: dict) -> list:
 
     findings += authored_markup(sorted((mod / "assets" / "learning" / module).glob("*.learning.json")))
 
+    settled = vba.load_settled(module)
     for day in data["days"]:
         daf = day["daf"]
         pf = mod / "assets" / "talmuddev" / f"{daf}.json"
@@ -153,7 +154,7 @@ def check(module: str, data: dict) -> list:
 
         # label / break / align (word alignment with the printed line list)
         if printed:
-            changes, flags = vba.audit_daf(daf, segs, printed, breaks_despite_label=True)
+            changes, flags = vba.audit_daf(daf, segs, printed, breaks_despite_label=True, settled=settled)
             for kind, msg in flags:
                 if kind == "STARTLABEL":
                     lid = msg.split(" ")[0]

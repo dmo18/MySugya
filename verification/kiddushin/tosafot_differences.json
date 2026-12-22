@@ -1,10 +1,2404 @@
 {
  "_comment": "Every place where the shipped tosafot Hebrew differs from Sefaria's, word by word over the whole tractate. Written only by scripts/validate_commentary_witness.py --write after the differences were looked at; the gate fails when the live differences are not exactly these. A difference here is a recorded fact, not a ruling that either text is right.",
- "fingerprint": "29815e87807b1b0047e862e5e1c612fa202d4ca3d79ba3335ce6b6016ce25a6c",
- "alignedWords": 2760,
- "ourWords": 2773,
- "sefariaWords": 2797,
+ "fingerprint": "9b8316c2fd4e64c902ed55e9c196db332093a385cb36c42690f12efe06ef341c",
+ "alignedWords": 66434,
+ "ourWords": 67561,
+ "sefariaWords": 69944,
  "differences": [
+  {
+   "at": "2a:L2",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L3",
+   "sefariaAt": "2a",
+   "ours": "דף פז",
+   "sefaria": "סז"
+  },
+  {
+   "at": "2a:L3",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L4",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "2a:L4",
+   "sefariaAt": "2a",
+   "ours": "",
+   "sefaria": "עא"
+  },
+  {
+   "at": "2a:L5",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L12",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "2a:L13",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L14",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L15",
+   "sefariaAt": "2a",
+   "ours": "ה",
+   "sefaria": "הא"
+  },
+  {
+   "at": "2a:L17",
+   "sefariaAt": "2a",
+   "ours": "ה",
+   "sefaria": "הא"
+  },
+  {
+   "at": "2a:L20",
+   "sefariaAt": "2a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L23",
+   "sefariaAt": "2a",
+   "ours": "המנין",
+   "sefaria": "המניין"
+  },
+  {
+   "at": "2a:L25",
+   "sefariaAt": "2a",
+   "ours": "שוה",
+   "sefaria": "שווה"
+  },
+  {
+   "at": "2a:L25",
+   "sefariaAt": "2a",
+   "ours": "בשלש",
+   "sefaria": "בשלוש"
+  },
+  {
+   "at": "2a:L28",
+   "sefariaAt": "2a",
+   "ours": "המנין",
+   "sefaria": "המניין"
+  },
+  {
+   "at": "2a:L30",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L31",
+   "sefariaAt": "2a",
+   "ours": "ד",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L33",
+   "sefariaAt": "2a",
+   "ours": "ד",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L34",
+   "sefariaAt": "2a",
+   "ours": "",
+   "sefaria": "עא"
+  },
+  {
+   "at": "2a:L34",
+   "sefariaAt": "2a",
+   "ours": "עדיות",
+   "sefaria": "עדויות"
+  },
+  {
+   "at": "2a:L36",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L36",
+   "sefariaAt": "2a",
+   "ours": "לענין",
+   "sefaria": "לעניין"
+  },
+  {
+   "at": "2a:L37",
+   "sefariaAt": "2a",
+   "ours": "ובשוה",
+   "sefaria": "ובשווה"
+  },
+  {
+   "at": "2a:L38",
+   "sefariaAt": "2a",
+   "ours": "ליה",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L38",
+   "sefariaAt": "2a",
+   "ours": "בשוה",
+   "sefaria": "בשווה"
+  },
+  {
+   "at": "2a:L38",
+   "sefariaAt": "2a",
+   "ours": "בשוה",
+   "sefaria": "בשווה"
+  },
+  {
+   "at": "2a:L38",
+   "sefariaAt": "2a",
+   "ours": "בשוה",
+   "sefaria": "בשווה"
+  },
+  {
+   "at": "2a:L39",
+   "sefariaAt": "2a",
+   "ours": "דוקא",
+   "sefaria": "דווקא"
+  },
+  {
+   "at": "2a:L39",
+   "sefariaAt": "2a",
+   "ours": "שוה",
+   "sefaria": "שווה"
+  },
+  {
+   "at": "2a:L40",
+   "sefariaAt": "2a",
+   "ours": "שוה",
+   "sefaria": "שווה"
+  },
+  {
+   "at": "2a:L40",
+   "sefariaAt": "2a",
+   "ours": "דשוה",
+   "sefaria": "דשווה"
+  },
+  {
+   "at": "2a:L40",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "2a:L41",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "2a:L41",
+   "sefariaAt": "2a",
+   "ours": "דשוה",
+   "sefaria": "דשווה"
+  },
+  {
+   "at": "2a:L42",
+   "sefariaAt": "2a",
+   "ours": "",
+   "sefaria": "עב"
+  },
+  {
+   "at": "2a:L43",
+   "sefariaAt": "2a",
+   "ours": "שדהו",
+   "sefaria": "שדה"
+  },
+  {
+   "at": "2a:L43",
+   "sefariaAt": "2a",
+   "ours": "ובשוה",
+   "sefaria": "ובשווה"
+  },
+  {
+   "at": "2a:L43",
+   "sefariaAt": "2a",
+   "ours": "דשוה",
+   "sefaria": "דשווה"
+  },
+  {
+   "at": "2a:L44",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L44",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "2a:L45",
+   "sefariaAt": "2a",
+   "ours": "דשוה",
+   "sefaria": "דשווה"
+  },
+  {
+   "at": "2a:L46",
+   "sefariaAt": "2a",
+   "ours": "",
+   "sefaria": "עא"
+  },
+  {
+   "at": "2a:L46",
+   "sefariaAt": "2a",
+   "ours": "שוה",
+   "sefaria": "שווה"
+  },
+  {
+   "at": "2a:L47",
+   "sefariaAt": "2a",
+   "ours": "",
+   "sefaria": "עברי"
+  },
+  {
+   "at": "2a:L47",
+   "sefariaAt": "2a",
+   "ours": "לענין",
+   "sefaria": "לעניין"
+  },
+  {
+   "at": "2a:L48",
+   "sefariaAt": "2a",
+   "ours": "דוקא",
+   "sefaria": "דווקא"
+  },
+  {
+   "at": "2a:L50",
+   "sefariaAt": "2a",
+   "ours": "בשוה",
+   "sefaria": "בשווה"
+  },
+  {
+   "at": "2a:L50",
+   "sefariaAt": "2a",
+   "ours": "אמרי",
+   "sefaria": "אמרינן"
+  },
+  {
+   "at": "2a:L51",
+   "sefariaAt": "2a",
+   "ours": "שוה",
+   "sefaria": "שווה"
+  },
+  {
+   "at": "2a:L52",
+   "sefariaAt": "2a",
+   "ours": "ד",
+   "sefaria": "קידושין דף"
+  },
+  {
+   "at": "2a:L52",
+   "sefariaAt": "2a",
+   "ours": "",
+   "sefaria": "עא"
+  },
+  {
+   "at": "2a:L52",
+   "sefariaAt": "2a",
+   "ours": "דוקא",
+   "sefaria": "דווקא"
+  },
+  {
+   "at": "2a:L52",
+   "sefariaAt": "2a",
+   "ours": "שויו",
+   "sefaria": "שוויו"
+  },
+  {
+   "at": "2a:L53",
+   "sefariaAt": "2a",
+   "ours": "דשוה",
+   "sefaria": "דשווה"
+  },
+  {
+   "at": "2a:L55",
+   "sefariaAt": "2a",
+   "ours": "ד מד",
+   "sefaria": "נד"
+  },
+  {
+   "at": "2a:L55",
+   "sefariaAt": "2a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "2a:L55",
+   "sefariaAt": "2a",
+   "ours": "",
+   "sefaria": "עא"
+  },
+  {
+   "at": "2a:L58",
+   "sefariaAt": "2a",
+   "ours": "בעזרא ד",
+   "sefaria": "עזרא דט"
+  },
+  {
+   "at": "2a:L61",
+   "sefariaAt": "2a",
+   "ours": "דף",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "2a:L62",
+   "sefariaAt": "2a",
+   "ours": "קו",
+   "sefaria": "מקו"
+  },
+  {
+   "at": "2a:L62",
+   "sefariaAt": "2a",
+   "ours": "כדאמרי",
+   "sefaria": "כדאמרינן"
+  },
+  {
+   "at": "2a:L63",
+   "sefariaAt": "2a",
+   "ours": "א",
+   "sefaria": "אחד"
+  },
+  {
+   "at": "2a:L64",
+   "sefariaAt": "2a",
+   "ours": "החלוקים",
+   "sefaria": "החולקים"
+  },
+  {
+   "at": "2a:L66",
+   "sefariaAt": "2a",
+   "ours": "האשה",
+   "sefaria": "האישה"
+  },
+  {
+   "at": "2a:L67",
+   "sefariaAt": "2a",
+   "ours": "מיהו",
+   "sefaria": "ומיהו"
+  },
+  {
+   "at": "2a:L68",
+   "sefariaAt": "2a",
+   "ours": "קנין",
+   "sefaria": "קניין"
+  },
+  {
+   "at": "2a:L69",
+   "sefariaAt": "2a",
+   "ours": "קנין",
+   "sefaria": "קניין"
+  },
+  {
+   "at": "2a:L69",
+   "sefariaAt": "2a",
+   "ours": "קידושין",
+   "sefaria": "קדושין"
+  },
+  {
+   "at": "2a:L69",
+   "sefariaAt": "2a",
+   "ours": "קנין",
+   "sefaria": "קניין"
+  },
+  {
+   "at": "2a:L69",
+   "sefariaAt": "2a",
+   "ours": "קנין",
+   "sefaria": "קניין"
+  },
+  {
+   "at": "2a:L70",
+   "sefariaAt": "2a",
+   "ours": "ירמיה לב",
+   "sefaria": "ירמיהו לביא"
+  },
+  {
+   "at": "2a:L72",
+   "sefariaAt": "2a",
+   "ours": "קנין",
+   "sefaria": "קניין"
+  },
+  {
+   "at": "2a:L73",
+   "sefariaAt": "2a",
+   "ours": "קנין",
+   "sefaria": "קניין"
+  },
+  {
+   "at": "2a:L73",
+   "sefariaAt": "2a",
+   "ours": "קנין",
+   "sefaria": "קניין"
+  },
+  {
+   "at": "2a:L73",
+   "sefariaAt": "2a",
+   "ours": "איקרי קנין",
+   "sefaria": "אקרי קניין"
+  },
+  {
+   "at": "2a:L76",
+   "sefariaAt": "2a",
+   "ours": "ד",
+   "sefaria": ""
+  },
+  {
+   "at": "2a:L77",
+   "sefariaAt": "2a",
+   "ours": "כ",
+   "sefaria": "כיז"
+  },
+  {
+   "at": "2b:L1",
+   "sefariaAt": "2b",
+   "ours": "אי",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L2",
+   "sefariaAt": "2b",
+   "ours": "כה",
+   "sefaria": "כהנא"
+  },
+  {
+   "at": "2b:L7",
+   "sefariaAt": "2b",
+   "ours": "אכע",
+   "sefaria": "אכולי עלמא"
+  },
+  {
+   "at": "2b:L10",
+   "sefariaAt": "2b",
+   "ours": "ד",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L10",
+   "sefariaAt": "2b",
+   "ours": "לשמים",
+   "sefaria": "לשמיים"
+  },
+  {
+   "at": "2b:L11",
+   "sefariaAt": "2b",
+   "ours": "לשמים",
+   "sefaria": "לשמיים"
+  },
+  {
+   "at": "2b:L17",
+   "sefariaAt": "2b",
+   "ours": "בעכ",
+   "sefaria": "בעל כרחה"
+  },
+  {
+   "at": "2b:L25",
+   "sefariaAt": "2b",
+   "ours": "שלשה",
+   "sefaria": "שלושה"
+  },
+  {
+   "at": "2b:L30",
+   "sefariaAt": "2b",
+   "ours": "יחזקאל ב",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L32",
+   "sefariaAt": "2b",
+   "ours": "",
+   "sefaria": "יחזקאל בט"
+  },
+  {
+   "at": "2b:L32",
+   "sefariaAt": "2b",
+   "ours": "בראשית טו",
+   "sefaria": "ברא טויז"
+  },
+  {
+   "at": "2b:L33",
+   "sefariaAt": "2b",
+   "ours": "יט",
+   "sefaria": "יטכג"
+  },
+  {
+   "at": "2b:L34",
+   "sefariaAt": "2b",
+   "ours": "לב",
+   "sefaria": "לבח"
+  },
+  {
+   "at": "2b:L34..2b:L35",
+   "sefariaAt": "2b",
+   "ours": "שבת דף כא",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L35",
+   "sefariaAt": "2b",
+   "ours": "",
+   "sefaria": "שבת כא"
+  },
+  {
+   "at": "2b:L36",
+   "sefariaAt": "2b",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L37",
+   "sefariaAt": "2b",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L38",
+   "sefariaAt": "2b",
+   "ours": "בהר",
+   "sefaria": "להר"
+  },
+  {
+   "at": "2b:L39",
+   "sefariaAt": "2b",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L41",
+   "sefariaAt": "2b",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L50",
+   "sefariaAt": "2b",
+   "ours": "שמואל א לא",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L51",
+   "sefariaAt": "2b",
+   "ours": "",
+   "sefaria": "שמא לא ג"
+  },
+  {
+   "at": "2b:L51",
+   "sefariaAt": "2b",
+   "ours": "יט",
+   "sefaria": "יטח"
+  },
+  {
+   "at": "2b:L55",
+   "sefariaAt": "2b",
+   "ours": "כח",
+   "sefaria": "כחז"
+  },
+  {
+   "at": "2b:L56",
+   "sefariaAt": "2b",
+   "ours": "המלחמה",
+   "sefaria": "מלחמה"
+  },
+  {
+   "at": "2b:L56",
+   "sefariaAt": "2b",
+   "ours": "פי",
+   "sefaria": "פירוש"
+  },
+  {
+   "at": "2b:L56",
+   "sefariaAt": "2b",
+   "ours": "בעכ",
+   "sefaria": "בעל כרחה"
+  },
+  {
+   "at": "2b:L57",
+   "sefariaAt": "2b",
+   "ours": "פי",
+   "sefaria": "פירוש"
+  },
+  {
+   "at": "2b:L57",
+   "sefariaAt": "2b",
+   "ours": "דלענין",
+   "sefaria": "דלעניין"
+  },
+  {
+   "at": "2b:L58",
+   "sefariaAt": "2b",
+   "ours": "משמע",
+   "sefaria": "דמשמע"
+  },
+  {
+   "at": "2b:L58",
+   "sefariaAt": "2b",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L59",
+   "sefariaAt": "2b",
+   "ours": "דלמ",
+   "sefaria": "דלא מצי"
+  },
+  {
+   "at": "2b:L61",
+   "sefariaAt": "2b",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L61",
+   "sefariaAt": "2b",
+   "ours": "שם",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L61",
+   "sefariaAt": "2b",
+   "ours": "",
+   "sefaria": "שם"
+  },
+  {
+   "at": "2b:L62",
+   "sefariaAt": "2b",
+   "ours": "דאפי",
+   "sefaria": "דאפילו"
+  },
+  {
+   "at": "2b:L63",
+   "sefariaAt": "2b",
+   "ours": "דוקא",
+   "sefaria": "דווקא"
+  },
+  {
+   "at": "2b:L63",
+   "sefariaAt": "2b",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L64",
+   "sefariaAt": "2b",
+   "ours": "שפי בקונטרס",
+   "sefaria": "שפירש הקונטרס"
+  },
+  {
+   "at": "2b:L65",
+   "sefariaAt": "2b",
+   "ours": "לענין",
+   "sefaria": "לעניין"
+  },
+  {
+   "at": "2b:L65",
+   "sefariaAt": "2b",
+   "ours": "פט מא",
+   "sefaria": "שביעית גא"
+  },
+  {
+   "at": "2b:L66",
+   "sefariaAt": "2b",
+   "ours": "נסים",
+   "sefaria": "ניסים"
+  },
+  {
+   "at": "2b:L66",
+   "sefariaAt": "2b",
+   "ours": "דף",
+   "sefaria": ""
+  },
+  {
+   "at": "2b:L67",
+   "sefariaAt": "2b",
+   "ours": "הספיחים",
+   "sefaria": "הספיחין"
+  },
+  {
+   "at": "2b:L67",
+   "sefariaAt": "2b",
+   "ours": "דכיון",
+   "sefaria": "דכיוון"
+  },
+  {
+   "at": "2b:L67",
+   "sefariaAt": "2b",
+   "ours": "בששית",
+   "sefaria": "בשישית"
+  },
+  {
+   "at": "2b:L67",
+   "sefariaAt": "2b",
+   "ours": "ששית ומותרין",
+   "sefaria": "שישית ומותרים"
+  },
+  {
+   "at": "2b:L68",
+   "sefariaAt": "2b",
+   "ours": "אסורין",
+   "sefaria": "אסורים"
+  },
+  {
+   "at": "2b:L69",
+   "sefariaAt": "2b",
+   "ours": "אמהות",
+   "sefaria": "אהמות"
+  },
+  {
+   "at": "2b:L70",
+   "sefariaAt": "2b",
+   "ours": "וההוא",
+   "sefaria": "וההיא"
+  },
+  {
+   "at": "2b:L71",
+   "sefariaAt": "2b",
+   "ours": "מאחר",
+   "sefaria": ""
+  },
+  {
+   "at": "3a:L19",
+   "sefariaAt": "2b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "3a:L38",
+   "sefariaAt": "3a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "3a:L50",
+   "sefariaAt": "3a",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "3a:L51",
+   "sefariaAt": "3a",
+   "ours": "ד",
+   "sefaria": ""
+  },
+  {
+   "at": "3a:L58",
+   "sefariaAt": "3a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "3a:L59",
+   "sefariaAt": "3a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "3a:L67",
+   "sefariaAt": "3a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "3b:L1",
+   "sefariaAt": "3a",
+   "ours": "אמאי",
+   "sefaria": ""
+  },
+  {
+   "at": "3b:L1",
+   "sefariaAt": "3a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "3b:L3",
+   "sefariaAt": "3a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "3b:L33",
+   "sefariaAt": "3b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "3b:L49",
+   "sefariaAt": "3b",
+   "ours": "כב",
+   "sefaria": "כבטז"
+  },
+  {
+   "at": "4a:L1",
+   "sefariaAt": "4a",
+   "ours": "יציאה",
+   "sefaria": ""
+  },
+  {
+   "at": "4a:L15",
+   "sefariaAt": "4a",
+   "ours": "",
+   "sefaria": "ויצאה חנם אלו ימי בגרות אין כסף אלו ימי נערות ואת ברישא הוה ליה למנקט אלו ימי נערות והדר ימי בגרות ויל משום דאין כסף צריך לאוקמיה לימי נערות כדאמר לעיל אבל יש כסף לאדון אחר דהיינו ימי נערות דאין האב זכאי בקדושי בתו בוגרת"
+  },
+  {
+   "at": "4a:L38..4a:L45",
+   "sefariaAt": "4a",
+   "ours": "ויצאה חנם אלו ימי בגרות אין כסף אלו ימי נערות ואת ברישא הוה ליה למנקט אלו ימי נערות והדר ימי בגרות ויל משום דאין כסף צריך לאוקמיה לימי נערות כדאמר לעיל אבל יש כסף לאדון אחר דהיינו ימי נערות דאין האב זכאי בקדושי בתו בוגרת",
+   "sefaria": ""
+  },
+  {
+   "at": "4b:L1",
+   "sefariaAt": "4b",
+   "ours": "מעיקרא",
+   "sefaria": ""
+  },
+  {
+   "at": "4b:L9",
+   "sefariaAt": "4b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "4b:L10",
+   "sefariaAt": "4b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "4b:L53",
+   "sefariaAt": "4b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "4b:L53",
+   "sefariaAt": "4b",
+   "ours": "שם",
+   "sefaria": "יבמות"
+  },
+  {
+   "at": "4b:L57",
+   "sefariaAt": "4b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "5a:L1",
+   "sefariaAt": "5a",
+   "ours": "ומניין",
+   "sefaria": ""
+  },
+  {
+   "at": "5a:L3",
+   "sefariaAt": "5a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "5a:L57",
+   "sefariaAt": "5a",
+   "ours": "לח",
+   "sefaria": "לחיא"
+  },
+  {
+   "at": "5a:L66",
+   "sefariaAt": "5a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "5a:L70",
+   "sefariaAt": "5b",
+   "ours": "חופה",
+   "sefaria": ""
+  },
+  {
+   "at": "5b:L35",
+   "sefariaAt": "5b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "5b:L38",
+   "sefariaAt": "5b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "5b:L70",
+   "sefariaAt": "5b",
+   "ours": "ודן",
+   "sefaria": ""
+  },
+  {
+   "at": "6a:L57",
+   "sefariaAt": "6a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "6b:L1",
+   "sefariaAt": "6b",
+   "ours": "אשה",
+   "sefaria": ""
+  },
+  {
+   "at": "6b:L7",
+   "sefariaAt": "6b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "6b:L37",
+   "sefariaAt": "6b",
+   "ours": "שם",
+   "sefaria": "בבא מציעא"
+  },
+  {
+   "at": "6b:L57",
+   "sefariaAt": "6b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "6b:L73",
+   "sefariaAt": "6b",
+   "ours": "",
+   "sefaria": "נדרים"
+  },
+  {
+   "at": "6b:L76",
+   "sefariaAt": "7a",
+   "ours": "אם",
+   "sefaria": ""
+  },
+  {
+   "at": "7a:L29",
+   "sefariaAt": "7a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "7a:L32..7a:L38",
+   "sefariaAt": "7a",
+   "ours": "וחזר ולקחה הא דנקט וחזר ולקחה ולא נקט בהמה של שני שותפין שהקדיש כל אחד חציה משום דלא שייך התם ועושה תמורה ותמורתה כיוצא בה דשותפין אין ממירין כדאמר בתמורה דף יג ובפק דזבחים דף ו",
+   "sefaria": ""
+  },
+  {
+   "at": "7a:L47",
+   "sefariaAt": "7a",
+   "ours": "שמע",
+   "sefaria": "וחזר ולקחה הא דנקט וחזר ולקחה ולא נקט בהמה של שני שותפין שהקדיש כל אחד חציה משום דלא שייך התם ועושה תמורה ותמורתה כיוצא בה דשותפין אין ממירין כדאמר בתמורה דף יג ובפק דזבחים דף ו"
+  },
+  {
+   "at": "7b:L52",
+   "sefariaAt": "7b",
+   "ours": "",
+   "sefaria": "תמורה"
+  },
+  {
+   "at": "7b:L61",
+   "sefariaAt": "7b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "7b:L71",
+   "sefariaAt": "7b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "7b:L72",
+   "sefariaAt": "7b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "8a:L1",
+   "sefariaAt": "8a",
+   "ours": "אף",
+   "sefaria": ""
+  },
+  {
+   "at": "8a:L1",
+   "sefariaAt": "8a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "8a:L7",
+   "sefariaAt": "8a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "8a:L7",
+   "sefariaAt": "8a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "8a:L30",
+   "sefariaAt": "8a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "8a:L48",
+   "sefariaAt": "8b",
+   "ours": "מנה",
+   "sefaria": ""
+  },
+  {
+   "at": "8b:L55",
+   "sefariaAt": "8b",
+   "ours": "כד",
+   "sefaria": "כדיג"
+  },
+  {
+   "at": "8b:L57",
+   "sefariaAt": "8b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "8b:L68",
+   "sefariaAt": "9a",
+   "ours": "הב",
+   "sefaria": "כל אשקי אשקויי כו הנך תלת עובדי איצטריך לאשמועינן דבשום דבר אין מועיל לא במידי דאכילה ושתיה ולא בשאר מילי"
+  },
+  {
+   "at": "9a:L5..9a:L8",
+   "sefariaAt": "9a",
+   "ours": "כל אשקי אשקויי כו הנך תלת עובדי איצטריך לאשמועינן דבשום דבר אין מועיל לא במידי דאכילה ושתיה ולא בשאר מילי",
+   "sefaria": ""
+  },
+  {
+   "at": "9a:L40",
+   "sefariaAt": "9a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "9a:L44",
+   "sefariaAt": "9a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "9a:L50",
+   "sefariaAt": "9a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "9a:L54",
+   "sefariaAt": "9a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "9a:L59",
+   "sefariaAt": "9a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "9a:L66",
+   "sefariaAt": "9a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "9a:L70",
+   "sefariaAt": "9a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "9a:L74",
+   "sefariaAt": "9a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "9a:L75",
+   "sefariaAt": "9a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "9a:L76",
+   "sefariaAt": "9b",
+   "ours": "הן",
+   "sefaria": ""
+  },
+  {
+   "at": "9b:L14",
+   "sefariaAt": "9b",
+   "ours": "",
+   "sefaria": "יבמות"
+  },
+  {
+   "at": "9b:L21",
+   "sefariaAt": "10a",
+   "ours": "עד",
+   "sefaria": ""
+  },
+  {
+   "at": "10a:L43",
+   "sefariaAt": "10a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "10a:L59",
+   "sefariaAt": "10a",
+   "ours": "שם",
+   "sefaria": "סנהדרין"
+  },
+  {
+   "at": "10a:L61",
+   "sefariaAt": "10a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "10a:L64",
+   "sefariaAt": "10a",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "10a:L69",
+   "sefariaAt": "10a",
+   "ours": "ד",
+   "sefaria": ""
+  },
+  {
+   "at": "10a:L71",
+   "sefariaAt": "10b",
+   "ours": "ומה",
+   "sefaria": ""
+  },
+  {
+   "at": "10b:L34",
+   "sefariaAt": "10b",
+   "ours": "",
+   "sefaria": "ומה שפחה כנענית וכו זו שביאתה מאכילתה בתרומה אינו דין שכספה מאכילתה ואת ונימא יבמה תוכיח שביאתה מאכילתה ואין כספה מאכילתה אף אני אביא ארוסה ויש לומר דהאי קו אינו כא גלוי מלתא בעלמא דארוסה מקרי קנין כספו כמו שפחה הלכך לא שייך למיפרך יוכיח עיל דליכא למימר יבמה תוכיח דאיכא למיפרך מה ליבמה שכן אינה נקנית בכסף תאמר באשה שנקנית בכסף דין הוא שתאכל בתרומה על ידי כסף מה שפחה כנענית שאין ביאתה מאכילתה מהאי קו ליכא למילף שתהא אשה נקנית בכסף ובשטר דאיכא למיפרך מה לשפחה כנענית שכן יוצאה בכסף כדפריך לעיל גבי אמה העבריה אבל לענין אכילת תרומה לא שייך למיפרך הכי"
+  },
+  {
+   "at": "11a:L1",
+   "sefariaAt": "11a",
+   "ours": "עד",
+   "sefaria": ""
+  },
+  {
+   "at": "11a:L27",
+   "sefariaAt": "11a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "11a:L33",
+   "sefariaAt": "11a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "11a:L52",
+   "sefariaAt": "11a",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "11b:L1",
+   "sefariaAt": "11b",
+   "ours": "והרי",
+   "sefaria": ""
+  },
+  {
+   "at": "11b:L34",
+   "sefariaAt": "11b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "11b:L46",
+   "sefariaAt": "11b",
+   "ours": "",
+   "sefaria": "שבועות"
+  },
+  {
+   "at": "11b:L52",
+   "sefariaAt": "11b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "12a:L1",
+   "sefariaAt": "12a",
+   "ours": "רב",
+   "sefaria": ""
+  },
+  {
+   "at": "12a:L10",
+   "sefariaAt": "12b",
+   "ours": "הא",
+   "sefaria": ""
+  },
+  {
+   "at": "12b:L8",
+   "sefariaAt": "12b",
+   "ours": "ד",
+   "sefaria": ""
+  },
+  {
+   "at": "12b:L13",
+   "sefariaAt": "12b",
+   "ours": "לז",
+   "sefaria": "לזכב"
+  },
+  {
+   "at": "12b:L60",
+   "sefariaAt": "12b",
+   "ours": "",
+   "sefaria": "יבמות"
+  },
+  {
+   "at": "12b:L63",
+   "sefariaAt": "12b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "12b:L64",
+   "sefariaAt": "13a",
+   "ours": "כשם",
+   "sefaria": ""
+  },
+  {
+   "at": "13a:L35",
+   "sefariaAt": "13b",
+   "ours": "יד",
+   "sefaria": "ידב"
+  },
+  {
+   "at": "13b:L1",
+   "sefariaAt": "13b",
+   "ours": "מלוה",
+   "sefaria": ""
+  },
+  {
+   "at": "13b:L3",
+   "sefariaAt": "13b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "13b:L40..13b:L48",
+   "sefariaAt": "13b",
+   "ours": "לכע בעשה אומר רי דאיכא עשה באשת איש כגון ודבק באשתו בראשית ב ולא באשת חבירו תימה דלא ילפינן שתתיר מיתה מקו מגט ג ומה גט שאינו מתיר ליבם בשום ענין אפילו אין לה בנים מתיר לעלמא בכל ענין מיתה שמתרת ליבם ד שאין לה בנים אינו דין שתתיר לעלמא בכל ענין",
+   "sefaria": ""
+  },
+  {
+   "at": "13b:L57",
+   "sefariaAt": "13b",
+   "ours": "",
+   "sefaria": "לכע בעשה אומר רי דאיכא עשה באשת איש כגון ודבק באשתו בראשית בכד ולא באשת חבירו תימה דלא ילפינן שתתיר מיתה מקו מגט ומה גט שאינו מתיר ליבם בשום ענין אפילו אין לה בנים מתיר לעלמא בכל ענין מיתה שמתרת ליבם שאין לה בנים אינו דין שתתיר לעלמא בכל ענין"
+  },
+  {
+   "at": "13b:L59",
+   "sefariaAt": "13b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "13b:L64",
+   "sefariaAt": "14a",
+   "ours": "הא",
+   "sefaria": ""
+  },
+  {
+   "at": "14a:L23",
+   "sefariaAt": "14a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "14a:L28",
+   "sefariaAt": "14a",
+   "ours": "כה",
+   "sefaria": "כהה"
+  },
+  {
+   "at": "14a:L47",
+   "sefariaAt": "14a",
+   "ours": "שם",
+   "sefaria": "יומא"
+  },
+  {
+   "at": "14b:L1",
+   "sefariaAt": "14b",
+   "ours": "הואיל",
+   "sefaria": ""
+  },
+  {
+   "at": "14b:L15",
+   "sefariaAt": "14b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "14b:L39",
+   "sefariaAt": "14b",
+   "ours": "כה",
+   "sefaria": "כהנג"
+  },
+  {
+   "at": "14b:L43",
+   "sefariaAt": "14b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "14b:L59",
+   "sefariaAt": "14b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "14b:L63",
+   "sefariaAt": "14b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "14b:L66",
+   "sefariaAt": "15a",
+   "ours": "ואידך",
+   "sefaria": ""
+  },
+  {
+   "at": "15a:L4",
+   "sefariaAt": "15a",
+   "ours": "",
+   "sefaria": "ההוא מאוזן ומיעוטא נפקא לן מדכתיב אזנו דמשמע אזנו של זה ולא של אחר"
+  },
+  {
+   "at": "15a:L9",
+   "sefariaAt": "15a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "15a:L22",
+   "sefariaAt": "15a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "15a:L46",
+   "sefariaAt": "15a",
+   "ours": "תוטא",
+   "sefaria": "תוטאי"
+  },
+  {
+   "at": "15a:L49",
+   "sefariaAt": "15a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "15a:L58",
+   "sefariaAt": "15a",
+   "ours": "",
+   "sefaria": "כי טוב לו עמך הר אברהם גריס כשכיר כתושב יהיה עמך ויקרא כהמ דמהתם ילפינן בתכ אבל בספרי לא דריש מידי מכי טוב לו עמך דאין זה צווי אלא סיפור דברים בעלמא"
+  },
+  {
+   "at": "15a:L63..15a:L68",
+   "sefariaAt": "15a",
+   "ours": "כי טוב לו עמך הר אברהם גריס כשכיר כתושב יהיה עמך ויקרא כה דמהתם ילפינן בתכ אבל בספרי לא דריש מידי מכי טוב לו עמך דאין זה צווי אלא סיפור דברים בעלמא",
+   "sefaria": ""
+  },
+  {
+   "at": "15a:L76",
+   "sefariaAt": "15b",
+   "ours": "אמאי",
+   "sefaria": "ומה מי שאינו נגאל באלה יוצא בשש כו ואם תאמר שדה אחוזה יוכיח שנגאלת באלה ואינה נגאלת בשש אף אני אביא נמכר לעובד כוכבים דהנ לקמן קידושין דף כ עביד הוכחה מעבד לשדה ומשדה לעבד ויל דאיכא למפרך מה לשדה שכן אינה יוצאה במיתת האדון להכי אינה יוצאה בשש תאמר בנמכר לעובד כוכבים שיוצא במיתת האדון על כן דין הוא שיוצא בשש"
+  },
+  {
+   "at": "15b:L57..15b:L60",
+   "sefariaAt": "15b",
+   "ours": "ומה מי שאינו נגאל באלה יוצא בשש כו ואם תאמר שדה אחוזה יוכיח שנגאלת באלה ואינה נגאלת בשש אף אני אביא נמכר לעובד כוכבים דהנ לקמן דף כ עביד הוכחה מעבד לשדה ומשדה לעבד ויל דאיכא למפרך מה לשדה שכן אינה יוצאה במיתת האדון להכי אינה יוצאה בשש תאמר בנמכר לעובד כוכבים שיוצא במיתת האדון על כן דין הוא שיוצא בשש",
+   "sefaria": ""
+  },
+  {
+   "at": "16a:L1",
+   "sefariaAt": "16a",
+   "ours": "בעובד",
+   "sefaria": ""
+  },
+  {
+   "at": "16a:L3",
+   "sefariaAt": "16a",
+   "ours": "כה",
+   "sefaria": "כהנ"
+  },
+  {
+   "at": "16a:L60",
+   "sefariaAt": "16a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "16a:L76",
+   "sefariaAt": "16b",
+   "ours": "והא",
+   "sefaria": ""
+  },
+  {
+   "at": "16b:L54",
+   "sefariaAt": "16b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "16b:L60",
+   "sefariaAt": "16b",
+   "ours": "אמה",
+   "sefaria": ""
+  },
+  {
+   "at": "17a:L43",
+   "sefariaAt": "17a",
+   "ours": "ישעיה טז",
+   "sefaria": "ישעיהו טזיד"
+  },
+  {
+   "at": "17b:L1",
+   "sefariaAt": "17b",
+   "ours": "למר",
+   "sefaria": ""
+  },
+  {
+   "at": "17b:L22",
+   "sefariaAt": "17b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "17b:L46",
+   "sefariaAt": "18a",
+   "ours": "כאן",
+   "sefaria": ""
+  },
+  {
+   "at": "18b:L1",
+   "sefariaAt": "18b",
+   "ours": "כיון",
+   "sefaria": ""
+  },
+  {
+   "at": "18b:L21",
+   "sefariaAt": "18b",
+   "ours": "לט",
+   "sefaria": "לטיב"
+  },
+  {
+   "at": "18b:L68",
+   "sefariaAt": "18b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "18b:L70",
+   "sefariaAt": "18b",
+   "ours": "לנישואין",
+   "sefaria": "לנשואין"
+  },
+  {
+   "at": "18b:L71",
+   "sefariaAt": "19a",
+   "ours": "במאי",
+   "sefaria": ""
+  },
+  {
+   "at": "19a:L31",
+   "sefariaAt": "19a",
+   "ours": "",
+   "sefaria": "תרתי"
+  },
+  {
+   "at": "19a:L47",
+   "sefariaAt": "19a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "19a:L57",
+   "sefariaAt": "19a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "19a:L61",
+   "sefariaAt": "19a",
+   "ours": "",
+   "sefaria": "וכי משייר בה שוה פרוטה הוו קידושין אלמא הואיל ומכרה ויודע שהאדון יכול ליעדה לאחר זמן מדעתיה הוה והוה ליה כאומר לה קבלי קידושיך"
+  },
+  {
+   "at": "19a:L62",
+   "sefariaAt": "19a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "19a:L70",
+   "sefariaAt": "19a",
+   "ours": "משל",
+   "sefaria": "לאו לקידושין ניתנו ואינו מקדשה אלא עי גרעון שיש לו עליה דהוה מלוה שהרי היא חייבת לו או הם או שוויים והיא עצמה משכון"
+  },
+  {
+   "at": "20a:L1",
+   "sefariaAt": "20a",
+   "ours": "שאינו",
+   "sefaria": ""
+  },
+  {
+   "at": "20a:L4",
+   "sefariaAt": "20a",
+   "ours": "",
+   "sefaria": "כל הקונה עבד עברי כקונה אדון לעצמו וקשה מאי אדון די לו להיות כאדונו ויש לומר כדאיתא בירושלמי דפעמים אין לו אלא כר אחת אם שוכב עליו בעצמו אינו מקיים כי טוב לו עמך ואם אינו שוכב עליו וגם אינו מוסרו לעבדו זו מדת סדום נמצא שעכ צריך למסור לעבדו והיינו אדון לעצמו"
+  },
+  {
+   "at": "20a:L30",
+   "sefariaAt": "20a",
+   "ours": "",
+   "sefaria": "לעקר זה עבודת כוכבים שסופה ליעקר עבד"
+  },
+  {
+   "at": "20a:L31..20a:L32",
+   "sefariaAt": "20b",
+   "ours": "כל הקונה עבד עברי כקונה אדון לעצמו",
+   "sefaria": "ופשו ליה תרתי ניתיב ליה תרתי כפי שניו פירש בקונטרס לא איירי קרא לא בהשביח ולא בהכסיף"
+  },
+  {
+   "at": "20a:L32..20a:L35",
+   "sefariaAt": "20b",
+   "ours": "מאי אדון די לו להיות כאדונו ויש לומר כדאיתא בירושלמי דפעמים אין לו אלא כר אחת",
+   "sefaria": "דאכ אמאי שני קרא בלישניה נכתוב אידי ואידי מכסף מקנתו או כפי שניו ואומר הר ברוך דהפ"
+  },
+  {
+   "at": "20a:L35..20a:L36",
+   "sefariaAt": "20b",
+   "ours": "שוכב עליו בעצמו אינו מקיים כי טוב לו עמך",
+   "sefaria": "עוד רבות בשנים דעבד תרתי ופשו ליה ארבע ליתיב ליה ארבע מכסף מקנתו בין הכסיף ובין השביח משום שהוא סמוך לזמן כניסה טפי מזמן יציאה"
+  },
+  {
+   "at": "20a:L36..20a:L40",
+   "sefariaAt": "20b",
+   "ours": "אינו שוכב עליו וגם אינו מוסרו לעבדו זו מדת סדום נמצא שעכ צריך למסור לעבדו והיינו אדון לעצמו גאולתו",
+   "sefaria": "מעט נשאר בשנים דעבד ארבע ופש תרתי ניתיב ליה כפי שניו שהוא שוה עתה והוא סמוך לזמן יציאה בין הכסיף ובין השביח"
+  },
+  {
+   "at": "20b:L21",
+   "sefariaAt": "20b",
+   "ours": "הך",
+   "sefaria": ""
+  },
+  {
+   "at": "21a:L25",
+   "sefariaAt": "21a",
+   "ours": "כה",
+   "sefaria": "כהטו"
+  },
+  {
+   "at": "21a:L53",
+   "sefariaAt": "21b",
+   "ours": "לקובעו",
+   "sefaria": ""
+  },
+  {
+   "at": "21b:L35",
+   "sefariaAt": "21b",
+   "ours": "ב",
+   "sefaria": "בכד"
+  },
+  {
+   "at": "21b:L37",
+   "sefariaAt": "22a",
+   "ours": "הג",
+   "sefaria": ""
+  },
+  {
+   "at": "22a:L53",
+   "sefariaAt": "22a",
+   "ours": "יג",
+   "sefaria": "יגיח"
+  },
+  {
+   "at": "22a:L65",
+   "sefariaAt": "22b",
+   "ours": "כמין",
+   "sefaria": ""
+  },
+  {
+   "at": "22b:L21",
+   "sefariaAt": "23a",
+   "ours": "ואיכא",
+   "sefaria": ""
+  },
+  {
+   "at": "23b:L1",
+   "sefariaAt": "23a",
+   "ours": "שטר",
+   "sefaria": ""
+  },
+  {
+   "at": "23b:L17",
+   "sefariaAt": "23a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "23b:L50",
+   "sefariaAt": "23b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "23b:L58",
+   "sefariaAt": "23b",
+   "ours": "",
+   "sefaria": "נדרים"
+  },
+  {
+   "at": "23b:L65",
+   "sefariaAt": "23b",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "23b:L70",
+   "sefariaAt": "23b",
+   "ours": "אליבא",
+   "sefaria": ""
+  },
+  {
+   "at": "24a:L27",
+   "sefariaAt": "23b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "24a:L54",
+   "sefariaAt": "23b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "24a:L56",
+   "sefariaAt": "24a",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "24a:L59",
+   "sefariaAt": "24a",
+   "ours": "ד",
+   "sefaria": ""
+  },
+  {
+   "at": "24a:L67",
+   "sefariaAt": "24a",
+   "ours": "ה",
+   "sefaria": ""
+  },
+  {
+   "at": "24a:L69",
+   "sefariaAt": "24b",
+   "ours": "הואיל",
+   "sefaria": ""
+  },
+  {
+   "at": "25a:L1",
+   "sefariaAt": "25a",
+   "ours": "המנונא",
+   "sefaria": ""
+  },
+  {
+   "at": "25a:L26",
+   "sefariaAt": "25a",
+   "ours": "לכתחילה",
+   "sefaria": ""
+  },
+  {
+   "at": "25b:L54",
+   "sefariaAt": "25b",
+   "ours": "שם",
+   "sefaria": "בבא בתרא"
+  },
+  {
+   "at": "25b:L63",
+   "sefariaAt": "25b",
+   "ours": "שם",
+   "sefaria": "בבא בתרא"
+  },
+  {
+   "at": "26a:L1",
+   "sefariaAt": "26a",
+   "ours": "אי",
+   "sefaria": ""
+  },
+  {
+   "at": "26a:L20",
+   "sefariaAt": "26a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "26a:L24",
+   "sefariaAt": "26a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "26a:L50",
+   "sefariaAt": "26a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "26b:L1",
+   "sefariaAt": "26b",
+   "ours": "ולכתוב",
+   "sefaria": ""
+  },
+  {
+   "at": "26b:L13",
+   "sefariaAt": "26b",
+   "ours": "",
+   "sefaria": "כתובות"
+  },
+  {
+   "at": "27a:L1",
+   "sefariaAt": "26b",
+   "ours": "ממנו",
+   "sefaria": ""
+  },
+  {
+   "at": "27a:L70",
+   "sefariaAt": "27a",
+   "ours": "במה",
+   "sefaria": "נתון ליהושע שהיה לוי כדפירש בקונטרס וקשה איך נתן לו והא קנסינהו עזרא יבמות דף פו ויל דסבר לא קנס לעניים ור יהושע עני היה כדאמר בברכות דף כח מכותלי ביתך ניכר שפחמי אתה ואת למה לא נתן לו גם מעשר עני ויל לפי שהיה רוצה ליתן להרבה עניים כדאמרינן בעירובין דף סג הנותן מתנותיו לכהן אחד מביא רעב לעולם אי נמי היה לו לר יהושע מאתים זוז לפיכך לא לקח מעשר עני וממ היה יכול ליקח מעשר ראשון בתורת עניות הואיל ולא היה עשיר והיה מתפרנס בדוחק ולמד ביבמות דף פו קנסא לכהנים איכא למימר דיהיב ליה כרע דאמר מקמי קנסא היה ללוי ולא לכהן ולבתר קנסא היה אף לכהן"
+  },
+  {
+   "at": "28a:L1",
+   "sefariaAt": "28a",
+   "ours": "ספק",
+   "sefaria": ""
+  },
+  {
+   "at": "28a:L44",
+   "sefariaAt": "28a",
+   "ours": "ד",
+   "sefaria": "דז"
+  },
+  {
+   "at": "28a:L73",
+   "sefariaAt": "28a",
+   "ours": "מטלטלין",
+   "sefaria": ""
+  },
+  {
+   "at": "28b:L55",
+   "sefariaAt": "28a",
+   "ours": "שם",
+   "sefaria": "בבא מציעא"
+  },
+  {
+   "at": "28b:L66",
+   "sefariaAt": "29a",
+   "ours": "משכו",
+   "sefaria": ""
+  },
+  {
+   "at": "29a:L29",
+   "sefariaAt": "29a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "29a:L30",
+   "sefariaAt": "29a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "29b:L1",
+   "sefariaAt": "29b",
+   "ours": "ואזיל",
+   "sefaria": ""
+  },
+  {
+   "at": "29b:L6",
+   "sefariaAt": "29b",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "29b:L11",
+   "sefariaAt": "29b",
+   "ours": "חרי",
+   "sefaria": "תרי"
+  },
+  {
+   "at": "30a:L1",
+   "sefariaAt": "29b",
+   "ours": "משיטול",
+   "sefaria": ""
+  },
+  {
+   "at": "30a:L24..30a:L28",
+   "sefariaAt": "30a",
+   "ours": "יתר עליו תהלים שמונה כו תימה דעכ בחומש יש יותר דאפילו אם יהיו פסוקי תהלים מג תיבות בלבד אינו ככ כמו שיש בחומש תי",
+   "sefaria": ""
+  },
+  {
+   "at": "30a:L49",
+   "sefariaAt": "30a",
+   "ours": "",
+   "sefaria": "יתר עליו תהלים שמונה כו תימה דעכ בחומש יש יותר דאפילו אם יהיו פסוקי תהלים מג תיבות בלבד אינו ככ כמו שיש בחומש תי"
+  },
+  {
+   "at": "30a:L58",
+   "sefariaAt": "30a",
+   "ours": "מר",
+   "sefaria": ""
+  },
+  {
+   "at": "30a:L64",
+   "sefariaAt": "30b",
+   "ours": "אם",
+   "sefaria": ""
+  },
+  {
+   "at": "30b:L23",
+   "sefariaAt": "31a",
+   "ours": "כבד",
+   "sefaria": "כל העובר עבירה בסתר כאילו דוחק רגלי שכינה היינו דמצי כייף ליצריה וכדמוכח פרק קמא דחגיגה דף טז"
+  },
+  {
+   "at": "31a:L9..31a:L12",
+   "sefariaAt": "31a",
+   "ours": "כל העובר עבירה בסתר כאילו דוחק רגלי שכינה היינו דמצי כייף ליצריה וכדמוכח פרק קמא דחגיגה דף טז",
+   "sefaria": ""
+  },
+  {
+   "at": "31a:L29",
+   "sefariaAt": "31a",
+   "ours": "כ",
+   "sefaria": "כז"
+  },
+  {
+   "at": "31a:L57..31b:L1",
+   "sefariaAt": "31b",
+   "ours": "איסתייעא איסתייעא",
+   "sefaria": "איסתייא"
+  },
+  {
+   "at": "32a:L1",
+   "sefariaAt": "32a",
+   "ours": "רב",
+   "sefaria": ""
+  },
+  {
+   "at": "32a:L10",
+   "sefariaAt": "32a",
+   "ours": "טו",
+   "sefaria": "טוד"
+  },
+  {
+   "at": "32a:L63",
+   "sefariaAt": "32a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "32b:L1",
+   "sefariaAt": "32b",
+   "ours": "זקן",
+   "sefaria": ""
+  },
+  {
+   "at": "32b:L6",
+   "sefariaAt": "32b",
+   "ours": "מז",
+   "sefaria": "מזיט"
+  },
+  {
+   "at": "32b:L28",
+   "sefariaAt": "32b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "33a:L1",
+   "sefariaAt": "33a",
+   "ours": "אין",
+   "sefaria": ""
+  },
+  {
+   "at": "33a:L4",
+   "sefariaAt": "33a",
+   "ours": "",
+   "sefaria": "ערכין"
+  },
+  {
+   "at": "33b:L1",
+   "sefariaAt": "33b",
+   "ours": "אין",
+   "sefaria": ""
+  },
+  {
+   "at": "33b:L15",
+   "sefariaAt": "33b",
+   "ours": "כה",
+   "sefaria": "כהטו"
+  },
+  {
+   "at": "33b:L18",
+   "sefariaAt": "33b",
+   "ours": "יט",
+   "sefaria": "יטיד"
+  },
+  {
+   "at": "33b:L32",
+   "sefariaAt": "33b",
+   "ours": "יא",
+   "sefaria": ""
+  },
+  {
+   "at": "33b:L36",
+   "sefariaAt": "34a",
+   "ours": "ותפילין",
+   "sefaria": ""
+  },
+  {
+   "at": "34a:L37",
+   "sefariaAt": "34a",
+   "ours": "כב",
+   "sefaria": "כבח"
+  },
+  {
+   "at": "34a:L43",
+   "sefariaAt": "34a",
+   "ours": "כב",
+   "sefaria": "כבו"
+  },
+  {
+   "at": "34a:L50",
+   "sefariaAt": "34a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "34b:L1",
+   "sefariaAt": "34b",
+   "ours": "סדא",
+   "sefaria": ""
+  },
+  {
+   "at": "34b:L20",
+   "sefariaAt": "34b",
+   "ours": "",
+   "sefaria": "הא נילף ראיה ראיה מהקהל ואת הא אמרינן מצה והקהל הוו שני כתובים הבאים כאחד ואין מלמדין ויל דמגש דראיה ראיה הוה אמינא דילפינן ראיה מהקהל"
+  },
+  {
+   "at": "34b:L24",
+   "sefariaAt": "34b",
+   "ours": "טז",
+   "sefaria": "טזיד"
+  },
+  {
+   "at": "34b:L50",
+   "sefariaAt": "34b",
+   "ours": "ב",
+   "sefaria": "הא נילף ראיה ראיה מהקהל ואת הא אמרינן מצה והקהל הוו שני כתובים הבאים כאחד ואין מלמדין ויל דמגש דראיה ראיה הוה אמינא דילפינן ראיה מהקהל"
+  },
+  {
+   "at": "34b:L55..34b:L56",
+   "sefariaAt": "34b",
+   "ours": "הא נילף ראיה ראיה מהקהל ואת הא אמרינן מצה והקהל הוו שני כתובים הבאים כאחד ואין מלמדין ויל דמגש דראיה ראיה הוה אמינא דילפינן ראיה מהקהל",
+   "sefaria": ""
+  },
+  {
+   "at": "34b:L63",
+   "sefariaAt": "34b",
+   "ours": "",
+   "sefaria": "סדא נילף טו טו מחג המצות מה להלן נשים חייבות פירש בקונטרס כל שישנו בבל תאכל חמץ ישנו בקום אכול מצה ואת למאי איצטריך במצה דכל שישנו בבל תאכל ולומר דנשים חייבות במצה בלאו הכי נמי ידעינן שנשים חייבות במצה דאי פטורות למה לי האזרח להוציא את הנשים דגבי סוכה פשיטא דפטורות דהא מע שהזמן גרמא היא אלא שמ דנשים חייבות במצה ולהכי איצטריך האזרח גבי סוכה להוציא את הנשים דלא נילף טו טו מחג המצות ואם כן למה לי טעמא דכל שישנו ויל דעכ איצטריך לטעמא דכל שישנו דאי לא דחזינן מיניה דנשים חייבות במצה הא האזרח אתא לרבויי נשים דלמעוטי לא איצטריך דהא מע שהזמן גרמא הוא אבל השתא דחזינן דחייבות במצה מכל שישנו בבל תאכל חמץ אכ עכ האזרח למעוטי אתא דלרבות לא איצטריך דמגש דטו טו נפקא"
+  },
+  {
+   "at": "34b:L66",
+   "sefariaAt": "34b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "34b:L71",
+   "sefariaAt": "34b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "34b:L72",
+   "sefariaAt": "35a",
+   "ours": "ולרבי",
+   "sefaria": ""
+  },
+  {
+   "at": "35a:L21",
+   "sefariaAt": "35a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "35a:L65",
+   "sefariaAt": "35a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "35a:L66",
+   "sefariaAt": "35a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "35a:L67",
+   "sefariaAt": "35a",
+   "ours": "כ",
+   "sefaria": "כח"
+  },
+  {
+   "at": "35b:L1",
+   "sefariaAt": "35b",
+   "ours": "איש",
+   "sefaria": ""
+  },
+  {
+   "at": "35b:L4",
+   "sefariaAt": "35b",
+   "ours": "",
+   "sefaria": "וכי כתב עם קדוש לשריטה הוא דכתיב פירש בקונטרס דסדא דגדידה ושריטה תרתי נינהו וחד ביד וחד בכלי ואת מי הזקיקנו לומר דכי עם קדוש קאי אשריטה שלא הוזכרה באותה פרשה כלל ולא קאי אגדידה ואקרחה דכתיבי בהאי ענינא ויל דניחא ליה טפי למימר דכי עם קדוש קאי אשריטה אעפ שלא הוזכר באותה פרשה מלסרס המקרא ולומר דבנים אתם לא קאי אלא תתגודדו דסמיך ליה אלא אקרחה שאין סמוך לו שהרי גדידה הפסיק הענין ואפכא לא מצית אמרת כדמפרש גמרא ומה ראית להוציא את הקרחה וכו ועוד דיש גם סירוס אחר דעם קדוש קאי אגדידה שלפני פניו ולא אקרחה שלפניו"
+  },
+  {
+   "at": "35b:L23",
+   "sefariaAt": "35b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "36a:L1",
+   "sefariaAt": "36a",
+   "ours": "אי",
+   "sefaria": ""
+  },
+  {
+   "at": "36a:L2",
+   "sefariaAt": "36a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "36a:L13",
+   "sefariaAt": "36a",
+   "ours": "יד",
+   "sefaria": "ידב"
+  },
+  {
+   "at": "36a:L50",
+   "sefariaAt": "36a",
+   "ours": "ז",
+   "sefaria": "זלח"
+  },
+  {
+   "at": "36a:L70..36b:L5",
+   "sefariaAt": "36b",
+   "ours": "א חוץ חוץ ממנחת סוטה ונזירה מפני שהן מניפות ואת תיפוק ליה דכל הני אינם כשרות בנשים לפי שהן מחוסרי בגדים דהא אמר בפב דזבחים דף יז דאפילו כהנים בזמן שאין בגדיהם עליהם אין כהונתם עליהם ויל דמיירי שלבשו את הבגדים אנ יל כיון שלא נצטוו בבגדי כהונה לא הוו מחוסרי בגדים",
+   "sefaria": ""
+  },
+  {
+   "at": "36b:L9",
+   "sefariaAt": "36b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "36b:L43..36b:L44",
+   "sefariaAt": "36b",
+   "ours": "מכניס כהן ידו תחת יד הבעלים ומניף",
+   "sefaria": "חוץ ממנחת סוטה ונזירה מפני שהן מניפות"
+  },
+  {
+   "at": "36b:L44",
+   "sefariaAt": "36b",
+   "ours": "והא הוי חציצה דהנ אמרינן במנחות",
+   "sefaria": "תיפוק ליה דכל הני אינם כשרות בנשים לפי שהן מחוסרי בגדים דהא אמר בפב דזבחים"
+  },
+  {
+   "at": "36b:L44",
+   "sefariaAt": "36b",
+   "ours": "צד",
+   "sefaria": "יז דאפילו כהנים בזמן שאין בגדיהם עליהם"
+  },
+  {
+   "at": "36b:L44..36b:L46",
+   "sefariaAt": "36b",
+   "ours": "תנופה בחוברין פי בשותפים דהיכי ליעביד לינפו והדר לינפו כלומר דהשותפין זה אחר זה יניפו חדא תנופה אמר רחמנא ולא שתי תנופות ואי מנח חד מן השותפין ידיה תחת ידיה דחבריה אכ הוי חציצה אלמא דבכהג הוי חציצה",
+   "sefaria": "כהונתם עליהם"
+  },
+  {
+   "at": "36b:L46..36b:L47",
+   "sefariaAt": "36b",
+   "ours": "דלא דמי דהכא היינו טעמא דלא הוי חציצה בכהג לפי שהוא גזירת הכתוב דבעינן כהן ובעלים אבל התם גבי שני שותפין חשיב כהג חציצה אם אחד מהם מניח ידו תחת יד חבירו לפי שאינה גזירת הכתוב שיהיו שניהן מניפים עוד",
+   "sefaria": "דמיירי שלבשו את הבגדים אנ"
+  },
+  {
+   "at": "36b:L47",
+   "sefariaAt": "36b",
+   "ours": "דהנ",
+   "sefaria": "כיון שלא נצטוו בבגדי כהונה"
+  },
+  {
+   "at": "36b:L47..36b:L50",
+   "sefariaAt": "36b",
+   "ours": "מיירי שהכהן מניח את ידו תחת יד הבעלים ממש דבכהג הוי חציצה אלא רל שאוחז הכלי למטה והבעלים אוחזין למעלה והשתא ליכא חציצה כלל דהנ אשכחן גבי ביכורים שהכהן היה אוחז בשפתיו כלומר בשפת הכלי למעלה והבעלים למטה הנ גבי מנחות איפכא שיד הבעלים תהיה למעלה ויד הכהן למטה",
+   "sefaria": "הוו מחוסרי בגדים"
+  },
+  {
+   "at": "36b:L51",
+   "sefariaAt": "36b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "36b:L63",
+   "sefariaAt": "36b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "36b:L71",
+   "sefariaAt": "36b",
+   "ours": "בניסן",
+   "sefaria": "מכניס כהן ידו תחת יד הבעלים ומניף ואת והא הוי חציצה דהנ אמרינן במנחות דף צד אין תנופה בחוברין פי בשותפים דהיכי ליעביד לינפו והדר לינפו כלומר דהשותפין זה אחר זה יניפו חדא תנופה אמר רחמנא ולא שתי תנופות ואי מנח חד מן השותפין ידיה תחת ידיה דחבריה אכ הוי חציצה אלמא דבכהג הוי חציצה ויל דלא דמי דהכא היינו טעמא דלא הוי חציצה בכהג לפי שהוא גזירת הכתוב דבעינן כהן ובעלים אבל התם גבי שני שותפין חשיב כהג חציצה אם אחד מהם מניח ידו תחת יד חבירו לפי שאינה גזירת הכתוב שיהיו שניהן מניפים עוד יל דהנ לא מיירי שהכהן מניח את ידו תחת יד הבעלים ממש דבכהג הוי חציצה אלא רל שאוחז הכלי למטה והבעלים אוחזין למעלה והשתא ליכא חציצה כלל דהנ אשכחן גבי ביכורים שהכהן היה אוחז בשפתיו כלומר בשפת הכלי למעלה והבעלים למטה הנ גבי מנחות איפכא שיד הבעלים תהיה למעלה ויד הכהן למטה כל מצוה התלויה בארץ כו חוץ מן הערלה והכלאים בירושלמי פריך אמאי לא תני לה חלה ומשני לפי שאינה בעיסה של עובדי כוכבים ולא מיירי מתני אלא בדברים הנוהגים בישראל ובעובדי כוכבים וקשה אמאי לא פריך נמי התם אמאי לא תני תרומה ומעשר כדפריך מחלה ואין לומר לפי שאינם אלא מדרבנן דהא חלה נמי אינה בחל אלא מדרבנן ואפה בעי אמאי לא תני חלה ולא משני לפי שהיא מדרבנן ויל דלהכי בעי מחלה לפי שגזרו על חלה בכל מקום אבל על תרומה ומעשר לא גזרו במקומות הרחוקים מאי אלא דוקא אעיירות הסמוכות לארץ והיינו טעמא דגזרו על החלה בכל מקום טפי מתרומה ומעשר לפי שהחלה דומה יותר לחובת הגוף שהרי החיוב בא עי גלגול עיסה שהאדם עושה והלכך דין הוא שינהוג בכמ אפילו בחל אבל תרומה ומעשר אינן מוטלות אלא על מי שיש לו קרקע ודמי טפי לחובת הארץ עיל דהיינו טעמא דלא בעי מתרומה ומעשר משום דתני בירושלמי רבותינו שבחל היו מפרישין תרומה ומעשר עד שבאו הרובים וביטלום ובעי מאי רובים מתורגמניא ויש ליתן טעם דלפיכך בטלו תרומה ומעשר לפי שעכשיו בחל אין הקרקעות שלנו שהרי משועבדות הן למלך ואנו נותנים מהם מס למלך אם כן אין להם דין קרקע להפריש תרומה ומעשר ואם תאמר באי נמי משועבדות הן למלך ואפה מפרישין תרומה ומעשר ויל דאין קנין לעובד כוכבים באי להפקיע מיד מעשר ומן הירושלמי שהבאתי יש להוכיח דערלה וכלאים נוהגים בשל עובדי כוכבים וכן משמע בפרק אין מעמידין עז דף לה דקאמר התם מפני מה גבינות העובדי כוכבים אסורין מפני שמעמידין אותם בשרף של ערלה ומיירי בערלה של עובדי כוכבים דדוחק הוא לומר דמיירי בערלה של ישראל וכן משמע לקמן קידושין דף לח דקאמר ספק ערלה בחל יורד ולוקח ובלבד שלא יראנו לוקט ועל כרחך מיירי בערלה דעובד כוכבים דאי בערלה דישראל הלא אסור למכור דדמי ערלה אסורין וקשה דהא אמרינן במסכת רה דף ט לענין ערלה אחד הנוטע ואחד המבריך ואחד המרכיב יש בהם משום ערלה ואם כן איך אנו נהנים מן הכרמים שהעובדי כוכבים מבריכין אותן בכל שנה ואף על פי שאין אנו יודעין ודאי שמבריכין כולם הוה לנו לילך אחר הרוב ואומר רבינו שמשון ששאל בעובדי אדמה ואמרו לו שאינן חותכין הזמורה מן הסדן ואם כן הוא יונק עוד מן הזקנה ואמר התם ירושלמי פק דערלה המבריך בזמן שיונק מן הזקנה פטור מן הערלה ואם סיפק חייב והוא ניכר היטב כשיונק מן הזקנה וכשאינו יונק מן הזקנה כשהזמורה יונקת מן הזקנה עליהן נוטין לצד אחר וכשפוסק עליהן נוטין לצד זקנה וסימניך דהאי מאן דאכיל מחבריה בהית לאיסתכולי ביה ונראה דחדש נוהג בזמן הזה ולכך יש ליזהר שאם אדם יודע בודאי שהשעורים נזרעו אחר זמן הקרבת העומר דהיינו אחר יו"
+  },
+  {
+   "at": "37b:L1",
+   "sefariaAt": "37b",
+   "ours": "במאי",
+   "sefaria": ""
+  },
+  {
+   "at": "37b:L50",
+   "sefariaAt": "37b",
+   "ours": "יב",
+   "sefaria": "יבמח"
+  },
+  {
+   "at": "37b:L64",
+   "sefariaAt": "37b",
+   "ours": "יב",
+   "sefaria": "יבכ"
+  },
+  {
+   "at": "37b:L72",
+   "sefariaAt": "37b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "38a:L1",
+   "sefariaAt": "38a",
+   "ours": "אקרוב",
+   "sefaria": ""
+  },
+  {
+   "at": "38a:L8",
+   "sefariaAt": "38a",
+   "ours": "ה",
+   "sefaria": "היב"
+  },
+  {
+   "at": "38a:L24",
+   "sefariaAt": "38a",
+   "ours": "",
+   "sefaria": "ובני ישראל אכלו את המן מ שנה אי אפשר כו ואת אמאי לא מפיק ליה כולה מילתא בהדיא דכתיב יהושע היב וישבות המן ממחרת הפסח ולא היה עוד לבני ישראל מן אלמא דעד השתא הוה להו לישראל ושמא ניחא ליה למידרש מדברי תורה"
+  },
+  {
+   "at": "38a:L35",
+   "sefariaAt": "38a",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "38a:L54",
+   "sefariaAt": "38a",
+   "ours": "מ",
+   "sefaria": "מיג"
+  },
+  {
+   "at": "38a:L63",
+   "sefariaAt": "38a",
+   "ours": "",
+   "sefaria": "מנחות"
+  },
+  {
+   "at": "38b:L1",
+   "sefariaAt": "38a",
+   "ours": "איסורו",
+   "sefaria": ""
+  },
+  {
+   "at": "38b:L17",
+   "sefariaAt": "38b",
+   "ours": "ו",
+   "sefaria": ""
+  },
+  {
+   "at": "38b:L33",
+   "sefariaAt": "38b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "38b:L66",
+   "sefariaAt": "38b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "38b:L67",
+   "sefariaAt": "39a",
+   "ours": "תני",
+   "sefaria": ""
+  },
+  {
+   "at": "39b:L1",
+   "sefariaAt": "39b",
+   "ours": "שאם",
+   "sefaria": ""
+  },
+  {
+   "at": "39b:L40",
+   "sefariaAt": "39b",
+   "ours": "א",
+   "sefaria": "אי"
+  },
+  {
+   "at": "39b:L46",
+   "sefariaAt": "39b",
+   "ours": "ו",
+   "sefaria": ""
+  },
+  {
+   "at": "39b:L53",
+   "sefariaAt": "40a",
+   "ours": "ויעשה",
+   "sefaria": ""
+  },
+  {
+   "at": "40a:L13",
+   "sefariaAt": "40b",
+   "ours": "תלמוד",
+   "sefaria": ""
+  },
+  {
+   "at": "40b:L50",
+   "sefariaAt": "41a",
+   "ours": "הדרן עלך האשה נקנית",
+   "sefaria": "מתני"
+  },
+  {
+   "at": "41a:L4",
+   "sefariaAt": "41a",
+   "ours": "",
+   "sefaria": "אסור לאדם שיקדש אשה כו אעג דקתני האיש מקדש לכתחילה לא נקט ליה אלא לאשמועינן דין קידושין"
+  },
+  {
+   "at": "41a:L9..41a:L12",
+   "sefariaAt": "41a",
+   "ours": "אסור לאדם שיקדש אשה כו אעג דקתני האיש מקדש לכתחילה לא נקט ליה אלא לאשמועינן דין קידושין",
+   "sefaria": ""
+  },
+  {
+   "at": "41a:L34",
+   "sefariaAt": "41a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "41a:L60",
+   "sefariaAt": "41a",
+   "ours": "לא",
+   "sefaria": "לאל"
+  },
+  {
+   "at": "41a:L62",
+   "sefariaAt": "41a",
+   "ours": "מה",
+   "sefaria": "מהיג"
+  },
+  {
+   "at": "41a:L67",
+   "sefariaAt": "41b",
+   "ours": "פיחת",
+   "sefaria": ""
+  },
+  {
+   "at": "41b:L37",
+   "sefariaAt": "41b",
+   "ours": "טז",
+   "sefaria": "טזיא"
+  },
+  {
+   "at": "41b:L51",
+   "sefariaAt": "41b",
+   "ours": "יח",
+   "sefaria": "יחכז"
+  },
+  {
+   "at": "41b:L72",
+   "sefariaAt": "42a",
+   "ours": "ודילמא",
+   "sefaria": ""
+  },
   {
    "at": "42a:L34",
    "sefariaAt": "42a",
@@ -79,8 +2473,1004 @@
   },
   {
    "at": "44b:L46",
-   "sefariaAt": "end",
+   "sefariaAt": "45a",
    "ours": "אלא",
+   "sefaria": ""
+  },
+  {
+   "at": "45b:L1",
+   "sefariaAt": "45b",
+   "ours": "בפירוש",
+   "sefaria": ""
+  },
+  {
+   "at": "45b:L11",
+   "sefariaAt": "45b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "46a:L1",
+   "sefariaAt": "46a",
+   "ours": "נראין",
+   "sefaria": ""
+  },
+  {
+   "at": "46a:L8",
+   "sefariaAt": "46a",
+   "ours": "",
+   "sefaria": "אמר רב יוסף אי הכי בניחותא וסייעתא היא וכן היה רב יוסף רגיל לומר כדאמרינן בפרק במה מדליקין שבת דף כח אה היינו דמתרגמינן ססגונא אל אביי צריכה קידושין כו ולא תסייעיה מהא וימ דרנ בא ליישב לעולם אימא לך שפיתה לשם אישות וגרסי אלא אמר רנ ולא תימא דתיקשי לרב אסי דאמר אביה ולא היא דהא דקאמר הכא דיכולה למאן אינו רל דלא תהא אשתו כיון דרוצה אביה אינה יכולה לעכב אלא רל שמשלם קנס כמפותה כלומר כדין שאר מפותות שהאב ממאן כדפי בקונטרס ופריך רב יוסף בתמיה אי הכי כו"
+  },
+  {
+   "at": "46a:L9",
+   "sefariaAt": "46a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "46a:L66",
+   "sefariaAt": "46a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "46a:L67",
+   "sefariaAt": "46a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "46a:L71",
+   "sefariaAt": "46b",
+   "ours": "ושמע",
+   "sefaria": ""
+  },
+  {
+   "at": "46b:L23",
+   "sefariaAt": "46b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "46b:L37",
+   "sefariaAt": "46b",
+   "ours": "",
+   "sefaria": "דאיתמר אית דגרס איתמר בלא דלת והדין עמהם דלא שייך המחלוקת לכאן כלל דאפילו למד דבאחותו מעות חוזרין היינו משום דאדם יודע כו וגמר ונתן לשם פקדון אבל היכא דאינו יודע אם יחולו אם לא שמא נתן לשם מתנה ועוד דאי גרסי דאיתמר קשה רב אדרב דלעיל פירש שלא רצה להעמידה כר אמי דמוקי לה אסיפא משום דסבר מעות מתנה והכא קאמר דחוזרין לכך נראה דגרסינן איתמר דמילתא באפיה נפשיה היא"
+  },
+  {
+   "at": "46b:L60",
+   "sefariaAt": "46b",
+   "ours": "",
+   "sefaria": "וקסבר בעהב נתקנה עיסתו כו מעיקרא אוקמא משום חורבא דכהן ולא אוקמא משום בעהב משום דכהן גופיה ידע אי מחיל אבל בעהב לא ידע דמחיל כהן תי"
+  },
+  {
+   "at": "46b:L68",
+   "sefariaAt": "46b",
+   "ours": "מהני",
+   "sefaria": ""
+  },
+  {
+   "at": "47a:L37",
+   "sefariaAt": "47a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "47b:L1",
+   "sefariaAt": "47b",
+   "ours": "אלא",
+   "sefaria": ""
+  },
+  {
+   "at": "47b:L1",
+   "sefariaAt": "47b",
+   "ours": "פי",
+   "sefaria": "פ"
+  },
+  {
+   "at": "48a:L1",
+   "sefariaAt": "48a",
+   "ours": "המוכר",
+   "sefaria": ""
+  },
+  {
+   "at": "48a:L18",
+   "sefariaAt": "48a",
+   "ours": "",
+   "sefaria": "שמין את הנייר ודוקא אליבא דרבנן אמרי דשמין את הנייר אבל לרמ אפי איכא בנייר שוה פרוטה אינה מקודשת דאמר עדי חתימה כרתי הקידושין ואת לרבנן אמאי שמין את הנייר אפילו כי ליכא בנייר שוה פרוטה מקודשת מספק כרבי אלעזר דאמר עדי מסירה כרתי ויל דלזה מהני אם היה בו שוה פרוטה מקודשת קידושין גמורין אבל אם אינו שוה פרוטה אינה מקודשת כי אם מספק להצריכה גט אם נשאת לאחר"
+  },
+  {
+   "at": "48a:L34..48a:L46",
+   "sefariaAt": "48b",
+   "ours": "שמין את הנייר ודוקא אליבא דרבנן אמרי דשמין את הנייר אבל לרמ אפי איכא בנייר שוה פרוטה אינה מקודשת דאמר עדי חתימה כרתי הקידושין ואת לרבנן אמאי שמין את הנייר אפילו כי ליכא בנייר שוה פרוטה מקודשת מספק כרבי אלעזר דאמר עדי מסירה כרתי ויל דלזה מהני אם היה בו שוה פרוטה מקודשת קידושין גמורין אבל אם אינו שוה פרוטה אינה מקודשת כי אם מספק להצריכה גט אם נשאת לאחר",
+   "sefaria": ""
+  },
+  {
+   "at": "48a:L55",
+   "sefariaAt": "48b",
+   "ours": "לכיפה",
+   "sefaria": ""
+  },
+  {
+   "at": "49a:L1",
+   "sefariaAt": "49a",
+   "ours": "שיכול",
+   "sefaria": ""
+  },
+  {
+   "at": "49a:L32",
+   "sefariaAt": "49a",
+   "ours": "כד",
+   "sefaria": "כדי"
+  },
+  {
+   "at": "49a:L35",
+   "sefariaAt": "49a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "49a:L39",
+   "sefariaAt": "49b",
+   "ours": "לבנות",
+   "sefaria": ""
+  },
+  {
+   "at": "49b:L27",
+   "sefariaAt": "49b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "49b:L42",
+   "sefariaAt": "50a",
+   "ours": "היה",
+   "sefaria": ""
+  },
+  {
+   "at": "50b:L1",
+   "sefariaAt": "50b",
+   "ours": "חוששין",
+   "sefaria": ""
+  },
+  {
+   "at": "50b:L5",
+   "sefariaAt": "50b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "50b:L66",
+   "sefariaAt": "50b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "50b:L67",
+   "sefariaAt": "50b",
+   "ours": "",
+   "sefaria": "יבמות"
+  },
+  {
+   "at": "50b:L68",
+   "sefariaAt": "50b",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "50b:L70",
+   "sefariaAt": "51a",
+   "ours": "קידושין",
+   "sefaria": ""
+  },
+  {
+   "at": "51a:L12",
+   "sefariaAt": "52a",
+   "ours": "האחד",
+   "sefaria": ""
+  },
+  {
+   "at": "51b:L17",
+   "sefariaAt": "52a",
+   "ours": "והילכתא",
+   "sefaria": ""
+  },
+  {
+   "at": "52a:L52",
+   "sefariaAt": "52a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "52b:L1",
+   "sefariaAt": "52a",
+   "ours": "והוא",
+   "sefaria": ""
+  },
+  {
+   "at": "52b:L15",
+   "sefariaAt": "52b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "53a:L1",
+   "sefariaAt": "53a",
+   "ours": "וסמיך",
+   "sefaria": ""
+  },
+  {
+   "at": "53b:L1",
+   "sefariaAt": "53b",
+   "ours": "איהו",
+   "sefaria": ""
+  },
+  {
+   "at": "53b:L29",
+   "sefariaAt": "53b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "53b:L31",
+   "sefariaAt": "53b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "53b:L53",
+   "sefariaAt": "53b",
+   "ours": "ה",
+   "sefaria": "היב"
+  },
+  {
+   "at": "54a:L1",
+   "sefariaAt": "54a",
+   "ours": "בכתנות",
+   "sefaria": ""
+  },
+  {
+   "at": "54a:L12",
+   "sefariaAt": "54a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "54b:L1",
+   "sefariaAt": "54b",
+   "ours": "תרי",
+   "sefaria": ""
+  },
+  {
+   "at": "54b:L28",
+   "sefariaAt": "54b",
+   "ours": "",
+   "sefaria": "לא אמרו אלא לענין אכילה הא דנקט אכילה לאו דוקא דהה אם היה שמן דהקדש והדליק בו הנר דמעל שהרי כילה אותם מן העולם ואת אכ אמאי מועלין בחדתין ויל דהתם נמי איירי ששקל כנגדן משקולות שנהנה מגוף השקלים והוי כמו אכילה ולא אתא אלא למעוטי הוצאה"
+  },
+  {
+   "at": "54b:L38",
+   "sefariaAt": "54b",
+   "ours": "תופס",
+   "sefaria": "תופש"
+  },
+  {
+   "at": "54b:L63",
+   "sefariaAt": "55a",
+   "ours": "אמר",
+   "sefaria": ""
+  },
+  {
+   "at": "55a:L40",
+   "sefariaAt": "55a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "55a:L68",
+   "sefariaAt": "55a",
+   "ours": "מתנותיהם",
+   "sefaria": ""
+  },
+  {
+   "at": "56a:L1",
+   "sefariaAt": "56a",
+   "ours": "ואם",
+   "sefaria": ""
+  },
+  {
+   "at": "56a:L40",
+   "sefariaAt": "56a",
+   "ours": "דמקח",
+   "sefaria": "שמקח"
+  },
+  {
+   "at": "56a:L57",
+   "sefariaAt": "56a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "56a:L61",
+   "sefariaAt": "56a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "56a:L69",
+   "sefariaAt": "56b",
+   "ours": "כשברח",
+   "sefaria": ""
+  },
+  {
+   "at": "56b:L68",
+   "sefariaAt": "56b",
+   "ours": "שם",
+   "sefaria": "פסחים"
+  },
+  {
+   "at": "56b:L74",
+   "sefariaAt": "57a",
+   "ours": "כפרה",
+   "sefaria": ""
+  },
+  {
+   "at": "57a:L28",
+   "sefariaAt": "57a",
+   "ours": "כא",
+   "sefaria": "כאג"
+  },
+  {
+   "at": "57a:L44",
+   "sefariaAt": "57a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "57a:L75",
+   "sefariaAt": "57b",
+   "ours": "הרי",
+   "sefaria": ""
+  },
+  {
+   "at": "58a:L1",
+   "sefariaAt": "58a",
+   "ours": "אלמא",
+   "sefaria": ""
+  },
+  {
+   "at": "58b:L1",
+   "sefariaAt": "58b",
+   "ours": "מימיו",
+   "sefaria": ""
+  },
+  {
+   "at": "58b:L4",
+   "sefariaAt": "58b",
+   "ours": "ד",
+   "sefaria": "דה"
+  },
+  {
+   "at": "58b:L11",
+   "sefariaAt": "58b",
+   "ours": "הדרן עלך האיש מקדש",
+   "sefaria": "מתני"
+  },
+  {
+   "at": "59a:L1",
+   "sefariaAt": "59a",
+   "ours": "לקדושי",
+   "sefaria": ""
+  },
+  {
+   "at": "59a:L2",
+   "sefariaAt": "59a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "59b:L1",
+   "sefariaAt": "59b",
+   "ours": "מיד",
+   "sefaria": ""
+  },
+  {
+   "at": "59b:L6",
+   "sefariaAt": "59b",
+   "ours": "יח",
+   "sefaria": "יחכז"
+  },
+  {
+   "at": "60a:L1",
+   "sefariaAt": "60a",
+   "ours": "",
+   "sefaria": "מאה תופסין בה פירוש דהא קונין ומשיירים שהרי המקדש רל מעכשיו יתחילו הקידושין ולאחר ל יום יגמרו ופי בקונטרס דליכא למימר דטעם דרבי יוחנן משום דקסבר דמספקא ליה אי הלשון משמע תנאה או חזרה דאכ לא שייך למימר ולמיתני לשון תופסין דהא אין קדושין תופסין אלא באחד מהן ואנן לא ידעינן הי נינהו ומספיקא צריך גט מכולהו ולישנא דתופסין משמע דסבירא ליה שיש בכולם צד קידושין ואם תאמר אמאי אמרי הכא דמקודשת והא אמר לעיל בפק קידושין דף ז האומר לאשה חצייך מקודשת לי אינה מקודשת ויש לומר דהתם היינו טעמא לפי שאין אשה מתקדשת לחצאין והוא שייר בגוף האשה אבל הכא לא שייר בגוף האשה כלום אלא גומרין כולם"
+  },
+  {
+   "at": "60a:L11",
+   "sefariaAt": "60a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "60a:L17",
+   "sefariaAt": "60a",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "60a:L34",
+   "sefariaAt": "60b",
+   "ours": "איכא",
+   "sefaria": ""
+  },
+  {
+   "at": "60b:L15",
+   "sefariaAt": "60b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "61a:L1",
+   "sefariaAt": "61a",
+   "ours": "הג",
+   "sefaria": ""
+  },
+  {
+   "at": "61a:L32",
+   "sefariaAt": "61a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "61b:L1",
+   "sefariaAt": "61b",
+   "ours": "",
+   "sefaria": "לא כתב ארץ כנען הא בתוככם בארץ גלעד פי בקונט דאם לא יעברו יטלו חלקם כפי המגיעם בארץ גלעד שנאחזו בה כבר והם סייעו אתכם לכבשה אבל בארץ כנען כלל וכלל לא שהרי לא סייעו לכבשה קא משמע לן דאעפכ יטלו וקשה וכי איזו סברא היא שישבו בבתיהם וירשו עם אחיהם שיצאו למלחמה ועוד דאינו דומה למשל דמייתי לכך נראה לרי לפרש דפשטיה דקרא הכי אם יעברו חלוצים בראשי הצבא להיות ראשונים במלחמה בשכר טובה זו שיעשו עם אחיהם תנתן להם ארץ הגלעד ואם לא יתאמצו יותר מאחיהם ונאחזו והכי נפרש דאי לא כתב בארץ כנען הא שאם לא יעברו חלוצים בראש המלחמה ולא יסייעו בכיבוש הארץ אלא כשאר שבטים כלל וכלל לא יטלו מארץ כנען קמשמע לן דאף על פי כן יטלו וקשה דהיכי תיסק אדעתיה שלא יטלו כלל בארץ כנען כיון שסייעו בכיבוש כמו אחרים ויל דסדא כיון שהוקצה ארץ כנען לשאר שבטים שהרי מאותה שעה ששאלו בני גד ובני ראובן ארץ גלעד נעשו כמו שסלקו עצמן מלחלוק בארץ כנען ונימא שאם לא יקיימו תנאם לא יהיה להם חלק בה קא משמע לן בארץ כנען לומר שיטלו חלקם כשאר שבטים כאן וכאן ואם תאמר לכתוב קרא בארץ כנען בלבד ולא נכתוב ונאחזו בתוככם וממילא ידענו כיון שנוטלים חלקם בארץ שהוקצה לשאר שבטים כש שיטלו חלקם בארץ גלעד שלא הוקצה לשאר שבטים ויל דאדרבה הא בארץ כנען שלא נתייפה כחם דין הוא שיטלו אבל בארץ גלעד שנתייפה כחם בה יקנסו ממנה ולא יקחו בה כלל לכך נכתבו שניהם בשלמא לרבי מאיר היינו דכתיב אז תנקה מאלתי אלא לר חנינא למה לי תימה מה ענין זה אצל מחלוקת והלא לא היה תנאי אלא בפירוש אמר שישבע לו שיקח אשה לבנו ממשפחתו ואם לא פירש הקרא תנקה מאלתי אם לא יתנו לך הייתי אומר שהיה עובר שבועה בין יתנו ובין לא יתנו אם לא היה מביא אשה ומה שפירש הקונטרס קשה להבין שהרי משמע מתוך פי שאם הלך אליעזר למשפחת אברהם והם לא ירצו ליתן לו שיהא מותר בבנות כנען וזה אינו דלפי זה סדא דרח בג איירי בעא ממה שאמר רמ לכן פרי בשלמא לר מאיר דלית ליה מכלל הן אתה שומע לאו אעפ שסברא הוא כשאדם מתנה עם חבירו אם תעשה זה אתן לך זה ואם לא תעשה לא אתן לך כמו כן כאן אעפ שהוא סברא שלא השביעו אלא על מנת שיתנו הוצרך לפרש אם לא יתנו תהיה נקי אבל לר חנינא דאזיל בתר סברא לפי דעת בעלי התנאים למה פירש אם לא יתנו לך פשיטא אם לא ירצו ליתן דיהיה נקי ולמהר יצחק נראה ששתי שבועות השביעו אחת שיקח אשה לבנו ממשפחתו ושבועה אחרת שאם לא יתנו לא תקח אשה מבנות כנען ודייק מדכתיב ונקית משבועתי זאת משמע שיש שבועה אחרת"
+  },
+  {
+   "at": "61b:L56",
+   "sefariaAt": "61b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "61b:L64",
+   "sefariaAt": "62a",
+   "ours": "בשלמא",
+   "sefaria": ""
+  },
+  {
+   "at": "62a:L18",
+   "sefariaAt": "62a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "62a:L21",
+   "sefariaAt": "62a",
+   "ours": "",
+   "sefaria": "הנקי"
+  },
+  {
+   "at": "62a:L39",
+   "sefariaAt": "62a",
+   "ours": "",
+   "sefaria": "תי בשלמא לרמ היינו דכתיב הוא יתחטא וגו ואם לא יתחטא תימה מה ענין זה למחלוקת אפילו לרמ למה לי והלא בהרבה מקומות כתיב ויקרא ידח ורחץ במים וטהר ולא הוצרך לומר ואם לא ירחץ לא יטהר ויל דלא דמי דהתם מילתא דפשיטא כיון דמצוה הוא שצוה הקבה אם לא עשה לא יצא אבל הכא משמע קצת שהוא לשון תנאי מדכתיב הוא יתחטא והוי כאילו כתיב אם יתחטא בו יטהר ולא כתיב ויתחטא ויטהר ואז הוי ציווי כמו ורחץ וטהר"
+  },
+  {
+   "at": "62a:L72",
+   "sefariaAt": "62b",
+   "ours": "גר",
+   "sefaria": ""
+  },
+  {
+   "at": "62b:L59",
+   "sefariaAt": "62b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "62b:L70",
+   "sefariaAt": "62b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "62b:L72",
+   "sefariaAt": "63a",
+   "ours": "כגון",
+   "sefaria": ""
+  },
+  {
+   "at": "63a:L55",
+   "sefariaAt": "63a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "63a:L58",
+   "sefariaAt": "63a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "63b:L1",
+   "sefariaAt": "63b",
+   "ours": "אלא",
+   "sefaria": ""
+  },
+  {
+   "at": "63b:L24",
+   "sefariaAt": "63b",
+   "ours": "",
+   "sefaria": "אלא עמ שישתוק אבא פירש בקונטרס שישתוק בשעת שמיעה ואין לפרש שישתוק לעולם דאכ היינו שלא ימחה דבסמוך והיכי אמר בהם רצה האב מקודשת והרי שמא ימחה אחכ ויבטל הקידושין אלא שמ שישתוק בשעת שמיעה קאמר והפ דמתני רצה האב כלומר ששתק בשעת שמיעה מקודשת לא רצה האב אלא מיחה אינה מקודשת מת האב מקודשת פי מת האב קודם השמיעה דאין לומר אחר השמיעה ושתק ולא מיחה דאין זה חידוש ואת מאחר דמת קודם השמיעה היאך היא מקודשת דלמא אי הוה שמע הוה מוחה ויל דיש לנו לדון דעתו שלא ימחה ואת אם כן מאי פריך והא לא אמר אין אמאי לא אמרי דעתו היה לומר אין אם הוה שמע כדצריכינן למימר גבי שתיקה כדפי ואומר רמ דיש לחלק בין היכא דמחוסר אמירה להיכא דלא מחוסר אלא שתיקה"
+  },
+  {
+   "at": "64a:L1",
+   "sefariaAt": "63b",
+   "ours": "ריבוי",
+   "sefaria": ""
+  },
+  {
+   "at": "64b:L1",
+   "sefariaAt": "64b",
+   "ours": "רבי",
+   "sefaria": ""
+  },
+  {
+   "at": "64b:L2",
+   "sefariaAt": "64b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "64b:L29",
+   "sefariaAt": "64b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "64b:L38",
+   "sefariaAt": "65a",
+   "ours": "ואם",
+   "sefaria": ""
+  },
+  {
+   "at": "65a:L11",
+   "sefariaAt": "65b",
+   "ours": "לא",
+   "sefaria": ""
+  },
+  {
+   "at": "65b:L20",
+   "sefariaAt": "65b",
+   "ours": "ד",
+   "sefaria": "דכג"
+  },
+  {
+   "at": "66a:L1",
+   "sefariaAt": "65b",
+   "ours": "מנסך",
+   "sefaria": ""
+  },
+  {
+   "at": "66a:L33",
+   "sefariaAt": "66a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "66a:L39",
+   "sefariaAt": "66a",
+   "ours": "כח",
+   "sefaria": "כחלח"
+  },
+  {
+   "at": "66a:L64",
+   "sefariaAt": "66b",
+   "ours": "אמר",
+   "sefaria": ""
+  },
+  {
+   "at": "67a:L1",
+   "sefariaAt": "67a",
+   "ours": "מתני",
+   "sefaria": ""
+  },
+  {
+   "at": "67a:L3",
+   "sefariaAt": "67a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "67a:L45",
+   "sefariaAt": "67a",
+   "ours": "כג",
+   "sefaria": "כגט"
+  },
+  {
+   "at": "67a:L58",
+   "sefariaAt": "67a",
+   "ours": "",
+   "sefaria": "הא מני ר דוסתאי דאמר בנות ישראל כו ואת אמאי לא משני תנא כל מקום לאתויי כדאמרינן על ישראל שנשא חללה ויש לומר דאכ מצינו למיפרך ונתנייה בהדיא ולא מצי נמי לשנויי משום דלא מתני לה דהיכי נתנייה כדאמרינן בסמוך דהא ודאי מצי למיתני במתניתין כהנת שנשאת לכהן וללוי ולישראל ולחלל שהרי לא הוזהרו כשרות לינשא לפסולים והרי חלל שנשא בת ישראל והולד הולך אחר הזכר פירוש שהוא חלל כמו אביו ואת מאי פריך מה דהבן פסול לאו משום דאזלינן בתר הזכר לחודיה אלא משום דנקבה פגומה שהיא אמו שהזכר פוסלה בביאתו והוי חללה ויש לומר דעכ פסולו של בן לאו משום פסול דנקבה הוא דהא ישראל שנשא חללה יוכיח שבתו כשרה לכהונה ואף על גב שאמה פסולה אם כן משמע דאזלינן דוקא בתר הזכר לכן פריך שפיר"
+  },
+  {
+   "at": "67a:L67",
+   "sefariaAt": "67b",
+   "ours": "מנא",
+   "sefaria": ""
+  },
+  {
+   "at": "67b:L27",
+   "sefariaAt": "68a",
+   "ours": "הכל",
+   "sefaria": ""
+  },
+  {
+   "at": "68a:L41",
+   "sefariaAt": "68a",
+   "ours": "שם",
+   "sefaria": "יבמות"
+  },
+  {
+   "at": "68b:L1",
+   "sefariaAt": "68b",
+   "ours": "ולדה",
+   "sefaria": ""
+  },
+  {
+   "at": "68b:L6",
+   "sefariaAt": "68b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "68b:L28",
+   "sefariaAt": "68b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "69a:L1",
+   "sefariaAt": "69a",
+   "ours": "אלא",
+   "sefaria": ""
+  },
+  {
+   "at": "69a:L7",
+   "sefariaAt": "69a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "69a:L9",
+   "sefariaAt": "69b",
+   "ours": "הדרן עלך האומר",
+   "sefaria": ""
+  },
+  {
+   "at": "69b:L18",
+   "sefariaAt": "70b",
+   "ours": "אין",
+   "sefaria": ""
+  },
+  {
+   "at": "71a:L1",
+   "sefariaAt": "70b",
+   "ours": "יותר",
+   "sefaria": ""
+  },
+  {
+   "at": "71a:L7",
+   "sefariaAt": "70b",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "71a:L11",
+   "sefariaAt": "70b",
+   "ours": "מא",
+   "sefaria": "מלכים א"
+  },
+  {
+   "at": "71a:L20",
+   "sefariaAt": "71b",
+   "ours": "כאן",
+   "sefaria": ""
+  },
+  {
+   "at": "72a:L1",
+   "sefariaAt": "72a",
+   "ours": "להך",
+   "sefaria": ""
+  },
+  {
+   "at": "72b:L1",
+   "sefariaAt": "72b",
+   "ours": "היום",
+   "sefaria": ""
+  },
+  {
+   "at": "72b:L13",
+   "sefariaAt": "73a",
+   "ours": "וחד",
+   "sefaria": ""
+  },
+  {
+   "at": "73a:L18",
+   "sefariaAt": "73a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "73a:L34",
+   "sefariaAt": "73b",
+   "ours": "בדא",
+   "sefaria": ""
+  },
+  {
+   "at": "74a:L1",
+   "sefariaAt": "74a",
+   "ours": "שודא",
+   "sefaria": ""
+  },
+  {
+   "at": "74a:L19",
+   "sefariaAt": "74a",
+   "ours": "טו",
+   "sefaria": "טוא"
+  },
+  {
+   "at": "74a:L56",
+   "sefariaAt": "74a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "74a:L72",
+   "sefariaAt": "74b",
+   "ours": "הכי",
+   "sefaria": ""
+  },
+  {
+   "at": "74b:L58",
+   "sefariaAt": "74b",
+   "ours": "ושניהם",
+   "sefaria": "דתק סבר ממזר מאחותו הוי ממזר ואם תאמר היכי משתמע פלוגתייהו ממתני ופירש הקונטרס דהק כל הנולדים מאיסור ערוה ממזרים הם ומותרים לבא זה בזה בני חייבי כריתות בבני חייבי מיתות עכל ולא נהירא דדוחק הוא לכך פרי דהק כל האסורין לבא בקהל שאפילו קידושין אין תופסין בהם כגון חייבי כריתות מותרין לבא זה בזה כלומר כל שבא מאיסור תפיסת הקידושין דהיינו בני חייבי כריתות וחייבי מיתות דאין קידושין תופסין בהם כולן מותרין לבא זה בזה דקסבר יש ממזר מכל דבר דלא תפסי קידושין מאי קא משמע לן תנינא כו ר יהושע אומר כל שחייבין עליו מיתת בית דין ופירושו כמו תנינא חדא זימנא דלעיל דאבא שאול דהוה ליה למיתנייא התם גבי מילתא דר יהושע וכן היה ר יהודה אומר כדבריו ואת אמאי איצטריך למיפרך תנינא ליפרך דר יהודה אדר יהודה דהכא קאמר ר יהודה דאין ממזר אלא מחייבי מיתות בד ובמסכת יבמות דף מט קאמר לא יגלה כנף אביו איירי באנוסת אביו שהיא בלאו וסמיך ליה לא יבא ממזר משמע שממזר הוה אפי מחייבי לאוין דהא ר יהודה נמי דריש סמוכים במשנה תורה ויל דר יהודה סבר התם דאשת אב דכתיב בין לא יקח ובין לא יגלה הוי מיותר דהשתא אנוסת אביו לא יקח כדכתיב לא יגלה כנף אביו אשתו מיבעיא ואכ למידרשיה ולומר דלא יבא ממזר דוקא מאשת אביו ולימא הכי מלא יקח עד לא יגלה דהיינו אשת אביו הוי ממזר טפי לא הוי ממזר"
+  },
+  {
+   "at": "75a:L24",
+   "sefariaAt": "75a",
+   "ours": "",
+   "sefaria": "ושניהם לא למדוה אלא מכג באלמנה ואת מאי קאמר דלמדוה מכג והא עיקר דרשה נפקא לן בפ אלמנה לכהג יבמות דף סח מכי תהיה לאיש זר דכיון שנבעלה לפסול לה פסלה ויל דהק דלא תיקשי להו מכהג באלמנה דמצינו למילף מיניה למר כדאית ליה ולמר כדאית ליה כדמפרש גמרא בסמוך וכן צריך לומר בריש מסכת נדה דף ג גבי שניהם לא למדוה אלא מסוטה"
+  },
+  {
+   "at": "75a:L27",
+   "sefariaAt": "75a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "75a:L36",
+   "sefariaAt": "75b",
+   "ours": "ורבי",
+   "sefaria": ""
+  },
+  {
+   "at": "75b:L14",
+   "sefariaAt": "75b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "75b:L39",
+   "sefariaAt": "75b",
+   "ours": "כג",
+   "sefaria": "כגיח"
+  },
+  {
+   "at": "75b:L42",
+   "sefariaAt": "75b",
+   "ours": "לח",
+   "sefaria": "לחכד"
+  },
+  {
+   "at": "75b:L45",
+   "sefariaAt": "75b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "75b:L46",
+   "sefariaAt": "75b",
+   "ours": "ז",
+   "sefaria": "זג"
+  },
+  {
+   "at": "75b:L47",
+   "sefariaAt": "75b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "75b:L49",
+   "sefariaAt": "75b",
+   "ours": "היה",
+   "sefaria": "הוה"
+  },
+  {
+   "at": "75b:L57",
+   "sefariaAt": "75b",
+   "ours": "שם",
+   "sefaria": "יבמות"
+  },
+  {
+   "at": "75b:L57",
+   "sefariaAt": "75b",
+   "ours": "דפריך",
+   "sefaria": "דך"
+  },
+  {
+   "at": "76a:L1",
+   "sefariaAt": "76a",
+   "ours": "מצת",
+   "sefaria": ""
+  },
+  {
+   "at": "76a:L50",
+   "sefariaAt": "76a",
+   "ours": "א",
+   "sefaria": ""
+  },
+  {
+   "at": "76a:L56",
+   "sefariaAt": "76b",
+   "ours": "אין",
+   "sefaria": ""
+  },
+  {
+   "at": "77a:L1",
+   "sefariaAt": "77a",
+   "ours": "וכת",
+   "sefaria": ""
+  },
+  {
+   "at": "77a:L8",
+   "sefariaAt": "77b",
+   "ours": "הרי",
+   "sefaria": ""
+  },
+  {
+   "at": "78a:L1",
+   "sefariaAt": "78a",
+   "ours": "מט",
+   "sefaria": ""
+  },
+  {
+   "at": "78a:L31",
+   "sefariaAt": "78b",
+   "ours": "האי",
+   "sefaria": ""
+  },
+  {
+   "at": "78b:L42",
+   "sefariaAt": "78b",
+   "ours": "שם",
+   "sefaria": "גיטין"
+  },
+  {
+   "at": "78b:L62",
+   "sefariaAt": "79a",
+   "ours": "קידשה",
+   "sefaria": ""
+  },
+  {
+   "at": "79a:L28",
+   "sefariaAt": "79a",
+   "ours": "",
+   "sefaria": "אדרבה העמד מקוה על חזקתו ואימר לא חסר לשון אדרבה קשה דהלל לחומרא ומיהו הכא איכא לפרושי היכי שרפינן עלה קדשים אבל גבי יין לקמן אין שייך ליישב כך תי"
+  },
+  {
+   "at": "79a:L36..79a:L41",
+   "sefariaAt": "79b",
+   "ours": "אדרבה העמד מקוה על חזקתו ואימר לא חסר לשון אדרבה קשה דהלל לחומרא ומיהו הכא איכא לפרושי היכי שרפינן עלה קדשים אבל גבי יין לקמן אין שייך ליישב כך תי והן",
+   "sefaria": ""
+  },
+  {
+   "at": "79b:L17",
+   "sefariaAt": "79b",
+   "ours": "",
+   "sefaria": "במכחשתו"
+  },
+  {
+   "at": "80a:L1",
+   "sefariaAt": "80a",
+   "ours": "לא",
+   "sefaria": ""
+  },
+  {
+   "at": "80a:L7",
+   "sefariaAt": "80a",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "80b:L1",
+   "sefariaAt": "80b",
+   "ours": "רבי",
+   "sefaria": ""
+  },
+  {
+   "at": "80b:L16",
+   "sefariaAt": "80b",
+   "ours": "ב",
+   "sefaria": ""
+  },
+  {
+   "at": "80b:L39",
+   "sefariaAt": "80b",
+   "ours": "ג",
+   "sefaria": ""
+  },
+  {
+   "at": "80b:L58",
+   "sefariaAt": "81a",
+   "ours": "מלקין",
+   "sefaria": ""
+  },
+  {
+   "at": "81a:L33",
+   "sefariaAt": "81a",
+   "ours": "ה",
+   "sefaria": ""
+  },
+  {
+   "at": "81b:L1",
+   "sefariaAt": "81b",
+   "ours": "אביי",
+   "sefaria": ""
+  },
+  {
+   "at": "81b:L3",
+   "sefariaAt": "81b",
+   "ours": "ז",
+   "sefaria": ""
+  },
+  {
+   "at": "81b:L4",
+   "sefariaAt": "81b",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "81b:L7",
+   "sefariaAt": "82a",
+   "ours": "הכל",
+   "sefaria": ""
+  },
+  {
+   "at": "82a:L5",
+   "sefariaAt": "82a",
+   "ours": "ישעיה מ",
+   "sefaria": "ישעיהו מל ולא ירעה בהמה מפני שיש לו תאוה יותר מאיש אחר שנשא אשה"
+  },
+  {
+   "at": "82a:L11",
+   "sefariaAt": "82a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "82a:L16",
+   "sefariaAt": "82a",
+   "ours": "",
+   "sefaria": "קידושין"
+  },
+  {
+   "at": "82a:L22",
+   "sefariaAt": "end",
+   "ours": "הדרן עלך עשרה יוחסין",
    "sefaria": ""
   }
  ]

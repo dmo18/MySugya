@@ -252,7 +252,9 @@ test.describe('Vilna layout', () => {
       for (const d of DAF_INDEX) {
         for (const s of ((DAF_CONTENT[d.id] || {}).sugyot || [])) {
           for (const l of (s.lines || []).filter(Boolean)) {
-            if (/^מתני[׳'’]/.test(bare(l.he))) inMishnah = true; // not מתניתין, a Gemara word
+            // Not מתניתין, a Gemara word. A chapter opens its Mishnah with no
+            // Hebrew heading; the English carries it.
+            if (/^מתני[׳'’]/.test(bare(l.he)) || /^MISHNA:/.test(bare(l.en || ''))) inMishnah = true;
             if (/^גמ[׳'’]/.test(bare(l.he))) inMishnah = false;
             if (inMishnah !== null && (l.kind === 'mishna') !== inMishnah) bad.push(l.id);
           }

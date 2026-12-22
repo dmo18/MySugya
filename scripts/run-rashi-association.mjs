@@ -17,6 +17,9 @@
  *   node scripts/run-rashi-association.mjs --exhaustive-corpus  # reserved for closure /
  *                                                                # a sharded workflow; not
  *                                                                # part of default CI
+ *   node scripts/run-rashi-association.mjs --module kiddushin --every-page
+ *                                                                # every page of the module,
+ *                                                                # in the browser too
  *
  * Default target daf is 2a: it has real multi-link and Mishnah associations
  * (9 multi-link, 13 Mishnah entries as of VERSION 15.98), so the default run
@@ -49,6 +52,8 @@ function parseArgs(argv) {
       opts.mode = 'corpus';
     } else if (argv[i] === '--exhaustive-corpus') {
       opts.mode = 'exhaustive-corpus';
+    } else if (argv[i] === '--every-page') {
+      opts.mode = 'every-page';
     } else if (argv[i] === '--module' && argv[i + 1]) {
       opts.module = argv[++i];
     }
@@ -60,6 +65,7 @@ function auditArgsFor(opts) {
   switch (opts.mode) {
     case 'range': return ['--range-from', opts.from, '--range-to', opts.to];
     case 'corpus': return ['--corpus'];
+    case 'every-page':
     case 'exhaustive-corpus': return ['--exhaustive-corpus'];
     default: return ['--target', opts.target];
   }

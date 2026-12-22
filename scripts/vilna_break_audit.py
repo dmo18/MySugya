@@ -115,7 +115,33 @@ def load_segments(module):
     return json.loads(r.stdout)
 
 
-def audit_daf(daf, segs, printed, breaks_despite_label=False):
+def load_settled(module):
+    """Rulings on words the program cannot place by itself, one list per module.
+
+    modules/<module>/assets/print_placements.json: {"placements": [{"daf",
+    "words": the segment's words, "print": the printed words they stand
+    against, "lines": the printed line of each word, "reason"}]}. A ruling
+    counts only for exactly these words at exactly this place, and only for a
+    line between the printed lines around them."""
+    path = ROOT / 'modules' / module / 'assets' / 'print_placements.json'
+    if not path.exists():
+        return []
+    rows = json.loads(path.read_text(encoding='utf-8'))['placements']
+    for r in rows:
+        if len(r['lines']) != len(r['words'].split()) or not r.get('reason'):
+            sys.exit(f"ERROR: print_placements.json: bad entry for {r.get('daf')}")
+    return rows
+
+
+def settled_lines(settled, daf, words, toks, prev, nxt):
+    for r in settled:
+        if r['daf'] == daf and r['words'] == ' '.join(words) and r['print'] == ' '.join(toks):
+            if r['lines'] == sorted(r['lines']) and prev <= r['lines'][0] and r['lines'][-1] <= nxt:
+                return r['lines']
+    return None
+
+
+def audit_daf(daf, segs, printed, breaks_despite_label=False, settled=()):
     """Returns (changes, flags). changes: list of (segment, new_he, notes).
 
     breaks_despite_label: also check the internal breaks of a segment whose
@@ -173,6 +199,10 @@ def audit_daf(daf, segs, printed, breaks_despite_label=False):
         if near is not None:
             for k, i in enumerate(near):
                 amap[a1 + k] = Tline[b1 + i]
+            continue
+        ruled = settled_lines(settled, daf, A[a1:a2], T[b1:b2], prev, nxt)
+        if ruled is not None:
+            amap[a1:a2] = ruled
             continue
         for k in range(a1, a2):
             if amap[k] is None:

@@ -35,7 +35,11 @@ EN_CORRECTIONS_JSON = ROOT / "assets" / "en_corrections.json"  # owner-approved 
 RULING_HOLDS_JSON = ROOT / "assets" / "ruling_holds.json"  # audited rulings withheld from display
 TALMUDDEV_DIR = ROOT / "assets" / "talmuddev"
 
-ENRICHED = ["42a", "42b", "43a", "43b", "44a", "44b"]  # the only daf in scope (owner request 2026-12-22); extend here to add more
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pages import TRACTATE, is_whole, page_list, runs  # noqa: E402
+
+ENRICHED = page_list()  # one file per page in assets/pages
+SPAN = ", ".join(a if a == b else f"{a}-{b}" for a, b in runs(ENRICHED))
 
 HE_RE  = re.compile(r'\bhe\s*:\s*"((?:[^"\\]|\\.)*)"')
 EN_RE  = re.compile(r'\ben\s*:\s*"((?:[^"\\]|\\.)*)"')
@@ -506,8 +510,8 @@ def main():
         "seder": "Nashim",
         "schemaVersion": schema_version,
         "sourceEdition": "Vilna / Sefaria / talmud.dev",
-        "dafRange": {"first": "42a", "last": "44b"},
-        "totalDaf": 6,
+        "dafRange": {"first": ENRICHED[0], "last": ENRICHED[-1]},
+        "totalDaf": len(ENRICHED),
         "fullyStructured": ENRICHED,
     }
 
@@ -519,7 +523,7 @@ def main():
     out.append("   Source line layer: source_store.js (verbatim he/en, Vilna-aligned).")
     out.append("   Learning layer:    assets/learning/kiddushin/<daf>.learning.json")
     out.append("   ============================================ */")
-    out.append("// Tractate Kiddushin, partial module: 42a-44b only, all in chapter 2 (HaIsh Mekadesh)")
+    out.append(f"// Tractate Kiddushin, {'whole tractate' if is_whole() else 'partial module'}: {SPAN}")
     # DATA_VERSION is this module's data-layer version, independent from the
     # platform VERSION in repo root unless policy changes; it is not synced
     # by scripts/sync_version.py and has no required relationship to it.
@@ -546,13 +550,38 @@ def main():
     OUT_JS.write_text("\n".join(out))
     print(f"wrote {OUT_JS.name} (v{version}, enriched: {', '.join(ENRICHED)})")
 
-    # Generate coverage.json
+    # Generate coverage.json, and the page range in module.json and manifest.js
     generate_coverage(version)
+    write_page_range()
+
+
+def write_page_range() -> None:
+    """Keep the two hand-written descriptors at the pages the module holds."""
+    first, last, total = ENRICHED[0], ENRICHED[-1], len(ENRICHED)
+    path = ROOT / "module.json"
+    text = path.read_text(encoding="utf-8")
+    new = re.sub(r'"dafRange": \{[^}]*\}', f'"dafRange": {{ "first": "{first}", "last": "{last}" }}', text, count=1)
+    new = re.sub(r'"totalDaf": \d+', f'"totalDaf": {total}', new, count=1)
+    if new != text:
+        path.write_text(new, encoding="utf-8")
+    # In manifest.js a tractate that is not whole also lists its runs of pages,
+    # so the app never offers a page that is not here.
+    path = ROOT.parent.parent / "manifest.js"
+    text = path.read_text(encoding="utf-8")
+    at = text.index('id: "kiddushin"')
+    end = text.index("  }", text.index("dataVersion", at))
+    block = re.sub(r"\n    (?:partial|runs): [^\n]*", "", text[at:end])
+    block = re.sub(r"dafRange: \{[^}]*\}", f'dafRange: {{ first: "{first}", last: "{last}" }}', block)
+    extra = ("" if is_whole() else "\n    partial: true,\n    runs: ["
+             + ", ".join(f'["{a}", "{b}"]' for a, b in runs(ENRICHED)) + "],")
+    block = re.sub(r"totalDaf: \d+,", f"totalDaf: {total},{extra}", block)
+    if text[:at] + block + text[end:] != text:
+        path.write_text(text[:at] + block + text[end:], encoding="utf-8")
 
 
 def generate_coverage(version: str) -> None:
     """Emit coverage.json summarizing enrichment progress."""
-    TOTAL_DAF = 6  # Kiddushin 42a-44b, the declared scope
+    TOTAL_DAF = len(TRACTATE)
     sugya_count = 0
     rashi_count = 0
 

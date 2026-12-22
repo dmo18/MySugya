@@ -339,6 +339,42 @@ Review-status stamp updates (top-level review block and sugyot[*].review) after 
 - stop conditions:
   - any change outside the mutable path set would be needed
 
+## module-page-addition
+
+Add finished pages to a partial tractate, any number in one PR, each complete: page file, write-up with Rashi English and links, English corrections, topic line, certificates and assurance record. scripts/check_module_pages.py refuses any change to a page readers already have, any added page that is not MEASURED with every topic, and any row in a shared list that is not for an added page. The printed text must be on the base branch already. A known finding may be listed only when that exact row is in verification/<module>/approved_page_findings.json on the base branch, the list the owner approved. Built by scripts/measured_pr.py batch.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: 1
+- allowed files: VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, .worker-manifest.json, manifest.js, modules/<module>/assets/pages/<daf>.json, modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/assets/en_corrections.json, modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, modules/<module>/module.json, verification/<module>/daf_topics.json, verification/<module>/rashi_lemma_exceptions.json, docs/reports/data/<module>-semantic-certifications.json, docs/reports/data/semantic-assurance/<module>/*, docs/reports/sefaria-english-check-<module>-*.md, docs/reports/data/sefaria-english-check-<module>-*/*, docs/reports/data/daf-topic-lines-*/*
+- allowlist policy: forbidden; structure policy: not-applicable
+- required validators: validate:offline:<module>
+- stop conditions:
+  - a stored letter of the printed text looks wrong
+  - a page readers already have would need to change
+  - a known finding would be listed that the owner has not approved
+
+## module-source-extension
+
+Store the printed text and outside witnesses of pages a partial tractate does not show readers yet, with the tooling, CI and docs changes that needs, in one PR (the owner asked for the whole of Kiddushin, 2026-12-22). scripts/check_module_pages.py proves that no page is added, no stored file of the module is changed or removed, and the built data of every page readers have is the same value for value. The recorded commentary differences of a page that is not shown yet may be listed; every other known-finding rule stays.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: n/a
+- allowed files: docs/*, scripts/*, shared/*, .github/workflows/*, githooks/*, package.json, package-lock.json, VERSION, README.md, CLAUDE.md, SOURCES.md, tests/*, playwright.config.js, .gitignore, .worker-manifest.json, .worker-queue.json, verification/*, app.jsx, tweaks-panel.jsx, index.html, styles.css, manifest.js, modules/<module>/assets/talmuddev/*, modules/<module>/assets/tosafot/*, modules/<module>/assets/daftexts/*, modules/<module>/assets/literal_en/*, modules/<module>/assets/pages/*, modules/<module>/assets/print_placements.json, modules/<module>/scripts/*, modules/<module>/module.json, modules/<module>/MODULE.md, modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json
+- allowlist policy: restructure-with-env; structure policy: not-applicable
+- required validators: validate:offline:<module>, validate:offline:yoma
+- stop conditions:
+  - any existing gate would be weakened
+  - a source line cannot be placed on its printed line
+  - a known-finding exception would be needed
+
 ## nekudot
 
 Nekudot/vowelization correctness work on Rashi he fields. PAUSED: not yet authorized; requires its own validator design first. bounded-implementation-worker role only when unpaused.
