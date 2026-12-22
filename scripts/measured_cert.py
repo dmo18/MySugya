@@ -1297,6 +1297,17 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
                 continue  # the adjudicator found the clean text right: a planted catch, not a real finding
             if owner and not (ind.get("verdict") == "CONFIRMED" and ind.get("ownerLayer") is True):
                 owner = False  # the adjudicator did not confirm it is Sefaria's English, so it counts in full
+            elif (not owner and ruling.get("verdict") == "CONFIRMED" and f.get("severity") not in BLOCKING
+                  and ruling.get("severity", f.get("severity")) not in BLOCKING
+                  and ind.get("verdict") == "CONFIRMED" and ind.get("ownerLayer") is True
+                  and ind.get("severity") in BLOCKING and owner_layer_finding(f, packet)):
+                # A reviewer S3 on Sefaria's English that the lead left at S3
+                # and the independent adjudicator raised to S1 or S2 with
+                # ownerLayer true is in the owner's layer like any other: it
+                # is flagged for the owner, not counted against the page
+                # (Yoma 30a, 2026-12-22). The lead still cannot raise an S3
+                # into this class.
+                owner = True
             ruling = dict(ind, severity=ind.get("severity", f.get("severity")))
         if v12 and ruling["verdict"] == "REJECTED" and f.get("severity") in BLOCKING:
             counts["rejectedBlocking"] = counts.get("rejectedBlocking", 0) + 1

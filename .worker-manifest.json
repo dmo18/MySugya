@@ -1,14 +1,7 @@
 {
- "type": "tractate-onboarding",
- "module": "kiddushin",
- "targets": [
-  "42a",
-  "42b",
-  "43a",
-  "43b",
-  "44a",
-  "44b"
- ],
+ "type": "docs-tooling",
+ "module": "yoma",
+ "targets": [],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
@@ -22,6 +15,10 @@
   "docs/*",
   "scripts/*",
   "shared/*",
+  "modules/*/module.json",
+  "modules/<module>/scripts/*.py",
+  "modules/<module>/scripts/allowlists/*",
+  "modules/<module>/MODULE.md",
   ".github/workflows/*",
   "githooks/*",
   "package.json",
@@ -41,17 +38,19 @@
   "index.html",
   "styles.css",
   "manifest.js",
-  "modules/<module>/*"
+  "modules/<module>/scripts/*"
  ],
  "allowedJsonPaths": [],
  "forbiddenFiles": [
-  "modules/<any module already on the base branch>/*"
+  "modules/yoma/assets/learning/*",
+  "modules/yoma/assets/talmuddev/*",
+  "modules/yoma/assets/daftexts/*",
+  "modules/yoma/source_store.js"
  ],
  "allowlistPolicy": "restructure-with-env",
  "structurePolicy": "not-applicable",
  "requiredValidators": [
-  "validate:offline:yoma",
-  "validate:offline:<module>"
+  "validate:offline:yoma"
  ],
  "generationCommands": [],
  "buildTestCommands": [
@@ -62,13 +61,12 @@
  ],
  "escalationTriggers": [
   "any existing gate would be weakened",
-  "a source line cannot be placed on its printed line",
-  "a known-finding exception would be needed"
+  "workflow permission changes would be needed"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
  "migrationKinds": [],
- "purpose": "Add Kiddushin 42a to 44b"
+ "purpose": "measured_cert.py: an owner-layer S2 raised by the independent adjudicator is flagged for the owner"
 }
