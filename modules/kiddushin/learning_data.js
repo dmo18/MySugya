@@ -1485,13 +1485,13 @@ const DAF_CONTENT = {
           endVilnaLine: 2
         },
         display: {
-          title: "What is left for the orphans to protest?",
-          whats: "The Gemara explains that one ruling speaks of a case where they erred and the other of a case where they did not err. This raises a question: if they did not err, what does it mean that the orphans can protest? The answer is that they can protest about the locations. Rashi gives an example: a brother whose portion fell in the south says that a portion in the north suits him better, because he has a field next to it that came to him from his mother.",
+          title: "What is left to protest?",
+          whats: "The Gemara explains that one ruling speaks of a case where they erred and the other of a case where they did not err. This raises a question: if they did not err, what does it mean that they can protest? The answer is that they can protest about the locations. Rashi gives an example: a brother whose portion fell in the south says that a portion in the north suits him better, because he has a field next to it that came to him from his mother.",
           hint: "If the division was accurate, what could an heir still object to?"
         },
         learning: {
           learnerQuestion: "How can there be a protest against a division in which no error was made?",
-          coreTension: "The answer places one ruling in a case with no error. But if nothing was wrong with the division, it is hard to see what the orphans' protest would be about.",
+          coreTension: "The answer places one ruling in a case with no error. But if nothing was wrong with the division, it is hard to see what the protest would be about.",
           coreMove: "The Gemara shifts the protest from the amount to the place: the portions can be correct, and an heir can still object to where his portion lies.",
           resolution: "One ruling is about a case with an error and the other about a case without one, and where there was no error the protest is about the locations.",
           takeaway: {
@@ -1582,7 +1582,7 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "According to the Gemara, what can orphans protest when no error was made in the division?",
+            question: "According to the Gemara, what can they protest when no error was made in the division?",
             answer: "The locations of the portions.",
             sourceRefs: [
               {
@@ -1725,7 +1725,7 @@ const DAF_CONTENT = {
             id: "step-04",
             type: "proof",
             label: "The mishna on the judges' appraisal",
-            speaker: "Mishnah, cited by the Gemara",
+            speaker: "Rava, citing a mishna",
             text: "If the judges went a sixth too low or a sixth too high, their sale is void; Rabban Shimon ben Gamliel says that their sale stands. Rashi explains that Rava follows Rabban Shimon ben Gamliel.",
             sourceRefs: [
               {
@@ -1934,7 +1934,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042b-l20",
-                vilnaLine: 20,
+                vilnaLine: 21,
                 note: "Sending a fire"
               },
               {
@@ -2084,7 +2084,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "kiddushin-042b-l39",
-                vilnaLine: 41,
+                vilnaLine: 42,
                 note: "Why is the verse needed?"
               },
               {
@@ -2131,11 +2131,6 @@ const DAF_CONTENT = {
             daf: "43a",
             sugyaId: "kiddushin-043a-s01",
             reason: "It continues the question according to Beit Shammai."
-          },
-          {
-            daf: "43a",
-            sugyaId: "kiddushin-043a-s02",
-            reason: "It discusses a sender's liability when he tells his agent to kill."
           },
           {
             daf: "42a",
