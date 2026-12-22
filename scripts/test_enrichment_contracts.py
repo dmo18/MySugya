@@ -670,6 +670,13 @@ check("15b. an unresolvable --compare-ref fails closed (nonzero exit, clear erro
       r5.returncode != 0 and "could not be resolved" in (r5.stdout + r5.stderr),
       (r5.stdout + r5.stderr)[-500:])
 
+# git's empty tree: a ref that resolves and holds no module at all.
+EMPTY_TREE = "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
+check("15c. a module absent at a ref that resolves is compared with an empty reference",
+      V.load_ref_occurrences("yoma", EMPTY_TREE) == ({}, {}))
+check("15d. against an empty reference every violation is a regression",
+      any("NEW regression" in p for p in V.compare_to_merge_base(cur_new_h_occ, {})))
+
 if FAILED:
     print("\n%d check(s) failed: %s" % (len(FAILED), FAILED))
     sys.exit(1)
