@@ -91,7 +91,7 @@ def local_segments_for(daf):
         return []
     out = []
     seen = set()
-    pat = re.compile(r'id:\s*"(yoma-[0-9]+[ab]-l[0-9]+[ab]?)",\s*kind:\s*"(gemara|mishna)",\s*he:\s*"((?:[^"\\]|\\.)*)",\s*\n?\s*vilna_line:\s*(\d+)')
+    pat = re.compile(r'id:\s*"(yoma-[0-9]+[ab]-l[0-9]+[a-z]?)",\s*kind:\s*"(gemara|mishna)",\s*he:\s*"((?:[^"\\]|\\.)*)",\s*\n?\s*vilna_line:\s*(\d+)')
     for m in pat.finditer(block):
         if m.group(1) in seen:
             continue

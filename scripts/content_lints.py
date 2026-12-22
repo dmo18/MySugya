@@ -34,6 +34,9 @@ BREAKS_OFF = re.compile(r"breaks off|continues on the next", re.I)
 UNRESOLVED = re.compile(r"\bunresolved\b|\bnot (?:decided|resolved)\b|\bleft open\b|\bbreaks off\b|\bcut off\b", re.I)
 VERSE_NO = re.compile(r"\b\d{1,3}:\d{1,3}\b")
 BRACKETED = re.compile(r"\[[^\]]*\]")
+# A Mishnah reference as Rashi's page prints it: chapter, then mishna, with
+# "mishna" spelled out or shortened (Yoma 41b Rashi 68, 58a Rashi 24).
+PRINTED_MISHNAH = re.compile("פ[\"״]([א-ת]{1,3})\\s+(?:משנה\\s+|מ[\"״])([א-ת]{1,3})(?![א-ת])")
 OBJECTION_TYPES = {"objection", "counter_objection", "challenge", "question"}
 
 RULES = {
@@ -44,6 +47,17 @@ RULES = {
     "range-overlap": "a topic's line range runs past the start of the next topic (standard P11)",
     "segment-continuity": "a Gemara segment's start line does not follow from the previous segment's line breaks (layout layer, owner only)",
 }
+
+
+def printed_mishnah_refs(he: str) -> set:
+    """Every "chapter:mishna" the printed Hebrew of a Rashi line itself gives.
+
+    The verse rule is about numbers the English adds. A tractate reference
+    whose chapter and mishna both stand in the Hebrew is translated, not
+    added, so it needs no brackets."""
+    letters = dict(zip("אבגדהוזחטיכלמנסעפצקרשת", [*range(1, 10), *range(10, 100, 10), 100, 200, 300, 400]))
+    return {":".join(str(sum(letters[c] for c in part)) for part in m.groups())
+            for m in PRINTED_MISHNAH.finditer(he) if all(c in letters for c in "".join(m.groups()))}
 
 
 def lint_daf(daf: str, record: Dict[str, Any]) -> List[Dict[str, str]]:
@@ -60,7 +74,7 @@ def lint_daf(daf: str, record: Dict[str, Any]) -> List[Dict[str, str]]:
             hit("catchword-breaks-off", f"rashi[{len(rashi)}]", last.get("en") or "")
     for i, r in enumerate(rashi, 1):
         en = BRACKETED.sub("", r.get("en") or "")
-        if VERSE_NO.search(en):
+        if set(VERSE_NO.findall(en)) - printed_mishnah_refs(r.get("he") or ""):
             hit("rashi-unbracketed-verse", f"rashi[{i}]", r.get("en") or "")
 
     topics = record.get("sugyot") or []

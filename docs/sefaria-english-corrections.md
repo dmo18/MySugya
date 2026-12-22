@@ -56,7 +56,7 @@ errors on the owner's to-do list.
    docs-tooling pull request (`withdrawn: {date, reason}`), because the shown
    English is part of the measured page and a correction would make the
    record `STALE`. Several pages may be withdrawn in one pull request.
-2. One `english-correction` pull request, for up to 20 daf at once: for each
+2. One `english-correction` pull request, for up to 80 daf at once: for each
    error add the entry to
    `modules/<id>/assets/en_corrections.json` (lineId, Sefaria's exact
    English, corrected English, reason, the sources, approval), rebuild,

@@ -79,6 +79,7 @@ MySugya/
     sefaria_en_audit.py         Candidate finder for errors in Sefaria's Gemara English (docs/sefaria-english-corrections.md)
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
     check_line_break_only.py    Proves a source_store.js change moved line breaks and nothing else (vilna-line-breaks scope gate)
+    vilna_scan/                 Compares printed-line Hebrew with scans of the Vilna page (docs/printed-page-check.md)
     build_image_prompts.py      On-demand infographic prompt builder (never stored in module data)
     semantic_repair_scope_v2.py One-daf holistic semantic repair scope guard
     test_fixture_onboarding.py  Phase 3 Step 6 end-to-end fixture onboarding proof
@@ -109,6 +110,7 @@ MySugya/
     reports/phase3-inventory.md CURRENT STATUS: Phase 3 replication-readiness blocker inventory and acceptance matrix
     reports/module-descriptor-contract.md  module.json schema and resolver contract
     vilna-breaks.md             Vilna edition reference
+    printed-page-check.md       Letter check of the Hebrew against scans of the printed page, run before measuring
     tractate-build-process.md   Generalized, reusable build/review/audit procedure for any masechta
     yoma-completion-report.md   Historical Yoma build and review record, not semantic certification
     yoma-perek-review.md        Historical perek-by-perek semantic review findings

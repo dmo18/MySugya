@@ -26,7 +26,7 @@ which also lists the defects that are still open.
 | Write-up field on a certified page (hint, quiz, summary, glossary, steps) | Semantic repair PR for that daf: `scripts/make_semantic_repair_manifest.py`, first pass on the unedited file, edit, rebuild, `repaired`, independent second pass, final audit. Shared fields (daf summary, glossary) need `--all-sugyot`. | Full re-review of the touched sugyot |
 | Write-up field on an uncertified page | The same path. There is no cheaper one: the ratchet rejects any changed sugya that is not freshly CERTIFIED in the same PR. | Full certification of that page |
 | Worker types `glossary-edit`, `summary-edit`, `learning-copy-edit`, `quiz-edit`, `display-only-edit`, `gemara-learning`, `structural-repair` | Not usable alone. Preflight refuses them. `audited-sugya-enrichment-repair` hits the same ratchet in CI. Fold the change into the page's certification. | - |
-| Sefaria English line that is wrong | `english-correction` (overlay in `modules/yoma/assets/en_corrections.json`; the stored Sefaria text stays verbatim). Owner approval plus 2 blind outside sources. | Up to 20 daf in one PR (`--range`), one report file per daf. Procedure, sources and the candidate finder: `docs/sefaria-english-corrections.md`. |
+| Sefaria English line that is wrong | `english-correction` (overlay in `modules/yoma/assets/en_corrections.json`; the stored Sefaria text stays verbatim). Owner approval plus 2 blind outside sources. | Up to 80 daf in one PR (`--range`), one report file per daf. Procedure, sources and the candidate finder: `docs/sefaria-english-corrections.md`. |
 | Hebrew source text | `source-correction`, one daf per PR, `--authorize ownerApprovedSourceCorrection`, owner approval per correction plus 2 blind outside sources. Any change to `modules/yoma/source_store.js` now requires a manifest in CI. | One PR per daf |
 | Displayed row breaks in the wrong place (the break inside `he`, no word or label change) | `vilna-line-breaks`, `--authorize ownerApprovedLineBreaks`, no `--range`. Find candidates with `npm run audit:line-breaks:yoma`, confirm every moved break on a scan of the printed page, apply with `python3 scripts/vilna_break_audit.py --module yoma --apply --daf <pages>`, rebuild, and list the confirmations in `docs/reports/vilna-line-breaks-<date>.md`. The scope check runs `scripts/check_line_break_only.py`, which fails on any change other than break positions, so no fingerprint or certificate moves. Not for a segment whose `vilna_line` label is wrong, and not for a page with a MEASURED record unless that page is being re-measured anyway. | Many pages in one PR |
 | Tosafot column for the Vilna page view | `tosafot-layer`, `--authorize ownerApprovedTosafotLayer`, no `--range`. Files under `modules/yoma/assets/tosafot/` are written only by `modules/yoma/scripts/fetch_tosafot.py`; never edit one by hand. Report the word agreement from `validate_tosafot.py --compare <dir of Sefaria responses>`. The layer is text only and outside every fingerprint. | One PR for the tractate |
@@ -117,8 +117,11 @@ segment placement or topic structure change), because the proof that no
 letter changed compares everything outside one daf. For such a page, or one
 that needs a round-limit waiver or a new known finding, use the two-PR path:
 `python3 scripts/measured_pr.py content|record --work WORK/<daf> --branch <b>`,
-write-up first, record after it has merged. `content` writes the ordinary
-manifest, so add the source-store block and its authorization yourself.
+write-up first, record after it has merged. A line renumbering is described
+in the plan's `placement` block (docstring of `scripts/measured_pr.py`): the
+script then edits the source store, renames the line ids in the files that
+follow it and writes the authorization into the manifest. For the other cases
+add the source-store block and its authorization yourself.
 
 Plants in a previous-amud background field (a topic's first
 `prerequisiteKnowledge` item, the speaker of a step continued from the
@@ -126,6 +129,16 @@ previous amud) test the previous amud, not this one: seed with
 `measured_cert.py seed --avoid-path '^sugyot\[0\]\.(prerequisiteKnowledge\[0\]|argumentFlow\[0\]\.speaker)$'`,
 which steps the rng seed until no plant touches those fields (a re-roll, as
 the standard allows; the key keeps the seed it used, so it recomputes).
+Give the two reviewers of one version `--rng` values that are far apart:
+with neighbouring values the stepping can end on the same seed, and both
+packets then carry the same plants (Yoma 46a and 50b, 2026-12-22, caught
+before the packets went out).
+
+A finding on Sefaria's English is placed in the owner's layer by program only
+when it quotes a phrase of that English (8 letters or more, not in the
+write-up) and Hebrew from the same segment. A one-word quote or a Rashi line
+linked elsewhere counts against the page in full, and the page then needs a
+new version (the same two amudim). The reviewer brief asks for this now.
 
 A repair can fix a value that a test fixture relied on being wrong. On
 19b the write-up PR failed CI because `test_worker_pipeline_integration.py`
@@ -140,6 +153,44 @@ A page removes only its own daf's known findings. A copied
 where several pages were repaired, so `measured_pr.py` keeps main's list and
 takes from the copy only the removals about the page's own daf (20a carried
 20b's lineRange entry on 2026-12-18).
+
+## Lessons from measuring 31a to 40b (2026-12-22)
+
+- **A second full read of every rewrite before the final reviews pays for
+  itself.** Another author read each of the 20 rewritten pages against the
+  Hebrew before any confirmation reviewer saw it. 19 of the 20 then passed at
+  the first confirmation; on 33b one sentence was repaired and the whole page
+  measured again. That read is not counted as a review.
+- **Run the grammar and placement sweep of the Rashi English over the whole
+  range before the final reviews**, so its fixes are in the packets the final
+  reviewers read.
+- **Line ids can carry any suffix** (39b `l47c`). Match them with
+  `l\d+[a-z]*`, never with one optional fixed letter.
+- **Step ids must be unique on the page**, not only in their topic. 37a had
+  the same step id in two topics; check it before the final packets are built.
+- **The lead's PLANTED needs an exact quote.** When a reviewer reports the
+  second half of a planted exchange and the scorer does not count it (33a c2
+  F9 changed a capital letter), the lead rules REJECTED, "describes only the
+  planted change", and the independent adjudicator rules the same.
+- **Trying a batch on top of unmerged pull requests** (Rashi English and
+  Sefaria corrections not yet on main) needs a clone whose `origin/main` is
+  that stack. In a plain worktree the pre-commit Rashi scope check compares
+  with the real main and refuses every page. Never push such a clone.
+- **Try the first page of a range as a batch before the last reviews are
+  ordered.** The record step is the first to read the adjudicators' file
+  format and the ledger's quote ranges; 14 of 20 folders needed a format fix
+  that one early trial would have shown.
+
+## Many sessions at once: one merge lane
+
+Main needs an up-to-date branch and GitHub runs only a few of our jobs at a
+time, so twenty separate pull requests from seven sessions take most of a day.
+On 2026-12-22 one session took the lane: the others handed it git bundles and
+READY work folders instead of pushing, and it landed one shared pull request
+per layer, in this order: tooling, Rashi English, Sefaria English, pages. Every
+check still runs on every daf. The lane session reads each change to a gate
+before it carries it, applies the bundles as three-way patches and commits with
+the hooks on, and leaves out any part that fails.
 
 ## Landing a PR while other sessions are landing theirs
 
@@ -182,6 +233,9 @@ suite is not waited for.
 
 ## Checks that do not prove what their name suggests
 
+- The Rashi and Gemara line lists came from talmud.dev, and no CI gate
+  compares them with the printed page. `docs/printed-page-check.md` does,
+  outside CI. Run it before a tractate's first page is measured.
 - `validate:yoma` and `validate:en:yoma` (live Sefaria comparison) need the
   network and are not in CI. Without network they now fail with NOT
   VERIFIED instead of comparing the data with itself.

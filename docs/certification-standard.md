@@ -255,7 +255,11 @@ added here in the same pull request, and applies to all later pages.
    (`measured_cert.py packet` then `seed`): everything the reader sees, the
    pointed Hebrew, the Vilna lines, Rashi Hebrew and English, the write-up,
    five lines of the neighbouring amudim, and about ten planted errors it is
-   not told the location of. No certificate state, no earlier review.
+   not told the location of. No certificate state, no earlier review. The reviewer
+   writes its exact closing message to `<reviewId>.handback.txt` before it
+   sends it, and the lead checks that the file exists as soon as the reviewer
+   finishes: on 71a to 80b (2026-12-22) all 40 discovery hand-backs were lost
+   because they were only in the conversation.
 3. **Adjudication.** The lead scores the planted errors
    (`measured_cert.py score`), removes them, and confirms or rejects every
    other finding against the Hebrew. Every reviewer S1 or S2 that is not a

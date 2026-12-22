@@ -43,6 +43,14 @@ Write `rulings.json` in your folder:
 {"rulings": {"<reviewId>": {"<findingId>": {"verdict": "...", "severity": "S2", "reason": "..."}}}}
 ```
 
+When you are also given ledger defects, rule each one in the same file, with
+the same three fields, under the key `<topicId>|<path>` (REJECTED when it is
+not a defect):
+
+```json
+{"rulings": {}, "ledgerRulings": {"<topicId>|<path>": {"verdict": "CONFIRMED", "severity": "S3", "reason": "..."}}}
+```
+
 Write every file inside your own folder only. End your final message with
 the number of rulings of each verdict. The lead copies your rulings into
 `evidence/<daf>/independent-rulings.json` with your agent id and model, and

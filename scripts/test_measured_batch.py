@@ -160,6 +160,50 @@ def main() -> int:
         finally:
             measured_pr.ROOT = keep_root
 
+    print("a review whose hand-back was lost")
+    with tempfile.TemporaryDirectory() as tmp:
+        work, ev = Path(tmp) / "work", Path(tmp) / "ev"
+        work.mkdir()
+        ev.mkdir()
+        rid = "mc1-25a-d1"
+        for ext in ("findings.json", "key.json"):
+            (work / f"{rid}.{ext}").write_text("{}", encoding="utf-8")
+        agent = {"agentId": "a" + "1" * 16, "model": "opus"}
+        lost = dict(agent, provenance="not-recorded", provenanceNote="The closing message was lost before it was filed.")
+
+        def filed(who: dict, role: str):
+            try:
+                return measured_pr.file_review(rid, who, role, "fp", work, ev)
+            except (SystemExit, OSError) as exc:
+                return str(exc)
+
+        check(isinstance(filed(agent, "discovery"), str), "a missing hand-back that the plan does not declare stops the build")
+        row = filed(lost, "discovery")
+        check(isinstance(row, dict) and row["provenance"] == "not-recorded" and row["provenanceNote"] == lost["provenanceNote"],
+              "a discovery review may be declared lost, and its row says so", row)
+        check(not (ev / f"{rid}.handback.txt").exists(), "and no hand-back is made up for it")
+        check("final page" in str(filed(lost, "confirmation")), "a review of the final page can never be declared lost")
+        check("provenanceNote" in str(filed(dict(lost, provenanceNote="lost"), "discovery")), "the note must say what happened")
+        (work / f"{rid}.handback.txt").write_text("text", encoding="utf-8")
+        check("is in the folder" in str(filed(lost, "discovery")), "a hand-back that exists cannot be declared lost")
+        row = filed(agent, "confirmation")
+        check(isinstance(row, dict) and "provenance" not in row and (ev / f"{rid}.handback.txt").exists(),
+              "a review with its hand-back is filed as before", row)
+
+    print("placement block")
+    check(measured_pr.placement_manifest_args({}) == [], "a page without a placement block gets no extra authorization")
+    args = measured_pr.placement_manifest_args({"approval": "who and when", "changes": ["line 37 to 39"], "renames": {"a": "b"}})
+    check("ownerApprovedSegmentPlacement" in args and "a=b" in args and "line 37 to 39" in args, "the block reaches the manifest", args)
+    check(measured_pr.rename_ids({"x": ["a", "ab", {"y": "a"}], "n": 1}, {"a": "b"}) == {"x": ["b", "ab", {"y": "b"}], "n": 1},
+          "only a string that is exactly the old id is renamed")
+    check(measured_pr.edit_once("one two", [["two", "three"]]) == "one three", "a unique edit applies")
+    for text in ("two two", "one"):
+        try:
+            measured_pr.edit_once(text, [["two", "three"]])
+            check(False, f"an edit that is not unique is refused: {text}")
+        except SystemExit:
+            check(True, f"an edit that is not unique is refused: {text}")
+
     print("measured batch tests: " + ("FAILED" if failures else "OK"))
     return 1 if failures else 0
 

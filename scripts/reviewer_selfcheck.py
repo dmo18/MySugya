@@ -14,6 +14,8 @@ It checks form only, never judgement:
     value at one of its paths (this catches a Rashi path counted from 0
     instead of by n, which on 2026-12-16 voided a review that had found all
     three Rashi plants);
+  * a finding on the shown Sefaria English quotes one unbroken piece of it
+    that stands nowhere in the write-up or the Rashi English;
   * S1 and S2 findings carry Hebrew that is really on the cited lines.
 
 The lead runs the same path checks again (`measured_cert.py check-findings`)
@@ -135,6 +137,34 @@ def path_problems(packet: Dict[str, Any], findings_doc: Dict[str, Any]) -> List[
     return problems
 
 
+def owner_quote_problem(packet: Dict[str, Any], f: Dict[str, Any]) -> Optional[str]:
+    """The record accepts a finding on Sefaria's English as the owner's layer
+    only when its quote is one unbroken piece of the shown English that is
+    nowhere in the write-up or the Rashi English. On 75b and 78a (2026-12-22)
+    two true flags quoted "The Gemara asks: ... The Gemara explains:" and
+    "Ashi", failed that test, and each page had to be measured again."""
+    if f.get("layer") != "segmentEn":
+        return None
+
+    def plain(text: Any) -> str:
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", str(text or ""))).strip().lower()
+
+    quote = plain(f.get("quote"))
+    shown: List[str] = []
+    for p in f.get("paths") or []:
+        try:
+            shown.extend(plain(v) for v in _strings(resolve(packet, str(p))))
+        except LookupError:
+            return None  # reported by path_problems
+    if len(quote) < 8 or not any(quote in v for v in shown):
+        return ("quote one unbroken piece of the shown English, 8 characters or more, copied exactly "
+                "(no '...'); add the words around it when the wrong part is short")
+    elsewhere = _strings(packet.get("writeup")) + [r.get("en") for r in packet.get("rashi") or [] if isinstance(r, dict)]
+    if any(quote in plain(v) for v in elsewhere):
+        return "the quoted English also stands in the write-up or the Rashi English; quote a longer piece of the segment"
+    return None
+
+
 def hebrew_problem(packet: Dict[str, Any], hebrew: Any) -> Optional[str]:
     if not isinstance(hebrew, dict):
         return "hebrew must be an object {src, lines, quote}"
@@ -172,6 +202,10 @@ def main(argv: List[str]) -> int:
     doc = json.load(open(argv[2], encoding="utf-8"))
     problems = path_problems(packet, doc)
     for f in doc.get("findings") or []:
+        if isinstance(f, dict):
+            err = owner_quote_problem(packet, f)
+            if err:
+                problems.append(f"{f.get('id')}: {err}")
         if isinstance(f, dict) and f.get("severity") in ("S1", "S2"):
             err = hebrew_problem(packet, f.get("hebrew"))
             if err:

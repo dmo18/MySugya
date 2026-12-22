@@ -560,15 +560,36 @@ def seed_packet(packet: Dict[str, Any], rng_seed: int, writeup_count: int = 7, r
     return seeded, key
 
 
+def hollow_name_swap(sd: Dict[str, Any]) -> bool:
+    """True when a planted name exchange changes the meaning of fewer than
+    half of the fields it touches: "Rav and Shmuel" turned into "Shmuel and
+    Rav" says the same thing, so no reviewer can catch it (71a to 80b,
+    2026-12-22). Text after "which was" in a glossary entry is ignored."""
+    if sd.get("kind") != "coherent-name-swap":
+        return False
+    name = r"((?:R\.|Rabbi|Rav|Rabba|Rava|Abaye|Shmuel)(?: [A-Z][\w.]*)*)"
+
+    def meaning(text: Any) -> str:
+        t = re.sub(rf"\b{name} and {name}", lambda m: " & ".join(sorted(m.groups())), str(text))
+        return re.sub(r"which was .*", "", t)
+
+    edits = sd["edits"]
+    real = sum(1 for e in edits
+               if not e["path"].endswith("].misconception") and meaning(e["before"]) != meaning(e["after"]))
+    return real * 2 < len(edits)
+
+
 def seed_avoiding(packet: Dict[str, Any], rng_seed: int, avoid: List[str], tries: int = 500):
-    """seed_packet with the rng stepped up until no plant touches a path that
-    matches one of the `avoid` regexes (16a to 20b, 2026-12-17: plants in a
+    """seed_packet with the rng stepped up until no plant is a hollow name
+    swap and none touches a path that matches one of the `avoid` regexes (16a to 20b, 2026-12-17: plants in a
     previous-amud background item were re-rolled by hand). Re-rolling before
     the packet goes out is the standard's own remedy; the key keeps the seed
     it was made with, so recompute_key_problems still reproduces it."""
     rxs = [re.compile(a) for a in avoid]
     for r in range(rng_seed, rng_seed + tries):
         seeded, key = seed_packet(packet, r)
+        if any(hollow_name_swap(sd) for sd in key["seeds"]):
+            continue
         if not any(rx.search(pth) for rx in rxs for sd in key["seeds"] for pth in sd["paths"]):
             return seeded, key
     return None
@@ -862,7 +883,8 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                 if not (isinstance(ruling, dict) and ruling.get("severity") in ("S3", "NONE")
                         and isinstance(ruling.get("ruling"), str) and len(ruling["ruling"].strip()) >= 20):
                     problems.append(f"{where}: ledger records a defect ({e['defect']}); it needs a repair, or a lead ruling of S3 or NONE with its reason")
-                    continue
+                    # Keep checking its quotes, so the auditor sees every
+                    # problem now and not after the lead has ruled (40a).
             if cls == "METADATA":
                 if not (isinstance(e.get("note"), str) and len(e["note"].strip()) >= 12):
                     problems.append(f"{where}: metadata entry needs a specific note")

@@ -31,7 +31,7 @@ LEARN_DIR = ROOT / "assets" / "learning" / "yoma"
 DATA_JS = ROOT / "learning_data.js"
 ALLOWLIST = Path(__file__).parent / "allowlists" / "rashi_links_allowlist.json"
 
-GEMARA_ID_RE = re.compile(r'id:\s*"(yoma-[0-9]+[ab]-l[0-9]+[ab]?)"')
+GEMARA_ID_RE = re.compile(r'id:\s*"(yoma-[0-9]+[ab]-l[0-9]+[a-z]?)"')
 DAF_BLOCK_RE = re.compile(r'// YOMA (\S+)')
 
 

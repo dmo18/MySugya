@@ -60,6 +60,8 @@ Ingestion order for a new masechta:
    `validate_sefaria.py` checks.
 3. **talmud.dev cache.** Run `fetch_talmuddev.py` to pull the Vilna-line
    reference cache used for daftext generation and order auditing.
+   Then compare it with scans of the printed page before any page is
+   measured: `docs/printed-page-check.md`.
 4. **Daftexts.** Generate `assets/daftexts/<daf>.txt` from the talmud.dev
    cache. These are compressed, line-numbered Hebrew text with `וכו'`
    (etc.) elisions in some places, matching the printed Vilna page - not a
