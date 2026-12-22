@@ -16,6 +16,7 @@
         "package.json",
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
+        "modules/<module>/scripts/allowlists/*",
         "docs/reports/data/rashi-translation-quality-inventory.json",
         "docs/reports/data/rashi-step6-batch-*-review-records.json",
         "docs/reports/rashi-pilot-*.md",
@@ -33,7 +34,8 @@
         "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
-        "rashiTranslations[*].en"
+        "rashiTranslations[*].en",
+        "rashiTranslations[*].linkedGemaraLineIds"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -41,7 +43,7 @@
         "modules/yoma/scripts/*.py",
         "githooks/*"
       ],
-      "allowlistPolicy": "not-applicable",
+      "allowlistPolicy": "remove-only",
       "structurePolicy": "forbidden",
       "mechanicalTier": false,
       "requiredValidators": [

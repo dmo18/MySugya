@@ -543,9 +543,9 @@ Rashi translation-quality campaign (Step 4+): apply English-only repairs to Rash
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/rashi-step6-batch-*-review-records.json, docs/reports/rashi-pilot-*.md, docs/reports/rashi-step6-batch-*-report.md, docs/reports/rashi-full-corpus-review-strategy.md, modules/<module>/scripts/validate_rashi_review_records.py, modules/<module>/scripts/test_validate_rashi_review_records.py, modules/<module>/scripts/check_rashi_pr_scope.py, scripts/worker_task_types.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
-- mutable JSON paths: rashiTranslations[*].en
-- allowlist policy: not-applicable; structure policy: forbidden
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/rashi-step6-batch-*-review-records.json, docs/reports/rashi-pilot-*.md, docs/reports/rashi-step6-batch-*-report.md, docs/reports/rashi-full-corpus-review-strategy.md, modules/<module>/scripts/validate_rashi_review_records.py, modules/<module>/scripts/test_validate_rashi_review_records.py, modules/<module>/scripts/check_rashi_pr_scope.py, scripts/worker_task_types.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
+- mutable JSON paths: rashiTranslations[*].en, rashiTranslations[*].linkedGemaraLineIds
+- allowlist policy: remove-only; structure policy: forbidden
 - required validators: validate:offline:yoma, check:rashi-pr-scope:yoma
 - stop conditions:
   - Hebrew source appears defective
