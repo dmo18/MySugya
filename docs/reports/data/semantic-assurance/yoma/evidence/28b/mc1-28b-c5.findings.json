@@ -1,0 +1,129 @@
+{
+  "reviewId": "mc1-28b-c5",
+  "daf": "28b",
+  "pageReading": "L1-7: baraita (תניא) on the dawn formula: R. Yishmael ברק ברקאי; R. Akiva עלה ברקאי; Nechuma ben Apakshiyon אף ברקאי בחברון; Matya ben Shmuel (bracketed אומר), the appointee over the lotteries, האיר פני כל המזרח עד שבחברון; R. Yehuda ben Beteira adds ויצאו כל העם איש איש למלאכתו. L7-8: Gemara: אי הכי נגה ליה טובא; answer: to hire workers (Rashi: the employer rises early). L8-10: Rav Safra: Abraham's prayer from when the walls blacken (Rashi: afternoon prayer, start of seventh hour). L10: Rav Yosef: shall we learn from Abraham? L11-16: Rava: a tanna learned from Abraham, baraita (דתניא) on Lev 12:3, the zealous come early, Gen 22:3. L16-19: Rather Rava: Rav Yosef's difficulty is the mishna (דתנן) erev Pesach on erev Shabbat, tamid slaughtered at 6.5, offered at 7.5; let it be slaughtered from when the walls blacken. L19-25: Gemara: what difficulty? Temple walls not aligned; or Abraham's astronomy; or Abraham an elder in yeshiva, R. Chama b. R. Chanina: yeshiva never left our fathers. L25-34: verses for Egypt, desert, Abraham, Isaac, Jacob, Eliezer; R. Elazar twice on Eliezer. L34-36: Rav: Abraham kept the whole Torah (Gen 26:5); Rav Shimi bar Chiya: say seven mitzvot; also circumcision; say seven and circumcision; Rav: then why My commandments and My teachings. L36-37: Rav (bracketed) or Rav Ashi: even eruv tavshilin, Written and Oral Torah. L37-42: on Matya ben Shmuel's והוא אומר הן: who says yes? Roof: dreams and interprets; ground: how does he know; two arrangements, both with איבעית אימא, undecided. L42-44: ולמה הוצרכו: ומי מיחלף? Rebbi's baraita: moon's column like a staff, sun's spreads; school of R. Yishmael: a cloudy day. L44: Rav Pappa: a cloudy day is all sun; two practical results: spreading hides, or Rava on kneading. L45-46: Rav Nachman: haze of the sun harsher (jar of vinegar); glare harsher (drip). L47: catchword הרהורי.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en", "rashi[62].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something other than its Hebrew line (English exchanged between two lines), P7",
+      "quote": "it spreads over them and breaks through every",
+      "hebrew": {"src": "r", "lines": [5], "quote": "הבאה מן המזרח ונוצצת עליהן"},
+      "problem": "Rashi 5 says the sunlight comes from the east and glints on the walls; its English is that of Rashi 62 (it spreads over the clouds and breaks through every gap), and Rashi 62's English ('coming from the east and glinting upon them') belongs to Rashi 5.",
+      "fix": "rashi[5].en: 'that comes from the east and glints upon them.' rashi[62].en: 'and it spreads over them and breaks through every'"
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en", "rashi[41].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines, P7",
+      "quote": "- this is the one on the roof. 'As far as Hebron' - it is a question. And if you wish, say",
+      "hebrew": {"src": "r", "lines": [21], "quote": "נשחט התמיד בשש ומחצה"},
+      "problem": "Rashi 21 says the tamid is slaughtered at six and a half, and if from when (the walls blacken); its English is Rashi 41's. Rashi 41 (זה שעל הגג, עד שבחברון שאילה היא) is given Rashi 21's English about the tamid.",
+      "fix": "rashi[21].en: 'the tamid is slaughtered at six and a half; and if from when'. rashi[41].en: 'he says - this is the one on the roof. As far as Hebron - it is a question. And if you wish, say'"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[31].en", "rashi[73].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines, P7",
+      "quote": "sunlight that breaks through with force through a small",
+      "hebrew": {"src": "r", "lines": [31], "quote": "השעות דהכי תניא בבבא בתרא"},
+      "problem": "Rashi 31 says 'of the hours, as it is taught in Bava Batra'; its English is Rashi 73's about sunlight breaking through, and Rashi 73 (שמש הנוקבת בכח דרך נקב) carries Rashi 31's English about Bava Batra.",
+      "fix": "rashi[31].en: 'of the hours, as indeed it is taught in Bava Batra'. rashi[73].en: 'sunlight that breaks through with force through a small'"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi given as the Gemara)",
+      "quote": "which The Gemara states as shining more than a flash",
+      "hebrew": {"src": "r", "lines": [1], "quote": "האיר יותר מברק"},
+      "problem": "The explanation that alah barkai means it shone more than a flash is Rashi's, not the Gemara's; the Gemara gives no explanation of R. Akiva's words.",
+      "fix": "which Rashi explains as shining more than a flash"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on an analytical topic",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [8], "quote": "לשכור פועלים קאמרינן"},
+      "problem": "The topic is an interpretive answer about the wording of a dawn formula; no ruling is stated on these lines, and 'the halacha follows' is the write-up's own.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line where the resolution is left open",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [39], "quote": "איבעית אימא הך דקאי אארעא ואיבעית אימא"},
+      "problem": "The Gemara gives two arrangements with 'if you wish, say' and does not choose; the topic's own resolution says so, and it is purely analytical. A halachic bottom line is not stated on the page.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 added rule beyond the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [19], "quote": "מאי קושיא"},
+      "problem": "Nothing on the page speaks of doubts or stringency; the sentence adds a general rule the Gemara does not state.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 later practice added (a ruling not on the page)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [21], "quote": "א\"נ שאני"},
+      "problem": "The Rambam is not on the page, and the Gemara gives three alternative answers without choosing, so there is no single 'view' on the page to rule by.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[2].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (baraita given as Mishnah)",
+      "quote": "A Mishnah reads",
+      "hebrew": {"src": "g", "lines": [12], "quote": "דתניא וביום השמיני"},
+      "problem": "The source Rava cites is introduced with דתניא, a baraita, not a Mishnah.",
+      "fix": "A baraita reads"
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[3].display.whats", "sugyot[3].learning.coreTension", "sugyot[3].learning.coreMove", "sugyot[3].learning.ahaMoment", "sugyot[3].quizSeeds[1].question", "sugyot[3].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three",
+      "hebrew": {"src": "g", "lines": [44, 45], "quote": "לשטוחי עורות אי נמי לכדדרש רבא"},
+      "problem": "The page compares two lights (sun and moon), gives two practical results (hides, or Rava on kneading) and Rav Nachman gives two sayings; the topic says 'three' in each place (the three confused, gives three, the three lights, three practical results, three sayings). The summary and the quiz answer itself list two.",
+      "fix": "Replace 'three' with 'two' (or 'the two', 'the sun and moon') in each field."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[1].prerequisiteKnowledge[0]", "sugyot[1].prerequisiteKnowledge[1]"],
+      "severity": "S3",
+      "rule": "S3 field used loosely",
+      "quote": "Rashi's explanation of 'from when the walls blacken'",
+      "problem": "Both background items restate Rashi on this very page rather than prior knowledge; the content is correct but belongs in the step text.",
+      "fix": "Move to the step text or replace with real background (e.g. that the afternoon tamid precedes the Pesach offerings)."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 79, "segmentsChecked": 16},
+  "notChecked": ["Vilna layout against a scan of the page (no scan in the packet).", "Parallel sources cited by Rashi (Bava Batra 16b, Jerusalem Talmud) beyond the words on the page."]
+}
