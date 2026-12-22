@@ -316,8 +316,6 @@ TRACTATE_META.enCorrections = {
   }
 };  // owner-approved, see assets/en_corrections.json
 TRACTATE_META.rulingHolds = [
-  "yoma-022a-s01",
-  "yoma-022a-s02",
   "yoma-022b-s01",
   "yoma-022b-s02",
   "yoma-022b-s03",
@@ -52547,7 +52545,7 @@ const DAF_CONTENT = {
   "22a": {
     canonicalRef: "Yoma 22a",
     daf: "22a",
-    summary: "Chapter 2 opens: originally, whoever arrived first at the ash removal ramp won the privilege of performing the terumat hadeshen. This led to competition and once to a dangerous incident. The first section describes the original free-for-all and its problems. The second section gives the background that led the Sages to institute a lottery system instead: the incident of a priest stabbing a competitor while running up the ramp, shocking the court into reform.",
+    summary: "The amud opens with a Mishnah: at first any priest who wished removed the ashes from the altar. When many wished, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won; if two were even, the appointee told them to extend fingers, one or two, and no thumb was extended in the Temple. Once, when two were even, one pushed the other on the ramp and he fell and broke his leg; when the court saw that they were coming to danger, it instituted that the ashes be removed only by lottery. There were four lotteries, and this was the first. The Gemara asks why there was no lottery for this service from the start. One version: as a night service it was thought unimportant, so priests would not come; the burning of the limbs and fats, also at night, had a lottery because it is the end of a daytime service. The objection that the ash removal is likewise the start of a daytime service, as R. Yochanan said about sanctifying the hands, is answered by rewording his statement. Another version: they thought priests would not come because of the pull of sleep; lying down late differs from rising early. A baraita, that the winner of the ash removal also wins the arranging of the woodpile and the two logs, suggests the lottery had another basis; Rav Ashi answers that there were two enactments, first the lottery because of the danger, then the added services so that priests would come to the lottery. Rav Pappa then rules that the Mishnah's four cubits are not on the ground, not the first on the ramp and not in between, but those next to the altar, and asks whether they include the cubit of the base and the cubit of the surround. The amud ends in the middle of his question.",
     sugyot: [
       {
         id: "yoma-022a-s01",
@@ -52558,25 +52556,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-022a-l01",
           endLineId: "yoma-022a-l30",
           startVilnaLine: 1,
-          endVilnaLine: 35
+          endVilnaLine: 36
         },
         display: {
-          title: "From a footrace up the ramp to Saul and David: why one word triggers a digression about royal punishment",
-          whats: "The mishna: originally priests ran up the ramp to win the ash removal privilege - first one there got it. If two were tied, they raced or had a count-off. This system was used until an incident involving violence (discussed in s02). The Gemara discusses: why was this method used? How was a tie broken? What were the original rules? Also: the Gemara asks why Saul and David are discussed in this context - and a lengthy digression on biblical narrative begins.",
-          hint: "The shift from 'whoever runs fastest wins' to 'lottery decides' marks a fundamental change in Temple culture: from competitive pride to controlled order. The violence of the incident was not accidental - it was the natural outcome of a competitive system with high stakes and zealous priests."
+          title: "From a race to a lottery: why the ash removal had no lottery at first, and Rav Ashi's two enactments",
+          whats: "The Mishnah: at first any priest who wished removed the ashes. When many wished, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won (Rashi: the upper four cubits of the ramp, next to the top of the altar). If two were even, the appointee said 'extend fingers': one or two, and no thumb in the Temple. Once, two were even, one pushed the other, and he fell and broke his leg; the court, seeing they were coming to danger, instituted that the ashes be removed only by lottery. There were four lotteries, and this was the first. The Gemara asks why there was no lottery from the start. First version: as a night service it was not important to the priests, so they would not come; the limbs and fats, also burned at night, had a lottery because that is the end of a daytime service. Against the claim that the ash removal is then the start of a daytime service, as R. Yochanan's statement on sanctifying the hands implies, his words are reworded. Some say: they thought the pull of sleep would keep priests away; lying down late differs from rising early. A baraita, that the winner of the ash removal also wins the arranging of the woodpile and the two logs, implies the lottery was needed for another reason. Rav Ashi: there were two enactments, first the lottery because of the danger, then the added services so that priests would come to the lottery.",
+          hint: "If the lottery came only after a priest broke his leg on the ramp, why had the Rabbis not set a lottery for removing the ashes from the start, as they did for burning the limbs and fats?"
         },
         learning: {
-          learnerQuestion: "Why does a discussion of how priests broke a tie in the ash removal race suddenly turn into a lengthy comparison of Saul's and David's very different fates?",
-          coreTension: "The tie-break procedure described, a count-off where priests extend fingers toward a named number, uses the word mispar, 'count.' That single shared word seems like a thin thread to justify a long digression about why Saul lost his kingdom for a seemingly smaller sin while David kept his after a far graver one.",
-          coreMove: "The Gemara follows the verbal link from mispar to Saul's counting of Israel's troops in Samuel, and once inside that narrative it pursues a real interpretive problem: Saul's failure to fully destroy Amalek looks like a partial, almost technical lapse, while David's adultery and arranging Uriah's death are unambiguously severe, yet Saul lost the throne and David did not. The resolution turns not on the size of the sin but on its character and aftermath: Saul's failure was a public rejection of an explicit divine command, met without full acknowledgment, while David's sin, though graver, was followed by complete and immediate repentance. Royal continuity tracks the completeness of the response to wrongdoing, not the raw severity of the wrongdoing itself.",
-          resolution: "Saul lost the kingdom not because his sin was objectively worse than David's, but because it was a public rejection of a direct command without full repentance, while David's far graver sin was followed by complete, immediate repentance, which is what determined whether the throne was retained.",
+          learnerQuestion: "Why did the ash removal begin as a free race and get a lottery only after someone was hurt, when the burning of the limbs and fats had a lottery from the start?",
+          coreTension: "Rashi notes that the other services in the mishna were by lottery from the start. The limbs and fats are burned at night like the ash removal, yet they had a lottery; and a baraita gives the winner of the ash removal the woodpile and the two logs as well, services that Rashi says are important and needed a lottery from the start, not because of an accident.",
+          coreMove: "The Gemara gives two versions of what the Rabbis first expected. In the first, a night service was not important to the priests, so few would come; the limbs and fats are no objection, being the end of a daytime service. When the ash removal is said to be the start of a daytime service, from R. Yochanan's words 'he already sanctified at the start of the service', the Gemara rewords him: 'he already sanctified at the outset for the service' (Rashi: for the sake of the service). In the second version, the pull of sleep would keep them away; the limbs and fats are no objection, since lying down late differs from rising early (Rashi: it is easier to keep sleep from one's eyes than to get up early). Then the baraita on the woodpile and two logs is raised, and Rav Ashi answers that there were two enactments.",
+          resolution: "Rav Ashi: at first the Rabbis thought priests would not come. When they saw that they did come and came to danger, they instituted a lottery. Once there was a lottery the priests did not come, saying, 'Who says it will fall to us?' So the Rabbis instituted that the winner of the ash removal also wins the arranging of the woodpile and the two logs, so that they would come and take part in the lottery.",
           takeaway: {
-            type: "legal_principle",
-            text: "Consequences for wrongdoing can track the completeness of repentance and the public character of the failure rather than the objective severity of the act itself; a smaller sin met with incomplete repentance can carry a heavier penalty than a graver sin fully repented."
+            type: "conceptual",
+            text: "On this page the lottery for the ash removal came in two stages, according to Rav Ashi: first because the race led to danger, and then the woodpile and two logs were joined to it so that priests would still come to the lottery."
           },
-          ahaMoment: "The original system was pure meritocracy of speed, the fastest priest won. This reflected Temple zeal. But zeal without structure is dangerous, as the stabbing incident (s02) proved.",
-          learningBlocker: "Learners expect the Gemara's digressions to be thematically motivated and get lost looking for a substantive connection between ash removal and royal succession, missing that the trigger here is purely verbal, the shared word mispar, which is itself a recognizable and recurring pattern of talmudic association worth naming.",
-          memoryAnchor: "Originally: race up the ramp, ties broken by count-off (mispar). That word triggers the Saul digression: Saul's public, unrepented failure cost him the throne; David's private, fully repented sin did not."
+          ahaMoment: "The baraita that seemed to contradict the Mishnah becomes, for Rav Ashi, the second step of the same history: the lottery fixed the danger but kept priests away, and the added services brought them back.",
+          learningBlocker: "Learners take the night-service answer as the Gemara's only explanation. The Gemara also brings a second version ('some say') based on the pull of sleep, and the question is finally answered by Rav Ashi's two enactments.",
+          memoryAnchor: "Race up the ramp, a broken leg, a lottery; then no one came ('who says it will fall to us?'), so the woodpile and two logs went to the winner."
         },
         lines: [
           { id: "yoma-022a-l01", kind: "gemara", he: "בָּרִאשׁוֹנָה כׇּל מִי שֶׁרוֹצֶה לִתְרוֹם אֶת\nהַמִּזְבֵּחַ — תּוֹרֵם. וּבִזְמַן שֶׁהֵן\nמְרוּבִּין רָצִין וְעוֹלִין בַּכֶּבֶשׁ, כׇּל הַקּוֹדֵם אֶת\nחֲבֵירוֹ בְּאַרְבַּע אַמּוֹת — זָכָה. וְאִם הָיוּ שְׁנֵיהֶן\nשָׁוִין, הַמְמוּנֶּה אוֹמֵר לָהֶן: הַצְבִּיעוּ.",
@@ -52613,156 +52611,374 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-022a-l01",
-            type: "ruling",
-            label: "Mishna: originally whoever arrived first removed the ashes",
-            text: "The original protocol for ash removal was pure competition: priests ran up the ramp, and whoever arrived at the top first performed the service.",
+            type: "teaching",
+            label: "Mishnah: at first, whoever wished; when many, a race",
+            text: "At first, whoever wished to remove the ashes from the altar removed them. When they were many, they ran up the ramp, and whoever got ahead of his fellow into the four cubits won. Rashi: the upper four cubits of the ramp, next to the top of the altar. If two were even, the appointee said to them: extend [fingers].",
             sourceRefs: [
-              "Yoma.22a.1"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l01",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l01",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l01",
+                vilnaLine: 5
+              }
             ]
           },
           {
             id: "yoma-022a-l05",
-            type: "elaboration",
-            label: "What happened when two priests arrived simultaneously?",
-            text: "If two priests reached the top of the ramp at the same time, they had a count-off (mispar), or alternatively, they raced from the start of the Temple courtyard.",
+            type: "teaching",
+            label: "Mishnah: one or two fingers, no thumb",
+            text: "What do they extend? One or two fingers, and they do not extend a thumb in the Temple. Rashi: because of cheaters, since a thumb held far from a finger looks like the fingers of two people and would hurry the count to end on him.",
             sourceRefs: [
-              "Yoma.22a.2"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l05",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l05",
+                vilnaLine: 6
+              }
             ]
           },
           {
             id: "yoma-022a-l07",
-            type: "question",
-            label: "How did the count-off work?",
-            text: "The officer named a number higher than the participants; each priest extended fingers, and they were counted. Whoever's count reached the named number won.",
+            type: "narrative",
+            label: "Mishnah: the broken leg and the court's enactment",
+            text: "Once two were even as they ran up the ramp, and one pushed the other, and he fell and his leg broke. When the court saw that they were coming to danger, they instituted that the altar ashes be removed only by lottery. There were four lotteries there, and this was the first.",
             sourceRefs: [
-              "Yoma.22a.3"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l07",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l07",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l07",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l07",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-022a-l07",
+                vilnaLine: 11
+              }
             ]
           },
           {
             id: "yoma-022a-l12",
-            type: "digression",
-            label: "Biblical digression: Saul and the count",
-            text: "A reference to counting connects to Samuel I and the story of Saul counting Israel - launching a lengthy biblical narrative digression about Saul and David.",
+            type: "answer",
+            label: "Why no lottery at first? A night service was not valued",
+            text: "Why did the Rabbis not institute a lottery for it at first? They thought that since it is a night service it would not be important to the priests and they would not come. When they saw that they came and came to danger, they instituted a lottery.",
             sourceRefs: [
-              "Yoma.22a.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l12",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l12",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l12",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l12",
+                vilnaLine: 15
+              }
             ]
           },
           {
             id: "yoma-022a-l16",
-            type: "narrative",
-            label: "Saul and David: narrative details",
-            text: "The Gemara discusses the question of why Saul was punished so severely (losing the kingdom) for what seems like a minor sin, while David, who sinned more gravely, was not stripped of the kingdom.",
+            type: "objection",
+            label: "Limbs and fats: the end of a daytime service",
+            text: "But the limbs and fats are a night service, and the Rabbis instituted a lottery for them! Answer: that is the end of a daytime service. Rashi: it completes an offering slaughtered by day whose blood was thrown by day, so the priests value it.",
             sourceRefs: [
-              "Yoma.22a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l16",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l16",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l16",
+                vilnaLine: 18
+              }
             ]
           },
           {
             id: "yoma-022a-l18",
-            type: "narrative",
-            label: "Saul's sin vs. David's sin: the severity question",
-            text: "R. Elazar: Saul uprooted a word of Torah (he killed the priests of Nov); David repented and was forgiven. The kingdom depends not on the sin's size but on whether repentance was complete.",
+            type: "objection",
+            label: "R. Yochanan: the ash removal is the start of the service",
+            text: "This too is the start of a daytime service, as R. Yochanan said: if a priest sanctified his hands for the ash removal, the next day he need not sanctify them, for he already sanctified at the start of the service. Rashi: if he did not leave the Temple.",
             sourceRefs: [
-              "Yoma.22a.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l18",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l18",
+                vilnaLine: 20
+              }
             ]
           },
           {
             id: "yoma-022a-l21",
-            type: "narrative",
-            label: "Amalek command and Saul's partial compliance",
-            text: "Saul was commanded to destroy Amalek completely. He spared Agag and the best sheep. The Gemara examines why partial compliance was treated as total failure.",
+            type: "answer",
+            label: "Reword R. Yochanan",
+            text: "Say instead: 'for he already sanctified at the outset for the service' (Rashi: for the sake of the service). In this wording R. Yochanan does not call the ash removal the start of the service.",
             sourceRefs: [
-              "Yoma.22a.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l21",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l21",
+                vilnaLine: 22
+              }
             ]
           },
           {
             id: "yoma-022a-l22",
-            type: "narrative",
-            label: "Samuel's response to Saul's partial compliance",
-            text: "Samuel told Saul: because you rejected God's word, God rejected you as king. The Gemara analyzes the severity of the response.",
+            type: "answer",
+            label: "Some say: the pull of sleep",
+            text: "Some say: at first they thought that because of the pull of sleep the priests would not come; when they saw that they came and also came to danger, the Rabbis instituted a lottery. But the limbs and fats also involve the pull of sleep, and the Rabbis instituted a lottery for them! Lying down is different from rising. Rashi: it is easier to keep sleep away until late at night than to get up early from one's bed, as the ash removal requires.",
             sourceRefs: [
-              "Yoma.22a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l22",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l22",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l22",
+                vilnaLine: 27
+              }
             ]
           },
           {
             id: "yoma-022a-l27",
-            type: "narrative",
-            label: "David's sin with Bathsheba: the comparison",
-            text: "David's adultery and arrangement of Uriah's death seem more severe than Saul's partial compliance. Yet David was not dethroned. The Gemara explores why.",
+            type: "objection",
+            label: "The baraita: the winner also arranges the woodpile",
+            text: "Was the enactment for that reason? It was for this other reason, as a baraita teaches: whoever won the ash removal wins the arranging of the woodpile and the two logs. Rashi: since all these fall to one priest, they are important services and needed a lottery from the start.",
             sourceRefs: [
-              "Yoma.22a.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l27",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l27",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l27",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l27",
+                vilnaLine: 30
+              }
             ]
           },
           {
             id: "yoma-022a-l30",
-            type: "narrative",
-            label: "Resolution: repentance and the nature of the sin",
-            text: "The resolution involves the quality of repentance and the nature of the audience. Saul's public sin (disobeying a public divine command) required public punishment; David's sin was private and his repentance was immediate.",
+            type: "answer",
+            label: "Rav Ashi: two enactments",
+            text: "Rav Ashi: there were two enactments. At first they thought the priests would not come; when they saw that they came and also came to danger, they instituted a lottery. Once there was a lottery the priests did not come, saying, 'Who says it will fall to us?' Then they instituted that whoever won the ash removal also wins the woodpile and the two logs, so that they would come and take part in the lottery.",
             sourceRefs: [
-              "Yoma.22a.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l30",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l30",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l30",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l30",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l30",
+                vilnaLine: 36
+              }
             ]
           }
         ],
         conceptRefs: [],
-        requiresUnderstanding: [
-          "yoma-020a-s02"
-        ],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "The Saul-David comparison is meant to excuse or minimize David's sin.",
-            correction: "David's sin, adultery and arranging Uriah's death, is treated as extremely serious throughout. The comparison explores why the consequences for the throne differed, focusing on the completeness of repentance, not on downplaying David's wrongdoing."
+            misconception: "The ash removal was assigned by lottery from the very beginning.",
+            correction: "The Mishnah says that at first whoever wished removed the ashes, and when many wished they raced up the ramp; the court instituted the lottery only after a priest was pushed and broke his leg (lines 1 to 11)."
           },
           {
-            misconception: "The count-off procedure was an informal or arbitrary tie-breaker.",
-            correction: "It was a structured, fair random selection: priests extended any number of fingers, the officer named a total in advance, and whoever's count landed on that total won, functioning much like the lottery system that would later replace it entirely."
+            misconception: "In the finger lottery each priest could extend as many fingers as he liked.",
+            correction: "The Mishnah allows one or two fingers and forbids extending a thumb in the Temple (אחת או שתים ואין מוציאין אגודל במקדש, lines 5 to 7)."
+          },
+          {
+            misconception: "The baraita about the woodpile and two logs refutes the Mishnah's account of the incident.",
+            correction: "Rav Ashi reconciles them as two enactments: first the lottery because of the danger, then the added services so that priests would come to the lottery (lines 30 to 36)."
           }
         ],
         relatedSugyot: [
           {
-            daf: "22b",
-            sugyaId: "yoma-022b-s02"
-          },
-          {
-            daf: "23a",
-            sugyaId: "yoma-023a-s02"
+            daf: "22a",
+            sugyaId: "yoma-022a-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Priests racing up the altar ramp in the early morning before dawn to be first to remove the ashes",
+            item: "Priests running up the altar ramp; one pushes another, who falls and breaks his leg",
             type: "action"
           },
           {
-            item: "Count-off procedure: priests extending fingers, an officer counting to a predetermined number",
+            item: "Priests standing in a circle with fingers extended while the appointee counts around to a number he named (Rashi)",
             type: "action"
           },
           {
-            item: "Saul vs. David: similar sins with drastically different consequences; diagram of repentance as the key variable",
+            item: "Rav Ashi's two enactments in order: the race leads to danger, a lottery is set, priests stop coming, the woodpile and two logs are joined to the ash removal",
+            type: "sequence"
+          },
+          {
+            item: "Why the limbs and fats had a lottery though burned at night: in the first version they are the end of a daytime service; in the second, staying up late is easier than rising early for the ash removal",
             type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What was the original method for determining which priest would remove the altar ashes, and what triggers the digression about Saul and David?",
-            answer: "Priests raced up the altar ramp; whoever arrived first performed the service. If two tied, a count-off (mispar) determined the winner. The shared word mispar links to Saul's counting of Israel's troops in Samuel, launching the digression."
+            question: "According to the first version, why was there no lottery for the ash removal at first, and how does the Gemara answer the objection from the limbs and fats?",
+            answer: "Being a night service, it was thought unimportant to the priests, so they would not come. The limbs and fats, though burned at night, are the end of a daytime service, so they had a lottery.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l12",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l16",
+                vilnaLine: 18
+              }
+            ]
           },
           {
-            question: "Why did Saul lose the kingdom for sparing Agag and the best sheep, while David kept the throne despite adultery and arranging a man's death?",
-            answer: "The deciding factor was not the relative size of the sins but their character and aftermath: Saul's failure was a public rejection of an explicit command without full repentance, while David's far graver sin was followed by complete, immediate repentance, which is what preserved his kingship."
+            question: "In the 'some say' version, what kept the priests away, and what is the difference between the ash removal and the limbs and fats?",
+            answer: "The pull of sleep. Lying down differs from rising: Rashi explains it is easier to stay awake until late than to get up early, as the ash removal requires.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l22",
+                vilnaLine: 27
+              }
+            ]
+          },
+          {
+            question: "What were Rav Ashi's two enactments, and why was the second needed?",
+            answer: "First a lottery, because priests came and came to danger. Then, since priests stopped coming ('who says it will fall to us?'), the winner of the ash removal was also given the arranging of the woodpile and the two logs, so that they would come and take part in the lottery.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l30",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l30",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l30",
+                vilnaLine: 34
+              }
+            ]
           }
         ],
-        finalRuling: "Originally priests raced to the top of the altar ramp. A count-off resolved ties. The system was later replaced by lottery after an incident of violence.",
+        finalRuling: "The Mishnah's rule (lines 6 to 11): no thumb is extended in the Temple when the priests extend fingers, and the court instituted that the altar ashes be removed only by lottery. The baraita (lines 28 to 30): whoever wins the ash removal also wins the arranging of the woodpile and the two logs.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "terumat hadeshen",
+          "terumat-hadeshen",
+          "altar-ramp",
           "lottery",
-          "ash removal",
-          "count-off",
-          "Saul",
-          "David",
-          "Amalek",
-          "repentance",
-          "kingship"
+          "extending-fingers",
+          "night-service",
+          "limbs-and-fats",
+          "sanctifying-hands",
+          "woodpile-and-two-logs",
+          "rav-ashi"
         ],
         review: "reviewed"
       },
@@ -52775,25 +52991,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-022a-l36",
           endLineId: "yoma-022a-l40",
           startVilnaLine: 36,
-          endVilnaLine: 49
+          endVilnaLine: 40
         },
         display: {
-          title: "The stabbing on the ramp: why one act of violence ended priestly competition for good",
-          whats: "The incident that led to the lottery: once two priests were racing up the ramp and one pushed the other off, then stabbed him with a knife. The court was horrified. The father of the wounded priest (concerned it might make the knife ritually impure) caused a secondary incident. The Sages instituted the lottery system because of this violence.",
-          hint: "The stabbing incident is shocking because it occurred in the Temple itself, by a priest, during service. The father's reaction (concerned about knife impurity!) adds a darkly comic element - even in crisis, halachic categories operated. The Sages rightly concluded that competitive systems in sacred contexts breed dangerous consequences."
+          title: "Rav Pappa: which four cubits decide the race up the ramp",
+          whats: "On the Mishnah's 'when they were many', Rav Pappa says it is obvious to him that the four cubits are not on the ground, since the Mishnah says 'they run and go up the ramp'; not the first four on the ramp, since it says 'they run and go up the ramp' and only then 'whoever gets ahead of his fellow'; and not somewhere in between, since that would not be defined (Rashi: there would be no marker among them). It is obvious to him that the Mishnah means the four cubits next to the altar. Rav Pappa then asks whether those four cubits are counted together with the cubit of the base and the cubit of the surround. Rashi: the ramp juts a cubit over the base and a cubit over the surround. The amud ends in the middle of his question, which continues on the next amud.",
+          hint: "Which four cubits does the Mishnah mean when it says the priest who got ahead into the four cubits won, and what does Rav Pappa still ask about them?"
         },
         learning: {
-          learnerQuestion: "The race-and-count-off system in s01 sounds orderly enough to have been the mishna's default for generations. What happened that was severe enough to scrap it entirely rather than just patch it?",
-          coreTension: "A procedure that had functioned as the accepted method for assigning ash removal had to be abolished outright and replaced system-wide, not just for this one service. That degree of reform implies the triggering event was not ordinary competitive friction but something the court saw as discrediting the whole approach.",
-          coreMove: "Two priests racing up the ramp ended in one pushing the other and stabbing him with a knife. What turned this from a violent crime into grounds for comprehensive reform was the father's reaction: he ran up not principally to save his son but to remove the knife before it could contract corpse impurity if his son died while still impaled. That reflex, halachic categories operating even in the middle of a stabbing, showed the Sages how far competitive zeal had displaced ordinary human response, and they replaced racing with lottery for all Temple service assignments, not just this one.",
-          resolution: "The Sages abolished the competitive race entirely and instituted the lottery (goralot) system for assigning all Temple services, not only ash removal, in direct response to this incident.",
+          learnerQuestion: "The Mishnah says the priest who got ahead of his fellow into the four cubits won; which four cubits does it mean?",
+          coreTension: "The Mishnah names four cubits without saying where they are: on the ground before the ramp, at the foot of the ramp, somewhere along it, or next to the altar.",
+          coreMove: "Rav Pappa rules out the options from the Mishnah's own words. Not the ground, because the Mishnah says they run and go up the ramp; not the first four of the ramp, because the race is mentioned first and only then 'whoever gets ahead'; not cubits in between, because nothing would mark which ones. So the Mishnah means the four cubits next to the altar. He then asks whether these include the cubit of the base and the cubit of the surround, which Rashi says the ramp juts over.",
+          resolution: "Rav Pappa settles that the four cubits are those next to the altar. His further question, whether they include the base and surround cubits, is not answered on this amud; it continues on the next amud.",
           takeaway: {
-            type: "logical_principle",
-            text: "A single severe incident can discredit an entire procedural system even when that system had functioned acceptably for a long time, prompting comprehensive reform rather than a narrow patch."
+            type: "conceptual",
+            text: "Rav Pappa reads the Mishnah's order of words ('they run and go up the ramp', then 'whoever gets ahead') to place the four cubits next to the altar, and leaves open on this amud whether the base and surround cubits are counted in them."
           },
-          ahaMoment: "The father's bizarre halachic concern mid-tragedy captures the Temple's unusual psychological environment: even at his son's stabbing, a priest's instinct was to prevent the knife from becoming impure. This reveals both the depth of halachic commitment and its potential to crowd out normal human responses.",
-          learningBlocker: "Learners tend to treat the father's knife-impurity concern as a colorful side detail in a violence story, missing that it is the detail doing the real work: it is what showed the Sages that the competitive system itself, not just one bad actor, had distorted priestly judgment badly enough to require replacing it entirely.",
-          memoryAnchor: "Priest stabbed on ramp. Father runs up, not to save his son, but to save the knife from impurity. Sages institute lottery for all Temple services."
+          ahaMoment: "Rav Pappa finds the place of the four cubits in the order of the Mishnah's own words: the race up the ramp comes first, and only then the winning.",
+          learningBlocker: "Learners assume the four cubits are simply the last stretch of the ramp, with nothing left to ask. Rashi shows why Rav Pappa asks: the ramp juts a cubit over the base and a cubit over the surround, so it matters where the four are counted from.",
+          memoryAnchor: "Not the ground, not the first, not the middle: the four by the altar. With the base and surround cubits, or ...? (continues on the next amud)."
         },
         lines: [
           { id: "yoma-022a-l36", kind: "gemara", he: "וּבִזְמַן שֶׁהֵן מְרוּבִּין\nוְכוּ׳. אָמַר רַב פָּפָּא: פְּשִׁיטָא לִי אַרְבַּע אַמּוֹת\nדְּאַרְעָא לָא, ״רָצִין וְעוֹלִין בַּכֶּבֶשׁ״ תְּנַן. קַמָּיָיתָא נָמֵי לָא, ״רָצִין וְעוֹלִין בַּכֶּבֶשׁ״ תְּנַן, וַהֲדַר\n״כׇּל הַקּוֹדֵם אֶת חֲבֵירוֹ״.",
@@ -52809,29 +53025,51 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-022a-l36",
-            type: "narrative",
-            label: "The stabbing incident",
-            text: "Two priests raced up the altar ramp. One pushed the other. The pusher then stabbed the fallen priest with a knife while he lay on the ground.",
+            type: "explanation",
+            label: "Rav Pappa: not the ground, not the first four",
+            text: "On 'when they were many': Rav Pappa says it is obvious to him that the four cubits of the ground are not meant, since we learned 'they run and go up the ramp'. The first ones are not meant either, since we learned 'they run and go up the ramp' and then 'whoever gets ahead of his fellow'. Rashi: the ground is the four cubits before going up the ramp; the first ones are the four at the foot of the ramp.",
             sourceRefs: [
-              "Yoma.22a.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l36",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l36",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l36",
+                vilnaLine: 38
+              }
             ]
           },
           {
             id: "yoma-022a-l39",
-            type: "narrative",
-            label: "The father's reaction: knife impurity concern",
-            text: "The wounded priest's father ran up and pulled out the knife - not to help his son, but because he was concerned the knife would become impure if his son died while still impaled. The crowd realized the son was still alive.",
+            type: "explanation",
+            label: "Not in between; the four next to the altar",
+            text: "Those in between are not meant either, since the matter is not defined (Rashi: to pick four cubits within thirty-two, there would be no marker). It is obvious to him that we learned next to the altar.",
             sourceRefs: [
-              "Yoma.22a.12"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l39",
+                vilnaLine: 39
+              }
             ]
           },
           {
             id: "yoma-022a-l40",
-            type: "ruling",
-            label: "The Sages institute the lottery",
-            text: "Shocked by the violence, the Sages abolished the competitive race and instituted the lottery (goralot) system for assigning all Temple services.",
+            type: "question",
+            label: "Rav Pappa asks: with the base and surround cubits?",
+            text: "Rav Pappa asked: the four cubits they spoke of, are they with the cubit of the base and the cubit of the surround, or ... The amud ends in the middle of the question, which continues on the next amud. Rashi: the ramp juts a cubit over the base and a cubit over the surround, and he asks whether the Mishnah's four cubits are reckoned to the top of the altar, together with those two cubits.",
             sourceRefs: [
-              "Yoma.22a.13"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l40",
+                vilnaLine: 40
+              }
             ]
           }
         ],
@@ -52841,58 +53079,74 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The father abandoned his dying son to save a knife.",
-            correction: "The text presents his primary stated motive as preventing knife impurity, but removing the knife may also have reduced further blood loss. The Gemara records his halachic reflex without ruling on whether it was admirable or disturbing."
+            misconception: "The four cubits that decide the race are the first four cubits at the foot of the ramp.",
+            correction: "Rav Pappa rules that out: the Mishnah first says 'they run and go up the ramp' and only then 'whoever gets ahead of his fellow' (lines 38 to 39). He concludes it means the four cubits next to the altar."
           },
           {
-            misconception: "The lottery system was instituted just for ash removal.",
-            correction: "It replaced all competitive selection of Temple services, not only ash removal. This single stabbing incident triggered a comprehensive system-wide reform."
+            misconception: "Rav Pappa decides on this amud that the four cubits include the base and surround cubits.",
+            correction: "He only asks it (בעי רב פפא, line 40); the amud ends in the middle of the question, which continues on the next amud."
           }
         ],
         relatedSugyot: [
           {
-            daf: "22b",
-            sugyaId: "yoma-022b-s02"
-          },
-          {
-            daf: "23a",
-            sugyaId: "yoma-023a-s02"
+            daf: "22a",
+            sugyaId: "yoma-022a-s01"
           }
         ],
         visualizableElements: [
           {
-            item: "Two priests racing up the altar ramp, one pushing the other and stabbing him with a knife",
-            type: "action"
-          },
-          {
-            item: "The wounded priest's father rushing up the ramp to remove the knife before his son dies, to prevent the knife from contracting corpse impurity",
-            type: "action"
-          },
-          {
-            item: "Before lottery: chaotic race up the ramp. After lottery: orderly selection in the chamber of hewn stone",
+            item: "The ramp marked with four candidate stretches: the ground before it, the first four cubits, the middle, and the four next to the altar (Rav Pappa)",
             type: "contrast"
+          },
+          {
+            item: "The top of the ramp jutting a cubit over the altar's base and a cubit over the surround (Rashi)",
+            type: "place"
           }
         ],
         quizSeeds: [
           {
-            question: "What incident caused the Sages to abolish the ramp race entirely rather than just discipline the offending priest?",
-            answer: "Two priests raced up the altar ramp; one pushed the other and stabbed him with a knife. The father's halachic reflex, concern for the knife's purity rather than his son's life, revealed how far competitive zeal had distorted priestly judgment, prompting the Sages to replace the entire system with lottery."
+            question: "Which four cubits does Rav Pappa rule out, and on what grounds?",
+            answer: "The ground, because the Mishnah says they run and go up the ramp; the first four of the ramp, because the race comes first and only then 'whoever gets ahead'; and those in between, because the matter would not be defined (Rashi: no marker). He concludes the Mishnah means the four next to the altar.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l36",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l36",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l39",
+                vilnaLine: 39
+              }
+            ]
           },
           {
-            question: "Why does the father's reaction matter more to the sugya than the stabbing itself?",
-            answer: "The stabbing alone could have been treated as one priest's crime. It was the father's reflex, running to save the knife from impurity rather than his son, that showed the Sages the competitive system itself had warped priestly instincts, justifying a comprehensive reform rather than a narrow punishment."
+            question: "What does Rav Pappa ask about the four cubits next to the altar, and is it answered on this amud?",
+            answer: "Whether they are counted together with the cubit of the base and the cubit of the surround. It is not answered here: the amud ends in the middle of the question.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-022a-l40",
+                vilnaLine: 40
+              }
+            ]
           }
         ],
-        finalRuling: "After the stabbing incident on the altar ramp, the Sages instituted the lottery system for all Temple service assignments.",
-        difficulty: "intro",
+        finalRuling: "",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "lottery",
-          "violence in Temple",
-          "Sages reform",
-          "knife impurity",
-          "priestly competition",
-          "goralot"
+          "altar-ramp",
+          "four-cubits",
+          "rav-pappa",
+          "altar-base",
+          "altar-surround",
+          "unresolved-question"
         ],
         review: "reviewed"
       }
@@ -52901,27 +53155,32 @@ const DAF_CONTENT = {
       {
         he: "תְּרוּמַת הַדֶּשֶׁן",
         translit: "terumat hadeshen",
-        en: "Altar ash removal; originally competed for by racing priests."
-      },
-      {
-        he: "מִסְפָּר",
-        translit: "mispar",
-        en: "Count-off; the tie-breaking method before the lottery."
+        en: "Removing the ashes from the altar; the service the priests raced for, and later assigned by the first lottery."
       },
       {
         he: "כֶּבֶשׁ",
         translit: "kevesh",
-        en: "Altar ramp; site of the priestly race and the stabbing incident."
+        en: "The ramp up to the altar; the priests ran up it, and on it one priest pushed another, who fell and broke his leg. Rashi: it was thirty-two cubits long."
       },
       {
-        he: "גּוֹרָל",
-        translit: "goral",
-        en: "Lottery; replaced competitive racing after the stabbing incident."
+        he: "פַּיִיס",
+        translit: "payis",
+        en: "Lottery; the court instituted it for the ash removal after the incident on the ramp. The Mishnah says there were four lotteries and this was the first."
       },
       {
-        he: "טוּמְאַת מֵת",
-        translit: "tumeat met",
-        en: "Corpse impurity; what the father feared the knife would contract."
+        he: "הַצְבִּיעוּ",
+        translit: "hatzbi'u",
+        en: "'Extend [fingers]'; the appointee's call when two priests were even. They extended one or two fingers, never a thumb in the Temple; Rashi explains the counting of the fingers."
+      },
+      {
+        he: "סִידּוּר מַעֲרָכָה וּשְׁנֵי גְּזִירֵי עֵצִים",
+        translit: "siddur ma'arachah ushnei gezirei etzim",
+        en: "Arranging the woodpile and placing the two logs; the baraita and Rav Ashi give these to the priest who won the ash removal."
+      },
+      {
+        he: "אַמָּה יְסוֹד וְאַמָּה סוֹבֵב",
+        translit: "amah yesod ve'amah sovev",
+        en: "The cubit of the base and the cubit of the surround of the altar; Rav Pappa asks whether the Mishnah's four cubits include them. Rashi: the ramp juts a cubit over each."
       }
     ],
     rashiLines: [
