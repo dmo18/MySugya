@@ -51,9 +51,9 @@ const DAF_INDEX = [
   { id: "42a", perek: 2, status: "rich", topic: "Agency for offerings derived from the Paschal lamb; the tribal princes and acting for minors; orphans dividing an estate" },
   { id: "42b", perek: 2, status: "rich", topic: "Protesting over location; brothers who divide are like purchasers; no agency for a transgression, and the exceptions" },
   { id: "43a", perek: 2, status: "rich", topic: "Two verses that come as one; one who sends an agent to kill; can an agent serve as a witness?" },
-  { id: "43b", perek: 2, status: "rich", topic: "Agents as witnesses in monetary cases, and the oath; may a betrothed young woman accept divorce or betrothal herself?" },
+  { id: "43b", perek: 2, status: "rich", topic: "Agents as witnesses in money cases, and the oath; may a young woman accept her own divorce or betrothal, or only her father" },
   { id: "44a", perek: 2, status: "rich", topic: "Levirate betrothal and the dispute of Rabbi Yochanan and Reish Lakish; whose opinion is the Mishnah; Rabbi Avin's report" },
-  { id: "44b", perek: 2, status: "rich", topic: "Can a young woman appoint an agent to receive her divorce? A minor betrothed without her father's knowledge" },
+  { id: "44b", perek: 2, status: "rich", topic: "Whether a young woman can appoint an agent to receive her bill of divorce; a minor betrothed without her father's knowledge" },
 ];
 
 const DAF_CONTENT = {
