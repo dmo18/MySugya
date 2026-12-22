@@ -1,0 +1,178 @@
+{
+  "reviewId": "mc1-24b-c1",
+  "daf": "24b",
+  "pageReading": "Lines 1-3: continuing the answer begun at the foot of 24a for Levi: 'ulemibeit laparochet va'avadtem' confines 'a service of giving and not a service of removal' to within the veil; outside even removal makes a non-priest liable. Lines 3-6: objection: then 'va'avadtem' (complete service, not one followed by another service) should also be confined to within the veil. Lines 6-7: answer: 'va'avadtem', the verse went back and joined it (Rashi 10-13: the vav adds to the first matter; giving has no vav). Lines 7-9: Rava asks whether removal in the heikhal is compared to inside or outside; he resolves from mibeit / ulemibeit (Rashi 16-19: Sanctuary like the Holy of Holies, exempt for removal). Lines 9-15: 'ela me'ata' (Rashi 20-23: since giving in the heikhal makes a zar liable, why only four services?): table, then bazichin, then removal and burning; menorah, wick, oil, lighting; lighting is not a service. Lines 15-20: objection from a baraita on Lev 1:7, kindling chips only by a fit priest with a service vessel (Rashi 37-41: priestly garments); answer: kindling chips is a service, lighting is not. Lines 20-22: woodpile, two logs, limbs. Lines 23-26: Rav Asi said R. Yochanan said a zar who arranged two logs is liable; they disagree whether it is a complete service (Rashi 47-52: R. Yochanan vs Rav). Lines 26-35: baraita like Rav (tossing blood inside and innermost, sprinkling bird chatat, draining and burning bird olah, pouring three log water and wine; Rashi: terumat hadeshen omitted) and baraita like Levi (removing ash, seven sprinklings inside and metzora, bringing up fit or unfit). Line 35-36: Mishnah lemma 'lama mefayesin'; question rejected 'kedamran' and recast: why lottery again and again. Lines 37-39: R. Yochanan: to stir the courtyard, Psalms 55:15. Lines 39-43: Rav Nachman ordinary clothes (strong-armed men would seize), Rav Sheshet sacred clothes (out of fondness they would serve in ordinary clothes). Lines 43-44: Rav Nachman's source: mishna, handed to chazanin, stripped, left only trousers. Line 45: catchword 'mai'; the inference is on 25a. Left open: the clothes dispute.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats", "sugyot[0].misconceptions[3].correction"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker / P8 (transmitter and source exchanged)",
+      "quote": "Rabbi Yochanan's report from Rav Asi",
+      "hebrew": {"src": "g", "lines": [23], "quote": "אמר רב אסי אמר רבי יוחנן"},
+      "problem": "The Hebrew has Rav Asi reporting in the name of Rabbi Yochanan, not Rabbi Yochanan reporting from Rav Asi. The page summary has it right, so the screen also contradicts itself.",
+      "fix": "Rav Asi's report from Rabbi Yochanan"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[11].text", "sugyot[0].argumentFlow[11].label"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker / P8",
+      "quote": "But Rabbi Yochanan said that Rav Asi said",
+      "hebrew": {"src": "g", "lines": [23], "quote": "אמר רב אסי אמר רבי יוחנן"},
+      "problem": "Reverses the chain: Rav Asi said that Rabbi Yochanan said. The label 'Rabbi Yochanan in the name of Rav Asi' carries the same reversal.",
+      "fix": "But Rav Asi said that Rabbi Yochanan said; label: 'Rav Asi in the name of Rabbi Yochanan'"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[12].text"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (Rashi names Rabbi Yochanan)",
+      "quote": "Rashi: Rav Asi holds the arranging of the woodpile is complete",
+      "hebrew": {"src": "r", "lines": [47, 48], "quote": "רב ורבי יוחנן רבי יוחנן סבר"},
+      "problem": "Rashi says the dispute is between Rav and Rabbi Yochanan, and that Rabbi Yochanan holds arranging two logs is a complete service; Rav Asi is only the transmitter.",
+      "fix": "Rashi: Rabbi Yochanan holds the arranging of the woodpile is complete"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rabbi Yochanan said Rav Asi said that a non-priest who arranged two logs is liable; the Gemara answers that they disagree whether that is a complete service (Rashi: Rav Asi holds the woodpile is finished with it",
+      "hebrew": {"src": "g", "lines": [23], "quote": "אמר רב אסי אמר רבי יוחנן"},
+      "problem": "Same exchange: the Hebrew has Rav Asi citing Rabbi Yochanan, and Rashi names Rabbi Yochanan (not Rav Asi) as the side holding it is a complete service.",
+      "fix": "Rav Asi said Rabbi Yochanan said ... (Rashi: Rabbi Yochanan holds the woodpile is finished with it"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[13].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term (liable / exempt)",
+      "quote": "services for which a non-priest is exempt to death",
+      "hebrew": {"src": "g", "lines": [27, 28], "quote": "שזר חייב עליהם מיתה"},
+      "problem": "The baraita lists services for which a non-priest is liable to death, not exempt.",
+      "fix": "services for which a non-priest is liable to death"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+      "quote": "as The Gemara states, the vav of 'va'avadtem' carries the rule of a complete service back to the first matter",
+      "hebrew": {"src": "r", "lines": [11], "quote": "מוסיף לענין ראשון"},
+      "problem": "The Gemara says only 'hadar arveih kra'; the explanation that the vav adds to the first matter is Rashi's.",
+      "fix": "and, as Rashi explains, the vav of 'va'avadtem' carries the rule of a complete service back to the first matter"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].quizSeeds[1].answer"],
+      "severity": "S2",
+      "rule": "S2 wrong layer (the verse called the Mishnah)",
+      "quote": "Rashi: the Mishnah should have written 'mibeit laparochet' and wrote 'ulemibeit'",
+      "hebrew": {"src": "r", "lines": [16, 17], "quote": "הוה ליה למיכתב וכתיב ולמבית"},
+      "problem": "Rashi speaks of the verse (Numbers 18:7) that should have written mibeit laparochet, not the Mishnah.",
+      "fix": "Rashi: the verse should have written 'mibeit laparochet' and wrote 'ulemibeit'"
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S2",
+      "rule": "S2 added general rule beyond the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [39, 40], "quote": "במה מפיסין רב נחמן אמר"},
+      "problem": "Nothing on the amud speaks of doubts or stringency; the topic is about repeated lotteries and the clothes worn for them.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled while the dispute is unresolved",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [39, 40], "quote": "רב נחמן אמר בבגדי חול ורב ששת אמר בבגדי קדש"},
+      "problem": "The clothes dispute is left open on this amud (the topic's own resolution says so) and no ruling is stated; finalRuling must be empty.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.learningBlocker"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1/S2 wrong number",
+      "quote": "Learners swap the three reasons",
+      "hebrew": {"src": "g", "lines": [41, 42], "quote": "דאי אמרת בבגדי קדש"},
+      "problem": "The clothes dispute gives two reasons (Rav Nachman's and Rav Sheshet's), and the field itself goes on to name only those two.",
+      "fix": "Learners swap the two reasons"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "in the Sanctuary a non-priest is exempt, since 'and to within' includes it",
+      "hebrew": {"src": "r", "lines": [20, 21], "quote": "דעבודת מתנה מיחייב בהיכל זר"},
+      "problem": "Rashi says a non-priest is liable (מיחייב) for a service of giving in the Sanctuary, not exempt.",
+      "fix": "in the Sanctuary a non-priest is liable, since 'and to within' includes it"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[18].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of this line (P7)",
+      "quote": "'arranging' is all one. The tossing of the blood -",
+      "hebrew": {"src": "r", "lines": [18], "quote": "לעשות היכל כבית קדשי"},
+      "problem": "The line says 'laparochet. To make the Sanctuary like the Holy [of Holies]'; the English given belongs to Rashi 53.",
+      "fix": "the curtain' - to make the Sanctuary like the Holy"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[53].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of this line (P7)",
+      "quote": "the curtain' - to make the Sanctuary like the Holy",
+      "hebrew": {"src": "r", "lines": [53], "quote": "סידור אחד הוא"},
+      "problem": "The line says '[the name] arranging is all one. The tossing of the blood'; the English given belongs to Rashi 18.",
+      "fix": "'arranging' is all one. The tossing of the blood -"
+    },
+    {
+      "id": "F14",
+      "layer": "rashiEn",
+      "paths": ["rashi[22].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of this line (P7)",
+      "quote": "in one of the arrangements, such as when the",
+      "hebrew": {"src": "r", "lines": [22], "quote": "לחם ליחייב מיתה"},
+      "problem": "The line says 'who arranged - the bread, should he be liable to death? And why'; the English given belongs to Rashi 35.",
+      "fix": "who arranged - the bread, should he be liable to death? And why"
+    },
+    {
+      "id": "F15",
+      "layer": "rashiEn",
+      "paths": ["rashi[35].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of this line (P7)",
+      "quote": "who arranged - the bread, should he be liable to death? And why",
+      "hebrew": {"src": "r", "lines": [35], "quote": "באחת מן המערכות"},
+      "problem": "The line says 'in one of the arrangements, such as when the [arrangement] drew near'; the English given belongs to Rashi 22.",
+      "fix": "in one of the arrangements, such as when the"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 80, "rashiLinesChecked": 65, "segmentsChecked": 18},
+  "notChecked": [
+    "Hebrew letters against a printed Vilna scan (not in the packet).",
+    "Whether requiresUnderstanding id yoma-024a-s03 is the right 24a topic (its content is not in the packet)."
+  ]
+}

@@ -1,0 +1,5 @@
+Rulings for mc1-24b-d1, d2, c1 and c2 are in /tmp/adj/24b/rulings.json. to-rule.json had no ledger defects, so ledgerRulings is empty.
+The c1 and c2 findings (v2 packet) all describe planted changes the clean v2 text lacks, so all 26 are REJECTED. Examples: the Rav Asi and Rabbi Yochanan chain, liable versus exempt, and the Rashi 10/15, 18/53, 22/35 and 36/39 English swaps.
+In d1 and d2 (v1 packet) the plant-only findings are REJECTED, and 15 real clean-page defects are CONFIRMED. These are the off-page blemished-kohen frame in coreMove and argumentFlow[6].label (S1), the glossary KG framing (S2), and tags, "table" for "לחם", Rashi 33 "small flame" and lineRange 49 (S3).
+Three rulings need a second look. I raised d1 F62 from S3 to S2, I confirmed d1 F42 and F67 at S3 on doubt, and the d1 F6 and d2 F28 labels are S1 because they contradict l15 "אלא בכהן כשר".
+mc1-24b-i1: CONFIRMED=15 REJECTED=43 SPILLOVER=0 LEDGER S1=0 S2=0 S3=0 NONE=0

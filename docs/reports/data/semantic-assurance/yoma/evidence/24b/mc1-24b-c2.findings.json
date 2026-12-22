@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-24b-c2",
+ "daf": "24b",
+ "pageReading": "Lines 1-6: Rav's derivation, 'ulemibeit laparochet' confines giving not removal to within the veil; the objection that 'va'avadtem' (complete service) should be confined too is answered 'hadar arveih kra' (lines 6-7). Lines 7-9: Rava asks about removal in the Heikhal and resolves from mibeit/ulemibeit. Lines 9-22: if so, chains of arranging (table, cups; menorah, wick, oil, lighting not a service; baraita on hatzatat alita; woodpile, two logs, limbs). Lines 23-26: Rav Asi from R. Yochanan, dispute whether a complete service. Lines 26-35: baraita for Rav and baraita for Levi. Lines 35-44: why lotteries again and again, R. Yochanan: to stir the courtyard; Rav Nachman ordinary clothes, Rav Sheshet sacred clothes; Rav Nachman cites a mishna ending line 44; line 45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "complete, such as the removal of ash of the inner altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "הדר ערביה. לענין עבודה תמה"
+   },
+   "problem": "English belongs to Rashi 15; line 10 says the verse went back and joined it as to a complete service.",
+   "fix": "The verse went back and joined it: as to a complete service,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "the verse went back and joined it: as to a complete service,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "תמה כגון דישון מזבח הפנימי"
+   },
+   "problem": "English belongs to Rashi 10; line 15 says complete, such as removing the ash of the inner altar.",
+   "fix": "complete, such as removing the ash of the inner altar"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "the High Priest, eight, for it is said here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מערכה לכלות שנשרפה כל המדורה"
+   },
+   "problem": "English belongs to Rashi 39; line 36 says the arrangement drew near its end, the whole pyre having burned.",
+   "fix": "the arrangement drew near its end, that the whole pyre had burned."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong content",
+   "quote": "arrangement drew near its end, that the whole pyre had burned.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "גדול הוא שמונה שהרי נאמר כאן"
+   },
+   "problem": "English belongs to Rashi 36; line 39 says if he is a High Priest, eight, for it is said here.",
+   "fix": "the High Priest, eight, for it is said here"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "and [a non-priest is] obligated for a service of removal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ופטור על עבודת סילוק"
+   },
+   "problem": "Hebrew says exempt (patur) for a service of removal; English says obligated.",
+   "fix": "and [a non-priest is] exempt for a service of removal."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "reversal contradicts Rashi 19 and argumentFlow",
+   "quote": "obligated for a service of removal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ופטור על עבודת סילוק"
+   },
+   "problem": "Quiz answer says the Sanctuary is made like the Holy of Holies, obligated for removal; Rashi says exempt, and the topic's own l09a step says exempt.",
+   "fix": "exempt for a service of removal."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "the Mishnah went back and joined it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "הדר ערביה קרא"
+   },
+   "problem": "It is the verse (the Gemara's answer), not the Mishnah, that went back and joined.",
+   "fix": "the verse went back and joined it."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ולמבית לפרוכת ועבדתם"
+   },
+   "problem": "No Rambam appears on the page; a ruling added beyond the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "בעי רבא עבודת סילוק"
+   },
+   "problem": "Page says nothing of a general rule that a doubt is treated stringently; Rava's question is resolved from the verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בהא פליגי מר סבר"
+   },
+   "problem": "finalRuling is the write-up's own summary labelled a halacha; the topic leaves the Rav/Rabbi Yochanan dispute and the two baraitot undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רב נחמן אמר בבגדי חול"
+   },
+   "problem": "The clothes dispute is undecided on this amud, and the field presents the write-up's summary as halacha.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Sefaria English checked only for names, numbers and verse references",
+  "relatedSugyot and requiresUnderstanding ids not verifiable from packet"
+ ]
+}

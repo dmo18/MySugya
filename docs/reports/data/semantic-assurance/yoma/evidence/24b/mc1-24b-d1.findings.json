@@ -1,0 +1,1343 @@
+{
+ "reviewId": "mc1-24b-d1",
+ "daf": "24b",
+ "pageReading": "L1-3 (continuing Rav from 24a): 'and to within the veil, and you shall serve': within the veil a non-priest is liable for a service of giving, not removal; outside even removal. L3-6 Gemara: then 'and you shall serve' (complete service only) should also be limited to within the veil, and outside even an incomplete service would be liable. L6-7 answer: ועבדתם goes back and combines (applies everywhere). L7-9 Rava's dilemma: removal service in the Heikhal, like inside or outside? He resolves from מבית / ולמבית (Heikhal like inside; Rashi 16-19, for Levi). L9-12 challenge: then a non-priest who arranged the table should be liable; answer: bowls follow; bowls: removal and burning follow. L12-15 menorah: arranging, wick, oil each followed; lighting is not a service. L15-20 objection from the baraita on Lev 1:7 (kindling chips needs a fit priest and service vessel, Rashi: priestly garments); answer: kindling chips is a service, lighting is not. L20-22 woodpile: two logs follow; two logs: limbs follow. L23-26 Rav Asi citing Rabbi Yochanan: two logs is liable; they (Rav and Rabbi Yochanan, Rashi 47) disagree whether it is a complete service. L26-35 baraita for Rav (blood sprinkling inside and innermost, bird sin-offering sprinkling, bird burnt-offering squeezing and burning, 3 log water and wine) and baraita for Levi (removing the ash, seven inner sprinklings and the leper's, raising onto the altar fit or unfit). L35-39 Gemara: why lots repeated? Rabbi Yochanan: to make the courtyard bustle (Psalms 55:15). L39-43 in what clothes: Rav Nachman non-sacred (strong-armed men would seize), Rav Sheshet sacred (out of love they would serve in non-sacred). L43-45 Rav Nachman's proof from the mishna (attendants stripped them, left trousers), cut off at מאי. The write-up of both topics describes material (blemished kohanim, KG only within the veil, 13 positions of the second lottery) that is not on this page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "A claim about later practice that nothing on the page states.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "A claim about later practice that nothing on the page states.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page says nothing about doubts or stringency; it is not the source of any such rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "The page says nothing about doubts or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three independent axes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The topic's own title says 'Two maps, not one' and the memory anchor says 'Two separate axes: place and person'; the learnerQuestion ('three separate rules'), coreMove ('three independent axes') and takeaway ('the three restrictions') change the number to three, so the screen contradicts itself (besides the whole frame being off the page, see later findings).",
+   "fix": "Use the same count throughout (and rewrite to the page's real content)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Wood bringer: invalid by any kohen including blemished",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "לימד על הצתת אליתא שלא תהא אלא בכהן כשר ובכלי שרת"
+   },
+   "problem": "The label says 'invalid' while its own step text says a blemished kohen 'may bring wood'; reversed polarity, and in any case the page (lines 12-15) is about the menorah wick and oil, not a blemished wood bringer.",
+   "fix": "Rewrite to the menorah challenge: placing the wick, then the oil, then lighting, which is not a service."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Within the veil on Yom Kippur: KG only. Heichal: common priests. Blemished kohanim: excluded from avodah, disputed on logistical tasks.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "זר שסידר שני גזירי עצים חייב"
+   },
+   "problem": "No line of the topic states this ruling; the topic ends in a dispute (Rav vs Rabbi Yochanan, Rav vs Levi, each with a supporting baraita) that the page leaves undecided. Under P3 finalRuling must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The second lottery assigned 13 separate positions covering the complete morning tamid service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "במה מפיסין רב נחמן אמר בבגדי חול ורב ששת אמר בבגדי קדש"
+   },
+   "problem": "The topic's lines state no such ruling; the garments question is a dispute (Rav Nachman vs Rav Sheshet) left open with Rav Nachman's proof cut off at the foot of the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English opposite of Hebrew",
+   "quote": "should he be exempt to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "לחם ליחייב מיתה"
+   },
+   "problem": "Hebrew says ליחייב מיתה, should be liable to death; the English says exempt.",
+   "fix": "who arranged - the bread, should be liable to death? And why"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines",
+   "quote": "four times a day, as we learned in the mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "הוה ליה למיכתב. וכתיב ולמבית"
+   },
+   "problem": "Rashi 17 (הוה ליה למיכתב וכתיב ולמבית) carries English belonging to the lottery comments (61/62), and Rashi 62 carries Rashi 17's English ('it should have written - but it wrote and to within'). The two lines' English is exchanged.",
+   "fix": "Rashi 17: \"it should have written - but it wrote 'and to within\"; Rashi 62: \"four times a day, as we learned in the mishnah - let them hold the lottery for all of them at the first gathering, who shall merit this and who that? To make felt - to make heard the voice of a great multitude...\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines",
+   "quote": "near to its end, since the whole pile has burned out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "מערכה לכלות שנשרפה כל המדורה"
+   },
+   "problem": "Rashi 36 (the woodpile near its end) carries English about the lottery garments and attendants, and Rashi 64 (דחמסי ועבדי ... לחזנים) carries Rashi 36's English about the pile burning out. Exchanged.",
+   "fix": "Rashi 36: \"the pile near to its end, since the whole pile has burned out.\" Rashi 64: \"sacred clothes. Who seize and serve - even though they did not win the lottery. Who happen to serve - serving in ordinary clothes, those who won the lottery. To the attendants - servants. Among those\""
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "where you stand and what you look like both decide who may serve",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "Title about which services a non-priest is liable for: giving vs removal, complete vs incomplete service, Rav vs Levi."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "which require the KG and which can be done by common priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role. The verse 'within the veil' is read on line 1-3 as distinguishing giving from removal for a non-priest, not KG vs common priests.",
+   "fix": "Describe the Rav/Levi analysis of non-priest liability as on lines 1-35."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Services on each side of this line have different personnel requirements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The hint frames the topic as personnel by location; the page distinguishes services of giving and removal and complete vs incomplete services for a non-priest's liability. It is also not a question (contract).",
+   "fix": "Ask a question, for example: why is a non-priest liable for giving inside the veil but not for removal there, and does that hold outside?"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "If the Holy of Holies is restricted to the Kohen Gadol and a blemished kohen is restricted from formal service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "Ask about the page's real question: is a removal service a liable service for a non-priest?"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the other is about a person's physical qualification (unblemished status, anywhere avodah happens)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "State the real tension: Rav's four services vs Levi adding terumat hadeshen, and what the veil verse restricts."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "a mum (blemish) disqualifies a kohen from formal avodah at any of those locations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "בעי רבא עבודת סילוק בהיכל מהו"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role. The page's moves are: the veil verse limits the giving/removal distinction to inside (l1-3); ועבדתם goes back to the general (l3-7); Rava's dilemma on removal in the Heikhal, resolved by מבית ולמבית (l7-9); table, menorah, woodpile challenges (l9-22); Rav Asi / Rabbi Yochanan on two logs (l23-26); two baraitot (l26-35).",
+   "fix": "Rewrite to those moves."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "P16 previous amud content",
+   "quote": "mirroring the non-priest support-task dispute just established for daf 24a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "States content of the previous amud outside a background item, and that content is not shown in the context lines either.",
+   "fix": "Remove the reference to 24a."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong resolution",
+   "quote": "Within the veil on Yom Kippur: the Kohen Gadol only. In the heichal: any common priest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "תניא כוותיה דרב עבודות שזר חייב עליהם מיתה"
+   },
+   "problem": "The page resolves Rava's dilemma (Heikhal compared to inside, so removal there is exempt) and ends with Rav and Levi each supported by a baraita; it says nothing about the KG or common priests or blemished kohanim.",
+   "fix": "Rava resolves that removal in the Heikhal is like inside (מבית ולמבית); the Rav/Levi and Rav/Rabbi Yochanan disputes stay open, each side with a baraita."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Location and physical qualification are independent eligibility criteria.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "A takeaway about giving vs removal and complete vs incomplete services."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The mum rule is a completely separate axis, about the person rather than the place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "Rewrite to the page (for example the vav of ולמבית adding the Heikhal)."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "mum disqualifies specifically from performing avodah, not from teruma or duchaning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role. The KG's four entries on Yom Kippur are also not on this page.",
+   "fix": "Rewrite to a real learner pitfall of the page, for example confusing Rav's four services with Levi's list."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Blemished kohanim: barred from avodah everywhere, status otherwise intact, support tasks disputed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "Anchor on giving vs removal, complete vs incomplete, Heikhal like inside."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "All services performed within the veil (in the Holy of Holies) on Yom Kippur must be done by the KG.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "Lines 1-3 say that the giving/removal distinction (non-priest liable for giving, not removal) applies only within the veil, and outside even removal is liable.",
+   "fix": "Within the veil only giving services make a non-priest liable, not removal; outside even removal."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "may be performed by common priests throughout the year",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "אי הכי ועבדתם נמי אל מבית לפרוכת הוא דעבודה תמה"
+   },
+   "problem": "Lines 3-6 are the Gemara's challenge: then the complete-service limit of ועבדתם should also apply only within the veil.",
+   "fix": "Challenge: then ועבדתם (complete service only) should also be limited to within the veil, and outside even an incomplete service would be liable."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "A kohen with a physical blemish (mum) is excluded from performing Temple service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ועבדתם הדר ערביה קרא"
+   },
+   "problem": "Lines 6-7 answer that ועבדתם goes back and joins the general (applies outside too); nothing about blemishes.",
+   "fix": "Answer: ועבדתם, with its vav, goes back and applies the complete-service rule everywhere."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Any physical blemish (mum) excludes a kohen from performing the altar service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "בעי רבא עבודת סילוק בהיכל מהו"
+   },
+   "problem": "Lines 7-9 are Rava's dilemma: is removal in the Heikhal compared to inside or outside?",
+   "fix": "Rava asks whether a removal service in the Heikhal is compared to inside or to outside."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "can a blemished kohen carry wood to the altar fire?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "הדר פשטא מבית ולמבית"
+   },
+   "problem": "Line 9 is Rava's own resolution from מבית / ולמבית, not a dispute about blemished kohanim.",
+   "fix": "Rava resolves: 'and to within' adds the Heikhal, so removal there is like inside."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Further examination of which types of blemishes disqualify",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "זר שסידר את השלחן ליחייב"
+   },
+   "problem": "Lines 9-12: if giving in the Heikhal is liable, a non-priest who arranged the table should be liable; answered: bowls still follow; bowls: removal and burning still follow.",
+   "fix": "The table challenge and its answers."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Some authorities hold that a blemished kohen may bring wood to the altar fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "זר שסידר את המנורה ליחייב"
+   },
+   "problem": "Lines 12-14: the menorah challenge (arranging, then wick, then oil still follow).",
+   "fix": "The menorah challenge: arranging, wick, oil each followed by another service."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The prohibition on blemished kohanim performing avodah is derived from a specific verse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הדליק ליחייב הדלקה לאו עבודה היא"
+   },
+   "problem": "Lines 14-15: lighting the menorah is not a service.",
+   "fix": "Lighting the menorah is not a service, so a non-priest who lit is not liable."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The four entries of the KG into the Holy of Holies on Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "לימד על הצתת אליתא שלא תהא אלא בכהן כשר ובכלי שרת"
+   },
+   "problem": "Lines 15-20: a baraita on Leviticus 1:7 says kindling the chips needs a fit priest and a service vessel; answer: kindling chips is a service, lighting is not.",
+   "fix": "Challenge from the baraita on kindling chips, answered: kindling chips is a service, lighting the menorah is not."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[9].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "On non-Yom Kippur days, common priests perform services in the heichal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "זר שסידר את המערכה ליחייב"
+   },
+   "problem": "Lines 20-22: the woodpile challenge (two logs still follow; the limbs still follow).",
+   "fix": "The woodpile challenge and its answers."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].argumentFlow[10].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Inside the veil (Yom Kippur): KG only. Heichal: any kosher kohen.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "זר שסידר שני גזירי עצים חייב"
+   },
+   "problem": "Lines 23-26: Rav Asi citing Rabbi Yochanan says a non-priest who arranged two logs is liable; they disagree whether it is a complete service.",
+   "fix": "Rav Asi in the name of Rabbi Yochanan: two logs is liable; dispute whether it is a complete service."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].argumentFlow[11].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Blemished kohanim are excluded from all formal avodah at all Temple locations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "תניא כוותיה דרב עבודות שזר חייב עליהם מיתה"
+   },
+   "problem": "Lines 26-31: a baraita in accordance with Rav lists blood sprinkling, bird offerings, water and wine libations.",
+   "fix": "Baraita supporting Rav: its list of services, without removing the ash."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].text",
+    "sugyot[0].argumentFlow[12].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara concludes its analysis of who may serve where",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "המרים את הדשן ושבע הזאות שבפנים"
+   },
+   "problem": "Lines 31-35: a baraita in accordance with Levi lists removing the ash, the seven inner sprinklings, the leper's, and raising onto the altar. Not a conclusion; the dispute is left open.",
+   "fix": "Baraita supporting Levi: removing the ash is listed. Type: not conclusion."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the heichal services are open to any kosher common priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "Misconceptions about the page, for example that removal services never make a non-priest liable."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "On Yom Kippur: only the Kohen Gadol may enter the Holy of Holies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "Quiz on giving vs removal, Rava's dilemma, or the two baraitot."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en",
+    "sugyot[0].glossary[1].en",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "disqualifies a kohen from performing formal Temple service but not from his general priestly status",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "Glossary terms (mum) and roles not on the page; heichal entry says common priests serve there, the page uses heikhal only for Rava's dilemma.",
+   "fix": "Gloss the page's terms: avodat matanah, avodat siluk, avodah tamah, bazichin, alita."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Unblemished kohen vs. blemished kohen: same priestly status, different service eligibility",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role.",
+   "fix": "Visuals of the page: giving vs removal inside/outside; the chain table, bowls, removal and burning."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 tags",
+   "quote": "blemished kohen",
+   "problem": "Tags (blemished kohen, mum, kohen gadol) are not the page's subject; also not slug format.",
+   "fix": "non-priest-liability, avodat-siluk, avodah-tamah, rav-levi"
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].relatedSugyot"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "yoma-024a-s01",
+   "problem": "Related sugyot are drawn from a false frame of the topic; cannot verify from the packet.",
+   "fix": "Recheck after rewrite.",
+   "doubt": true
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Thirteen priests for one offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions.",
+   "fix": "Title about why the lots were repeated and in which garments."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The mishna lists all 13: slaughter, blood, removing ash from the inner altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions.",
+   "fix": "Describe lines 35-45."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The 13-position list for the second lottery is the most complex assignment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions. The hint is also not a question.",
+   "fix": "Why did they gather for a lottery again and again rather than once?"
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Why split one morning offering into 13 separate lottery positions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions.",
+   "fix": "Why draw lots four separate times, and in what clothes?"
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara confirms that combining positions, one priest doing three or more, was theoretically possible",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אמר רבי יוחנן כדי להרגיש כל העזרה"
+   },
+   "problem": "The Gemara's answer (Rabbi Yochanan) is that the lots were repeated to make the courtyard bustle, with Psalms 55:15; nothing about combining positions or maximizing participation.",
+   "fix": "Rabbi Yochanan: to create a commotion in the courtyard, 'in the house of God we walk with the throng'."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "A ritual's procedural structure can be designed to distribute participation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אמר רבי יוחנן כדי להרגיש כל העזרה"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions.",
+   "fix": "Takeaway: the repeated gathering adds to the stir and honor of the service."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara's own analysis shows otherwise: combination was theoretically available",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions.",
+   "fix": "Rewrite these fields to the page."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and content",
+   "quote": "The mishna lists 13 distinct positions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Line 35-36 is the Gemara's question: why do they draw lots (as we said, quarrels), rather: why draw lots and again draw lots. No mishna list on the page.",
+   "fix": "The Gemara asks why lots were drawn repeatedly."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Each position represents a distinct halakhic act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אמר רבי יוחנן כדי להרגיש כל העזרה"
+   },
+   "problem": "Lines 37-39: Rabbi Yochanan, to make the courtyard bustle, citing Psalms.",
+   "fix": "Rabbi Yochanan: to cause a stir in the whole courtyard."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The 13 positions follow the order of the tamid service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "במה מפיסין רב נחמן אמר בבגדי חול ורב ששת אמר בבגדי קדש"
+   },
+   "problem": "Lines 39-40: in what clothes do they draw lots? Rav Nachman: non-sacred; Rav Sheshet: sacred.",
+   "fix": "Dispute: Rav Nachman non-sacred garments, Rav Sheshet sacred garments."
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "could one priest perform both slaughter and blood sprinkling?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "איכא בעלי זרועות דחמסי ועבדי"
+   },
+   "problem": "Lines 41-43 give each side's reason: strong-armed men would seize the service; out of love they would serve in non-sacred clothes.",
+   "fix": "The reasons of Rav Nachman and Rav Sheshet."
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The second lottery's 13 positions represent the complete morning tamid service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מסרון לחזנין והיו מפשיטין אותן את בגדיהן"
+   },
+   "problem": "Lines 43-45: Rav Nachman's proof from the mishna (handed to the attendants, stripped, left only in trousers), cut off at the foot (מאי).",
+   "fix": "Rav Nachman brings a proof from the mishna; the Gemara's examination begins and continues on the next amud."
+  },
+  {
+   "id": "F55",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Inner altar ash removal and menorah ash removal are distinct positions assigned in the second lottery",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions.",
+   "fix": "Misconceptions about the page (for example that the lots were repeated only for fairness)."
+  },
+  {
+   "id": "F56",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "To maximize priestly participation in the daily tamid service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אמר רבי יוחנן כדי להרגיש כל העזרה"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions.",
+   "fix": "Quiz on Rabbi Yochanan's reason and the garments dispute."
+  },
+  {
+   "id": "F57",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The second lottery assigned 13 priests to the morning tamid service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions.",
+   "fix": "Gloss and visualize the page's terms: payis, bigdei chol, bigdei kodesh, chazanin."
+  },
+  {
+   "id": "F58",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 tags",
+   "quote": "thirteen positions",
+   "problem": "Tags not the page's subject.",
+   "fix": "lottery, priestly-garments, rav-nachman, rav-sheshet"
+  },
+  {
+   "id": "F59",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 lines outside the page",
+   "quote": "endVilnaLine 49",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "ולא היו מניחין עליהן אלא מכנסים בלבד מאי"
+   },
+   "problem": "The page has 45 Vilna lines; the range runs to 49.",
+   "fix": "endVilnaLine 45"
+  },
+  {
+   "id": "F60",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "whether kohanim with blemishes may assist with certain support tasks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ועבדתם אל מבית לפרוכת הוא דעבודת מתנה ולא עבודת סילוק"
+   },
+   "problem": "The page (lines 1-35) is about Rav vs Levi on which services make a non-priest liable to death: the verse 'within the veil' limits the exemption of removal services to the Holy of Holies, Rava's dilemma on removal in the Heikhal resolved by 'mibeit / ulemibeit', the table / menorah / woodpile challenges, Rav Asi in the name of Rabbi Yochanan on two logs, and two baraitot for Rav and for Levi. Nothing on the page discusses blemished kohanim, who may enter the Holy of Holies, or the Kohen Gadol's exclusive role. Lines 35-45 are the Gemara on why lots were drawn repeatedly (Rabbi Yochanan: to create a commotion in the courtyard, Psalms 55:15) and in which garments (Rav Nachman: non-sacred, Rav Sheshet: sacred, with reasons, and Rav Nachman's proof from the mishna on the attendants). There is no list of 13 positions and no discussion of combining positions. Also 'close out the batch' and 'The mishna resumes the lottery: the second lottery covers 13 positions' are not on this page.",
+   "fix": "Summarize: Rav vs Levi on non-priest liability for removal services, Rava's Heikhal dilemma, the table/menorah/woodpile challenges, the two baraitot; then why lots were repeated and in which garments."
+  },
+  {
+   "id": "F61",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "glossary[3].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "13 priests in the second lottery served the morning tamid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה מפיסין וחוזרין ומפיסין"
+   },
+   "problem": "Page glossary items (mum, 13 priests of tamid) are not on the page.",
+   "fix": "Replace with the page's terms."
+  },
+  {
+   "id": "F62",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en",
+    "glossary[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "KG only on Yom Kippur",
+   "problem": "Glossary glosses frame the veil and heikhal by personnel, which is not the page's use.",
+   "fix": "Within the veil: the Holy of Holies. Heikhal: the sanctuary before it."
+  },
+  {
+   "id": "F63",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[9].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 person and number of a quoted verse",
+   "quote": "'and he shall serve'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אי הכי ועבדתם נמי"
+   },
+   "problem": "ועבדתם (Numbers 18:7) is second person plural, 'and you shall serve'; the English gives third person singular.",
+   "fix": "'and you shall serve'",
+   "doubt": true
+  },
+  {
+   "id": "F64",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[12].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "the verse repeats it again",
+   "problem": "הדר ערביה means the verse went back and combined it (with the outside), and לא מיהדר means a service of giving does not go back to apply outside; 'repeats' / 'does not need repeating' blur this.",
+   "fix": "'goes back and joins it' / 'a service of giving does not go back, only to within the curtain'"
+  },
+  {
+   "id": "F65",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "who arranges - the table",
+   "problem": "Rashi's line reads לחם, the bread, not the table.",
+   "fix": "who arranged - the bread"
+  },
+  {
+   "id": "F66",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S2",
+   "rule": "P1",
+   "quote": "the comment (that those who did not win the lottery strip off the sacred garments they had donned) continues on 25a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     65
+    ],
+    "quote": "באותם שלא"
+   },
+   "problem": "Rashi 65 is the Rashi catchword; the English says the daf ends mid-word (שלא is a whole word) and states what the continuation says, which only the next amud shows.",
+   "fix": "who did not - (catchword; the comment continues on the next amud)",
+   "doubt": true
+  },
+  {
+   "id": "F67",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en",
+    "rashi[63].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "why do they gather to hold the lottery",
+   "problem": "The English for Rashi 61 to 64 lags its Hebrew by part of a line: 61 stops before ארבעה פעמים ביום...יפיסו על, and 63's English begins with 62's להשמיע קול and stops before והזוכה לעבודה פושט ולובש.",
+   "fix": "Align each line's English with its own Hebrew.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "relatedSugyot and requiresUnderstanding ids point to other pages not in the packet; only their fit to a false topic frame was judged.",
+  "Segment English: checked against the Hebrew and Rashi; the l15 'priestly garments' for בכלי שרת follows Rashi 37 and l23/l07 glosses follow Rashi 47 and 16, so not filed."
+ ]
+}
