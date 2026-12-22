@@ -1,0 +1,320 @@
+{
+ "reviewId": "mc1-21b-c2",
+ "daf": "21b",
+ "pageReading": "Lines 1-14: Gemara objects that the table is a wooden vessel made to rest (not susceptible to impurity), so rather it was lifted for pilgrims (l1-6, 1 Sam 21:7); are there no more miracles? Rav Oshaya's golden trees (7-13); answer: permanent miracles not counted, so Ark and cherubs too (14-15). 15-31: the Master's smoke of the arrangement vs baraita of five things; answer ordinary fire (18-19); lion vs dog, R. Chanina, First vs Second Temple (19-21); Rav Shmuel bar Inya's missing heh, five things, 'it was there but did not assist' (21-25); baraita six fires identified (25-31). 31-41: R. Yitzchak bar Avdimi on the lean of the smoke after the Chag (31-37) answered 'sways like a palm'; baraita on winds; Rav Yosef or Mar Zutra mnemonic table north menorah south (40); this for us, that for them (41). 42: Hadran.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker (sages exchanged)",
+   "quote": "Rav Yosef said that at the conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ר' יצחק בר אבדימי"
+   },
+   "problem": "The report about the smoke's lean after the Chag is R. Yitzchak bar Avdimi's, not Rav Yosef's.",
+   "fix": "Name R. Yitzchak bar Avdimi in all four places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker (sages exchanged)",
+   "quote": "R. Yitzchak bar Avdimi, and some say Mar Zutra: your sign",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The mnemonic of table and menorah is Rav Yosef's (or Mar Zutra's), not R. Yitzchak bar Avdimi's.",
+   "fix": "Name Rav Yosef, and some say Mar Zutra."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "What mnemonic is given for the north and south winds, and who gives it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The question is answered with the wrong speaker (see the answer path); listed so the question is repaired with it.",
+   "fix": "Keep the question; fix the answer.",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "those who threw them into it, as we say in Arvei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "את זורקיהן לתוכו כדאמרינן בערבי"
+   },
+   "problem": "English of entries 11 and 22 are exchanged: 22 is about those who threw them into the furnace, 11 about 'and I will be pleased with it and be glorified'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "its waters always, but hard for the land of Israel, which is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "מימיה לעולם ולארץ ישראל קשה שהיא"
+   },
+   "problem": "English of entries 12 and 44 are exchanged (heh in Haggai versus east wind good for Babylonia).",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "is good for the land of Babylonia, which is a moist land, because of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "יפה לארץ בבל שהיא ארץ לחה מחמת"
+   },
+   "problem": "English of entries 17 and 43 are exchanged (fever of the sick versus east wind good for Babylonia).",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P5 / beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ניסי דקביעי לא קא חשיב"
+   },
+   "problem": "Sentence about later practice appears nowhere in the Hebrew.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ניסי דקביעי לא קא חשיב"
+   },
+   "problem": "The topic is aggadic/analytical; no ruling is stated. finalRuling must be empty.",
+   "fix": "Set finalRuling to empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לא קשיא הא לן והא להו"
+   },
+   "problem": "No ruling by the Rambam appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "Rav Oshaya's four stages of the golden trees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     12
+    ],
+    "quote": "והיו מוציאין פירותיהן בזמנן"
+   },
+   "problem": "Rav Oshaya's statement and the item itself list three stages (bearing, withering, restoration), not four.",
+   "fix": "three stages"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (doubt)",
+   "quote": "One Mishnah mentions the smoke of the arrangement, another says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר מר ועשן המערכה"
+   },
+   "problem": "The smoke is raised by 'the Master said'; the contrary source is a baraita. Nothing on the page calls either a Mishnah.",
+   "fix": "One statement (the Master's) mentions the smoke; a baraita says it raised none.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer/speaker (doubt)",
+   "quote": "Resh Lakish (continued from 21a): a wooden vessel made to rest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כלי עץ העשוי לנחת הוא"
+   },
+   "problem": "The objection 'it is a wooden vessel made to rest' and the 'rather' answer are the Gemara's, as the shown English says; Resh Lakish's own statement was on 21a only.",
+   "fix": "Label the objection and the answer as the Gemara, responding to Resh Lakish.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "reversed term",
+   "quote": "which cannot become pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אינו מקבל טומאה"
+   },
+   "problem": "A wooden vessel made to rest is not susceptible to impurity; it cannot become impure, not 'cannot become pure'.",
+   "fix": "which cannot become impure"
+  },
+  {
+   "id": "F14",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "14",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "נמי ניסי דקביעי נינהו"
+   },
+   "problem": "Segment l14 ends with words on line 15, outside s01's range 1-14.",
+   "fix": "Range counts segment start line; no change needed."
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[4].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-021b-l21",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמרי אין מיהוה הוה"
+   },
+   "problem": "Link names l21 at line 25, correct segment, shared line.",
+   "fix": "none"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Segment l42 English, truncated in my view of the packet"
+ ]
+}

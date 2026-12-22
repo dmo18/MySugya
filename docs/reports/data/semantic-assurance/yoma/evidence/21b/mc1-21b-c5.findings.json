@@ -1,0 +1,142 @@
+{
+  "reviewId": "mc1-21b-c5",
+  "daf": "21b",
+  "pageReading": "L1-6: the 'pure table' exposition continued from 21a (Resh Lakish): the table is a wooden vessel made to rest, which is not susceptible to impurity and interposes against it; rather (אלא) it teaches that they lift it to show the festival pilgrims how beloved they are, its removal like its arrangement (1 Sam 21:7). L6-14: 'and is there no more?' Rav Oshaya: Solomon planted golden fruit trees in the Temple, they bore fruit in season and dropped it in the wind (Ps 72:16), withered when gentiles entered the Heichal (Nahum 1:4), and God will restore them (Isa 35:2). L14-15: permanent miracles are not counted; so too the Ark and cherubs. L15-17: the Master said 'the smoke of the arrangement'; was there smoke? Baraita: five things of the fire of the arrangement (lion, clear as sun, substance, consumes wet like dry, no smoke). L18-19: the smoke is of the ordinary fire (baraita on Lev 1:7: mitzva to bring ordinary fire though fire descends). L19-21: lion vs R. Chanina segan hakohanim's 'like a dog': First vs Second Temple. L21-25: was there fire in the Second Temple? Rav Shmuel bar Inya: ואכבד read ואכבדה, missing heh = five things lacking (Ark/kaporet/cherubs, fire, Shechina, holy spirit, Urim veTumim). Answer: it was there but did not assist. L25-31: baraita of six fires, identified: ours, the sick, Elijah, the arrangement, Gabriel, the Shechina (finger burning the angels). L31-37: no wind moves the smoke? R. Yitzchak bar Avdimi: after the last festival day of the Chag all watched the smoke: north lean poor glad, owners sad (many rains, fruit rots); south the reverse; east all glad; west all sad. Answer: it swayed like a palm but did not scatter. L37-41: contradiction: baraita says east wind always good, west always bad, north good for wheat at a third and bad for olives when setting fruit, south the reverse; Rav Yosef or Mar Zutra: mnemonic table in north, menorah in south. Resolved: this for us (Babylonia), that for them (Eretz Yisrael). L42: Hadran. Nothing is left open at the foot of the amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[2].en", "rashi[23].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not; English of two Rashi lines exchanged (P7)",
+      "quote": "Pesachim (118a). He extended his finger -",
+      "hebrew": {"src": "r", "lines": [2, 23], "quote": "מיטלטל מלא וריקן"},
+      "problem": "Rashi 2 (sack moved full and empty, gold overlay nullified, end of Chagigah) is given the English of Rashi 23 (Pesachim 118a, He extended his finger), and Rashi 23 is given Rashi 2's English.",
+      "fix": "rashi[2].en: 'is moved about full and empty, so too a wooden vessel is moved about full and empty; and even though the table was overlaid with gold, the overlay is nullified relative to it, as we say at the end of Chagigah: different is'; rashi[23].en: 'Pesachim (118a). He extended his finger -'."
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[6].en", "rashi[17].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not; English of two Rashi lines exchanged (P7)",
+      "quote": "Of the sick - from fever, which is like fire, and is thirsty",
+      "hebrew": {"src": "r", "lines": [6, 17], "quote": "מן השמים בימי שלמה"},
+      "problem": "Rashi 6 (fell from heaven in the days of Solomon and lay upon) carries the English of Rashi 17 (Of the sick, fever), and Rashi 17 carries Rashi 6's English.",
+      "fix": "rashi[6].en: 'from the heavens in the days of Solomon, and it lay upon'; rashi[17].en: 'Of the sick - from fever, which is like fire, and is thirsty'."
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[19].en", "rashi[45].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not; English of two Rashi lines exchanged (P7)",
+      "quote": "a land of hills and valleys, and dries out quickly.",
+      "hebrew": {"src": "r", "lines": [19, 45], "quote": "ארץ הרים ובקעות"},
+      "problem": "Rashi 19 (ממקומה להלן: דגבריאל. שירד) is given the English of Rashi 45 (land of hills and valleys), and Rashi 45 is given Rashi 19's English (from its place further away; of Gabriel).",
+      "fix": "rashi[19].en: 'from its place, further away. Of Gabriel - who came down'; rashi[45].en: 'a land of hills and valleys, and dries out quickly.'"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].learning.coreTension", "sugyot[2].argumentFlow[0].label", "sugyot[2].argumentFlow[0].text"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8); two sages exchanged",
+      "quote": "Rav Yosef",
+      "hebrew": {"src": "g", "lines": [32, 33], "quote": "והאמר ר' יצחק בר אבדימי"},
+      "problem": "The report that all watched the smoke after the last festival day of the Chag is R. Yitzchak bar Avdimi's (line 32), not Rav Yosef's. The summary has it right, so the screen also contradicts itself.",
+      "fix": "Replace 'Rav Yosef' with 'R. Yitzchak bar Avdimi' in the smoke report."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].argumentFlow[3].label", "sugyot[2].argumentFlow[3].text", "sugyot[2].quizSeeds[2].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8); two sages exchanged",
+      "quote": "R. Yitzchak bar Avdimi",
+      "hebrew": {"src": "g", "lines": [40, 41], "quote": "ואמר רב יוסף ואיתימא"},
+      "problem": "The mnemonic of the table in the north and the menorah in the south is said by Rav Yosef, or some say Mar Zutra (lines 40-41), not R. Yitzchak bar Avdimi.",
+      "fix": "Replace 'R. Yitzchak bar Avdimi' with 'Rav Yosef' for the mnemonic ('Rav Yosef, and some say Mar Zutra')."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: added claim about later practice",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [30, 31], "quote": "הושיט אצבעו ביניהם ושרפן"},
+      "problem": "The topic ends with the identification of the six fires; nothing on the page speaks of any practice in later generations, and the topic is aggadic.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: ruling of a later authority not on the page",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [25], "quote": "אמרי אין מיהוה הוה"},
+      "problem": "The page gives the anonymous answer that the fire was there but did not assist; no ruling and no Rambam appears on the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line in an aggadic topic",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [3, 4], "quote": "אלא מלמד שמגביהין אותו"},
+      "problem": "The topic is aggadic/analytical (the table shown to pilgrims, which miracles are counted); no ruling is stated, so finalRuling must be empty.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreTension"],
+      "severity": "S1",
+      "rule": "S1 reversed term (pure / impure)",
+      "quote": "The exposition of 'the impure table' meets a difficulty",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "אינו מקבל טומאה"},
+      "problem": "The exposition is of 'the pure table' (השלחן הטהור); the difficulty is that a wooden vessel made to rest cannot become impure at all. Other fields of the topic say 'the pure table'.",
+      "fix": "The exposition of 'the pure table' meets a difficulty"
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.hint"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "what does the exposition say the Mishnah teaches instead",
+      "hebrew": {"src": "g", "lines": [3], "quote": "אלא מלמד שמגביהין"},
+      "problem": "What 'teaches' (מלמד) is the verse 'the pure table', not a Mishnah; no Mishnah is involved. The learnerQuestion and quiz correctly say the verse.",
+      "fix": "what does the exposition say the verse teaches instead"
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[0].visualizableElements[1].item"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S2 two parts of the same screen contradicting each other (wrong number)",
+      "quote": "Rav Oshaya's four stages of the golden trees",
+      "hebrew": {"src": "g", "lines": [7, 12], "quote": "נטע בו כל מיני מגדים"},
+      "problem": "The item names 'four stages' and then lists three (bearing fruit, withering, restored); the page gives no count of four.",
+      "fix": "Rav Oshaya's three stages of the golden trees"
+    },
+    {
+      "id": "F12",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-021b-l31].en"],
+      "severity": "S3",
+      "rule": "S3 bold words the Hebrew on this segment does not have",
+      "quote": "even if all the winds in the world come and blow it, they do not move it from its place",
+      "hebrew": {"src": "s", "lines": "yoma-021b-l31", "quote": "אין מזיזות אותו ממקומו"},
+      "problem": "The Hebrew on 21b reads אפילו כל הרוחות שבעולם אין מזיזות אותו ממקומו without באות ומנשבות בו; 'come and blow it' is bolded as if translated. Meaning is unchanged.",
+      "fix": "Unbold 'come and blow it' or drop it."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 46, "segmentsChecked": 15},
+  "notChecked": ["Rashi 2 and 23 cross-references (Chagigah end, Pesachim 118a, Sanhedrin 38b, Gittin 32a) were not looked up outside the page.", "Whether the 21b opening is Resh Lakish speaking or the Gemara's own question rests on 21a context only; label accepted under P15."]
+}

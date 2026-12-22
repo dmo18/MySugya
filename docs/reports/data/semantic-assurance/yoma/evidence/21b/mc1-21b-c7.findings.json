@@ -1,0 +1,153 @@
+{
+  "reviewId": "mc1-21b-c7",
+  "daf": "21b",
+  "pageReading": "L1-6: the amud opens inside Resh Lakish's exposition of 'the pure table' (begun 21a l36, no new speaker formula): it is a wooden vessel made to rest, and such a vessel is not susceptible to impurity and interposes; rather it teaches that they lifted it for the pilgrims and said 'see your belovedness, its removal is like its arrangement' (I Sam 21:7). L6-14: 'are there no more?' Rav Oshaya: Solomon planted golden fruit trees that bore fruit in season and dropped it in the wind (Ps 72:16), withered when gentiles entered the Heichal (Nahum 1:4), and God will restore them (Isa 35:2). Answer l14: permanent miracles are not counted; now that we reach this, Ark and cherubs too are permanent. L15-17: 'The Master said: and the smoke of the arrangement' - was there smoke? Baraita: five things of the arrangement fire (lion, clear as sun, substance, consumes wet like dry, no smoke). L18-19: answer: the smoke is of the ordinary fire; baraita on Lev 1:7, mitzva to bring from the ordinary though fire descends from heaven. L19-21: lion? Baraita: R. Chanina Segan haKohanim saw it crouching like a dog; answer: First vs Second Temple. L21-25: was there fire in the Second Temple? Rav Shmuel bar Inya: ואכבד lacks heh, five things lacking (Ark kaporet cherubs, fire, Shechina, ruach hakodesh, Urim veTumim); answer l25: it was there but did not assist. L25-31: baraita of six fires and the Gemara's identification (ours, the sick, Elijah, the arrangement, Gabriel, Shechina). L31-37: smoke unmoved by wind? R. Yitzchak bar Avdimi: after the last day of the Chag all watched the smoke: north, poor glad and owners sad; south, reverse; east, all glad; west, all sad. Answer: it swayed like a palm but did not scatter. L37-41: 'The Master said' east glad, west sad, contradicted by a baraita (ורמינהו): east wind always good, west always harsh, north good for wheat at a third and harsh for olives when setting, south the reverse; Rav Yosef or Mar Zutra mnemonic table north, menorah south. Answer: this for us, that for them (Rashi: Babylonia vs Eretz Yisrael). L42: Hadran. Nothing left open.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: a claim about later practice",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [14], "quote": "ניסי דקביעי לא קא חשיב"},
+      "problem": "Nothing on the page speaks of later generations' practice; the topic is aggadic description of miracles.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled in on a narrative/analytical topic",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [14], "quote": "ניסי דקביעי לא קא חשיב"},
+      "problem": "The topic is aggadic and analytical; no ruling is stated in its lines, so finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.learningBlocker"],
+      "severity": "S1",
+      "rule": "S1 reversed term (pure / impure)",
+      "quote": "ruling that the table cannot become pure",
+      "hebrew": {"src": "g", "lines": [2], "quote": "אינו מקבל טומאה"},
+      "problem": "Lines 1 and 2 say a wooden vessel made to rest does not receive impurity; the misread rule is that the table cannot become impure, not pure (as misconceptions[0] correctly says).",
+      "fix": "Learners read lines 1 and 2 as ruling that the table cannot become impure."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].visualizableElements[1].item"],
+      "severity": "S2",
+      "rule": "S1/S2 wrong number; same screen contradicts itself",
+      "quote": "Rav Oshaya's four stages of the golden trees",
+      "hebrew": {"src": "g", "lines": [9, 12], "quote": "והיו מוציאין פירותיהן בזמנן"},
+      "problem": "The item lists three stages (bearing in season, withering, restoration), matching the three verses Rav Oshaya cites; 'four' is wrong.",
+      "fix": "Rav Oshaya's three stages of the golden trees",
+      "doubt": true
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].argumentFlow[2].text", "sugyot[1].misconceptions[1].correction", "sugyot[1].glossary[2].en"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged)",
+      "quote": "Rav Shmuel bar Inya, deputy of the priests",
+      "hebrew": {"src": "g", "lines": [20], "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"},
+      "problem": "The one who saw the fire crouching like a dog is R. Chanina, deputy of the priests, not Rav Shmuel bar Inya.",
+      "fix": "R. Chanina, deputy of the priests (and in glossary: the title of R. Chanina)."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[3].text", "sugyot[1].learning.coreTension", "sugyot[1].learning.ahaMoment", "sugyot[1].learning.learningBlocker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged)",
+      "quote": "R. Chanina:",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "והאמר רב שמואל בר איניא מאי דכתיב וארצה בו ואכבד"},
+      "problem": "The missing heh exposition listing five things the Second Temple lacked is Rav Shmuel bar Inya's, not R. Chanina's; the same exchange appears in coreTension, ahaMoment and learningBlocker ('R. Chanina counts', 'R. Chanina's missing heh', 'R. Chanina's list').",
+      "fix": "Rav Shmuel bar Inya: ... / Rav Shmuel bar Inya's missing heh / Rav Shmuel bar Inya's list."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S2",
+      "rule": "S2 added general rule beyond the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [41], "quote": "לא קשיא הא לן והא להו"},
+      "problem": "Nothing on the page concerns doubts or stringency; the topic ends with 'this for us, that for them' and the chapter's end.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[2].label"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "A Mishnah on the winds",
+      "hebrew": {"src": "g", "lines": [38], "quote": "ורמינהו מזרחית לעולם"},
+      "problem": "The contradicting source is a baraita (ורמינהו), as the step's own text says; it is not a Mishnah.",
+      "fix": "A baraita on the winds"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[2].en", "rashi[32].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines",
+      "quote": "and they cannot store them, so they open and sell",
+      "hebrew": {"src": "r", "lines": [2], "quote": "מיטלטל מלא וריקן אף כלי עץ"},
+      "problem": "Rashi 2 is about a sack moved full and empty and the table's overlay being nullified; its English is Rashi 32's (cannot store, open and sell), and Rashi 32 carries Rashi 2's English.",
+      "fix": "rashi[2].en: 'is moved about full and empty, so too a wooden vessel ... different is'; rashi[32].en: 'and they cannot store them, so they open and sell'."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en", "rashi[43].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines",
+      "quote": "is good for the land of Babylonia, which is a moist land, because of",
+      "hebrew": {"src": "r", "lines": [13], "quote": "שני משתעי קרא ארון כפורת"},
+      "problem": "Rashi 13 says the verse speaks of the Second Temple and begins 'Ark, kapporet'; its English is Rashi 43's (good for Babylonia), and Rashi 43 carries Rashi 13's English.",
+      "fix": "rashi[13].en: 'Second Temple the verse speaks. Ark, Ark-cover'; rashi[43].en: 'is good for the land of Babylonia, which is a moist land, because of'."
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[19].en", "rashi[25].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines",
+      "quote": "Monetary Cases' (38b), regarding the companies of",
+      "hebrew": {"src": "r", "lines": [19], "quote": "ממקומה להלן דגבריאל שירד"},
+      "problem": "Rashi 19 reads 'from its place, further away. Of Gabriel - who came down'; its English is Rashi 25's (Sanhedrin chapter reference), and Rashi 25 carries Rashi 19's English.",
+      "fix": "rashi[19].en: 'from its place, further away. Of Gabriel - who came down'; rashi[25].en: 'Monetary Cases' (38b), regarding the companies of'."
+    },
+    {
+      "id": "F12",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-021b-l31].en"],
+      "severity": "S3",
+      "rule": "bold words the Hebrew does not have",
+      "quote": "even if all the winds in the world come and blow it, they do not move it from its place",
+      "hebrew": {"src": "g", "lines": [31, 32], "quote": "אפילו כל הרוחות שבעולם אין מזיזות אותו"},
+      "problem": "The bold 'come and blow it' translates באות ומנשבות, which is in the 21a wording but not in this line's Hebrew.",
+      "fix": "Unbold 'come and blow it' or drop it."
+    },
+    {
+      "id": "F13",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-021b-l37].en"],
+      "severity": "S3",
+      "rule": "S3 loose wording",
+      "quote": "and bad for olives when they are ripening",
+      "hebrew": {"src": "g", "lines": [39, 40], "quote": "וקשה לזיתים בזמן שהן חונטין"},
+      "problem": "חונטין is the setting of fruit after blossom (as the page glossary says), not ripening.",
+      "fix": "when they are setting fruit"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 46, "segmentsChecked": 15},
+  "notChecked": ["The Gittin daf reference in Rashi 39 and the Sanhedrin 38b and Pesachim 118a references cannot be verified from the packet."]
+}

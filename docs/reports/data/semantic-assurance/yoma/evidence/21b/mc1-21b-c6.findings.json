@@ -1,0 +1,486 @@
+{
+ "reviewId": "mc1-21b-c6",
+ "daf": "21b",
+ "pageReading": "Lines 1-6: continuing Resh Lakish from 21a on the pure table: a wooden vessel made to rest is not susceptible; rather the table was lifted to show pilgrims the warm bread. 6-14: are there no more miracles? Rav Oshaya's golden trees. 14-15: permanent miracles not counted, Ark and cherubs too. 15-17: was there smoke? baraita of five things about the fire. 18-19: smoke of the ordinary fire. 19-21: lion or dog (R. Chanina deputy of priests): First and Second Temple. 21-25: fire in Second Temple? Rav Shmuel bar Inya's five things; it was there but did not assist. 25-31: baraita of six fires, identified. 31-36: R. Yitzchak bar Avdimi on the smoke after the Chag; 36-37 east/west, sways like a palm, not dispersed. 37-40: contradiction from a baraita on winds; 40-41: Rav Yosef or Mar Zutra's mnemonic; 41: for us and for them. 42: hadran. Nothing left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'the impure table'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "כלי עץ העשוי לנחת"
+   },
+   "problem": "The exposition is of 'the pure table' (השלחן הטהור, quoted at the foot of 21a); 'impure' reverses it.",
+   "fix": "'the pure table'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef said that at the conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "והאמר ר' יצחק בר אבדימי"
+   },
+   "problem": "The report about watching the smoke after the Chag is R. Yitzchak bar Avdimi's, not Rav Yosef's.",
+   "fix": "R. Yitzchak bar Avdimi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef says people read",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "והאמר ר' יצחק בר אבדימי"
+   },
+   "problem": "The report about watching the smoke after the Chag is R. Yitzchak bar Avdimi's, not Rav Yosef's.",
+   "fix": "R. Yitzchak bar Avdimi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef: all watch",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "והאמר ר' יצחק בר אבדימי"
+   },
+   "problem": "The report about watching the smoke after the Chag is R. Yitzchak bar Avdimi's, not Rav Yosef's.",
+   "fix": "R. Yitzchak bar Avdimi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef said: at the conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "והאמר ר' יצחק בר אבדימי"
+   },
+   "problem": "The report about watching the smoke after the Chag is R. Yitzchak bar Avdimi's, not Rav Yosef's.",
+   "fix": "R. Yitzchak bar Avdimi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "with R. Yitzchak bar Avdimi's (or Mar Zutra's) mnemonic",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The mnemonic is given by Rav Yosef, or some say Mar Zutra, not by R. Yitzchak bar Avdimi.",
+   "fix": "Rav Yosef, and some say Mar Zutra"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak bar Avdimi or Mar Zutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The mnemonic is given by Rav Yosef, or some say Mar Zutra, not by R. Yitzchak bar Avdimi.",
+   "fix": "Rav Yosef, and some say Mar Zutra"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak bar Avdimi, and some say Mar Zutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The mnemonic is given by Rav Yosef, or some say Mar Zutra, not by R. Yitzchak bar Avdimi.",
+   "fix": "Rav Yosef, and some say Mar Zutra"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak bar Avdimi, and some say Mar Zutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The mnemonic is given by Rav Yosef, or some say Mar Zutra, not by R. Yitzchak bar Avdimi.",
+   "fix": "Rav Yosef, and some say Mar Zutra"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Against the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "ורמינהו מזרחית לעולם"
+   },
+   "problem": "The contradicting source is a baraita raised with ורמינהו, not a Mishnah.",
+   "fix": "Against the baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מלמד שמגביהין אותו לעולי רגלים"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מלמד שמגביהין אותו לעולי רגלים"
+   },
+   "problem": "The page and Rashi say nothing about the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לא קשיא הא לן והא להו"
+   },
+   "problem": "The page states no halachic ruling; the topic is aggadic and analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "bring beside it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ולבנון הוא בית המקדש"
+   },
+   "problem": "This English translates Rashi line 11, not line 4.",
+   "fix": "in Lebanon, and Lebanon is the Temple; and what is the rustling? ... That they are fixed - fixed and standing always"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in Lebanon, and Lebanon is the Temple",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "וארצה בו ואכבד"
+   },
+   "problem": "This English translates Rashi line 4, not line 11.",
+   "fix": "bring beside it. And I will be pleased with it and be glorified - it lacks"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "its waters always, but hard for the land of Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בנבואת חגי"
+   },
+   "problem": "This English translates Rashi line 44, not line 12.",
+   "fix": "the letter heh; it is written in the prophecy of Chaggai (1), and of the"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the letter heh; it is written in the prophecy of Chaggai",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "ולארץ ישראל קשה"
+   },
+   "problem": "This English translates Rashi line 12, not line 44.",
+   "fix": "its waters always, but hard for the land of Israel, which is"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "its own: the north wind increases what is fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "מן הקדחת שהוא כאש"
+   },
+   "problem": "This English translates Rashi line 41, not line 17.",
+   "fix": "Of the sick - from fever, which is like fire, and is thirsty"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Of the sick - from fever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "צפונית מגדלת הראויין"
+   },
+   "problem": "This English translates Rashi line 17, not line 41.",
+   "fix": "its own: the north wind increases what is fit"
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-021b-l27].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "The book of Daniel relates that Gabriel was an angel of fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דוחה אש דגבריאל"
+   },
+   "problem": "Daniel 3 names no Gabriel; it speaks only of an unnamed angel. The identification is rabbinic, not the book's.",
+   "fix": "The Sages teach that it was Gabriel who descended to the furnace (compare Daniel 3)."
+  },
+  {
+   "id": "F21",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-021b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added attribution",
+   "quote": "And it was taught:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וכל כלי [עץ]"
+   },
+   "problem": "The Hebrew has no citation formula before the rule.",
+   "fix": "And"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise line",
+   "quote": "line 1",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אינו מקבל טומאה"
+   },
+   "problem": "The statement that such a vessel is not susceptible stands on line 2; line 1 only begins the sentence.",
+   "fix": "lines 1-2"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 count",
+   "quote": "four stages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "יבש שנאמר ופרח לבנון"
+   },
+   "problem": "Only three stages are listed (bearing fruit, withering, restoration).",
+   "fix": "three stages"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer wording",
+   "quote": "The baraita of six fires then places the fire of the arrangement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אוכלת לחין כיבשין דמערכה"
+   },
+   "problem": "The baraita lists only kinds; the Gemara identifies which is the arrangement's fire.",
+   "fix": "The Gemara then identifies, among the baraita's six fires, the arrangement's fire"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan.",
+  "Rashi's cited passages in Chagigah, Pesachim, Sanhedrin and Gittin."
+ ]
+}

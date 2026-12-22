@@ -1,0 +1,702 @@
+{
+ "reviewId": "mc1-21b-d2",
+ "daf": "21b",
+ "pageReading": "L1-6: Gemara asks how the shewbread table (called pure) can be a wooden vessel made to rest; answer: it was lifted for pilgrims, whose bread was hot on removal. L6-14: 'and no more miracles?' Rav Oshaya on Solomon's golden fruit trees; answer: perpetual miracles are not counted, so Ark and cherubs too. L15-20: the smoke of the arrangement; baraita says five things of the fire, raising no smoke; answer: ordinary fire; lion versus dog (Rabbi Chanina) First versus Second Temple. L21-25: Rav Shmuel bar Inya: five things missing in the Second Temple (Ark, cover, cherubs; fire; Shechina; holy spirit; Urim and Tumim); answer: fire existed but did not assist. L25-30: baraita of six fires and their identification. L31-41: can winds move the smoke? Rabbi Yitzchak bar Avdimi on direction of smoke north, south, east, west and rains; answer the smoke sways like a palm but does not disperse; baraita on winds; Rav Yosef mnemonic table north candelabrum south; answer for us (Babylonia) and for them (Eretz Yisrael). L42: Hadran.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "discussion of the incense vessel being exempt from impurity despite touching the floor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כלי עץ העשוי לנחת"
+   },
+   "problem": "Lines 1-3 discuss the wooden table of the shewbread (a vessel made to rest is not susceptible to impurity), not an incense vessel on the floor.",
+   "fix": "The Gemara asks how the shewbread table, a wooden vessel made to rest, could be pure; it answers that it was lifted for the pilgrims."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The page closes with a discussion of whether the Second Temple altar smoke also rose straight, leading into the arrangement of the altar fire.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "לא קשיא הא לן"
+   },
+   "problem": "The page ends with the contradiction about east and west winds resolved by 'for us, for them', not with a discussion of Second Temple smoke or of fire arrangements.",
+   "fix": "The page closes with the winds and the smoke, resolved as Babylonia versus Eretz Yisrael."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented topic",
+   "quote": "The ketoret (incense) vessel: does it contract impurity when set on the floor?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אינו מקבל טומאה וחוצץ"
+   },
+   "problem": "Topic 1 (lines 1-14) is about the shewbread table, miracles in the Temple and Rav Oshaya's golden trees. No incense vessel, floor or Holy of Holies appears.",
+   "fix": "Rewrite the topic around the table, the lifting for pilgrims, the list of miracles and perpetual miracles not counted."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented reasoning",
+   "quote": "the same miraculous status the Ark itself had in that space, where the Ark occupied no measurable area",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     5
+    ],
+    "quote": "מגביהין אותו לעולי רגלים"
+   },
+   "problem": "The Gemara's resolution is that the table was lifted for the pilgrims, so it was not designated to rest. The Ark's spatial miracle is not on these lines.",
+   "fix": "State the lifting of the table for the pilgrims."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "beyond range",
+   "quote": "The five absences: (1) Ark with tablets and kapporet; (2) heavenly fire; (3) Shechina; (4) holy spirit/prophecy; (5) Urim VeTumim.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ניסי דקביעי לא קא חשיב"
+   },
+   "problem": "Lines 1-14 (source Yoma.21b.3) say perpetual miracles are not counted and the Ark and cherubs are perpetual miracles. The list of five missing things is at lines 22-25, in the next topic.",
+   "fix": "Step 3: perpetual miracles are not counted; the Ark and cherubs are also perpetual miracles."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אינו מקבל טומאה"
+   },
+   "problem": "No rule about doubt appears on these lines.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "In the Second Temple the High Priest sprinkled on the even hashtiya, the bare foundation stone, in its place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "ארון וכפורת וכרובים"
+   },
+   "problem": "Nothing on the page mentions sprinkling or the foundation stone.",
+   "fix": "Delete the misconception or tie it to the page."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "The ketoret vessel was exempt from floor-contact impurity.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אינו מקבל טומאה וחוצץ"
+   },
+   "problem": "The bottom line states an invented ruling about an incense vessel; the lines speak of the table.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented",
+   "quote": "Why was the ketoret vessel exempt from floor-contact impurity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אינו מקבל טומאה וחוצץ"
+   },
+   "problem": "Quiz asks and answers about an incense vessel that is not on the page.",
+   "fix": "Replace with a question on the table lifted for pilgrims."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond range",
+   "quote": "Together they represent the loss of God's direct presence, validation, communication, and oracular guidance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "אש ושכינה ורוח הקודש"
+   },
+   "problem": "The five things are on lines 22-25, outside this topic's range 1-14, and the interpretive gloss (God's presence, validation, communication) is not on the page.",
+   "fix": "Move to the correct topic and drop the gloss."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "אמרי אין מיהוה הוה"
+   },
+   "problem": "No ruling by the Rambam or any later authority appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented topic",
+   "quote": "The Gemara examines whether this miracle applied to the Second Temple also, and introduces a dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ומי הוה עשן במערכה"
+   },
+   "problem": "The topic is: did smoke rise from the altar, since a baraita says the fire raised no smoke; the answer is that the smoke refers to ordinary fire. There is no dispute about the Second Temple smoke.",
+   "fix": "Rewrite: the baraita on the fire raising no smoke, answered by the fire brought by a person."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Since the Shechina was one of the six absent elements, some argue the smoke miracle also did not apply to the Second Temple.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "אלו חמשה דברים"
+   },
+   "problem": "The Gemara lists five things, not six, and line 18 gives the answer about ordinary fire, not an argument from the Shechina.",
+   "fix": "Five things; step 2 is the answer that the smoke was of fire brought by a person."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented",
+   "quote": "Others argue the smoke did rise miraculously in the Second Temple as well - the Shechina's absence did not remove all miraculous dimensions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבוצה כארי"
+   },
+   "problem": "Line 19 is the objection about the fire crouching like a lion versus like a dog (Rabbi Chanina), answered First versus Second Temple.",
+   "fix": "Lion vs dog baraitot resolved by the two Temples."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The miracle was that even in strong winds the smoke went straight up, not blown sideways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מאי דכתיב וארצה בו"
+   },
+   "problem": "Lines 21-25 hold Rav Shmuel bar Inya on the missing heh and the five things, answered that fire existed but did not assist. Wind appears only from line 31.",
+   "fix": "Rav Shmuel bar Inya, the five things, and the answer."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the smoke was not affected even by a strong east wind",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "שש אשות הן"
+   },
+   "problem": "Line 25 begins the baraita of six kinds of fire; no east wind appears there.",
+   "fix": "The baraita of six fires."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The smoke miracle is considered evidence of divine acceptance. The Gemara closes this discussion before moving to the next topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "דאליהו דכתיב ואת המים"
+   },
+   "problem": "Lines 27-30 explain the six fires (our fire, fever, Elijah, the arrangement, Gabriel, the Shechina). Nothing about divine acceptance of smoke.",
+   "fix": "The Gemara assigns each of the six fires."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Debate about the Second Temple smoke miracle; definitively the First Temple had it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רבוצה כארי"
+   },
+   "problem": "No debate or definitive ruling about the smoke of either Temple is on the lines; the topic's lines say the smoke is of ordinary fire.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "אין מיהוה הוה"
+   },
+   "problem": "Not on the page.",
+   "fix": "Delete; also drop the claim that straight smoke meant acceptance."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute",
+   "quote": "the Gemara does not decide between them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "אמרי אין מיהוה הוה"
+   },
+   "problem": "The Gemara does answer: yes there was fire, it did not assist. The page has no unresolved smoke dispute.",
+   "fix": "Rewrite to the page's answer."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented topic",
+   "quote": "Two arrangements, two fires: why heavenly flame did not exempt the priests from kindling their own",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ועשן המערכה אפילו כל"
+   },
+   "problem": "Lines 31-42 are about the smoke being moved by winds, Rabbi Yitzchak bar Avdimi's sign for rains, the baraita on winds, the table/candelabrum mnemonic and for us/for them. No two arrangements or heavenly versus human fire.",
+   "fix": "Rewrite around the winds and the smoke."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented resolution",
+   "quote": "Both divine fire and human-kindled fire were required on the altar simultaneously",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "האי מרבה דידיה"
+   },
+   "problem": "The actual resolution (line 41) is that the contradictory winds are for us (Babylonia) and for them (Eretz Yisrael).",
+   "fix": "Resolution: for us versus for them."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented steps",
+   "quote": "The large ma'aracha (arrangement) was for burning the daily and additional offerings. The smaller arrangement provided coals for the incense (ketoret).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "עשן המערכה אפילו כל"
+   },
+   "problem": "None of the six steps matches its lines: l31 is the question on winds and Rabbi Yitzchak bar Avdimi, l36 the answer 'comes and goes like a palm tree', l37 the baraita on winds, l40 the mnemonic, l41 for us/for them, l42 Hadran.",
+   "fix": "Rewrite steps to follow the Hebrew."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond page",
+   "quote": "the High Priest carried those coals in his pan into the Holy of Holies on Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "עשן המערכה אפילו כל"
+   },
+   "problem": "Nothing on these lines mentions coals, incense, or heavenly versus human fire.",
+   "fix": "Replace with questions on the page."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "49",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "הדרן עלך שבעת ימים"
+   },
+   "problem": "endVilnaLine 49 is beyond the last printed line (42).",
+   "fix": "End at 42."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en",
+    "glossary[4].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on page",
+   "quote": "Large fire arrangement on the altar for burning offerings.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "עשן במערכה"
+   },
+   "problem": "The page has no large and small arrangements; they are invented terms.",
+   "fix": "Remove both entries."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "glossary[5].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "its vertical rise signified divine acceptance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "עשן במערכה"
+   },
+   "problem": "The page says wind does not move the smoke; divine acceptance is not stated.",
+   "fix": "Smoke of the arrangement; wind does not displace it."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "absent from Second Temple.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "ארון וכפורת וכרובים"
+   },
+   "problem": "The kapporet's sprinkling role is not on the page.",
+   "fix": "Drop the sprinkling detail.",
+   "doubt": true
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "a land of hills and valleys, and dries out quickly.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מיטלטל מלא וריקן"
+   },
+   "problem": "English of entries 2 and 45 are exchanged: entry 2 (Hebrew about a vessel moved full and empty, the gold overlay) shows the English about the land of hills and valleys, and entry 45 the reverse.",
+   "fix": "Swap the English of entries 2 and 45."
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "is good for the land of Babylonia, which is a moist land, because of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "וארצה בו ואכבד"
+   },
+   "problem": "Entry 11 (וארצה בו ואכבד, missing heh) shows the English about the east wind and Babylonia; entry 43 shows the reverse.",
+   "fix": "Swap the English of entries 11 and 43."
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "the furnace from within and heated it from without, to burn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "וכרובים כוליה חדא מילתא"
+   },
+   "problem": "Entry 14 (Ark, cover, cherubs are one matter) shows English about the furnace and Gabriel; entry 21 shows the reverse.",
+   "fix": "Swap the English of entries 14 and 21."
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "printed identically in both the Gemara and Rashi columns; linked to the Gemara's own matching final line for this daf and perek",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "הדרן עלך שבעת ימים"
+   },
+   "problem": "The English is tool commentary, not a translation of the printed line.",
+   "fix": "Hadran alach Shivat Yamim."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Whether requiresUnderstanding/relatedSugyot ids resolve elsewhere",
+  "Sefaria English was read against the Hebrew; no error found"
+ ]
+}
