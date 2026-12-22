@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-42a-c4",
+ "daf": "42a",
+ "pageReading": "Lines 1-5: the end of a teaching that all Israel may fulfill with one Paschal offering (Exodus 12:6); the Gemara asks where agency for offerings comes from and answers from that verse, then rejects it because the slaughterer is a partner. Lines 6-11: Exodus 12:3 is offered; partner there too; if so why two verses, apply it to a non-partner. Lines 11-15: it is needed for Rabbi Yitzchak (a man acquires, not a minor); that comes from 'each man according to his eating'; that is needed for slaughtering for an individual; he holds one does not. Lines 16-20: Rav Giddel/Rav derives agency from Numbers 34:18; not agency since minors. Lines 20-26: Rava bar Rav Huna version, acting for a person in absence; but it is also a disadvantage (hill/valley). Lines 27-32: court appoints steward for orphans, to disadvantage in order to benefit. Lines 32-37: Rav Nachman in Shmuel's name: they may protest when grown; Rav Nachman himself: they may not, else what is the court's power. Lines 37-41: question from the mishna of judges' appraisal (RSBG: valid, what is the court's power) and Rav Nachman's ruling like the Sages; 'not difficult'; line 42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan (continued from 41b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ודילמא התם נמי דאית ליה שותפות בגוייהו"
+   },
+   "problem": "The second 'perhaps there too he has partnership' is the Gemara's objection to its own proposed verse, not a statement continued from Rabbi Yonatan.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "נשיא אחד ממטה תקחו"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "quoted for four different teachings, and all four are reported by Rav Giddel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ואלא כדרבא בר רב הונא"
+   },
+   "problem": "The page brings three teachings of Rav Giddel on this verse: agency, acting for a person in his absence, and a steward for orphans.",
+   "fix": "quoted for three different teachings, and all three are reported by Rav Giddel in Rav's name"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the steward may litigate for them, and if they are found liable in the judgment, what was done is done.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     40
+    ],
+    "quote": "לדון ולערער בשבילם לזכותם"
+   },
+   "problem": "Litigating for the orphans and the outcome standing if they are found liable is Rashi's explanation; the Gemara says nothing of it.",
+   "fix": "Rashi explains that the steward may litigate for them, and if they are found liable in the judgment, what was done is done."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: A steward appointed by the court for orphans may act even to their disadvantage, when it is in order to benefit them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אלא לחוב ע\"מ לזכות"
+   },
+   "problem": "The topic's lines state no halakhic ruling that the halakha follows this; the write-up derives it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "Shmuel, in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ורב נחמן דידיה אמר"
+   },
+   "problem": "Rav Nachman and Shmuel are exchanged throughout: Rav Nachman reports in Shmuel's name that the orphans can protest, Rav Nachman's own view is that they cannot (for what is the power of the court), and Rav Huna bar Chinnana quotes Rav Nachman, not Shmuel, that the halakha follows the Sages.",
+   "fix": "Swap the names: Rav Nachman in the name of Shmuel says they can protest; Rav Nachman himself says they cannot; the question is whether Rav Nachman accepts the reasoning, since he ruled like the Sages."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabban Shimon ben Gamliel says that their sale is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אומר מכרן קיים"
+   },
+   "problem": "Rabban Shimon ben Gamliel says the sale is valid.",
+   "fix": "Rabban Shimon ben Gamliel says that their sale is valid"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "they did is done. \"One prince\" - and here there was benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מיבעי ליה. איש לפי אכלו תכוסו"
+   },
+   "problem": "The English of Rashi 11 and Rashi 40 is exchanged.",
+   "fix": "rashi[11]: it is needed\" - \"each man according to his eating you shall count\" [Exodus 12:4] [is needed to teach]; rashi[40]: they did is done. \"One prince\" - and here there was benefit"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "for adults; it also teaches that for minors",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "לגדולים אלא לאורויי נמי דלקטנים"
+   },
+   "problem": "The English of Rashi 29 and Rashi 35 is exchanged.",
+   "fix": "rashi[29]: for adults; it also teaches that for minors; rashi[35]: why\" - if it is clear to us that it will come to their disadvantage,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "for an communal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "תוכל לזבוח את הפסח באחד ביחיד"
+   },
+   "problem": "Rashi glosses 'in one' as 'for an individual' (ביחיד), the opposite of communal.",
+   "fix": "not slaughter the Paschal offering in one\" [Deuteronomy 16:5]: for an individual."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Content of 41b (previous amud not in packet): the attribution of the opening teaching to Rabbi Yonatan and the prerequisite background item.",
+  "The explanation on 42b beyond the first context lines."
+ ]
+}

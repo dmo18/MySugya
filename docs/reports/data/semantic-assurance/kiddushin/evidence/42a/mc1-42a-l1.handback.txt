@@ -1,0 +1,9 @@
+1. Entries filled: all 206 of 206 (s01 93, s02 61, s03 52), with the end state (MID_SENTENCE for each topic) and all 16 sweep categories filled per topic. The file is /tmp/mc/42a/mc1-42a-l1/ledger.json.
+2. Claims quoted: 332 claims, each with a Hebrew quote. The checker reports no quote problems. METADATA entries carry a specific note instead.
+3. Defects by level: S1 0, S2 1, S3 10.
+   - **S2:** s01 `learning.ahaMoment` says the Gemara must "find a place for each" of three teachings. Lines 14-15 find no place for slaughtering for an individual. They say this view rejects that law, as the topic's own resolution states. Two s01 sweep categories are marked found for this: `claim_unsupported_by_physical_daf` and `stale_learning_field`.
+   - **S3, seven source-link notes (P2):** right segment, but the link gives an earlier line than the one the noted words stand on. These are s01 steps 5, 7, 10 and 11; s02 step 1 (first link) and step 5; s03 step 1 (first link).
+   - **S3, two I could not verify:** the packet has no lines of 41b (`previousAmudLines` is empty). The name Rabbi Yonatan in the s01 step 1 speaker and in `prerequisiteKnowledge[0]` must be confirmed against 41b by the lead. If the name is wrong, the level is higher than S3.
+   - **S3, one pointer to 42b:** s03 `relatedSugyot[1].reason` says 42b returns to the appraisal mishna. Neither this amud nor the five 42b lines in the packet show that.
+4. Checker result: FAIL, only on the 11 recorded defects plus the `importsNextDafConclusion: true` flag I set on s03 `relatedSugyot[1].reason`. I wrote no `leadRuling`.
+5. Owner layers: I found nothing to report in the Sefaria English or the Hebrew layout, though I read them only alongside the ledger and did not audit them separately. mc1-42a-l1

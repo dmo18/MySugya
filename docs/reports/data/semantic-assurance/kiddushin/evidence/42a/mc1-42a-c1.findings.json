@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-42a-c1",
+ "daf": "42a",
+ "pageReading": "1-5: Mid-statement: from 'the whole assembly shall slaughter it' one learns that all Israel fulfil their duty with one Paschal offering, since only one person slaughters. Then where does he learn agency in offerings? 5-6: From the same verse; rejected, the slaughterer is a partner. 6-11: From 'a man, a lamb for a father's house'; there too he is a partner; but then two verses are superfluous, so apply the second to one with no share. 11-13: That verse is needed for Rabbi Yitzchak (a man acquires, a minor does not); no, that is from 'a man according to his eating'. 13-15: That is needed for slaughtering for an individual; he holds that one does not. 16-20: Rav Giddel in Rav's name learns agency from 'one prince'; rejected, minors have no agency. 20-26: Rava bar Rav Huna, Rav Giddel, Rav: acting for a person's benefit in his absence; rejected, there is disadvantage too (hill and valley). 27-32: Same chain: the court appoints a steward for orphans, to disadvantage in order to benefit. 32-37: Rav Nachman in Shmuel's name: orphans can protest when grown; Rav Nachman himself: they cannot, or what is the court's power worth. 37-41: But in the mishna of the judges' appraisal (a sixth off: void; Rabban Shimon ben Gamliel: valid, by that reasoning) Rav Huna bar Chinnana reports that Rav Nachman rules like the Sages. 41: Not difficult. 42: catchword; the explanation is not on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 word that reverses the statement",
+   "quote": "slaughtering for an communal is not a problem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אין שוחטין את הפסח על היחיד"
+   },
+   "problem": "The Gemara speaks of slaughtering for an individual (yachid), not for a communal body.",
+   "fix": "slaughtering for an individual is not a problem"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A verse that is not needed for the case it describes can be applied to a case it does not describe.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אם אינו ענין להיכא דשייך תניהו ענין להיכא"
+   },
+   "problem": "The page states no halachic ruling here. This is a method of deriving from verses, in an analytical topic, presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אפוטרופוס לחוב ולזכות"
+   },
+   "problem": "Nothing in these lines or in Rashi speaks of doubt or stringency. The teaching is about a court steward for orphans.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "the Mishnah about the princes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנאמר ונשיא אחד"
+   },
+   "problem": "The words about the princes are a verse (Numbers 34:18), introduced by 'as it is stated', not a Mishnah.",
+   "fix": "What does the verse about the princes who divided the land teach about acting for someone else?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8, wrong speaker",
+   "quote": "Rav Huna bar Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דאמר רבא בר רב הונא אמר רב גידל"
+   },
+   "problem": "The Hebrew names Rava bar Rav Huna, here and on lines 20-21. The name is inverted, making a different person. The step's own source note says Rava bar Rav Huna.",
+   "fix": "Rava bar Rav Huna, citing Rav Giddel in Rav's name"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are quoted for four different teachings, and all four are reported by Rav Giddel in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ואלא כדרבא בר רב הונא"
+   },
+   "problem": "The verse is quoted for three teachings: agency (16-18), benefit in absence (22-23) and the orphans' steward (28-32). The topic's own summary calls the last one the third.",
+   "fix": "are quoted for three different teachings, and all three are reported by Rav Giddel in Rav's name"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman, in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לא קשיא"
+   },
+   "problem": "The anonymous Gemara answers its own question about Rav Nachman. Neither Rav Nachman nor Shmuel says this, and the step's text itself says 'The Gemara answers'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "his consent, because he would not obey the law.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מקום אחד מהן שוחטו בשליחותם"
+   },
+   "problem": "The English belongs to a different Rashi line (entry 46). This line says that one of them slaughters it as their agent, and opens the comment on partnership.",
+   "fix": "case one of them slaughters it as their agent. \"He has partnership\" - for it belongs"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "case one of them slaughters it as their agent. \"He has partnership\" - for it belongs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "מדעתו משום דלא הוה ציית דינא"
+   },
+   "problem": "The English belongs to entry 3. This line ends the comment on the judges' appraisal: without the borrower's consent, because he would not obey the law.",
+   "fix": "his consent, because he would not obey the law."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, added word that is wrong",
+   "quote": "their division was a [invalid] division",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "היתה חלוקתם חלוקה"
+   },
+   "problem": "Rashi says the division was a valid division, since the inheritance was a benefit for the minors. The bracketed word says the opposite.",
+   "fix": "for them, their division was a [valid] division."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed meaning",
+   "quote": "if they are found exempt in the judgment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואם יתחייבו בדין"
+   },
+   "problem": "The Hebrew means found liable in the judgment, not exempt. The topic's step 6 also gives 'found liable'.",
+   "fix": "and their advantage; and if they are found liable in the judgment, what"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 376,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Background item about 41b (Rabbi Yonatan, the search for sources of agency) and the continued speaker label: the packet has no lines of the previous amud.",
+  "What the related topics on 42b contain beyond the first five lines given.",
+  "Wording of the Mishnah in Ketubot 99b and Bava Metzia 71b outside this page."
+ ]
+}

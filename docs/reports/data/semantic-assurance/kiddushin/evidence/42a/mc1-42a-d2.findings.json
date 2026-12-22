@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-42a-d2",
+ "daf": "42a",
+ "pageReading": "Lines 1-5: end of a derivation that all Israel may use one Paschal offering (Ex 12:6); the Gemara asks its source for agency in offerings, answers from that verse, and objects that the slaughterer is a partner. Lines 6-11: second verse (Ex 12:3); same objection; two verses, so apply to a non-partner. Lines 11-15: Rabbi Yitzchak's minor rule comes from Ex 12:4; slaughter for an individual is answered by the view that forbids it. Lines 16-20: Rav Giddel in Rav's name, agency from Num 34:18, rejected since minors. Lines 20-26: Rava bar Rav Huna citing Rav Giddel citing Rav, benefit in absence, rejected since also a disadvantage. Lines 27-32: court steward for orphans, disadvantage in order to benefit. Lines 32-37: Rav Nachman citing Shmuel (may protest) versus his own view. Lines 37-41: challenge from the mishna of the judges' appraisal and his ruling like the Sages; not difficult. Line 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "If the Mishnah teaches about one offering for all",
+   "problem": "The page quotes no Mishnah here. The teaching is a tannaitic derivation from a verse, and the Hebrew only asks from where its author learns agency.",
+   "fix": "If this teaching learns that all can fulfill with one offering, from where does he know that there is agency for offerings?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בקדשים מנא ליה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "problem": "The Gemara asks why two verses are needed, not three. The learning blocker itself names only two 'a man' verses.",
+   "fix": "two verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "תרי קראי למה לי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna says in Rav's name that a person's agent is like himself",
+   "problem": "The first teaching is Rav Giddel's in Rav's name. Rav Huna is not named in it.",
+   "fix": "Rav Giddel says in Rav's name that a person's agent is like himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דאמר רב גידל אמר רב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "problem": "The speaker of this teaching is Rav Giddel in Rav's name, not Rav Huna.",
+   "fix": "Rav Giddel (in the speaker and the text)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דאמר רב גידל אמר רב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, names exchanged",
+   "quote": "Rava bar Rav Giddel, citing Rav Huna in Rav's name",
+   "problem": "The Hebrew has Rava bar Rav Huna citing Rav Giddel in Rav's name. The two names are exchanged.",
+   "fix": "Rava bar Rav Huna, citing Rav Giddel in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב הונא אמר רב גידל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "all three are reported by Rav Huna in Rav's name",
+   "problem": "The common source of all three teachings is Rav Giddel in Rav's name. The first does not involve Rav Huna at all.",
+   "fix": "all three are reported by Rav Giddel in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דאמר רב גידל אמר רב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "if they are found exempt in the judgment",
+   "problem": "Rashi says that if the orphans are found liable, what was done is done. 'Exempt' is the opposite.",
+   "fix": "if they are found liable in the judgment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואם יתחייבו בדין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "found exempt in the judgment",
+   "problem": "יתחייבו means they are found liable, not exempt.",
+   "fix": "and their advantage; and if they are found liable in the judgment, what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואם יתחייבו בדין"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "is to their disadvantage, for there is one who is not pleased with the portion",
+   "problem": "This line's English does not translate it; it belongs to Rashi line 33.",
+   "fix": "to the whole assembly; but a mere agent, no. \"And they shall take for themselves, each man\", etc. - one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כל הקהל הוא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "to the whole assembly; but a mere agent, no.",
+   "problem": "This line's English does not translate it; it belongs to Rashi line 4.",
+   "fix": "is to their disadvantage, for there is one who is not pleased with the portion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "זו חובתם דאיכא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "takes a wife\", and from this we learn (Bava Metzia 71b)",
+   "problem": "This line's English does not translate it; it belongs to Rashi line 21.",
+   "fix": "relevant, for it is needed to exclude a minor,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "למעוטי קטן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "relevant, for it is needed to exclude a minor,",
+   "problem": "This line's English does not translate it; it belongs to Rashi line 8.",
+   "fix": "takes a wife\", and from this we learn (Bava Metzia 71b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ומינה ילפינן"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page says nothing about the Rambam, and 'this view' is not even identified.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לא קשיא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved, cut off discussion",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud stops before the explanation and states no ruling on whether orphans can protest; the resolution field says so.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לא קשיא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Chinnana, in the name of Rav Nachman",
+   "problem": "'This is not difficult' is the anonymous Gemara's answer. Rav Huna bar Chinnana's report ends with 'the halakha is like the Sages'.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "כדברי חכמים לא קשיא"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 140,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The previous amud 41b is not in the packet: the Rabbi Yonatan attribution (step speaker, segment English, background item) could not be checked.",
+  "The relatedSugyot reasons about 42b, especially the return to the judges' appraisal mishna, are not shown in the next amud context lines.",
+  "The Ketubot 99b citation in the segment English rests on outside knowledge of the reference."
+ ]
+}

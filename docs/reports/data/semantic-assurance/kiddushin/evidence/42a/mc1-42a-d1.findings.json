@@ -1,0 +1,366 @@
+{
+ "reviewId": "mc1-42a-d1",
+ "daf": "42a",
+ "pageReading": "Lines 1-4: end of a teaching begun earlier: from the verse 'the whole assembly shall slaughter it' (only one slaughters) all Israel fulfill their obligation with one Paschal offering. Lines 4-6: where does he find agency for offerings? From the same verse; rejected, since the slaughterer is a partner. Lines 6-11: rather from 'they shall take, each man a lamb'; there too he is a partner; if so why two verses, so apply the second to one with no share. Lines 11-13: it is needed for Rabbi Yitzchak (a man acquires, a minor does not); that comes from 'each man according to his eating'. Lines 13-15: that verse is needed for slaughtering for an individual; he holds one does not (Rashi: Rabbi Yehuda). Lines 16-20: Rav Giddel in Rav's name learns agency from 'one prince'; learn it from there? No, minors are not capable of agency. Lines 20-26: rather Rava bar Rav Huna, Rav Giddel, Rav: benefit in absence; rejected, there is also disadvantage (hill and valley). Lines 27-32: rather the same chain: court appoints a steward for orphans, to their disadvantage in order to benefit. Lines 32-37: Rav Nachman in Shmuel's name: grown orphans can protest; Rav Nachman himself: they cannot, or what is the court's power. Lines 37-41: but in the mishna on the judges' appraisal (a sixth off: void; Rabban Shimon ben Gamliel: valid, by the power of the court) Rav Nachman rules like the Sages. Line 41: not difficult; explanation left open. Line 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "The amud opens with the Mishnah that the whole assembly of Israel shall slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שנא' ושחטו אותו כל קהל עדת ישראל"
+   },
+   "problem": "The words are a Torah verse, introduced by 'as it is stated' (Exodus 12:6), not a Mishnah.",
+   "fix": "The amud opens with the verse that the whole assembly of Israel shall slaughter the Paschal offering."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three verses with the words \"a man\" in play",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     13
+    ],
+    "quote": "ויקחו להם איש"
+   },
+   "problem": "Only two verses with 'a man' are in play: 'they shall take for themselves, each man' (line 7) and 'each man according to his eating' (line 13). The field's own next sentence lists only two.",
+   "fix": "It is easy to miss that there are two verses with the words \"a man\" in play."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "why are three verses needed?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "תרי קראי למה לי"
+   },
+   "problem": "The Gemara asks why two verses are needed, not three. The label repeats the error (\"Why have three verses?\").",
+   "fix": "Label: Why have two verses? Text: If so, why are two verses needed?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan (continued from 41b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אלא מהכא ויקחו להם איש"
+   },
+   "problem": "This is the Gemara's replacement proposal after its own rejection of the first verse, not a continued statement of Rabbi Yonatan. The parallel step 3 is rightly labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דאמר רב גידל אמר רב"
+   },
+   "problem": "The teaching that a person's agent is like himself is said by Rav Giddel in Rav's name. Rava is not named there. All three teachings go back to Rav Giddel in Rav's name, not to Rava.",
+   "fix": "Rav Giddel says in Rav's name; all three are reported by Rav Giddel in Rav's name; speaker: Gemara, citing Rav Giddel in Rav's name."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Giddel bar Rav Huna, citing Rava in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דאמר רבא בר רב הונא אמר רב גידל"
+   },
+   "problem": "The names are swapped. The speaker is Rava bar Rav Huna, who cites Rav Giddel, who cites Rav (lines 20 to 22 and 27 to 28).",
+   "fix": "Rava bar Rav Huna, citing Rav Giddel in Rav's name"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It accepts that reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והא קטנים לאו בני שליחות נינהו"
+   },
+   "problem": "The Gemara rejects the agency reading because minors are not capable of agency. The correction says the reverse and contradicts its own reason.",
+   "fix": "It rejects that reading, because the tribe included minors, and minors are not capable of agency."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "הלכה כדברי חכמים לא קשיא"
+   },
+   "problem": "Nothing on this amud or its Rashi mentions the Rambam or a later ruling, and the field describes an open question, so there is no 'this view' to rule by.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לא קשיא"
+   },
+   "problem": "The field presents a halachic bottom line although the topic's resolution says the matter is left unexplained on this amud. The text is an analytical remark, not a ruling the lines state.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "in the inheritance, that they came; and even though at times this division",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כל הקהל הוא אבל שליח בעלמא לא"
+   },
+   "problem": "The English belongs to Rashi line 32, not to this line.",
+   "fix": "to the whole assembly; but a mere agent, no. \"And they shall take for themselves, each man\", etc. - one"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "to the whole assembly; but a mere agent, no.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "בנחלה באו ואע\"פ שפעמים שחלוקה"
+   },
+   "problem": "The English belongs to Rashi line 4, not to this line.",
+   "fix": "in the inheritance, that they came; and even though at times this division"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "with this, etc., as we said. \"And they select",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "רבי יהודה אמרה ויליף לה מלא"
+   },
+   "problem": "The English belongs to Rashi line 42, not to this line.",
+   "fix": "Rabbi Yehuda said it, and he derives it from \"You may"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "Rabbi Yehuda said it, and he derives it from \"You may",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "בהכי כו' כדאמרן ובוררין"
+   },
+   "problem": "The English belongs to Rashi line 15, not to this line.",
+   "fix": "with this, etc., as we said. \"And they select"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "for an communal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "את הפסח באחד ביחיד"
+   },
+   "problem": "ביחיד means for an individual, the opposite of communal.",
+   "fix": "not slaughter the Paschal offering in one\" [Deuteronomy 16:5]: for an individual."
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[3].sourceRefs[0].vilnaLine",
+    "sugyot[0].quizSeeds[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "5",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "דאית ליה שותפות בגוייהו"
+   },
+   "problem": "The note says 'He has partnership', and those words stand on line 6. Line 5 is inside the right segment.",
+   "fix": "vilnaLine 6"
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs[0].vilnaLine",
+    "sugyot[1].quizSeeds[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "30",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אלא לחוב ע\"מ לזכות"
+   },
+   "problem": "The note says 'In order to benefit', and those words stand on line 31. Line 30 is inside the right segment.",
+   "fix": "vilnaLine 31"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-042a-l16].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew",
+   "quote": "And you shall take one prince of every tribe,",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-042a-l16",
+    "quote": "וְנָשִׂיא אֶחָד נָשִׂיא אֶחָד מִמַּטֶּה"
+   },
+   "problem": "Bold 'you shall take' has no Hebrew behind it in this segment, which quotes the verse without תקחו. The sense is not changed.",
+   "fix": "Set 'you shall take' in plain type."
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-042a-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 formatting",
+   "quote": "a steward",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-042a-l32",
+    "quote": "מַעֲמִידִים לָהֶם אַפּוֹטְרוֹפּוֹס"
+   },
+   "problem": "'a steward' translates אפוטרופוס but is not bold, so it looks like an addition.",
+   "fix": "Set 'a steward' in bold."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 367,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The name Rabbi Yonatan and the other details about 41b: the packet has no lines of the previous amud, so they were checked only against the shown English.",
+  "The related topic reason for kiddushin-042b-s02: only the first five lines of 42b are in the packet."
+ ]
+}
