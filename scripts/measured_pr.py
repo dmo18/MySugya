@@ -142,9 +142,15 @@ def bump_version(daf: str) -> None:
     commit(f"{TITLE} {daf}: VERSION {nv}")
 
 
-def write_json(path: Path, doc) -> None:
+def write_json(path: Path, doc, indent: int = 1) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
+
+
+def json_indent(path: Path) -> int:
+    """The indent a JSON file already uses, so a repair diff shows only the repair."""
+    m = re.match(r"[{\[]\n( +)", path.read_text(encoding="utf-8"))
+    return len(m.group(1)) if m else 1
 
 
 def content(work: Path, plan: dict, module: str, base: str) -> None:
@@ -168,12 +174,14 @@ def content(work: Path, plan: dict, module: str, base: str) -> None:
            "--reviewer-context-id", agents[first]["agentId"], "--verdict", "REPAIR_REQUIRED", "--evidence-file", str(tmp / "first.json"))
     sh("python3", "scripts/make_semantic_repair_manifest.py", "--module", module, "--daf", daf, "--type", "semantic-daf-repair",
        "--review-id", first, "--all-sugyot", "--out", ".semantic-repair-manifest.json")
-    commit(f"{TITLE} {daf}: first pass on the page as found ({first})")
+    # A module's first page creates its registry, which git does not track yet.
+    registry = ROOT / "docs" / "reports" / "data" / f"{module}-semantic-certifications.json"
+    commit(f"{TITLE} {daf}: first pass on the page as found ({first})", (registry,))
 
     cand = json.loads((work / "candidate.learning.json").read_text(encoding="utf-8"))
     if cand.get("rashiTranslations") != doc.get("rashiTranslations"):
         raise SystemExit("candidate Rashi English differs from main: land it first in a rashi-translation-review PR")
-    write_json(learning, cand)
+    write_json(learning, cand, json_indent(learning))
     extra = work / "files"
     if extra.exists():
         for f in extra.rglob("*"):
@@ -222,6 +230,7 @@ def record(work: Path, plan: dict, module: str, base: str) -> None:
     adir = ROOT / "docs" / "reports" / "data" / "semantic-assurance" / module
     ev = adir / "evidence" / daf
     ev.mkdir(parents=True, exist_ok=True)
+    (adir / "ledgers").mkdir(exist_ok=True)
     adj = json.loads((work / "adjudication.json").read_text(encoding="utf-8"))
     write_json(ev / "adjudication.json", adj)
     reviews = []

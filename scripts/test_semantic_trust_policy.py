@@ -45,6 +45,12 @@ def main() -> None:
     # Also pinned: only measured-certification ids may write new certificates.
     assert policy.get("newCertificateReviewIdPrefixes") == ["mc1"], \
         "new-certificate prefixes changed: this needs an owner decision"
+    kiddushin = sc.load_trust_policy("kiddushin")
+    assert kiddushin and kiddushin["trustedReviewIdPrefixes"] == ["mc1"] and \
+        kiddushin.get("newCertificateReviewIdPrefixes") == ["mc1"], \
+        "kiddushin trusts measured certificates only: a change needs an owner decision"
+    assert sc.certificate_trusted("kiddushin", {
+        k: {"reviewId": "rv3-a"} for k in ("firstPass", "secondPass", "finalAudit")}) is False
     check_policy_fails_closed()
     assert sc.load_trust_policy("no-such-module") is None
     assert sc.certificate_trusted("no-such-module", {}) is True, "a module without a policy keeps the old behaviour"

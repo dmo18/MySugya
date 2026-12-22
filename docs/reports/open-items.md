@@ -33,8 +33,7 @@ Classification key:
 
 ## Second module: Kiddushin 42a to 44b (added 2026-12-22)
 
-Six pages, 17 sugyot, published and labelled "Not yet checked". DEFERRED-ROADMAP:
-measured certification of the six pages. The Sefaria English at 44b l41 was corrected
+Six pages, 17 sugyot, published; measured certification started 2026-12-22 (live state: `npm run measured:status:kiddushin`). The Sefaria English at 44b l41 was corrected
 on 2026-12-22 with the owner's approval. Details: `modules/kiddushin/MODULE.md`. The rest of this document is about Yoma.
 
 ---

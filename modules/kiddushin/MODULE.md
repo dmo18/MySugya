@@ -6,17 +6,22 @@ for the Vilna page view. The owner asked for exactly these pages on 2026-12-22 (
 42, 43 and 44 only."). Do not add other pages without a new request. `coverage.json` and
 `module.json` hold the range; `partial: true` in `manifest.js` makes the app say "In part".
 
-## Status: not yet checked
+## Status: measured certification from 2026-12-22
 
-Every sugya shows the "Not yet checked" notice. There is no semantic certification registry and
-no assurance record for this module, so the build marks nothing as checked, which is right.
+The owner asked to certify these pages on 2026-12-22 ("Certify them"). They go through the same
+measured process as Yoma (`docs/certification-standard.md`), two pull requests per page. A sugya
+shows "Not yet checked" until its page is both `CERTIFIED` in the registry and `MEASURED` in its
+assurance record. Live state, never this file:
 
-What was done: each page was read once by an independent blind reviewer who had the source
-(Hebrew, Rashi, Sefaria English) and `docs/certification-standard.md`. They reported no S1 and
-one doubtful S2 in the write-up (44a, a loose phrase about where two verses stand), and a number
-of S3 findings, mostly source links one line off. All of these were fixed. The fixed text was not
-reviewed again, no errors were planted, and only one review per page was made. This is less than
-the measured certification in `docs/certification-standard.md` and must not be described as it.
+```bash
+npm run measured:status:kiddushin
+npm run measured:validate:kiddushin             # also in CI, with the ratchet and history check
+python3 scripts/validate_semantic_certification.py --module kiddushin --report
+```
+
+Only `mc1` review ids are trusted for this module (`scripts/semantic_trust_policy.json`). Records
+and evidence: `docs/reports/data/semantic-assurance/kiddushin/`. Before that date each page had
+had one blind review with no planted errors, which is less than this process and is no evidence.
 
 ## Files
 
@@ -41,17 +46,18 @@ type works only for a module that does not exist on the base branch yet.
 
 ## Notes on Sefaria's text
 
-The Gemara Hebrew is Sefaria's, unchanged. The English is Sefaria's with one correction the owner
-approved on 2026-12-22, shown as an overlay marked "Corrected" (`assets/en_corrections.json`):
-44b l41, her father "married her off to a man", not "betrothed her"
-(`docs/reports/english-correction-kiddushin-44b.md`). Further corrections follow
-`docs/sefaria-english-corrections.md`. The blind reviewers also raised these, not changed:
+The Gemara Hebrew is Sefaria's, unchanged. The English is Sefaria's with the corrections listed in
+`assets/en_corrections.json`, each shown as an overlay marked "Corrected" and explained in
+`docs/reports/english-correction-kiddushin-<daf>.md`. The owner approved the first one (44b l41) on
+2026-12-22; later ones need two blind outside checkers who both confirm the error
+(`docs/sefaria-english-corrections.md`). Points raised by reviewers and left as they are:
 
-| Place | Finding | Weight |
+| Place | Finding | Outcome |
 |---|---|---|
-| 43b l26 | "in a baraita" for a Hebrew term that cites a mishna | minor |
-| 44a l31 | cites 46b for a mishna clause that is probably on 46a; not confirmed | minor |
-| 42a l32, 44a l17 | bold marks do not match the Hebrew words | minor |
+| 43b l26 | "in a baraita" for ותנן, a term that cites a mishna | both outside checkers keep it: the text quoted is a baraita |
+| 43b l14 | a compressed added gloss on the father's right | both outside checkers keep it |
+| 44b l37 | says Ulla first spoke only of a match that was not arranged | both outside checkers keep it: Tosafot and others read so |
+| 42a l16, 42a l32, 44a l17 | bold marks do not match the Hebrew words | minor, left |
 
 Recorded differences between our Rashi (printed lines) and Sefaria's Rashi: 5, all abbreviations
 or tractate names in citations. Tosafot: 13 (catchwords, abbreviations, section letters, and one
@@ -65,3 +71,6 @@ comment that Sefaria continues on 43a). See `verification/kiddushin/*_difference
 - `validate_rashi_lemma.py` now accepts a quoted phrase with a one-letter prefix in the linked line
   (42b line 29). This removed four entries from Yoma's known-finding list and added none.
 - The module is published while "Not yet checked", as Yoma's unchecked pages are.
+- "Certify them" was read as the six Kiddushin pages, by the measured process.
+- 41b is not in the app, so the reviewers of 42a saw no lines of it. The two statements on 42a that
+  rest on 41b were checked against Sefaria's Hebrew of 41b by the lead and an independent adjudicator.
