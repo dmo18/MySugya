@@ -1,0 +1,813 @@
+{
+ "reviewId": "mc1-21a-d2",
+ "daf": "21a",
+ "pageReading": "Line 1: some say Ridya as well (Rashi: angel over watering), the Sages asked mercy and annulled the soul's sound; continues the 20b list. Lines 3-6: baraita in accordance with R. Sheila (keriat hagever = rooster): traveller before it, blood on his head; R. Yoshiya twice, some say thrice; medium rooster. Lines 6-14: Rav Yehuda quoting Rav: pilgrims stand crowded, bow spaced, extend eleven cubits behind the Ark-cover; Gemara asks what he means and answers; one of ten miracles. Lines 14-22: Mishnah of ten miracles; Gemara objects it opens with Temple and ends with Jerusalem; two more Temple miracles (rain, smoke). Lines 27-36: and are there no more? Rav Shemaya in Kalnevo, Abaye (swallowed); counting three as one; R. Yehoshua ben Levi shewbread hot; R. Levi place of the Ark; Rabbenai/Shmuel cherubs; miracles outside counted, inside not; shewbread outside per Reish Lakish (pure table implies impure). Line 37 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "one against another, with no room to lean to either side,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לשון שור החורש"
+   },
+   "problem": "The English of entry 4 belongs to entry 13. Entry 4 says the name Ridya is from the ox that plows (Targum of Deut 22:10).",
+   "fix": "and therefore it is called Ridya, the language of an ox that plows; the Targum renders 'you shall not plow' as 'lo tirdi'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "and therefore it is called Ridya, the language of an ox that plows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "ואין לו מקום לנטות על צדו"
+   },
+   "problem": "The English of entry 13 belongs to entry 4. Entry 13 is about the crowd pressed one against another with no room to lean.",
+   "fix": "one against another, with no room to lean to either side,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "their absorbed taste becomes permitted as notar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ובליעתן נאסרת משום נותר"
+   },
+   "problem": "The Hebrew says the absorbed taste becomes forbidden (נאסרת) because of notar; the English says permitted.",
+   "fix": "their absorbed taste becomes forbidden because of notar, requiring the vessels to be broken"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "From which it follows that it becomes pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "מכלל שהוא טמא שמקבל טומאה"
+   },
+   "problem": "Hebrew: it follows that it is impure (susceptible to impurity). English says pure, contradicting its own gloss.",
+   "fix": "From which it follows that it is impure - that it is susceptible to impurity."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and invented source",
+   "quote": "The Mishnah supporting R. Sheila (rooster=the bird) is cited from Ezra: 'before any rooster crowed.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "תניא כוותיה"
+   },
+   "problem": "The Hebrew cites a baraita (תניא) about a traveller before keriat hagever, not a Mishnah and not a verse from Ezra. No Ezra quotation is on the page.",
+   "fix": "A baraita, taught in accordance with R. Sheila, says one who sets out before keriat hagever has his blood on his own head."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong explanation of the name",
+   "quote": "The name Ridya may mean 'she runs' (Aramaic) because rain runs down.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לשון שור החורש"
+   },
+   "problem": "Rashi derives the name Ridya from the ox that plows (Targum lo tirdi), not from running rain.",
+   "fix": "Rashi: Ridya is named from the language of a plowing ox."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added source",
+   "quote": "described in Ezekiel as an entity between the upper and lower waters, splitting them apart",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וקורא להן"
+   },
+   "problem": "No Ezekiel on the page. Rashi says Ridya is the angel appointed over the earth's watering who calls to the waters above and below (citing 'deep calls to deep').",
+   "fix": "Ridya is the angel over watering; Rashi says it calls to the waters above and below."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "triggered by the word 'rain' in a connected context",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אף רידייא"
+   },
+   "problem": "The page gives no trigger: the line continues the list of sounds from 20b (some say Ridya's sound as well, which the Sages prayed to have removed). 'Open face' and creation narrative are not on the page.",
+   "fix": "Ask why Ridya is listed among the sounds that carry, and that the Sages asked mercy to cancel the sound of the soul leaving the body."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order and invented proof",
+   "quote": "a baraita has settled that 'gever' in Ezra means the rooster",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אף רידייא"
+   },
+   "problem": "The page opens with Ridya (line 1) and only afterwards cites the baraita for R. Sheila (line 3). No Ezra verse appears, and the Gemara is not described as pivoting after the proof.",
+   "fix": "Reword: the Ridya remark closes the earlier list, then a baraita supports R. Sheila."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented content and etymology",
+   "quote": "from the Aramaic root for 'running,' since that is what rain does",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לשון שור החורש"
+   },
+   "problem": "Invented etymology and an invented 'open hollow face', 'commanding upper waters down and lower up', and a verbal association from the rooster; Rashi gives the ox-that-plows etymology and says Ridya calls to the waters.",
+   "fix": "Follow Rashi 1 to 4 only."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason / general rule",
+   "quote": "Talmudic digressions are often triggered by a verbal or thematic association",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אף רידייא"
+   },
+   "problem": "The page does not say why Ridya appears; a general rule of digressions triggered by rooster/dawn/rain associations is the write-up's own and is not on the lines.",
+   "fix": "State only that Ridya is the last item of the list of sounds begun on 20b."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented practice claim",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אף רידייא"
+   },
+   "problem": "Nothing on the page says anything became accepted practice, and Ridya is not a practice. Also 'open face' is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added details not on page",
+   "quote": "shaped like a heifer with a split, hollow face. Name from 'running,' since rain runs.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דדמי לעגלא"
+   },
+   "problem": "Rashi only says it resembles a calf. The split or hollow face and the name from running are not on the page (Rashi derives the name from the plowing ox).",
+   "fix": "Ridya = angel over watering, resembling a calf (Rashi); name from the plowing ox."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented source and step swapped with its text",
+   "quote": "Ezra 3:13 mentions 'before any rooster crowed' - using gever to mean the bird.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "תניא כוותיה"
+   },
+   "problem": "The step sits on l01 (Ridya) but states an Ezra verse that is nowhere on the page; the baraita for R. Sheila is on l03 and is about traveling before keriat hagever.",
+   "fix": "Step 1 (l01): some say Ridya as well; the Sages prayed and cancelled the sound of the soul. Step 2 (l03): baraita in accordance with R. Sheila."
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment",
+   "quote": "Yoma.21a.2",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "תניא כוותיה"
+   },
+   "problem": "The Ridya text is tied to Yoma.21a.2 (the baraita on l03), and the l01 step carries the baraita text under Yoma.21a.1; the references are swapped against their content.",
+   "fix": "Ridya content under 21a.1; baraita content under 21a.2."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Ridya is the rain angel between cosmic waters.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אף רידייא"
+   },
+   "problem": "finalRuling is not a ruling stated on the lines; it restates the unsupported cosmology. The baraita line is only 'in accordance with R. Sheila'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 invented detail",
+   "quote": "The split face is understood as an open, hollow feature, more like a tube or channel through which water passes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "דדמי לעגלא"
+   },
+   "problem": "The page says nothing of a split face or a channel; the misconception and its correction are made up.",
+   "fix": "Replace with a misconception grounded in Rashi 1 to 3."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "Ridya: an angelic being in heifer-form with an open face",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דדמי לעגלא"
+   },
+   "problem": "Open face not on page.",
+   "fix": "Drop 'open face'."
+  },
+  {
+   "id": "F19",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edge",
+   "quote": "endVilnaLine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "בתרנגול בינוני"
+   },
+   "problem": "The topic's last segment ends on line 6 (with 'medium rooster') but the range stops at line 5.",
+   "fix": "Range 1 to 6."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and wrong content",
+   "quote": "five miracles of the Beit HaMikdash during the pilgrimage festivals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "The Mishnah on the page says ten miracles; the summary says five, reverses the order (Ridya comes first, then the baraita), calls a sugya on counting the ten a pilgrimage list, and says 'fire and rain canceled each other' (the baraita says rain never extinguished the wood fire).",
+   "fix": "Summary: Ridya, the baraita for R. Sheila, then Rav Yehuda's miracle of bowing, the Mishnah's ten miracles and the Gemara's counting questions."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling",
+    "glossary[1].en",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Five standing miracles of the Beit HaMikdash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "The Mishnah lists ten miracles; the whole topic asks how the ten are counted. 'Five' is repeated through the topic and is wrong.",
+   "fix": "Say ten miracles."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "No ruling or Rambam on the page.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "Same unsupported Rambam claim in the takeaway.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "map onto the five senses and the five physical challenges of mass pilgrimage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "Five senses and divine acceptance are not on the page.",
+   "fix": "Replace with a question about how ten miracles are counted."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong amount, wrong layer",
+   "quote": "opened to give each person five amot of space",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ארבע אמות"
+   },
+   "problem": "Rashi says four cubits, not five; the list is a Mishnah of ten, not a baraita of five; the lodging/rain/wind claims are put in the wrong places.",
+   "fix": "Four cubits (Rashi 17); Mishnah of ten."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "עולין לרגל"
+   },
+   "problem": "Nothing about doubt or stringency on the page. 'Mathematically impossible' and 'sacred space expands' are also not on it.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong amount",
+   "quote": "five amot of space required for prostration with arms spread",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ארבע אמות"
+   },
+   "problem": "Rashi: four cubits between them; arms spread is not on the page.",
+   "fix": "four cubits"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].type",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The baraita lists five miracles.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רב יהודה אמר רב"
+   },
+   "problem": "The segment is Rav Yehuda quoting Rav on standing crowded and bowing spaced (with the Gemara asking what he means), not a baraita listing five miracles.",
+   "fix": "Rav Yehuda said Rav: they stand crowded, bow spaced; the Gemara explains."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker context and invented",
+   "quote": "On Yom Kippur, the people stood packed but when they prostrated for the KG's mention of God's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "בשעה שישראל עולין לרגל"
+   },
+   "problem": "The statement is about pilgrims ascending for the festival, not Yom Kippur or the High Priest's mention of the Name; segment l14 is the Mishnah of ten miracles, which the step omits.",
+   "fix": "Mishnah: ten miracles in the Temple, listed."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 text does not match its segment",
+   "quote": "No person was ever harmed by a snake or scorpion while in Jerusalem.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     25
+    ],
+    "quote": "כבו גשמים אש"
+   },
+   "problem": "l22 is the Gemara objecting that the list opens with the Temple and closes with Jerusalem, answered by two more miracles in the Temple (rain and smoke). The snake item is in the Mishnah on l14.",
+   "fix": "Gemara: list opens Temple, ends Jerusalem; two further Temple miracles."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 text does not match its segment",
+   "quote": "Despite hundreds of thousands of pilgrims, no one ever said 'I have no room to lodge overnight in Jerusalem.'",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-021a-l27",
+    "quote": "רב שמעיה בקלנבו"
+   },
+   "problem": "l27 is the Gemara asking 'and are there no more?', citing Rav Shemaya in Kalnevo (shards swallowed) and Abaye (crop, feathers, ashes swallowed). Lodging is in the Mishnah on l14.",
+   "fix": "Gemara asks, brings the swallowed shards and ashes."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 text does not match its segment",
+   "quote": "The fire on the altar burned outdoors, year-round. Despite rain, it was never extinguished",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-021a-l29",
+    "quote": "חשבינהו בחד"
+   },
+   "problem": "l29 is the Gemara counting the three disqualifications as one and the swallowings as two, then Rabbi Yehoshua ben Levi's shewbread hot at removal. The rain item is on l22.",
+   "fix": "Counting of three as one; shewbread miracle."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 text does not match its segment",
+   "quote": "The smoke from the altar always rose perfectly straight",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-021a-l32",
+    "quote": "מקום ארון אינו מן המדה"
+   },
+   "problem": "l32 is Rabbi Levi: the place of the Ark is not part of the measure, and Rabbenai citing Shmuel: the cherubs stood by a miracle. The smoke item is on l22; 'symbolized divine acceptance' is not on the page.",
+   "fix": "Ark place and cherubs as miracles."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented debate",
+   "quote": "The Gemara discusses whether the smoke was horizontal or vertical",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "על השלחן הטהור"
+   },
+   "problem": "l34 distinguishes miracles outside (counted) from inside (not counted), asks about the shewbread, and answers via Reish Lakish on 'the pure table' implying it could be impure. No horizontal or vertical smoke debate.",
+   "fix": "Outside versus inside miracles; shewbread answered by Reish Lakish."
+  },
+  {
+   "id": "F35",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Yoma.21a.5",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "במקדש וסיים בירושלים"
+   },
+   "problem": "Links name the right segments; the step text does not match them (see other findings).",
+   "fix": "none"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 range beyond the page",
+   "quote": "endVilnaLine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "על השלחן הטהור"
+   },
+   "problem": "The range runs to line 49, but the page has 37 Vilna lines (line 37 is the catchword).",
+   "fix": "Range 6 to 37.",
+   "doubt": true
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "structured argument that sanctity overrides physical limitation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "עשרה נסים נעשו"
+   },
+   "problem": "Unsupported general thesis; logged.",
+   "fix": "Reword."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "altar smoke",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ניסי דבראי"
+   },
+   "problem": "Tags omit the shewbread, ark and cherubs which fill half the topic.",
+   "fix": "Add tags."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "permanent, perpetual fire on the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כבו גשמים אש"
+   },
+   "problem": "Baraita speaks of rain never extinguishing the wood fire; 'perpetual' is added.",
+   "fix": "Reword."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "relatedSugyot and requiresUnderstanding targets (20b s02, 21b s02/s03) are not in the packet",
+  "Rashi verse look-ups beyond those on the page",
+  "Sefaria English judged only against the Hebrew; no error found"
+ ]
+}

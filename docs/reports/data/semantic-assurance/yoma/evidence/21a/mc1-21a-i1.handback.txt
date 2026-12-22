@@ -1,0 +1,19 @@
+I ruled on all 33 findings against the clean packet and wrote /tmp/adj/21a/rulings.json. I read only the files in /tmp/adj/21a/.
+
+I rejected every finding that describes only a planted change. The clean packet already has the correct English and wording in those places:
+- Rashi 2/8, 5/61, 50, 4/13, 61 (the exchanged and reversed English).
+- The "Mishnah" label in 11.
+- The "later practice" sentence in 16.
+- The "doubt/stringency" sentence in 24.
+- The "Rambam" sentences in 28, 22 and 23.
+
+A few confirmed findings changed severity, or rest on a defect other than the one the reviewer described:
+- **d1 F20, d2 F25 (S1):** the clean text says "The baraita lists five miracles". The page has a Mishnah of ten, so the layer and the number are wrong.
+- **d1 F23, d2 F27, d2 F26, d2 F12 (S2):** the clean text has the correct "four amot", but the added reason "arms spread" and the other added details are on no line of the page.
+- **d1 F35 (raised from S3 to S2):** "hundreds of thousands of pilgrims" is not on the page.
+- **d2 F35 (raised from S3 to S2):** the snake/scorpion step cites Yoma.21a.5 and the lodging step cites Yoma.21a.6. Both facts are in segment 4, so these are wrong-segment links.
+- **The remaining confirmed findings** are S3 as the reviewers rated them (wording, step types, tags, line-range edges).
+
+I set no ownerLayer flags, because no finding is on Sefaria's Gemara English.
+
+mc1-21a-i1: CONFIRMED=20 REJECTED=13 SPILLOVER=0
