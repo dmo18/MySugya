@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-43b-c2",
+ "daf": "43b",
+ "pageReading": "L1-5: 'and so in monetary law' ends Rav Nachman's statement from 43a; Gemara explains why betrothal (they come to forbid her), divorce (a woman is not fit for two) and money (they might divide it) are each needed. L6-11: what does he hold about repaying before witnesses; if required, the agents are interested; rather not required, and by migo they are believed. L12-14: now with the oath of heset the agents swear they gave it, the lender swears he did not take it, the borrower pays. L14-19: mishna words 'a man betroths his daughter'; mishna elsewhere on a betrothed na'arah's get, R. Yehuda only the father; one who cannot guard her get. L19-22: Reish Lakish: same dispute in betrothal; R. Yochanan: all agree the father. L22-26: R. Yosei b. R. Chanina's reason: divorce brings her into the father's authority, betrothal removes her. L26-28: Gemara objects from ma'amar, 'and we learned (mishna): a minor', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "In betrothal the two come to make her permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "משום דלמיסרה קאתי"
+   },
+   "problem": "The agents for betrothal come to make her forbidden (to everyone else, themselves included), not permitted.",
+   "fix": "In betrothal the two come to make her forbidden."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "והשתא דתקון רבנן שבועת היסת"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "והרי מאמר דמפקעת"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam; the page only raises an objection here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ורבי יוחנן אמר מחלוקת לגירושין אבל"
+   },
+   "problem": "The statement that all agree about betrothal is Rabbi Yochanan's, not a Mishnah's.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei son of Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "והרי מאמר דמפקעת"
+   },
+   "problem": "The ma'amar objection is the Gemara's challenge to the reason Rabbi Yosei bar Chanina gave, not his own words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that, in divorce, her father is also content that she receive it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "אמרינן דאביה נמי ניחא ליה שתקבל"
+   },
+   "problem": "The father's being content is Rashi's explanation; the Gemara says only that she brings herself into his authority.",
+   "fix": "Rashi explains that, in divorce, her father is also content that she receive it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "והרי מאמר דמפקעת עצמה מרשות אביה"
+   },
+   "problem": "The page states no halachic ruling: the dispute stands and an objection has just begun.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "make her permitted to them and to the whole world",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "לאוסרה עליהם ועל כל העולם"
+   },
+   "problem": "Rashi says to forbid her to themselves and to everyone, not to permit her.",
+   "fix": "so why would they make her forbidden to themselves and to the whole world by a lie?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged English)",
+   "quote": "on one who does not admit part of the claim they imposed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "שאם לא יאמרו מעידין"
+   },
+   "problem": "Line 8 carries line 18's English.",
+   "fix": "'For if not' - for if they do not say \"we testify"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged English)",
+   "quote": "for if they do not say \"we testify",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "מי שאינו מודה במקצת הטילו עליו"
+   },
+   "problem": "Line 18 carries line 8's English.",
+   "fix": "on one who does not admit part of the claim they imposed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged English)",
+   "quote": "by receiving her bill of divorce, to her father's authority",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "מלהשבע בשקר דאע"
+   },
+   "problem": "Line 26 carries line 50's English.",
+   "fix": "than to swear falsely, for even though they are suspected"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged English)",
+   "quote": "than to swear falsely, for even though they are suspected",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "בקבלת גיטה לרשות אביה"
+   },
+   "problem": "Line 50 carries line 26's English.",
+   "fix": "by receiving her bill of divorce, to her father's authority: we say that her father, too, is content that she receive it,"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-043b-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "we learned</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "מרשות אביה ותנן"
+   },
+   "problem": "תנן introduces a Mishnah, not a baraita.",
+   "fix": "we learned in a mishna"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-043b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 confusing added gloss",
+   "quote": "If the young woman is able to acquire an item on her own, her father cannot receive her bill of divorce.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אלא אביה מקבל את גיטה"
+   },
+   "problem": "The added gloss says the father cannot receive if she can acquire, while Rabbi Yehuda rules that only her father receives it, speaking of a young woman.",
+   "fix": "Drop the gloss.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Whether the Rambam statements are historically true; not on the page",
+  "Printed page layout against a scan"
+ ]
+}
