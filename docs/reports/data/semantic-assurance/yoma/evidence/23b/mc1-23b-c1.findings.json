@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-23b-c1",
+ "daf": "23b",
+ "pageReading": "L1-3: end of the baraita cited on 23a (Jerusalem does not bring egla arufa); Gemara adds: 'lo noda mi hikahu' is written and here it was known; rather R. Tzadok spoke to increase weeping. L3-6: baraita continues: father found the boy convulsing, 'he is your atonement, my son still alive'; teaches purity of vessels was graver to them than bloodshed. L6-10: dilemma: bloodshed became light, or purity became over-strict? L10-12: from the citation of 'vegam dam naki shafach Menashe', bloodshed became light, purity unchanged. L12-21: baraita on Lev 6:4: might think like Yom Kippur (sacred off, mundane on); hekesh: the garments put on are sacred like those removed; 'acherim' = lesser; R. Eliezer: 'acherim vehotzi' = blemished priests fit to carry out ash. L21-24: Mar: lesser, like school of R. Yishmael (cooking clothes not for pouring master's cup). L24-27: Reish Lakish: dispute applies to haramah too; R. Yochanan: haramah all agree is avodah. L27-29: RL's reason: is there avodah valid in two garments? L29-31: R. Yochanan: Torah revealed tunic and trousers, same for mitre and belt. L31-34: why these two: middo kemidato; nothing before trousers. L34-36: RL derives both from the word middo and from al besaro. L36-39: proposed tannaitic parallel: R. Yehuda: yilbash includes mitre and belt for haramah. L39-41: R. Dosa: HP's Yom Kippur garments fit for ordinary priest. L41-45: Rebbi: two refutations (belt differs; garments of severe sanctity not used for lighter); 'rather what does yilbash teach' cut off; L46 catchword lirbot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "שמע מינה שפיכות דמים"
+   },
+   "problem": "Nothing on the page speaks of later practice; the sentence adds a claim the Hebrew does not make.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "שמע מינה שפיכות דמים"
+   },
+   "problem": "The topic is aggadic/analytical (a dilemma about attitudes resolved by inference); there is no halachic ruling, so finalRuling must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     27
+    ],
+    "quote": "ורבי יוחנן אמר מחלוקת בהוצאה"
+   },
+   "problem": "The topic's own resolution says nothing is decided and the Reish Lakish / Rabbi Yochanan dispute stays open; a ruling is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah says 'it is not known who struck him'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא נודע מי הכהו כתיב"
+   },
+   "problem": "The words are a verse (Deut 21:1), introduced by כתיב, not a Mishnah.",
+   "fix": "the verse says 'it is not known who struck him'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The baraita accepts that:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "מה להלן בגדי קודש אף כאן בגדי קודש"
+   },
+   "problem": "The baraita rejects reading 'other garments' as non-sacred clothes; the correction says it accepts it, contradicting its own next clause.",
+   "fix": "The baraita rejects that:"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "valid in three garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "עבודה שכשירה בשני כלים"
+   },
+   "problem": "Reish Lakish asks whether any service is valid in TWO garments (tunic and trousers, as the write-up itself lists); the write-up says three throughout.",
+   "fix": "two garments (tunic and trousers)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three are named to teach",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-023b-l31",
+    "quote": "וּמַאי שְׁנָא הָנֵי"
+   },
+   "problem": "The Gemara asks why these two (tunic and trousers) are named, and gives two teachings (middo kemidato, nothing before the trousers); the write-up says three garments / three points.",
+   "fix": "the two are named to teach; these two points"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[12].label",
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rebbi gives three refutations of Rabbi Dosa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "שתי תשובות בדבר"
+   },
+   "problem": "Rebbi says there are two refutations (שתי תשובות), and only two are given; coreMove and the summary say two.",
+   "fix": "Rebbi gives two refutations of Rabbi Dosa"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "between one and the next - the first in golden garments, the second",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "פושט בגדי קודש ולובש בגדי חול"
+   },
+   "problem": "Entry 6 says he removes sacred garments and puts on ordinary ones, but its English is the translation of entry 17; entry 17 (בין זו לזו ראשונה בבגדי זהב שניה) carries entry 6's English.",
+   "fix": "rashi[6]: 'he takes off sacred garments and puts on ordinary garments'; rashi[17]: 'between one and the next: the first in golden garments, the second'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "in Zevachim (18a). 'He shall wear upon his flesh' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "בבגדי לבן אף זה ישנה"
+   },
+   "problem": "Entry 19 reads 'in white garments; so too this one should change; and this one who has', but carries entry 53's English; entry 53 (בזבחים (דף יח.): ילבש על בשרו) carries entry 19's English.",
+   "fix": "rashi[19]: 'in white garments - so too this one should change; but this one, who has'; rashi[53]: 'in Zevachim (18a). He shall wear upon his flesh -'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English reverses the Hebrew",
+   "quote": "invalid with his own ordinary clothes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "שאינה כשירה בבגדי חול"
+   },
+   "problem": "Rashi says lifting is NOT VALID in his own ordinary clothes; with entry 44's 'it is not', the English reads 'not invalid', the opposite.",
+   "fix": "valid with his own ordinary clothes (so 44-45 read 'it is not valid with his own ordinary clothes')"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi's references to Zevachim 18a and Yoma 12b could not be checked against those pages (not in packet)."
+ ]
+}

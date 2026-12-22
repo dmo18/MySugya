@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-23b-c2",
+ "daf": "23b",
+ "pageReading": "Lines 1-5: Jerusalem does not bring an egla arufa (baraita from 23a); also 'not known who struck' yet known, so only to increase weeping; the father found the boy convulsing, 'my son is still alive', purity of vessels weighed more than bloodshed. 6-12: dilemma whether bloodshed became light or purity severe; resolved by Manasseh verse: bloodshed became light. 12-19: baraita on 'put off, put on other garments': not sacred-to-profane as Yom Kippur, juxtaposition makes sacred; 'other' = lesser; R. Eliezer: blemished priests may carry out. 21-24: school of R. Yishmael cooking clothes. 24-29: Reish Lakish extends dispute to lifting (no service valid in two garments); R. Yochanan: lifting is a service by all; Torah revealed tunic and trousers, same for mitre and belt. 31-36: why these two: middo (measure), nothing before trousers; Reish Lakish derives from middo and 'on his flesh'. 36-46: tannaitic parallel: R. Yehuda (mitre and belt for lifting), R. Dosa (High Priest's Yom Kippur clothes fit for common priest), Rebbi's two refutations, then his own reading begins, cut off at catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "valid in three garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "עבודה שכשירה בשני כלים"
+   },
+   "problem": "The Hebrew says a service valid in two garments (tunic and trousers, as Rashi 42 and the verse name two). Three is wrong throughout the topic (also hint, learnerQuestion, ahaMoment, memoryAnchor, labels, visualizableElements say three).",
+   "fix": "valid in two garments; 'these two', 'the two named', 'two teachings' in the other fields"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].quizSeeds[2].question",
+    "sugyot[1].argumentFlow[12].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three refutations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "שתי תשובות בדבר"
+   },
+   "problem": "Rebbi says two refutations; the page lists two and the quiz answer lists two.",
+   "fix": "two refutations (also display.whats and visualizableElements[2])"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added wrong / reversed",
+   "quote": "which are invalid for an ordinary priest all year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שכשרין להדיוט כל השנה"
+   },
+   "problem": "Rashi says the white garments are valid (שכשרין) for an ordinary priest all year; English reverses to invalid.",
+   "fix": "which are valid for an ordinary priest all year"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and 'linen breeches' is what is written. 'The Merciful One revealed'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ואינו משמש בבגדי"
+   },
+   "problem": "English belongs to another line (Rashi 43); this line says he is an ordinary priest and does not serve in golden garments.",
+   "fix": "since he is an ordinary priest and does not serve in golden"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "since he is an ordinary priest and does not serve in golden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "ומכנסי בד הוא דכתיב"
+   },
+   "problem": "English belongs to Rashi 21; this line says 'and linen breeches is what is written, the Merciful One revealed'.",
+   "fix": "and 'linen breeches' is what is written. 'The Merciful One revealed'"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "that it does not require four - he derives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "בכתונת ובמכנסים"
+   },
+   "problem": "English belongs to Rashi 58; this line says 'in the tunic and breeches. And it teaches you that it is not'.",
+   "fix": "in the tunic and the breeches. And it teaches you that it is not"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "'in the tunic and the breeches' - and this teaches you that it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאינה צריכה ארבעה"
+   },
+   "problem": "English belongs to Rashi 44; this line says 'that it does not require four, he derives'.",
+   "fix": "that it does not require four - he derives"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "lifting is not invalid in his own non-sacred clothes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "כשירה בבגדי חול שלו"
+   },
+   "problem": "Rashi says it teaches that the service is not valid (אינה כשירה) in his own ordinary clothes; the write-up says not invalid.",
+   "fix": "this teaches that lifting is not valid in his own non-sacred clothes"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P5/beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "שמע מינה שפיכות דמים"
+   },
+   "problem": "No Rambam appears on the page, in Rashi or the Gemara.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Mishnah (continued from 23a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אינה מביאה עגלה ערופה"
+   },
+   "problem": "The words are from a baraita (והתניא עשרה דברים on 23a), not a Mishnah.",
+   "fix": "The baraita (continued from 23a)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "the Mishnah says 'it is not known who struck him'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מי הכהו כתיב"
+   },
+   "problem": "The Gemara itself cites the verse (כתיב), not a Mishnah.",
+   "fix": "the Gemara says the verse reads 'it is not known who struck him'"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "reversed accepts/rejects",
+   "quote": "The Gemara accepts that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "והא נודע מי הכהו"
+   },
+   "problem": "The misconception says the egla arufa applied; the Gemara rejects that (it was known who struck him). 'Accepts' reverses it.",
+   "fix": "The Gemara rejects that",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אלא מה תלמוד לומר ילבש"
+   },
+   "problem": "finalRuling filled although the topic is unresolved and cut off; it is the write-up's own takeaway, not a stated ruling.",
+   "fix": "empty string"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Sefaria English checked against Hebrew; no errors found"
+ ]
+}

@@ -1,0 +1,7186 @@
+{
+ "module": "yoma",
+ "daf": "23b",
+ "candidateFingerprint": "257dc00f315e4aebd93eb4a860841ef9abb802bb7dab1327be27c01c6cc586df",
+ "topics": [
+  {
+   "sugyaId": "yoma-023b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 12
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "23a",
+    "startVilnaLine": 37,
+    "endVilnaLine": 52,
+    "justification": "Topic 1 opens with the single word inah, the end of the baraita of ten things said of Jerusalem that 23a lines 51-52 begin; the background item quotes the 23a story (lines 37-52) it rests on."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared whole write-up of lines 1-12 against Hebrew lines 1-12 and Rashi 1-3; no leftover wrong claim found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked speakers: the father (line 3-5), the Gemara's dilemma (line 6), the proof (line 10); no wrong name or layer."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field names a different speaker for the same words; the father and the Gemara are consistent across whats, coreMove and steps."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked ahaMoment, memoryAnchor, learningBlocker, quiz and misconceptions against the conclusion on lines 11-12 (bloodshed had become light); all agree."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Topic ends with the dilemma settled by the shema mina on lines 11-12; closure is on the page, not borrowed from the next amud."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for 24a content in the topic; none. The only outside content is the 23a background item, quoted from 23a."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was matched to a line or a Rashi entry; the only background (23a story) is quoted from the previous amud."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz answers matched to lines 1-3 and 11-12; their sourceRefs name lines 2 and 11."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic is analytical and narrative; nothing to check beyond that it is empty."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's first half was compared with lines 1-12; it matches (see the S3 about wording of the Yishmael clause in the second half)."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read learnerQuestion, coreTension, coreMove, resolution, takeaway against lines 1-12; consistent."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions state a wrong reading and the correction matches lines 1-3 and 11-12."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty for this topic; nothing to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both elements match lines 3-5 and 6-12."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked every sourceRef line (1,2,3,4,5,6,8,10,11,12) against the step it supports; each stands on the cited line."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All refs and quotes fall in lines 1-12; the only other reference is the labelled 23a background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The heifer whose neck is broken for a slain person found when it is not known who struck him. The amud opens with the words that it does not bring one (Rashi: Jerusalem is not an inheritance).",
+     "claims": [
+      {
+       "claim": "the heifer whose neck is broken, for a slain one found",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כי ימצא חלל באדמה"
+       }
+      },
+      {
+       "claim": "when it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו"
+       }
+      },
+      {
+       "claim": "the amud opens with the words 'it does not bring the egla arufa'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינה מביאה עגלה ערופה"
+       }
+      },
+      {
+       "claim": "Rashi: Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ואין ירושלים ירושה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "עֶגְלָה עֲרוּפָה",
+     "claims": [
+      {
+       "claim": "the term egla arufa as the page prints it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עגלה ערופה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "egla arufa",
+     "claims": [
+      {
+       "claim": "transliteration of egla arufa, the words on line 1",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עגלה ערופה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Purity of vessels. The account teaches that it weighed on them more than bloodshed; the Gemara concludes that bloodshed had become light while purity of vessels stayed as it was.",
+     "claims": [
+      {
+       "claim": "the term purity of vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים"
+       }
+      },
+      {
+       "claim": "the account teaches that it weighed on them more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the Gemara concludes bloodshed had become light while purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "טׇהֳרַת כֵּלִים",
+     "claims": [
+      {
+       "claim": "the term taharat kelim as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "taharat kelim",
+     "claims": [
+      {
+       "claim": "transliteration of taharat kelim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Lesser than them: the baraita's reading of 'other garments' for carrying out the ash. Rashi: such as worn garments, or linen that is not bright and not costly.",
+     "claims": [
+      {
+       "claim": "'lesser than them' (pechutin mehen)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "the baraita reads 'other garments' for carrying out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "בגדים אחרים והוציא"
+       }
+      },
+      {
+       "claim": "Rashi: such as worn garments, or linen that is not bright",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "כגון שחקים או מפשתן שאינו"
+       }
+      },
+      {
+       "claim": "and whose price is not high",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ואין דמיהם יקרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "פְּחוּתִין מֵהֶן",
+     "claims": [
+      {
+       "claim": "the term pechutin mehen as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "pechutin mehen",
+     "claims": [
+      {
+       "claim": "transliteration of pechutin mehen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Lifting the ash from the altar, as against hotzaa, carrying the ash out of the camp. Reish Lakish and Rabbi Yochanan dispute whether lifting is a service (avoda).",
+     "claims": [
+      {
+       "claim": "lifting (harama) as against carrying out (hotzaa)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      },
+      {
+       "claim": "carrying the ash out of the camp (hotzaa)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אל מחוץ למחנה"
+       }
+      },
+      {
+       "claim": "Reish Lakish's reasoning that lifting is no service: no service is valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: in lifting all agree it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the glossary says lifting the ash is from 'the altar', a detail no line or Rashi entry of this amud states (Rashi 8-9 speaks only of the heap and the carrying out outside the camp); background not shown on the page.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Wording and background only. The summary's phrasing of the school of Rabbi Yishmael's teaching (בגדים שבשל בהן קדרה לרבו לא ימזוג בהן כוס לרבו) gives the school a servant but keeps the teaching's point; the glossary's 'from the altar' for lifting the ash (תרומת הדשן) is background the amud does not state and changes no claim. S3, logged for the next opening."
+     }
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "הֲרָמָה",
+     "claims": [
+      {
+       "claim": "the term harama as printed (in 'dispute about lifting')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחלוקת בהרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "harama",
+     "claims": [
+      {
+       "claim": "transliteration of harama",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחלוקת בהרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Blemished priests. Rabbi Eliezer reads 'other ... and carry out' as teaching that they are fit to carry out the ash.",
+     "claims": [
+      {
+       "claim": "blemished priests",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הכהנים בעלי מומין"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer reads 'other ... and carry out' as teaching this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רבי אליעזר"
+       }
+      },
+      {
+       "claim": "they are fit to carry out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מומין שכשרין להוציא הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "בַּעֲלֵי מוּמִין",
+     "claims": [
+      {
+       "claim": "the term baalei mumin as printed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "בעלי מומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "baalei mumin",
+     "claims": [
+      {
+       "claim": "transliteration of baalei mumin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "בעלי מומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "'His garment' to his measure: the priest's tunic must fit him (Rashi: neither trailing nor raised).",
+     "claims": [
+      {
+       "claim": "'his garment' to his measure (middo kemidato)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו כמדתו"
+       }
+      },
+      {
+       "claim": "the priest's tunic must fit his height",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "כתונת כהנים למדת קומתו"
+       }
+      },
+      {
+       "claim": "neither trailing nor raised",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "לא נגררות ולא מסולקות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "מִדּוֹ כְּמִדָּתוֹ",
+     "claims": [
+      {
+       "claim": "the term middo kemidato as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו כמדתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "middo kemidato",
+     "claims": [
+      {
+       "claim": "transliteration of middo kemidato",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו כמדתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the words 'it does not bring the egla arufa'; Rashi explains that the verse speaks of land given 'to possess it', and Jerusalem is not an inheritance, since it was not divided among the tribes. The Gemara adds that the verse says 'it is not known who struck him', and here it was known, so it was said only to increase the weeping. The boy's father found him still convulsing and said 'he is your atonement, and my son is still alive', which teaches that purity of vessels weighed on them more than bloodshed. The Gemara asks whether bloodshed had become light or purity of vessels had become severe, and concludes from the verse the teaching brings, 'And also innocent blood Manasseh shed', that bloodshed had become light. A baraita then reads 'and he shall take off his garments and put on other garments and carry out the ash': the garments for carrying out are sacred, but lesser; Rabbi Eliezer learns that blemished priests may carry out the ash; the school of Rabbi Yishmael's servant who does not mix his master's cup in the clothes he cooked in illustrates 'lesser'. Reish Lakish says the dispute over carrying out applies to lifting the ash as well, since no service is valid in two garments; Rabbi Yochanan says lifting is a service by all accounts, and the tunic and trousers named in the verse imply the mitre and belt. The Gemara proposes a tannaitic parallel over the extra 'he shall put on': Rabbi Yehuda, Rabbi Dosa, and Rebbi's two refutations of Rabbi Dosa. Rebbi's own reading begins at the foot of the amud and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the amud opens with the words 'it does not bring the egla arufa'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינה מביאה עגלה ערופה"
+       }
+      },
+      {
+       "claim": "'to possess it': Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לרשתה ואין ירושלים ירושה"
+       }
+      },
+      {
+       "claim": "since he holds it was not divided among the tribes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דקסבר לא נתחלקה לשבטים"
+       }
+      },
+      {
+       "claim": "the Gemara adds that the verse says it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו כתיב"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      },
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      },
+      {
+       "claim": "the boy's father came and found him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בא אביו של תינוק ומצאו"
+       }
+      },
+      {
+       "claim": "he found him still convulsing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כשהוא מפרפר"
+       }
+      },
+      {
+       "claim": "he said: he is your atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הרי הוא כפרתכם"
+       }
+      },
+      {
+       "claim": "and my son is still alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ועדיין בני קיים"
+       }
+      },
+      {
+       "claim": "this teaches you that it weighed on them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ללמדך שקשה עליהם"
+       }
+      },
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the Gemara asks whether bloodshed had become light or purity of vessels severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      },
+      {
+       "claim": "the Sages taught (tanu rabbanan)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ת\"ר ופשט ולבש"
+       }
+      },
+      {
+       "claim": "the verse 'and he shall take off ... and put on other garments and carry out'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ופשט ולבש בגדים אחרים והוציא"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "that they are fit to carry out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מומין שכשרין להוציא הדשן"
+       }
+      },
+      {
+       "claim": "as the school of Rabbi Yishmael taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "כדתנא דבי רבי ישמעאל"
+       }
+      },
+      {
+       "claim": "clothes in which he cooked a pot for his master",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בגדים שבשל בהן קדרה"
+       }
+      },
+      {
+       "claim": "he should not mix a cup for his master in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לרבו לא ימזוג בהן כוס לרבו"
+       }
+      },
+      {
+       "claim": "Reish Lakish is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר ריש לקיש"
+       }
+      },
+      {
+       "claim": "Reish Lakish: as the dispute over carrying out, so over lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      },
+      {
+       "claim": "about lifting all agree it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      },
+      {
+       "claim": "and the belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ואבנט"
+       }
+      },
+      {
+       "claim": "shall we say it is like tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נימא כתנאי"
+       }
+      },
+      {
+       "claim": "to include the mitre and belt for lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "להביא מצנפת ואבנט להרמה"
+       }
+      },
+      {
+       "claim": "the words of Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי יהודה"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa says: to include the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי דוסא אומר לרבות בגדי"
+       }
+      },
+      {
+       "claim": "Rebbi said: two answers on the matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבי שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "one: the High Priest's belt is not the ordinary priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "חדא דאבנטו של כהן גדול לא זה הוא"
+       }
+      },
+      {
+       "claim": "you used for a severe sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "שנשתמשת בהן קדושה חמורה"
+       }
+      },
+      {
+       "claim": "rather, what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "the next amud's first word is printed at the foot (catchword), so the answer is not on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "לרבות"
+       }
+      },
+      {
+       "claim": "the sacred garments for carrying out are sacred but lesser",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      },
+      {
+       "claim": "the dispute over carrying out reaches lifting (Reish Lakish)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the summary's phrase 'the school of Rabbi Yishmael's servant who does not mix his master's cup' gives the school a servant, while the Hebrew (בגדים שבשל בהן קדרה לרבו לא ימזוג בהן כוס לרבו) is the school's teaching about clothes cooked in for a master; wording only.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Wording and background only. The summary's phrasing of the school of Rabbi Yishmael's teaching (בגדים שבשל בהן קדרה לרבו לא ימזוג בהן כוס לרבו) gives the school a servant but keeps the teaching's point; the glossary's 'from the altar' for lifting the ash (תרומת הדשן) is background the amud does not state and changes no claim. S3, logged for the next opening."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l01].label",
+     "class": "SEMANTIC",
+     "value": "The baraita (continued from 23a): it does not bring the egla arufa",
+     "claims": [
+      {
+       "claim": "the amud opens with the words 'it does not bring the egla arufa'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינה מביאה עגלה ערופה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The label's 'baraita (continued from 23a)' is the P15 continued mark; this amud shows only that line 1 opens with the closing word 'inah' of a statement begun before it."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l01].text",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the words 'it does not bring the egla arufa'. Rashi: the verse says 'if a slain one is found in the land ... to possess it', and Jerusalem is not an inheritance, since he holds that it was not divided among the tribes.",
+     "claims": [
+      {
+       "claim": "the amud opens with the words 'it does not bring the egla arufa'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינה מביאה עגלה ערופה"
+       }
+      },
+      {
+       "claim": "Rashi: the verse speaks of a slain one found in the land",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כי ימצא חלל באדמה"
+       }
+      },
+      {
+       "claim": "'to possess it': Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לרשתה ואין ירושלים ירושה"
+       }
+      },
+      {
+       "claim": "since he holds it was not divided among the tribes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דקסבר לא נתחלקה לשבטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l01].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step only reports what a received teaching states (Jerusalem does not bring the egla arufa) and argues nothing, so 'teaching' fits better than a question or answer."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l02].label",
+     "class": "SEMANTIC",
+     "value": "Besides, here it was known who struck him",
+     "claims": [
+      {
+       "claim": "besides (ve'od), here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ועוד לא נודע"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l02].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara adds: 'it is not known who struck him' is written, and here it was known who struck him.",
+     "claims": [
+      {
+       "claim": "the verse says it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו כתיב"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l02].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'ועוד' adds a second difficulty and 'והא נודע' sets the verse's wording against the facts of the case, which is what an objection does."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l03].label",
+     "class": "SEMANTIC",
+     "value": "Rather, to increase the weeping",
+     "claims": [
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l03].text",
+     "class": "SEMANTIC",
+     "value": "Rather, it was said only in order to increase the weeping.",
+     "claims": [
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'אלא' resolves the preceding difficulty by giving the reason the verse was cited, so the step is an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l05].label",
+     "class": "SEMANTIC",
+     "value": "The boy's father: 'my son is still alive'",
+     "claims": [
+      {
+       "claim": "the boy's father came and found him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בא אביו של תינוק ומצאו"
+       }
+      },
+      {
+       "claim": "and my son is still alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ועדיין בני קיים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l05].text",
+     "class": "SEMANTIC",
+     "value": "The boy's father came and found him still convulsing, and said: 'He is your atonement, and my son is still alive', etc. This teaches you that purity of vessels weighed on them more than bloodshed.",
+     "claims": [
+      {
+       "claim": "the boy's father came and found him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בא אביו של תינוק ומצאו"
+       }
+      },
+      {
+       "claim": "he found him still convulsing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כשהוא מפרפר"
+       }
+      },
+      {
+       "claim": "he said: he is your atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הרי הוא כפרתכם"
+       }
+      },
+      {
+       "claim": "and my son is still alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ועדיין בני קיים"
+       }
+      },
+      {
+       "claim": "this teaches you that it weighed on them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ללמדך שקשה עליהם"
+       }
+      },
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l05].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 to 6 tell the father's words at the scene (בא אביו ... אמר), a story with no question or ruling in it, so 'narrative'."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l06].label",
+     "class": "SEMANTIC",
+     "value": "Dilemma: was bloodshed light, or purity of vessels severe?",
+     "claims": [
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l06].text",
+     "class": "SEMANTIC",
+     "value": "A dilemma was raised: had bloodshed become light, while purity of vessels stayed as it was? Or had bloodshed stayed as it was, while purity of vessels had become severe?",
+     "claims": [
+      {
+       "claim": "a dilemma was raised (eybaya lehu)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "איבעיא"
+       }
+      },
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כלים כדקיימא קיימא"
+       }
+      },
+      {
+       "claim": "the second alternative: or perhaps bloodshed stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "או דילמא שפיכות"
+       }
+      },
+      {
+       "claim": "bloodshed stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דמים כדקיימא קיימא"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l06].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'איבעיא להו' introduces a real either-or question about the conclusion of the account, which is a question step."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l10].label",
+     "class": "SEMANTIC",
+     "value": "From Manasseh's verse: bloodshed had become light",
+     "claims": [
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l10].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: since the teaching brings as proof (Rashi) the verse 'And also innocent blood Manasseh shed', conclude that bloodshed had become light, and purity of vessels stayed as it was.",
+     "claims": [
+      {
+       "claim": "come and hear (ta shma)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ת\"ש מדקא נסיב"
+       }
+      },
+      {
+       "claim": "the teaching brings it as proof (the Gemara's 'come and hear')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מדקא נסיב לה תלמודא"
+       }
+      },
+      {
+       "claim": "Rashi glosses talmuda as a proof",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "תלמודא"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l10].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'ת\"ש ... שמע מינה' brings a cited verse and draws the answer to the dilemma from it, the pattern of a proof."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits: the topic is one story, one dilemma and one proof from a verse, with no multi-layer dispute, but it needs the background from 23a."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When purity of vessels weighed on them more than bloodshed, had bloodshed become light in their eyes, or had purity of vessels become too severe?",
+     "claims": [
+      {
+       "claim": "purity of vessels weighed on them more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "No egla arufa here, and the boy's father's words: had bloodshed become light?",
+     "claims": [
+      {
+       "claim": "no egla arufa here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינה מביאה עגלה ערופה"
+       }
+      },
+      {
+       "claim": "and my son is still alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ועדיין בני קיים"
+       }
+      },
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the words 'it does not bring the egla arufa'. Rashi: the verse says 'if a slain one is found in the land ... to possess it', and Jerusalem is not an inheritance, since he holds it was not divided among the tribes. The Gemara adds a second point: 'it is not known who struck him' is written, and here it was known who struck him. Rather, it was said only to increase the weeping. The boy's father came and found him still convulsing, and said: 'He is your atonement, and my son is still alive', etc. This teaches that purity of vessels weighed on them more than bloodshed. The Gemara asks: had bloodshed become light, while purity of vessels stayed as it was, or had bloodshed stayed as it was, while purity of vessels had become severe? It answers: since the teaching brings as proof (Rashi) the verse 'And also innocent blood Manasseh shed', conclude that bloodshed had become light, and purity of vessels stayed as it was.",
+     "claims": [
+      {
+       "claim": "the amud opens with the words 'it does not bring the egla arufa'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינה מביאה עגלה ערופה"
+       }
+      },
+      {
+       "claim": "Rashi: the verse speaks of a slain one found in the land",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כי ימצא חלל באדמה"
+       }
+      },
+      {
+       "claim": "'to possess it': Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לרשתה ואין ירושלים ירושה"
+       }
+      },
+      {
+       "claim": "since he holds it was not divided among the tribes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דקסבר לא נתחלקה לשבטים"
+       }
+      },
+      {
+       "claim": "the verse says it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו כתיב"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      },
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      },
+      {
+       "claim": "the boy's father came and found him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בא אביו של תינוק ומצאו"
+       }
+      },
+      {
+       "claim": "he found him still convulsing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כשהוא מפרפר"
+       }
+      },
+      {
+       "claim": "he said: he is your atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הרי הוא כפרתכם"
+       }
+      },
+      {
+       "claim": "and my son is still alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ועדיין בני קיים"
+       }
+      },
+      {
+       "claim": "this teaches you that it weighed on them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ללמדך שקשה עליהם"
+       }
+      },
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כלים כדקיימא קיימא"
+       }
+      },
+      {
+       "claim": "the second alternative: or perhaps bloodshed stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "או דילמא שפיכות"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      },
+      {
+       "claim": "the teaching brings it as proof (the Gemara's 'come and hear')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מדקא נסיב לה תלמודא"
+       }
+      },
+      {
+       "claim": "Rashi glosses talmuda as a proof",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "תלמודא"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The heifer whose neck is broken for a slain person found when it is not known who struck him. The amud opens with the words that it does not bring one (Rashi: Jerusalem is not an inheritance).",
+     "claims": [
+      {
+       "claim": "the heifer whose neck is broken, for a slain one found",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כי ימצא חלל באדמה"
+       }
+      },
+      {
+       "claim": "when it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו"
+       }
+      },
+      {
+       "claim": "the amud opens with the words 'it does not bring the egla arufa'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינה מביאה עגלה ערופה"
+       }
+      },
+      {
+       "claim": "Rashi: Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ואין ירושלים ירושה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "עֶגְלָה עֲרוּפָה",
+     "claims": [
+      {
+       "claim": "the term egla arufa as the page prints it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עגלה ערופה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "egla arufa",
+     "claims": [
+      {
+       "claim": "transliteration of egla arufa, the words on line 1",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עגלה ערופה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Purity of vessels. The account teaches that it weighed on them more than bloodshed; the Gemara concludes that bloodshed had become light while purity of vessels stayed as it was.",
+     "claims": [
+      {
+       "claim": "the term purity of vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים"
+       }
+      },
+      {
+       "claim": "the account teaches that it weighed on them more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the Gemara concludes bloodshed had become light while purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "טׇהֳרַת כֵּלִים",
+     "claims": [
+      {
+       "claim": "the term taharat kelim as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "taharat kelim",
+     "claims": [
+      {
+       "claim": "transliteration of taharat kelim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Became light, cheap: the Gemara's word for how bloodshed had come to be regarded.",
+     "claims": [
+      {
+       "claim": "zal: became light, cheap",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל"
+       }
+      },
+      {
+       "claim": "the word is used of bloodshed (shefichut damim hu dezal)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "זָל",
+     "claims": [
+      {
+       "claim": "the word zal as printed (hu dezal)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הוא דזל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "zal",
+     "claims": [
+      {
+       "claim": "transliteration of zal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הוא דזל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "One comparison, purity of vessels against bloodshed, could describe two different faults. The Gemara decides which one from the verse the teaching chose to cite: a verse about shedding innocent blood.",
+     "claims": [
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      },
+      {
+       "claim": "the teaching brings it as proof (the Gemara's 'come and hear')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מדקא נסיב לה תלמודא"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Before the father's words, the Gemara rules out that the egla arufa really applied: the verse says 'it is not known who struck him', and here it was known, so it was said only to increase the weeping (Rashi adds on line 1 that Jerusalem is not an inheritance). On the dilemma, the Gemara answers from the verse the teaching brings, 'And also innocent blood Manasseh shed': from this it concludes that bloodshed had become light, and purity of vessels stayed as it was.",
+     "claims": [
+      {
+       "claim": "the verse says it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו כתיב"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      },
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      },
+      {
+       "claim": "the boy's father came and found him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בא אביו של תינוק ומצאו"
+       }
+      },
+      {
+       "claim": "'to possess it': Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לרשתה ואין ירושלים ירושה"
+       }
+      },
+      {
+       "claim": "since he holds it was not divided among the tribes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דקסבר לא נתחלקה לשבטים"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The account teaches that purity of vessels weighed on them more than bloodshed. That could describe two different faults: bloodshed had become light in their eyes, or purity of vessels had become too severe.",
+     "claims": [
+      {
+       "claim": "this teaches you that it weighed on them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ללמדך שקשה עליהם"
+       }
+      },
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What did the boy's father's words, 'my son is still alive', show about how they weighed purity of vessels against bloodshed?",
+     "claims": [
+      {
+       "claim": "the boy's father came and found him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בא אביו של תינוק ומצאו"
+       }
+      },
+      {
+       "claim": "and my son is still alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ועדיין בני קיים"
+       }
+      },
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may read 'purity of vessels weighed on them more than bloodshed' as praise for their care about purity. The Gemara concludes that bloodshed had become light in their eyes, while purity of vessels stayed as it had been.",
+     "claims": [
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "No egla arufa: not an inheritance (Rashi), and the striker was known; said only to increase the weeping. 'My son is still alive': purity over blood. Manasseh's verse: blood had become light.",
+     "claims": [
+      {
+       "claim": "the amud opens with the words 'it does not bring the egla arufa'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינה מביאה עגלה ערופה"
+       }
+      },
+      {
+       "claim": "'to possess it': Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לרשתה ואין ירושלים ירושה"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      },
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      },
+      {
+       "claim": "and my son is still alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ועדיין בני קיים"
+       }
+      },
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The dilemma is resolved on the page (שמע מינה): bloodshed had become light, and purity of vessels stayed as it was. Earlier on the same lines the Gemara concludes that the egla arufa was spoken of only to increase the weeping, since here it was known who struck him.",
+     "claims": [
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      },
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara reads the lesson that purity of vessels weighed on them more than bloodshed as a decline in regard for bloodshed, not as excess strictness about purity, drawing this from the teaching's citation of 'And also innocent blood Manasseh shed'.",
+     "claims": [
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "the teaching brings it as proof (the Gemara's 'come and hear')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מדקא נסיב לה תלמודא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway explains what the Gemara concluded about a way of weighing two concerns (a concept about the people's attitude), not a rule of practice or a procedure, so 'conceptual'."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It concludes the opposite: from the verse 'And also innocent blood Manasseh shed' it learns that bloodshed had become light, and purity of vessels stayed as it was (שפיכות דמים הוא דזל וטהרת כלים כדקיימא קיימא).",
+     "claims": [
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes that they had become too strict about purity of vessels.",
+     "claims": [
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      },
+      {
+       "claim": "severe (chamira)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דחמירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara rejects that: the verse says 'it is not known who struck him', and here it was known who struck him, so it was said only to increase the weeping. Rashi on line 1 adds that Jerusalem is not an inheritance, since it was not divided among the tribes.",
+     "claims": [
+      {
+       "claim": "the verse says it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו כתיב"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      },
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      },
+      {
+       "claim": "'to possess it': Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לרשתה ואין ירושלים ירושה"
+       }
+      },
+      {
+       "claim": "since he holds it was not divided among the tribes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דקסבר לא נתחלקה לשבטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The egla arufa actually applied in this case.",
+     "claims": [
+      {
+       "claim": "the verse says it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו כתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 23a: a baraita tells of two priests racing up the ramp, one of whom stabbed the other. Rabbi Tzadok, standing on the steps of the Ulam, cited the egla arufa verse and asked whether the city or the courtyards should bring it, and the people wept; the boy's father said his son was still convulsing and the knife had not become impure. The Gemara then asked whether Jerusalem is fit to bring the egla arufa at all, citing a baraita of ten things said of Jerusalem, of which this is one. The amud opens at the end of that statement.",
+     "claims": [
+      {
+       "claim": "two priests racing up the ramp (kevesh) side by side",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שהיו שניהן שוין ורצין ועולין בכבש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "one reached the four cubits of the other and took a knife and thrust it in his heart",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "קדם אחד מהן לתוך ארבע אמות של חבירו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "took a knife and stabbed him",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "נטל סכין ותקע לו בלבו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rabbi Tzadok stood on the steps of the Ulam",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "עמד רבי צדוק על מעלות האולם"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "he cited the egla arufa verse and asked who should bring it, the city or the courtyards",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כי ימצא חלל באדמה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "whether the city or the courtyards bring it",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "על העיר או על העזרות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the people wept",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "געו כל העם בבכיה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the boy's father said his son was still convulsing and the knife had not become impure",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ועדיין בני מפרפר ולא נטמאה סכין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the Gemara asked whether Jerusalem is fit to bring the egla arufa at all",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "וירושלים בת אתויי עגלה ערופה היא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "citing a baraita of ten things said of Jerusalem, of which this is one",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "עשרה דברים נאמרו בירושלים וזו אחת מהן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the amud opens at the end of that statement (the word 'inah')",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "אינה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The verse says 'it is not known who struck him', and here it was known who struck him. So it was said only to increase the weeping.",
+     "claims": [
+      {
+       "claim": "the verse says it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו כתיב"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      },
+      {
+       "claim": "so it was said only to increase the weeping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא כדי להרבות בבכיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Besides Rashi's point about inheritance, what does the Gemara say on lines 1 to 3 shows that the egla arufa did not apply here?",
+     "claims": [
+      {
+       "claim": "'to possess it': Jerusalem is not an inheritance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לרשתה ואין ירושלים ירושה"
+       }
+      },
+      {
+       "claim": "the verse says it is not known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא נודע מי הכהו כתיב"
+       }
+      },
+      {
+       "claim": "here it was known who struck him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והא נודע מי הכהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "That bloodshed had become light and purity of vessels stayed as it was, since the teaching brings as proof the verse 'And also innocent blood Manasseh shed'.",
+     "claims": [
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "the teaching brings it as proof (the Gemara's 'come and hear')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מדקא נסיב לה תלמודא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks whether bloodshed had become light or purity of vessels had become severe. What does it conclude, and from what?",
+     "claims": [
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      },
+      {
+       "claim": "conclude (shema mina) that bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שמע מינה שפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two readings of 'purity of vessels weighed on them more than bloodshed': bloodshed had become light, or purity of vessels had become severe; the Gemara concludes the first, from Manasseh's verse",
+     "claims": [
+      {
+       "claim": "purity of vessels more than bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "טהרת כלים יותר משפיכות דמים"
+       }
+      },
+      {
+       "claim": "the first alternative: bloodshed had become light",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שפיכות דמים הוא דזל"
+       }
+      },
+      {
+       "claim": "while purity of vessels had become severe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "טהרת כלים היא"
+       }
+      },
+      {
+       "claim": "the verse 'And also innocent blood Manasseh shed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דם נקי שפך מנשה"
+       }
+      },
+      {
+       "claim": "bloodshed had become light and purity of vessels stayed as it was",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הוא דזל וטהרת כלים כדקיימא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets two readings of one account side by side (light bloodshed against severe purity) and shows which one the Gemara chose, which is a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The boy's father finding his son still convulsing and saying 'he is your atonement, and my son is still alive'",
+     "claims": [
+      {
+       "claim": "the boy's father came and found him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בא אביו של תינוק ומצאו"
+       }
+      },
+      {
+       "claim": "he found him still convulsing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כשהוא מפרפר"
+       }
+      },
+      {
+       "claim": "he said: he is your atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הרי הוא כפרתכם"
+       }
+      },
+      {
+       "claim": "and my son is still alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ועדיין בני קיים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element pictures one act at the scene, the father finding his son and speaking, so 'action' fits; nothing in it is a comparison or a sequence."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-023b-s02",
+   "lineRange": {
+    "startVilnaLine": 12,
+    "endVilnaLine": 46
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared whole write-up of lines 12-46 against Hebrew and Rashi 3-65; found only the S3 wording points recorded."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Sages, Rabbi Eliezer, the Master, Reish Lakish, Rabbi Yochanan, Rabbi Yehuda, Rabbi Dosa and Rebbi against lines 12-45; each is on the right claim."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives the same words to two speakers; the misconception on Rabbi Yochanan names Reish Lakish as the one asking about two garments, as line 28 does."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "resolution, takeaway and misconception 3 all say nothing is decided; agrees with the unresolved end of line 45."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "No field claims the tannaitic parallel or the amoraic dispute is decided; the page ends at the question on line 45."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The write-up says only that Rebbi's answer continues on the next amud and names no content of it; compared with the catchword on line 46."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was matched to a Gemara line or Rashi entry; two small items are recorded in the notes as S3, none unsupported."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Three quiz answers matched to lines 15-18, 27-29 and 41-45."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the topic is unresolved at the foot of the amud, as P3 requires."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's second half matches lines 12-46 except the S3 wording on the Yishmael clause."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read learnerQuestion, coreTension, coreMove, resolution, takeaway, ahaMoment and memoryAnchor against lines 12-46; consistent."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Three misconceptions each state a wrong reading; corrections match lines 14-19, 30-31 and 36-45."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot has no description text; only a pointer to 24a, which is the next amud."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Three elements matched to lines 15-24, 27-31 and 36-45."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked sourceRef lines 12,14,15,17,18,19,20,21,23,24,26,27,28,29,30,31,32,34,35,36,38,39,40,41,42,44,45; each is inside the segment named and stands where the step's words are (some on a shared line, P2)."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All refs fall in lines 12-46 (line 12 is the shared start line)."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-023b-l12].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: one might think, as on Yom Kippur, sacred off and non-sacred on",
+     "claims": [
+      {
+       "claim": "the Sages taught (tanu rabbanan)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ת\"ר ופשט ולבש"
+       }
+      },
+      {
+       "claim": "I might understand it as on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שומעני כדרך יום הכפורים"
+       }
+      },
+      {
+       "claim": "he takes off sacred garments and puts on non-sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בגדי קודש ולובש בגדי חול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l12].text",
+     "class": "SEMANTIC",
+     "value": "The Sages taught: 'and he shall take off ... and put on other garments and carry out the ash'. I might understand it as on Yom Kippur, that he takes off sacred garments and puts on non-sacred garments.",
+     "claims": [
+      {
+       "claim": "the Sages taught (tanu rabbanan)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ת\"ר ופשט ולבש"
+       }
+      },
+      {
+       "claim": "the verse 'and he shall take off ... and put on other garments and carry out'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ופשט ולבש בגדים אחרים והוציא"
+       }
+      },
+      {
+       "claim": "I might understand it as on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שומעני כדרך יום הכפורים"
+       }
+      },
+      {
+       "claim": "he takes off sacred garments and puts on non-sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בגדי קודש ולובש בגדי חול"
+       }
+      },
+      {
+       "claim": "Rashi: he takes off sacred garments and puts on ordinary garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "פושט בגדי קודש ולובש בגדי חול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l12].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'שומעני' states a reading the baraita then rejects, so the step is the proposal that the next step answers."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l15].label",
+     "class": "SEMANTIC",
+     "value": "The garments he puts on are like those he takes off",
+     "claims": [
+      {
+       "claim": "it sets the garments he puts on beside those he takes off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בגדים שלובש לבגדים שפושט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l15].text",
+     "class": "SEMANTIC",
+     "value": "The verse says 'and he shall take off his garments and put on other garments', setting the garments he puts on beside the garments he takes off: as there they are sacred garments, so here they are sacred garments.",
+     "claims": [
+      {
+       "claim": "the verse says 'and he shall take off his garments and put on other garments'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ופשט את בגדיו ולבש בגדים אחרים"
+       }
+      },
+      {
+       "claim": "it sets the garments he puts on beside those he takes off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בגדים שלובש לבגדים שפושט"
+       }
+      },
+      {
+       "claim": "as there sacred garments, so here sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l15].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'מקיש ... מה להלן ... אף כאן' derives the status of one set of garments from another by comparison, so 'derivation'."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l19].label",
+     "class": "SEMANTIC",
+     "value": "'Other' means lesser than them",
+     "claims": [
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l19].text",
+     "class": "SEMANTIC",
+     "value": "If so, what does 'other' teach? Garments lesser than them. Rashi: such as worn ones, or linen that is not bright and not costly, since the ash soils them as he carries it outside the camp, and it would be a disgrace to the King to serve in them at the altar.",
+     "claims": [
+      {
+       "claim": "if so, what does 'other' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "א\"כ מה"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "Rashi: such as worn ones, or linen that is not bright",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "כגון שחקים או מפשתן שאינו"
+       }
+      },
+      {
+       "claim": "since the ash soils them as he carries it outside the camp",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מלכלכם כשנושאו חוץ למחנה"
+       }
+      },
+      {
+       "claim": "it would be a disgrace to the King to serve in them at the altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "למלך שיהא משמש בהן על המזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l19].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'א\"כ מה תלמוד לומר אחרים' draws the meaning of the word 'other' from the verse by deduction, so 'derivation' like the step before it."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l20].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Eliezer: blemished priests may carry out the ash",
+     "claims": [
+      {
+       "claim": "Rabbi Eliezer says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רבי אליעזר"
+       }
+      },
+      {
+       "claim": "that they are fit to carry out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מומין שכשרין להוציא הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l20].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Eliezer says: 'other ... and carry out' teaches about blemished priests, that they are fit to carry out the ash. Rashi: 'other' refers to the priest: priests who are kept apart from the other services are fit for this one.",
+     "claims": [
+      {
+       "claim": "Rabbi Eliezer says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רבי אליעזר"
+       }
+      },
+      {
+       "claim": "'other ... and carry out' taught about blemished priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אחרים והוציא לימד על הכהנים בעלי"
+       }
+      },
+      {
+       "claim": "that they are fit to carry out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מומין שכשרין להוציא הדשן"
+       }
+      },
+      {
+       "claim": "Rashi: 'other' refers to the priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אכהן קאי"
+       }
+      },
+      {
+       "claim": "priests kept apart from the other services are fit for this one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "מרוחקים משאר עבודות"
+       }
+      },
+      {
+       "claim": "are fit for this service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "כשירין לעבודה זו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l20].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Eliezer gives a different reading of the same words 'אחרים והוציא' from the Sages' reading, so 'dispute' fits."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l21].label",
+     "class": "SEMANTIC",
+     "value": "The school of Rabbi Yishmael: the cooking clothes",
+     "claims": [
+      {
+       "claim": "as the school of Rabbi Yishmael taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "כדתנא דבי רבי ישמעאל"
+       }
+      },
+      {
+       "claim": "clothes in which he cooked a pot for his master",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בגדים שבשל בהן קדרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l21].text",
+     "class": "SEMANTIC",
+     "value": "The Master said: 'other' means lesser than them, as the school of Rabbi Yishmael taught: in clothes in which he cooked a pot for his master, he should not mix a cup for his master.",
+     "claims": [
+      {
+       "claim": "the Master said 'other' means lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר מר אחרים"
+       }
+      },
+      {
+       "claim": "'other' means lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "פחותין מהן"
+       }
+      },
+      {
+       "claim": "as the school of Rabbi Yishmael taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "כדתנא דבי רבי ישמעאל"
+       }
+      },
+      {
+       "claim": "clothes in which he cooked a pot for his master",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בגדים שבשל בהן קדרה"
+       }
+      },
+      {
+       "claim": "he should not mix a cup for his master in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לרבו לא ימזוג בהן כוס לרבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l21].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Master's reading of 'lesser' is supported by a cited teaching of the school of Rabbi Yishmael ('כדתנא'), which is a proof from a source."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l24].label",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish and Rabbi Yochanan: does the dispute reach lifting?",
+     "claims": [
+      {
+       "claim": "Reish Lakish is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר ריש לקיש"
+       }
+      },
+      {
+       "claim": "about lifting all agree it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l24].text",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish: as there is a dispute about carrying out, so there is a dispute about lifting (Rashi: as Rabbi Eliezer validates blemished priests for carrying out, so for lifting). Rabbi Yochanan: the dispute is about carrying out, but about lifting all agree it is a service.",
+     "claims": [
+      {
+       "claim": "Reish Lakish is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר ריש לקיש"
+       }
+      },
+      {
+       "claim": "Reish Lakish: as the dispute over carrying out, so over lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      },
+      {
+       "claim": "Rashi: as Rabbi Eliezer validates blemished priests for carrying out, so for lifting",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "כך מכשירן להרמה"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: the dispute is about carrying out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "יוחנן אמר מחלוקת בהוצאה אבל בהרמה"
+       }
+      },
+      {
+       "claim": "about lifting all agree it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l24].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Reish Lakish and Rabbi Yochanan each state an opposite position on the same point (lifting), so 'dispute'."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l27].label",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish's reason: no service in two garments",
+     "claims": [
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "Rashi: here only 'his linen garment' and 'linen trousers' are written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "והכא מדו בד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l27].text",
+     "class": "SEMANTIC",
+     "value": "What is Reish Lakish's reason? If you think lifting is a service, is there any service valid in two garments? Rashi: here only 'his linen garment' and 'linen trousers' are written.",
+     "claims": [
+      {
+       "claim": "Reish Lakish's reason is asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "מאי טעמא דריש"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "Rashi: here only 'his linen garment' and 'linen trousers' are written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "והכא מדו בד"
+       }
+      },
+      {
+       "claim": "and linen trousers is what is written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ומכנסי בד הוא דכתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l27].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step gives the reason behind Reish Lakish's view ('מאי טעמא ... אי ס\"ד'), neither a challenge nor a final answer, so 'explanation'."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l29].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan: tunic and trousers named, mitre and belt the same",
+     "claims": [
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l29].text",
+     "class": "SEMANTIC",
+     "value": "And Rabbi Yochanan? The Merciful One revealed the tunic and the trousers, and the same holds for the mitre and the belt. Rashi: this teaches that lifting is not valid in his own non-sacred clothes, and you learn on your own that it is a service and needs the mitre and belt as well.",
+     "claims": [
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      },
+      {
+       "claim": "and the belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ואבנט"
+       }
+      },
+      {
+       "claim": "Rashi: this teaches it is not valid in his own non-sacred clothes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "כשירה בבגדי חול שלו"
+       }
+      },
+      {
+       "claim": "and you learn on your own that it is a service needing the mitre and belt",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "למד שהיא עבודה וצריכה אף מצנפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l29].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'ור' יוחנן גלי רחמנא' answers the difficulty that Reish Lakish raised against lifting being a service, so 'answer'."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l31].label",
+     "class": "SEMANTIC",
+     "value": "Why are these two named? To his measure; nothing before the trousers",
+     "claims": [
+      {
+       "claim": "and why are these two different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ומאי שנא הני"
+       }
+      },
+      {
+       "claim": "'his linen garment': middo, to his measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו בד מדו כמדתו"
+       }
+      },
+      {
+       "claim": "from where is it that nothing comes before the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין שלא יהא דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l31].text",
+     "class": "SEMANTIC",
+     "value": "And why are these two different? 'His linen garment' (middo): middo, to his measure. 'Linen trousers': for what was taught, from where is it that nothing comes before the trousers? As it says, 'and linen trousers he shall put on upon his flesh'.",
+     "claims": [
+      {
+       "claim": "and why are these two different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ומאי שנא הני"
+       }
+      },
+      {
+       "claim": "'his linen garment': middo, to his measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו בד מדו כמדתו"
+       }
+      },
+      {
+       "claim": "'linen trousers': for what was taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מכנסי בד לכדתניא"
+       }
+      },
+      {
+       "claim": "from where is it that nothing comes before the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין שלא יהא דבר"
+       }
+      },
+      {
+       "claim": "as it says 'and linen trousers he shall put on upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ומכנסי בד ילבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l31].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'ומאי שנא הני' asks why the verse names these two, a question that leads to the two derivations given in the same step."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l34].label",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish's sources for the two points",
+     "claims": [
+      {
+       "claim": "and Reish Lakish?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "וריש לקיש מדו כמדתו"
+       }
+      },
+      {
+       "claim": "'upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "על בשרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l34].text",
+     "class": "SEMANTIC",
+     "value": "And Reish Lakish? 'His garment to his measure' he learns from the Merciful One's use of the word 'middo'; 'nothing before the trousers' he derives from 'upon his flesh'.",
+     "claims": [
+      {
+       "claim": "and Reish Lakish?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "וריש לקיש מדו כמדתו"
+       }
+      },
+      {
+       "claim": "learns it from the Merciful One's use of the word middo",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רחמנא בלשון מדו"
+       }
+      },
+      {
+       "claim": "nothing before the trousers he derives from 'upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למכנסים מעל בשרו נפקא"
+       }
+      },
+      {
+       "claim": "'upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "על בשרו"
+       }
+      },
+      {
+       "claim": "Rashi: Reish Lakish holds they are written precisely, so four are not required",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "דאמר דווקא כתבינהו"
+       }
+      },
+      {
+       "claim": "he derives the two teachings from the wording",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "דאינה צריכה ארבעה נפקא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l34].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'וריש לקיש' resolves the same question ('why these two') from Reish Lakish's side by giving his sources, so 'answer'."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l36].label",
+     "class": "SEMANTIC",
+     "value": "Shall we say it is a tannaitic dispute? Rabbi Yehuda",
+     "claims": [
+      {
+       "claim": "shall we say it is like tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נימא כתנאי"
+       }
+      },
+      {
+       "claim": "to include the mitre and belt for lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "להביא מצנפת ואבנט להרמה"
+       }
+      },
+      {
+       "claim": "the words of Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l36].text",
+     "class": "SEMANTIC",
+     "value": "Shall we say this is like tannaim: 'upon his flesh', what does 'he shall put on' teach? To include the mitre and belt for lifting; the words of Rabbi Yehuda.",
+     "claims": [
+      {
+       "claim": "shall we say it is like tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נימא כתנאי"
+       }
+      },
+      {
+       "claim": "'upon his flesh', what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "על בשרו מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "to include the mitre and belt for lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "להביא מצנפת ואבנט להרמה"
+       }
+      },
+      {
+       "claim": "the words of Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l36].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'נימא כתנאי' only suggests that the amoraim's dispute matches one of the tannaim, without deciding it, so 'proposal'."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l39].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Dosa: the High Priest's Yom Kippur garments for an ordinary priest",
+     "claims": [
+      {
+       "claim": "Rabbi Dosa says: to include the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי דוסא אומר לרבות בגדי"
+       }
+      },
+      {
+       "claim": "of Yom Kippur, that they are fit for an ordinary priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כהן גדול ביום הכפורים שכשירין לכהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l39].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Dosa says: to include the High Priest's garments of Yom Kippur, that they are fit for an ordinary priest. Rashi: the four white garments, fit for an ordinary priest all year.",
+     "claims": [
+      {
+       "claim": "Rabbi Dosa says: to include the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי דוסא אומר לרבות בגדי"
+       }
+      },
+      {
+       "claim": "of Yom Kippur, that they are fit for an ordinary priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כהן גדול ביום הכפורים שכשירין לכהן"
+       }
+      },
+      {
+       "claim": "Rashi: the four white garments the High Priest used on Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "ארבעה בגדי לבן ששמש בהן כהן גדול"
+       }
+      },
+      {
+       "claim": "fit for an ordinary priest all year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "שכשרין להדיוט כל השנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l39].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Dosa's inclusion differs from Rabbi Yehuda's inclusion (the High Priest's garments, not the mitre and belt), a tannaitic disagreement, so 'dispute'."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l41].label",
+     "class": "SEMANTIC",
+     "value": "Rebbi: two refutations of Rabbi Dosa",
+     "claims": [
+      {
+       "claim": "Rebbi said: two answers on the matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבי שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "one: the High Priest's belt is not the ordinary priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "חדא דאבנטו של כהן גדול לא זה הוא"
+       }
+      },
+      {
+       "claim": "you used for a severe sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "שנשתמשת בהן קדושה חמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l41].text",
+     "class": "SEMANTIC",
+     "value": "Rebbi said: there are two refutations. One, the High Priest's belt is not the ordinary priest's belt (Rashi: his Yom Kippur belt is of fine linen, while the ordinary priest serves only in one of wool and linen). And further, garments you used for a severe sanctity, will you use them for a light sanctity?",
+     "claims": [
+      {
+       "claim": "Rebbi said: two answers on the matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבי שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "one: the High Priest's belt is not the ordinary priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "חדא דאבנטו של כהן גדול לא זה הוא"
+       }
+      },
+      {
+       "claim": "not the belt of an ordinary priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "Rashi: his Yom Kippur belt is of fine linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "שהוא של בוץ"
+       }
+      },
+      {
+       "claim": "the ordinary priest serves only in one of mixed wool and linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "אינו משמש אלא בשל כלאים"
+       }
+      },
+      {
+       "claim": "and further: garments you used for a severe sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ועוד בגדים"
+       }
+      },
+      {
+       "claim": "you used for a severe sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "שנשתמשת בהן קדושה חמורה"
+       }
+      },
+      {
+       "claim": "will you use them for a light sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "בהן קדושה קלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l41].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rebbi gives two answers against Rabbi Dosa's inclusion ('שתי תשובות בדבר'), which is an objection to that opinion."
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l45].label",
+     "class": "SEMANTIC",
+     "value": "Rebbi's own reading begins",
+     "claims": [
+      {
+       "claim": "rather, what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא מה תלמוד לומר ילבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l45].text",
+     "class": "SEMANTIC",
+     "value": "Rather, what does 'he shall put on' teach? The answer is cut off at the foot of the amud and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "rather, what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "the next amud's first word is printed at the foot (catchword), so the answer is not on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "לרבות"
+       }
+      },
+      {
+       "claim": "Rashi's catchword 'to include' is only the start of the next amud",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         65,
+         65
+        ],
+        "quote": "לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-023b-l45].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'אלא מה תלמוד לומר ילבש' is phrased as a question whose answer starts only with the catchword, so 'question'."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced fits: several amoraim, tannaim and verse readings are chained over thirty lines with Rashi needed to follow the derivations."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the verse for lifting the ash names only the tunic and the trousers, does that show lifting is not a service, or were those two named for another reason?",
+     "claims": [
+      {
+       "claim": "the verse for lifting names only the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      },
+      {
+       "claim": "'his linen garment': middo, to his measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו בד מדו כמדתו"
+       }
+      },
+      {
+       "claim": "from where is it that nothing comes before the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין שלא יהא דבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Other garments for carrying out the ash, and is lifting the ash a service?",
+     "claims": [
+      {
+       "claim": "the verse 'and he shall take off ... and put on other garments and carry out'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ופשט ולבש בגדים אחרים והוציא"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "lifting (harama) and the question whether it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A baraita on 'and he shall take off his garments and put on other garments and carry out the ash': one might think that, as on Yom Kippur, he takes off sacred garments and puts on non-sacred ones. But the verse sets the garments he puts on beside those he takes off: as those are sacred garments, so these are sacred garments. 'Other' means lesser than them (Rashi: such as worn ones, since the ash soils them as he carries it outside the camp). Rabbi Eliezer reads 'other ... and carry out' as teaching that blemished priests are fit to carry out the ash. The Gemara explains 'lesser' by the school of Rabbi Yishmael: in clothes in which a servant cooked a pot for his master, he does not mix a cup for his master. Reish Lakish says the dispute over carrying out applies to lifting the ash as well; Rabbi Yochanan says that in lifting all agree it is a service. Reish Lakish's reason: is there any service valid in two garments? (Rashi: the verse for lifting names only 'his linen garment' and 'linen trousers'.) Rabbi Yochanan: the Torah revealed the tunic and trousers, and the same holds for the mitre and belt; the two are named to teach that the tunic is to his measure (middo kemidato) and that nothing comes before the trousers. Reish Lakish learns those two points from the word 'middo' and from 'upon his flesh'. The Gemara proposes that this matches a tannaitic dispute over the extra 'he shall put on': Rabbi Yehuda adds the mitre and belt for lifting; Rabbi Dosa adds that the High Priest's Yom Kippur garments are fit for an ordinary priest. Rebbi gives two refutations of Rabbi Dosa and begins his own reading, which is cut off at the foot of the amud and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the verse 'and he shall take off ... and put on other garments and carry out'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ופשט ולבש בגדים אחרים והוציא"
+       }
+      },
+      {
+       "claim": "I might understand it as on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שומעני כדרך יום הכפורים"
+       }
+      },
+      {
+       "claim": "he takes off sacred garments and puts on non-sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בגדי קודש ולובש בגדי חול"
+       }
+      },
+      {
+       "claim": "it sets the garments he puts on beside those he takes off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בגדים שלובש לבגדים שפושט"
+       }
+      },
+      {
+       "claim": "as there sacred garments, so here sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "Rashi: such as worn ones, or linen that is not bright",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "כגון שחקים או מפשתן שאינו"
+       }
+      },
+      {
+       "claim": "since the ash soils them as he carries it outside the camp",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מלכלכם כשנושאו חוץ למחנה"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רבי אליעזר"
+       }
+      },
+      {
+       "claim": "'other ... and carry out' taught about blemished priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אחרים והוציא לימד על הכהנים בעלי"
+       }
+      },
+      {
+       "claim": "that they are fit to carry out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מומין שכשרין להוציא הדשן"
+       }
+      },
+      {
+       "claim": "as the school of Rabbi Yishmael taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "כדתנא דבי רבי ישמעאל"
+       }
+      },
+      {
+       "claim": "clothes in which he cooked a pot for his master",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בגדים שבשל בהן קדרה"
+       }
+      },
+      {
+       "claim": "he should not mix a cup for his master in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לרבו לא ימזוג בהן כוס לרבו"
+       }
+      },
+      {
+       "claim": "Reish Lakish: as the dispute over carrying out, so over lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      },
+      {
+       "claim": "about lifting all agree it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "Rashi: here only 'his linen garment' and 'linen trousers' are written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "והכא מדו בד"
+       }
+      },
+      {
+       "claim": "and linen trousers is what is written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ומכנסי בד הוא דכתיב"
+       }
+      },
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      },
+      {
+       "claim": "and the belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ואבנט"
+       }
+      },
+      {
+       "claim": "'his linen garment': middo, to his measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו בד מדו כמדתו"
+       }
+      },
+      {
+       "claim": "from where is it that nothing comes before the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין שלא יהא דבר"
+       }
+      },
+      {
+       "claim": "and Reish Lakish?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "וריש לקיש מדו כמדתו"
+       }
+      },
+      {
+       "claim": "learns it from the Merciful One's use of the word middo",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רחמנא בלשון מדו"
+       }
+      },
+      {
+       "claim": "nothing before the trousers he derives from 'upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למכנסים מעל בשרו נפקא"
+       }
+      },
+      {
+       "claim": "shall we say it is like tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נימא כתנאי"
+       }
+      },
+      {
+       "claim": "to include the mitre and belt for lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "להביא מצנפת ואבנט להרמה"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa says: to include the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי דוסא אומר לרבות בגדי"
+       }
+      },
+      {
+       "claim": "of Yom Kippur, that they are fit for an ordinary priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כהן גדול ביום הכפורים שכשירין לכהן"
+       }
+      },
+      {
+       "claim": "Rebbi said: two answers on the matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבי שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "one: the High Priest's belt is not the ordinary priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "חדא דאבנטו של כהן גדול לא זה הוא"
+       }
+      },
+      {
+       "claim": "you used for a severe sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "שנשתמשת בהן קדושה חמורה"
+       }
+      },
+      {
+       "claim": "rather, what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "the next amud's first word is printed at the foot (catchword), so the answer is not on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Lesser than them: the baraita's reading of 'other garments' for carrying out the ash. Rashi: such as worn garments, or linen that is not bright and not costly.",
+     "claims": [
+      {
+       "claim": "'lesser than them' (pechutin mehen)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "the baraita reads 'other garments' for carrying out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "בגדים אחרים והוציא"
+       }
+      },
+      {
+       "claim": "Rashi: such as worn garments, or linen that is not bright",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "כגון שחקים או מפשתן שאינו"
+       }
+      },
+      {
+       "claim": "and whose price is not high",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ואין דמיהם יקרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "פְּחוּתִין מֵהֶן",
+     "claims": [
+      {
+       "claim": "the term pechutin mehen as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "pechutin mehen",
+     "claims": [
+      {
+       "claim": "transliteration of pechutin mehen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Lifting the ash from the altar, as against hotzaa, carrying the ash out of the camp. Reish Lakish and Rabbi Yochanan dispute whether lifting is a service (avoda).",
+     "claims": [
+      {
+       "claim": "lifting (harama) as against carrying out (hotzaa)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      },
+      {
+       "claim": "carrying the ash out of the camp (hotzaa)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אל מחוץ למחנה"
+       }
+      },
+      {
+       "claim": "Reish Lakish's reasoning that lifting is no service: no service is valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: in lifting all agree it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the glossary says lifting the ash is from 'the altar', a detail no line or Rashi entry of this amud states (Rashi 8-9 speaks only of the heap and the carrying out outside the camp); background not shown on the page.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Wording and background only. The summary's phrasing of the school of Rabbi Yishmael's teaching (בגדים שבשל בהן קדרה לרבו לא ימזוג בהן כוס לרבו) gives the school a servant but keeps the teaching's point; the glossary's 'from the altar' for lifting the ash (תרומת הדשן) is background the amud does not state and changes no claim. S3, logged for the next opening."
+     }
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "הֲרָמָה",
+     "claims": [
+      {
+       "claim": "the term harama as printed (in 'dispute about lifting')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחלוקת בהרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "harama",
+     "claims": [
+      {
+       "claim": "transliteration of harama",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחלוקת בהרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Blemished priests. Rabbi Eliezer reads 'other ... and carry out' as teaching that they are fit to carry out the ash.",
+     "claims": [
+      {
+       "claim": "blemished priests",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הכהנים בעלי מומין"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer reads 'other ... and carry out' as teaching this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רבי אליעזר"
+       }
+      },
+      {
+       "claim": "they are fit to carry out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מומין שכשרין להוציא הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "בַּעֲלֵי מוּמִין",
+     "claims": [
+      {
+       "claim": "the term baalei mumin as printed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "בעלי מומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "baalei mumin",
+     "claims": [
+      {
+       "claim": "transliteration of baalei mumin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "בעלי מומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "'His garment' to his measure: the priest's tunic must fit him (Rashi: neither trailing nor raised).",
+     "claims": [
+      {
+       "claim": "'his garment' to his measure (middo kemidato)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו כמדתו"
+       }
+      },
+      {
+       "claim": "the priest's tunic must fit his height",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "כתונת כהנים למדת קומתו"
+       }
+      },
+      {
+       "claim": "neither trailing nor raised",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "לא נגררות ולא מסולקות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "מִדּוֹ כְּמִדָּתוֹ",
+     "claims": [
+      {
+       "claim": "the term middo kemidato as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו כמדתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "middo kemidato",
+     "claims": [
+      {
+       "claim": "transliteration of middo kemidato",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו כמדתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Both amoraim accept the two teachings tied to the verse, the tunic to his measure and nothing before the trousers. What divides them is whether the two garments are named to teach those points, with the mitre and belt implied (Rabbi Yochanan), or are written precisely, so that four are not required (Reish Lakish, as Rashi explains), who then learns the points from the wording.",
+     "claims": [
+      {
+       "claim": "'his linen garment': middo, to his measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו בד מדו כמדתו"
+       }
+      },
+      {
+       "claim": "from where is it that nothing comes before the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין שלא יהא דבר"
+       }
+      },
+      {
+       "claim": "and Reish Lakish?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "וריש לקיש מדו כמדתו"
+       }
+      },
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      },
+      {
+       "claim": "Rashi: Reish Lakish holds they are written precisely, so four are not required",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "דאמר דווקא כתבינהו"
+       }
+      },
+      {
+       "claim": "he derives the two teachings from the wording",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "דאינה צריכה ארבעה נפקא ליה"
+       }
+      },
+      {
+       "claim": "learns it from the Merciful One's use of the word middo",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רחמנא בלשון מדו"
+       }
+      },
+      {
+       "claim": "nothing before the trousers he derives from 'upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למכנסים מעל בשרו נפקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan answers that the Torah revealed the tunic and trousers, and the same holds for the mitre and belt (Rashi: naming them shows lifting is not done in his own non-sacred clothes, and from that you learn it is a service needing the mitre and belt too). The Gemara asks why these two are named, and answers: 'middo' teaches that the tunic is to his measure, and 'linen trousers' is named for the baraita that nothing comes before the trousers, from 'he shall put on upon his flesh'. Reish Lakish derives both points from the Torah's use of the word 'middo' and from 'upon his flesh'. The Gemara then proposes that the amoraim's dispute matches a tannaitic one over the extra 'he shall put on': Rabbi Yehuda adds the mitre and belt for lifting, Rabbi Dosa makes the High Priest's Yom Kippur garments fit for an ordinary priest, and Rebbi refutes Rabbi Dosa twice before beginning his own reading.",
+     "claims": [
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      },
+      {
+       "claim": "Rashi: this teaches it is not valid in his own non-sacred clothes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "כשירה בבגדי חול שלו"
+       }
+      },
+      {
+       "claim": "and you learn on your own that it is a service needing the mitre and belt",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "למד שהיא עבודה וצריכה אף מצנפת"
+       }
+      },
+      {
+       "claim": "and why are these two different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ומאי שנא הני"
+       }
+      },
+      {
+       "claim": "'his linen garment': middo, to his measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מדו בד מדו כמדתו"
+       }
+      },
+      {
+       "claim": "from where is it that nothing comes before the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין שלא יהא דבר"
+       }
+      },
+      {
+       "claim": "as it says 'and linen trousers he shall put on upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ומכנסי בד ילבש"
+       }
+      },
+      {
+       "claim": "and Reish Lakish?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "וריש לקיש מדו כמדתו"
+       }
+      },
+      {
+       "claim": "learns it from the Merciful One's use of the word middo",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רחמנא בלשון מדו"
+       }
+      },
+      {
+       "claim": "nothing before the trousers he derives from 'upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "למכנסים מעל בשרו נפקא"
+       }
+      },
+      {
+       "claim": "shall we say it is like tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נימא כתנאי"
+       }
+      },
+      {
+       "claim": "to include the mitre and belt for lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "להביא מצנפת ואבנט להרמה"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa says: to include the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי דוסא אומר לרבות בגדי"
+       }
+      },
+      {
+       "claim": "Rebbi said: two answers on the matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבי שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "rather, what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא מה תלמוד לומר ילבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The baraita makes the garments for carrying out sacred but lesser, and Rabbi Eliezer lets blemished priests carry out the ash. Reish Lakish says the same dispute applies to lifting the ash, asking whether any service is valid in two garments (Rashi: the verse names only two). Rabbi Yochanan holds that lifting is a service by all accounts, so he must explain why only two garments are named.",
+     "claims": [
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "as there sacred garments, so here sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      },
+      {
+       "claim": "that they are fit to carry out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מומין שכשרין להוציא הדשן"
+       }
+      },
+      {
+       "claim": "Reish Lakish: as the dispute over carrying out, so over lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "Rashi: here only 'his linen garment' and 'linen trousers' are written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "והכא מדו בד"
+       }
+      },
+      {
+       "claim": "about lifting all agree it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What garments does the priest wear to carry the ash out, and does the naming of only two garments for lifting the ash show that lifting is not a service?",
+     "claims": [
+      {
+       "claim": "the verse 'and he shall take off ... and put on other garments and carry out'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ופשט ולבש בגדים אחרים והוציא"
+       }
+      },
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take 'other garments' to mean ordinary clothes. The baraita rejects that: the verse sets the garments he puts on beside those he takes off, so both are sacred garments; 'other' means only lesser than them.",
+     "claims": [
+      {
+       "claim": "I might understand it as on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שומעני כדרך יום הכפורים"
+       }
+      },
+      {
+       "claim": "he takes off sacred garments and puts on non-sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בגדי קודש ולובש בגדי חול"
+       }
+      },
+      {
+       "claim": "it sets the garments he puts on beside those he takes off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בגדים שלובש לבגדים שפושט"
+       }
+      },
+      {
+       "claim": "as there sacred garments, so here sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Other = lesser, not ordinary: no cup for the master in the cooking clothes. Rabbi Eliezer: blemished priests may carry out. Reish Lakish: no service in two garments. Rabbi Yochanan: tunic and trousers named, mitre and belt the same.",
+     "claims": [
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "he should not mix a cup for his master in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לרבו לא ימזוג בהן כוס לרבו"
+       }
+      },
+      {
+       "claim": "that they are fit to carry out the ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מומין שכשרין להוציא הדשן"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Nothing is decided on this amud about lifting the ash. Reish Lakish and Rabbi Yochanan stay divided on whether lifting is a service, and the proposed tannaitic parallel is still being examined when Rebbi's own reading of 'he shall put on' is cut off at the foot of the amud; it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Reish Lakish: as the dispute over carrying out, so over lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      },
+      {
+       "claim": "about lifting all agree it is a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דברי הכל עבודה היא"
+       }
+      },
+      {
+       "claim": "shall we say it is like tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נימא כתנאי"
+       }
+      },
+      {
+       "claim": "rather, what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "the next amud's first word is printed at the foot (catchword), so the answer is not on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The baraita reads 'other garments' as sacred but lesser garments for carrying out the ash. Whether lifting the ash is a service turns, for Reish Lakish and Rabbi Yochanan, on how to read the verse's naming of only the tunic and the trousers.",
+     "claims": [
+      {
+       "claim": "as there sacred garments, so here sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states how the baraita reads a verse and where the two amoraim's reading of the verse's wording differs, an idea rather than a procedure or a ruling, so 'conceptual'."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita rejects that: the verse sets the garments he puts on beside the garments he takes off, so both are sacred garments; 'other' means only lesser than them (פחותין מהן).",
+     "claims": [
+      {
+       "claim": "it sets the garments he puts on beside those he takes off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בגדים שלובש לבגדים שפושט"
+       }
+      },
+      {
+       "claim": "as there sacred garments, so here sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "'Other garments' for carrying out the ash means the priest's own non-sacred clothes.",
+     "claims": [
+      {
+       "claim": "I might understand it as on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שומעני כדרך יום הכפורים"
+       }
+      },
+      {
+       "claim": "he takes off sacred garments and puts on non-sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בגדי קודש ולובש בגדי חול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan says the Torah revealed the tunic and trousers and the same holds for the mitre and belt. It is Reish Lakish who asks whether any service is valid in two garments.",
+     "claims": [
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      },
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan holds the priest lifts the ash in only the tunic and trousers.",
+     "claims": [
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara only proposes ('shall we say') that the dispute is a tannaitic one. Rebbi's own reading is cut off at the foot of the amud, and nothing is decided here.",
+     "claims": [
+      {
+       "claim": "shall we say it is like tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נימא כתנאי"
+       }
+      },
+      {
+       "claim": "rather, what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "the next amud's first word is printed at the foot (catchword), so the answer is not on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The amud decides, through Rabbi Yehuda and Rabbi Dosa, which amora is right.",
+     "claims": [
+      {
+       "claim": "shall we say it is like tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "נימא כתנאי"
+       }
+      },
+      {
+       "claim": "the words of Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי יהודה"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa says: to include the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי דוסא אומר לרבות בגדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The verse 'and he shall take off his garments and put on other garments' sets the garments he puts on beside those he takes off: as those are sacred garments, so these are sacred garments. 'Other' means only lesser than them.",
+     "claims": [
+      {
+       "claim": "the verse says 'and he shall take off his garments and put on other garments'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ופשט את בגדיו ולבש בגדים אחרים"
+       }
+      },
+      {
+       "claim": "it sets the garments he puts on beside those he takes off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בגדים שלובש לבגדים שפושט"
+       }
+      },
+      {
+       "claim": "as there sacred garments, so here sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does the baraita reject reading 'other garments' as non-sacred clothes?",
+     "claims": [
+      {
+       "claim": "I might understand it as on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שומעני כדרך יום הכפורים"
+       }
+      },
+      {
+       "claim": "he takes off sacred garments and puts on non-sacred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בגדי קודש ולובש בגדי חול"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "If lifting were a service, is there any service valid in two garments? (Rashi: the verse for lifting names only 'his linen garment' and 'linen trousers'.)",
+     "claims": [
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "Rashi: here only 'his linen garment' and 'linen trousers' are written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "והכא מדו בד"
+       }
+      },
+      {
+       "claim": "and linen trousers is what is written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ומכנסי בד הוא דכתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What is Reish Lakish's reason that the dispute over carrying out the ash applies to lifting it as well?",
+     "claims": [
+      {
+       "claim": "Reish Lakish: as the dispute over carrying out, so over lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כמחלוקת בהוצאה כך מחלוקת בהרמה"
+       }
+      },
+      {
+       "claim": "Reish Lakish's reason is asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "מאי טעמא דריש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "First, the High Priest's belt is not the ordinary priest's belt (Rashi: his Yom Kippur belt is of fine linen, the ordinary priest's is of wool and linen). Second, garments used for a severe sanctity should not be used for a light sanctity.",
+     "claims": [
+      {
+       "claim": "one: the High Priest's belt is not the ordinary priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "חדא דאבנטו של כהן גדול לא זה הוא"
+       }
+      },
+      {
+       "claim": "Rashi: his Yom Kippur belt is of fine linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "שהוא של בוץ"
+       }
+      },
+      {
+       "claim": "the ordinary priest serves only in one of mixed wool and linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "אינו משמש אלא בשל כלאים"
+       }
+      },
+      {
+       "claim": "you used for a severe sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "שנשתמשת בהן קדושה חמורה"
+       }
+      },
+      {
+       "claim": "will you use them for a light sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "בהן קדושה קלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What two refutations does Rebbi give against Rabbi Dosa?",
+     "claims": [
+      {
+       "claim": "Rebbi said: two answers on the matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבי שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa says: to include the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי דוסא אומר לרבות בגדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Garments for lifting the ash and for carrying it out: both sacred, the second set lesser (Rashi: such as worn ones), like a servant who does not mix his master's cup in the clothes he cooked in",
+     "claims": [
+      {
+       "claim": "as there sacred garments, so here sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "בגדי קודש אף כאן בגדי קודש"
+       }
+      },
+      {
+       "claim": "'other' teaches garments lesser than them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים פחותין מהן"
+       }
+      },
+      {
+       "claim": "Rashi: such as worn ones, or linen that is not bright",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "כגון שחקים או מפשתן שאינו"
+       }
+      },
+      {
+       "claim": "he should not mix a cup for his master in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לרבו לא ימזוג בהן כוס לרבו"
+       }
+      },
+      {
+       "claim": "clothes in which he cooked a pot for his master",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בגדים שבשל בהן קדרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets two sets of garments (taken off, put on) against each other as sacred and lesser, which is a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish against Rabbi Yochanan: two named garments (tunic, trousers) against the same two with the mitre and belt implied",
+     "claims": [
+      {
+       "claim": "if you think it is a service, is there any service valid in two garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יש לך עבודה שכשירה בשני כלים"
+       }
+      },
+      {
+       "claim": "the Merciful One revealed the tunic and the trousers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רחמנא בכתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "and the same holds for the mitre",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "והוא הדין למצנפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two amoraim take opposite positions on the same two named garments, drawn side by side, so 'contrast'."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Readings of the extra 'he shall put on': Rabbi Yehuda (mitre and belt for lifting), Rabbi Dosa (the High Priest's Yom Kippur garments fit for an ordinary priest), Rebbi (two refutations of Rabbi Dosa, his own reading cut off at the foot of the amud)",
+     "claims": [
+      {
+       "claim": "to include the mitre and belt for lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "להביא מצנפת ואבנט להרמה"
+       }
+      },
+      {
+       "claim": "the words of Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי יהודה"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa says: to include the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "רבי דוסא אומר לרבות בגדי"
+       }
+      },
+      {
+       "claim": "of Yom Kippur, that they are fit for an ordinary priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כהן גדול ביום הכפורים שכשירין לכהן"
+       }
+      },
+      {
+       "claim": "Rebbi said: two answers on the matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבי שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "one: the High Priest's belt is not the ordinary priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "חדא דאבנטו של כהן גדול לא זה הוא"
+       }
+      },
+      {
+       "claim": "you used for a severe sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "שנשתמשת בהן קדושה חמורה"
+       }
+      },
+      {
+       "claim": "rather, what does 'he shall put on' teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "the next amud's first word is printed at the foot (catchword), so the answer is not on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element lists the readings of 'he shall put on' one after another (Yehuda, Dosa, Rebbi's refutations, Rebbi's own), an ordered series, so 'sequence'."
+    }
+   ]
+  }
+ ]
+}
