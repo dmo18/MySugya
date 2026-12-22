@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-22b-c2",
+ "daf": "22b",
+ "pageReading": "Line 1 ends Rav Pappa's question with teiku. Lines 2-6 mishna hatzbiu, tanna: put out fingers; why not count them? supports R. Yitzchak who forbids counting Israel, bezek (6). 7-10 Rav Ashi objects, source telaim. 10-14 R. Elazar one lav, Rav Nachman bar Yitzchak two. 14-21 R. Yonatan's contradiction, two answers. 21-25 Shmuel via Rav Nehilai: leader grows rich; perhaps lambs the people's own? rejected. 25-41 R. Mani on Amalek and bat kol, Rav Huna Saul one David two, Nob, Bathsheba, slander, Mefiboshet. 41-44 Saul a year old, Rav Nachman's two dreams and apologies. 44-47 Shmuel: no blemish; 47-49 Rav: forwent honor; R. Yochanan statement cut at foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "supports Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מסייע ליה לרבי יצחק"
+   },
+   "problem": "The statement that counting is forbidden even for a mitzva is R. Yitzchak's, not Rav Nachman bar Yitzchak's.",
+   "fix": "Use R. Yitzchak."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].finalRuling",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דאמר רבי יצחק אסור"
+   },
+   "problem": "Prohibition and the bezek proof are R. Yitzchak's; Rav Nachman bar Yitzchak is the one who says two negative commandments.",
+   "fix": "Name R. Yitzchak in these fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "R. Yitzchak: two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רב נחמן בר יצחק אמר עובר"
+   },
+   "problem": "The two negative commandments are said by Rav Nachman bar Yitzchak, not R. Yitzchak.",
+   "fix": "Rav Nachman bar Yitzchak: two."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "R. Elazar and R. Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רב נחמן בר יצחק אמר עובר"
+   },
+   "problem": "The dispute on the number of negative commandments is R. Elazar against Rav Nachman bar Yitzchak (also in argumentFlow[3].text, glossary[3].en, coreMove).",
+   "fix": "Name Rav Nachman bar Yitzchak."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The Gemara accepts the idea that the lambs were the people's own",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מאי רבותא דמילתא"
+   },
+   "problem": "The Gemara rejects the idea (if so, what is notable?); this also contradicts the topic's resolution and misconceptions.",
+   "fix": "The Gemara raises that possibility and rejects it: if so, what would be notable in the matter?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "רחבעם וירבעם יחלקו את המלכות"
+   },
+   "problem": "Added halachic rule found nowhere on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מפני מה נענש שאול"
+   },
+   "problem": "No ruling of the Rambam appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מפני מה נענש שאול"
+   },
+   "problem": "A halachic bottom line is filled in for an aggadic topic whose resolution says no dispute is decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three apologies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "נעניתי לכם עצמות שאול בן קיש"
+   },
+   "problem": "The Hebrew has two dreams and two apologies, not three.",
+   "fix": "Two terrors and two apologies."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not that line",
+   "quote": "badly for him. Uriah and the incitement - that he was incited",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שהרי מצינו שאול נכשל באחת"
+   },
+   "problem": "The helper English of entries 11 and 14 are exchanged: 11 shows the English of 14 (Uriah and the incitement) and 14 shows the English of 11.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not that line",
+   "quote": "and he said: 'no man shall be put to death this day.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "נענש שאול. לבוא לידי דבר שעליו"
+   },
+   "problem": "Helper English of entries 27 and 34 are exchanged.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not that line",
+   "quote": "Catchword: 'That he does not'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ויתגאו המלכים היוצאים מזרעו"
+   },
+   "problem": "Entry 24 is a real comment line but is given the catchword English; entry 35, the catchword, is given the English of 24.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "the Gemara keeps the count against Nob, Bathsheba and the slander",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "והא איכא נמי מעשה דבת שבע"
+   },
+   "problem": "The Gemara tests the count against these incidents and sets each aside; 'keeps the count against' reads the opposite.",
+   "fix": "the Gemara tests the count against Nob, Bathsheba and the slander",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P5 / layer",
+   "quote": "The Gemara states this side: he reckons them by the junction with the altar's lower floor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בר מאמה יסוד ואמה סובב"
+   },
+   "problem": "The junction wording is Rashi's, not the Gemara's.",
+   "fix": "Credit the junction wording to Rashi.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi 17 links only l34b though it begins the comment lashon hara (l38); not rated"
+ ]
+}

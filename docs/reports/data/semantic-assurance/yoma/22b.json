@@ -1,0 +1,152 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "yoma",
+ "daf": "22b",
+ "candidateFingerprint": "e8387743dd1aade5a11c160e82f4004e87f19372155158efdf3ba1ed96d11d88",
+ "layerFingerprints": {
+  "writeup": "690df8903c2933c32155c5cc0f715e882639e5f805f2a731d97b257b35f248f4",
+  "rashiEn": "9f6314e81eed0c0d8d56e23cdc96c220eda811b389f03a8522be784dc565fa04",
+  "rashiLink": "9ffe6cf346b62dc5015b1100247066e4d18c89e2d785d10568874a152061dfa3",
+  "segmentEn": "e9982a4f8a44d0092eb30f05a1d7aafb6ae3643b19b18d0c70d29456d27254f8",
+  "layout": "94fc9f12692657559855d6252a42ebffa1ef5715834d2ae86826cb06c869e7a4",
+  "rashiHe": "3a0b90885f33f6043bed0ca6af410ae4a2f4f0c09dc6590871ec37ed88699306"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-22b-d1",
+   "contextId": "ad858e9303e65d268",
+   "role": "discovery",
+   "candidateFingerprint": "b31d68f84c020a229cb6064d024f3bfcdd97654c3c06d7c20720f7fef4ad5cdc",
+   "reviewerModel": "opus",
+   "agentId": "ad858e9303e65d268",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 41,
+    "S2": 68,
+    "S3": 6
+   },
+   "evidence": {
+    "findings": "9297e260ab234238cc12e9ea5a89e14e26cb4020288a6bb29d5a67111f248810",
+    "handback": "ffba12435b4ed83eef3705f8cc3e236925d14259b7bb296412a871b84c4310a2",
+    "key": "03146f2d693303b197c128c07fe5a1b1e542d5225ab5858c32839dbb0458c05b"
+   }
+  },
+  {
+   "reviewId": "mc1-22b-d2",
+   "contextId": "af1c52fee3f5d26a1",
+   "role": "discovery",
+   "candidateFingerprint": "b31d68f84c020a229cb6064d024f3bfcdd97654c3c06d7c20720f7fef4ad5cdc",
+   "reviewerModel": "sonnet",
+   "agentId": "af1c52fee3f5d26a1",
+   "seeds": {
+    "planted": 10,
+    "caught": 5
+   },
+   "confirmed": {
+    "S1": 18,
+    "S2": 5,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "b57437bcc98dcc01119d2c2d91e1b68ed9438d0534bd6f8b1b61a93dff8aae14",
+    "handback": "ab1ea72a4fca0609a6639557143866802e721d8427c0381d55733d03339df80d",
+    "key": "c3c88aecb57887bb45a6e7bc79eb2d92adc74c6a7b648430e78be50e3df67b17"
+   }
+  },
+  {
+   "reviewId": "mc1-22b-c1",
+   "contextId": "af036beb874843074",
+   "role": "confirmation",
+   "candidateFingerprint": "e8387743dd1aade5a11c160e82f4004e87f19372155158efdf3ba1ed96d11d88",
+   "reviewerModel": "opus",
+   "agentId": "af036beb874843074",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "86eb14681429051017bc8aed187ae02e2aab0010e5e27c75798c3c771d2b3fbd",
+    "handback": "8c9fde150ac2990ef8a5f32cdda2292b68c43e78fb6bf944b337640b3e6f33c6",
+    "key": "36cdd915ca08ba790410b3fc9e14addd12ee9833bffe9edeed96f6fe02bed1c8"
+   }
+  },
+  {
+   "reviewId": "mc1-22b-c2",
+   "contextId": "a45121cab19e331af",
+   "role": "confirmation",
+   "candidateFingerprint": "e8387743dd1aade5a11c160e82f4004e87f19372155158efdf3ba1ed96d11d88",
+   "reviewerModel": "sonnet",
+   "agentId": "a45121cab19e331af",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "1f328c01c905a3ebb7c47ba39173855a81199764ef4d6f9104e42a9bfb9b2e98",
+    "handback": "17ed705731e5cc645ab0824835db546dbb8b7a3f77ab10194d4ff7b9d69f668e",
+    "key": "40b5c2c2713442dfdc4817ec835490f53a2db210fe761a034d6a2a8b041a5346"
+   }
+  },
+  {
+   "reviewId": "mc1-22b-l1",
+   "contextId": "abf0bbd1f13bb6b9b",
+   "role": "ledger",
+   "candidateFingerprint": "e8387743dd1aade5a11c160e82f4004e87f19372155158efdf3ba1ed96d11d88",
+   "reviewerModel": "sonnet",
+   "agentId": "abf0bbd1f13bb6b9b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "e9a27889bed555f94f739f7e6267e1e2bcaaf8fad982070bbc2f280b5806fc34",
+    "handback": "1a164b8fffd1fa37615badf12860ba15efd1de3ad2b33e37995267d6df913d12"
+   },
+   "ledgerEntries": 256,
+   "ledgerClaims": 697,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "51951268eef17d34400bd47d2af85ab56fed0ef4d4a553b9377b477b29df6d3d",
+ "independentRulingsSha256": "eeb2c2b153daa94ffcbf217b4a83a8013b0e2d02757084af11baa0622cb1e6fe",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 3
+ },
+ "ownerLayerFlags": [
+  "segments[yoma-022b-l38].en: The gloss 'because Ziba's claim was true' is Steinsaltz's own Hebrew ('ela achen emet haya hadavar'). Shmuel's view is stated in Shabbat 56a: David did not accept the slander, he saw conspicuous signs in Mephibosheth (II Sam 19:25) that indicated Ziba was right. Steinsaltz's gloss is a looser summary of that reason; ... Ruled minor after five outside sources; left as is.",
+  "segments[yoma-022b-l42].en: Both additions are plain-text glosses from Steinsaltz's own Hebrew ('vehevin shehu onesh al shezilzel beShaul ... ve'az paseku mimenu hapechadim bachalomotav'). That the dreams stopped after the second apology is implied by the narrative and stated in Soncino's note. 'That night' is a small narrative filler not in the ... Ruled minor after five outside sources; left as is.",
+  "segments[yoma-022b-l44].en: Rashi names only Ruth the Moabite, but Steinsaltz's own Hebrew names both ('Tamar, Rut haMo'aviyah'). Tamar is in David's line through Perez (Genesis 38:29; the genealogy Ruth 4:18-22 begins 'these are the generations of Perez'), and her union with Judah is a standard example of the 'box of creeping things'. The gloss ... Ruled minor after five outside sources; left as is."
+ ],
+ "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
+  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md)."
+ ]
+}

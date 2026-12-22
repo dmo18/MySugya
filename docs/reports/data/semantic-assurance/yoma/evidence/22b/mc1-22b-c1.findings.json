@@ -1,0 +1,141 @@
+{
+  "reviewId": "mc1-22b-c1",
+  "daf": "22b",
+  "pageReading": "L1: end of Rav Pappa's question begun on 22a (or perhaps apart from the cubit of the base and the cubit of the sovev), teiku. L2-3: mishna quoted, ham'muneh says hatzbiu; a tanna: put out fingers for a count. L3-6: why not count them themselves? supports R. Yitzchak: forbidden to count Israel even for a mitzva, vayifkedem b'Bezek (Rashi: potsherds). L7-10: Rav Ashi objects, Bezek may be a town (Adoni-bezek); rather from vayifkedem batla'im (Rashi: lambs from the king's flock). L10-14: R. Elazar: one who counts Israel transgresses a lav (lo yimad); Rav Nachman bar Yitzchak: two lavin (lo yimad v'lo yisafer). L14-21: R. Shmuel bar Nachmani: R. Yonatan contrasts like the sand of the sea with cannot be measured; two answers: will of the Omnipresent or not; Rebbi in the name of Abba Yosei ben Dostai: by man or by Heaven. L21-25: Rav Nehilai bar Idi in Shmuel's name: an appointed parnas grows rich, bezek then tela'im; perhaps theirs? then what is notable. L25-31: R. Mani on vayarev banachal: Saul's argument from eglah arufah, animals, children; bat kol: do not be overly righteous; with Doeg and Nob: do not be overly wicked. L31-34: Rav Huna: Saul one and it counted, David two and it did not; Saul's one is Agag (Nob answered by nichamti on Agag). L34: David's two: Uriah and the incitement. L34-41: Bathsheba punished fourfold; plague not in his body; Bathsheba punished in body (Rav Yehuda in Rav's name: six months tzaraat, Sanhedrin and Shechina left); slander: like Shmuel; even for Rav, punished: Rechavam and Yeravam divide the kingdom. L41-44: Rav Huna: ben shana = no taste of sin; Rav Nachman bar Yitzchak objects, nightmares, two apologies. L44-47: Rav Yehuda in Shmuel's name: Saul's house did not continue because it had no blemish; R. Yochanan in the name of R. Shimon ben Yehotzadak: basket of sheratzim behind a parnas. L47-49: Rav Yehuda in Rav's name: Saul punished because he forwent his honor (verses 1 Sam 10:27, 11:1). L49: R. Yochanan in the name of R. Shimon ben Yehotzadak: any Torah scholar... cut off; L50 catchword. Rashi 1-35 follow these units; Rashi 35 is the catchword.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The Gemara states this side: he reckons them by the junction with the altar's lower floor, apart from the base and the ledge.",
+      "hebrew": {"src": "r", "lines": [1, 1], "quote": "לסמיכת רצפת תחתונה דמזבח נקיט להו"},
+      "problem": "The explanation about the junction with the altar's lower floor is Rashi's (Rashi 1), not words the Gemara states; the Gemara line has only או דילמא בר מאמה יסוד ואמה סובב.",
+      "fix": "Rashi pictures this side: he reckons them by the junction with the altar's lower floor, apart from the base and the ledge."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on an unresolved topic",
+      "quote": "The halacha follows this conclusion: Whether the cubit of the base and the cubit of the ledge are left out of the count is a question this amud leaves standing: teiku.",
+      "hebrew": {"src": "g", "lines": [1, 1], "quote": "ואמה סובב תיקו"},
+      "problem": "The topic ends in teiku and its resolution says unresolved; P3 requires finalRuling to be empty. 'The halacha follows this conclusion' asserts a ruling the page does not give.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].learning.coreMove", "sugyot[1].argumentFlow[3].label", "sugyot[1].argumentFlow[3].text", "sugyot[1].misconceptions[1].correction", "sugyot[1].glossary[3].en"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "Rav Nachman bar Yitzchak: three",
+      "hebrew": {"src": "g", "lines": [13, 14], "quote": "עובר בשני לאוין"},
+      "problem": "Rav Nachman bar Yitzchak says one who counts Israel transgresses two negative commandments (בשני לאוין), not three. The page summary itself says two.",
+      "fix": "Rav Nachman bar Yitzchak: two negative commandments (lo yimad, ve-lo yisafer)."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.resolution", "sugyot[1].quizSeeds[1].question"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "R. Yonatan's contradiction receives three answers",
+      "hebrew": {"src": "g", "lines": [17, 21], "quote": "רבי אמר משום אבא יוסי בן דוסתאי לא קשיא"},
+      "problem": "R. Yonatan's contradiction gets two answers (will of the Omnipresent; human hands or Heaven's), not three. The quiz answer itself lists only two; the quiz question also says 'What three answers'.",
+      "fix": "R. Yonatan's contradiction receives two answers / What two answers resolve..."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S1 wrong number (filed lower, doubt)",
+      "doubt": true,
+      "quote": "The three counting verses about Saul are used twice",
+      "hebrew": {"src": "g", "lines": [23, 24], "quote": "מעיקרא כתיב ויפקדם בבזק ולבסוף כתיב ויפקדם בטלאים"},
+      "problem": "Only two counting verses about Saul appear (bezek and telaim), and the same sentence then names just those two.",
+      "fix": "The two counting verses about Saul are used twice"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text", "sugyot[2].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 added claim beyond the page (later rule), P5",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "אסור למנות את ישראל אפילו לדבר מצוה"},
+      "problem": "Nothing on the page speaks of doubts or of treating them stringently; neither the counting prohibition nor Rav Huna's count of Saul's and David's sins is such a source. The sentence is invented in both takeaways.",
+      "fix": "Delete the sentence from both takeaways."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[3].display.whats", "sugyot[3].learning.coreMove", "sugyot[3].learning.takeaway.text", "sugyot[3].learning.ahaMoment", "sugyot[3].argumentFlow[3].label", "sugyot[3].argumentFlow[3].text", "sugyot[3].misconceptions[0].correction", "sugyot[3].quizSeeds[1].question"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Shmuel said in the name of Rav Yehuda",
+      "hebrew": {"src": "g", "lines": [44, 45], "quote": "אמר רב יהודה אמר שמואל מפני מה לא נמשכה מלכות בית שאול"},
+      "problem": "The statement that Saul's house did not continue because it had no blemish is Shmuel's, reported by Rav Yehuda (Rav Yehuda said that Shmuel said). The topic reverses them ('Shmuel in Rav Yehuda's name', 'Shmuel said in the name of Rav Yehuda') and credits the teaching to Rav Yehuda ('Rav Yehuda says', 'Rav Yehuda's reason', 'Rav Yehuda: no blemish'). The page summary correctly gives it to Shmuel.",
+      "fix": "Rav Yehuda said in the name of Shmuel / Shmuel: no blemish, so no lasting kingdom; Shmuel says / Shmuel's reason."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[3].display.whats", "sugyot[3].argumentFlow[4].text"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Shmuel said in the name of Rav: why was Saul punished?",
+      "hebrew": {"src": "g", "lines": [47, 47], "quote": "אמר רב יהודה אמר רב מפני מה נענש שאול"},
+      "problem": "Rav's statement on why Saul was punished is transmitted by Rav Yehuda, not Shmuel (whats: 'Shmuel in Rav's name'; argumentFlow text: 'Shmuel said in the name of Rav').",
+      "fix": "Rav Yehuda said in the name of Rav: why was Saul punished?"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[2].en", "rashi[14].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something else than the Hebrew (P7), English exchanged between lines",
+      "quote": "badly for him. Uriah and the incitement - that he was incited",
+      "hebrew": {"src": "r", "lines": [2, 2], "quote": "ונימנינהו לדידהו לגלגלותם"},
+      "problem": "Rashi 2 (וסובב שהוא שש קודם לסמיכת גגו: ונימנינהו לדידהו. לגלגלותם) carries the English of Rashi 14, and Rashi 14 (לו לרעה: דאוריה ודהסתה. שהוסת) carries the English of Rashi 2 ('and the surround, which is six... by their heads').",
+      "fix": "Rashi 2: 'and the surround, which is six, before the junction with its roof. And let us count them themselves - by their heads.' Rashi 14: 'badly for him. Uriah and the incitement - that he was incited'."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[6].en", "rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something else than the Hebrew (P7), English exchanged between lines",
+      "quote": "[read] as a question of astonishment; 'give the men, that we may put them to death,'",
+      "hebrew": {"src": "r", "lines": [6, 6], "quote": "כתיב והיה מספר בני ישראל כחול"},
+      "problem": "Rashi 6 (כתיב והיה מספר בני ישראל כחול) carries the English of Rashi 33 (בתמיהה תנו את האנשים ונמיתם), and Rashi 33 carries Rashi 6's English ('It is written, and the number of the children of Israel shall be like the sand of').",
+      "fix": "Rashi 6: 'It is written, and the number of the children of Israel shall be like the sand of'. Rashi 33: '[read] as a question of astonishment; give the men, that we may put them to death,'."
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[9].en", "rashi[35].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something else than the Hebrew (P7), English exchanged between lines",
+      "quote": "Catchword: 'That he does not' - printed at the foot of the page",
+      "hebrew": {"src": "r", "lines": [9, 9], "quote": "כמה סמוך ומובטח ואין צריך לחלות"},
+      "problem": "Rashi 9 (כמה סמוך ומובטח ואין צריך לחלות) is shown as the catchword note, and the catchword Rashi 35 (שאינו) is shown with Rashi 9's English ('How secure and assured...').",
+      "fix": "Rashi 9: 'How secure and assured, and he need not fall ill'. Rashi 35: the catchword note."
+    },
+    {
+      "id": "F12",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-022b-l42].en"],
+      "severity": "S3",
+      "rule": "S3 added gloss not in the Hebrew",
+      "quote": "Subsequently, the nightmares ceased.",
+      "problem": "Sefaria adds that the nightmares ceased; the Hebrew does not say so. It does not contradict the page. Owner layer.",
+      "fix": "Drop the added sentence or mark it as a gloss."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 150, "rashiLinesChecked": 35, "segmentsChecked": 21},
+  "notChecked": ["Segment l38 English gloss 'because Ziba's claim was true' gives a reason for Shmuel's view that this page does not state; whether it matches Shmuel's reason elsewhere cannot be shown from the page.", "Hebrew letters against a printed Vilna were not checked."]
+}
