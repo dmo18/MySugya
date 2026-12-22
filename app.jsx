@@ -116,6 +116,30 @@ function sugyaNavLabel(s) {
   return sugyaNavTitle(s).split(":")[0];
 }
 
+// Numbered sugya buttons that stay under the header, so the reader can see
+// which sugya is on screen and jump to another. Titles show where they fit.
+function SugyaBar({ sugyot, currentIdx }) {
+  if (!sugyot || sugyot.length < 2) return null;
+  return (
+    <nav className="sugya-bar" aria-label="Sugyot on this daf">
+      {sugyot.map((s, i) => (
+        <button
+          key={s.id}
+          type="button"
+          className={"sb-btn" + (i === currentIdx ? " is-active" : "")}
+          onClick={() => document.getElementById(s.id)?.scrollIntoView({ behavior: "smooth" })}
+          title={sugyaNavTitle(s)}
+          aria-label={"Sugya " + (i + 1) + ": " + sugyaNavTitle(s)}
+          aria-current={i === currentIdx ? "true" : undefined}
+        >
+          <span className="sb-num">{i + 1}</span>
+          <span className="sb-label">{sugyaNavLabel(s)}</span>
+        </button>
+      ))}
+    </nav>
+  );
+}
+
 function SugyaTimeline({ sugyot, currentIdx }) {
   if (!sugyot?.length) return null;
   return (
@@ -214,7 +238,7 @@ function Chrome({ daf, perek, hasPrev, hasNext, onPrev, onNext, isBookmarked, on
           </button>
           <button className="chrome-daf" onClick={onJump} title="Pick a daf (⌘K)" aria-label="Open daf picker">
             <div className="chrome-daf-id">
-              <span>{daf}</span>
+              <span>{TRACTATE_META.title} {daf}</span>
               <span className="chrome-daf-he" lang="he" translate="no" dir="rtl">{gemaraId(daf)}</span>
             </div>
             <span className="chrome-perek-name">Perek {perek.n} · {perek.name_en}</span>
@@ -233,7 +257,7 @@ function Chrome({ daf, perek, hasPrev, hasNext, onPrev, onNext, isBookmarked, on
           >
             {isBookmarked ? <Icons.BookmarkFilled/> : <Icons.Bookmark/>}
           </button>
-          <button className="icon-btn" onClick={onTweaks} title="Open Tweaks" aria-label="Open tweaks settings">
+          <button className="icon-btn" onClick={onTweaks} title="Display settings" aria-label="Open display settings">
             <Icons.Settings/>
           </button>
         </div>
@@ -867,6 +891,18 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
   const heRaw = stripHtml(line.he);
   const heText = showNekudot ? heRaw : stripNekudot(heRaw);
   const hasVilna = line.vilna_line != null;
+  // Beside the English when it is shown, on its own row when it is hidden.
+  const rashiBadge = hasRashi ? (
+    <button
+      type="button"
+      className="rashi-badge"
+      onClick={onRashiToggle}
+      aria-pressed={rashiActive}
+      title={rashiActive ? "Hide Rashi for this line" : "Show Rashi for this line"}
+    >
+      <span className="rashi-badge-he" lang="he" translate="no">רש״י</span> Rashi
+    </button>
+  ) : null;
   return (
     <div className="line" data-kind={line.kind} data-has-rashi={hasRashi ? "1" : "0"} data-gemara-line-id={line.id}>
       <span className="line-marker" aria-hidden="true"/>
@@ -910,18 +946,10 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
               ⚠ Sources differ
             </span>
           )}
-          {hasRashi && (
-            <button
-              className="rashi-badge"
-              onClick={onRashiToggle}
-              aria-pressed={rashiActive}
-              title="Show Rashi for this line"
-            >
-              ᾨ Rashi
-            </button>
-          )}
+          {rashiBadge}
         </p>
       )}
+      {showEnglish === false && rashiBadge && <p className="line-en">{rashiBadge}</p>}
     </div>
   );
 }
@@ -931,11 +959,18 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
 // in square letters with Rashi beside it in Rashi script, each row one
 // printed line. English sits where the page prints Tosafot (out of scope).
 // =============================================================================
-function ViewSwitch({ pageView, onChange }) {
+function ViewSwitch({ pageView, onChange, allRashi, onAllRashi }) {
   return (
+    <div className="view-controls">
     <div className="view-switch" role="group" aria-label="Page layout">
       <button type="button" className="view-switch-btn" aria-pressed={!pageView} onClick={() => onChange(false)}>Study view</button>
       <button type="button" className="view-switch-btn" aria-pressed={pageView} onClick={() => onChange(true)}>Vilna page</button>
+    </div>
+    {!pageView && (
+      <button type="button" className="all-rashi-btn" aria-pressed={allRashi} onClick={() => onAllRashi(!allRashi)}>
+        {allRashi ? "Hide all Rashi" : "Show all Rashi"}
+      </button>
+    )}
     </div>
   );
 }
@@ -1834,7 +1869,17 @@ function StudyPanel({ sugya, title }) {
 // SUGYA
 // =============================================================================
 function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLineId, vilnaPlace }) {
+  // One Rashi is open at a time, unless the reader asked for all of them:
+  // then every Rashi starts open and each button closes its own.
+  const allRashi = !!tweaks.allRashi;
   const [activeRashiLine, setActiveRashiLine] = useState(null);
+  const [closedRashi, setClosedRashi] = useState([]);
+  useEffect(() => { setClosedRashi([]); setActiveRashiLine(null); }, [allRashi]);
+  const rashiOpen = id => (allRashi ? !closedRashi.includes(id) : activeRashiLine === id);
+  const toggleRashi = id => {
+    if (allRashi) setClosedRashi(ids => (ids.includes(id) ? ids.filter(x => x !== id) : [...ids, id]));
+    else setActiveRashiLine(cur => (cur === id ? null : id));
+  };
 
   const display  = sugya.display  || {};
   const learning = sugya.learning || null;
@@ -1907,7 +1952,6 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLine
             // boundary entry declares no target so it renders nowhere.
             const linkedRashiEntries = line.id ? linkedRashiMap?.get(line.id) : null;
             const hasRashi = (linkedRashiEntries?.length ?? 0) > 0;
-            const toggleKey = line.id;
 
             return (
               <div key={i}>
@@ -1918,12 +1962,12 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLine
                   showEnglish={tweaks.showEnglish}
                   boldLiteral={tweaks.boldLiteral}
                   hasRashi={hasRashi}
-                  onRashiToggle={() => setActiveRashiLine(activeRashiLine === toggleKey ? null : toggleKey)}
-                  rashiActive={activeRashiLine === toggleKey}
+                  onRashiToggle={() => toggleRashi(line.id)}
+                  rashiActive={rashiOpen(line.id)}
                   note={untranslatedLineNote(line, !!lastLineId && line.id === lastLineId)}
                   vilnaPlace={vilnaPlace}
                 />
-                {linkedRashiEntries && activeRashiLine === line.id && (
+                {linkedRashiEntries && rashiOpen(line.id) && (
                   <RashiPassages rashiLines={rashiLines} lineId={line.id}
                     nekudot={tweaks.nekudot} showEnglish={tweaks.showEnglish} />
                 )}
@@ -2262,8 +2306,7 @@ function JumpModal({ open, onClose, currentDaf, bookmarks, completed, onSelect }
     return DAF_INDEX.filter(d => {
       return d.id.toLowerCase().includes(Q)
           || d.topic.toLowerCase().includes(Q)
-          || ("perek " + d.perek).includes(Q)
-          || (d.status === "rich" && "rich".includes(Q));
+          || ("perek " + d.perek).includes(Q);
     });
   }, [q]);
 
@@ -2311,8 +2354,8 @@ function JumpModal({ open, onClose, currentDaf, bookmarks, completed, onSelect }
             ref={inputRef}
             value={q}
             onChange={e => { setQ(e.target.value); setFocusIdx(0); }}
-            placeholder="Jump to daf — type number, topic, or 'rich'…"
-            aria-label="Search daf by number, topic, or content type"
+            placeholder="Daf number or topic"
+            aria-label="Search daf by number or topic"
           />
           <span className="esc">esc</span>
         </div>
@@ -2338,7 +2381,6 @@ function JumpModal({ open, onClose, currentDaf, bookmarks, completed, onSelect }
                       <span className="n">{TRACTATE_META.title} {d.id} <span className="n-he" lang="he" translate="no" dir="rtl">{gemaraId(d.id)}</span></span>
                       <span className="t">{d.topic}</span>
                       <span className="badges">
-                        {d.status === "rich" && <span className="badge rich">RICH</span>}
                         {isBm && <span className="badge bm">★</span>}
                         {isDone && <span className="badge done">✓</span>}
                       </span>
@@ -2384,14 +2426,17 @@ function sugyaIdFromHash(daf) {
   return sugyot.some(s => s.id === id) ? id : null;
 }
 
-function syncUrlDaf(daf) {
+// `push` adds a step to the browser history, so Back returns to the daf the
+// reader came from; without it the current entry is only corrected.
+function syncUrlDaf(daf, push = false) {
   const url = new URL(window.location.href);
   url.searchParams.set("module", TRACTATE_META.id);
   url.searchParams.set("daf", daf);
   // Drop a sugya hash left over from another daf, so the URL never points
   // at a sugya that is not on the page.
   if (url.hash && !sugyaIdFromHash(daf)) url.hash = "";
-  history.replaceState({}, "", url);
+  if (push) history.pushState({}, "", url);
+  else history.replaceState({}, "", url);
 }
 
 function App() {
@@ -2424,7 +2469,8 @@ function App() {
       setScrollPct(max > 0 ? window.scrollY / max : 0);
       const els = document.querySelectorAll(".sugya[id]");
       let best = 0;
-      els.forEach((el, i) => { if (el.getBoundingClientRect().top <= 120) best = i; });
+      // Just past .sugya's scroll-margin-top (120px), so a jump lands on its own sugya.
+      els.forEach((el, i) => { if (el.getBoundingClientRect().top <= 124) best = i; });
       setCurrentSugyaIdx(best);
     };
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -2501,16 +2547,29 @@ function App() {
   const toggleBookmark = () => setBookmarks(bs => bs.includes(currentDaf) ? bs.filter(x => x !== currentDaf) : [...bs, currentDaf]);
   const toggleCompleted = () => setCompleted(cs => cs.includes(currentDaf) ? cs.filter(x => x !== currentDaf) : [...cs, currentDaf]);
 
-  const goPrev = useCallback(() => {
+  // Every move to another daf is one history step.
+  const onSelect = (id) => {
+    const next = normalizeDaf(id);
+    if (next !== currentDaf) { syncUrlDaf(next, true); setCurrentDaf(next); }
+    window.scrollTo({top: 0, behavior: "auto"});
+  };
+  const goPrev = () => {
     const i = dafIdx(currentDaf);
-    if (i > 0) { setCurrentDaf(DAF_INDEX[i - 1].id); window.scrollTo({top: 0, behavior: "auto"}); }
-  }, [currentDaf]);
-  const goNext = useCallback(() => {
+    if (i > 0) onSelect(DAF_INDEX[i - 1].id);
+  };
+  const goNext = () => {
     const i = dafIdx(currentDaf);
-    if (i < DAF_INDEX.length - 1) { setCurrentDaf(DAF_INDEX[i + 1].id); window.scrollTo({top: 0, behavior: "auto"}); }
-  }, [currentDaf]);
-
-  const onSelect = (id) => { setCurrentDaf(normalizeDaf(id)); window.scrollTo({top: 0, behavior: "auto"}); };
+    if (i < DAF_INDEX.length - 1) onSelect(DAF_INDEX[i + 1].id);
+  };
+  // Back and Forward: the URL already names the daf to show.
+  useEffect(() => {
+    const onPop = () => {
+      const daf = initialDafFromUrl();
+      if (daf) { setJumpOpen(false); setCurrentDaf(daf); }
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
 
   const linkedRashiMap = useMemo(() => {
     return groupRashiByLinkedId(content?.rashiLines);
@@ -2548,6 +2607,7 @@ function App() {
         showGaugeBar={tweaks.gaugeBar}
       />
 
+      {tweaks.sugyaBar && !tweaks.timeline && !tweaks.pageView && <SugyaBar sugyot={content?.sugyot} currentIdx={currentSugyaIdx}/>}
       {tweaks.timeline && <SugyaTimeline sugyot={content?.sugyot} currentIdx={currentSugyaIdx}/>}
 
       <main className="daf" key={currentDaf}>
@@ -2564,7 +2624,8 @@ function App() {
               isCompleted={isCompleted}
               onComplete={toggleCompleted}
             />
-            <ViewSwitch pageView={!!tweaks.pageView} onChange={v => setTweak("pageView", v)}/>
+            <ViewSwitch pageView={!!tweaks.pageView} onChange={v => setTweak("pageView", v)}
+              allRashi={!!tweaks.allRashi} onAllRashi={v => setTweak("allRashi", v)}/>
             {tweaks.pageView ? (
               <VilnaPage
                 daf={currentDaf}
@@ -2619,6 +2680,8 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "pageView": false,
   "printWording": true,
   "tosafot": true,
+  "allRashi": false,
+  "sugyaBar": true,
   "gaugeBar": false,
   "timeline": false,
   "pipDots": false,
@@ -2628,7 +2691,7 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
 function MySugyaTweaksPanel({ tweaks, setTweak }) {
   const reset = () => setTweak(TWEAK_DEFAULTS);
   return (
-    <TweaksPanel title={TRACTATE_META.title + " · Tweaks"}>
+    <TweaksPanel title="Display settings">
       <TweakSection label="Typography">
         <TweakSlider
           label="Hebrew size"
@@ -2645,20 +2708,22 @@ function MySugyaTweaksPanel({ tweaks, setTweak }) {
       </TweakSection>
 
       <TweakSection label="Reading aids">
-        <TweakToggle label="English (elucidated)" value={tweaks.showEnglish} onChange={v => setTweak("showEnglish", v)}/>
+        <TweakToggle label="English" value={tweaks.showEnglish} onChange={v => setTweak("showEnglish", v)}/>
         {tweaks.showEnglish && (
-          <TweakToggle label="Bold literal text" value={tweaks.boldLiteral} onChange={v => setTweak("boldLiteral", v)}/>
+          <TweakToggle label="Bold the literal words" value={tweaks.boldLiteral} onChange={v => setTweak("boldLiteral", v)}/>
         )}
         <TweakToggle label="Nekudot (vowel marks)" value={tweaks.nekudot} onChange={v => setTweak("nekudot", v)}/>
+        <TweakToggle label="Show all Rashi" value={!!tweaks.allRashi} onChange={v => setTweak("allRashi", v)}/>
         <TweakToggle label="Vilna line numbers" value={tweaks.vilnaLines} onChange={v => setTweak("vilnaLines", v)}/>
         <TweakToggle label="Vilna page view" value={!!tweaks.pageView} onChange={v => setTweak("pageView", v)}/>
       </TweakSection>
 
-      <TweakSection label="Position indicators">
-        <TweakToggle label="Gauge bar" value={tweaks.gaugeBar} onChange={v => setTweak("gaugeBar", v)}/>
-        <TweakToggle label="Timeline strip" value={tweaks.timeline} onChange={v => setTweak("timeline", v)}/>
-        <TweakToggle label="Pip dots" value={tweaks.pipDots} onChange={v => setTweak("pipDots", v)}/>
-        <TweakToggle label="Bottom dock" value={tweaks.bottomDock} onChange={v => setTweak("bottomDock", v)}/>
+      <TweakSection label="Show my place">
+        <TweakToggle label="Sugya buttons under the header" value={tweaks.sugyaBar} onChange={v => setTweak("sugyaBar", v)}/>
+        <TweakToggle label="Progress bar" value={tweaks.gaugeBar} onChange={v => setTweak("gaugeBar", v)}/>
+        <TweakToggle label="Sugya titles strip" value={tweaks.timeline} onChange={v => setTweak("timeline", v)}/>
+        <TweakToggle label="Dots at the side" value={tweaks.pipDots} onChange={v => setTweak("pipDots", v)}/>
+        <TweakToggle label="Sugya buttons at the bottom" value={tweaks.bottomDock} onChange={v => setTweak("bottomDock", v)}/>
       </TweakSection>
 
       <TweakSection label="Reset">
@@ -3613,7 +3678,7 @@ function HelpOverlay({ open, onClose }) {
           <li><strong>Read side by side.</strong> Hebrew with nekudot and elucidated English. Tap a line's Rashi button to open Rashi inline beneath it.</li>
           <li><strong>Follow the argument.</strong> Each sugya is mapped into its moves - question, proof, objection, resolution.</li>
           <li><strong>Track your place.</strong> Bookmark, mark complete, and resume where you left off - saved on your device.</li>
-          <li><strong>Tune the page.</strong> Open Tweaks (⚙) inside a daf for font sizes, reading aids, and position indicators.</li>
+          <li><strong>Tune the page.</strong> Open Display settings (⚙) inside a daf for text sizes, reading aids, and ways to see your place.</li>
         </ul>
         <p className="help-foot">
           Because this is an early release, some daf are still being enriched and details may change.

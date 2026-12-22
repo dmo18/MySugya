@@ -260,6 +260,7 @@ body::before {
 }
 @media (max-width: 480px) {
   .brand-name { display: none; }
+  .chrome .brand-beta { display: none; }
 }
 
 /* center: ← daf info → */
@@ -352,6 +353,30 @@ body::before {
 .amud-gauge { position: absolute; bottom: 0; left: 0; right: 0; height: 3px; pointer-events: none; background: var(--rule); }
 .amud-gauge-fill { height: 100%; background: var(--accent); transition: width 120ms linear; will-change: width; }
 
+/* Numbered sugya buttons, sticky below the header */
+.sugya-bar {
+  position: sticky; top: 52px; z-index: 29;
+  display: flex; justify-content: center; gap: 6px;
+  padding: 6px 12px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--rule);
+}
+.sb-btn {
+  display: flex; align-items: center; justify-content: center; gap: 7px;
+  flex: 1 1 0; min-width: 0; max-width: 220px; height: 34px; padding: 0 10px;
+  border: 1px solid var(--rule-strong); border-radius: 9px;
+  background: var(--bg-card); color: var(--ink-soft);
+  font-size: 12px;
+}
+.sb-btn:hover { background: var(--tint-strong); }
+.sb-btn.is-active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.sb-num { font-weight: 700; font-size: 13px; }
+.sb-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 720px) {
+  .sugya-bar { top: 48px; }
+  .sb-label { display: none; }
+}
+
 /* Timeline strip — sticky below chrome */
 .sugya-timeline {
   position: sticky;
@@ -423,7 +448,7 @@ body::before {
 .dock-label { font-size: 9px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 
 @media print {
-  .amud-gauge, .sugya-timeline, .pip-dots, .bottom-dock { display: none; }
+  .amud-gauge, .sugya-bar, .sugya-timeline, .pip-dots, .bottom-dock { display: none; }
 }
 
 /* ============================================
@@ -784,9 +809,15 @@ body::before {
 .line[data-kind="mishna"] .line-tag { color: var(--ink); }
 
 /* ----- VIEW SWITCH ----- */
+.view-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 28px; }
+.all-rashi-btn {
+  min-height: 38px; padding: 0 14px;
+  border: 1px solid var(--accent); border-radius: 999px;
+  color: var(--accent); font-size: 13px; font-weight: 600;
+}
+.all-rashi-btn[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
 .view-switch {
   display: inline-flex;
-  margin: 0 0 28px;
   border: 1px solid var(--rule-strong);
   border-radius: 999px;
   padding: 3px;
@@ -1047,20 +1078,25 @@ body::before {
 .rashi-badge {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  font-family: var(--ff-mono);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  gap: 6px;
+  min-height: 36px;
+  font-family: var(--ff-sans);
+  font-size: 13px;
+  font-weight: 600;
   color: var(--accent);
   background: none;
   border: 1px solid var(--accent);
-  padding: 3px 8px;
-  border-radius: 4px;
+  padding: 0 12px;
+  border-radius: 8px;
   cursor: pointer;
-  transition: all 0.15s;
-  margin-left: 6px;
-  vertical-align: 1px;
+  transition: background 0.15s, color 0.15s;
+  margin: 4px 0 4px 6px;
+  vertical-align: middle;
+}
+.rashi-badge-he { font-family: var(--ff-hebrew); font-size: 15px; }
+/* Keyboard hints mean nothing on a phone. */
+@media (hover: none) and (pointer: coarse) {
+  .modal-search .esc, .cmd-kbd, .cmd-trigger-kbd, .chrome-jump kbd { display: none; }
 }
 
 .rashi-badge:hover {
@@ -1956,7 +1992,6 @@ body::before {
   color: var(--bg);
   opacity: 0.85;
 }
-.modal-row .badge.rich { background: var(--accent); opacity: 1; }
 .modal-row .badge.bm   { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
 .modal-row .badge.done { background: transparent; color: var(--ink-mute); border: 1px solid var(--rule-strong); }
 
