@@ -1,0 +1,314 @@
+{
+ "reviewId": "mc1-29a-d2",
+ "daf": "29a",
+ "pageReading": "Lines 1-5: mnemonics that thoughts of sin, the end of summer, winter fever and relearning old material are worse than their counterparts. 6-8: R. Abbahu gives Rabbi's reason that dawn light diffuses, from the hind of the dawn (Ps 22). 9-15: R. Zeira (hind: always beloved) and R. Asi (dawn: end of all miracles); objection Hanukkah, answered 'we speak of what was given to be written'. 15-18: challenge for the view Esther was not written; answered by R. Binyamin bar Yefet in R. Elazar's name (prayer of the righteous like a hind, 18-23). 24-27: Gemara asks when the tamid was slaughtered (mishna); rest of year no, Yom Kippur no moonlight; answered 'this is what it means'. 28-31: father of R. Avin baraita: night pinching and handful are burned; granted the bird, but the handful? Line 32 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "to slaughter the daily-offering after immersion; when did this mistake occur? If we say during the rest",
+   "problem": "Rashi 5 (heat of summer that passed over them) carries the English of Rashi 45 (slaughter the tamid after immersion, when did the mistake occur), and Rashi 45 carries the summer-heat English of Rashi 5.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "בחום הקיץ שעבר עליו תמיד מתחמם"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "bring the High Priest down on Yom Kippur to the Hall of Immersion in the morning. Not this alone - not the offering alone",
+   "problem": "Rashi 44 (on the day they erred and slaughtered the tamid at night) shows the English of Rashi 52 (they brought the High Priest down on Yom Kippur in the morning; not this alone), and Rashi 52 shows Rashi 44's English.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "וביום שטעו לשחוט את התמיד בלילה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "says it renders the hands pure",
+   "problem": "Rashi says the Scroll of Esther renders the hands impure (מטמאה), the English says pure; the next line says 'does not render the hands impure'.",
+   "fix": "there is one who says it renders the hands impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "דאמר מטמאה את הידים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / invented content",
+   "quote": "Rabbi Abbahu derives from Psalm 22 that Esther is compared to the morning star ... R. Abbahu: the netz hachama (morning star's light) is stronger and more intense than moonlight",
+   "problem": "R. Abbahu on this page only gives the reason for Rabbi's statement that sunlight diffuses, from 'hind of the dawn' (lines 6-8). The Esther comparisons belong to R. Zeira (hind) and R. Asi (dawn), lines 9-15. Abbahu is not said to derive anything about Esther, nor that the sun's light is stronger than moonlight.",
+   "fix": "Abbahu: Rabbi's reason is that, as a hind's antlers branch out, so dawn light spreads; R. Zeira and R. Asi then explain why Esther is likened to the hind and to the dawn.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "מ\"ט דרבי דכתיב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false answer",
+   "quote": "Purim was the last miracle performed for all Jews everywhere ... Hanukkah affected only Jews in Eretz Yisrael",
+   "problem": "The Gemara's answer to Hanukkah is that 'we say' it of miracles for which permission was given to be written (in Scripture). No universal versus Eretz Yisrael distinction is on the page. The Gemara then asks about the view that Esther was not given to be written and answers with R. Binyamin bar Yefet (prayer of the righteous), which the topic omits.",
+   "fix": "The last miracle for which permission was given to be written; for the view that Esther was not, the Gemara re-reads the hind as the prayer of the righteous (R. Binyamin bar Yefet, R. Elazar).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ניתנה לכתוב קא אמרינן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "An unrelated general rule (doubt treated stringently) is attributed to this sugya in both ahaMoments and in the first takeaway, and the 'messianic dawn/redemption' framing appears nowhere in the Hebrew.",
+   "fix": "Delete the doubt-rule sentence and the messianic wording.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "אסתר סוף כל הנסים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No Rambam or ruling appears on these lines; both 'whats' notes add it.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אף שחר זה מפציע לכאן ולכאן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "glossary[2].en",
+    "sugyot[0].display.title",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].topicTags[1]",
+    "sugyot[0].visualizableElements[1].item",
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 mistranslation beyond the page",
+   "quote": "the morning star's light, which the Gemara considers stronger and more dangerous than moonlight",
+   "problem": "The Gemara likens Esther to שחר, the dawn (end of the night); no star and no 'netz hachama' (sunrise) appears, and no comparison of light strength or danger. The glossary also defines netz hachama as the morning star's light, which is wrong in itself.",
+   "fix": "Use 'dawn' throughout; define netz hachama as sunrise, or drop the entries.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "למה נמשלה אסתר לשחר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong move",
+   "quote": "The mishna addresses the confusion incident: what is the ruling when the tamid is slaughtered before dawn?",
+   "problem": "The Gemara asks WHEN the incident happened (אימת), testing the rest of the year and Yom Kippur; no ruling is asked for. The tension adds that Yom Kippur 'could carry different stakes', which the page does not say.",
+   "fix": "The Gemara asks when the incident occurred: not the rest of the year (the High Priest would not be needed), not Yom Kippur (no moonlight).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אימת אילימא בשאר ימות השנה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason / baraita content missed",
+   "quote": "the daytime requirement is absolute",
+   "problem": "R. Avin's father's baraita says even the pinching of a bird and the taking of the handful at night are burned; the topic instead says he states that a pre-dawn tamid is invalid and gives an absolute 'daytime requirement' as the reason, which no line states. The step omits the baraita's actual content.",
+   "fix": "Report the baraita as written (night pinching and handful are burned) and drop the reason.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מליקת העוף וקמיצת מנחה בלילה תשרף"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].finalRuling",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P3 unresolved sugya presented as decided",
+   "quote": "The halacha is settled",
+   "problem": "The topic ends mid-question (granted for the bird, but why should the handful be burned?), yet the resolution says the halacha is settled and gives a bottom line.",
+   "fix": "State that the page ends with the question on the handful; empty finalRuling.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "בשלמא עולת העוף מאי דהוה הוה אלא קומץ"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 self-contradiction",
+   "quote": "The tamid offering is valid - pre-dawn slaughter disqualifies the offering entirely.",
+   "problem": "The answer says valid and disqualified in the same sentence; the baraita says the offering is burned.",
+   "fix": "The tamid is invalid (burned).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מליקת העוף וקמיצת מנחה בלילה תשרף"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].he",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1]"
+   ],
+   "severity": "S3",
+   "rule": "P4 / P16 loose wording",
+   "quote": "apropos the dawn theme of the previous page",
+   "problem": "Hint is not a question and names the previous page (P16 placing only); glossary uses מחשבת עבירה, not the page's הרהורי עבירה; four maxims (also end of summer, relearning) are cut to three; memory anchor adds 'most intense right before the end'.",
+   "fix": "Reword in one pass later."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "minor",
+   "quote": "occurred on a regular weekday",
+   "problem": "The Gemara says the rest of the days of the year, not a weekday; the reasoning for excluding Yom Kippur is left out.",
+   "fix": "Say rest of the year."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "relatedSugyot ids and sugya ids on other pages",
+  "Psalm and Isaiah verse numbers beyond Rashi's own citations"
+ ]
+}
