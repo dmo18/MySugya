@@ -149,7 +149,8 @@ rewrites `VERSION`, `package.json`, `package-lock.json`,
 every other open PR stale. Recipe:
 
 1. `git fetch origin main && git merge origin/main`.
-2. Conflicts in `VERSION`, `package.json`, `package-lock.json`,
+2. If your PR also changes npm scripts, put them back into `package.json`
+   after this step. Conflicts in `VERSION`, `package.json`, `package-lock.json`,
    `docs/rashi-audit-backlog.md`: take main's side, set `VERSION` to main's
    value plus one, run `python3 scripts/sync_version.py`.
 3. Conflict in `.worker-manifest.json` or `.semantic-repair-manifest.json`:
