@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-28a-c4",
+ "daf": "28a",
+ "pageReading": "Lines 1-5: the Gemara, inside the later version of R. Zeira's objection, raises limbs and fats (answer: end of the day service) and removal of the ashes (start of the day service; R. Yochanan on hand sanctification), ends 'kashya', then 'rather, this is how it was stated'. Rashi deletes this exchange. Lines 5-7: R. Asi in R. Yochanan's name: a non-priest who arranged the two logs is liable, a complete service. Lines 7-11: Rava: then require a lottery; baraita says the ash remover also arranges the logs; Rava means a lottery of its own; 'as we said'. Lines 11-14: is lottery only where a non-priest is liable? slaughter; it starts the day service. Lines 14-18: is lottery only for complete services? limbs (end of day service), ashes (because of the incident); Rashi deletes this. Lines 18-21: Mar Zutra or R. Ashi: support from the Mishnah naming only the time of slaughter. Lines 21-22: rejected, it teaches what has no remedy. Line 23 chapter end. Lines 24-31 Mishnah: looking for dawn, barkai, Matya b. Shmuel, moonlight mistake; 30-33 High Priest to immersion and the Temple rule. Line 34 Gemara catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a non-priest who arranged the two logs is exempt",
+   "problem": "The Hebrew says the non-priest is liable, not exempt.",
+   "fix": "a non-priest who arranged the two logs is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "זר שסידר שני גזירי עצים חייב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is valid for a non-priest",
+   "problem": "Rashi's corrected reading asks about a service that is followed by another and is invalid for a non-priest.",
+   "fix": "is invalid for a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "שיש אחריה עבודה ופסולה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and yet is valid",
+   "problem": "ופסולה means invalid (unfit).",
+   "fix": "a service that is followed by another service and yet is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "שיש אחריה עבודה ופסולה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "What Mishnah does the Gemara cite",
+   "problem": "The source cited against Rava is a baraita (והתניא), not a Mishnah.",
+   "fix": "What baraita does the Gemara cite",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "והתניא מי שזכה בתרומת הדשן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita names slaughter, not logs",
+   "problem": "The text that names the time of slaughter and not of the logs is the Mishnah, not the baraita.",
+   "fix": "Mishnah names slaughter, not logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "צאו וראו אם הגיע זמן השחיטה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling on this discussion, so the bottom line invents one.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תקנתא קתני הך דאית לה תקנתא לא קתני"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תקנתא קתני הך דאית לה תקנתא לא קתני"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page says nothing about doubt or a rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תקנתא קתני הך דאית לה תקנתא לא קתני"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the ground (Nazir 54b), since one who needs",
+   "problem": "The English belongs to another line; this line quotes the question whether a complete service requires a lottery.",
+   "fix": "'Does this mean that a complete service requires a lottery,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "למימרא דעבודה תמה בעי פייס"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "'Does this mean that a complete service requires a lottery,'",
+   "problem": "The English belongs to another line; this line says the ground (Nazir 54b), since one who needs.",
+   "fix": "the ground (Nazir 54b), since one who needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "לפי שהצריך"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and the language of covering is like 'a tree that covers'",
+   "problem": "The English belongs to another line; this line cites Leviticus 19, 'on the day of your sacrifice', and opens the next comment.",
+   "fix": "(Leviticus 19), 'on the day of your sacrifice.' The one who sees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ביום זבחכם: הרואה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "(Leviticus 19), 'on the day of your sacrifice.' The one who sees",
+   "problem": "The English belongs to another line; this line explains the word for covering by a tree that covers.",
+   "fix": "and the word meisech is like 'a tree that covers over'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ולשון מיסך כמו אילן המיסך"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[8].links",
+    "rashi[9].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-028a-l11",
+   "problem": "Rashi deletes only the second question (lines 14 to 18, complete service requires a lottery), but the comment is also shown under the first question (lines 11 to 14, about a non-priest's death liability), suggesting that one is deleted too.",
+   "fix": "Link rashi 8 and 9 to yoma-028a-l14 only.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כו' עד משום מעשה שהיה לא גרסינן"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud named outside background",
+   "quote": "(continued from 27b)",
+   "problem": "The summary mentions the previous amud outside the background item; it only places the text.",
+   "fix": "Drop '(continued from 27b)'."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Cross references outside the page (Leviticus 19, Ezekiel 21, Psalms 77, I Samuel 24, Nazir 54b) were checked from memory only.",
+  "The related sugya id on 27b could not be opened."
+ ]
+}

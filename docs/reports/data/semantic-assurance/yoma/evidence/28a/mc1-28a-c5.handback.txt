@@ -1,0 +1,5 @@
+I reviewed Yoma 28a from the packet alone: all 34 Vilna lines, the 11 segments with their shown English, all 45 Rashi lines, and every write-up field, source link and line range.
+Findings are in /tmp/rv/mc1-28a-c5/findings.json, and reviewer_selfcheck.py reports that the form checks pass.
+S1 findings: Rava and Rav Ashi are swapped through the whole topic; the helper English of Rashi 6/22, 7/34 and 13/30 is swapped; and Rashi 24 and argumentFlow[9] both say the slaughter is "valid" at night, where Rashi has פסולה (invalid).
+S2 findings: argumentFlow[7] says "baraita" where the source is the Mishnah, the takeaway adds a "later practice" sentence, ahaMoment adds a general rule about doubt, and finalRuling holds a ruling the page does not state (P3). I found no problems in the shown Sefaria English, the source links or the line ranges.
+mc1-28a-c5: S1=6 S2=4 S3=0

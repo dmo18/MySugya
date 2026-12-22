@@ -1,0 +1,191 @@
+{
+ "reviewId": "mc1-28a-c2",
+ "daf": "28a",
+ "pageReading": "Lines 1-5: second version of Rabbi Zeira's objection continues: limbs and fats are end of day service, removal of ashes start of day service (R. Yochanan, sanctified hands); 'rather, difficult'. Lines 5-7: if stated, R. Asi in R. Yochanan: non-priest who arranges two logs is liable, complete service. 7-10: Rava objects, should need lottery; baraita whoever won ashes wins the logs; Rava meant separate lottery, 'as we said'. 11-17: two 'is that to say' questions (slaughter; limbs and fats; ashes, because of the incident). 18-22: Mar Zutra or Rav Ashi: Mishnah says time of slaughter, not logs; rejected: teaches what has no remedy. 23: end of chapter. 24-33 Mishnah: appointed one sends to see; barkai; Matya ben Shmuel Hebron; moonlight; High Priest to immersion; rule of covering feet and urinating. 34: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "If a non-priest is exempt for arranging the two logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "זר שסידר שני גזירי עצים"
+   },
+   "problem": "The ruling makes a non-priest liable (חייב), not exempt.",
+   "fix": "If a non-priest is liable for arranging the two logs because it is a complete service, why is there no lottery for it by itself, ..."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "זה הכלל היה במקדש"
+   },
+   "problem": "The page states no rule that a doubt is treated stringently; the Mishnah's rule is about immersion and sanctification of hands and feet.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "the baraita teaches the one that has no remedy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "תקנתא קתני הך דאית"
+   },
+   "problem": "The Mishnah (אמר להם הממונה), not a baraita, is the text said to teach the one without a remedy.",
+   "fix": "the Mishnah teaches the one that has no remedy"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "it does, by the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "והתניא מי שזכה בתרומת הדשן"
+   },
+   "problem": "The proof that there is a lottery is a baraita, not the Mishnah.",
+   "fix": "it does, by a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "is followed by another service and is valid for a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אחריה עבודה ופסולה"
+   },
+   "problem": "Rashi's text reads that the service is invalid (ופסולה) for a non-priest; also contradicts prerequisiteKnowledge.",
+   "fix": "is followed by another service and is invalid for a non-priest"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is exempt, because it is followed by the arranging of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "חייב עליה משום"
+   },
+   "problem": "Hebrew says liable (חייב); English says exempt, reversing Rav and Levi's reason.",
+   "fix": "is liable, because it is followed by the arranging of"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[29].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 English not of its line",
+   "quote": "it is at Hebron - until the brightness is seen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "זה שעלה לגג"
+   },
+   "problem": "English of entries 26 and 29 is swapped: 26 shows the translation of 'that is in Hebron. Until the brightness is seen', 29 shows 'the one who sees ... Barkai'.",
+   "fix": "Swap the two English lines.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[35].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 English not of its line",
+   "quote": "place of burning - when they realized it had been slaughtered at night.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "כשהבינו שנשחט בלילה"
+   },
+   "problem": "English of entries 31 and 35 is swapped: 31 (Gemara, why they needed this) shows the burning-place text, 35 shows 'in the Gemara. Why did they need this'.",
+   "fix": "Swap the two English lines.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "הך דאית לה תקנתא"
+   },
+   "problem": "The topic is analytical and unresolved in parts; no halachic ruling is stated in its lines.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Sefaria English checked against Hebrew only for speakers, bold and verses; no errors found"
+ ]
+}

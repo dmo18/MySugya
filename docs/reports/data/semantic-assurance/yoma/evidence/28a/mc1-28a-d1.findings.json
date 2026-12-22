@@ -1,0 +1,516 @@
+{
+ "reviewId": "mc1-28a-d1",
+ "daf": "28a",
+ "pageReading": "Lines 1-5: continuation of Rabbi Zeira's objection from 27b: what of the limbs and fats (end of the day service), what of the removal of the ashes (start of the day service, Rabbi Yochanan on sanctifying hands); so it is difficult. Rashi 1-6: this version is not read here; read 'is there a service followed by another and invalid by a non-priest'. L5-7: Rather, Rabbi Asi citing Rabbi Yochanan: a non-priest who arranged the two logs is liable, since it is a complete service. L7-10: Rava objects: then it should need a lottery; the Gemara: it has one (baraita: who won the ashes wins the two logs); Rava meant its own lottery; answer: as we said. L11-14: complete service with death penalty needs a lottery? slaughter: it is the start of the day service. L14-18: complete service needs lottery, service followed by another not? limbs: end of service; ashes: because of the incident (Rashi 8-9: not read). L18-22: Mar Zutra or Rav Ashi: we learned it too: mishnah asks time of slaughter, not of the logs (so a night service, Rashi 10-18); rejected: it names what has no remedy. L23 hadran (end of chapter 2). L24-33 Mishnah: the appointed one sends to see if the time of slaughter came; observer says barkai; Matya ben Shmuel: 'has the whole east lit up to Hebron?' 'yes'; reason: once moonlight was mistaken for dawn, the tamid was slaughtered and burned. They took the High Priest to the house of immersion; rule: covering the feet requires immersion, urinating requires sanctification of hands and feet. L34 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong direction",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "זר שסידר שני גזירי עצים"
+   },
+   "problem": "The ruling that arranging the logs is a complete service for which a non-priest is liable is Rabbi Asi citing Rabbi Yochanan (l6-7). Rava only objects to it (l7-8, 'if so it should require a lottery') and his clarification (l10) is that it should have its own lottery; he never states or defends the complete-service classification.",
+   "fix": "Attribute the complete-service ruling to Rabbi Asi in the name of Rabbi Yochanan; Rava objects that it should then have its own lottery, and the Gemara answers 'as we said' (it was joined to the removal of the ashes)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "שני גזירי עצים"
+   },
+   "problem": "The page speaks of the two logs (שני גזירי עצים), not three; the summary, memory anchor and bottom line of the same screen say two.",
+   "fix": "two-log placement / the two logs"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Parva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הורידו כ\"ג לבית הטבילה"
+   },
+   "problem": "The Mishnah says the High Priest was taken down to the house of immersion (בית הטבילה). The Parva chamber is not named on this page, so locating the first immersion there rests on text outside the page.",
+   "fix": "the house of immersion (beit hatevilah)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong reason",
+   "quote": "simply because slaughter is the first temple task listed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הך דלית לה"
+   },
+   "problem": "The Gemara's rejection (l20-22) says the mishnah names slaughter because it has no remedy if done at night, while arranging the logs can be undone and redone; nothing says slaughter is mentioned because it is listed first. The step also omits that this rejects Mar Zutra (or Rav Ashi)'s proof.",
+   "fix": "Mar Zutra (or Rav Ashi) cites the mishnah, which asks about the time of slaughter and not of arranging the logs, as proof that the logs are a night service; the Gemara rejects it: the mishnah names the act that cannot be fixed if done too early, not one that can be fixed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "עצמה כדאמרינן"
+   },
+   "problem": "Nothing on the page speaks of later practice; the added sentence goes beyond the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "חייב הואיל ועבודה תמה היא"
+   },
+   "problem": "The page cites no later codifier; the Rambam claim is beyond the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The Yom Kippur avodah begins at dawn with the High Priest's first immersion.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "זר שסידר שני גזירי עצים"
+   },
+   "problem": "The bottom line is not named as any source's ruling, and its second sentence is a ruling the write-up derives itself: the Mishnah rules on checking the time of slaughter and on immersion after covering the feet, not that the avodah begins with the first immersion.",
+   "fix": "Rabbi Asi in the name of Rabbi Yochanan: a non-priest who arranged the two logs is liable, since it is a complete service. Mishnah: whoever covers his feet requires immersion, and whoever urinates requires sanctification of hands and feet."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "but no lottery needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מי שזכה בתרומת הדשן יזכה"
+   },
+   "problem": "The baraita (l9-10) says the one who won the removal of the ashes also wins the arranging of the two logs, so it is assigned by a lottery; it only lacks a separate lottery of its own. 'No lottery needed' says the opposite.",
+   "fix": "but no separate lottery of its own (it goes with the ashes lottery)"
+  },
+  {
+   "id": "F9",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Yoma.28a.1",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רבא אלא מעתה תבעי פייס"
+   },
+   "problem": "Rava's objection is at 28a.3 (l7-8). 28a.1 (l1-5) is the continuation of Rabbi Zeira's objection (limbs and fats, removal of the ashes).",
+   "fix": "Yoma.28a.3"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading premise",
+   "quote": "valid when done by a priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "זר שסידר שני גזירי עצים"
+   },
+   "problem": "The premise Rava attacks is that a non-priest who arranges the logs is liable to death because it is a complete service, not that it is valid when a priest does it.",
+   "fix": "a complete service for which a non-priest is liable",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong person acted on",
+   "quote": "Priests are taken to the Hall of Immersion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הורידו כ\"ג לבית הטבילה"
+   },
+   "problem": "The Mishnah says they took the High Priest down to the house of immersion, not that priests are taken there.",
+   "fix": "They take the High Priest down to the house of immersion",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "The sanctifying of hands and feet - from the basin.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     44
+    ],
+    "quote": "בעבודה שאין אחריה עבודה"
+   },
+   "problem": "Rashi 3 is about a service not followed by another service and the flow of the earlier version; Rashi 44 is 'sanctifying hands and feet - from the basin'. The English of the two lines is swapped.",
+   "fix": "rashi[3]: 'about a service not followed by another service; and due to the flow of the earlier version's recitation'; rashi[44]: 'The sanctifying of hands and feet - from the basin.'"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "and his body covers his feet, and likewise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     41
+    ],
+    "quote": "עד משום מעשה שהיה לא גרסינן"
+   },
+   "problem": "Rashi 9 says 'etc. through because of an incident, we do not read'; Rashi 41 says 'and covers his feet with his body, and likewise'. The English is swapped.",
+   "fix": "rashi[9]: 'etc., through because of an incident that occurred - we do not read this.'; rashi[41]: 'and his body covers his feet, and likewise'"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "And they thought - and reckoned. And they took it out to the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     34
+    ],
+    "quote": "התמיד כלומר אם האיר המזרח"
+   },
+   "problem": "Rashi 23 is 'the daily offering, meaning whether the east has lit up'; Rashi 34 is 'And they thought - and reckoned. And they took it out to the'. Swapped.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "was a cave, and Saul came in to cover his feet.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     43
+    ],
+    "quote": "מערה ויבא שאול להסך את רגליו"
+   },
+   "problem": "Rashi 30 is 'as far as Hebron. And he says to them yes - explained'; Rashi 43 is 'was a cave, and Saul came in to cover his feet'. Swapped.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and yet is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "עבודה ופסולה"
+   },
+   "problem": "ופסולה בזר means it is invalid when done by a non-priest, not valid.",
+   "fix": "and yet is invalid"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "חייב עליה"
+   },
+   "problem": "Rashi says services for which a non-priest is liable (חייב), not exempt.",
+   "fix": "is liable"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for the slaughtering is valid at night",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שהשחיטה פסולה בלילה"
+   },
+   "problem": "פסולה means invalid; slaughter at night is invalid, as the verse 'on the day of your sacrifice' shows.",
+   "fix": "for the slaughtering is invalid at night"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong added verse number",
+   "quote": "21:33",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "למען היות לה ברק"
+   },
+   "problem": "The phrase 'that it may have brightness' (למען היה לה ברק) is Ezekiel 21:15; 21:33 reads 'למען ברק' without 'היה לה'. The added verse number is wrong.",
+   "fix": "Ezekiel 21:15 (or just chapter 21 as Rashi prints)",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028a-l30].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara comments:",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-028a-l30",
+    "quote": "זֶה הַכְּלָל הָיָה בַּמִּקְדָּשׁ"
+   },
+   "problem": "Lines 30-33 are the Mishnah (it continues to the end of the Mishnah at l33, with the Gemara catchword at l34). The rule about covering the feet is the Mishnah's, not a Gemara comment.",
+   "fix": "Delete 'The Gemara comments:' (or 'The mishna continues:')."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "a distinction the Yom Kippur narrative immediately puts to use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר  להם הממונה"
+   },
+   "problem": "The Mishnah that follows does not use the complete-service distinction; this is the write-up's own inference.",
+   "fix": "Drop the link to the Yom Kippur narrative."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Gemara does not explain here why the lottery requirement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "עצמה כדאמרינן"
+   },
+   "problem": "The Gemara answers Rava with כדאמרינן, pointing to the reason given earlier; it is a reference, not a silence.",
+   "fix": "Note that the Gemara answers 'as we said' and refers back to the earlier reason."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Mishna referenced to explain R. Yochanan's framing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "והרי תרומת הדשן"
+   },
+   "problem": "The flow skips the opening lines 1-5 (the limbs and fats, the removal of the ashes, 'it is difficult'), the follow-up lottery questions of l11-18 (slaughter, limbs), and does not name Mar Zutra or Rav Ashi as the one citing the mishnah.",
+   "fix": "Add steps for l1-5 and l11-18 and name Mar Zutra (or Rav Ashi)."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Once confirmed, the Yom Kippur avodah begins.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "זמן השחיטה"
+   },
+   "problem": "The Mishnah says the check is for the time of slaughter of the daily offering; it adds the moonlight incident as the reason. 'The Yom Kippur avodah begins' is the write-up's framing.",
+   "fix": "Once confirmed, the daily offering may be slaughtered; the check exists because once moonlight was mistaken for dawn."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 38,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether the Sefaria intro gloss in segment l01 about Rabbi Zeira's equation matches Rabbi Zeira's wording on 27b could not be checked beyond the context lines given.",
+  "display.hint is not phrased as a question (an app contract, not a standard finding)."
+ ]
+}
