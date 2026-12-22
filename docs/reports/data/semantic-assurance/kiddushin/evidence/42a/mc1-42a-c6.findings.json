@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-42a-c6",
+ "daf": "42a",
+ "pageReading": "L1-5: (opening mid-teaching) the verse 'the whole assembly shall slaughter' shows all Israel may fulfill with one pesach; where is agency for offerings? L5-6: from the same verse; rejected, he is a partner. L6-11: from 'each man a lamb'; partner there too; two verses, so apply to a non-partner. L11-13: needed for R. Yitzchak (man not minor acquires); that is from 'each man by his eating'. L13-15: needed for slaughtering for an individual; he holds one does not. L16-20: Rav Giddel/Rav: agency from 'one prince'; rejected, minors. L20-26: rather Rava b. R. Huna: acting for benefit in absence; rejected, also disadvantage (hill/valley). L27-32: rather court appoints steward for orphans, to disadvantage in order to benefit. L32-37: R. Nachman/Shmuel: grown orphans may protest; R. Nachman himself: may not, else what is the court's power. L37-41: challenge to R. Nachman from the mishna of judges' appraisal (RSBG uses the reasoning; R. Nachman rules like the Sages). L41: not difficult; L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Shmuel, in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "א\"ר נחמן אמר שמואל"
+   },
+   "problem": "The topic exchanges Shmuel and Rav Nachman: Rav Nachman reports Shmuel that the orphans can protest, Rav Nachman's own view is that they cannot, the Gemara challenges Rav Nachman, and Rav Huna bar Chinnana quotes Rav Nachman on the halakha.",
+   "fix": "Swap the two names throughout: Rav Nachman in the name of Shmuel (they can protest); Rav Nachman's own view (they cannot); the challenge and the ruling like the Sages are Rav Nachman's."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The amud opens with the Mishnah that the whole assembly of Israel shall slaughter the korban pesach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שנא' ושחטו אותו כל קהל עדת ישראל"
+   },
+   "problem": "The words are a verse introduced by shene'emar, not a Mishnah.",
+   "fix": "The amud opens with the verse that the whole assembly of Israel shall slaughter the korban pesach."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אין שוחטין את הפסח על היחיד"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "א\"כ תרי קראי למה לי"
+   },
+   "problem": "The Gemara asks why two verses are needed, and only two verses with 'a man' are in play.",
+   "fix": "Two verses (label: Why have two verses?; text: why are two verses needed?; blocker: there are two verses with the words 'a man')."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A verse that is not needed for the case it describes can be applied to a case it does not describe.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תניהו ענין להיכא דלא שייך"
+   },
+   "problem": "The page states no halakhic ruling; this is an analytic derivation turned into a bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "It accepts that reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והא קטנים לאו בני שליחות נינהו"
+   },
+   "problem": "The Gemara rejects the agency reading because minors cannot have agents.",
+   "fix": "It rejects that reading, because the tribe included minors, and minors are not capable of agency."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rava bar Rav Huna, citing Rav Giddel in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "לחוב אמאי אלא לחוב ע\"מ לזכות"
+   },
+   "problem": "The question 'to their disadvantage, why?' and its answer are the Gemara's analysis of the statement, not words of Rava bar Rav Huna.",
+   "fix": "Gemara (explaining Rav's teaching as reported by Rava bar Rav Huna)",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "for an communal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "על היחיד"
+   },
+   "problem": "היחיד is an individual, the opposite of communal.",
+   "fix": "\"One does not slaughter the korban pesach for an individual\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "they were absent; and since the inheritance of the land is a benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "יקח איש ומינה ילפינן"
+   },
+   "problem": "This line carries the English of Rashi line 25.",
+   "fix": "takes a wife\", and from this we learn (Bava Metzia 71b)"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "takes a wife\", and from this we learn (Bava Metzia 71b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "וכיון דנחלת הארץ זכות"
+   },
+   "problem": "This line carries the English of Rashi line 21.",
+   "fix": "they were as if absent; and since the inheritance of the land is a benefit"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "the court is forbidden to do",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "מחמת זכות רשאין"
+   },
+   "problem": "רשאין means permitted, not forbidden.",
+   "fix": "the court is permitted to do even a disadvantage that comes because of a benefit,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The previous amud (41b) is not in the packet, so the speaker Rabbi Yonatan and the 41b background could not be checked against it."
+ ]
+}

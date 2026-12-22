@@ -1,0 +1,6 @@
+1. Entries filled: 205 of 205 (93 / 61 / 51 across s01, s02, s03), with dafEndState (COMPLETE, COMPLETE, MID_SENTENCE) and all 16 sweep categories per topic, none found true. File: /tmp/mc/42a/mc1-42a-l3/ledger.json
+2. Claims quoted: 346. The checker reported no quote problems.
+3. Defects recorded: S1 0, S2 0, S3 2, both under P13 (naming the kind of continuation). They are dafLevel.summary ("the explanation follows on the next amud") and s03 relatedSugyot[0].reason ("It gives the explanation that this amud leaves for the next one").
+4. Checker result: FAIL, only because of those two S3 defects (the summary one is repeated under each topic). Each needs a repair or a lead ruling; I wrote none.
+5. Not checked: the packet has no 41b lines (previousAmudLines is empty), so the name Rabbi Yonatan (s01 step-01 speaker, prerequisiteKnowledge[0]) and that item's account of the 41b discussion could not be checked against Hebrew. Both are noted on their entries, not recorded as defects. I did not audit the Rashi English, Sefaria English or layout as layers of their own.
+mc1-42a-l3
