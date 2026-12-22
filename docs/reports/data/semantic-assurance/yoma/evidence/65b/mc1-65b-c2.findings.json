@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-65b-c2",
+ "daf": "65b",
+ "pageReading": "65b lines 1-5: Rava (continuing from 65a): communal offerings differ, per R. Tavi in R. Yoshiya's name, verse 'olat chodesh bechodsho', bring from the new contribution. 5-7: this works for the goat, not the bull; decree bull because of goat; 'should they die for a decree?' 7-11: also the rule is only a mitzva (R. Yehuda in Shmuel's name). 11-13: R. Zeira: lottery does not carry over a year; redraw lots? decree lest they say it does. 14-16: works for goat not bull; decree; die for a decree? 16-19: Rabbis before Abaye: owner died; works for bull not goat; decree; die for a decree? 19-21: rather, year passed; that is no decree but the case itself; 21: answered per Rabbi. 22-24: baraita: Rabbi 365 solar days, Sages twelve months day to day; 25 catchword; baraita continues on 66a. Left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (verse credited to a Mishnah)",
+   "quote": "the Mishnah says 'this is the burnt-offering of each month in its month'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר קרא זאת עולת חדש"
+   },
+   "problem": "The words quoted are a verse (אמר קרא), not a Mishnah.",
+   "fix": "the verse says 'this is the burnt-offering of each month in its month'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Rabbi and the Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "הא תינח שעיר פר מאי איכא"
+   },
+   "problem": "Lines 14-16 are the anonymous Gemara's challenge and answer; no baraita, Rabbi or Sages speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (communal/individual)",
+   "quote": "it is a mitzva to bring individual offerings on the first of Nisan from the new",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "קרבנות צבור הבאין באחד"
+   },
+   "problem": "Shmuel speaks of communal offerings, not individual ones.",
+   "fix": "it is a mitzva to bring communal offerings that come on the first of Nisan from the new"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "גזירה היא גופה חטאת"
+   },
+   "problem": "The topic states no ruling and is unresolved on this amud; the field asserts a halacha and fills it with the write-up's own takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     19
+    ],
+    "quote": "אמרוה רבנן קמיה דאביי"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about a general rule of stringency in doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the amud ends before the Mishnah brought for it is finished",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "דתניא שנה תמימה"
+   },
+   "problem": "The source brought for Rabbi is a baraita (דתניא), not a Mishnah.",
+   "fix": "the amud ends before the baraita brought for it is finished"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "all sin-offering goats are valid after a year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "שפסולין לאחר שנה"
+   },
+   "problem": "Rashi says all sin-offering goats are invalid after a year.",
+   "fix": "all sin-offering goats are invalid after a year"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing meaning (P7)",
+   "quote": "and not dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "מצוה היא. ולא עיכוב"
+   },
+   "problem": "ולא עיכוב means it is not indispensable; 'not dispensable' says the opposite.",
+   "fix": "and not indispensable."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "this comes to include the goat of the prince. And we object: 'A decree?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "ומשום גזירה ימותו"
+   },
+   "problem": "The English belongs to another line (entry 24).",
+   "fix": "'And on account of a decree should they die?' - said in astonishment: it should suffice if"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "'And on account of a decree they should die' - said in astonishment: it should suffice",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לרבות שעיר נשיא"
+   },
+   "problem": "The English belongs to another line (entry 10).",
+   "fix": "this comes to include the goat of the prince. And we object: 'A decree?"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "the solar year exceeds it. 'As it was taught:'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "משום חטאת שמתו בעליה"
+   },
+   "problem": "The English belongs to another line (entry 34).",
+   "fix": "that they graze. 'On account of a sin-offering whose owner died' -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "that they graze. 'On account of a sin-offering whose owner died' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ששנת החמה יתירה עליה"
+   },
+   "problem": "The English belongs to another line (entry 11).",
+   "fix": "the solar year exceeds it. 'As it was taught:'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 135,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Rosh Hashanah 7a and Torat Kohanim citations were not checked beyond what the Rashi on this page says"
+ ]
+}

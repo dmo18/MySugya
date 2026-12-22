@@ -1,0 +1,392 @@
+{
+ "reviewId": "mc1-57a-c3",
+ "daf": "57a",
+ "pageReading": "Lines 1-4: the speaker begun on 56b (a Sadducee) tells Rabbi Hanina 'now you are certainly impure' (Lam 1:9); he answers from Lev 16:16 that the Presence rests among them even when impure. Lines 4-5: can what is learned by hekkesh teach by hekkesh? 5-6: first answer, from it and something else, not a hekkesh. 6-8: that suits only one opinion. 8-9: second answer, places are learned from each other. 9-10: third answer, outside from inside at one time. So three answers, two of them for the opinion that it is a hekkesh. 10-11: he sprinkles opposite the curtain, not on it. 11-15: R. Elazar b. R. Yosei saw drops of the Yom Kippur bull and goat in Rome; perhaps other offerings? He saw they were in order. 15-18: the like was learned of the communal bull; if they touched, they touched. 18-22: R. Elazar b. R. Yosei again, of communal bull and idolatry goats; they were not in order. 22-24: mixed bloods, Rava: one set counts for both. 24-30: R. Yirmeya objects, goat's above precedes bull's below. 30-32: R. Yirmeya: a full set for each. 33-36: mixed in the last sprinklings, Rav Pappa: seven below for both, then one above for the goat. 36-40: Rava objects, goat's below precedes its above. 41: catchword; the last case is left open here.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yirmeya son of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר ר' אלעזר בר' יוסי"
+   },
+   "problem": "The one who saw the curtain in Rome is Rabbi Elazar son of Rabbi Yosei (lines 11-12 and 18), not Rabbi Yirmeya. The page summary names him correctly.",
+   "fix": "Rabbi Elazar son of Rabbi Yosei"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמרוה קמיה דרבי ירמיה"
+   },
+   "problem": "The one who objects to Rava's single set and requires a full set for each animal is Rabbi Yirmeya (lines 25 and 30), not Rabbi Elazar.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it adds three more answers ... the other three are given for the one who says it is ... it gives three other answers ... What three answers does the Gemara give for the one who says it is a hekkesh?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "מקומות הוא דגמרי מהדדי אי בעית אימא חוץ מבפנים בחדא זימנא גמר"
+   },
+   "problem": "For the one who says it is a hekkesh the Gemara gives two answers (the places; outside from inside at one time). There are three answers in all, not three more after the first.",
+   "fix": "two more answers / the other two / two other answers / What two answers"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi's three steps",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "חוזרין ומלמדין מתנות שבפנים על מתנות הפרוכת בהיקש"
+   },
+   "problem": "Rashi describes two steps: the animals learn from each other inside, then the inside teaches the curtain. The item itself lists only two.",
+   "fix": "Rashi's two steps"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "וכי דבר הלמד בהיקש חוזר ומלמד בהיקש"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency; the discussion is only about teaching from one hekkesh to another.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "even when they are pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אפילו בזמן שהן טמאין שכינה שרויה ביניהן"
+   },
+   "problem": "The verse teaches that the Divine Presence rests among them even when they are impure.",
+   "fix": "even when they are impure"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "והתורה אמרה תן למעלה ואחר כך למטה"
+   },
+   "problem": "The page says nothing about later practice, and the amud ends with the case still open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "והתורה אמרה תן למעלה ואחר כך למטה אלא"
+   },
+   "problem": "The page states no halachic conclusion. The field puts two objections together as a ruling, while the last case is cut off without an answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The bull for a individual error",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "דפר העלם דבר של צבור"
+   },
+   "problem": "The Hebrew says של צבור, of the community, not of an individual.",
+   "fix": "The bull for a communal error"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "you are certainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ודאי טמאים אתון"
+   },
+   "problem": "Rashi says you are certainly impure.",
+   "fix": "you are certainly impure"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and along with them also what it learned by analogy. And what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "במתנות הקודש: ואי בעית אימא חוץ"
+   },
+   "problem": "This English translates Rashi line 37, not line 31.",
+   "fix": "regarding the sprinklings of the Holy [the innermost place]. 'And if you wish, say: outside"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "regarding the sprinklings of the Holy [the innermost place]. 'And if you wish, say: outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "ועמהם אף מה שלמד בהיקש והיכי"
+   },
+   "problem": "This English translates Rashi line 31, not line 37.",
+   "fix": "and along with them also what it learned by analogy. And what"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in Babylonia, which is submerged/low-lying. 'But he is giving the goat's above-sprinkling' - since he gives one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "מפנים בחד זימנא גמר. אי נמי"
+   },
+   "problem": "This English translates Rashi line 54, not line 32.",
+   "fix": "was learned from inside at one time.' Or alternatively,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "was learned from inside at one time.' Or alternatively,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "בבבל שהיא מצולה: הא קא יהיב למעלה דשעיר"
+   },
+   "problem": "This English translates Rashi line 32, not line 54.",
+   "fix": "in Babylonia, which is low-lying. 'But he is giving the goat's above-sprinkling' - since he gives one"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l08].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Rashi",
+   "quote": "The <i>halakha</i> of the blood of the bull was not derived from that of the goat",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-057a-l08",
+    "quote": "מְקוֹמוֹת הוּא דְּגָמְרִי\nמֵהֲדָדֵי"
+   },
+   "problem": "The gloss denies that the bull was learned from the goat. Rashi on these words (lines 21-23) says that in the first hekkesh the animals did learn from each other; the point is that the second hekkesh compares only places. It also conflicts with the shown English of l04.",
+   "fix": "The first comparison derived the animals from each other; the second compares only the locations.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "was not a proper inference by verbal analogy",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-057a-l05",
+    "quote": "וְלָא הָוֵי הֶיקֵּשׁ"
+   },
+   "problem": "The Hebrew speaks of hekkesh, juxtaposition. Verbal analogy is the usual name of a different method, gezera shava.",
+   "fix": "was not a proper inference by juxtaposition"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss against Rashi",
+   "quote": "before he finished all the sprinklings",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-057a-l22",
+    "quote": "נִתְעָרְבוּ\nלוֹ דָּמִים בְּדָמִים"
+   },
+   "problem": "Rashi (line 53) places this case before he had given any of the blood inside, not merely before he finished.",
+   "fix": "before he performed any of the sprinklings",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss not in the Hebrew or Rashi",
+   "quote": "that he performs in the Sanctuary",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-057a-l33",
+    "quote": "בְּמַתָּנוֹת הָאַחֲרוֹנוֹת"
+   },
+   "problem": "Neither the Hebrew nor Rashi (line 56: after he gave one above from the bull) limits the last sprinklings to those in the Sanctuary.",
+   "fix": "during the final presentations, i.e., after he sprinkled once upward from the bull",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 339,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: no print in the packet.",
+  "The Zevachim and Me'ilah passages Rashi cites: not in the packet.",
+  "No argumentFlow step has a speaker field, so speakers were checked in labels and texts."
+ ]
+}

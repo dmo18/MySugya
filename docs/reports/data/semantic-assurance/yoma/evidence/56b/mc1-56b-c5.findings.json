@@ -1,0 +1,319 @@
+{
+ "reviewId": "mc1-56b-c5",
+ "daf": "56b",
+ "pageReading": "Lines 1-2: R. Yehuda, R. Yosei and R. Shimon prohibit (continuing R. Meir's ruling at the end of 56a); the Gemara infers no breira. 2-5: rejected, perhaps the reason there is that the skin may burst; R. Meir answers 'when it bursts'. 5-9: instead from Ayo: R. Yehuda says one may not condition on two matters; one sage east or west works, here and here does not. 9-11: why is east or west better, there is no breira there too? 11-12: R. Yochanan: the sage had already come. 12-14: R. Yehuda rejects breira but accepts writing, so make two on Yom Kippur and write. 14-16: the High Priest's weakness; otherwise, even without writing, one is more and one less. 16-20: he must receive all the bull's blood (Rav Yehuda, Leviticus 4:7). 20-23: if some spills, one is white and one red; so the reason is weakness, here too. 23-27: a man recites before Rava, second stand, took bull's and put down goat's; Rava: one like the Rabbis and one like R. Yehuda, say put down goat's and took bull's. 28: Mishnah lemma, sprinkling on the curtain. 29-33: baraita on Leviticus 16:16, Sanctuary as inside, one above and seven below, bull and goat. 33-34: the Divine Presence is with them even when impure. 34: a Sadducee speaks to R. Chanina, cut off. 35: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[2].misconception",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[3].question",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "איו דתני איו ר' יהודה אומר אין אדם מתנה"
+   },
+   "problem": "Throughout topic 1 the view of R. Yehuda is given to R. Shimon. Ayo's teaching (line 6), the conclusion that there is no breira but writing is accepted (line 12) and Rashi 25 to 29 all name R. Yehuda. The list on line 1 is also reordered (it reads R. Yehuda, R. Yosei, R. Shimon). It also contradicts the page summary, page glossary and topic 2.",
+   "fix": "Name R. Yehuda in every one of these places, and give the list as 'R. Yehuda, R. Yosei and R. Shimon prohibit'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "(45a), [of the gold there] that it resembles the blood of bulls.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "הוברר שהעירוב לצד חכם זה קנה"
+   },
+   "problem": "This is the English of Rashi 32, not of this line, which is about the eruv.",
+   "fix": "it has become clear that the eruv toward this sage's side acquired"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "it has become clear that the eruv toward this sage's side acquired",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "שדומה לדם הפרים"
+   },
+   "problem": "This is the English of Rashi 7. The Hebrew here is the page reference 45a and 'that it resembles the blood of bulls'.",
+   "fix": "(45a), [of the gold there] that it resembles the blood of bulls."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "is red' - as we said in the other chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בא למזרח עירובי של מזרח יקנה ואם"
+   },
+   "problem": "This is the English of Rashi 31. The Hebrew is the condition about the eastern eruv.",
+   "fix": "he comes to the east, my eastern eruv shall acquire; and if"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "he comes to the east, my eastern eruv shall acquire; and if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "סומק כדאמרן באידך פירקין"
+   },
+   "problem": "This is the English of Rashi 10. The Hebrew is about the red blood and the other chapter.",
+   "fix": "is red' - as we said in the other chapter"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 reversed",
+   "quote": "that is not invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "למקום שארצה אלך לא דאין ברירה"
+   },
+   "problem": "Rashi says this condition does not work because there is no breira. 'Not invalid' says the opposite.",
+   "fix": "saying 'to wherever I wish I will go,' that is not valid, since there is no retroactive determination."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "חדא כרבנן וחדא כרבי יהודה"
+   },
+   "problem": "The lines report Rava's objection and wording and never state that the halacha follows it. The topic is a narrative, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אלמא לא היה כן שני להניחו לכך הוצרך ליטול תחילה"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks of doubt or stringency. Rashi only ties the order of the verbs to the number of stands.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "כשם שמזה לפני לפנים כך מזה בהיכל"
+   },
+   "problem": "The baraita only derives the sprinkling from the verse. The page says nothing about later practice.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "even when they are pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אפילו בשעת שהן טמאים שכינה עמהם"
+   },
+   "problem": "The Hebrew says even when they are impure. 'Pure' reverses the baraita and contradicts the summary and the rest of the topic.",
+   "fix": "even when they are impure, the Divine Presence is with them."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "It then explains the end of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "השוכן אתם בתוך טומאתם"
+   },
+   "problem": "The words explained are the end of the verse, Leviticus 16:16, not the Mishnah.",
+   "fix": "It then explains the end of the verse"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "השוכן אתם בתוך טומאתם"
+   },
+   "problem": "The baraita expounds two parts of the verse, 'and so shall he do' (line 29) and 'who dwells with them' (line 33), and gives two teachings. The fields say three and then list only two.",
+   "fix": "'the two parts of the verse' and 'One verse gives two teachings'"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-056b-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Rashi",
+   "quote": "from the second stand",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-056b-l26",
+    "quote": "הִנִּיחַ דַּם הַשָּׂעִיר, וְנָטַל דַּם הַפָּר"
+   },
+   "problem": "The gloss takes the bull's blood from the second stand. The second stand is the one on which the goat's blood is put: Rashi 38 to 39 explains that taking first implies there was no second stand to put it on. The bull's blood was already on the first stand.",
+   "fix": "and took the blood of the bull from the first stand.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-056b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold word not in the Hebrew",
+   "quote": "Rather, you should recite",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-056b-l26",
+    "quote": "אֵימָא: הִנִּיחַ דַּם הַשָּׂעִיר"
+   },
+   "problem": "Bold marks translated words, but the Hebrew has only 'say', with no word for 'rather'.",
+   "fix": "Take 'Rather,' out of bold."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-056b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P10",
+   "quote": "the jug might split open",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-056b-l02",
+    "quote": "שֶׁמָּא יִבָּקַע הַנּוֹד"
+   },
+   "problem": "The Hebrew nod is a skin bottle, as the write-up says; 'jug' disagrees with it. The argument is unchanged.",
+   "fix": "the wineskin might split open"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 207,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna",
+  "The background item about 56a beyond the three context lines supplied"
+ ]
+}

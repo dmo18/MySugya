@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-67a-c1",
+ "daf": "67a",
+ "pageReading": "Lines 1-12: the Mishnah continues from 66b. Ninety ris, 7.5 to a mil. At each booth they offer food and water and escort him to the next, except the last escort, who stands far off and watches (1-5). He divides the crimson strip, half on the rock and half between the horns, pushes the goat backward, and it is in pieces before halfway (5-9). He sits under the last booth until dark (9-10). Garments become impure from leaving Jerusalem's wall; R. Shimon: from the pushing (10-12). Gemara, baraita (12-16): R. Meir 10 booths and 12 mil, R. Yehuda 9 and 10, R. Yosei 5 and 10, all by eiruv. R. Yosei reports his son Elazar: with an eiruv even two booths (16-18). The last escort line follows R. Meir (18-21). No one ever needed the food, but bread in the basket matters (21-24). Lines 24-28: why not all on the rock (it may whiten early and ease his mind), why not all on the horns (it may bend its head and he would not know). Lines 29-35: baraita, outside the Ulam opening, then inside, then rock and horns. Lines 35-40: R. Nachum bar Pappa for R. Elazar HaKappar: inside, whitened when the goat reached the wilderness, with Isaiah 1:18. Lines 40-43: are the limbs permitted for benefit? Rav and Shmuel, one permits and one forbids, unassigned. The permitting view's source is left open; line 44 is the catchword. Rashi: 12 mil in 11 stages, the last of two mil; the man was permitted to return to the booth because he is weak and afraid.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Shimon: five booths and ten mil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ר' יוסי אומר חמש סוכות ועשרה מילין"
+   },
+   "problem": "The count of five booths and ten mil, and the report of Elazar's remark, belong to R. Yosei (lines 15 to 17; Rashi 56 also names R. Yehuda and R. Yosei). R. Shimon speaks only about garments. The page summary has it right, so the screen contradicts itself.",
+   "fix": "R. Yosei"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yosei: from the time of the pushing to the cliff",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ר' שמעון אומר משעת דחייתו לצוק"
+   },
+   "problem": "The view that garments become impure only from the pushing to the cliff is R. Shimon's, not R. Yosei's. Same exchange of the two names as in F1.",
+   "fix": "R. Shimon"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "this man was forbidden to go back to the booth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לזה התירו"
+   },
+   "problem": "Rashi says they permitted this man to go back, because he is afflicted, weak and afraid. The text says the opposite, against its own reason and the topic's learningBlocker.",
+   "fix": "this man was permitted to go back to the booth"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "כמאן כר' מאיר"
+   },
+   "problem": "The Gemara only identifies whose view the line about the last escort follows. It states no halacha, and the topic's resolution says the counts are not decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah, the escorting was done",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "וכולן על ידי עירוב"
+   },
+   "problem": "The words about an eiruv are in the baraita quoted by the Gemara, not in the Mishnah. The page glossary correctly says the baraita.",
+   "fix": "The means by which, in the baraita, the escorting was done."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "היה מלבין וידעו שנעשית מצותו"
+   },
+   "problem": "Nothing on the page speaks of a practice accepted in later generations; the report ends with the verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "On the baraita's words that the goat would not reach halfway down the mountain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ולא היה מגיע לחצי ההר"
+   },
+   "problem": "The words quoted at lines 40 to 41 are the Mishnah's (line 8), not a baraita's. The same topic's coreMove correctly says the Mishnah.",
+   "fix": "On the Mishnah's words that the goat would not reach halfway down the mountain"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three who disagree ... three opposite answers ... One of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "Only two sages disagree, Rav and Shmuel, with two opposite answers. The three fields say three.",
+   "fix": "two (the two who disagree; two opposite answers; one of the two)"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "at the end of the first sukkah's four mil;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "רבי אלעזר קליר ובשלשים קנים"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi 48.",
+   "fix": "Rabbi Elazar Kalir established; and by thirty reeds"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Rabbi Elazar Kalir established; and by thirty reeds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "השניה לסוף ארבעה מילין של"
+   },
+   "problem": "The English does not translate this line. It is the English of Rashi 13.",
+   "fix": "at the end of the first sukkah's four mil;"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from the place he exited to, with permission; for this person they permitted [more],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ארחץ בנקיון כפות ברוחב"
+   },
+   "problem": "The English does not translate this line, which quotes the piyut on the width of seventy-five mil. It is the English of Rashi 34.",
+   "fix": "'Erchatz Benikayon Kapot': 'with a width of seventy-five mil"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'Erchatz Benikayon Kapot': 'with a width of seventy-five mil",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ממקום שיצא לשם ברשות לזה התירו"
+   },
+   "problem": "The English does not translate this line, which gives the leniency for the man who took the goat. It is the English of Rashi 20.",
+   "fix": "from the place he exited to, with permission; for this person they permitted [more],"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "From when does he render garments pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מאימתי מטמא בגדים"
+   },
+   "problem": "The Hebrew says he renders garments impure; the English says pure.",
+   "fix": "From when does he render garments impure"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-067a-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "turns its head",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "יכוף ראשו תחת גופו"
+   },
+   "problem": "The Hebrew word means bends, and Rashi explains that the goat bends its head under its body. The shown English says turns, while the write-up says bends.",
+   "fix": "bends its head",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 141,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew against a printed Vilna page or other editions.",
+  "Rashi's quotations from Bava Metzia, the Sifri and Kalir's piyut against their own sources (not in the packet)."
+ ]
+}

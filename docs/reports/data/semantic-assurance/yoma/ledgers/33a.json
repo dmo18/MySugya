@@ -1,0 +1,4844 @@
+{
+ "module": "yoma",
+ "daf": "33a",
+ "candidateFingerprint": "2d6864342c7cbd4a70b8ccd31fc3ed8b40db9a49ffee497cf0255e743f295b0f",
+ "topics": [
+  {
+   "sugyaId": "yoma-033a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 3
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "32b",
+    "startVilnaLine": 46,
+    "endVilnaLine": 50,
+    "justification": "Line 1 opens with the conclusion of the Reish Lakish passage on the majority cut that begins on 32b lines 46-50."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read all s01 fields against lines 1-3 and Rashi 1-4; no leftover wrong statement."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Reish Lakish continuation label against 32b lines 47-50."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared label, text, whats and prerequisites: all give Reish Lakish with Gemara explanation."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared takeaway, memoryAnchor and finalRuling with resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The mitzva answer closes the question on line 3; no overclaim."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked s01 fields for 33b content; none."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim quoted from lines 1-3, Rashi, or marked previous amud background."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked both quiz seeds and their source lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling states only the learned majority and the mitzva on lines 1-3."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared daf summary opening with lines 1-3."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields against lines 2-3."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions and corrections match lines 1-3."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related entry 32b-s02 carries no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both elements match lines 1-3."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source lines 1-3."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All refs within lines 1-3."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The large wood arrangement on the altar, first in Abaye's order. Rashi: all the burnings are done on it, except the incense, which is burned inside.",
+     "claims": [
+      {
+       "claim": "large arrangement is first in Abaye order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מערכה גדולה קודמת למערכה"
+       }
+      },
+      {
+       "claim": "all burnings are done on it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "שעליה יקטירו כל הקטרות"
+       }
+      },
+      {
+       "claim": "except incense burned inside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "חוץ מן הקטורת לפנים להיכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מַעֲרָכָה גְּדוֹלָה",
+     "claims": [
+      {
+       "claim": "term for the large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מערכה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "ma'aracha gedola",
+     "claims": [
+      {
+       "claim": "transliterates ma'aracha gedola",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מערכה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The second arrangement, for incense. Rashi: it is on the outer altar, and coals are raked from it and brought to the inner altar, morning and evening, for the incense.",
+     "claims": [
+      {
+       "claim": "second arrangement is for incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "מערכה שניה של קטורת"
+       }
+      },
+      {
+       "claim": "it is on the outer altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שתהא על מזבח החיצון"
+       }
+      },
+      {
+       "claim": "coals raked and brought to inner altar, morning and evening, for incense",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "שממנה חותין גחלים להכניס למזבח פנימי שחרית וערבית להקטיר עליה קטורת תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "מַעֲרָכָה שְׁנִיָּה שֶׁל קְטוֹרֶת",
+     "claims": [
+      {
+       "claim": "term for the second arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שניה של קטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "ma'aracha sheniya shel ketoret",
+     "claims": [
+      {
+       "claim": "transliterates the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מערכה שניה של קטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The two logs. They go to the large arrangement, and are set after the second arrangement and before the ash is removed from the inner altar.",
+     "claims": [
+      {
+       "claim": "the logs go to the large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "שני גזירי עצים למערכה גדולה אזלי"
+       }
+      },
+      {
+       "claim": "set after the second arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מערכה שניה של קטורת קודמת לסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "before the inner ash removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "שְׁנֵי גְּזִירֵי עֵצִים",
+     "claims": [
+      {
+       "claim": "term for the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "shnei gezirei etzim",
+     "claims": [
+      {
+       "claim": "transliterates the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Removing the ash from the inner altar; in Abaye's order it comes after the two logs and before the tending of the five lamps.",
+     "claims": [
+      {
+       "claim": "comes after the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "comes before tending five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "דִּישּׁוּן מִזְבֵּחַ הַפְּנִימִי",
+     "claims": [
+      {
+       "claim": "term for inner altar ash removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "לדישון מזבח הפנימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "dishun mizbeach hapenimi",
+     "claims": [
+      {
+       "claim": "transliterates the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודישון מזבח הפנימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Tending the lamps; in Abaye's order five are tended before the blood of the daily offering, and two after that blood and before the incense.",
+     "claims": [
+      {
+       "claim": "five tended before the daily blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "two tended after the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two before the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "והטבת שתי נרות קודם לקטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "הֲטָבַת הַנֵּרוֹת",
+     "claims": [
+      {
+       "claim": "tending of the lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "Rashi phrase for tending the lamps",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "הטבת כל הנרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "hatavat hanerot",
+     "claims": [
+      {
+       "claim": "transliterates tending of the lamps",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "הטבת כל הנרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "A facilitator. Rashi: what facilitates and prepares a thing comes before it, and wood facilitates the incense.",
+     "claims": [
+      {
+       "claim": "the term is a facilitator",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מכשיר עדיף מכשיר מאי ניהו"
+       }
+      },
+      {
+       "claim": "what facilitates comes first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         55
+        ],
+        "quote": "המכשיר ומתקן את הדבר הזה קודמו"
+       }
+      },
+      {
+       "claim": "wood facilitates incense",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         56
+        ],
+        "quote": "ועצים מכשירי קטורת הם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "מַכְשִׁיר",
+     "claims": [
+      {
+       "claim": "facilitator",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מכשיר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "machshir",
+     "claims": [
+      {
+       "claim": "transliterates machshir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "הכי מכשיר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "One does not pass over the mitzvot; a statement of Reish Lakish. Rashi: one who encounters a mitzva should not pass it by.",
+     "claims": [
+      {
+       "claim": "statement of Reish Lakish: one does not pass over the mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "one who meets a mitzva should not pass it by",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         62
+        ],
+        "quote": "הפוגע במצוה לא יעבור ממנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "אֵין מַעֲבִירִין עַל הַמִּצְוֹת",
+     "claims": [
+      {
+       "claim": "the Hebrew maxim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "ein ma'avirin al hamitzvot",
+     "claims": [
+      {
+       "claim": "transliterates the maxim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens at the end of a statement of Reish Lakish (continued from 32b): 'therefore we learned' the majority of one in a bird and the majority of two in an animal. The Gemara asks why the cut must be finished, when leaving it unfinished is not even a rabbinic disqualification, and answers that finishing it is a mitzva. Then Abaye sets out the order of the daily Temple services from tradition and according to Abba Shaul, from the large wood arrangement through the afternoon daily offering. The Gemara takes up the opening steps one by one. The large arrangement comes before the second one, for incense, because its atonement is greater, or because, if wood is not found for the second, one brings inside from the large one. The second arrangement comes before the two logs, from the word 'upon it'. The two logs come before the ash of the inner altar, because what facilitates comes first; R. Yirmeya, Ravina and Rav Ashi each answer an objection to this. For the ash of the inner altar coming before the five lamps, Abaye has a tradition but knows no reason, and Rava cites Reish Lakish: one does not pass over the mitzvot. The text continues on the next amud.",
+     "claims": [
+      {
+       "claim": "opens in a statement of Reish Lakish, as Rashi names him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"ש בן לקיש דלפרושה"
+       }
+      },
+      {
+       "claim": "therefore we learned the majority of one in a bird and two in an animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לכך שנינו רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      },
+      {
+       "claim": "asks why finish when not even rabbinically disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וכי מאחר דאפילו פסולא מדרבנן ליכא למה לי למרק"
+       }
+      },
+      {
+       "claim": "answer: a mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      },
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      },
+      {
+       "claim": "order runs to the afternoon daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ובזיכין לתמיד של בין הערבים"
+       }
+      },
+      {
+       "claim": "Gemara takes up the opening steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אמר מר מערכה גדולה קודמת למערכה שניה של קטורת מנא לן"
+       }
+      },
+      {
+       "claim": "large first because of greater atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+       }
+      },
+      {
+       "claim": "or because one brings inside from the large one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "ואיבעית אימא אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      },
+      {
+       "claim": "second before logs from upon it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "דכתיב ובער עליה הכהן עצים בבקר בבקר עליה ולא על חברתה"
+       }
+      },
+      {
+       "claim": "logs before inner ash because a facilitator comes first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      },
+      {
+       "claim": "R. Yirmeya, Ravina, Rav Ashi answer the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         39
+        ],
+        "quote": "אמר רבי ירמיה שום עצים רבינא אמר הואיל והתחיל במערכה גומר רב אשי אמר"
+       }
+      },
+      {
+       "claim": "Abaye has a tradition but no reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      },
+      {
+       "claim": "Rava cites Reish Lakish on not passing over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "text continues on the next amud (catchword)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "וכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l01].label",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish (continued from 32b): therefore we learned the majority",
+     "claims": [
+      {
+       "claim": "speaker is Reish Lakish, continued from 32b",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"ש בן לקיש דלפרושה"
+       }
+      },
+      {
+       "claim": "therefore we learned the majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לכך שנינו רוב אחד בעוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l01].text",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish's (continued from 32b) statement ends: therefore we learned the majority of one in a bird and the majority of two in an animal. Rashi: from a superfluous mishnah, one for non-sacred slaughter and one for sacred offerings; since Reish Lakish says that the one about non-sacred slaughter was taught to explain this one, of the order of Yoma, learn from it that 'he cut it' (קרצו) here means with a majority of two.",
+     "claims": [
+      {
+       "claim": "statement of Reish Lakish continued from 32b",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"ש בן לקיש דלפרושה"
+       }
+      },
+      {
+       "claim": "majority of one in bird, two in animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לכך שנינו רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      },
+      {
+       "claim": "from a superfluous mishnah, one non-sacred and one sacred",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ממשנה יתירא חדא בחולין וחדא בקדשים"
+       }
+      },
+      {
+       "claim": "non-sacred mishnah was taught to explain the Yoma one; keratzo means majority of two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דלפרושה הך דסדר יומא תנן לה דשחיטת חולין שמע מינה קרצו דהכא ברוב שנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l01].type",
+     "class": "METADATA",
+     "value": "premise",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1-2 state the learned majority rule from which the following question starts, so premise fits."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l02].label",
+     "class": "SEMANTIC",
+     "value": "The Gemara: why finish the cut?",
+     "claims": [
+      {
+       "claim": "the Gemara asks why finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "למה לי למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l02].text",
+     "class": "SEMANTIC",
+     "value": "And since there is not even a rabbinic disqualification, why do I need to finish it?",
+     "claims": [
+      {
+       "claim": "not even rabbinic disqualification, why finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וכי מאחר דאפילו פסולא מדרבנן ליכא למה לי למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l02].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 3 asks \"why do I need to finish it\", which is a question."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l03a].label",
+     "class": "SEMANTIC",
+     "value": "The Gemara: it is a mitzva to finish",
+     "claims": [
+      {
+       "claim": "mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l03a].text",
+     "class": "SEMANTIC",
+     "value": "It is a mitzva to finish the cut. Rashi: in order to bring out the blood well.",
+     "claims": [
+      {
+       "claim": "it is a mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      },
+      {
+       "claim": "to bring out the blood well",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כדי להוציא את הדם יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l03a].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words \"a mitzva to finish\" reply directly to the question on the same line."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three lines with one short question and answer, resting on background from 32b, so intro is a fair level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If leaving the cut unfinished is not even a rabbinic disqualification, why finish it?",
+     "claims": [
+      {
+       "claim": "unfinished cut not even rabbinically disqualified; why finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא למה לי למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Why finish the cut, if the majority is enough?",
+     "claims": [
+      {
+       "claim": "why finish the cut",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "למה לי למרק"
+       }
+      },
+      {
+       "claim": "the majority is enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish's (continued from 32b) statement ends: therefore we learned the majority of one in a bird and the majority of two in an animal. The Gemara asks: since there is not even a rabbinic disqualification, why must the cut be finished? It answers: it is a mitzva to finish. Rashi: in order to bring out the blood well.",
+     "claims": [
+      {
+       "claim": "Reish Lakish statement continued from 32b",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"ש בן לקיש דלפרושה"
+       }
+      },
+      {
+       "claim": "majority of one in bird and two in animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לכך שנינו רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      },
+      {
+       "claim": "why finish when not even rabbinically disqualified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וכי מאחר דאפילו פסולא מדרבנן ליכא למה לי למרק"
+       }
+      },
+      {
+       "claim": "answer: mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      },
+      {
+       "claim": "to bring out blood well",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כדי להוציא את הדם יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The mishnah quoted here ('we learned'): the majority of one in a bird and the majority of two in an animal. The Gemara: it is a mitzva to finish the cut.",
+     "claims": [
+      {
+       "claim": "learned majority of one in bird and two in animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שנינו רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      },
+      {
+       "claim": "mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "'It is a mitzva to finish' answers the question without taking back its premise that there is not even a rabbinic disqualification.",
+     "claims": [
+      {
+       "claim": "premise of no rabbinic disqualification stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא"
+       }
+      },
+      {
+       "claim": "answer is mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that finishing is a mitzva: it is not needed to avoid a disqualification, but it is still to be done. Rashi gives the purpose: to bring out the blood well.",
+     "claims": [
+      {
+       "claim": "finishing is a mitzva, not a validity need",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ליכא למה לי למרק מצוה למרק"
+       }
+      },
+      {
+       "claim": "purpose is to bring out blood well",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כדי להוציא את הדם יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Without the finishing there is not even a rabbinic disqualification, so finishing the cut looks unnecessary.",
+     "claims": [
+      {
+       "claim": "no rabbinic disqualification so finishing looks unneeded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא למה לי למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If the majority of the cut is enough, why does anyone need to finish it?",
+     "claims": [
+      {
+       "claim": "majority suffices",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      },
+      {
+       "claim": "why finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "למה לי למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "A learner may hear 'it is a mitzva to finish' as meaning that an unfinished cut is disqualified. The question it answers has just said that there is not even a rabbinic disqualification.",
+     "claims": [
+      {
+       "claim": "answer is mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      },
+      {
+       "claim": "question said no rabbinic disqualification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Bird: the majority of one. Animal: the majority of two. Finishing the cut: a mitzva.",
+     "claims": [
+      {
+       "claim": "bird majority of one, animal majority of two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      },
+      {
+       "claim": "finishing is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Answered on the page: it is a mitzva to finish the cut, although there is not even a rabbinic disqualification without it.",
+     "claims": [
+      {
+       "claim": "answered: mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      },
+      {
+       "claim": "even though no rabbinic disqualification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The majority of one in a bird and of two in an animal is enough, and it is still a mitzva to finish the cut.",
+     "claims": [
+      {
+       "claim": "majority of one in bird and two in animal is enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      },
+      {
+       "claim": "still a mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines give a rule of slaughter and the duty to finish it, so legal_principle fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara's question states the opposite: there is not even a rabbinic disqualification. Finishing the cut is a mitzva.",
+     "claims": [
+      {
+       "claim": "not even rabbinic disqualification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא"
+       }
+      },
+      {
+       "claim": "finishing is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "If the cut is not finished, the slaughter is disqualified at least by rabbinic law.",
+     "claims": [
+      {
+       "claim": "the error is contradicted by the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "We learned the majority of one in a bird and the majority of two in an animal.",
+     "claims": [
+      {
+       "claim": "learned majority of one in bird, two in animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שנינו רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The same majority is required in a bird and in an animal.",
+     "claims": [
+      {
+       "claim": "the error is contradicted by the differing numbers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 32b: the mishnah says of the daily offering 'he cut it' (קרצו), and another finished the slaughter for him. Ulla and R. Yochanan say that he cut the majority of two, and Reish Lakish holds so too.",
+     "claims": [
+      {
+       "claim": "mishnah: he cut it and another finished",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "הביאו לו את התמיד קרצו ומירק אחר שחיטה על ידו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Ulla and R. Yochanan: majority of two",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         46,
+         47
+        ],
+        "quote": "בכמה אמר עולא ברוב שנים וכן אמר ר' יוחנן ברוב שנים"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Reish Lakish holds so too",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ואף ריש לקיש סבר ברוב שנים"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background from 32b: Reish Lakish asks why we learned the majority of one in a bird and of two in an animal, once we learned that the majority of one is like the whole of it. He answers that from 'another finished the slaughter' one might think an unfinished cut is disqualified. The Gemara explains: one might think it is disqualified by rabbinic law.",
+     "claims": [
+      {
+       "claim": "Reish Lakish asks why the majority rule was taught given majority is like the whole",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "וכי מאחר ששנינו רובו של אחד כמוהו למה שנינו רוב אחד בעוף ורוב שנים בבהמה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "answer: from another finished one might think unfinished is disqualified",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "לפי ששנינו הביאו לו את התמיד קרצו ומירק אחר שחיטה על ידו וקיבל את הדם וזרקו יכול לא מירק יהא פסול"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "explained as rabbinic disqualification",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "הכי קאמר יכול יהא פסול מדרבנן"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because without finishing there is not even a rabbinic disqualification. It answers that it is a mitzva to finish; Rashi: in order to bring out the blood well.",
+     "claims": [
+      {
+       "claim": "no rabbinic disqualification without finishing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא"
+       }
+      },
+      {
+       "claim": "mitzva to finish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      },
+      {
+       "claim": "to bring out blood well",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כדי להוציא את הדם יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara ask 'why do I need to finish the cut', and what does it answer?",
+     "claims": [
+      {
+       "claim": "why do I need to finish, and the answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "למה לי למרק מצוה למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The majority of one in a bird and the majority of two in an animal.",
+     "claims": [
+      {
+       "claim": "one in bird, two in animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What majority did we learn for a bird, and what majority for an animal?",
+     "claims": [
+      {
+       "claim": "the learned majorities",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שנינו רוב אחד בעוף ורוב שנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A bird, with the majority of one cut, beside an animal, with the majority of two cut",
+     "claims": [
+      {
+       "claim": "bird majority of one beside animal majority of two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רוב אחד בעוף ורוב שנים בבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Bird and animal",
+     "claims": [
+      {
+       "claim": "bird and animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בעוף ורוב שנים בבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets the bird rule against the animal rule of lines 1-2, a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two questions about an unfinished cut: is it disqualified (not even rabbinically), and should it be finished (yes, it is a mitzva)",
+     "claims": [
+      {
+       "claim": "not disqualified even rabbinically",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דאפילו פסולא מדרבנן ליכא"
+       }
+      },
+      {
+       "claim": "should be finished as a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מצוה למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "Disqualification and mitzva",
+     "claims": [
+      {
+       "claim": "disqualification and mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "פסולא מדרבנן ליכא למה לי למרק מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It opposes the absence of disqualification on line 2 to the mitzva on line 3."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-033a-s02",
+   "lineRange": {
+    "startVilnaLine": 3,
+    "endVilnaLine": 44
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read all s02 fields against lines 3-44 and Rashi 4-63; no leftover wrong statement."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Abaye, R. Yirmeya, Ravina, Rav Ashi, Rava and Reish Lakish against lines 3-44."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared labels, text, quiz and misconceptions for the same speakers."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared takeaway, resolution, coreMove and whats."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution and last step say the text continues; fourth step shows both answers."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No 33b content (placement of table and altar) appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims quoted from lines 3-44 or Rashi on them."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked four quiz seeds."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "s02 has no finalRuling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared daf summary with lines 3-44."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields including the order in memoryAnchor."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Three misconceptions checked against lines 10-11, 36-38, 42-44."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related entries carry only ids, no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Three elements checked, including the fifteen item order."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each step source line set against its text."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All step refs within lines 3-44."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-033a-l03].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: the order from tradition, according to Abba Shaul",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l03].text",
+     "class": "SEMANTIC",
+     "value": "Abaye set out the order in the name of the tradition and according to Abba Shaul: the large arrangement comes before the second arrangement, for incense; that comes before the setting of the two logs; that before the ash of the inner altar; and that before the tending of five lamps. Rashi: the tradition is that of the whole session of the study hall, and Abba Shaul says that the tending of all the lamps comes before the incense.",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      },
+      {
+       "claim": "large arrangement before second for incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מערכה גדולה קודמת למערכה שניה של קטורת"
+       }
+      },
+      {
+       "claim": "second before two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מערכה שניה של קטורת קודמת לסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "logs before inner ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "inner ash before five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "tradition of the whole study hall session",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דכוליה ישיבה דרבנן דבי מדרשא"
+       }
+      },
+      {
+       "claim": "Abba Shaul: tending all lamps precedes incense",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "הטבת כל הנרות קודמות (לכל) לקטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l03].type",
+     "class": "METADATA",
+     "value": "premise",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye's ordered list on lines 3-9 is the basis the Gemara then examines, so premise fits."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l09].label",
+     "class": "SEMANTIC",
+     "value": "The order continues: from the five lamps to the libations",
+     "claims": [
+      {
+       "claim": "from five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם"
+       }
+      },
+      {
+       "claim": "to the libations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "וחביתין לנסכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l09].text",
+     "class": "SEMANTIC",
+     "value": "The five lamps come before the blood of the daily offering, that blood before the two lamps, the two lamps before the incense, the incense before the limbs, the limbs before the meal-offering, the meal-offering before the griddle-cakes, and the griddle-cakes before the libations.",
+     "claims": [
+      {
+       "claim": "five lamps before daily blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps before incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "והטבת שתי נרות קודם לקטורת"
+       }
+      },
+      {
+       "claim": "incense before limbs before meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "וקטורת קודם לאברים ואברים למנחה"
+       }
+      },
+      {
+       "claim": "meal-offering, griddle-cakes, libations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ומנחה לחביתין וחביתין לנסכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l09].type",
+     "class": "METADATA",
+     "value": "premise",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 10-14 continue Abaye's list without argument, so premise fits."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l14].label",
+     "class": "SEMANTIC",
+     "value": "The order ends with the afternoon daily offering",
+     "claims": [
+      {
+       "claim": "ends with afternoon daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ובזיכין לתמיד של בין הערבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l14].text",
+     "class": "SEMANTIC",
+     "value": "The libations come before the additional offerings (Rashi: if it is Shabbat), those before the vessels of frankincense, and those before the afternoon daily offering, as it is stated, 'and he shall burn upon it the fats of the peace-offerings': 'upon it' complete all the offerings. Rashi: 'upon it' is the morning daily offering; complete all the offerings after it, and not after the afternoon one, which is therefore last.",
+     "claims": [
+      {
+       "claim": "libations, additional offerings, frankincense vessels, afternoon offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ונסכין למוספין ומוספין לבזיכין ובזיכין לתמיד של בין הערבים"
+       }
+      },
+      {
+       "claim": "Rashi: if it is Shabbat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "ונסכין למוספין. אם שבת הוא"
+       }
+      },
+      {
+       "claim": "verse upon it: complete all offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "שנאמר והקטיר עליה חלבי השלמים עליה השלם כל הקרבנות כולן"
+       }
+      },
+      {
+       "claim": "upon it is the morning offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "עליה על העולה תמיד של שחר"
+       }
+      },
+      {
+       "claim": "complete after it, not after the afternoon one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "והשלים אחריה כל הקרבנות ולא על שבין הערבים"
+       }
+      },
+      {
+       "claim": "afternoon offering is last",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "תמיד של בין הערבים שהוא אחרון לכל הקרבנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l14].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16-17 derive the last place of the afternoon offering from a verse, a derivation."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l17].label",
+     "class": "SEMANTIC",
+     "value": "The large arrangement before the second: a baraita",
+     "claims": [
+      {
+       "claim": "large before second, from a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "מערכה גדולה קודמת למערכה שניה של קטורת מנא לן דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l17].text",
+     "class": "SEMANTIC",
+     "value": "From where do we know that the large arrangement comes before the second? A baraita: 'it is the burnt-offering on its bonfire on the altar all night' is the large arrangement; 'and the fire of the altar shall be kept burning on it' is the second arrangement, for incense.",
+     "claims": [
+      {
+       "claim": "from where large before second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "מנא לן"
+       }
+      },
+      {
+       "claim": "burnt-offering on bonfire all night is large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "היא העולה על מוקדה על המזבח כל הלילה זו מערכה גדול'"
+       }
+      },
+      {
+       "claim": "fire kept burning on it is second, for incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ואש המזבח תוקד בו זו מערכה שניה של קטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l17].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A baraita on lines 19-22 reads both arrangements out of verses, a derivation."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l22].label",
+     "class": "SEMANTIC",
+     "value": "And let me reverse it? The large one's atonement is greater",
+     "claims": [
+      {
+       "claim": "let me reverse it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ואיפוך אנא"
+       }
+      },
+      {
+       "claim": "large preferred for greater atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l22].text",
+     "class": "SEMANTIC",
+     "value": "And let me reverse it! (Rashi: put the arrangement for incense first.) It stands to reason that the large arrangement is preferable, since its atonement is greater. Rashi: all the burnings are done on it except the incense, which is burned inside the Sanctuary.",
+     "claims": [
+      {
+       "claim": "let me reverse it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ואיפוך אנא"
+       }
+      },
+      {
+       "claim": "put incense arrangement first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "להקדים מערכה של קטורת"
+       }
+      },
+      {
+       "claim": "large preferred for greater atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+       }
+      },
+      {
+       "claim": "all burnings on it except incense burned inside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         44
+        ],
+        "quote": "שעליה מקטירים כל הקטרות חוץ מן הקטורת לפנים להיכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l22].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 22 opens with a proposal to reverse the order, a challenge, followed by its reply."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l23].label",
+     "class": "SEMANTIC",
+     "value": "On the contrary, from the second one brings inside",
+     "claims": [
+      {
+       "claim": "second preferable since brought inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אדרבה מערכה שניה עדיפא שכן מכניסין ממנה לפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l23].text",
+     "class": "SEMANTIC",
+     "value": "On the contrary, the second arrangement is preferable, since from it one brings inside! Even so, the greater atonement is preferable.",
+     "claims": [
+      {
+       "claim": "second preferable since brought inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אדרבה מערכה שניה עדיפא שכן מכניסין ממנה לפנים"
+       }
+      },
+      {
+       "claim": "even so greater atonement is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אפי' הכי כפרתה מרובה עדיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l23].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 23-24 counter that the second one is preferable, a challenge to the answer just given."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l25].label",
+     "class": "SEMANTIC",
+     "value": "Another answer: one can bring inside from the large one too",
+     "claims": [
+      {
+       "claim": "if no wood for second, brings from large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "ואיבעית אימא אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l25].text",
+     "class": "SEMANTIC",
+     "value": "And if you wish, say: if he does not find wood for the second arrangement, does he not bring inside from the large arrangement? Rashi: so the large one too is fit for use inside.",
+     "claims": [
+      {
+       "claim": "if no wood for second, brings from large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "ואיבעית אימא אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      },
+      {
+       "claim": "large one too is fit for inside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "נמצאת אף הגדולה ראויה לפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l25].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 25 offers \"if you wish say\", a second answer to the objection."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l27].label",
+     "class": "SEMANTIC",
+     "value": "The second arrangement before the two logs: 'upon it'",
+     "claims": [
+      {
+       "claim": "second before logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "מערכה שניה של קטורת קודמת לסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "upon it, not its counterpart, so counterpart exists",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "עליה ולא על חברתה מכלל דאיתא לחברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l27].text",
+     "class": "SEMANTIC",
+     "value": "From where do we know that the second arrangement comes before the two logs? It is written, 'and the priest shall burn wood upon it in the morning, in the morning': 'upon it', and not upon its counterpart, which implies that its counterpart is there. Rashi: 'upon it' is the large arrangement, and its counterpart is the one for incense.",
+     "claims": [
+      {
+       "claim": "from where second before logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מנא לן"
+       }
+      },
+      {
+       "claim": "wood upon it, verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "דכתיב ובער עליה הכהן עצים בבקר בבקר"
+       }
+      },
+      {
+       "claim": "upon it, not its counterpart, so counterpart exists",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "עליה ולא על חברתה מכלל דאיתא לחברתה"
+       }
+      },
+      {
+       "claim": "upon it is the large arrangement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         47
+        ],
+        "quote": "אמערכה גדולה קאי דסמיך ליה"
+       }
+      },
+      {
+       "claim": "counterpart is incense arrangement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ולא על חברתה. של קטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l27].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29-31 infer the order from the words upon it, a derivation."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l31].label",
+     "class": "SEMANTIC",
+     "value": "But 'upon it' is needed for itself? It is written twice",
+     "claims": [
+      {
+       "claim": "upon it needed for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והאי עליה מיבעי ליה לגופיה"
+       }
+      },
+      {
+       "claim": "written twice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "תרי עליה כתיבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l31].text",
+     "class": "SEMANTIC",
+     "value": "But this 'upon it' is needed for its own sake! The answer: 'upon it' is written twice.",
+     "claims": [
+      {
+       "claim": "upon it needed for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והאי עליה מיבעי ליה לגופיה"
+       }
+      },
+      {
+       "claim": "written twice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "תרי עליה כתיבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l31].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 31 objects that the word is already used, a challenge, then answered."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l32].label",
+     "class": "SEMANTIC",
+     "value": "The two logs before the ash of the inner altar: a facilitator comes first",
+     "claims": [
+      {
+       "claim": "logs before inner ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "סידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l32].text",
+     "class": "SEMANTIC",
+     "value": "The two logs come before the ash of the inner altar. Although 'in the morning, in the morning' is written here and 'in the morning, in the morning' is written there, even so a facilitator is preferable. Rashi: what facilitates a thing comes before it, and wood facilitates the incense.",
+     "claims": [
+      {
+       "claim": "logs before inner ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "סידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "in the morning written of both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אע\"ג דהכא כתיב בבקר בבקר והכא כתיב בבקר בבקר"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      },
+      {
+       "claim": "what facilitates comes before it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         55
+        ],
+        "quote": "המכשיר ומתקן את הדבר הזה קודמו"
+       }
+      },
+      {
+       "claim": "wood facilitates incense",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         56
+        ],
+        "quote": "ועצים מכשירי קטורת הם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l32].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 32-35 explain why the logs precede despite the shared wording, an explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l35].label",
+     "class": "SEMANTIC",
+     "value": "But the two logs go to the large arrangement",
+     "claims": [
+      {
+       "claim": "but logs go to large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "והא אמרת שני גזירי עצים למערכה גדולה אזלי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l35].text",
+     "class": "SEMANTIC",
+     "value": "What is the facilitator? The two logs. But you said that the two logs go to the large arrangement! Rashi: so they are not facilitators of the incense.",
+     "claims": [
+      {
+       "claim": "what is the facilitator: the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מכשיר מאי ניהו שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "but logs go to large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "והא אמרת שני גזירי עצים למערכה גדולה אזלי"
+       }
+      },
+      {
+       "claim": "so they are not facilitators of incense",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "ואינם מכשירי קטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l35].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 36 attacks the facilitator reason with \"but you said\", an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l37].label",
+     "class": "SEMANTIC",
+     "value": "R. Yirmeya: the category of wood",
+     "claims": [
+      {
+       "claim": "R. Yirmeya: category of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רבי ירמיה שום עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l37].text",
+     "class": "SEMANTIC",
+     "value": "R. Yirmeya says: the category of wood. Rashi: although these logs do not go to the incense, the name 'wood' is a facilitator of the incense.",
+     "claims": [
+      {
+       "claim": "R. Yirmeya: category of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רבי ירמיה שום עצים"
+       }
+      },
+      {
+       "claim": "though not for incense, the name wood facilitates",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         60
+        ],
+        "quote": "אף על גב דהני לאו לקטורת אזלי שם עצים מכשירי קטורת הן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l37].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yirmeya replies to the objection, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l38].label",
+     "class": "SEMANTIC",
+     "value": "Ravina: having begun, he finishes",
+     "claims": [
+      {
+       "claim": "Ravina: began, he finishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "רבינא אמר הואיל והתחיל במערכה גומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l38].text",
+     "class": "SEMANTIC",
+     "value": "Ravina says: since he began with the arrangement, he finishes.",
+     "claims": [
+      {
+       "claim": "Ravina: began, he finishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "רבינא אמר הואיל והתחיל במערכה גומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l38].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ravina gives another reply to the same objection, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l39].label",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: one can bring inside from the large arrangement",
+     "claims": [
+      {
+       "claim": "Rav Ashi: brings inside from large if no wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רב אשי אמר אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l39].text",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi says: if he does not find wood for the second arrangement, does he not bring inside from the large arrangement?",
+     "claims": [
+      {
+       "claim": "Rav Ashi: brings inside from large if no wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רב אשי אמר אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l39].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Ashi gives a third reply to the same objection, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l41].label",
+     "class": "SEMANTIC",
+     "value": "Why is the ash of the inner altar before the five lamps? Abaye: a tradition",
+     "claims": [
+      {
+       "claim": "inner ash before five lamps, what reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות מאי טעמא"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l41].text",
+     "class": "SEMANTIC",
+     "value": "The ash of the inner altar comes before the tending of five lamps. What is the reason? Abaye says: I have it as a tradition; a reason I do not know. Rashi: the tradition is that this is their order.",
+     "claims": [
+      {
+       "claim": "inner ash before five lamps, what reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות מאי טעמא"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      },
+      {
+       "claim": "tradition is that this is their order",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "גמרא גמירנא. שכן סידרן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l41].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step is built around \"what is the reason\" on line 42, a question, with Abaye's reply."
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l43].label",
+     "class": "SEMANTIC",
+     "value": "Rava: like Reish Lakish, one does not pass over the mitzvot",
+     "claims": [
+      {
+       "claim": "Rava: like Reish Lakish, not pass over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l43].text",
+     "class": "SEMANTIC",
+     "value": "Rava says: it is like Reish Lakish, for Reish Lakish said: one does not pass over the mitzvot. Rashi: one who encounters a mitzva should not pass it by. The text continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Rava: like Reish Lakish, not pass over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "one who meets a mitzva should not pass it by",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         62
+        ],
+        "quote": "הפוגע במצוה לא יעבור ממנה"
+       }
+      },
+      {
+       "claim": "text continues (catchword)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033a-l43].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava supplies the reason asked for on line 42, an answer."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A forty line sequence with several derivations, objections and three competing answers, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Which steps in Abaye's order does the Gemara support with a verse, which with a reason, and which does Abaye know only by tradition?",
+     "claims": [
+      {
+       "claim": "verse support",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "דכתיב ובער עליה הכהן עצים"
+       }
+      },
+      {
+       "claim": "reason support",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Abaye's order of the daily services, and the reasons for its first steps",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      },
+      {
+       "claim": "large preferred for greater atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Abaye sets out the order from tradition and according to Abba Shaul: large wood arrangement, second arrangement for incense, two logs, ash of the inner altar, five lamps, blood of the daily offering, two lamps, incense, limbs, meal-offering, griddle-cakes, libations, additional offerings, vessels of frankincense, afternoon daily offering. The Gemara then asks about the first steps. The large arrangement comes first because its atonement is greater, or because, if wood is not found for the second, one brings inside from the large one. The two logs come after the second arrangement, from 'upon it, and not upon its counterpart', and before the ash of the inner altar, because a facilitator comes first. Why the inner altar comes before the five lamps, Abaye does not know beyond the tradition; Rava cites Reish Lakish: one does not pass over the mitzvot.",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      },
+      {
+       "claim": "large arrangement before second for incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מערכה גדולה קודמת למערכה שניה של קטורת"
+       }
+      },
+      {
+       "claim": "second before two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מערכה שניה של קטורת קודמת לסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "logs before inner ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "inner ash before five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "five lamps before daily blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps before incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "והטבת שתי נרות קודם לקטורת"
+       }
+      },
+      {
+       "claim": "incense before limbs before meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "וקטורת קודם לאברים ואברים למנחה"
+       }
+      },
+      {
+       "claim": "meal-offering, griddle-cakes, libations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ומנחה לחביתין וחביתין לנסכין"
+       }
+      },
+      {
+       "claim": "libations, additional offerings, frankincense vessels, afternoon offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ונסכין למוספין ומוספין לבזיכין ובזיכין לתמיד של בין הערבים"
+       }
+      },
+      {
+       "claim": "Gemara asks about the first steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "מנא לן"
+       }
+      },
+      {
+       "claim": "large preferred for greater atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+       }
+      },
+      {
+       "claim": "if no wood for second, brings from large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "ואיבעית אימא אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      },
+      {
+       "claim": "upon it, not its counterpart, so counterpart exists",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "עליה ולא על חברתה מכלל דאיתא לחברתה"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      },
+      {
+       "claim": "Rava: like Reish Lakish, not pass over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Abaye, who sets out the whole order, says of one of its steps: I have it as a tradition; a reason I do not know.",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara goes through the first four steps in turn. A baraita finds the two arrangements in the words of the verse, and the large one is put first because its atonement is greater, or because, if wood is not found for the second, one brings inside from the large one. 'Upon it, and not upon its counterpart' shows that the second arrangement is already there when the two logs are set. 'In the morning, in the morning' is written both of the logs and of the inner altar, and even so the logs come before the ash, because a facilitator is preferable. When it is objected that the logs go to the large arrangement, R. Yirmeya, Ravina and Rav Ashi each answer. For the ash before the five lamps, Abaye has only the tradition, and Rava cites Reish Lakish.",
+     "claims": [
+      {
+       "claim": "a baraita finds the arrangements in verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דתניא היא העולה על מוקדה על המזבח כל הלילה זו מערכה גדול'"
+       }
+      },
+      {
+       "claim": "second arrangement from fire kept burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ואש המזבח תוקד בו זו מערכה שניה"
+       }
+      },
+      {
+       "claim": "large preferred for greater atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+       }
+      },
+      {
+       "claim": "if no wood for second, brings from large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "ואיבעית אימא אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      },
+      {
+       "claim": "upon it, not its counterpart, so counterpart exists",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "עליה ולא על חברתה מכלל דאיתא לחברתה"
+       }
+      },
+      {
+       "claim": "in the morning written of both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אע\"ג דהכא כתיב בבקר בבקר והכא כתיב בבקר בבקר"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      },
+      {
+       "claim": "but logs go to large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "והא אמרת שני גזירי עצים למערכה גדולה אזלי"
+       }
+      },
+      {
+       "claim": "R. Yirmeya: category of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רבי ירמיה שום עצים"
+       }
+      },
+      {
+       "claim": "Ravina: began, he finishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "רבינא אמר הואיל והתחיל במערכה גומר"
+       }
+      },
+      {
+       "claim": "Rav Ashi: brings inside from large if no wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רב אשי אמר אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      },
+      {
+       "claim": "Rava: like Reish Lakish, not pass over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Abaye gives the order from tradition, and the Gemara asks for the source or reason behind its first steps. For the first step the reasoning is argued both ways: the large arrangement has greater atonement, but coals from the second are brought inside.",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      },
+      {
+       "claim": "Gemara asks the source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "קטורת מנא לן"
+       }
+      },
+      {
+       "claim": "large preferred for greater atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+       }
+      },
+      {
+       "claim": "second preferable since brought inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אדרבה מערכה שניה עדיפא שכן מכניסין ממנה לפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "In what order are the daily services done, and why does each of the first steps come before the next?",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      },
+      {
+       "claim": "asks why each comes before the next",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "להטבת חמש נרות מאי טעמא"
+       }
+      },
+      {
+       "claim": "why second before logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מנא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "A learner may think that the doubled 'in the morning, in the morning' puts the two logs before the ash of the inner altar. The Gemara says the phrase is written of both; the logs come first because a facilitator comes first.",
+     "claims": [
+      {
+       "claim": "in the morning written of both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אע\"ג דהכא כתיב בבקר בבקר והכא כתיב בבקר בבקר"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Two arrangements, two logs, inner ash, five lamps, blood, two lamps, incense, limbs; then meal-offering, griddle-cakes, libations, additional offerings, frankincense, and the afternoon offering last.",
+     "claims": [
+      {
+       "claim": "large arrangement before second for incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מערכה גדולה קודמת למערכה שניה של קטורת"
+       }
+      },
+      {
+       "claim": "second before two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מערכה שניה של קטורת קודמת לסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "logs before inner ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "inner ash before five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "five lamps before daily blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps before incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "והטבת שתי נרות קודם לקטורת"
+       }
+      },
+      {
+       "claim": "incense before limbs before meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "וקטורת קודם לאברים ואברים למנחה"
+       }
+      },
+      {
+       "claim": "meal-offering, griddle-cakes, libations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ומנחה לחביתין וחביתין לנסכין"
+       }
+      },
+      {
+       "claim": "libations, additional offerings, frankincense vessels, afternoon offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ונסכין למוספין ומוספין לבזיכין ובזיכין לתמיד של בין הערבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The first three steps receive a source or a reason. For the fourth, the ash of the inner altar before the five lamps, two answers stand side by side: Abaye's tradition without a known reason, and Rava's from Reish Lakish. The text continues on the next amud.",
+     "claims": [
+      {
+       "claim": "first step has a verse source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "מנא לן דתניא"
+       }
+      },
+      {
+       "claim": "second step has a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "דכתיב ובער עליה הכהן עצים"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      },
+      {
+       "claim": "Rava: like Reish Lakish, not pass over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "the amud ends inside Reish Lakish's dictum",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Abaye's order is a tradition according to Abba Shaul; the Gemara supports its first steps in different ways: a verse, a reason, or, for Abaye on the ash before the five lamps, the tradition alone.",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      },
+      {
+       "claim": "wood upon it, verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "דכתיב ובער עליה הכהן עצים בבקר בבקר"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The point is how different kinds of support back an ordering, a conceptual lesson."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "In Abaye's order five lamps are tended before the blood of the daily offering, and two after that blood and before the incense.",
+     "claims": [
+      {
+       "claim": "five lamps before daily blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps before incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "והטבת שתי נרות קודם לקטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "All seven lamps are tended together, with nothing in between.",
+     "claims": [
+      {
+       "claim": "five and two lamps are separate steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד ודם התמיד קודם להטבת שתי נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The two logs go to the large arrangement. Rashi explains R. Yirmeya: although these do not go to the incense, the name 'wood' is a facilitator of the incense.",
+     "claims": [
+      {
+       "claim": "but logs go to large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "והא אמרת שני גזירי עצים למערכה גדולה אזלי"
+       }
+      },
+      {
+       "claim": "R. Yirmeya: category of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רבי ירמיה שום עצים"
+       }
+      },
+      {
+       "claim": "Rashi on R. Yirmeya",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         60
+        ],
+        "quote": "אף על גב דהני לאו לקטורת אזלי שם עצים מכשירי קטורת הן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Yirmeya means that the two logs are placed on the arrangement for incense.",
+     "claims": [
+      {
+       "claim": "but logs go to large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "והא אמרת שני גזירי עצים למערכה גדולה אזלי"
+       }
+      },
+      {
+       "claim": "R. Yirmeya: category of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רבי ירמיה שום עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "Abaye says he has it as a tradition and does not know a reason. It is Rava who gives one, from Reish Lakish.",
+     "claims": [
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      },
+      {
+       "claim": "Rava: like Reish Lakish, not pass over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Abaye gives a reason why the ash of the inner altar comes before the five lamps.",
+     "claims": [
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Rashi: the second arrangement is made on the outer altar near its southwest corner, and coals are raked from it and brought to the inner altar for the incense, half in the morning and half in the afternoon.",
+     "claims": [
+      {
+       "claim": "second arrangement near southwest corner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "שעושין בקרן מערבית דרומית משוך מן הקרן ד' אמות לצד צפון"
+       }
+      },
+      {
+       "claim": "on the outer altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שתהא על מזבח החיצון"
+       }
+      },
+      {
+       "claim": "coals raked and brought inside for incense",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "שממנה חותין גחלים להכניס למזבח פנימי שחרית וערבית להקטיר עליה קטורת תמיד"
+       }
+      },
+      {
+       "claim": "half morning half afternoon",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "פרס שחרית ופרס בין הערבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Rashi: the two logs are arranged upon the large arrangement.",
+     "claims": [
+      {
+       "claim": "two logs arranged on the large arrangement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "שמסדרין על מערכה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The blood of the daily offering: the five lamps come before it and the two lamps after it.",
+     "claims": [
+      {
+       "claim": "five lamps before daily blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In Abaye's order, what comes between the tending of the five lamps and the tending of the two lamps?",
+     "claims": [
+      {
+       "claim": "five lamps tending",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "two lamps tending",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "להטבת שתי נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because its greater atonement is preferable even so. Or, if you wish: if he does not find wood for the second arrangement, he brings inside from the large one.",
+     "claims": [
+      {
+       "claim": "even so greater atonement is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אפי' הכי כפרתה מרובה עדיפא"
+       }
+      },
+      {
+       "claim": "if no wood for second, brings from large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "ואיבעית אימא אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara put the large arrangement before the second, although coals from the second are brought inside?",
+     "claims": [
+      {
+       "claim": "large arrangement before second for incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מערכה גדולה קודמת למערכה שניה של קטורת"
+       }
+      },
+      {
+       "claim": "second preferable since brought inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אדרבה מערכה שניה עדיפא שכן מכניסין ממנה לפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "A facilitator is preferable. Rashi: wood facilitates the incense.",
+     "claims": [
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      },
+      {
+       "claim": "wood facilitates incense",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         56
+        ],
+        "quote": "ועצים מכשירי קטורת הם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "'In the morning, in the morning' is written both of the two logs and of the inner altar. What, then, puts the logs first?",
+     "claims": [
+      {
+       "claim": "in the morning written of both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אע\"ג דהכא כתיב בבקר בבקר והכא כתיב בבקר בבקר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "Abaye has it as a tradition and does not know a reason. Rava says it is like Reish Lakish, who said that one does not pass over the mitzvot.",
+     "claims": [
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      },
+      {
+       "claim": "Rava: like Reish Lakish, not pass over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "How do Abaye and Rava differ on why the ash of the inner altar comes before the five lamps?",
+     "claims": [
+      {
+       "claim": "inner ash before five lamps, what reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות מאי טעמא"
+       }
+      },
+      {
+       "claim": "Abaye: tradition, reason not known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       }
+      },
+      {
+       "claim": "Rava: like Reish Lakish, not pass over mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Large arrangement, second arrangement for incense, two logs, ash of the inner altar, five lamps, blood of the daily offering, two lamps, incense, limbs, meal-offering, griddle-cakes, libations, additional offerings, vessels of frankincense, afternoon daily offering",
+     "claims": [
+      {
+       "claim": "large arrangement before second for incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מערכה גדולה קודמת למערכה שניה של קטורת"
+       }
+      },
+      {
+       "claim": "second before two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מערכה שניה של קטורת קודמת לסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "logs before inner ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "inner ash before five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "five lamps before daily blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps before incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "והטבת שתי נרות קודם לקטורת"
+       }
+      },
+      {
+       "claim": "incense before limbs before meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "וקטורת קודם לאברים ואברים למנחה"
+       }
+      },
+      {
+       "claim": "meal-offering, griddle-cakes, libations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ומנחה לחביתין וחביתין לנסכין"
+       }
+      },
+      {
+       "claim": "libations, additional offerings, frankincense vessels, afternoon offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ונסכין למוספין ומוספין לבזיכין ובזיכין לתמיד של בין הערבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Abaye's order according to Abba Shaul",
+     "claims": [
+      {
+       "claim": "Abaye orders from tradition per Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element lists the services in order as lines 5-15 do, a sequence."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The large arrangement (greater atonement) beside the second arrangement (from it one brings inside)",
+     "claims": [
+      {
+       "claim": "large preferred for greater atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+       }
+      },
+      {
+       "claim": "second preferable since brought inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אדרבה מערכה שניה עדיפא שכן מכניסין ממנה לפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "Which arrangement comes first",
+     "claims": [
+      {
+       "claim": "which arrangement comes first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ואיפוך אנא מסתברא מערכה גדולה עדיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 22-24 weigh the two arrangements against each other, a contrast."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Three answers to 'but the two logs go to the large arrangement': R. Yirmeya, the category of wood; Ravina, having begun he finishes; Rav Ashi, if wood is not found for the second, one brings inside from the large one",
+     "claims": [
+      {
+       "claim": "but logs go to large arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "והא אמרת שני גזירי עצים למערכה גדולה אזלי"
+       }
+      },
+      {
+       "claim": "R. Yirmeya: category of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רבי ירמיה שום עצים"
+       }
+      },
+      {
+       "claim": "Ravina: began, he finishes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "רבינא אמר הואיל והתחיל במערכה גומר"
+       }
+      },
+      {
+       "claim": "Rav Ashi: brings inside from large if no wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רב אשי אמר אי לא משכח עצים למערכה שניה מי לא מעייל ממערכה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].label",
+     "class": "SEMANTIC",
+     "value": "Why the logs come before the ash",
+     "claims": [
+      {
+       "claim": "logs before inner ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "facilitator is preferable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אפי' הכי מכשיר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three answers on lines 37-40 are set side by side, a comparison."
+    }
+   ]
+  }
+ ]
+}

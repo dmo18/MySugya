@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-33a-c2",
+ "daf": "33a",
+ "pageReading": "Lines 1-3 (up to מצוה למרק): end of Reish Lakish's statement from 32b, 'therefore we learned' majority of one in a bird, two in an animal; Gemara asks why finish the cut if not even rabbinically disqualified; answer: mitzva. Lines 3-17: Abaye's order from tradition per Abba Shaul, ending with the afternoon tamid, from 'upon it' of the shelamim verse. Lines 17-22: baraita for large arrangement and second arrangement. Lines 22-27: reverse it? atonement greater, or one can bring from the large one. Lines 27-32: second arrangement before two logs from 'upon it', written twice. Lines 32-37: two logs before inner ash, facilitator; objection the logs go to the large arrangement. Lines 37-41: R. Yirmeya, Ravina, Rav Ashi answer. Lines 41-44: inner ash before five lamps: Abaye tradition without reason, Rava cites Reish Lakish. Line 45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[11].label",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[15].label",
+    "sugyot[1].argumentFlow[15].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[3].question",
+    "sugyot[1].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says: the category of wood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "אמר רבי ירמיה שום"
+   },
+   "problem": "Rava and R. Yirmeya are exchanged through the whole topic: R. Yirmeya says 'category of wood' (lines 37-38), and Rava says 'like Reish Lakish' (line 43). The summary and the shown English have it correctly, so the screen contradicts itself.",
+   "fix": "R. Yirmeya: the category of wood. Rava: like Reish Lakish, one does not pass over the mitzvot."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מצוה למרק"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מצוה למרק"
+   },
+   "problem": "The page and Rashi say nothing about the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מצוה למרק"
+   },
+   "problem": "Nothing here concerns doubt or stringency; the page says only that finishing the cut is a mitzva.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "גמרא גמירנא סברא לא ידענא"
+   },
+   "problem": "The page and Rashi say nothing about the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The large arrangement before the second: a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "מנא לן דתניא"
+   },
+   "problem": "The source is a baraita (דתניא), not a Mishnah; the step's own text says baraita.",
+   "fix": "The large arrangement before the second: a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "גמרא גמירנא סברא לא ידענא"
+   },
+   "problem": "No line states a halachic ruling; the field turns an analytic summary into halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "precedes the limbs, for burning the limbs of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "קודמת. לסדר לפני"
+   },
+   "problem": "The English belongs to Rashi line 22; this line has no limbs.",
+   "fix": "burnings. Precedes: to be arranged before"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "precedes - to be arranged before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "קודמת לאברים להקטיר אברי"
+   },
+   "problem": "The English belongs to Rashi line 10; the limbs are missing.",
+   "fix": "precedes the limbs: to burn the limbs of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "I do not know - to give a reason for the matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "דרומית משוך מן הקרן"
+   },
+   "problem": "The English belongs to Rashi line 61 and has nothing to do with this line.",
+   "fix": "southwest, drawn four cubits from the corner"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "corner, drawn four cubits from the corner",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "לתת טעם לדבר מדעתי"
+   },
+   "problem": "The English belongs to Rashi line 12.",
+   "fix": "I do not know: to give a reason for the matter from my own understanding. One does not pass over: one who encounters"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "of the incense? Category of wood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "יינו של תמיד"
+   },
+   "problem": "The English belongs to Rashi line 59.",
+   "fix": "the wine of the daily offering. And the libations before the additional offerings:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 mistranslation",
+   "quote": "the daily offering's own wine. And the libations before the additional offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "שום עצים. אף על גב"
+   },
+   "problem": "The English belongs to Rashi line 27.",
+   "fix": "incense. Category of wood: even though these do not go to the incense, the name"
+  },
+  {
+   "id": "F14",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-033a-l09].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor (display line break)",
+   "quote": "וַהֲטָבַת חָמֵשׁ נֵרוֹת",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "והטבת חמש נרות קודם לדם"
+   },
+   "problem": "Printed line 10 is split in two in the pointed segment, so the segment is numbered as starting on line 9, which holds none of its words.",
+   "fix": "Remove the break after נרות and start the segment on line 10."
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "9",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "מזבח הפנימי קודם להטבת"
+   },
+   "problem": "Both cite line 9 for segment l09, but l09's words begin on printed line 10. The other cited lines are right and the segment named is right.",
+   "fix": "Drop the line 9 reference.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "relatedSugyot targets on 33b and 34a: their content is not in the packet beyond the first lines of 33b"
+ ]
+}

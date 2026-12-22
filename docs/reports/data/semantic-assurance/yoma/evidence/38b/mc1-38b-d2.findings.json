@@ -1,0 +1,836 @@
+{
+ "reviewId": "mc1-38b-d2",
+ "daf": "38b",
+ "pageReading": "L1-3 end of the previous statement: your own is given you; no one touches what is prepared for another; no kingdom overlaps another. L3-6 baraita on Hugras's singing (thumb in mouth, finger between nimin). L6-14 baraita on Ben Kamtzar's refusal to teach writing; no answer; Prov 10:7. L14-16 R. Elazar: rot on their names, not used. L16-21 Ravina objects from Doeg ben Yosef; see what befell him. L21-23 R. Elazar: righteous from himself, wicked also from his fellow. L23-29 Ravina and a Sage: Torah sources (Abraham; Sodom). L29-32 Obadiah and Esau. L32-37 blessing and curse inferred from each other. L37-39 world created for one righteous. L39-41 forgetting Torah. L41-46 R. Yochanan on the righteous (successor, each generation, world endures); Rav Nahman. L46-49 not sinning again; school of R. Sheila. L49-51 Reish Lakish; parable of naphtha and balsam seller, continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar: forgotten; R. Yochanan: preserved in infamy",
+   "problem": "R. Yochanan gives no view on this verse; R. Elazar alone explains it (rot on their names, so we do not name children after them). Nobody says the name is preserved in infamy.",
+   "fix": "R. Elazar: rot comes on their names, for we do not name children after them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר ר' אלעזר רקביבות תעלה בשמותן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "divine provision for Temple",
+   "problem": "The page says a person's sustenance comes from what is set aside for him; nothing about provision for the Temple (also Rashi 1).",
+   "fix": "what is a person's own is given to him; no one touches what is prepared for another.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומשלך יתנו לך אין אדם נוגע במוכן לחבירו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "God provides what is needed for Temple service",
+   "problem": "The unit is about a person receiving his own portion and kingdoms not overlapping, not God supplying Temple needs or skills.",
+   "fix": "A person receives his own portion: no one touches what is prepared for another.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אין אדם נוגע במוכן לחבירו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the page concerns doubts or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ואין מלכות נוגעת בחברתה אפי' כמלא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Temple service depends on God's provision: even withheld knowledge eventually becomes available.",
+   "problem": "These fields recast the saying as a teaching that withheld Temple knowledge or resources come from God and cannot be withheld. The Hebrew speaks of a person's own portion, which no one else can touch.",
+   "fix": "Your own is given to you: no one can take what is prepared for another, and one kingdom does not overlap another by a hairbreadth.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומשלך יתנו לך אין אדם נוגע במוכן לחבירו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "God provided the needed knowledge even when families withheld it",
+   "problem": "The page never says God supplied withheld skills.",
+   "fix": "Replace with a misconception about the saying itself (a person's portion is not taken by another).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומשלך יתנו לך אין אדם נוגע במוכן לחבירו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "God provides all that is needed for the Temple service",
+   "problem": "Aggadic unit with no ruling; the bottom line is invented.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ומשלך יתנו לך"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "his descendants also kept it secret",
+   "problem": "Nothing on the page mentions Hugras's descendants, their secrecy, or the skill being lost.",
+   "fix": "Delete the descendants and lost-technique claims.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "מכניס גודלו לתוך פיו ומניח"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "He refused to teach it; his descendants also kept it secret; the technique was lost.",
+   "problem": "The step points at the segment of the Ben Kamtzar baraita (his writing skill) and presents it as Hugras's refusal. Ben Kamtzar is missing from the write-up altogether.",
+   "fix": "Ben Kamtzar would not teach his writing skill (four quills); unlike the others he had no answer for it, and 'the name of the wicked shall rot' is said of him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בן קמצר לא רצה ללמד על מעשה הכתב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Rambam is not on the page and there is no ruling here.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "תניא כשהוא נותן קולו בנעימה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "extraordinary skill did not obligated him",
+   "problem": "The sentence is broken and says 'obligated' where it must mean 'exempt'.",
+   "fix": "extraordinary skill did not exempt him from censure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כשהוא נותן קולו בנעימה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "was extraordinary but never taught; lost at his death",
+   "problem": "Narrative unit with no ruling; 'lost at his death' is not on the page.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "מכניס גודלו לתוך פיו ומניח"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the voice and knowledge both perished with him",
+   "problem": "The page does not say the technique perished with him.",
+   "fix": "Hugras's singing technique: thumb in mouth, finger between the parts of the lip.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "מכניס גודלו לתוך פיו ומניח"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan: the name is forgotten",
+   "problem": "R. Yochanan says nothing on this verse; the 'we do not use their names' reading is R. Elazar's, and there is no dispute. Line 19 is Jeremiah's lament in Ravina's Doeg objection.",
+   "fix": "R. Elazar: rot comes on their names; we do not name children after them. Step at line 19: Jeremiah and the Divine Spirit on what befell the child named Doeg.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר ר' אלעזר רקביבות תעלה בשמותן"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Their name is preserved in infamy",
+   "problem": "R. Elazar says the opposite of preserving the name: it rots and is not given to others. At line 21 he says a righteous person is remembered for his own deeds and a wicked one also through his fellow.",
+   "fix": "Their names rot: we do not name children after them. Line 21: a righteous person on his own account, a wicked one even through his fellow.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רקביבות תעלה בשמותן דלא מסקינן בשמייהו"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Mishna's explicit naming of shamed families serves as proof for R. Elazar",
+   "problem": "There is no dispute and no proof from the Mishnah; the only challenge is Ravina's from Doeg ben Yosef, answered 'see what befell him'.",
+   "fix": "Ravina objects from the child named Doeg; answer: see what happened to him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דלא מסקינן בשמייהו"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Mishna records the names of the families for shame",
+   "problem": "Lines 23-26 are Ravina asking a Sage the Torah source for 'the memory of the righteous is a blessing', answered from Genesis 18:17-18.",
+   "fix": "Ravina asks for the Torah source of 'memory of the righteous for blessing': God mentions Abraham and at once blesses him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר ליה רבינא לההוא מרבנן דהוה מסדר אגדתא קמיה"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "But the memory of the righteous is for blessing",
+   "problem": "Lines 26-29 seek the source for 'the name of the wicked shall rot' (Sodom), not the memory of the righteous.",
+   "fix": "The Torah source for 'the name of the wicked shall rot': Lot's tent near Sodom, followed by 'the men of Sodom were wicked'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מדאורייתא מנא לן דכתיב ויאהל עד סדום"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Both interpretations teach: Temple service creates a permanent legacy",
+   "problem": "Line 29 is R. Elazar on a righteous man between two wicked (Obadiah) and a wicked man between two righteous (Esau); no Temple service and no ruling.",
+   "fix": "R. Elazar: Obadiah lived between two wicked people and did not learn from them; Esau between two righteous and did not learn from them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "צדיק דר בין שני רשעים ולא למד ממעשיהם"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "both legacies are permanent",
+   "problem": "Aggadic unit with no ruling; permanence of Temple legacies is not stated.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "צדיק דר בין שני רשעים ולא למד ממעשיהם"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute invented",
+   "quote": "Forgotten or Shamed?",
+   "problem": "Frames a dispute between forgetting and lasting shame that the page does not have.",
+   "fix": "'The Name of the Wicked Shall Rot'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רקביבות תעלה בשמותן"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud / beyond the page",
+   "quote": "The Mishna's praised and shamed families are mirror images",
+   "problem": "R. Elazar derives this from Genesis verses about Abraham and Sodom, not from the Mishnah's families, sharing or withholding.",
+   "fix": "R. Elazar: God's blessing of Abraham is followed by Sodom's curse, and Sodom's wickedness by Abram's blessing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "מברכתן של צדיקים אתה למד קללה לרשעים"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "one verse teaches both",
+   "problem": "Each direction has its own pair of verses; neither comes from one verse or from the Mishnah.",
+   "fix": "The Gemara brings a separate pair of verses for each direction.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ואנשי סדום רעים וחטאים לה' וה' אמר אל אברם"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Ben Katin and Queen Helene are blessed; Beth Garmu is shamed",
+   "problem": "Lines 35-39 give the Sodom/Abram verses and R. Elazar's teaching that a world is created even for one righteous person.",
+   "fix": "From Sodom's wickedness to Abram's blessing; R. Elazar: even for one righteous person a world is created.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "אפי' בשביל צדיק אחד עולם"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The righteous who shared Temple skills: their memory is for blessing.",
+   "problem": "Line 39 is about one who forgets his learning (R. Elazar, R. Abbahu).",
+   "fix": "R. Elazar: forgetting one's learning causes exile for one's children; R. Abbahu: he is lowered from his greatness.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "כל המשכח דבר מתלמודו"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The wicked who withheld: their name is for shame.",
+   "problem": "Line 41 is R. Yochanan: no righteous person dies before another is created, and God planted them in each generation.",
+   "fix": "No righteous person leaves the world until one like him is created; God spread the righteous across the generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "צדיק נפטר מן העולם עד שנברא צדיק כמותו"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "any act of righteous sharing creates legacy; withholding creates shame",
+   "problem": "Line 44 is that the world endures even for one righteous person.",
+   "fix": "Even for one righteous person the world endures (R. Yochanan; R. Hiyya's proof, Rav Nahman bar Yitzhak's reply).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אפי' בשביל צדיק אחד העולם מתקיים"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Temple families chapter concludes",
+   "problem": "Line 49 is Reish Lakish on coming to defile or purify, and the school of R. Yishmael's parable.",
+   "fix": "Reish Lakish: one who comes to defile is given an opening; one who comes to purify is helped.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "בא לטמא פותחין לו בא לטהר מסייעין אותו"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "Additional aggadic teachings about righteous and wicked legacy.",
+   "problem": "The step is about a person who passed most years, or two chances, without sin not sinning again; 'legacy' is wrong framing.",
+   "fix": "State the two teachings."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "you learn the nature of the wicked's punishment",
+   "problem": "Aggadic unit should have no bottom line; it also speaks of punishment and drops the reverse direction.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "מברכתן של צדיקים אתה למד קללה לרשעים"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "yet this one named his infant after him. See what became of him",
+   "problem": "English belongs to another line.",
+   "fix": "opposite the partition of the nose: thrown back all at",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "נגד מחיצת החוטם"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "opposite the partition of the nose. Would recoil suddenly",
+   "problem": "English belongs to another line.",
+   "fix": "was, yet this one named his infant after him. See -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "קראו לתינוק בשמו"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "He foresaw in His mind that the light of the world would endure",
+   "problem": "English belongs to another line.",
+   "fix": "and it is not written 'name of a wicked one' (singular): Shall I hide it -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ולא כתיב שם רשע"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and it is not written '[the] name of a wicked person' in the singular",
+   "problem": "English belongs to another line.",
+   "fix": "He saw in His mind that the light of the world would endure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "ראה בדעתו להתקיים"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "after the righteous, for Doeg the Edomite was wicked",
+   "problem": "בשמייהו means 'after them' (the wicked); 'the righteous' reverses the point.",
+   "fix": "after them, for Doeg the Edomite was wicked",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "דהא דואג האדומי רשע"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "comes to become pure",
+   "problem": "לטמא is to become impure.",
+   "fix": "comes to become impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "בא אדם לטמא"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "for a third 'foot' (Numbers 22), He shall guard him these times",
+   "problem": "Rashi cites 'three regalim' (Num 22) only to show regalim means 'times'; there is no third occasion here.",
+   "fix": "[as in] 'three regalim' (Numbers 22), meaning times; He will guard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שלש רגלים (במדבר כב) פעמים"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[22].links",
+    "rashi[23].links"
+   ],
+   "severity": "S2",
+   "rule": "Rashi shown under a line it does not explain",
+   "quote": "yoma-038b-l26",
+   "problem": "The comment on 'name of the wicked' (plural) explains R. Elazar's derivation in l21 and stands before the comment on l23; l26 is linked instead and line 23 is not under l21.",
+   "fix": "Link rashi 22 and the opening of 23 to l21, not l26.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ולא כתיב שם רשע"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F39",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-038b-l03].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss contradicting Rashi",
+   "quote": "between the strings</b> of a lyre",
+   "problem": "Rashi explains the נימין as the parting of the lip hair by the nose, not lyre strings.",
+   "fix": "places his finger between the two sides of his moustache",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בין חליקת נימת השפה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Existence and content of related topic ids on 38a",
+  "Whether the 38a Mishnah wording supports the censure framing beyond the context lines"
+ ]
+}

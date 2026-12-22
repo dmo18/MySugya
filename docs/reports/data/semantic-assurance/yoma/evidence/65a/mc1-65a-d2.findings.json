@@ -1,0 +1,452 @@
+{
+ "reviewId": "mc1-65a-d2",
+ "daf": "65a",
+ "pageReading": "L1-2 everyone agrees: if atonement was gained with the animal not lost, the lost one dies. L2-5 challenge to Rav (two for a guarantee: one atones, other grazes, R. Oshaya). L5-7 answer: Rava, Rav holds like R. Yosei, so as if set aside for loss. L7-14 Mishnah R. Yehuda 'dies': fine for R. Yochanan; for Rav, R. Yehuda refers to the second of the first pair. L14-19 others object from 'and furthermore': fine for Rav, difficult for R. Yochanan. L19-23 blood spilled / scapegoat dies; why spill if scapegoat mitzva done. L23-26 school of R. Yannai: alive until the blood is placed. L26-33 Shekalim mishnah; R. Yehuda: recovered shekels count for next year. L33-35 Rava: this year's obligations offered next year. L35-41 Abaye objects from lost YK bull and goat and idolatry goats; R. Eliezer and R. Shimon: graze; ends 'he said to him'. L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שאם נתכפר בשאינה אבודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped condition changes the ruling",
+   "quote": "the original is left to die",
+   "problem": "The page's agreed case is only when atonement was already gained through the animal that was not lost; mere designation of a replacement does not condemn the original.",
+   "fix": "If he gained atonement through the animal that was not lost, the lost one is left to die.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שאם נתכפר בשאינה אבודה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; communal versus individual",
+   "quote": "Yom Kippur",
+   "problem": "The rule of lines 1-2 is about an individual's sin-offering; the Yom Kippur goat is communal, and whether it dies is disputed (R. Eliezer and R. Shimon: a communal sin-offering is not left to die).",
+   "fix": "Speak of an individual's sin-offering, not a Yom Kippur one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "שאין חטאת צבור מתה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the screen contradict",
+   "quote": "the original is still invalid and holy",
+   "problem": "It calls the original invalid, while the same topic says it is technically valid and 'not invalid'.",
+   "fix": "Say it is still consecrated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבודה מתה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "cannot be sold",
+   "problem": "The page gives no rule or reason about selling the animal; its reasoning is that the second was designated as if for loss (Rava, following R. Yosei).",
+   "fix": "Drop the claim about sale and give the page's own reasoning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "כיון דאמר רבא רב סבר לה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The replacement filled the purpose; the original is still consecrated but has no remaining role.",
+   "problem": "The cited segment is an objection to Rav: these are like two sin-offerings set aside as a guarantee, where one atones and the second grazes, not dies.",
+   "fix": "Challenge: according to Rav this is like designating two as a guarantee, where R. Oshaya says the second grazes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     5
+    ],
+    "quote": "מתכפר באחת מהם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "A sin-offering left with no purpose and no further use: it must die.",
+   "problem": "Line 7 cites the Mishnah where R. Yehuda says the goat dies, and asks how this fits Rav and R. Yochanan; the Gemara states no general principle.",
+   "fix": "R. Yehuda (Mishnah): it shall die; the Gemara asks how this fits Rav.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תנן רבי יהודה אומר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.title",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / S2 beyond the page",
+   "quote": "lottery",
+   "problem": "The topic is presented as R. Yehuda teaching that the lottery is the constitutive, divine designating act. The lines say nothing of this: they discuss spilled blood and a dead scapegoat, R. Yannai's verse, the lost shekels and Abaye's objection.",
+   "fix": "Rewrite the topic and the summary's second half around the page's real content.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ועוד אמר רבי יהודה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "No rule about doubts appears anywhere on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ועוד אמר רבי יהודה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Yet R. Yehuda insists it is dispensable.",
+   "problem": "It says the lottery is dispensable, the reverse of Rashi and of the rest of the topic.",
+   "fix": "indispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "המעכב בו אינו אלא הגרלה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "If three valid goats are present, the lottery designates which serves.",
+   "problem": "Line 19 says that if the blood spilled, the scapegoat is left to die. There are no three goats or lottery.",
+   "fix": "R. Yehuda: if the blood spilled, the scapegoat dies (and if the scapegoat dies, the blood is spilled).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "נשפך הדם ימות"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "The lottery is the essential act that creates the Yom Kippur offering status.",
+   "problem": "Line 22 is the Gemara's question why the blood is spilled if the scapegoat dies, not R. Yehuda stating a principle. R. Yannai's school's answer is also missing.",
+   "fix": "Gemara asks why spill the blood; the school of R. Yannai answers from 'shall stand alive'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמאי ישפך"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 false and wrong layer",
+   "quote": "The lottery reveals divine determination, not randomness.",
+   "problem": "Line 26 opens the Shekalim mishnah about townspeople whose shekels were stolen or lost; nothing about lots or theology.",
+   "fix": "Mishnah (Shekalim): the oath over lost or stolen shekels.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "בני העיר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "replacement",
+   "problem": "Line 30 is the Shekalim mishnah on recovered shekels and whether they count for next year; R. Yehuda does not distinguish communal from individual sin-offerings there.",
+   "fix": "Mishnah: recovered shekels do not count for next year; R. Yehuda: they do.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ואין עולין"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "The Yom Kippur goats are communal offerings; their replacement rules follow.",
+   "problem": "Line 33 is Rava explaining R. Yehuda: obligations of this year are offered next year. The speaker is not R. Yehuda and the goats are not discussed; Abaye's objection (lines 35-41) is missing.",
+   "fix": "Rava: R. Yehuda holds this year's obligations are offered next year.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רבא"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "the lottery is the essential designating act",
+   "problem": "The lines state no such ruling; the topic is analytical and breaks off before the answer to Abaye.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     41
+    ],
+    "quote": "איתיביה אביי פר"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "If this were like an communal's counterpart dying",
+   "problem": "The Hebrew says an individual's, which should die; the English says communal and garbles the clause.",
+   "fix": "Why? This is an individual's, so it should die; not only for the Rabbis...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הא דיחיד תמות"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "individual sin-offering",
+   "problem": "צבור is communal, not individual.",
+   "fix": "regarding a communal sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "אחטאת צבור"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en",
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English (exchanged lines)",
+   "quote": "that they were lost. 'They must take an oath'",
+   "problem": "The English of lines 45 and 66 is exchanged.",
+   "fix": "45: and [R. Yehuda] says it shall die; and in the latter clause. 66: that they were lost. 'They take an oath' - the messengers...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ימות וסיפא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[71].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added word",
+   "quote": "meaning shekels set aside",
+   "problem": "The line says 'that were set aside for this year's obligation'; 'obligations' are the offerings, and the line names no shekels.",
+   "fix": "meaning those set aside for this year's obligation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     71
+    ],
+    "quote": "שהופרשו לחובת שנה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "problem": "The first topic's discussion runs to line 19 and the second's to line 41, past the declared ends (the segments begin inside the ranges).",
+   "fix": "End lines 19 and 41."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse Lev 16:10 wording checked from memory only",
+  "Scripture/tractate cross-references in Rashi (Temurah, Ketubot 108a) not verifiable from the packet"
+ ]
+}

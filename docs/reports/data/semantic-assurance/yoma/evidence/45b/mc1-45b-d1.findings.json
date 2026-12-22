@@ -1,0 +1,875 @@
+{
+ "reviewId": "mc1-45b-d1",
+ "daf": "45b",
+ "pageReading": "1-4: end of a baraita begun on 45a: unconsumed limbs are arranged on the altar, or on the ramp or ledge until the great arrangement is made; source 'which the fire consumes'. 4-9: R. Meir uses that verse to teach that consumed pieces of a burnt-offering are returned but incense is not, as R. Chananya bar Minyomi taught from the school of R. Eliezer ben Yaakov. 9-12: everyone has the arrangement added on Yom Kippur, from 'and the fire'; even one who does not expound 'and' expounds 'and the'. 12-16: 'a perpetual fire' is for a baraita: the second arrangement, for incense, is only on the outer altar. 16-23: fire for coal pan and menorah: compare to incense as outer altar, or as the altar near it; the verse 'perpetual fire' decides the outer altar for the menorah. 23-29: coal pan: compare to the menorah (outer altar) or to the incense (nearby altar); 'from upon the altar from before the Lord' means the altar only partly before the Lord, the outer one. 29-31: both phrases are needed: 'from upon the altar' alone could mean the inner altar; 'from before the Lord' alone could mean only the part exactly opposite the entrance. 32: catchword 'but'; the sentence is cut off. No dispute is resolved, R. Yehuda is not named, and 'lo tichbeh' is not expounded as a prohibition.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content and direction",
+   "quote": "The Gemara resolves the R. Meir/R. Yehuda dispute about wood arrangements on the altar, analyzing the verse 'and the fire on the altar shall be kept burning' to determine how many distinct arrangements are required and what each serves.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "דכולי עלמא מיהת מוסיפין בו ביום אית להו מנא להו נפקא להו מוהאש"
+   },
+   "problem": "The amud never resolves the count dispute. On the added arrangement everyone agrees and only its source is asked; R. Yehuda is not named here at all, and most of the page (lines 12-31) derives that the coals and fire for the incense, the menorah and the Yom Kippur pan come from the outer altar.",
+   "fix": "The amud ends the source for returning unconsumed limbs, gives R. Meir's use of that verse (return consumed pieces of a burnt-offering, not of incense), derives the added Yom Kippur arrangement from 'and the fire', and derives that the fire for the incense, the menorah and the coal pan comes from the outer altar."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "אש תמיד תוקד על המזבח לא תכבה לימד על מערכה שניה של קטורת"
+   },
+   "problem": "Nothing on the page speaks of doubts or stringency; the verses are expounded for the place of the altar fires.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: wrong account of R. Meir",
+   "quote": "How does R. Meir resolve the question of wood arrangements, and what does 'the fire on the altar shall be kept burning' add?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ור' מאיר עיכולי עולה אתה מחזיר ואי אתה מחזיר עיכולי קטורת"
+   },
+   "problem": "R. Meir's only position on this amud is what he learns from 'which the fire consumes': pieces of a burnt-offering are returned, incense is not. He does not resolve the question of arrangements.",
+   "fix": "What does R. Meir learn from 'which the fire consumes', and from which altar is fire taken for the incense, the menorah and the Yom Kippur coal pan?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara analyzes how R. Meir uses the repeated mention of 'fire on the altar' to derive an additional wood arrangement. Each mention yields one arrangement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     15
+    ],
+    "quote": "דכולי עלמא מיהת מוסיפין בו ביום אית להו"
+   },
+   "problem": "The added arrangement is derived for everyone, not by R. Meir alone, and the next mention ('a perpetual fire') yields no arrangement: it teaches where the incense arrangement stands.",
+   "fix": "Say that everyone derives the added Yom Kippur arrangement from 'and the fire', while 'a perpetual fire' teaches that the fire comes only from the outer altar."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Meir needs five; R. Yehuda five.",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "בכל יום היו שתים מערכות והיום שלש"
+   },
+   "problem": "R. Yehuda counts two arrangements daily and three on Yom Kippur (45a); five is R. Meir's number. The sentence also erases the dispute and contradicts 'R. Meir finds one more than R. Yehuda' on the same screen.",
+   "fix": "Delete the count from this amud, or give R. Yehuda three and R. Meir five as background only."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 the page expounds the verse otherwise",
+   "quote": "The verse 'it shall not be extinguished' adds the prohibition against extinguishing, not a new arrangement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "המזבח לא תכבה לימד על מערכה שניה של קטורת שלא תהא אלא על המזבח החיצון"
+   },
+   "problem": "The page never expounds 'lo tichbeh' as a prohibition. The verse it ends is expounded for the place of the incense arrangement, and again at 22-23 for the menorah's fire.",
+   "fix": "The verse 'a perpetual fire ... shall not go out' teaches that the incense arrangement, and the menorah's fire, are only from the outer altar."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 the page expounds the verse otherwise",
+   "quote": "'It Shall Not Be Extinguished': A Prohibition, Not a New Pyre",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אש תמיד שאמרתי לך לא תהא אלא בראשו של מזבח החיצון"
+   },
+   "problem": "The title gives as the page's point a teaching that is not on the page. The verse is used to fix the outer altar as the source of the fire.",
+   "fix": "The Outer Altar as the Source of the Fire"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong rule",
+   "quote": "Every 'fire on the altar' phrase in Torah creates a new wood arrangement. Count the mentions, count the arrangements.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     16
+    ],
+    "quote": "אש תמיד למאי אתא מבעי ליה לכדתניא"
+   },
+   "problem": "The page asks what the extra mention 'a perpetual fire' is for and answers with a location rule, not a further arrangement. So not every phrase creates an arrangement.",
+   "fix": "An extra mention of the altar's fire can teach where the fire must be, not only how many arrangements there are."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Meir finds one more than R. Yehuda.",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     19,
+     30
+    ],
+    "quote": "בכל יום היו שתים מערכות והיום שלש אחת מערכה גדולה"
+   },
+   "problem": "By the count on 45a R. Yehuda has three on Yom Kippur and R. Meir five, a difference of two; nothing on this amud gives a difference of one. It also contradicts the hint and takeaway, which give R. Yehuda five.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "דכולי עלמא מיהת מוסיפין בו ביום אית להו"
+   },
+   "problem": "No later ruling appears on the page, and no view is preferred here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 the page expounds the verse otherwise; words put in the Gemara's mouth",
+   "quote": "The fire prohibition ('lo tichbeh') is not a new arrangement but a prohibition against extinguishing what already exists. ... missing that the Gemara identifies it as a separate prohibition about maintaining the fire.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "המזבח לא תכבה לימד על מערכה שניה של קטורת"
+   },
+   "problem": "The Gemara never identifies 'lo tichbeh' as a separate prohibition; the verse is read as teaching that the incense arrangement is on the outer altar.",
+   "fix": "Anchor: 'perpetual fire' means fire from the outer altar. Blocker: learners may assume fire for the inner altar, menorah or coal pan is taken from the nearer inner altar."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented question; wrong direction",
+   "quote": "support R. Meir's fifth wood arrangement ... R. Meir reads added phrases about the perpetual fire as justifying an extra wood arrangement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     16
+    ],
+    "quote": "אש תמיד למאי אתא מבעי ליה לכדתניא"
+   },
+   "problem": "R. Meir does not read 'perpetual fire' as justifying an arrangement, and the page never weighs whether 'lo tichbeh' is an arrangement or a prohibition. The real tension is whether fire for the coal pan and menorah is compared to the incense coals as from the outer altar or as from the altar near its place of use.",
+   "fix": "Is the fire for the menorah and the coal pan taken from the outer altar like the incense coals, or from the inner altar that is near them?"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented conclusion",
+   "quote": "The Gemara works through the verse phrase by phrase and concludes that 'lo tichbeh' is a prohibition against extinguishing the fire, not a directive to add a new wood arrangement, so the verse does not support R. Meir's fifth arrangement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אש תמיד שאמרתי לך לא תהא אלא בראשו של מזבח החיצון"
+   },
+   "problem": "No such conclusion is on the page, and nothing is argued against R. Meir. The move is: two possible comparisons, then a verse that decides for the outer altar.",
+   "fix": "Each comparison could go either way (outer altar, or the nearby altar), and a verse decides: 'a perpetual fire' for the menorah, 'from upon the altar from before the Lord' for the coal pan."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling and wrong number",
+   "quote": "the final ruling follows R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "דכולי עלמא מיהת מוסיפין בו ביום אית להו"
+   },
+   "problem": "The page rules for nobody, and does not name R. Yehuda. The five arrangements credited to him are R. Meir's number; R. Yehuda has three on Yom Kippur (45a lines 19-22).",
+   "fix": "Delete the ruling and the number."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 the page expounds the verse otherwise",
+   "quote": "'It shall not be extinguished' (lo tichbeh) is a prohibition against letting the altar fire go out, not a command to add a new wood arrangement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "המזבח לא תכבה לימד על מערכה שניה של קטורת"
+   },
+   "problem": "The takeaway is not taught on this page; the verse is expounded for the outer altar.",
+   "fix": "The fire for the incense, the menorah and the Yom Kippur coal pan all comes from the outer altar."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not match its lines",
+   "quote": "'And the fire on the altar shall be kept burning' - this phrase teaches the arrangement must be maintained, not just lit once.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "אשר תאכל האש את העולה על המזבח"
+   },
+   "problem": "Lines 1-4 are the end of the baraita on unconsumed limbs, resting on 'which the fire consumes of the burnt-offering'. The quoted verse is not there, and where 'and the fire' does appear (line 11) it teaches the added arrangement, not maintenance.",
+   "fix": "Limbs not consumed overnight are arranged on the altar, or if there is no room on the ramp or ledge until the great arrangement is made; source: 'which the fire consumes of the burnt-offering on the altar'."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "שסודרן על גבי מזבח ואם אין מחזיקן"
+   },
+   "problem": "The lines are the continuation of a baraita opened on 45a by דתניא, not the Gemara's own words.",
+   "fix": "Baraita (continued from 45a)",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content for a named sage",
+   "quote": "R. Meir: an additional fire mention creates a fifth arrangement for Yom Kippur coals.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     9
+    ],
+    "quote": "עיכולי עולה אתה מחזיר ואי אתה מחזיר עיכולי קטורת"
+   },
+   "problem": "On these lines R. Meir learns that consumed pieces of a burnt-offering are returned to the altar and incense is not. The Yom Kippur arrangement is agreed by everyone (lines 9-10), not R. Meir's addition.",
+   "fix": "R. Meir uses 'which the fire consumes' to teach that fallen pieces of a burnt-offering are returned but fallen incense is not, as R. Chananya bar Minyomi taught from the school of R. Eliezer ben Yaakov."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker mislabelled",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "ור' מאיר עיכולי עולה אתה מחזיר"
+   },
+   "problem": "The step states R. Meir's position and its text opens with 'R. Meir', but the speaker is given as the Gemara.",
+   "fix": "R. Meir (as the Gemara explains him), citing R. Chananya bar Minyomi's baraita",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the lines",
+   "quote": "R. Yehuda: the Yom Kippur coal fire is the same as the incense fire - no fifth needed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "דכולי עלמא מיהת מוסיפין בו ביום אית להו"
+   },
+   "problem": "These lines say everyone, R. Yehuda included, has the arrangement added on that day. No statement of R. Yehuda is on the page.",
+   "fix": "Everyone agrees an arrangement is added on Yom Kippur. Source: 'and the fire'; even one who does not expound 'and' expounds 'and the'."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir/R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     12
+    ],
+    "quote": "נפקא להו מוהאש ואפילו למאן דלא דריש"
+   },
+   "problem": "The Gemara asks and answers here about everyone's source; neither sage speaks.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not match its lines",
+   "quote": "'It shall not be extinguished' is a prohibition, not a new arrangement requirement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     19
+    ],
+    "quote": "אש מחתה ומנורה מניין ודין הוא"
+   },
+   "problem": "Lines 16-19 ask where the fire for the coal pan and menorah comes from and compare it to the incense. 'Lo tichbeh' is not on them and is nowhere called a prohibition; no ruling is given.",
+   "fix": "From where is the fire for the coal pan and the menorah? By comparison with the incense: from the outer altar."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir/R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "נאמרה אש בקטורת ונאמרה אש במחתה"
+   },
+   "problem": "The words belong to the baraita introduced by לכדתניא on line 13. Neither R. Meir nor R. Yehuda speaks here.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step contradicts its lines",
+   "quote": "Additional altar fire mention noted; Gemara checks whether it creates another arrangement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אש תמיד שאמרתי לך לא תהא אלא בראשו של מזבח החיצון"
+   },
+   "problem": "These lines give the verse that decides the menorah's fire must come from the top of the outer altar. Nobody checks for another arrangement.",
+   "fix": "The verse decides: the 'perpetual' fire, the menorah's, is only from the top of the outer altar."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ת\"ל אש תמיד תוקד על המזבח לא תכבה"
+   },
+   "problem": "This is the continuing baraita (from לכדתניא, line 13), not the Gemara.",
+   "fix": "Baraita",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[0].sourceRefs",
+    "sugyot[0].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-045b-l01 vilnaLine 1; yoma-045b-l16 vilnaLine 16",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     14
+    ],
+    "quote": "המזבח לא תכבה"
+   },
+   "problem": "Step 1 quotes 'and the fire', which stands on line 11, and step 4 quotes 'lo tichbeh', which stands on lines 14 and 22; the links lead to lines 1 and 16, where those words do not appear.",
+   "fix": "When the steps are rewritten to match lines 1 and 16 the links are right; otherwise link to l09 line 11 and l12 line 14."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 the page expounds the verse otherwise",
+   "quote": "The Gemara reads 'lo tichbeh' as a prohibition against letting the fire go out, not as a new wood-arrangement requirement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "המזבח לא תכבה לימד על מערכה שניה של קטורת"
+   },
+   "problem": "The Gemara gives no such reading. It uses the verse to teach about the incense arrangement, that it be on the outer altar.",
+   "fix": "Misconception: the menorah and coal pan may be lit from the nearby inner altar. Correction: verses require the outer altar."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 the page expounds the verse otherwise",
+   "quote": "It is a prohibition against extinguishing the altar fire, not a requirement for a new separate wood arrangement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "לימד על מערכה שניה של קטורת שלא תהא אלא על המזבח החיצון"
+   },
+   "problem": "The answer is not on the page; what the verse is said to teach is the outer altar as the place of the incense arrangement and the source of the menorah's fire.",
+   "fix": "Ask what 'a perpetual fire' teaches; answer: that the incense arrangement and the menorah's fire are only from the outer altar."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3; S1 wrong number",
+   "quote": "The altar fire prohibition 'lo tichbeh' is not a new arrangement but a ban on extinguishing the existing fire; R. Yehuda holds five arrangements suffice.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "לימד על מערכה שניה של קטורת שלא תהא אלא על המזבח החיצון"
+   },
+   "problem": "Neither half is stated on the topic's lines. R. Yehuda is not on the page and holds three on Yom Kippur (45a), not five.",
+   "fix": "Leave empty, or give only what the baraita states: the fire for the incense, the menorah and the coal pan is from the outer altar."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "altar fire verse 'lo tichbeh' as prohibition not arrangement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "איזהו מזבח שמקצתו לפני ה' ואין כולו לפני ה'"
+   },
+   "problem": "It would picture a teaching that is not on the page.",
+   "fix": "Diagram of outer and inner altars, menorah and entrance, with fire taken from the outer altar."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "the Torah prohibition against allowing the altar fire to go out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "המזבח לא תכבה"
+   },
+   "problem": "The translation and verse number are right, but the page uses the words only as part of the verse on the outer altar, so the gloss supports the write-up's wrong theme.",
+   "fix": "It shall not go out: the end of the verse 'a perpetual fire' (Lev. 6:6), used here to teach that the fire is on the outer altar."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose tag",
+   "quote": "fire prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "המזבח לא תכבה"
+   },
+   "problem": "No fire prohibition is discussed on the page.",
+   "fix": "Use tags such as outer altar, coal pan, menorah."
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "Catchword: 'But' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "העולה כתיב: אש מחתה ומנורה"
+   },
+   "problem": "The line ends the comment on the outer altar and opens the one on the coal pan and menorah. It is not a catchword; the English belongs to Rashi 29.",
+   "fix": "is written concerning the altar of the burnt-offering. The fire for the fire-pan and the lampstand -"
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "the fire I told you is called 'perpetual' is the fire of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "דכתיב יקטירנה ואין הקטרה בלא"
+   },
+   "problem": "The Hebrew brings 'he shall burn it' and says there is no burning without [fire]. The English belongs to Rashi 17.",
+   "fix": "as it is written, 'he shall burn it,' and there is no burning without"
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "such that a part of it faces before the Lord, that Scripture",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "החיצון הסמוך לפנימי שעליו הקטורת"
+   },
+   "problem": "The Hebrew speaks of the outer altar next to the inner one on which the incense is burned. The English belongs to Rashi 25.",
+   "fix": "the outer altar, which is adjacent to the inner one, upon which the incense"
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "as it is written, 'he shall burn it,' and there is no burning without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "אש שאמרתי לך בה תמיד והוא של"
+   },
+   "problem": "The Hebrew identifies the fire called 'perpetual' as the menorah's. The English belongs to Rashi 11.",
+   "fix": "the fire of which I told you 'perpetual', and that is the fire of the"
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "altar, since the inner altar is entirely before the Lord.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ואין כולו לפני ה' הוי אומר זה מזבח"
+   },
+   "problem": "The Hebrew is 'and not all of it before the Lord? You must say this is the [outer] altar'. The inner altar is not mentioned; the English belongs to Rashi 27.",
+   "fix": "'and not all of it before the Lord? You must say this is the outer"
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "from the outer altar, which is adjacent to the inner altar upon which the daily incense",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בו מה ממנו לפני ה' שהוזקק הכתוב"
+   },
+   "problem": "The Hebrew says which part of it is before the Lord, so that Scripture had to say so. The English belongs to Rashi 13.",
+   "fix": "such that a part of it is before the Lord, that Scripture"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "'and not all of it? You must say this is the outer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "החיצון דאילו פנימי כולו לפני ה'"
+   },
+   "problem": "The Hebrew gives the reason: the inner altar is wholly before the Lord. The English belongs to Rashi 23.",
+   "fix": "altar, since the inner altar is entirely before the Lord."
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 and P1 wrong English for the catchword",
+   "quote": "is written specifically concerning the altar of the burnt-offering. The fire for the fire-pan and the lampstand -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "אבל"
+   },
+   "problem": "The entry is only the catchword 'But'. The English belongs to Rashi 6.",
+   "fix": "Catchword: 'But' - printed at the foot of the page to show how the next amud begins."
+  },
+  {
+   "id": "F41",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[4].links",
+    "rashi[5].links",
+    "rashi[6].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-045b-l04",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "למאי אתא. כיון דדרשת כל מוקדות דענינא"
+   },
+   "problem": "These lines explain 'a perpetual fire, for what does it come' and 'only on the outer altar', which stand in segment yoma-045b-l12 (lines 12-16), not in R. Meir's segment l04.",
+   "fix": "Rashi 4 and 5: yoma-045b-l12. Rashi 6: yoma-045b-l12 and yoma-045b-l16."
+  },
+  {
+   "id": "F42",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[3].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 missing link for the comment that opens on the line",
+   "quote": "yoma-045b-l04",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אש תמיד תוקד למאי אתא"
+   },
+   "problem": "The line ends the comment on l04 but also opens the comment on 'a perpetual fire' (Gemara line 12), and it is not shown under yoma-045b-l12.",
+   "fix": "Keep yoma-045b-l04 and add yoma-045b-l12.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 77,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "relatedSugyot[0]: the content of topic yoma-045a-s01 is not in the packet, only the Hebrew of 45a.",
+  "The segment English gloss that the part opposite the entrance is the northwestern corner (yoma-045b-l29): the page and Rashi say only 'opposite the entrance'.",
+  "The Hebrew letters against a printed edition."
+ ]
+}

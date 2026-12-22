@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-75a-c1",
+ "daf": "75a",
+ "pageReading": "Lines 1-3: end of the R. Ami and R. Asi dispute from 74b on one whose eye is on his cup: all forbidden relations, or the whole world (Rashi: others' money), seem level. 3-5: R. Ami and R. Asi on 'care in a man's heart': remove it from his mind, or tell others. 5-9: R. Ami and R. Asi on the serpent's dust. 9-17: baraita of R. Yosei: God's curse of the serpent, Canaan, the woman and the ground still leaves them provided for. 17-25: Rav and Shmuel on the fish of Egypt: fish or forbidden relations; each is questioned from 'we ate', 'for nothing', 'a garden locked', 'a spring sealed' and 'weeping for their families', and each is answered; undecided. 25-27: R. Ami and R. Asi on the five kinds in the manna. 27-30: R. Asi and baraitot on gad and white. 30-35: R. Yosei: the manna revealed hidden matters like a prophet: the slave case and the husband and wife case. 35-38: verses reconciled by righteous, average, wicked. 38-40: perfumes (R. Yehuda in the name of Rav, or R. Chama b. R. Chanina) and pot seasoning (R. Chama). 40-42: precious stones with the manna (R. Shmuel b. Nachmani in the name of R. Yonatan); nesi'im as clouds. 42-44: leshad: breast (R. Abbahu) or demon (some say), two readings. 44-45: R. Yehoshua b. Korcha on meat asked improperly; cut off, with 46 the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the permitted relations seem level",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "עריות כולן דומות עליו כמישור"
+   },
+   "problem": "The first opinion is about forbidden relations (arayot), not permitted ones.",
+   "fix": "the forbidden relations seem level"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that other people's money seems permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ממון אחרים דומה לו היתר"
+   },
+   "problem": "The Gemara says only 'the whole world'. The explanation about other people's money is Rashi's, as the rest of the topic says.",
+   "fix": "Rashi: other people's money seems permitted to him."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel and R. Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ר' אמי ורבי אסי"
+   },
+   "problem": "The disputes on the serpent (line 6) and on the cucumbers and melons (line 25) are between R. Ami and R. Asi. Shmuel is not in them.",
+   "fix": "R. Ami and R. Asi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Ami",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "רב ושמואל חד אמר דגים"
+   },
+   "problem": "The dispute on the fish of Egypt is between Rav and Shmuel. R. Ami is not in it; the page summary and the topic tag also say Rav and Shmuel.",
+   "fix": "Rav and Shmuel (Shmuel wherever R. Ami is named beside Rav)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "הא כיצד צדיקים ירד על פתח בתיהם"
+   },
+   "problem": "The lines reconcile verses about the manna. They state no halacha, and nothing on the page says the halacha follows anything here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "בשר ששאלו שלא כהוגן ניתן להם שלא כהוגן"
+   },
+   "problem": "The page does not mention the Rambam or any ruling; this is an aggadic teaching.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "א\"ד לשד ממש מה שד זה מתהפך לכמה גוונין"
+   },
+   "problem": "The page gives two readings of 'leshad': a breast (R. Abbahu) and an actual demon (some say). The quiz answer, takeaway and resolution also give only two.",
+   "fix": "two ways; the two explanations; the two readings"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "in permitted relations in Egypt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לא היו פרוצים בעריות במצרים"
+   },
+   "problem": "Rashi says they were not promiscuous in forbidden relations (arayot). The English says permitted.",
+   "fix": "in forbidden relations in Egypt. 'Those that are forbidden'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'The manna fell upon it' - implying it falls within the camp",
+   "hebrew": {
+    "src": "r",
+    "lines": 15,
+    "quote": "ערוה שב\"ד של ישראל ממיתין עליה"
+   },
+   "problem": "The English belongs to Rashi line 33. This line speaks of a forbidden relation for which a court of Israel executes.",
+   "fix": "a forbidden relation for which an Israelite court executes,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a forbidden relation for which an Israelite court executes,",
+   "hebrew": {
+    "src": "r",
+    "lines": 33,
+    "quote": "ירד המן עליו. אלמא בתוך המחנה"
+   },
+   "problem": "The English belongs to Rashi line 15. This line speaks of the manna falling within the camp.",
+   "fix": "'The manna fell upon it' - implying it falls within the camp"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "itself; yet it is written, 'and the people went out and gathered,' implying a going out",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "הנוספות: הללו לא טעמו. שהן"
+   },
+   "problem": "The English belongs to Rashi line 34. This line ends the comment on the additional prohibitions and opens the one on the five kinds.",
+   "fix": "the additional ones. 'These they did not taste' - for they"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the additional ones. 'These they did not taste' - for they",
+   "hebrew": {
+    "src": "r",
+    "lines": 34,
+    "quote": "יורד וכתב ויצא העם ולקטו יציאה"
+   },
+   "problem": "The English belongs to Rashi line 17. This line contrasts the manna falling in the camp with the people going out.",
+   "fix": "itself; yet it is written, 'and the people went out and gathered,' implying a going out"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-075a-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss differs from Rashi",
+   "quote": "which are bound [<i>agud</i>] in a bundle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "שדומה לזרע פשתן. שגם הוא עגול"
+   },
+   "problem": "The added gloss bases the likeness to flax seed on its being bound in a bundle; Rashi on the page bases it on roundness ('since it too is round').",
+   "fix": "because it is similar to flax seeds on their stalks, which are also round (Rashi).",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-075a-l44].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss not on the page",
+   "quote": "since they had the manna and did not need meat",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "בשר ששאלו שלא כהוגן"
+   },
+   "problem": "The added reason is not in the Hebrew here. The context lines show Rashi giving a different one on the next amud: they asked from a full belly, since they had much livestock.",
+   "fix": "Drop the added reason, or give Rashi's: they had much livestock.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 593,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; Rashi's cross references (Sotah 11b, Sanhedrin 57b, Sifrei) against those texts.",
+  "Verse citations were checked from memory, not against a Bible text."
+ ]
+}

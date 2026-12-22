@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-59b-c2",
+ "daf": "59b",
+ "pageReading": "Lines 1-2: the dispute (of 59a, over misuse of the blood) is only rabbinic; by Torah law there is no misuse. Line 2: source? Line 3: Ulla, 'to you'. Lines 3-5: school of R. Shimon, 'to make atonement', given for atonement not misuse. Lines 5-7: R. Yochanan, 'it is', before atonement like after. Lines 8-10: ask the reverse. Lines 10-11: nothing whose mitzva was done is subject to misuse. Line 11: but terumat hadeshen; left open. Line 12: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "The school of R. Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "אמר עולא אמר קרא לכם"
+   },
+   "problem": "The derivation from 'to you' is Ulla's, not the school of R. Shimon's.",
+   "fix": "Ulla"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of R. Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אין לך דבר שנעשית"
+   },
+   "problem": "The rule about a performed mitzva is the Gemara's own answer; the school of R. Shimon only expounds 'to make atonement' on lines 3 to 5.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah says 'it is'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אמר א\"ק הוא"
+   },
+   "problem": "R. Yochanan cites a verse (amar kra), not a Mishnah.",
+   "fix": "R. Yochanan said: the verse says 'it is' (הוא)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so benefit from it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "אלמא אסור בהנאה"
+   },
+   "problem": "Rashi says the requirement to store the ashes shows that benefit is forbidden. The same sentence then says 'since benefit from it is forbidden'.",
+   "fix": "so benefit from it is forbidden"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four derivations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר עולא אמר קרא"
+   },
+   "problem": "The page brings three derivations (Ulla, the school of R. Shimon, R. Yochanan), not four.",
+   "fix": "No misuse of the blood by Torah law: three derivations and a challenge"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "brings four derivations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר עולא אמר קרא"
+   },
+   "problem": "Only three derivations are brought, and the field itself lists three.",
+   "fix": "brings three derivations"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "והרי תרומת הדשן"
+   },
+   "problem": "No line states that the halacha follows anything. The field adds a ruling to a topic that the write-up says ends with an open objection.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אין לך דבר שנעשית"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam, and 'this view' has no referent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else, P7",
+   "quote": "and he shall put it beside the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "כי הדם הוא בנפש יכפר"
+   },
+   "problem": "The English of Rashi 6 and Rashi 11 is exchanged: entry 6 quotes Leviticus 17:11 on 'it is', entry 11 quotes Leviticus 6:3 on the ashes.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else, P7",
+   "quote": "Catchword: 'And the garments of'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "לאחר כפרה אין בו מעילה"
+   },
+   "problem": "The English of Rashi 8 and Rashi 14 is exchanged: entry 8 is 'atonement; after atonement there is no misuse of it', entry 14 is the catchword.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else, P7",
+   "quote": "since once its commandment has been fulfilled we no longer call it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "דכיון דנעשית מצותו"
+   },
+   "problem": "The English of Rashi 9 and Rashi 12 is exchanged.",
+   "fix": "Exchange the two English lines."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 70,
+  "rashiLinesChecked": 14,
+  "segmentsChecked": 4
+ },
+ "notChecked": [
+  "Tosafot, which the segment l01 English cites, is not in the packet."
+ ]
+}

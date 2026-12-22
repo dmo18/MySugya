@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-79a-c1",
+ "daf": "79a",
+ "pageReading": "Line 1: end of Rav Pappa's question (introduced at the foot of 78b): is the date measure with or without its pit. Rashi: does the Mishnah's 'and like its pit' mean both together, or like it, that is like its pit.\nLines 2-3: Rav Ashi asks about a bone like a barley grain: in its husk or not, moist or dry.\nLines 3-5: the Gemara: Rav Ashi was not in doubt about the date, since 'large' was stated, as large as can be. Lines 5-7: Rav Pappa was not in doubt about the grain, since a moist one is called shibbolet and a huskless one ushla. Rashi: so a dry one in its husk is called a barley grain.\nLines 7-11: Rava in the name of Rav Yehuda: the large date is more than an egg-bulk; the Sages established that this settles the mind and less does not. Rashi: the olive-bulk of forbidden eating applies where 'eating' is written; here 'shall not be afflicted' is written.\nLines 11-15: anonymous objection from an incident: a dish to Rabban Yochanan ben Zakkai, two dates and a bucket of water to Rabban Gamliel; they said take them up to the sukkah. Taught on it: not because it is the halakhah but as a self-imposed stringency.\nLines 15-16: Rabbi Tzadok, given less than an egg-bulk, took it in a cloth, ate outside the sukkah and did not bless after it. Rashi: three leniencies. Line 17: catchword. The objection is not spelled out or answered on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "לא מפני שהלכה כך אלא שרצו להחמיר על עצמן"
+   },
+   "problem": "Nothing on the amud says anything about later practice. The page says the conduct was a personal stringency, not the halakhah.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states why the measure here is not the olive-bulk of other forbidden eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "ואע\"ג דכל שיעור אכילת איסור בכזית היא הני מילי היכא דכתיב' אכילה"
+   },
+   "problem": "This explanation is Rashi's. The Gemara says only that the Sages established that this amount settles the mind.",
+   "fix": "Rashi explains why the measure here is not the olive-bulk of other forbidden eating"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita teaches 'and like its pit'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דקתני מתניתין וכגרעינתה מיבעיא"
+   },
+   "problem": "Rashi says our Mishnah (מתניתין) teaches these words, not a baraita.",
+   "fix": "the Mishnah teaches 'and like its pit'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "וכשנתנו לו לר' צדוק אוכל פחות מכביצה"
+   },
+   "problem": "No one is named as reporting the Rabbi Tzadok incident. Rav Ashi speaks only in the question of lines 2 to 3; this account belongs to the source material the Gemara cites in its objection.",
+   "fix": "Gemara (continuing the cited account)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they wished to be lenient with themselves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אלא שרצו להחמיר על עצמן"
+   },
+   "problem": "להחמיר means to be stringent; the correction says the opposite and contradicts the summary and step 7.",
+   "fix": "they wished to be stringent with themselves"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "as with other permitted eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אכילת איסור בכזית היא"
+   },
+   "problem": "Rashi speaks of forbidden eating (אכילת איסור), whose measure is an olive-bulk. The question says permitted.",
+   "fix": "as with other forbidden eating"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In Rav Yehuda's statement, as Rava reports it, the large date is more than an egg-bulk",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "מיתיבי מעשה והביאו"
+   },
+   "problem": "The page never says the halakhah follows this statement; an objection to it is raised and left open here, as the resolution field and this field's own last sentence say. The bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "'it was established for the Sages, etc.' - and even though every measure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ליה היכי קאמר כמוהו וכגרעינתה"
+   },
+   "problem": "This translates Rashi line 7, not line 3, so the sentence begun on line 2 is broken.",
+   "fix": "to him: how does it mean this? Like it and like its pit"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "to him: how does it mean this? Like it and like its pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "קים להו לרבנן וכו'. ואע\"ג דכל שיעור"
+   },
+   "problem": "This translates Rashi line 3, not line 7.",
+   "fix": "'it was established for the Sages, etc.' - and even though every measure"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "of permitted eating is an olive's-bulk",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אכילת איסור בכזית היא"
+   },
+   "problem": "אכילת איסור is forbidden eating, not permitted eating.",
+   "fix": "of forbidden eating is an olive's-bulk, this applies"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "with it: one, that he did not wash his hands; rather, with a napkin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "אשר לא תעונה כתיב וכל כמה"
+   },
+   "problem": "This translates Rashi line 13, not line 10.",
+   "fix": "'that shall not be afflicted' is written, and as long as"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "'that shall not be afflicted' is written, and as long as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בו אחת שלא נטל ידיו אלא במפה"
+   },
+   "problem": "This translates Rashi line 10, not line 13, so the first of Rashi's three leniencies is missing.",
+   "fix": "with it: one, that he did not wash his hands; rather, with a napkin"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 97,
+  "rashiLinesChecked": 16,
+  "segmentsChecked": 3
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "What the objection argues and how it is answered: that stands on 79b."
+ ]
+}

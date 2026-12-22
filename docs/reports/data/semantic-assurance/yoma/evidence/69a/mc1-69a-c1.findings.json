@@ -1,0 +1,357 @@
+{
+ "reviewId": "mc1-69a-c1",
+ "daf": "69a",
+ "pageReading": "1-2: the latter clause (begun at the foot of 68b) needed the wording: they strip, fold and place the vestments under their heads. 2-4: Gemara: so benefit is permitted. 4-5: Rav Pappa: say beside their heads. 5-7: Rav Mesharshiyya: so tefillin at the side are fine. 7-10: support for beside: the belt is kilayim. 11-15: fine if the High Priest's belt equals the ordinary priest's, but not on the other view. 15-19: spreading beneath is no defense, by a baraita: the Sages forbade it lest a thread wrap on him. 19-22: a separation is no defense: R. Shimon ben Pazi, R. Yehoshua ben Levi, Rabbi, in the name of the holy congregation: even ten mattresses. So beside. 22-25: Rav Ashi: really under, the vestments are stiff, like the felt of Neresh (Rav Huna son of R. Yehoshua). 25-27: come and hear: forbidden in the country, permitted in the Temple because given to benefit from; accepted. 27-41: objection from the baraita of 25 Tevet: Kutim, Alexander, Shimon HaTzaddik, Antipatris, Mount Gerizim plowed, festival. 41-42: the Gemara's two answers: fit for priestly vestments, or a time to act for the Lord. 42-44: honor to a student before the teacher; Abaye: all for the High Priest's honor. 44: he stands, so he was sitting; an objection from a mishnah opens and is cut off. 45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Shimon ben Pazi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב פפא לא תימא"
+   },
+   "problem": "The reading 'beside their heads' is Rav Pappa's, not R. Shimon ben Pazi's. The page summary names Rav Pappa correctly, so the screen also contradicts itself.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa said that R. Yehoshua ben Levi said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "והאמר ר\"ש בן פזי אמר ר' יהושע בן לוי"
+   },
+   "problem": "The ten mattresses tradition is reported by R. Shimon ben Pazi, not Rav Pappa.",
+   "fix": "R. Shimon ben Pazi said that R. Yehoshua ben Levi said"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara, citing Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "והאמר ר\"ש בן פזי אמר ר' יהושע בן לוי"
+   },
+   "problem": "The Gemara cites R. Shimon ben Pazi here, not Rav Pappa.",
+   "fix": "Gemara, citing R. Shimon ben Pazi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa's report forbids sleeping even on ten mattresses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "והאמר ר\"ש בן פזי אמר ר' יהושע בן לוי"
+   },
+   "problem": "The report about ten mattresses is R. Shimon ben Pazi's.",
+   "fix": "R. Shimon ben Pazi's report forbids sleeping even on ten mattresses"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (wrong layer)",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "והתניא לא יעלה"
+   },
+   "problem": "The source is introduced by והתניא, so it is a baraita, not a Mishnah. The topic's own misconception correction calls it a baraita.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+   },
+   "problem": "The page has no ruling of the Rambam; this is an added claim from outside the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+   },
+   "problem": "No line says the halacha follows this conclusion. The field restates the write-up's own analysis of the proof as a halachic ruling.",
+   "fix": "Leave empty, or state only the teaching's own rule, named as that teaching's: going out to the country in priestly vestments is forbidden; in the Temple it is permitted during and outside service."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is forbidden to override the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מותר להפר בו תורה"
+   },
+   "problem": "Rashi says it is permitted, the opposite of the text. The glossary and the last step of this topic have it right.",
+   "fix": "it is permitted to override the Torah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אי בעית אימא ראויין לבגדי"
+   },
+   "problem": "The two 'if you wish, say' answers are the Gemara's reply to the objection from the baraita, not part of the baraita, which ends with the festival.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he is being shown how many offices there are beneath him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "מראין אותו שיש שררות הרבה למטה"
+   },
+   "problem": "This explanation, and the remark that ordinarily such honor is not given, are Rashi's. The Gemara has only Abaye's words that it is all for the High Priest's honor.",
+   "fix": "Rashi explains that he is being shown how many offices there are beneath him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in the presence of the master' - to the head of the synagogue and to the deputy",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "הכפורים שהוא של בוץ זהו אבנטו"
+   },
+   "problem": "The English belongs to Rashi line 21. This line says that the Yom Kippur belt is of linen and is the same as the belt of the ordinary priest.",
+   "fix": "Atonement, which is of linen, is the same as the belt"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "Atonement, which is of linen, is the same as the belt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "במקום הרב. לראש הכנסת ולסגן"
+   },
+   "problem": "The English belongs to Rashi line 7. This line explains 'in the presence of the master' as honor to the head of the synagogue and the deputy.",
+   "fix": "in the presence of the master' - to the head of the synagogue and to the deputy"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "is permitted. 'To the country, it is forbidden'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דאיתסר: למדינה אסור"
+   },
+   "problem": "דאיתסר means 'that was forbidden'. Rashi says that placing on oneself with the benefit of warmth is what is forbidden; the English says the opposite.",
+   "fix": "is forbidden. 'To the country, it is forbidden'"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "it is forbidden to override the Torah on its account",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מותר להפר בו תורה"
+   },
+   "problem": "The Hebrew says it is permitted; the English says the opposite.",
+   "fix": "it is permitted to override the Torah on its account"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069a-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss that differs from Rashi",
+   "quote": "there is no concern that he will turn over in his sleep and lie upon them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא חייש לשמא יפיח"
+   },
+   "problem": "The added reason is not in the Gemara, and Rashi gives a different concern: that he may pass wind. The write-up beside it gives Rashi's reason.",
+   "fix": "there is no concern that he may pass wind near them",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs[0]",
+    "sugyot[1].quizSeeds[1].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside the named segment",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "עת לעשות לה' הפרו תורתך"
+   },
+   "problem": "The second answer and its verse stand on line 42; the link gives only line 41, the first line of the right segment.",
+   "fix": "No learner effect; tooling convention."
+  },
+  {
+   "id": "F17",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[2]"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside the named segment",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "דמות דיוקנו של זה מנצחת"
+   },
+   "problem": "The step quotes Alexander's reason, which is on line 35, but its links stop at line 34. The segment is right.",
+   "fix": "Add line 35 where the checker allows it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 211,
+  "rashiLinesChecked": 26,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's vernacular word in entry 13 beyond its spelling on the page"
+ ]
+}

@@ -1,0 +1,1462 @@
+{
+ "reviewId": "mc1-38a-d1",
+ "daf": "38a",
+ "pageReading": "Line 1 (one word, 'in intervals') ends the 37b answer: Queen Helene's sotah tablet had the opening words of each verse in full and initials for the rest (Rashi 1-4). Lines 1-16: baraita on Nicanor. He brought doors from Alexandria; a storm rose; one door was thrown in and the sea did not calm; he embraced the second and said throw me with it, and it calmed; at Akko the first came out from under the ship, or a sea creature spat it onto land. Verse read as 'covenant of the sea'. All gates were changed to gold except Nicanor's, because of the miracles; some say because the copper gleamed; R. Eliezer ben Yaakov: refined copper that shone like gold. Lines 16-18: Mishnah lists for shame Beth Garmu, Beth Avtinas, Hugras ben Levi and ben Kamtzar. Lines 18-27: baraita on Beth Garmu: Alexandrian replacements could bake but not remove the bread, and theirs went moldy; the Sages restored the family at double pay (12 to 24 maneh, R. Yehuda 24 to 48); asked why they did not teach, they feared an unworthy person would use it for idol worship; they are praised because fine bread was never found with their children. Lines 27-36: the same for Beth Avtinas with the smoke, and praise because no bride of theirs was perfumed. Lines 36-38: R. Yishmael rebukes a descendant. Lines 38-41: R. Akiva reports from R. Yishmael ben Loga the story of the smoke-raising herb and the oath. Lines 41-44: R. Yochanan ben Nuri receives the scroll of spices; R. Akiva: from now on it is forbidden to speak of them in disgrace. Line 44: Ben Azzai: by your name they will call you and in your place seat you; the saying continues past the amud (line 45 is the catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong subject",
+   "quote": "A Get Written in Alternating Script (Seirugim) ... The get in seirugim ... Does writing a get in seirugim ... A get's validity ... a get in this style is valid.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אם לא שכב אחריו ראשי תיבות עד סוף המקרא"
+   },
+   "problem": "There is no get anywhere here. The word closes the discussion of Queen Helene's tablet of the sotah passage (the verses 'if a man has not lain with you', 'if you have gone astray'), raised about writing a scroll for a child. No ruling on a bill of divorce is given.",
+   "fix": "Describe the word as the end of the answer about the sotah tablet: it was written with whole words at the start of each verse and initials for the rest."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong meaning of the term",
+   "quote": "B'seirugim means written in alternating blocks, not continuous text. ... Seirugim = alternating/block script for gittin ... B'seirugim means in alternating pattern",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אם לא שכב אחריו ראשי תיבות עד סוף המקרא"
+   },
+   "problem": "Seirugim is explained as a block or alternating script style. Rashi explains that the first words of each verse were written out and the rest of the verse was given as initials (rashei teivot). It is not a style of script.",
+   "fix": "Seirugim: the opening words of each verse written in full, the remaining words by their initials only."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: ruling invented and reversed",
+   "quote": "is halachically invalid; precedent from a sacred Temple text settles the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בסירוגין"
+   },
+   "problem": "The page states no invalidity; it only says the tablet was written in intervals. It also contradicts the topic's own other fields, which say 'valid'.",
+   "fix": "Remove the ruling; say only that the tablet was written with whole opening words and initials."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 and S1 false: invented ruling",
+   "quote": "A get written b'seirugim (alternating script) is valid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בסירוגין"
+   },
+   "problem": "The one word on line 1 is a description of how the tablet was written, not a ruling, and it does not concern a get.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בסירוגין"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of later generations or an accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara derives validity from Queen Helene's tablet ... the ruling is derived from Queen Helene's tablet",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "התם בסירוגין"
+   },
+   "problem": "The Gemara does not derive any validity from the tablet. 'There it was in intervals' sets the tablet apart: because it was abbreviated, it is no proof about writing a full scroll.",
+   "fix": "The Gemara answers that the tablet was written in intervals, so it proves nothing about writing a complete passage."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: invented get ruling in learner fields",
+   "quote": "the halachic ruling about gittin is complete ... alternating = still valid for a get ... in the context of gittin ... still halachically valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אם לא שכב אחריו ראשי תיבות עד סוף המקרא"
+   },
+   "problem": "These fields teach a ruling on gittin. The Hebrew and Rashi speak of the verses of the sotah passage and give no ruling.",
+   "fix": "Ask and answer how the sotah tablet was written: opening words in full, the rest as initials."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, contradicts itself",
+   "quote": "Learners may assume any non-continuous script style is per se valid, missing that seirugim is a recognized format, not an error.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אם לא שכב אחריו ראשי תיבות עד סוף המקרא"
+   },
+   "problem": "The sentence does not hold together ('valid' where the contrast needs 'invalid'), and 'a recognized format' is a status that the page never gives.",
+   "fix": "Learners may think the tablet held the full text; Rashi says only the opening words were complete."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "P9, false background",
+   "quote": "get validity requirements",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אם לא שכב אחריו ראשי תיבות עד סוף המקרא"
+   },
+   "problem": "The background needed is the sotah passage on Queen Helene's tablet and the question of writing a scroll for a child, not the laws of a get.",
+   "fix": "Background from 37b: Queen Helene's tablet with the sotah passage, and whether one may write a scroll for a child to learn from."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags[0]"
+   ],
+   "severity": "S3",
+   "rule": "P4 tag",
+   "quote": "gittin",
+   "problem": "The topic is not about gittin.",
+   "fix": "sotah-passage"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong subject",
+   "quote": "completion of seirugim/get ruling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אם לא שכב אחריו ראשי תיבות עד סוף המקרא"
+   },
+   "problem": "The page opens with the last word of the answer about the sotah tablet, not a ruling about a get.",
+   "fix": "the last word of the answer about Queen Helene's sotah tablet (written in intervals)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[3].display.title",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: who came from Alexandria",
+   "quote": "their defense and eventual return from Alexandria ... Beth Avtinas's Defense and Return from Alexandria ... bringing the family back from Alexandria at double wages ... Beth Avtinas brought back from Alexandria",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שלחו חכמים והביאו אומנין מאלכסנדריא של מצרים"
+   },
+   "problem": "The craftsmen from Alexandria were the replacements the Sages imported. Beth Avtinas never went to Alexandria; they returned to their own post (line 31).",
+   "fix": "The Sages brought replacement craftsmen from Alexandria, then restored Beth Avtinas to their post at double wages."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: who came from Alexandria",
+   "quote": "They were brought from Alexandria and paid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "וחזרו בית אבטינס למקומן שלחו להם חכמים ולא באו כפלו להם שכרן"
+   },
+   "problem": "The step says Beth Avtinas were brought from Alexandria. Only the replacement craftsmen came from there (lines 28-29).",
+   "fix": "The Sages sent for Beth Avtinas and they did not come; their wages were doubled and they came."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: individuals called families",
+   "quote": "listing the four Temple families ... Four Families Remembered for Shame ... Four families hoarded Temple knowledge ... Four families: praised ... Each family possessed a skill",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "הוגרס בן לוי היה יודע פרק בשיר ולא רצה ללמד בן קמצר"
+   },
+   "problem": "The Mishnah names two houses (Garmu, Avtinas) and two individuals (Hugras ben Levi, ben Kamtzar), with singular verbs.",
+   "fix": "Two families and two individuals.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail left out",
+   "quote": "detailed account of Beth Avtinas",
+   "problem": "The summary leaves out the parallel baraita on Beth Garmu (lines 18-27) and the closing stories and Ben Azzai's saying (lines 36-44).",
+   "fix": "Add them."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[0].item",
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "Honored Above Gold ... the miracle made them more precious than gold ... more precious than any replacement ... made the doors more sacred than gold could make them ... the higher honor in this narrative's logic ... surpassing gold in honor ... kept in honor over gold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "חוץ משערי ניקנור מפני שנעשו בו נסים"
+   },
+   "problem": "The baraita says only that these gates were not changed because miracles happened to them. It never ranks them above gold in honor, sanctity or preciousness.",
+   "fix": "The doors were left unchanged because miracles had been done with them."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "The copper itself became too sacred to cover.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "חוץ משערי ניקנור מפני שנעשו בו נסים"
+   },
+   "problem": "No sanctity of the copper, and no bar on covering it, is stated.",
+   "fix": "The doors were left because miracles happened to them; some say because their copper gleamed."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "because the miracle that saved them outranked the honor that gold overlay would have given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "חוץ משערי ניקנור מפני שנעשו בו נסים"
+   },
+   "problem": "The page gives the miracle as the reason but does not compare its honor with gold.",
+   "fix": "were left as they were because miracles had happened to them; others say because their copper gleamed."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later authority added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "חוץ משערי ניקנור מפני שנעשו בו נסים"
+   },
+   "problem": "Neither the page nor Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling field on a narrative",
+   "quote": "because the miracle made them more honorable than gold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "חוץ משערי ניקנור מפני שנעשו בו נסים"
+   },
+   "problem": "The topic is narrative and has two reported reasons; finalRuling must be empty. The stated reason 'more honorable than gold' is also not on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 one side of a dispute presented as the only one",
+   "quote": "Nicanor's copper doors were kept as-is because a miracle had occurred. ... Because a miracle had occurred to them ... The doors remained copper because of a miracle during their transport",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ויש אומרים מפני שנחושתן מוצהבת היתה"
+   },
+   "problem": "A second opinion gives a different reason: their copper gleamed. R. Eliezer ben Yaakov adds that it was refined copper that shone like gold. The topic never reports the second reason.",
+   "fix": "Give both: because miracles happened to them; and some say because their copper gleamed.",
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "kept their copper finish forever",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "חוץ משערי ניקנור מפני שנעשו בו נסים"
+   },
+   "problem": "The page says the doors were not changed when the others became gold; it says nothing about 'forever'.",
+   "fix": "stayed copper when the other gates were changed to gold",
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "All other Temple gates were overlaid with gold ... not gilded ... not overlaid with gold ... while others were gilded",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "נשתנו להיות של זהב"
+   },
+   "problem": "The Hebrew says the gates were changed to be of gold, and the English shown says 'altered to become doors of gold'. Overlay or gilding is not stated.",
+   "fix": "were changed to gold",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "detail left out, loosely worded",
+   "quote": "a door thrown overboard in a storm to save Nicanor's life miraculously surfaced at Akko",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "ועדיין לא נח הים מזעפו"
+   },
+   "problem": "Throwing the door did not calm the sea. It calmed when Nicanor embraced the second door and said 'throw me with it'. This turning point appears in no field.",
+   "fix": "Add that the sea calmed only when Nicanor clung to the second door."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "detail credited loosely; hint is not a question",
+   "quote": "they were of copper but shone like gold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "והיתה מאירה כשל זהב"
+   },
+   "problem": "Shining like gold is the statement of R. Eliezer ben Yaakov, given here without his name; and the hint is a statement, not a question.",
+   "fix": "Why were Nicanor's doors left as copper when the other gates became gold?"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "Nicanor's doors were made of special Alexandrian",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "להביא דלתות מאלכסנדריא של מצרים"
+   },
+   "problem": "The cited segment says he went to bring doors from Alexandria. The kind of copper is discussed only at line 15, in another segment.",
+   "fix": "Nicanor went to bring doors from Alexandria of Egypt.",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment",
+   "quote": "On return voyage storm struck; one door thrown into sea",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "עמד עליו נחשול שבים לטבעו נטלו אחת מהן והטילוה לים"
+   },
+   "problem": "The storm and the throwing of the door stand in segment l01b, lines 4-5. The only link is to l06, line 6, which starts after the door was already thrown.",
+   "fix": "Add a link to yoma-038a-l01b, line 4.",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 type",
+   "quote": "ruling",
+   "problem": "A narrative report about the gates is typed as a ruling.",
+   "fix": "elaboration"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later authority added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "ועל אלו נאמר ושם רשעים ירקב"
+   },
+   "problem": "Neither the page nor Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Ben Kamtsar (five-quill writing) ... writing five letters simultaneously",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "ד' קולמוסין בד' אצבעותיו וכותב שם בן ארבע אותיות כאחד"
+   },
+   "problem": "Rashi says four quills on four fingers, writing the four-letter Name at once. Not five.",
+   "fix": "four-quill writing; writing the four letters of the Name at once (Rashi)"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Sages could not find others to",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והביאו אומנין מאלכסנדריא של מצרים והיו יודעין לאפות כמותן ולא היו יודעין לרדות כמותן"
+   },
+   "problem": "The Sages did find others: Alexandrian craftsmen who could bake but could not remove the bread as well. And within these lines only Beth Garmu was brought back; Hugras and ben Kamtzar never were.",
+   "fix": "The Sages brought craftsmen from Alexandria, whose bread went moldy, and then restored Beth Garmu at double wages."
+  },
+  {
+   "id": "F32",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[4].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "l24, line 24",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וחזרו בית גרמו למקומן שלחו להם חכמים ולא באו"
+   },
+   "problem": "Bringing the replacements and restoring the family are on lines 19-23 (l18, l21). l24 is the Sages' question why they would not teach.",
+   "fix": "Link to yoma-038a-l18 line 19 and yoma-038a-l21 line 22."
+  },
+  {
+   "id": "F33",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment",
+   "quote": "l17, line 17",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-038a-l16",
+    "quote": "של בית אבטינס לא רצו"
+   },
+   "problem": "Beth Avtinas in the Mishnah is in segment l16 (line 16). Segment l17 begins with Hugras ben Levi.",
+   "fix": "yoma-038a-l16, line 16"
+  },
+  {
+   "id": "F34",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "l18, line 18",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "הוגרס בן לוי היה יודע פרק בשיר"
+   },
+   "problem": "Hugras is on line 17, segment l17. l18 is the baraita on Beth Garmu.",
+   "fix": "yoma-038a-l17, line 17"
+  },
+  {
+   "id": "F35",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "l21, line 21",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "בן קמצר לא רצה ללמד על מעשה הכתב"
+   },
+   "problem": "Ben Kamtzar is on lines 17-18, segment l17. l21 is the Sages' reaction to the bread.",
+   "fix": "yoma-038a-l17, line 17"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "was eventually accepted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ועל דבר זה מזכירין אותן לשבח"
+   },
+   "problem": "The page records their explanation but does not say the Sages accepted it. The praise that follows is for something else: fine bread was never found with their children.",
+   "fix": "They explained that they feared an unworthy person would learn it and use it for idol worship; the baraita then praises them for never having fine bread in their children's hands.",
+   "doubt": true
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "are remembered in infamy rather than honor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "ועל דבר זה מזכירין אותן לשבח מעולם לא נמצאת פת נקיה ביד בניהם"
+   },
+   "problem": "Inside this topic's own lines the baraita says Beth Garmu are mentioned for praise. The topic never reports this, and says the opposite.",
+   "fix": "The Mishnah lists them for shame, yet the baraita also mentions Beth Garmu for praise, for keeping clear of suspicion.",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling field on a narrative, one-sided",
+   "quote": "are remembered in infamy for refusing to share Temple skills",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "ועל דבר זה מזכירין אותן לשבח"
+   },
+   "problem": "This is not a ruling, and it leaves out that the baraita in the same topic mentions Beth Garmu for praise.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong ground for the praise",
+   "quote": "praised for skills but shamed for secrecy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "מזכירין אותן לשבח מעולם לא נמצאת פת נקיה ביד בניהם"
+   },
+   "problem": "The page does not praise all four, nor for skill. Beth Garmu are praised because fine bread was never found with their children.",
+   "fix": "Beth Garmu: listed for shame for not teaching, praised for avoiding suspicion."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail left out",
+   "quote": "Beth Garmu refused to teach the art of baking the lechem hapanim",
+   "problem": "The topic never reports the main content of lines 18-27: how the two groups baked, moldy bread, 'all He created for His honor', the doubled wages with R. Yehuda's figures, and the family's reason.",
+   "fix": "Add steps for lines 18-27."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "hint form",
+   "quote": "Families who refused to share their Temple skills are criticized; Beth Garmu and Beth Avtinas.",
+   "problem": "The hint is a statement and names only two of the four.",
+   "fix": "Who refused to teach a Temple skill, and what did they answer?"
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: invented statement of the Sages",
+   "quote": "The Sages said their excuse was insufficient;",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמרו להם חכמים מה ראיתם שלא ללמד אמרו יודעין היו של בית אבא"
+   },
+   "problem": "On these lines the Sages only ask why they did not teach. The family answers, and no rejection follows; the next words mention them for praise.",
+   "fix": "The Sages asked why they would not teach; they answered that the Temple would be destroyed and an unworthy person might use the skill for idol worship."
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: invented rejection",
+   "quote": "the Sages' rejection of it as insufficient (they should have at least taught the Sages) ... the Gemara records the Sages' rejection of that excuse as insufficient",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ועל דבר זה מזכירין אותן לשבח"
+   },
+   "problem": "No rejection is recorded, and no claim that they should have taught the Sages. After their answer the baraita says they are mentioned for praise.",
+   "fix": "The Gemara records their reason without a reply from the Sages."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: invented holding of the Sages",
+   "quote": "the Sages held that withholding from the Sages themselves was unjustified even given a principled motive",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ועל דבר זה מזכירין אותן לשבח"
+   },
+   "problem": "No such holding is on the page. R. Akiva concludes the reverse: from now on it is forbidden to speak of them in disgrace (line 44).",
+   "fix": "They explained their refusal by fear of misuse; in the end R. Akiva said one may no longer speak of them in disgrace."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later authority added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מעתה אסור לספר בגנותן של אלו"
+   },
+   "problem": "Neither the page nor Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction: opposite of the cited lines",
+   "quote": "Despite the principled argument, withholding Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מעתה אסור לספר בגנותן של אלו"
+   },
+   "problem": "The closing lines say the opposite: R. Akiva says that from now on it is forbidden to speak of them in disgrace. The linked segment l44 is Ben Azzai's saying 'by your name they will call you', which has nothing to do with shame.",
+   "fix": "R. Akiva: from now on it is forbidden to speak of their disgrace. Ben Azzai: by your name they will call you and in your place they will seat you."
+  },
+  {
+   "id": "F47",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[6].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 link does not support the step",
+   "quote": "l44, line 44",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-038a-l44",
+    "quote": "מכאן אמר בן עזאי בשמך יקראוך"
+   },
+   "problem": "Segment l44 holds only Ben Azzai's saying about a person's livelihood and place; it says nothing about withholding knowledge being shameful.",
+   "fix": "For R. Akiva's statement link yoma-038a-l41; use l44 for a step on Ben Azzai."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 and S1: contradicted by the end of the topic",
+   "quote": "they claimed principled secrecy but were still shamed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מעתה אסור לספר בגנותן של אלו"
+   },
+   "problem": "This is a narrative summary, not a ruling, and the only ruling-like line in the topic is R. Akiva's: it is now forbidden to speak of them in disgrace.",
+   "fix": "Leave empty, or give only R. Akiva's statement in his name."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 one-sided, contradicted by the topic's end",
+   "quote": "they feared misuse but still shamed ... the Sages still classified their silence as shameful",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "וכשבאתי וסחתי דברי לפני ר\"ע אמר לי מעתה אסור לספר בגנותן של אלו"
+   },
+   "problem": "The shame is the Mishnah's listing, before their reason is told. After it the baraita mentions them for praise and R. Akiva forbids speaking of them in disgrace.",
+   "fix": "The Mishnah lists them for shame; after their reason and the scroll story, R. Akiva forbids speaking of them in disgrace."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 invented dispute",
+   "quote": "whether this justifies their refusal is debated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מעתה אסור לספר בגנותן של אלו"
+   },
+   "problem": "No debate on their justification is recorded.",
+   "fix": "Their secrecy was listed for shame, but R. Akiva ended by forbidding talk of their disgrace."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "The Sages accepted their return and there is ambiguity about the condemnation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "שלחו להם חכמים ולא באו כפלו להם שכרן"
+   },
+   "problem": "The Sages did not merely accept a return; they sent for the family and had to double their wages. The page is not ambiguous at the end: R. Akiva forbids speaking of them in disgrace (line 44).",
+   "fix": "The Sages sent for them and doubled their wages, and R. Akiva later said it is forbidden to speak of their disgrace.",
+   "doubt": true
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "to share the incense secret",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שבועה היא בידינו שאין מראין אותו לכל אדם"
+   },
+   "problem": "They came back to do the work, not to share the secret. Their descendant says they are bound by oath not to show the herb to anyone.",
+   "fix": "Beth Avtinas restored to their post at double wages, the secret still kept."
+  },
+  {
+   "id": "F53",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "l30, line 30",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "שמא ילמוד אדם שאינו מהוגן וילך ויעבוד עבודת כוכבים בכך"
+   },
+   "problem": "The fear of misuse is on lines 33-34, segment l33. l30 is the Sages' saying about God's honor and the wages.",
+   "fix": "yoma-038a-l33, line 34"
+  },
+  {
+   "id": "F54",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "l36, line 36",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "ולא היו יודעין להעלות עשן כמותן"
+   },
+   "problem": "The failed smoke and the restoring of the family are on lines 29-31 (l27, l30). l36 is R. Yishmael's meeting with a descendant.",
+   "fix": "yoma-038a-l27 line 29 and yoma-038a-l30 line 31"
+  },
+  {
+   "id": "F55",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[4].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "l38, line 38",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "כפלו להם שכרן ובאו"
+   },
+   "problem": "The doubled wages are on lines 31-32, segment l30. l38 is R. Akiva's report from R. Yishmael ben Loga.",
+   "fix": "yoma-038a-l30, line 31"
+  },
+  {
+   "id": "F56",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[5].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "l41, line 41",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "מעלה עשן כנגדי"
+   },
+   "problem": "The smoke-raising herb is on line 40, segment l38 (and the smoke on lines 29-30, l27). l41 is R. Yochanan ben Nuri and the scroll of spices.",
+   "fix": "yoma-038a-l38, line 40, and yoma-038a-l27, line 29"
+  },
+  {
+   "id": "F57",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "order of events",
+   "quote": "they justified themselves and were brought back",
+   "problem": "The baraita first tells of the return at double wages (lines 31-33) and only then the Sages' question and their answer.",
+   "fix": "they were brought back at double wages and then explained themselves"
+  },
+  {
+   "id": "F58",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail left out",
+   "quote": "double",
+   "problem": "The amounts and R. Yehuda's differing figures (12 to 24 maneh, or 24 to 48) are not given.",
+   "fix": "Add: 12 to 24 maneh; R. Yehuda says 24 to 48."
+  },
+  {
+   "id": "F59",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: ends the topic at the wages",
+   "quote": "and the practical resolution",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "תניא אמר ר' ישמעאל פעם אחת הייתי"
+   },
+   "problem": "Nine of the topic's eighteen lines are unreported in every field: R. Yishmael's rebuke, the herb story, the scroll given to R. Yochanan ben Nuri, R. Akiva's closing statement and Ben Azzai. A learner would think the wages end the matter.",
+   "fix": "Add steps for lines 36-44, each with its speaker.",
+   "doubt": true
+  },
+  {
+   "id": "F60",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "hint form",
+   "quote": "Beth Avtinas claimed they refused to prevent misuse",
+   "problem": "The hint is a statement, not a question.",
+   "fix": "Why would Beth Avtinas not teach, and how did R. Akiva come to see them?"
+  },
+  {
+   "id": "F61",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[1].label"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "in alternating pattern; a get ... these are for shame - Beth ... refused to teach his ... they feared others might misuse",
+   "problem": "Step labels are the step text cut off mid sentence.",
+   "fix": "Write short complete labels."
+  },
+  {
+   "id": "F62",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange",
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 11; endVilnaLine 24",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     16
+    ],
+    "quote": "אמר שלמה קורות בתינו ארזים"
+   },
+   "problem": "Topic 2's last segment runs to line 16 and topic 3's to line 27, while the ranges end on the line where those segments begin. Allowed by P11; logged only.",
+   "fix": "If the tool allows, end at 16 and 27."
+  },
+  {
+   "id": "F63",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English of two lines exchanged",
+   "quote": "to pound the spices and mix them well, as ... and following it, the acrostic letters through the end of the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ואחריו ראשי תיבות עד סוף המקרא יתן"
+   },
+   "problem": "Entry 2 speaks of initials to the end of the verse 'the Lord make you'; its English is about pounding spices, which belongs to entry 23 (לכתוש הסמנין ולערבם יפה כמו), and entry 23 carries entry 2's English.",
+   "fix": "Swap: 2 'and after it initials to the end of the verse; \"the Lord make you\", and after it initial'; 23 'to pound the spices and mix them well, as'."
+  },
+  {
+   "id": "F64",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English of two lines exchanged",
+   "quote": "and the house of Avtinas, whom the Sages sought to remove ... porto, the vernacular term for the place where ships are drawn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "מקום שהספינות נמשכות שם"
+   },
+   "problem": "Entry 7 explains the harbor as the place to which ships are drawn; its English is about Beth Avtinas, which belongs to entry 32 (ובית אבטינס שבקשו חכמים לדחותם), and the reverse.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F65",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English of two lines exchanged",
+   "quote": "they shall call you' - a person need not worry, saying, so-and-so ... Kelonita - refined, and this is likewise the name of a type of bronze,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "מזוקקת וכן שם מין נחושת"
+   },
+   "problem": "Entry 12 explains kelonita as refined copper; its English is about not worrying over one's livelihood, which belongs to entry 34 (לא ידאג אדם לומר פלוני), and the reverse.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F66",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong possessor",
+   "quote": "in the destruction of his own house",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "מיעט כבודם. בחורבן ביתו"
+   },
+   "problem": "ביתו is God's House, the Temple, whose destruction lowered the family's honor. 'His own house' reads as the house of the man or the family.",
+   "fix": "Diminished their honor - through the destruction of His House [the Temple]. Raises",
+   "doubt": true
+  },
+  {
+   "id": "F67",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "acrostic letters",
+   "problem": "ראשי תיבות here are the initials of the words, not an acrostic; and in entry 3 'of' is added before the bracketed words.",
+   "fix": "initials"
+  },
+  {
+   "id": "F68",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 wording",
+   "quote": "Our rafters - a term for a door that",
+   "problem": "Rashi explains the word as a door, and the English shown has 'our doors'; 'rafters' as the heading clashes with both.",
+   "fix": "Rahitenu [our doors] - a term for a door that"
+  },
+  {
+   "id": "F69",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "A passage - a rendering",
+   "problem": "הכרעת קול נעימה is a modulation of the voice in song; 'rendering' is vague.",
+   "fix": "A chapter - a modulation"
+  },
+  {
+   "id": "F70",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[30].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added word",
+   "quote": "the Chamber's own funds ... the incense's own ingredients",
+   "problem": "'Own' is not in the Hebrew, and תרומת הלשכה is the collection of the Temple chamber.",
+   "fix": "the chamber collection; the names of the incense spices"
+  },
+  {
+   "id": "F71",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "'I saw across from me.'",
+   "problem": "'I saw' (ראיתי) is Rashi's explanation, not part of the quoted Gemara word.",
+   "fix": "I saw opposite me."
+  },
+  {
+   "id": "F72",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[13].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi line shown under a line it does not explain",
+   "quote": "yoma-038a-l16",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "מתני' בן לוי"
+   },
+   "problem": "The comment is on 'ben Levi' in הוגרס בן לוי, which stands in segment l17. Segment l16 speaks only of Beth Garmu and Beth Avtinas.",
+   "fix": "Link to yoma-038a-l11 and yoma-038a-l17."
+  },
+  {
+   "id": "F73",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[14].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi line shown under a line it does not explain",
+   "quote": "yoma-038a-l16",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "כלומר מן הלוים"
+   },
+   "problem": "'Meaning, of the Levites' explains 'ben Levi' in segment l17, not anything in l16; the rest of the line (פרק) is also in l17.",
+   "fix": "Link to yoma-038a-l17 only."
+  },
+  {
+   "id": "F74",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-038a-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss",
+   "quote": "all four letters of a four-letter name",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "שם בן ארבע אותיות כאחד"
+   },
+   "problem": "Rashi means the four-letter Name of God; the added gloss makes it any four-letter name.",
+   "fix": "all four letters of the four-letter Name of God",
+   "doubt": true
+  },
+  {
+   "id": "F75",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-038a-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss",
+   "quote": "with the location and formula for blending",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שכתובין בה שמות סמני הקטורת"
+   },
+   "problem": "Rashi says the scroll held the names of the incense spices, not their location and formula.",
+   "fix": "in which the names of the spices were written",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 218,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Related-topic ids on 37b: the packet does not show the topics of 37b.",
+  "Verse numbers in the shown English were checked from memory, since no Bible text is in the packet.",
+  "Hebrew letters against a printed Vilna."
+ ]
+}

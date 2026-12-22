@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-66b-c1",
+ "daf": "66b",
+ "pageReading": "Lines 1-2: end of the baraita begun on 66a: iti means designated, even on Shabbat, even in impurity. 2-3: 'man' qualifies a non-priest: obvious? No, since 'atonement' is written. 3-5: even on Shabbat, for what? Rav Sheshet: a sick goat is carried on the shoulder. 5-7: not like Rabbi Natan (a living being carries itself)? Even he agrees about a sick one. 8-9: Rafram infers eruv and carrying apply to Shabbat, not Yom Kippur. 10-12: even in impurity: Rav Sheshet: an impure sender enters the courtyard and sends it. 12-17: Rabbi Eliezer deflects three questions (sick goat, sick sender, goat that survived). 18-20: the Sages answer all three. 20-27: more questions deflected (so-and-so, ewe, shepherd, mamzer, plastering). 27-29: not to put them off, but he never said what he had not heard from his teacher. 29-33: a wise woman asks about unequal deaths after the calf; he answers with the spindle verse. 33-37: Rav and Levi, unassigned: by act, or by witnesses and warning. 37-39: Rav Yehuda: the tribe of Levi did not worship. 39-41: the sons of Rav Pappa bar Abba object to Ravina from Deut. 33:9; answer: Israelite relatives through the mother or daughter. 41-43: Rabba bar bar Chana: Alexandrians, not Babylonians. 43-44: baraita: Rabbi Yehuda says the same, Rabbi Yosei thanks him. 44-45: 'Take and go': why does this goat linger when the generation's sins are many. 45-46: Mishnah: notables escort him to the first booth; ten booths to the cliff; cut off mid sentence. 47: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling; the page only records Rafram's inference.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "זאת אומרת עירוב והוצאה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Two 'evens', three cases",
+   "problem": "Rav Sheshet gives one case for each of the two phrases, so there are two cases (the anchor itself lists only two).",
+   "fix": "Two 'evens', two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "למאי הלכתא אמר רב"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "what desecration of Shabbat had to be forbidden?",
+   "problem": "Rashi asks what desecration of Shabbat needed to be permitted, not forbidden.",
+   "fix": "what desecration of Shabbat had to be permitted?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שהוצרך להתירו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 66a)",
+   "problem": "This step is the answer to \"for what halacha?\", and the speaker is Rav Sheshet, as the step text itself says.",
+   "fix": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר רב ששת לומר שאם נטמא משלחו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that a sick goat does not carry itself, so the one who carries it desecrates Shabbat.",
+   "problem": "The Gemara says only that a sick one is different. The explanation that it does not carry itself and the carrier desecrates Shabbat is Rashi's.",
+   "fix": "Rashi: a sick goat does not carry itself, so the one who carries it desecrates Shabbat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דהשתא לא נושא את עצמו והנושא מחלל שבת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged), P8",
+   "quote": "Rabbi Yosei says, they were not Babylonians but Alexandrians ... Rabbi Yehuda said to him: may your mind be at rest",
+   "problem": "The two sages are exchanged through the topic. Rabbi Yehuda says they were Alexandrians; Rabbi Yosei replies \"may your mind be at rest\", and it is Rabbi Yosei's family that Rashi says was from Babylonia. The topic also contradicts the page summary and the shown English.",
+   "fix": "Exchange the names in every listed field: Rabbi Yehuda makes the identification and Rabbi Yosei thanks him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "רבי יהודה אומר לא בבליים היו אלא אלכסנדריים היו אמר לו רבי יוסי תנוח דעתך"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "problem": "The topic only identifies who the people were and explains a name. The page states no halacha and no ruling, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לא בבליים היו אלא אלכסנדריים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "'Not that he brushed them off' - and diverted them to other matters,",
+   "problem": "The English translates Rashi entry 47, not this line.",
+   "fix": "[the Gemara] explains what prohibition of Shabbat and impurity applies to its dispatch, such that a special inclusion was needed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מפרש מאי איסור שבת וטומאה שייך בשילוחו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "[the Gemara] explains what prohibition of Shabbat and impurity applies to its dispatch, such that a special inclusion was needed.",
+   "problem": "The English translates Rashi entry 3, not this line.",
+   "fix": "'Not that he brushed them off' - and diverted them to other matters,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "והפרישן לדברים אחרים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "of service for which one is liable to death for idol worship, as we learned in the chapter Arba Mitot (Sanhedrin 60b), which are by stoning; but here it is by the sword, since there had not yet been specified to them the four death penalties",
+   "problem": "The English translates Rashi entry 60, not this line.",
+   "fix": "'He enters the courtyard impure' - since the priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "נכנס טמא לעזרה. שהכהן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "'He enters the courtyard impure' - since the priest",
+   "problem": "The English translates Rashi entry 26, not this line.",
+   "fix": "of service for which one is liable to death for idol worship, as we learned in the chapter Arba Mitot (Sanhedrin 60b), which are by stoning; but here it is by the sword, since there had not yet been specified to them the four death penalties",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "שחייבין עליהן לע\"ז מיתה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S2",
+   "rule": "P7, reversed term",
+   "quote": "is it permitted on account of",
+   "problem": "Rashi asks whether plastering is forbidden (מי אסור) because of grief over the Destruction. \"Permitted on account of the grief\" reverses the word and the reason.",
+   "fix": "'his house' - nowadays, is it forbidden on account of",
+   "doubt": true,
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "בזמן הזה מי אסור מפני"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[0].sourceRefs[0]",
+    "sugyot[1].quizSeeds[2].sourceRefs[0]",
+    "sugyot[2].quizSeeds[2].sourceRefs[0]",
+    "sugyot[2].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "",
+   "problem": "Right segment, but the supporting words stand on the segment's last line, shared with the next segment (lines 5, 37 and 45), not on the line given.",
+   "fix": "Known tooling limit; log only.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "מה שהי צפירא דין"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 413,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Talmud and halachic cross-references cited in Rashi were not opened (Shabbat 94a, Sanhedrin 56a and 60b, Avodah Zarah 44a)",
+  "Attribution of the line 44 teaching to the Tosefta in the shown English cannot be shown from the page"
+ ]
+}

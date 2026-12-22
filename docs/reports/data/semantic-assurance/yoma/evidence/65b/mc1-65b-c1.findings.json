@@ -1,0 +1,348 @@
+{
+ "reviewId": "mc1-65b-c1",
+ "daf": "65b",
+ "pageReading": "Lines 1-5: Rava's reply to Abaye continues from 65a: communal offerings differ, by Rabbi Tavi in the name of Rabbi Yoshiya: renew and bring from the new contribution. 5-6: that suits the goat, and the bull is decreed because of the goat. 6-11: two objections: die because of a decree? And the rule is only a mitzva, per Rav Yehuda in the name of Shmuel (from the old he has fulfilled it but lacked a mitzva). 11-14: Rabbi Zeira: the lottery does not establish from year to year; why not draw again? A decree lest they say it does establish. 14-16: suits the goat, bull decreed because of goat, die because of a decree? 16-19: the Rabbis before Abaye: decree because of a sin-offering whose owner died; suits the bull, goat decreed because of bull; die because of a decree? 19-21: rather a decree because of a sin-offering past its year; the Gemara objects that it is itself one. 21-24: not difficult, following Rabbi; baraita on 'a full year': Rabbi 365 days, Sages twelve months from day to day. 25: catchword 'and if'; the baraita is unfinished and the matter is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, self-contradiction",
+   "quote": "The first three suit the goat but not the bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "הא תינח פר שעיר מאי"
+   },
+   "problem": "Only the first two reasons suit the goat and not the bull. The third (owner died) suits the bull, as the same sentence goes on to say.",
+   "fix": "The first two suit the goat but not the bull"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The third reason turns the first three around.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "הא תינח פר שעיר מאי"
+   },
+   "problem": "The third reason reverses the first two, not the first three (which would include itself).",
+   "fix": "The third reason turns the first two around."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "only one of the three animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "הא תינח שעיר פר מאי איכא"
+   },
+   "problem": "The page discusses two animals, the goat and the bull, not three.",
+   "fix": "only one of the two animals"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ומשום גזירה ימותו"
+   },
+   "problem": "Nothing on the page states or derives a rule about doubts being treated stringently; the page discusses decrees and in fact questions whether a decree is enough.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: we count by the moon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מפני שאנו מונין ללבנה ושנת החמה"
+   },
+   "problem": "The explanation about the moon and the eleven days is Rashi's, not the Gemara's. The Gemara says only 'in accordance with Rabbi' and cites the baraita.",
+   "fix": "Rashi explains: we count by the moon"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Rabbi and the Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "גזירה היא גופה חטאת"
+   },
+   "problem": "The objection 'A decree? It is itself a sin-offering whose year has passed' is the Gemara's own. The baraita begins only at line 22.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "The Mishnah explains the words 'a full year'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דתניא שנה תמימה"
+   },
+   "problem": "The source is introduced by 'detanya', so it is a baraita, not a Mishnah.",
+   "fix": "The baraita explains the words 'a full year'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this passage a reason for letting the animals die is tested twice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ומשום גזירה ימותו אלא"
+   },
+   "problem": "The page states no halachic ruling, and the topic's own resolution says the matter is not settled on this amud. The field must be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word: individual for communal",
+   "quote": "the Torah calls for individual offerings to be brought",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שאני קרבנות צבור כדרבי טבי"
+   },
+   "problem": "Rabbi Tavi's rule of the new contribution is about communal offerings, not individual ones.",
+   "fix": "the Torah calls for communal offerings to be brought"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English does not translate this line",
+   "quote": "'shall be,' this comes to include the festival goats; when it says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מתרומה חדשה וגמר שנה שנה מניסן"
+   },
+   "problem": "The line says 'from a new contribution, and he derives year, year from Nisan'. The English shown belongs to Rashi line 22.",
+   "fix": "from a new terumah collection; and we derive 'year' from 'year' as beginning from Nisan,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English does not translate this line",
+   "quote": "from a new terumah collection; and we derive 'year' from 'year' as beginning from Nisan,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "יהיה לרבות שעירי רגלים כשהוא"
+   },
+   "problem": "The line says that 'shall be' includes the festival goats. The English shown belongs to Rashi line 5.",
+   "fix": "'shall be,' this comes to include the festival goats; when it says"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English does not translate this line",
+   "quote": "'says: one counts 365 days' - whether the court intercalated the year or did not,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לן בכל שעירי חטאת שפסולין"
+   },
+   "problem": "The line says that all sin-offering goats are invalid. The English shown belongs to Rashi line 36.",
+   "fix": "that all sin-offering goats are invalidated"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English does not translate this line",
+   "quote": "that all sin-offering goats are invalidated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "אומר מונה שס\"ה ימים"
+   },
+   "problem": "The line says 'says: one counts 365 days, whether the court intercalated the year or did not'. The English shown belongs to Rashi line 16.",
+   "fix": "'says: one counts 365 days' - whether the court intercalated the year or did not,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed word",
+   "quote": "regarding an communal's sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "גבי חטאת יחיד תורה אחת"
+   },
+   "problem": "The Hebrew says the sin-offering of an individual (yachid), not a communal one.",
+   "fix": "regarding an individual's sin-offering"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "Which reason for letting the goat and the bull die fits both of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "הא תינח שעיר פר מאי איכא"
+   },
+   "problem": "The question presupposes that one reason fits both animals. On this amud the first three each fit one, and the fourth is not tested against both.",
+   "fix": "Does any reason for letting the goat and the bull die fit both of them, and is a decree enough of a reason?",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise wording",
+   "quote": "The Gemara tests each reason on both animals.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אלא גזירה משום חטאת"
+   },
+   "problem": "On this amud only the first three reasons are tested on both animals; the fourth is met by a different objection.",
+   "fix": "The Gemara tests each of the first three reasons on both animals.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-065b-l05].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor text difference",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "הא תינח שעיר פר מאי"
+   },
+   "problem": "The printed line reads 'ha tinach', but the pointed segment opens with 'tinach' and lacks the first word. The meaning is unchanged.",
+   "fix": "Flag for the owner: the pointed text lacks the printed word 'ha'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 184,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Rashi's citation of Rosh Hashanah 7a and the Torat Kohanim passage were not compared with those works, which are not in the packet.",
+  "Whether the missing word 'ha' in segment l05 comes from the source text used; only the difference from the printed line can be seen."
+ ]
+}

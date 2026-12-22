@@ -1,0 +1,1304 @@
+{
+ "reviewId": "mc1-39a-d1",
+ "daf": "39a",
+ "pageReading": "1-3: end of the parable begun on the previous amud: the buyer of naphtha is told to measure for himself, the buyer of balsam is told to wait so both become perfumed. 3-6: school of Rabbi Yishmael: sin dulls the heart (venitmetem read as venitamtem). 6-10: baraita: one who makes himself a little impure is made greatly impure, below and above, this world and the next. 10-12: baraita: the same for sanctifying oneself. 13: hadran of the chapter Amar lahem hamemuneh. 14-19: Mishnah: he snatches two lots from the urn, one for God and one for Azazel; deputy at right, head of the father's house at left; whichever side the lot for God comes up, that man tells him to raise that hand; he puts them on the goats and says 'to the Lord, a sin-offering'; Rabbi Yishmael: only 'to the Lord'; they answer Baruch shem. 19-20: why snatch from an urn: so that he not aim. 20-21: Rava: urn of wood, unconsecrated, room for two hands only. 21-24: Ravina: why unconsecrated; it would be a wooden service vessel, not made; silver or gold: the Torah spares Israel's money. 24-27: the Mishnah is not like Rabbi Yehuda in the name of Rabbi Eliezer: deputy and High Priest both put in a hand; if it comes up in the deputy's right, the head of the father's house says 'speak your word'. 27-28: why not the deputy: the High Priest would be discouraged. 28-29: dispute: deputy's right better than High Priest's left, or equal. 29-32: the disputing tanna is Rabbi Chanina deputy of the priests: the deputy is there to replace a disqualified High Priest. 32-43: baraita: in the forty years of Shimon HaTzaddik the lot came up right, the crimson strip turned white, the western lamp burned, the altar fire stayed strong with only two logs added, and a blessing was in the omer, two loaves and showbread; from then onward the first four were irregular and a curse came into the bread, each priest got a bean's size, the modest withdrew and the greedy took; one who took his fellow's share was called son of Chamtzan. The amud ends inside that sentence (43 is the catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "פעמים עולה בימין פעמים עולה בשמאל"
+   },
+   "problem": "Nothing on the page derives a rule about doubts; the lines report signs in the Temple.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "The baraita reports events and signs. It states no practice adopted by later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Shimon HaTzaddik's two years showed favor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "The baraita says forty years, not two. The same wrong number stands in the question (\"second two-year period\") and the blocker (\"earlier two years of miracles\").",
+   "fix": "Forty years in every place."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "yet the Mishnah treats their unbroken consistency across forty years",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "תנו רבנן ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "The report about Shimon HaTzaddik is a baraita (Tanu Rabbanan), not the Mishnah. The Mishnah on this page (lines 14 to 19) is about drawing the lots.",
+   "fix": "yet the baraita reports ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "The Mishnah reports the lot coming up left",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "תנו רבנן ארבעים שנה ששמש שמעון הצדיק היה גורל עולה בימין"
+   },
+   "problem": "The change in the lot is reported by a baraita (Tanu Rabbanan), not by the Mishnah.",
+   "fix": "The baraita reports ..."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line translated",
+   "quote": "your sins be like scarlet, they shall become white as snow.' And the western lamp",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הלוקח למדוד נפט מפני שריחו רע"
+   },
+   "problem": "This English belongs to Rashi 41. Rashi 1 explains the buyer of naphtha, that sin blocks the heart from wisdom, and the missing alef in the verse.",
+   "fix": "Comes - the one who comes to buy naphtha to measure, since its smell is bad, the seller tells him: measure it yourself. Dulls - it seals and blocks off all wisdom. And you shall become dulled - spelled without an aleph."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line translated",
+   "quote": "the one who comes to buy naphtha to measure, since its smell is bad",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "חטאיכם כשנים כשלג ילבינו"
+   },
+   "problem": "This English belongs to Rashi 1. Rashi 41 finishes Isaiah 1:18 and begins the comment on the western lamp.",
+   "fix": "your sins be like scarlet, they shall become white as snow.' And the western lamp"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line translated",
+   "quote": "the seven lamps were arranged east to west",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "שורה בישראל ואמרינן"
+   },
+   "problem": "This English belongs to Rashi 53. Rashi 49 says only: rests upon Israel, and we say there, what is.",
+   "fix": "rests upon Israel.' And we say there: what is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line translated",
+   "quote": "rests upon Israel.' And we say there: what is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "שבעת הנרות סדורים מזרח ומערב"
+   },
+   "problem": "This English belongs to Rashi 49. Rashi 53 identifies the western lamp for the view that the lamps stood east to west.",
+   "fix": "According to the one who says (Menachot 98b) that the seven lamps were arranged east to west, the 'western lamp' is the second lamp, adjacent to the first on the east, as we learned (Mishnah Tamid 6:1):"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "They make him pure greatly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מטמאין אותו הרבה"
+   },
+   "problem": "The Hebrew says they make him impure greatly. The English says pure, the opposite.",
+   "fix": "They make him impure greatly"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "in the end you shall become dulled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "סוף ונטמתם"
+   },
+   "problem": "In this second baraita the verse is explained as becoming impure (impurify a little, left to become impure greatly). \"Dulled\" is the reading of the previous teaching.",
+   "fix": "in the end you shall become impure",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong addition",
+   "quote": "The appointed one said to them [the new mishnah opens]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "הדרן עלך אמר להם הממונה"
+   },
+   "problem": "Amar lahem hamemuneh is the name of the chapter that has just ended, the object of the hadran formula. It is not the opening of the new mishnah, which opens with Taraf bakalpi.",
+   "fix": "We shall return to you, [chapter] 'The appointed one said to them' [the closing formula naming the chapter just completed]"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[8].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "Shook - suddenly, with a shaking and snatching motion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "פתאום בטריפה ובחטיפה"
+   },
+   "problem": "Rashi explains taraf as snatching suddenly, not shaking the urn.",
+   "fix": "Snatched - suddenly, with a grabbing and snatching motion.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[30].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 changed sense",
+   "quote": "so why should",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "חלש דעתיה דכהן גדול אי אומר לו סגן"
+   },
+   "problem": "Rashi's words are a condition: the High Priest's spirits would be dampened if (iy) the deputy tells him. The English makes the dampening a finished fact and turns the condition into a rhetorical question.",
+   "fix": "of the deputy, the High Priest's spirits would be dampened if / the deputy says it to him."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct addition without brackets",
+   "quote": "he may serve in his place",
+   "problem": "The printed line does not have these words; they come from the Gemara and should be bracketed.",
+   "fix": "a disqualification should occur [he may serve in his place]; but so long as no"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "And every priest's portion was doubled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "וכל כהן מגיעו כפול שאינו כזית"
+   },
+   "problem": "Ke-fol means like a bean (a bean's size), not doubled. Rashi himself explains: less than an olive's bulk. The English says the portion grew.",
+   "fix": "And every priest's share came to the size of a bean - less than an olive's bulk,"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "whoever received a doubled portion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "את מי שמגיע כפול לא היו מושכין ידיהם"
+   },
+   "problem": "Ke-fol is the size of a bean. In Shimon's days even one who received only a bean's size did not withdraw his hand, because it satisfied. The English says the reverse kind of portion.",
+   "fix": "whereas in Shimon's days, even those who received only a bean's size would not withdraw their hands."
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S3",
+   "rule": "P6 transliteration",
+   "quote": "Chometzan",
+   "problem": "The word is Chamtzan (grabber, robber).",
+   "fix": "Chamtzan",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "the 40 years before the Temple's destruction when all these signs reversed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "The page has one forty year period, the service of Shimon HaTzaddik, followed by \"from then onward\". It never mentions the destruction or forty years before it.",
+   "fix": "39a closes the previous chapter (naphtha and balsam, sin dulls the heart, impurity and holiness), gives the Mishnah and Gemara on drawing the lots, and begins the baraita on the signs in the forty years of Shimon HaTzaddik and afterwards."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "Rabban Yochanan ben Zakkai's prophetic rebuke of the self-opening Temple gates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "והיו קורין אותו בן חמצן"
+   },
+   "problem": "Neither Rabban Yochanan ben Zakkai nor the gates is on this amud. It ends with the priest called son of Chamtzan.",
+   "fix": "Delete; end with the priest who took his fellow's share."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false list of signs",
+   "quote": "incense smoke",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "והיה אש של מערכה מתגבר"
+   },
+   "problem": "The signs listed on the page are the lot, the crimson strip, the western lamp, the altar fire and the blessing in the omer, two loaves and showbread. Incense smoke is nowhere on the page, and the crimson strip and the altar fire are left out.",
+   "fix": "Lot in the right hand, crimson strip turning white, western lamp burning, altar fire staying strong, blessing in the omer, the two loaves and the showbread."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false sign",
+   "quote": "showbread fresh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ונשתלחה ברכה בעומר ובשתי הלחם ובלחם הפנים"
+   },
+   "problem": "The page says a blessing came into the omer, two loaves and showbread so that an olive's bulk satisfied a priest. It says nothing of the showbread staying fresh.",
+   "fix": "A blessing in the omer, the two loaves and the showbread: an olive's bulk satisfied."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Shimon HaTzaddik's Forty Years of Miracles",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "טרף בקלפי והעלה שני גורלות"
+   },
+   "problem": "This topic owns lines 1 to 29: the naphtha parable, the teachings on impurity and holiness, the Mishnah of the lots and its Gemara. Shimon HaTzaddik first appears on line 32, in the other topic. The whole Mishnah and its discussion go undescribed.",
+   "fix": "Title and describe the topic by lines 1 to 29, for example \"Drawing the Two Lots\", ideally with the end of the previous chapter as its own topic."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "five miracles confirmed his righteousness",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "The baraita lists signs in his years of service. It does not say that they confirmed his righteousness.",
+   "fix": "Drop the reason, or word it as an inference."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction",
+   "quote": "Four miracles",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ונשתלחה ברכה בעומר ובשתי הלחם ובלחם הפנים"
+   },
+   "problem": "The topic says five signs in its headline, question, takeaway and quiz question, but lists four here and in the quiz answer. The page has five kinds of sign.",
+   "fix": "Give the five signs of the page."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "all five ceased simultaneously upon Shimon HaTzaddik's death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "פעמים עולה בימין פעמים עולה בשמאל"
+   },
+   "problem": "The baraita says that from then onward each sign sometimes happened and sometimes did not (lot, crimson, lamp, fire). The signs did not all stop, the reversal was not total, and the lines do not mention his death.",
+   "fix": "From then onward most of the signs came only some of the time, and a curse came into the bread."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "the signs' total reversal immediately after Shimon HaTzaddik's death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "פעמים מלבין פעמים אינו מלבין"
+   },
+   "problem": "After him the signs were irregular (sometimes yes, sometimes no), not totally reversed or ceased. The \"evidence\" argument is also not made by the page.",
+   "fix": "From then onward the signs came only sometimes."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 reasoning put in the mouth of the source",
+   "quote": "as proof of something beyond chance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "The baraita makes no argument about chance or coincidence; it only lists what happened. The takeaway repeats it (\"not coincidence\").",
+   "fix": "Drop the chance argument."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "During Shimon HaTzaddik's 40 years: lot always right hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "A narrative report is not a ruling, and it stands outside this topic's lines.",
+   "fix": "Leave empty, or give only a ruling stated by the Mishnah on lines 14 to 19 in its name."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "tell him to measure himself, not for you",
+   "problem": "The point of the parable is that the seller of naphtha says \"measure for yourself\" and the seller of balsam says \"wait, I will measure with you\". The balsam half is missing and \"not for you\" is garbled.",
+   "fix": "The seller of naphtha says: measure it yourself; the seller of balsam says: wait and I will measure with you, so we both become perfumed."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 text does not match its line",
+   "quote": "40 years Shimon HaTzaddik served as",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "עבירה מטמטמת לבו של אדם"
+   },
+   "problem": "Line 3 is the teaching of the school of Rabbi Yishmael that sin dulls the heart, from the verse read as venitamtem. Shimon HaTzaddik is on line 32.",
+   "fix": "The school of Rabbi Yishmael: sin dulls a person's heart (Leviticus 11:43)."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 text does not match its line",
+   "quote": "Sign 1: the Yom Kippur lot for",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אדם מטמא עצמו מעט מטמאין אותו הרבה"
+   },
+   "problem": "Line 6 is the baraita that one who makes himself a little impure is made greatly impure. The lot sign is on lines 32 to 33.",
+   "fix": "Baraita: one who makes himself a little impure is made very impure, above and in the World to Come."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 text does not match its line",
+   "quote": "Sign 2: the western lamp burned throughout",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אדם מקדש עצמו מעט מקדשין אותו הרבה"
+   },
+   "problem": "Line 10 is the baraita on one who sanctifies himself a little. The lamp is on lines 34 to 35.",
+   "fix": "Baraita: one who sanctifies himself a little is sanctified greatly."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page",
+   "quote": "Sign 3: the showbread was warm when",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "הדרן עלך אמר להם הממונה"
+   },
+   "problem": "Line 13 is the closing formula of the previous chapter. Warm showbread is nowhere on the page.",
+   "fix": "Remove the step (chapter end)."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page",
+   "quote": "Sign 4: the incense smoke rose straight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "טרף בקלפי והעלה שני גורלות"
+   },
+   "problem": "Line 14 is the Mishnah: the High Priest snatches the two lots from the urn, deputy at his right and head of the father's house at his left. Incense smoke is nowhere on the page.",
+   "fix": "Mishnah: he draws the two lots, and the deputy or the head of the father's house tells him to raise the hand with the lot for God."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "the lot came up in the left hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "פעמים עולה בימין פעמים עולה בשמאל"
+   },
+   "problem": "From then onward the lot came up sometimes right and sometimes left, not only left. The cited line 17 is the Mishnah on placing the lots and saying \"to the Lord, a sin-offering\".",
+   "fix": "Mishnah: he places the lots on the goats and says \"to the Lord, a sin-offering\"; Rabbi Yishmael: he need say only \"to the Lord\"."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "The western lamp went out; the showbread",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "פעמים דולק פעמים כבה"
+   },
+   "problem": "The lamp sometimes burned and sometimes went out. Crushed showbread is nowhere on the page. The cited line 19 asks why the lots are snatched from an urn.",
+   "fix": "Gemara: why snatch from the urn? So that he does not aim and take the right lot."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[8].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page",
+   "quote": "The incense smoke began to disperse sideways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "אמר רבא קלפי של עץ היתה"
+   },
+   "problem": "Incense smoke is not on the page. The cited line 20 is Rava: the urn was wooden, unconsecrated and held only two hands.",
+   "fix": "Rava: the urn was of wood, not consecrated, and held only two hands."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[9].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page",
+   "quote": "The priests no longer blessed with the",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "מתקיף לה רבינא בשלמא אינה מחזקת"
+   },
+   "problem": "The priestly blessing with the Name is not on this amud. Line 21 is Ravina's objection: let the urn be consecrated.",
+   "fix": "Ravina objects: why not consecrate it? A wooden service vessel is not made, and the Torah spares Israel's money."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].argumentFlow[10].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "The crimson thread stopped turning white on",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "פעמים מלבין פעמים אינו מלבין"
+   },
+   "problem": "The strip sometimes turned white and sometimes did not. The cited line 24 says the Mishnah does not follow Rabbi Yehuda in the name of Rabbi Eliezer.",
+   "fix": "The Mishnah differs from Rabbi Yehuda in the name of Rabbi Eliezer, who has the deputy and the High Priest both put a hand in the urn."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].argumentFlow[11].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page",
+   "quote": "Gates of the Sanctuary opened by themselves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ונימא ליה סגן כיון דלא סליק בידיה חלשא דעתיה"
+   },
+   "problem": "The gates are not on this amud. The cited line 27 asks why the deputy does not speak to the High Priest.",
+   "fix": "Why not have the deputy say it? The High Priest would be discouraged."
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].text",
+    "sugyot[0].argumentFlow[12].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page",
+   "quote": "R. Yochanan: the Temple's self-opening gates were",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מר סבר ימינא דסגן עדיף משמאליה דכהן גדול"
+   },
+   "problem": "Neither R. Yochanan, the gates nor Zechariah is on this amud. The cited line 28 explains the dispute: is the deputy's right hand better than the High Priest's left, or are they equal.",
+   "fix": "The dispute: the deputy's right hand is better than the High Priest's left, or the two are equal."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].text",
+    "sugyot[0].argumentFlow[13].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page",
+   "quote": "These signs signaled the coming destruction; Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ומאן האי תנא דפליג עליה דרבי יהודה רבי חנינא סגן הכהנים"
+   },
+   "problem": "The page mentions no coming destruction or golden age, and this is no ruling. The cited line 29 names the tanna who disagrees with Rabbi Yehuda: Rabbi Chanina the deputy of the priests.",
+   "fix": "The tanna who disagrees is Rabbi Chanina, deputy of the priests: the deputy stands at the right to take over if the High Priest is disqualified."
+  },
+  {
+   "id": "F45",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[2].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[3].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[4].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[5].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[6].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[7].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[8].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[9].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[10].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[11].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[12].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[13].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "vilnaLine 3, 6, 10, 13, 14, 17, 19, 20, 21, 24, 27, 28, 29",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "היה גורל עולה בימין"
+   },
+   "problem": "None of these links lands on words that support its step. The steps speak of Shimon HaTzaddik and later omens; the lines are other teachings, the Mishnah and its Gemara.",
+   "fix": "Rewrite the steps from their own lines."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].finalRuling",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong period",
+   "quote": "before the Temple's destruction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "The forty years on these lines are the years Shimon HaTzaddik served. The destruction and a forty year period before it are not on the page.",
+   "fix": "Title and describe the topic as the signs in Shimon HaTzaddik's forty years and how they became irregular afterwards."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page",
+   "quote": "the same signs in reverse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "פעמים עולה בימין פעמים עולה בשמאל"
+   },
+   "problem": "The page has no matching period before the destruction and no question about identical timeframes. After Shimon HaTzaddik the signs came sometimes and failed sometimes.",
+   "fix": "During his service the signs were constant; from then onward they were irregular."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "40 years before destruction, the lot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ששמש שמעון הצדיק היה גורל עולה בימין"
+   },
+   "problem": "Lines 32 to 33 say that in the forty years Shimon HaTzaddik served the lot came up in the right hand, and afterwards sometimes right and sometimes left. The step says the opposite about a different period.",
+   "fix": "Baraita: in the forty years Shimon HaTzaddik served the lot came up in the right hand; from then onward sometimes right, sometimes left."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "The western lamp went out and could",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "פעמים דולק פעמים כבה"
+   },
+   "problem": "The lamp sometimes burned and sometimes went out, and the crimson strip sometimes turned white. The segment linked (line 35) is about the altar fire, which the write-up never mentions.",
+   "fix": "The altar fire stayed strong and needed only the two logs; from then onward it was sometimes strong and sometimes not."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "Rabban Yochanan ben Zakkai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ונשתלחה ברכה בעומר ובשתי הלחם ובלחם הפנים"
+   },
+   "problem": "Rabban Yochanan ben Zakkai, his words to the Heichal, Zechariah and the gates are not on this amud. The linked lines 38 to 43 tell of the blessing and later curse in the bread and the priest called son of Chamtzan.",
+   "fix": "A blessing came into the omer, two loaves and showbread; from then onward a curse, each priest got a bean's size, the modest withdrew and the greedy took."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "western lamp",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "פעמים דולק פעמים כבה"
+   },
+   "problem": "These fields say the lamp stopped and the lot came left as fixed facts. The page says sometimes it burned and sometimes went out, sometimes right and sometimes left.",
+   "fix": "Sometimes it burned and sometimes it went out."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "gates open",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "מכאן ואילך נשתלחה מאירה בעומר"
+   },
+   "problem": "The self-opening gates are not on this amud.",
+   "fix": "Delete the gates."
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "they did not produce repentance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "פעמים מלבין פעמים אינו מלבין"
+   },
+   "problem": "Repentance and signs before the destruction are not mentioned on the page.",
+   "fix": "Replace with an error the page corrects, for example that the signs stopped completely after Shimon HaTzaddik."
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "40 years before destruction: lot came left",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "A narrative topic states no ruling; the field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F55",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0].vilnaLine",
+    "sugyot[1].argumentFlow[2].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "vilnaLine 35, 38",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "והיה אש של מערכה מתגבר ולא היו כהנים"
+   },
+   "problem": "The segment at line 35 is about the altar fire and the one at line 38 about the bread; neither supports its step (lamp and crimson strip; Rabban Yochanan ben Zakkai).",
+   "fix": "Rewrite the steps from their own lines."
+  },
+  {
+   "id": "F56",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "S3 unit division",
+   "quote": "1 to 29",
+   "problem": "One topic holds the end of the previous chapter (1 to 12), the hadran, the new Mishnah and its Gemara. Its last segment also runs to line 32 (P11).",
+   "fix": "Split at line 13 or 14, and declare the shared line 32."
+  },
+  {
+   "id": "F57",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "32 to 38",
+   "problem": "The last segment begins on line 38 and runs to the foot of the page.",
+   "fix": "32 to 43."
+  },
+  {
+   "id": "F58",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "served as KG",
+   "problem": "Unexplained abbreviation.",
+   "fix": "Kohen Gadol (High Priest)"
+  },
+  {
+   "id": "F59",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].type",
+    "sugyot[0].argumentFlow[1].type",
+    "sugyot[0].argumentFlow[2].type",
+    "sugyot[0].argumentFlow[3].type",
+    "sugyot[0].argumentFlow[4].type",
+    "sugyot[0].argumentFlow[5].type",
+    "sugyot[0].argumentFlow[6].type",
+    "sugyot[0].argumentFlow[7].type",
+    "sugyot[0].argumentFlow[8].type",
+    "sugyot[0].argumentFlow[9].type",
+    "sugyot[0].argumentFlow[10].type",
+    "sugyot[0].argumentFlow[11].type",
+    "sugyot[0].argumentFlow[12].type",
+    "sugyot[0].argumentFlow[13].type",
+    "sugyot[1].argumentFlow[0].type",
+    "sugyot[1].argumentFlow[1].type",
+    "sugyot[1].argumentFlow[2].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "elaboration",
+   "problem": "Types fit loosely: nearly all are \"elaboration\" and two narrative steps are \"ruling\", while the page has questions, answers, an objection and a dispute. No step has a speaker, and labels are cut mid phrase.",
+   "fix": "Give each step its real type, speaker and a whole label."
+  },
+  {
+   "id": "F60",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "Temple miracles",
+   "problem": "Tags do not fit the lines: no tag for the lots or the urn on topic 0, and \"Temple destruction\" on topic 1.",
+   "fix": "Tag by the content of the lines."
+  },
+  {
+   "id": "F61",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-039a-l14].en",
+    "segments[yoma-039a-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, contradicts Rashi on the page",
+   "quote": "would mix",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "פתאום בטריפה ובחטיפה"
+   },
+   "problem": "Taraf is rendered as mixing the lots. Rashi explains it as snatching suddenly, and the answer on lines 19 to 20 (so that he not aim and take) fits a sudden snatch.",
+   "fix": "would snatch [the lots] from the receptacle",
+   "doubt": true
+  },
+  {
+   "id": "F62",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-039a-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss not shown on the page",
+   "quote": "the goat to your left side",
+   "problem": "Neither the Hebrew nor Rashi 27 says which side the goat stands on; Rashi says only: say your words, to the Lord, a sin-offering.",
+   "fix": "declare: to the Lord, a sin-offering",
+   "doubt": true
+  },
+  {
+   "id": "F63",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-039a-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "a bean-bulk being less that the quantity needed to properly fulfill the mitzva",
+   "problem": "Rashi 58 gives the reason as seeing that it did not satisfy, not the measure for the mitzva. Also the typo \"less that\".",
+   "fix": "because they saw that it did not satisfy",
+   "doubt": true
+  },
+  {
+   "id": "F64",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-039a-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 omission",
+   "quote": "(empty)",
+   "problem": "The chapter-end line has no English.",
+   "fix": "We will return to you, chapter \"The appointed one said to them\"."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the ascription of incense, gates and Rabban Yochanan ben Zakkai material to other amudim is accurate: only this amud and the context lines were read.",
+  "Existence of the related topic on 39b (yoma-039b-s02): not in the packet.",
+  "Rashi's cross references to other tractates (Menachot, Shabbat, Tamid) were not looked up.",
+  "On which side the goat stands when the lot comes up in the deputy's hand (line 27): the page does not say."
+ ]
+}

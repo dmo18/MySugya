@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-43a-c1",
+ "daf": "43a",
+ "pageReading": "1: answer to the practical difference begun on 42b, a donkey taken out with the heifer (Rashi: permitted to the first tanna, forbidden to Rabbi). 1-4: 'he shall slaughter it', no other with it; 'before him': Rav, no diverting attention; Shmuel, a non-priest slaughters and Elazar watches. 4-7: blood: Shmuel, returned to Elazar; Rav, restriction after restriction includes an ordinary priest. 7-11: cedar: Shmuel, even an ordinary priest; Rav, needed lest one think no priest is required. 11-13: 'in his priesthood', also for later generations. 13-17: fine if later heifers are by an ordinary priest, but if by a High Priest is it needed? Yes, Scripture writes what a kal vachomer teaches. 17-21: gathering: non-priest and woman fit; deaf-mute, imbecile, minor not. 21-24: mishna on sanctifying: Rabbi Yehuda admits a minor, disqualifies a woman and androgynos. 24-27: Rabbis: same as gathering. 28-30: Rabbi Yehuda: plural admits a minor, 'he shall put' excludes a woman. 30-35: Rabbis: the plural and singular teach that even two take and one puts. 35-38: hyssop: Rabbis, not a woman, minor yes; Rabbi Yehuda, not a minor, woman yes. 38-40: objection from a teaching on sprinkling (tumtum, androgynos, woman unfit; a minor with understanding sprinkles with a woman assisting). 41: catchword. Objection left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "for Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לפניו לרב שלא יסיח דעתו ממנה לשמואל שיהא זר שוחט"
+   },
+   "problem": "In every one of these fields the view opposed to Rav (non-priest slaughters while Elazar watches; the blood returned to Elazar; ordinary priest for the cedar) is credited to Rabbi Yehuda. The Hebrew names Shmuel on lines 3, 5 and 8. It also contradicts the summary and glossary.",
+   "fix": "Replace 'Rabbi Yehuda' with 'Shmuel' in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].argumentFlow[11].label",
+    "sugyot[0].argumentFlow[13].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ר' יהודה מכשיר בקטן ופוסל באשה ובאנדרוגינוס"
+   },
+   "problem": "In every one of these fields the disputant of the Rabbis on sanctifying and on dipping the hyssop is called Shmuel. The Hebrew names Rabbi Yehuda (lines 23, 28, 37).",
+   "fix": "Replace 'Shmuel' with 'Rabbi Yehuda' in all these fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "And a impure man shall gather the ash of the heifer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ואסף איש טהור את אפר הפרה"
+   },
+   "problem": "The verse says a pure man gathers the ash; the same step then expounds the word 'pure'.",
+   "fix": "'And a pure man shall gather the ash of the heifer and place it'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "And they shall take for the pure of the ash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "ולקחו לטמא מעפר שריפת החטאת"
+   },
+   "problem": "The verse says the ash is taken for the impure person, not the pure.",
+   "fix": "'And they shall take for the impure of the ash of the burning of the sin-offering'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לרבנן איש ולא אשה טהור להכשיר את הקטן"
+   },
+   "problem": "The page presents the Rabbis' reading as one side of an undecided dispute and says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ולר' יהודה איש ולא קטן טהור להכשיר את האשה"
+   },
+   "problem": "No ruling is stated on the page. The disputes are left open, as learning.resolution says, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "which the Rabbis learn is invalid from 'they shall take' and 'he shall put'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ולקחו ונתן דאפילו שקלי תרי ויהיב חד"
+   },
+   "problem": "The Gemara learns that even if two take and one puts, it is valid.",
+   "fix": "'which the Rabbis learn is valid from ...'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "that it is permitted, since it is the word 'it' that is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אסור דהא אותה כתיב"
+   },
+   "problem": "Rashi says that for Rabbi it is forbidden.",
+   "fix": "'it is forbidden, since the word it is written.'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is valid, this comes to teach the opposite: 'a man' but not a minor, 'pure' to validate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "השלכת עץ ארז בכהן הדיוט הוי"
+   },
+   "problem": "The English belongs to another Rashi line (63). This line speaks of casting the cedar wood by an ordinary priest.",
+   "fix": "'the casting of the cedar wood by an ordinary priest; this'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the casting of the cedar wood by an ordinary priest; this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "כשר אתא האי למימרא איפכא איש ולא קטן טהור להכשיר"
+   },
+   "problem": "The English belongs to Rashi line 13. This line explains Rabbi Yehuda on the hyssop.",
+   "fix": "'is valid, this comes to teach the opposite: a man but not a minor, pure to validate'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it refers back to what precedes, and the reason it was not written 'and he shall take'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "ולקח עץ ארז ולא כתיב כהן הוה"
+   },
+   "problem": "The English belongs to Rashi line 52. This line says: and he shall take cedar wood, and 'priest' were not written, I would...",
+   "fix": "'and he shall take cedar wood' without writing 'priest,' we would"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'and he shall take cedar wood' without writing 'priest,' we would",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אדלעיל קאי והא דלא כתיב ולקח"
+   },
+   "problem": "The English belongs to Rashi line 19. This line gives the Rabbis' reply that the verse refers back to what precedes.",
+   "fix": "it refers back to what precedes, and the reason it was not written 'and he shall take'"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "And the priest shall be pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "וטמא הכהן עד הערב"
+   },
+   "problem": "The verse (Numbers 19:7) says the priest is impure until evening.",
+   "fix": "'And the priest shall be impure'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 115,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "argumentFlow speaker labels: no step on this page has a speaker field; speakers were checked in the text and labels.",
+  "Verse quotations were checked against knowledge of Numbers 19, not an outside text."
+ ]
+}

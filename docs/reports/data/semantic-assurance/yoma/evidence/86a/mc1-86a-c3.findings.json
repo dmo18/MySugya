@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-86a-c3",
+ "daf": "86a",
+ "pageReading": "Lines 1-12: the words 'except for lo tisa' finish the source begun on 85b; reply: lo tisa and all like it (Rashi: full prohibition). R. Yehuda (2-4): below lo tisa repentance atones, above it repentance suspends and Yom Kippur atones; same reply. Horeb source (5-8): God does not clear His name but clears others liable for prohibitions. Reply (8-12): dispute of tannaim, with a baraita that puts a full prohibition with karet and court death. Lines 12-17: R. Elazar: clears those who repent, not those who do not. Lines 17-31: R. Matya ben Charash asks R. Elazar ben Azarya in Rome of four divisions; he says three, with repentance in each: positive mitzva, prohibition, karet and court death; desecration of the Name is cleansed only by death. Lines 31-38: cases of desecration: Rav (meat unpaid), limited by Abaye; Ravina on Mata Mechasya; Abaye and two partners; R. Yochanan; Yitzchak of the school of R. Yannai; Rav Nachman bar Yitzchak. Lines 38-47: Abaye's baraita, both sides. Lines 47-50: R. Chama bar Chanina: healing, and a pair of verses solved by love and fear. Lines 50-52: Rav Yehuda: a second pair solved by love or fear and suffering. Lines 52-53: R. Levi: up to the Throne of Glory. Line 54: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Levi (bar) Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "א\"ר חמא (בר) חנינא גדולה תשובה שמביאה רפאות לעולם"
+   },
+   "problem": "The two sages are exchanged through the whole topic. The healing saying and the first pair of verses are R. Chama (bar) Chanina's; the Throne of Glory saying is R. Levi's (lines 52 to 53). The page summary names them correctly, so the screen also contradicts itself.",
+   "fix": "Write 'R. Chama (bar) Chanina' for every 'R. Levi (bar) Chanina', and 'R. Levi' for every 'R. Chama' credited with the Throne of Glory; memory anchor: 'R. Chama: healing. R. Levi: the Throne.'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "those who repent are called children. 'and it is written, for I'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "למדת שיש עבירה שמכפרת בתשובה"
+   },
+   "problem": "This English belongs to Rashi line 60. Line 12 says one learns that there is a transgression that is atoned through repentance (alone).",
+   "fix": "you learn that there is a transgression that is atoned through repentance"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "you learn that there is a transgression that is atoned through repentance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "תשובה קרויין בנים: וכתיב כי אנכי"
+   },
+   "problem": "This English belongs to Rashi line 12. Line 60 says those who repent are called children, and opens the next comment.",
+   "fix": "those who repent are called children. 'and it is written, for I'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'and I will return to you' - after repentance; and it is written 'for I have mastered you' - already, before you repent.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "שרא ליה מריה. ימחול יוצרו על"
+   },
+   "problem": "This English belongs to Rashi line 67. Line 37 explains 'may his Master forgive him': may his Maker forgive him for.",
+   "fix": "'may his Master forgive him' - may his Maker forgive him for"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'may his Master forgive him' - may his Maker forgive him for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "ואשובה אליכם לאחר תשובה"
+   },
+   "problem": "This English belongs to Rashi line 37. Line 67 gives the other version of Rav Yehuda's contradiction: 'I will return to you' after repentance, 'I have mastered you' before it.",
+   "fix": "'and I will return to you' - after repentance; and it is written 'for I have mastered you' - already, before you repent. 'here from love or from fear' - it says 'for I have mastered you.'"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "the stringent mechanism applies to the lenient sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ומסתברא הקל לקלה"
+   },
+   "problem": "Rashi says the lenient goes with the lenient. The English says the stringent goes with the lenient, the reverse, and clashes with line 17.",
+   "fix": "that requires suffering; and it stands to reason that the lenient [means of atonement] applies to the lenient [sin]"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "He does clear the others exempt for prohibitions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "אבל מנקה שאר חייבי לאוין"
+   },
+   "problem": "The source speaks of others liable for prohibitions, not exempt.",
+   "fix": "but He does clear the others liable for prohibitions."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנאי היא דתניא"
+   },
+   "problem": "The lines state no halacha: they end with a dispute of tannaim, and the topic's own resolution says it is not decided. The field presents an analytical summary as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three phrases",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דכתיב נקה לא ינקה גבי הדדי"
+   },
+   "problem": "There are two phrases, 'He clears' and 'He will not clear', not three; the same sentences name only two.",
+   "fix": "The two phrases"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "היכי דמי חילול השם"
+   },
+   "problem": "Nothing in this topic states or gives a source for a rule about treating doubts stringently. The passage gives cases of desecration of the Name.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "How can the Mishnahs speak in different ways of those who return?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "רמי כתיב שובו בנים שובבים"
+   },
+   "problem": "The two contradictions are between verses (it is written), not between Mishnahs.",
+   "fix": "How can the verses speak in different ways of those who return?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the first by what becomes of the sin, and the second by whether those who repent are called children or servants.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     64
+    ],
+    "quote": "השב מאהבה נעקר עונו מתחלתו"
+   },
+   "problem": "What becomes of the sin, and the naming as children or servants, are Rashi's explanations (Rashi 58 to 64). The Gemara says only 'here from love, here from fear' and 'here from love or fear, here through suffering'.",
+   "fix": "Rashi explains the first by what becomes of the sin, and the second by whether those who repent are called children or servants."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l33].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "to see whether he received his change",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "וחוזרין ונותנין לו בשר כנגד מה שנטלו"
+   },
+   "problem": "The gloss makes the calculation about change due to Abaye. Rashi says the partners go back and give him meat to match what they took; the write-up follows Rashi, so the screen disagrees with itself.",
+   "fix": "and perform the calculation, and they would give him meat corresponding to what they had taken."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l05].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong verse number",
+   "quote": "(Exodus 20:6)",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-086a-l05",
+    "quote": "תלמוד לומר לא ינקה"
+   },
+   "problem": "The words 'will not absolve' with 'His name' stand in the verse of 'You shall not take', which the first segment on this page cites as Exodus 20:7. 20:6 is the previous verse in that numbering.",
+   "fix": "(Exodus 20:7)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 509,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory of the Bible text, not against a copy.",
+  "The Hebrew letters were not checked against a printed Vilna page.",
+  "The writeup field count covers every text value, including ids and types inside the authored fields, the summary and the glossary."
+ ]
+}

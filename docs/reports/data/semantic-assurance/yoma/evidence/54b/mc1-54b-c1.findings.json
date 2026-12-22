@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-54b-c1",
+ "daf": "54b",
+ "pageReading": "Line 1: end of the statement begun on 54a by Rabba bar Rav Sheila, like a man joined to his livaya (Rashi: his wife). Lines 1-6: Reish Lakish: gentiles entered the Sanctuary, saw cherubs joined, took them to the market, spoke of Israel whose blessing and curse take effect, and debased them, with Lamentations 1:8. Lines 7-9: on the Mishnah's words 'and it was called shetiyya', it is taught that from it the world was founded; the Mishnah follows the view that the world was created from Zion. Lines 9-10: R. Eliezer, from its middle (Job 38:38). Lines 10-11: R. Yehoshua, from the sides (Job 37:6). Lines 11-13: R. Yitzchak Nappacha, a stone cast into the sea (Job 38:6). Lines 13-15: the Sages, from Zion (Psalms 50:1-2). Lines 15-17: baraita, R. Eliezer the Great on Genesis 2:4, heaven's generations from heaven and earth's from earth. Lines 17-19: the Sages, both from Zion. Line 20: lemma 'he took the blood', what is 'like one who whips', Rav Yehuda demonstrated; the sentence is cut off. Line 21: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].quizSeeds[2].question",
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רבי אליעזר אומר עולם מאמצעיתו נברא"
+   },
+   "problem": "R. Eliezer and R. Yitzchak are exchanged through the whole topic. Line 9: R. Eliezer says the world was created from its middle. Lines 11-12: R. Yitzchak (Nappacha) says a stone was cast into the sea. Line 15: R. Eliezer the Great reads Genesis 2:4. The page summary and the topic tags have the names right, so the screen also contradicts itself.",
+   "fix": "From its middle: R. Eliezer. The stone cast into the sea: R. Yitzchak Nappacha. Second baraita: R. Eliezer the Great. Correct the names at every listed path."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנן כמאן דאמר מציון נברא"
+   },
+   "problem": "No halachic ruling stands on these lines. The Gemara only says which view the Mishnah matches, and the topic resolution says the disputes are left undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three separate disputes here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "וחכמים אומרים אלו ואלו מציון נבראו"
+   },
+   "problem": "The topic has two disputes, the origin of the world and the origin of the generations of heaven and earth. The field itself goes on to list only two and says 'in both'.",
+   "fix": "There are two separate disputes here."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi's three pictures",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ארבע מוצקות היו לו ונמתח"
+   },
+   "problem": "Rashi gives two pictures here, one mass with clods around it (entry 4) and four masses stretching inward (entries 5-6). The item itself lists only two.",
+   "fix": "Rashi's two pictures"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "he attaches to this the Mishnah 'all who honored her debased her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "שנאמר כל מכבדיה הזילוה כי ראו ערותה"
+   },
+   "problem": "The quoted words are a verse, introduced by שנאמר (Lamentations 1:8), not a Mishnah. The other fields of the topic call it a verse.",
+   "fix": "he attaches to this the verse 'all who honored her debased her, for they saw her nakedness'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "כרובים המעורין זה בזה"
+   },
+   "problem": "Nothing on the page speaks of any practice or of later generations; the sentence is an added claim with no source and no referent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מאי כמצליף מחוי רב יהודה"
+   },
+   "problem": "The page does not mention the Rambam or any ruling; it only says that Rav Yehuda demonstrated.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מחוי רב יהודה"
+   },
+   "problem": "The step is the explanation given by Rav Yehuda, whom the line names; labelling it 'Gemara' credits his explanation to the anonymous Gemara and conflicts with the step's own label and text and with the quiz answer.",
+   "fix": "Rav Yehuda",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "earth. And from where? 'A shower of rain, and a shower of rains' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כאיש המעורה בלוייה שלו הנדבק"
+   },
+   "problem": "This English does not translate this printed line. It is the translation of Rashi entry 8; the English of entries 1 and 8 is exchanged.",
+   "fix": "'Like a man clinging to his companion' - one who clings and embraces his wife between his arms."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "earth. 'From Zion, the perfection of beauty' - it is written after it [Psalms 50:2, after 50:1].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "וסביביה נדבקו רגבים עד סוף"
+   },
+   "problem": "This English does not translate this printed line. It is the translation of Rashi entry 10; the English of entries 3 and 10 is exchanged.",
+   "fix": "and around it clods attached themselves, to the end of the world on every side. 'When the dust runs'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'The generations of the heavens' - the heavenly lights and stars.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כי לשלג יאמר הוא ארץ"
+   },
+   "problem": "This English does not translate this printed line. It is the translation of Rashi entry 11; the English of entries 7 and 11 is exchanged.",
+   "fix": "'For to the snow He says, be earth' - become"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'Like a man clinging to his companion' - one who clings and embraces his wife between his arms.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ארץ ומהיכן גשם מטר וגשם"
+   },
+   "problem": "This English does not translate this printed line. It is the translation of Rashi entry 1; the English of entries 1 and 8 is exchanged.",
+   "fix": "earth. And from where? 'A shower of rain, and a shower of rains' -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and around it clods attached themselves, to the end of the world on every side. 'When the dust runs'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ארץ מציון מכלל יופי בתריה"
+   },
+   "problem": "This English does not translate this printed line. It is the translation of Rashi entry 3; the English of entries 3 and 10 is exchanged.",
+   "fix": "earth. 'From Zion, the perfection of beauty' - it is written after it [Psalms 50:2, after 50:1]."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'For to the snow He says, be earth' - become",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "תולדות השמים מאורות וכוכבים"
+   },
+   "problem": "This English does not translate this printed line. It is the translation of Rashi entry 7; the English of entries 7 and 11 is exchanged.",
+   "fix": "'The generations of the heavens' - the heavenly lights and stars."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 346,
+  "rashiLinesChecked": 14,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page; only the packet was used.",
+  "Verse references and wording were checked from memory, since no Bible text is in the packet.",
+  "The catchword on Vilna line 21 has no segment of its own in the packet; not filed, since it is only the next amud's first word."
+ ]
+}

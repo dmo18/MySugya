@@ -1,0 +1,6825 @@
+{
+ "module": "yoma",
+ "daf": "84b",
+ "candidateFingerprint": "131197441d3ae3fe5d299f058f8408ffe850d19434591c2d38b85e12241ee6e6",
+ "topics": [
+  {
+   "sugyaId": "yoma-084b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 14
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "84a",
+    "startVilnaLine": 31,
+    "endVilnaLine": 41,
+    "justification": "The amud opens with come and hear on the question raised at the foot of 84a about the Rabbis and the medicine."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked every field of this topic against Vilna lines 1 to 14; no leftover error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Compared each step speaker with the formulas on lines 1 to 14."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary, takeaway and quiz for lines 1 to 14; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, memory anchor and aha text with the step conclusions."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and summary wording against how the discussion ends on lines 1 to 14."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked that no field states what 85a says after the catchword."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Matched each claim to Gemara lines 1 to 14 or the Rashi shown under them."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer against lines 1 to 14."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Read finalRuling if present against the rules stated on lines 1 to 14."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and the topic overview against the Hebrew."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 1 to 14 and the Rashi."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception is false and its correction true on lines 1 to 14."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugyot are bare ids with no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the visualizable element text against lines 1 to 14."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line links against the words on those Vilna lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked source links and claims stay within lines 1 to 14, apart from the marked 84a background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Medicine; the baraita and the Mishnah have it placed for one with pain in his mouth on Shabbat.",
+     "claims": [
+      {
+       "claim": "the baraita places medicine for mouth pain on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והחושש בפיו מטילין לו סם"
+       }
+      },
+      {
+       "claim": "the Mishnah as cited by Rav Ashi says the same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "החושש בפיו מטילין לו סם בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "סַם",
+     "claims": [
+      {
+       "claim": "the term sam is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לו סם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "sam",
+     "claims": [
+      {
+       "claim": "sam transliterates the printed word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לו סם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A doubt of danger to life; the page says it overrides Shabbat, even when the doubt is about another Shabbat.",
+     "claims": [
+      {
+       "claim": "the term is a doubt of danger to life",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שספק נפשות הוא"
+       }
+      },
+      {
+       "claim": "it overrides Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וכל ספק נפשות דוחה את השבת"
+       }
+      },
+      {
+       "claim": "even a doubt about another Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אפילו ספק שבת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "סְפֵק נְפָשׁוֹת",
+     "claims": [
+      {
+       "claim": "the term safek nefashot is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שספק נפשות דוחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "safek nefashot",
+     "claims": [
+      {
+       "claim": "the term safek nefashot is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שספק נפשות דוחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Saving a life; Rashi explains it of anything a person needs to remove danger of death.",
+     "claims": [
+      {
+       "claim": "saving a life on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מפקחין פקוח"
+       }
+      },
+      {
+       "claim": "Rashi: anything a person needs to remove danger of death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פקוח. דשקומברנ\"ש בלע\"ז בכל דבר"
+       }
+      },
+      {
+       "claim": "to remove danger of death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "להעביר סכנת מות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "פִּקּוּחַ נֶפֶשׁ",
+     "claims": [
+      {
+       "claim": "the term pikuach nefesh is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בפקוח נפש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "pikuach nefesh",
+     "claims": [
+      {
+       "claim": "the term pikuach nefesh is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בפקוח נפש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "A section removed at a pit to bring up a child who fell in; Rashi says this lowers the edge of the pit so that it is easy to enter.",
+     "claims": [
+      {
+       "claim": "a section is removed for a child who fell into a pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ראה תינוק שנפל לבור עוקר חוליא"
+       }
+      },
+      {
+       "claim": "Rashi: to lower the edge of the pit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "כדי להשפיל שפת הבור"
+       }
+      },
+      {
+       "claim": "so that it is easy to enter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ויהא נוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "חוּלְיָא",
+     "claims": [
+      {
+       "claim": "the term chulya is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "עוקר חוליא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "chulya",
+     "claims": [
+      {
+       "claim": "the term chulya is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "עוקר חוליא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Fixed in place; the Gemara says that whatever is fixed counts as half and half.",
+     "claims": [
+      {
+       "claim": "whatever is fixed counts as half and half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וכל קבוע כמחצה על מחצה דמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "קָבוּעַ",
+     "claims": [
+      {
+       "claim": "the term kavua is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ליה קבוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "kavua",
+     "claims": [
+      {
+       "claim": "the term kavua is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ליה קבוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "'Whatever separates, separates from the majority'; the Gemara says one might have applied this to people who went to another courtyard, and that in saving a life the majority is not followed.",
+     "claims": [
+      {
+       "claim": "one might apply whatever separates to people who went to another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "לחצר אחרת מהו דתימא כל דפריש מרובא פריש"
+       }
+      },
+      {
+       "claim": "in saving a life the majority is not followed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "קמ\"ל דלא הלכו בפקוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "כׇּל דְּפָרֵישׁ מֵרוּבָּא פָּרֵישׁ",
+     "claims": [
+      {
+       "claim": "the phrase is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כל דפריש מרובא פריש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "kol defareish merubba pareish",
+     "claims": [
+      {
+       "claim": "the phrase is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כל דפריש מרובא פריש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with a baraita taught by Rabba bar Shmuel: a pregnant woman who smelled food, one bitten by a mad dog, and one with pain in his mouth, for whom medicine is placed on Shabbat. The Rabbis say 'in this one and not in another', and the Gemara concludes that they mean the medicine; Rav Ashi shows the same from the wording of the Mishnah. On the Mishnah's words that any doubt of danger to life overrides Shabbat, Rav Yehuda says in the name of Rav that this covers even a doubt about another Shabbat, and a baraita supports him: water is heated for the ill person at once. The baraita adds that these acts are done by the great ones of Israel, and that the word of women or Samaritans combines with another opinion. Another baraita teaches that one saves a life on Shabbat without taking permission from a court, with four cases: a child in the sea, a child in a pit, a door locked before a child, and a fire. The Gemara explains what the pit, the door and the fire each add. Rav Yosef says in the name of Rav Yehuda in the name of Shmuel that in saving a life they did not follow the majority. The Gemara finds the case where this is new, when people separated to another courtyard, and answers a contradiction from R. Yochanan by distinguishing all who separated from some who separated. It then challenges Shmuel from the Mishnah about an abandoned child, and the amud ends without an answer.",
+     "claims": [
+      {
+       "claim": "opens with a baraita taught by Rabba bar Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דתני רבה בר שמואל"
+       }
+      },
+      {
+       "claim": "pregnant woman who smelled food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שהריחה מאכילין אותה"
+       }
+      },
+      {
+       "claim": "one bitten by a mad dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומי שנשכו כלב שוטה"
+       }
+      },
+      {
+       "claim": "medicine placed for mouth pain on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והחושש בפיו מטילין לו סם"
+       }
+      },
+      {
+       "claim": "the Rabbis say in this one and not in another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחכמים אומרים בזו ולא"
+       }
+      },
+      {
+       "claim": "the Gemara concludes they mean the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם שמע מינה"
+       }
+      },
+      {
+       "claim": "Rav Ashi shows it from the Mishnah wording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רב אשי אמר מתני'"
+       }
+      },
+      {
+       "claim": "any doubt of danger to life overrides Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וכל ספק נפשות דוחה את השבת"
+       }
+      },
+      {
+       "claim": "Rav Yehuda in the name of Rav: even another Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "רב יהודה אמר רב לא ספק שבת זו בלבד"
+       }
+      },
+      {
+       "claim": "a baraita supports: water heated at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא מחמין לו מיד"
+       }
+      },
+      {
+       "claim": "acts done by the great ones of Israel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אלא ע\"י גדולי ישראל"
+       }
+      },
+      {
+       "claim": "word of women or Samaritans combines with another opinion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אבל מצטרפין לדעת אחרת"
+       }
+      },
+      {
+       "claim": "another baraita: save a life without court permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "והזריז ה\"ז משובח ואין צריך ליטול רשות מב\"ד"
+       }
+      },
+      {
+       "claim": "child in the sea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תינוק שנפל לים"
+       }
+      },
+      {
+       "claim": "child in a pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תינוק שנפל לבור"
+       }
+      },
+      {
+       "claim": "door locked before a child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שננעלה דלת בפני תינוק"
+       }
+      },
+      {
+       "claim": "a fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מכבין ומפסיקין"
+       }
+      },
+      {
+       "claim": "Gemara explains what pit, door and fire add",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "דאי אשמועינן ים משום"
+       }
+      },
+      {
+       "claim": "Shmuel: in saving a life they did not follow the majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שמואל לא הלכו בפקוח נפש אחר הרוב"
+       }
+      },
+      {
+       "claim": "the new case is separation to another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא צריכא דפרוש"
+       }
+      },
+      {
+       "claim": "contradiction from R. Yochanan answered: all vs some separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "לא קשיא הא דפרוש"
+       }
+      },
+      {
+       "claim": "challenge from the Mishnah about an abandoned child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "והתנן מצא בה"
+       }
+      },
+      {
+       "claim": "amud ends inside that challenge with the catchword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "לא שנו אלא להחיותו אבל לייחסו לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l01].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: three cases",
+     "claims": [
+      {
+       "claim": "three cases in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שהריחה מאכילין אותה"
+       }
+      },
+      {
+       "claim": "second and third cases",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והחושש בפיו מטילין לו סם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l01].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita (taught by Rabba bar Shmuel)",
+     "claims": [
+      {
+       "claim": "a baraita taught by Rabba bar Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "תא שמע דתני רבה בר שמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l01].text",
+     "class": "SEMANTIC",
+     "value": "A pregnant woman who smelled food is fed until she recovers. One bitten by a mad dog is fed from the lobe of its liver. For one with pain in his mouth, medicine is placed on Shabbat. These are the words of R. Elazar b. R. Yosei, who said it in the name of R. Matya ben Charash.",
+     "claims": [
+      {
+       "claim": "pregnant woman fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שהריחה מאכילין אותה עד שתשוב נפשה"
+       }
+      },
+      {
+       "claim": "mad dog bite: fed from lobe of liver",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומי שנשכו כלב שוטה מאכילין אותו מחצר"
+       }
+      },
+      {
+       "claim": "mouth pain: medicine on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והחושש בפיו מטילין לו סם"
+       }
+      },
+      {
+       "claim": "words of R. Elazar b. R. Yosei in the name of R. Matya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דברי ר\"א בר' יוסי שאמר משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l01].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step states the baraita's three cases as R. Matya's position, which is a claim put before the Gemara."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l06].label",
+     "class": "SEMANTIC",
+     "value": "The Rabbis: in this one and not in another",
+     "claims": [
+      {
+       "claim": "the Rabbis: in this one and not another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחכמים אומרים בזו ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l06].speaker",
+     "class": "SEMANTIC",
+     "value": "The Rabbis, in the baraita",
+     "claims": [
+      {
+       "claim": "the Rabbis speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחכמים אומרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l06].text",
+     "class": "SEMANTIC",
+     "value": "The Rabbis say: in this one and not in another. Rashi: in this one we agree, and not in another.",
+     "claims": [
+      {
+       "claim": "Rabbis say in this one and not in another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחכמים אומרים בזו ולא"
+       }
+      },
+      {
+       "claim": "Rashi: we agree in this one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אנו מודים ולא באחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l06].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Rabbis' words in lines 6 to 7 oppose or limit the preceding view, so dispute fits."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l07].label",
+     "class": "SEMANTIC",
+     "value": "Which case is 'this one'?",
+     "claims": [
+      {
+       "claim": "asks which case is this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בזו אהייא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בזו אהייא אילימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l07].text",
+     "class": "SEMANTIC",
+     "value": "To which case does 'this one' refer? If you say the pregnant woman, that is obvious: is there anyone who says no about a pregnant woman?",
+     "claims": [
+      {
+       "claim": "to which case does it refer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בזו אהייא"
+       }
+      },
+      {
+       "claim": "pregnant woman would be obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אילימא אעוברה פשיטא"
+       }
+      },
+      {
+       "claim": "no one says no about a pregnant woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "עוברה מי איכא למאן דאמר דלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l07].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 7 asks which case the words in this one refer to, which is a question."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l08].label",
+     "class": "SEMANTIC",
+     "value": "The medicine",
+     "claims": [
+      {
+       "claim": "the answer is the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara continues",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "דלא אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l08].text",
+     "class": "SEMANTIC",
+     "value": "Rather, is it not about the medicine? Learn from it. Rashi: about the lobe of the liver we learned a dispute in the Mishnah, so it is about the medicine that they agree.",
+     "claims": [
+      {
+       "claim": "rather it is about the medicine; learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם שמע מינה"
+       }
+      },
+      {
+       "claim": "Rashi: the liver lobe has a dispute in the Mishnah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קיימי דאילו אחצר כבד תנן פלוגתא במתני'"
+       }
+      },
+      {
+       "claim": "Rashi: about medicine they agree",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ש\"מ דבסם מודו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l08].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 8 to 9 resolve the question with the medicine, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l09].label",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: the Mishnah is worded this way too",
+     "claims": [
+      {
+       "claim": "Rav Ashi says the Mishnah is precise too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רב אשי אמר מתני'"
+       }
+      },
+      {
+       "claim": "wording of the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "נמי דיקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l09].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi",
+     "claims": [
+      {
+       "claim": "Rav Ashi speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רב אשי אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l09].text",
+     "class": "SEMANTIC",
+     "value": "Our Mishnah is also precise: 'And further R. Matya ben Charash said: one who has pain in his mouth, medicine is placed for him on Shabbat', and the Rabbis do not dispute him. If they did dispute him, let it combine them and teach them together, and let the Rabbis dispute at the end. Learn from it.",
+     "claims": [
+      {
+       "claim": "Mishnah is precise; and further R. Matya said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "נמי דיקא ועוד אמר רבי מתיא בן חרש"
+       }
+      },
+      {
+       "claim": "medicine for mouth pain and Rabbis do not dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "החושש בפיו מטילין לו סם בשבת ולא פליגי"
+       }
+      },
+      {
+       "claim": "if they disputed, combine and teach, dispute at end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ליערבינהו וליתנינהו וליפלגו רבנן בסיפא"
+       }
+      },
+      {
+       "claim": "learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ש\"מ: מפני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l09].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Ashi brings the Mishnah's wording as support for the conclusion, which is a proof."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A short baraita with one identification question and a textual inference from the Mishnah is of intermediate level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When the Rabbis say 'in this one and not in another', which of the baraita's cases do they mean?",
+     "claims": [
+      {
+       "claim": "the question of which case in this one means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בזו אהייא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "'In this one and not in another': the Rabbis agree about the medicine",
+     "claims": [
+      {
+       "claim": "the Rabbis' phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אומרים בזו ולא"
+       }
+      },
+      {
+       "claim": "Rabbis agree about the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rabba bar Shmuel taught a baraita: a pregnant woman who smelled food is fed until she recovers; one bitten by a mad dog is fed from the lobe of its liver; and for one with pain in his mouth medicine is placed on Shabbat. These are the words of R. Elazar b. R. Yosei, who said it in the name of R. Matya ben Charash. The Rabbis say: in this one and not in another. The Gemara asks which case 'this one' is. It cannot be the pregnant woman, since that is obvious, so it is the medicine. Rav Ashi says the Mishnah's wording shows it too: the Rabbis do not dispute the medicine there.",
+     "claims": [
+      {
+       "claim": "pregnant woman fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שהריחה מאכילין אותה עד שתשוב נפשה"
+       }
+      },
+      {
+       "claim": "mad dog bite: fed from lobe of liver",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומי שנשכו כלב שוטה מאכילין אותו מחצר"
+       }
+      },
+      {
+       "claim": "mouth pain: medicine on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והחושש בפיו מטילין לו סם"
+       }
+      },
+      {
+       "claim": "words of R. Elazar b. R. Yosei in the name of R. Matya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דברי ר\"א בר' יוסי שאמר משום"
+       }
+      },
+      {
+       "claim": "Rabbis say in this one and not in another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחכמים אומרים בזו ולא"
+       }
+      },
+      {
+       "claim": "asks which case this one is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בזו אהייא"
+       }
+      },
+      {
+       "claim": "pregnant woman obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אעוברה פשיטא"
+       }
+      },
+      {
+       "claim": "so the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם"
+       }
+      },
+      {
+       "claim": "Rav Ashi: no dispute on the medicine in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi argues from how the Mishnah is arranged: the medicine stands in its own 'And further', with no dispute of the Rabbis after it.",
+     "claims": [
+      {
+       "claim": "medicine stands under its own And further",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ועוד אמר רבי מתיא בן חרש"
+       }
+      },
+      {
+       "claim": "no dispute of the Rabbis follows it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara rules out the pregnant woman: is there anyone who says no about her? So 'this one' is the medicine. Rashi adds why it is not the liver: about the lobe of the liver we learned a dispute in the Mishnah. Rav Ashi then argues from the Mishnah's form. It says 'And further R. Matya ben Charash said' about the medicine, and the Rabbis do not dispute him there. If they did, the Mishnah should have combined the rulings and had the Rabbis dispute at the end.",
+     "claims": [
+      {
+       "claim": "pregnant woman ruled out: no one says no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "עוברה מי איכא למאן דאמר דלא"
+       }
+      },
+      {
+       "claim": "so this one is the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם"
+       }
+      },
+      {
+       "claim": "Rashi: the liver has a dispute in the Mishnah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אחצר כבד תנן פלוגתא"
+       }
+      },
+      {
+       "claim": "Mishnah says And further R. Matya about medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ועוד אמר רבי מתיא בן חרש"
+       }
+      },
+      {
+       "claim": "Rabbis do not dispute him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ולא פליגי"
+       }
+      },
+      {
+       "claim": "if they did, combine and dispute at end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ליערבינהו וליתנינהו וליפלגו רבנן בסיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The baraita lists several cases, and the Rabbis answer only 'in this one and not in another', without saying which case they mean.",
+     "claims": [
+      {
+       "claim": "several cases listed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומי שנשכו כלב שוטה"
+       }
+      },
+      {
+       "claim": "Rabbis answer only in this one and not another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחכמים אומרים בזו ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara show that the Rabbis agree about placing medicine on Shabbat for one with pain in his mouth?",
+     "claims": [
+      {
+       "claim": "how is it shown the Rabbis agree about medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מטילין לו סם בשבת ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "'In this one and not in another' can sound like a rejection of the medicine. The Gemara reads 'this one' as the medicine itself, and Rashi explains the words as 'we agree' in this one and not in another.",
+     "claims": [
+      {
+       "claim": "the phrase can sound like rejection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אומרים בזו ולא"
+       }
+      },
+      {
+       "claim": "Gemara reads it as the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם שמע מינה"
+       }
+      },
+      {
+       "claim": "Rashi: we agree in this one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אנו מודים ולא באחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "'In this one' = the medicine. Rav Ashi: if they disputed it, the Mishnah would have combined the rulings.",
+     "claims": [
+      {
+       "claim": "in this one is the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם"
+       }
+      },
+      {
+       "claim": "if disputed the Mishnah would combine them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ליערבינהו וליתנינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Both arguments end with 'learn from it' (שמע מינה): the Rabbis do not dispute the medicine.",
+     "claims": [
+      {
+       "claim": "first argument ends learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שמע מינה"
+       }
+      },
+      {
+       "claim": "second ends learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ש\"מ: מפני"
+       }
+      },
+      {
+       "claim": "Rabbis do not dispute the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara reads 'in this one and not in another' as the Rabbis' agreement about medicine for one with pain in his mouth on Shabbat, and Rav Ashi finds the same in the way the Mishnah is worded.",
+     "claims": [
+      {
+       "claim": "this one is read as agreement about medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם שמע מינה"
+       }
+      },
+      {
+       "claim": "Rav Ashi finds the same in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רב אשי אמר מתני'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway concerns how a phrase is read and proven, not a new ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes that 'in this one' refers to the medicine, and Rav Ashi says of the Mishnah's ruling on the medicine that the Rabbis do not dispute it.",
+     "claims": [
+      {
+       "claim": "this one refers to the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם"
+       }
+      },
+      {
+       "claim": "Rabbis do not dispute it in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Rabbis dispute the medicine for one with pain in his mouth.",
+     "claims": [
+      {
+       "claim": "the page says the opposite: no dispute about medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara rejects this because it would be obvious: is there anyone who says no about a pregnant woman?",
+     "claims": [
+      {
+       "claim": "rejected as obvious, no one denies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "עוברה מי איכא למאן דאמר דלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "'In this one' means the pregnant woman who smelled food.",
+     "claims": [
+      {
+       "claim": "the pregnant woman reading is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אילימא אעוברה פשיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 84a: the Gemara was discussing whether the Rabbis disagree with R. Matya ben Charash about placing medicine on Shabbat for one with pain in his mouth. 'Come and hear' at the start of this amud brings another source on that question.",
+     "claims": [
+      {
+       "claim": "84a discussed medicine for mouth pain on Shabbat in R. Matya's name",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "החושש בפיו מטילין לו סם"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "whether the Rabbis exclude the medicine",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מאי לאו למעוטי סם לא למעוטי מקיזין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "come and hear brings another source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "תא שמע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because that would be obvious. The Gemara asks: is there anyone who says no about a pregnant woman?",
+     "claims": [
+      {
+       "claim": "pregnant woman would be obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אעוברה פשיטא"
+       }
+      },
+      {
+       "claim": "is there anyone who says no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מי איכא למאן דאמר דלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why can 'in this one' not refer to the pregnant woman?",
+     "claims": [
+      {
+       "claim": "pregnant woman option is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אילימא אעוברה פשיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "It would have combined the rulings and taught them together, and the Rabbis would have disputed at the end.",
+     "claims": [
+      {
+       "claim": "combine and teach, Rabbis dispute at end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ליערבינהו וליתנינהו וליפלגו רבנן בסיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rav Ashi, how would the Mishnah have been taught if the Rabbis disputed the medicine?",
+     "claims": [
+      {
+       "claim": "Rav Ashi on a dispute about the medicine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ואם איתא דפליגי רבנן עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The baraita's cases beside the Rabbis' words 'in this one': the pregnant woman (ruled out as obvious), the liver of the mad dog (Rashi: disputed in the Mishnah), the medicine (the case meant)",
+     "claims": [
+      {
+       "claim": "pregnant woman ruled out as obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אעוברה פשיטא"
+       }
+      },
+      {
+       "claim": "Rashi: liver of the mad dog is disputed in the Mishnah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אחצר כבד תנן פלוגתא"
+       }
+      },
+      {
+       "claim": "the medicine is the case meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לאו אסם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets the baraita's cases side by side against the Rabbis' words, which is a comparison."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-084b-s02",
+   "lineRange": {
+    "startVilnaLine": 14,
+    "endVilnaLine": 24
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked every field of this topic against Vilna lines 14 to 24; no leftover error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Compared each step speaker with the formulas on lines 14 to 24."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary, takeaway and quiz for lines 14 to 24; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, memory anchor and aha text with the step conclusions."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and summary wording against how the discussion ends on lines 14 to 24."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked that no field states what 85a says after the catchword."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Matched each claim to Gemara lines 14 to 24 or the Rashi shown under them."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer against lines 14 to 24."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Read finalRuling if present against the rules stated on lines 14 to 24."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and the topic overview against the Hebrew."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 14 to 24 and the Rashi."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception is false and its correction true on lines 14 to 24."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugyot are bare ids with no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the visualizable element text against lines 14 to 24."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line links against the words on those Vilna lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked source links and claims stay within lines 14 to 24, apart from the marked 84a background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-084b-l14].label",
+     "class": "SEMANTIC",
+     "value": "Why the added sentence?",
+     "claims": [
+      {
+       "claim": "asks why the added sentence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ל\"ל תו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l14].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ל\"ל תו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l14].text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says 'because it is a doubt of danger to life'. Why does it need to say further, 'and any doubt of danger to life overrides Shabbat'?",
+     "claims": [
+      {
+       "claim": "Mishnah: because it is a doubt of danger to life",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מפני שספק נפשות הוא"
+       }
+      },
+      {
+       "claim": "why add any doubt of danger overrides Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "למימר וכל ספק נפשות דוחה את השבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l14].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 14 asks why the Mishnah adds a further sentence, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l16].label",
+     "class": "SEMANTIC",
+     "value": "Even a doubt about another Shabbat",
+     "claims": [
+      {
+       "claim": "even a doubt about another Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אפילו ספק שבת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l16].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda in the name of Rav",
+     "claims": [
+      {
+       "claim": "Rav Yehuda in the name of Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "רב יהודה אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l16].text",
+     "class": "SEMANTIC",
+     "value": "They said this not only of a doubt about this Shabbat, but even of a doubt about another Shabbat.",
+     "claims": [
+      {
+       "claim": "not only this Shabbat but another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא ספק שבת זו בלבד"
+       }
+      },
+      {
+       "claim": "even another Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אפילו ספק שבת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l16].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Yehuda's statement explains what the extra sentence adds, so it answers the question."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l17].label",
+     "class": "SEMANTIC",
+     "value": "Assessed for eight days, the first on Shabbat",
+     "claims": [
+      {
+       "claim": "eight days, first day Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "לתמניא יומי ויומא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l17].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara sets the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "היכי דמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l17].text",
+     "class": "SEMANTIC",
+     "value": "What is the case? They assessed him for eight days, and the first day is Shabbat. You might have said: let him wait until evening, so that two Shabbatot are not desecrated for him. We are taught that this is not so.",
+     "claims": [
+      {
+       "claim": "assessed for eight days, first day Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "כגון דאמדוה לתמניא יומי ויומא"
+       }
+      },
+      {
+       "claim": "might say wait until evening to avoid two Shabbatot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מהו דתימא ליעכב עד לאורתא"
+       }
+      },
+      {
+       "claim": "we are taught not so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שבתא קמ\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l17].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 17 to 19 set out a concrete scenario of an eight day treatment, a case."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l19].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: heat water for him at once",
+     "claims": [
+      {
+       "claim": "baraita: heat water at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא מחמין לו מיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l19].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "תניא נמי הכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l19].text",
+     "class": "SEMANTIC",
+     "value": "It was also taught so: one heats water for an ill person on Shabbat, whether to give him to drink or 'to restore him' (Rashi: washing). They said this not only of this Shabbat but of another Shabbat. One does not say 'let us wait for him, perhaps he will recover', but heats for him at once, because a doubt of danger to life overrides Shabbat, even a doubt about another Shabbat.",
+     "claims": [
+      {
+       "claim": "water heated for ill person to drink or restore",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "מחמין חמין לחולה בשבת בין להשקותו"
+       }
+      },
+      {
+       "claim": "Rashi: restore means washing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "להברותו. רחיצה"
+       }
+      },
+      {
+       "claim": "not only this Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ולא שבת זו בלבד אמרו אלא לשבת אחרת"
+       }
+      },
+      {
+       "claim": "not wait that he may recover",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שמא יבריא אלא מחמין לו מיד"
+       }
+      },
+      {
+       "claim": "doubt overrides Shabbat even another Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שבת זו אלא אפי' ספק שבת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l19].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita is introduced as also taught so, which supports the statement as proof."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l22].label",
+     "class": "SEMANTIC",
+     "value": "Who does these acts",
+     "claims": [
+      {
+       "claim": "who does these acts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ואין עושין דברים הללו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l22].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "still the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ואין עושין דברים הללו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l22].text",
+     "class": "SEMANTIC",
+     "value": "These acts are not done by gentiles and not by Samaritans, but by the great ones of Israel.",
+     "claims": [
+      {
+       "claim": "not gentiles or Samaritans but great ones of Israel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ולא ע\"י כותיים אלא ע\"י גדולי ישראל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l22].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 22 to 23 state a rule about who performs the acts, a ruling."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l23].label",
+     "class": "SEMANTIC",
+     "value": "On whose word they are done",
+     "claims": [
+      {
+       "claim": "on whose word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין אומרין יעשו דברים הללו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l23].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "still the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין אומרין יעשו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l23].text",
+     "class": "SEMANTIC",
+     "value": "One does not say that these acts should be done on the word of women or on the word of Samaritans, but they combine with another opinion. Rashi's example: two say it is needed, three say it is not, and a woman or a Samaritan says it is needed. They combine to make it half and half, and a doubt of danger to life is treated leniently.",
+     "claims": [
+      {
+       "claim": "not on word of women or Samaritans; they combine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ע\"פ נשים ולא ע\"פ כותיים אבל מצטרפין לדעת אחרת"
+       }
+      },
+      {
+       "claim": "Rashi: two say needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כגון שנים אומרים צריך"
+       }
+      },
+      {
+       "claim": "three say not and a woman or Samaritan says needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ושלשה אומרים אין צריך ואשה או"
+       }
+      },
+      {
+       "claim": "they make half and half and it is lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פלגא ופלגא וספק נפשות להקל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l23].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 23 to 24 state a rule about whose word is relied on, a ruling."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One explanatory question, a case and a baraita with two added rules make this intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a treatment of eight days begins on Shabbat, should one wait until evening so that only one Shabbat is desecrated?",
+     "claims": [
+      {
+       "claim": "eight days starting on Shabbat and waiting until evening",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ליעכב עד לאורתא כי היכי דלא ניחול עליה תרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "A doubt about another Shabbat also overrides Shabbat",
+     "claims": [
+      {
+       "claim": "another Shabbat doubt overrides too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אפילו ספק שבת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Mishnah already gave the reason that it is a doubt of danger to life, so why add that any doubt of danger to life overrides Shabbat? Rav Yehuda in the name of Rav: they said this not only of a doubt about this Shabbat but even of a doubt about another Shabbat. The case: he was assessed for eight days and the first day is Shabbat. One might wait until evening so as not to desecrate two Shabbatot for him, and we are taught otherwise. A baraita supports this: water is heated for the ill person at once. It adds who does these acts and whose word is relied on.",
+     "claims": [
+      {
+       "claim": "reason already given in Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מפני שספק נפשות הוא"
+       }
+      },
+      {
+       "claim": "why add the general sentence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וכל ספק נפשות דוחה את השבת"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: even another Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "רב יהודה אמר רב לא ספק שבת זו בלבד"
+       }
+      },
+      {
+       "claim": "eight days, first day Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "לתמניא יומי ויומא"
+       }
+      },
+      {
+       "claim": "one might wait to avoid two Shabbatot; taught otherwise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ליעכב עד לאורתא"
+       }
+      },
+      {
+       "claim": "baraita: water heated at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא מחמין לו מיד"
+       }
+      },
+      {
+       "claim": "adds who does the acts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אלא ע\"י גדולי ישראל"
+       }
+      },
+      {
+       "claim": "adds whose word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אבל מצטרפין לדעת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The baraita's ruling (lines 19 to 24): one heats water for an ill person on Shabbat at once and does not wait to see whether he recovers, because a doubt of danger to life overrides Shabbat, even a doubt about another Shabbat. These acts are done by the great ones of Israel, not by gentiles or Samaritans; they are not done on the word of women or Samaritans, but these combine with another opinion.",
+     "claims": [
+      {
+       "claim": "heat water at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "מחמין חמין לחולה בשבת"
+       }
+      },
+      {
+       "claim": "do not wait to see recovery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שמא יבריא אלא מחמין לו מיד"
+       }
+      },
+      {
+       "claim": "doubt overrides Shabbat even another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אפי' ספק שבת אחרת"
+       }
+      },
+      {
+       "claim": "done by great ones, not gentiles or Samaritans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ולא ע\"י כותיים אלא ע\"י גדולי ישראל"
+       }
+      },
+      {
+       "claim": "not on women or Samaritan word, but they combine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ע\"פ נשים ולא ע\"פ כותיים אבל מצטרפין לדעת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "In Rashi's explanation the doubt is not about today at all: he will not die today, but without today's treatment he may die by the coming Shabbat.",
+     "claims": [
+      {
+       "claim": "Rashi: he will not die today",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "דפשיטא לן דהיום לא ימות אלא"
+       }
+      },
+      {
+       "claim": "without treatment today he may die by next Shabbat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שאם לא יעשו לו היום שמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda in the name of Rav reads the added sentence as covering a doubt about another Shabbat. The Gemara gives the case of an assessment for eight days whose first day is Shabbat (Rashi: doctors assessed that the remedy be done for him for eight days). The baraita says the same: one does not say 'let us wait for him, perhaps he will recover', but heats for him at once.",
+     "claims": [
+      {
+       "claim": "Rav Yehuda reads it as another Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אפילו ספק שבת אחרת"
+       }
+      },
+      {
+       "claim": "case of eight day assessment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "כגון דאמדוה לתמניא יומי ויומא"
+       }
+      },
+      {
+       "claim": "Rashi: doctors assessed the remedy for eight days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רופאים לעשות לו הרפואה"
+       }
+      },
+      {
+       "claim": "baraita: no waiting, heat at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שמא יבריא אלא מחמין לו מיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Waiting until evening would spare one of the two Shabbatot. Rashi explains that there is no doubt about this Shabbat, since it is clear to us that he will not die today; the doubt is that if they do not act for him today, he may die by the coming Shabbat.",
+     "claims": [
+      {
+       "claim": "waiting spares one of two Shabbatot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי היכי דלא ניחול עליה תרי"
+       }
+      },
+      {
+       "claim": "Rashi: no doubt about this Shabbat, he will not die today",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "זו אלא אפילו אין הספק לשבת זו"
+       }
+      },
+      {
+       "claim": "doubt is death by the coming Shabbat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ימות לשבת הבאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does the Mishnah add by saying that any doubt of danger to life overrides Shabbat?",
+     "claims": [
+      {
+       "claim": "what the added sentence adds",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "למימר וכל ספק נפשות דוחה את השבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The baraita's two closing rules are easy to merge. Who does the acts: not gentiles and not Samaritans, but the great ones of Israel. On whose word they are done: not that of women and not that of Samaritans, but these combine with another opinion.",
+     "claims": [
+      {
+       "claim": "who does the acts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ולא ע\"י כותיים אלא ע\"י גדולי ישראל"
+       }
+      },
+      {
+       "claim": "on whose word, and they combine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ע\"פ נשים ולא ע\"פ כותיים אבל מצטרפין לדעת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Eight days, and day one is Shabbat: do not wait until evening.",
+     "claims": [
+      {
+       "claim": "eight days, day one Shabbat, do not wait",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "לתמניא יומי ויומא"
+       }
+      },
+      {
+       "claim": "taught not to wait",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שבתא קמ\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The added sentence is explained, and 'it was also taught so' (תניא נמי הכי) brings a baraita that states the same rule.",
+     "claims": [
+      {
+       "claim": "the added sentence is explained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "רב יהודה אמר רב לא ספק שבת זו בלבד"
+       }
+      },
+      {
+       "claim": "a baraita states the same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "תניא נמי הכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda in the name of Rav, and the baraita, say that a doubt of danger to life overrides Shabbat even when the doubt is about another Shabbat, so one acts for the ill person at once.",
+     "claims": [
+      {
+       "claim": "Rav's statement: even another Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אפילו ספק שבת אחרת"
+       }
+      },
+      {
+       "claim": "baraita: act at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא מחמין לו מיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The point is a rule about when danger to life overrides Shabbat, a legal principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara raises this only as what you might have said, and we are taught otherwise. The baraita says one heats for him at once.",
+     "claims": [
+      {
+       "claim": "raised only as what one might say and rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מהו דתימא ליעכב עד לאורתא"
+       }
+      },
+      {
+       "claim": "baraita: heat at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא מחמין לו מיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "With a treatment of eight days that begins on Shabbat, one waits until evening so that only one Shabbat is desecrated.",
+     "claims": [
+      {
+       "claim": "waiting until evening is the rejected idea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ליעכב עד לאורתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The rule about who does the acts names gentiles and Samaritans. Women are named in the other rule, about acting on their word, and there the baraita says that they combine with another opinion.",
+     "claims": [
+      {
+       "claim": "who does the acts names gentiles and Samaritans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ע\"י נכרים"
+       }
+      },
+      {
+       "claim": "women appear in the word rule, combining",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ע\"פ נשים ולא ע\"פ כותיים אבל מצטרפין לדעת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita says that women may not do these acts.",
+     "claims": [
+      {
+       "claim": "women are mentioned only regarding their word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ע\"פ נשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "One might have said to wait until evening so that two Shabbatot are not desecrated for him. We are taught not to wait: even a doubt about another Shabbat overrides Shabbat.",
+     "claims": [
+      {
+       "claim": "might wait until evening to avoid two Shabbatot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ליעכב עד לאורתא כי היכי דלא ניחול עליה תרי"
+       }
+      },
+      {
+       "claim": "even another Shabbat overrides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אפילו ספק שבת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In the case of the eight days, what might one have said, and what are we taught?",
+     "claims": [
+      {
+       "claim": "the eight day case and what one might say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דאמדוה לתמניא יומי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "They are done by the great ones of Israel, not by gentiles or Samaritans. They are not done on the word of women or Samaritans, but these combine with another opinion.",
+     "claims": [
+      {
+       "claim": "great ones of Israel, not gentiles or Samaritans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ולא ע\"י כותיים אלא ע\"י גדולי ישראל"
+       }
+      },
+      {
+       "claim": "not on word of women or Samaritans but combine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ע\"פ נשים ולא ע\"פ כותיים אבל מצטרפין לדעת אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to the baraita, who does these acts, and on whose word are they not done?",
+     "claims": [
+      {
+       "claim": "who does the acts and on whose word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ואין עושין דברים הללו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Eight days of treatment with the first day on Shabbat: 'let him wait until evening' would avoid desecrating two Shabbatot, but one begins at once",
+     "claims": [
+      {
+       "claim": "eight days with first on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "לתמניא יומי ויומא"
+       }
+      },
+      {
+       "claim": "waiting would avoid two Shabbatot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "דלא ניחול עליה תרי"
+       }
+      },
+      {
+       "claim": "one begins at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שבתא קמ\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "timeline",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element lays out an eight day course against Shabbat days, a timeline."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Rashi's example of combining: two say it is needed, three say it is not, and a woman or a Samaritan says it is needed, which makes half and half",
+     "claims": [
+      {
+       "claim": "two say needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "שנים אומרים צריך"
+       }
+      },
+      {
+       "claim": "three say not, a woman or Samaritan says needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ושלשה אומרים אין צריך ואשה או"
+       }
+      },
+      {
+       "claim": "half and half",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פלגא ופלגא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element draws how counted opinions combine to half, a diagram."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-084b-s03",
+   "lineRange": {
+    "startVilnaLine": 24,
+    "endVilnaLine": 35
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked every field of this topic against Vilna lines 24 to 35; no leftover error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Compared each step speaker with the formulas on lines 24 to 35."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary, takeaway and quiz for lines 24 to 35; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, memory anchor and aha text with the step conclusions."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and summary wording against how the discussion ends on lines 24 to 35."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked that no field states what 85a says after the catchword."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Matched each claim to Gemara lines 24 to 35 or the Rashi shown under them."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer against lines 24 to 35."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Read finalRuling if present against the rules stated on lines 24 to 35."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and the topic overview against the Hebrew."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 24 to 35 and the Rashi."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception is false and its correction true on lines 24 to 35."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugyot are bare ids with no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the visualizable element text against lines 24 to 35."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line links against the words on those Vilna lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked source links and claims stay within lines 24 to 35, apart from the marked 84a background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-084b-l24].label",
+     "class": "SEMANTIC",
+     "value": "Saving a life on Shabbat, with no need of permission",
+     "claims": [
+      {
+       "claim": "saving a life with no permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואין צריך ליטול רשות מב\"ד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l24].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ת\"ר מפקחין פקוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l24].text",
+     "class": "SEMANTIC",
+     "value": "One saves a life on Shabbat, and one who is quick is praiseworthy, and he need not take permission from a court.",
+     "claims": [
+      {
+       "claim": "save a life on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "נפש בשבת"
+       }
+      },
+      {
+       "claim": "quick one is praiseworthy, no court permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "והזריז ה\"ז משובח ואין צריך ליטול רשות מב\"ד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l24].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita opens with the general rule that one saves a life on Shabbat, a ruling."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l25].label",
+     "class": "SEMANTIC",
+     "value": "A child who fell into the sea",
+     "claims": [
+      {
+       "claim": "child fallen into the sea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תינוק שנפל לים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l25].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "still the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "הא כיצד ראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l25].text",
+     "class": "SEMANTIC",
+     "value": "How so? If he saw a child who fell into the sea, he spreads a net and brings him up. One who is quick is praiseworthy, and he need not take permission from a court, even though he catches fish.",
+     "claims": [
+      {
+       "claim": "how so: child in the sea, spreads net and raises him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תינוק שנפל לים פורש מצודה ומעלהו"
+       }
+      },
+      {
+       "claim": "quick praiseworthy no permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והזריז ה\"ז משובח ואין צריך ליטול"
+       }
+      },
+      {
+       "claim": "even though he catches fish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואע\"ג דקא צייד כוורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l25].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The sea child is a concrete example introduced by how so, a case."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l27].label",
+     "class": "SEMANTIC",
+     "value": "A child who fell into a pit",
+     "claims": [
+      {
+       "claim": "child in a pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תינוק שנפל לבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l27].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "still the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ראה תינוק שנפל לבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l27].text",
+     "class": "SEMANTIC",
+     "value": "If he saw a child who fell into a pit, he uproots a section and brings him up, even though he makes a step. Rashi: this lowers the edge of the pit so that it is easy to enter.",
+     "claims": [
+      {
+       "claim": "uproots a section and raises him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ראה תינוק שנפל לבור עוקר חוליא"
+       }
+      },
+      {
+       "claim": "even though he makes a step",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אע\"ג דמתקן"
+       }
+      },
+      {
+       "claim": "Rashi: lowers the edge to be easy to enter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "כדי להשפיל שפת הבור ויהא נוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l27].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The pit child is a concrete example of the rule, a case."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l29].label",
+     "class": "SEMANTIC",
+     "value": "A door locked before a child",
+     "claims": [
+      {
+       "claim": "door locked before a child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שננעלה דלת בפני תינוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l29].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "still the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ראה שננעלה דלת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l29].text",
+     "class": "SEMANTIC",
+     "value": "If he saw that a door was locked before a child, he breaks it and takes him out, even though he means to break it into boards. Rashi: planks that he needs; another version is wood chips for kindling.",
+     "claims": [
+      {
+       "claim": "breaks the door and takes him out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שננעלה דלת בפני תינוק שוברה ומוציאו"
+       }
+      },
+      {
+       "claim": "even though he means to break it into boards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ואע\"ג דקא מיכוין למיתבר בשיפי"
+       }
+      },
+      {
+       "claim": "Rashi: planks he needs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "נסרים שצריך להם"
+       }
+      },
+      {
+       "claim": "another version: wood chips for kindling",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשיפי קיסמין להדלקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l29].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The locked door is a concrete example of the rule, a case."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l30].label",
+     "class": "SEMANTIC",
+     "value": "A fire",
+     "claims": [
+      {
+       "claim": "the fire case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מפני הדליקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l30].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "still the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מכבין ומפסיקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l30].text",
+     "class": "SEMANTIC",
+     "value": "One puts out and blocks a fire on Shabbat, even though he flattens the coals. Rashi: the blocking is with metal or clay vessels full of water, it speaks of a fire that has danger to life, and he spreads the coals to roast on them in the evening.",
+     "claims": [
+      {
+       "claim": "puts out and blocks a fire on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מפני הדליקה בשבת"
+       }
+      },
+      {
+       "claim": "even though he flattens coals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "דקא ממכיך מכוכי"
+       }
+      },
+      {
+       "claim": "Rashi: with metal or clay vessels of water",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מתכת או של חרס מלאים מים"
+       }
+      },
+      {
+       "claim": "Rashi: fire with danger to life",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ובדליקה שיש בה סכנת נפשות"
+       }
+      },
+      {
+       "claim": "spreads coals to roast in the evening",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ומציע הגחלים לצלות עליהם לערב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l30].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Putting out a fire is a further example in the baraita, a case."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l32].label",
+     "class": "SEMANTIC",
+     "value": "Why the pit is needed after the sea",
+     "claims": [
+      {
+       "claim": "why pit after sea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "בור דקא יתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l32].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "וצריכא דאי אשמועינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l32].text",
+     "class": "SEMANTIC",
+     "value": "It is needed. Had we been taught only the sea, one would say it is because meanwhile the child is gone (Rashi: if he goes to the court to ask), but in a pit, where he stays put, say no. So it is needed.",
+     "claims": [
+      {
+       "claim": "sea only: because he is gone meanwhile",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "וצריכא דאי אשמועינן ים משום דאדהכי והכי אזל ליה"
+       }
+      },
+      {
+       "claim": "Rashi: if he goes to court to ask",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אם ילך לבית דין"
+       }
+      },
+      {
+       "claim": "in a pit he stays, say no, so needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "בור דקא יתיב אימא לא צריכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l32].type",
+     "class": "METADATA",
+     "value": "reason",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 32 to 33 give why the pit needed teaching, a reason."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l33].label",
+     "class": "SEMANTIC",
+     "value": "Why the door is needed after the pit",
+     "claims": [
+      {
+       "claim": "why door after pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ננעלה דלת אפשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l33].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ואי אשמועינן בור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l33].text",
+     "class": "SEMANTIC",
+     "value": "Had we been taught only the pit, one would say it is because the child is frightened, but when a door is locked, someone could sit on this side and distract him with nuts. So it is needed.",
+     "claims": [
+      {
+       "claim": "pit only because child is frightened",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ואי אשמועינן בור משום דקא מיבעית"
+       }
+      },
+      {
+       "claim": "door: could sit on this side and distract with nuts, so needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "אפשר דיתיב בהאי גיסא ומשביש ליה באמגוזי צריכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l33].type",
+     "class": "METADATA",
+     "value": "reason",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 33 to 34 give why the door needed teaching, a reason."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l34].label",
+     "class": "SEMANTIC",
+     "value": "Why is the fire needed?",
+     "claims": [
+      {
+       "claim": "why the fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "למה לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l34].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "למה לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l34].text",
+     "class": "SEMANTIC",
+     "value": "'One puts out and blocks': why do I need it?",
+     "claims": [
+      {
+       "claim": "puts out and blocks, why need it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מכבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l34].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 35 asks why the fire case is needed, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l35].label",
+     "class": "SEMANTIC",
+     "value": "Even for another courtyard",
+     "claims": [
+      {
+       "claim": "even for another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דאפי' לחצר אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l35].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דאפי' לחצר אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l35].text",
+     "class": "SEMANTIC",
+     "value": "It teaches that this is so even for another courtyard. Rashi: the fire is in this courtyard and the lives are in another courtyard, and they are sick people or minors.",
+     "claims": [
+      {
+       "claim": "even another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דאפי' לחצר אחרת"
+       }
+      },
+      {
+       "claim": "Rashi: fire here, lives there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דליקה בחצר זו ונפשות"
+       }
+      },
+      {
+       "claim": "they are sick or minors",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בחצר אחרת והם חולים או קטנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l35].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words even for another courtyard answer the question just asked."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A baraita of examples followed by the Gemara explaining why each is needed is intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a child is only stuck in a pit or behind a locked door, is there still no need to ask a court first?",
+     "claims": [
+      {
+       "claim": "pit and locked door need no court permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "בור דקא יתיב אימא לא צריכא"
+       }
+      },
+      {
+       "claim": "door case too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ננעלה דלת אפשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Saving a life on Shabbat without asking a court: sea, pit, door and fire",
+     "claims": [
+      {
+       "claim": "save without court permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואין צריך ליטול רשות מב\"ד"
+       }
+      },
+      {
+       "claim": "cases sea and pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תינוק שנפל לים"
+       }
+      },
+      {
+       "claim": "door and fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שננעלה דלת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A baraita: one saves a life on Shabbat, one who is quick is praiseworthy, and there is no need to take permission from a court. It gives four cases: spreading a net for a child who fell into the sea, removing a section of a pit for a child who fell in, breaking a door locked before a child, and putting out and blocking a fire. In each, he acts even though he also catches fish, makes a step, means to break the door into boards, or flattens the coals. The Gemara explains why the pit had to be taught besides the sea, and the door besides the pit, and that the fire is taught for the case of another courtyard.",
+     "claims": [
+      {
+       "claim": "save a life, quick praised, no court permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "והזריז ה\"ז משובח ואין צריך ליטול רשות מב\"ד"
+       }
+      },
+      {
+       "claim": "net for child in sea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "פורש מצודה ומעלהו"
+       }
+      },
+      {
+       "claim": "section of pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "עוקר חוליא"
+       }
+      },
+      {
+       "claim": "break locked door",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שוברה ומוציאו"
+       }
+      },
+      {
+       "claim": "put out and block fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מכבין ומפסיקין"
+       }
+      },
+      {
+       "claim": "despite catching fish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דקא צייד כוורי"
+       }
+      },
+      {
+       "claim": "despite making a step",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דמתקן"
+       }
+      },
+      {
+       "claim": "despite wanting boards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "למיתבר בשיפי"
+       }
+      },
+      {
+       "claim": "despite flattening coals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ממכיך מכוכי"
+       }
+      },
+      {
+       "claim": "why pit besides sea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "בור דקא יתיב"
+       }
+      },
+      {
+       "claim": "why door besides pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ננעלה דלת אפשר"
+       }
+      },
+      {
+       "claim": "fire for another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דאפי' לחצר אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The baraita's ruling (lines 24 to 32): one saves a life on Shabbat, one who is quick is praiseworthy, and he need not take permission from a court. This is said of a child who fell into the sea or into a pit, of a door locked before a child, and of putting out and blocking a fire.",
+     "claims": [
+      {
+       "claim": "save a life, quick is praised, no permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "והזריז ה\"ז משובח ואין צריך ליטול רשות מב\"ד"
+       }
+      },
+      {
+       "claim": "sea child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תינוק שנפל לים"
+       }
+      },
+      {
+       "claim": "pit child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תינוק שנפל לבור"
+       }
+      },
+      {
+       "claim": "locked door",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שננעלה דלת בפני תינוק"
+       }
+      },
+      {
+       "claim": "fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מפני הדליקה בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The act stays permitted even when he gains something from it. Rashi explains that the extra words 'he need not take permission' come to teach that this holds even if he needs the thing.",
+     "claims": [
+      {
+       "claim": "gain does not forbid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואע\"ג דקא צייד כוורי"
+       }
+      },
+      {
+       "claim": "Rashi: the permission words are superfluous and teach",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "דקתני ואינו צריך ליטול רשות"
+       }
+      },
+      {
+       "claim": "even if he needs the thing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שאפי' הוא צריך לדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara says 'it is needed' (צריכא) about the pit and about the door. From the sea alone one would not know the pit, where the child stays put. From the pit alone, where the child is frightened, one would not know the door, where he can be distracted. On the fire it asks 'why do I need it?' and answers: even for another courtyard. Rashi: the fire is in this courtyard and the lives are in another courtyard, and they are sick people or minors.",
+     "claims": [
+      {
+       "claim": "needed said of pit and door",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "באמגוזי צריכא"
+       }
+      },
+      {
+       "claim": "sea does not teach pit where child stays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "בור דקא יתיב אימא לא"
+       }
+      },
+      {
+       "claim": "pit does not teach door where child can be distracted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ומשביש ליה באמגוזי"
+       }
+      },
+      {
+       "claim": "fire: why need it, another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "למה לי דאפי' לחצר אחרת"
+       }
+      },
+      {
+       "claim": "Rashi: fire here, lives there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דליקה בחצר זו ונפשות"
+       }
+      },
+      {
+       "claim": "sick or minors",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "חולים או קטנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "In the sea the child is meanwhile gone, so there is no time to ask. In the pit he stays where he is, and behind a door someone can sit on this side and distract him with nuts, so one might have said that the rule does not apply there.",
+     "claims": [
+      {
+       "claim": "in the sea he is gone meanwhile",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "דאדהכי והכי אזל ליה"
+       }
+      },
+      {
+       "claim": "pit: stays put",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "בור דקא יתיב"
+       }
+      },
+      {
+       "claim": "door: could distract with nuts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "אפשר דיתיב בהאי גיסא ומשביש ליה באמגוזי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why does the baraita teach the sea, the pit, the locked door and the fire, and not just one of them?",
+     "claims": [
+      {
+       "claim": "why teach each of the four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "וצריכא דאי אשמועינן ים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The other courtyard is easy to read as one more case in the baraita's list. It is the Gemara's answer to why the case of the fire is needed.",
+     "claims": [
+      {
+       "claim": "the other courtyard answers why the fire is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "למה לי דאפי' לחצר אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Sea: he is gone. Pit: he is frightened. Door: nuts could distract him. Fire: even another courtyard.",
+     "claims": [
+      {
+       "claim": "sea: gone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אזל ליה"
+       }
+      },
+      {
+       "claim": "pit: frightened",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דקא מיבעית"
+       }
+      },
+      {
+       "claim": "door: nuts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "באמגוזי"
+       }
+      },
+      {
+       "claim": "fire: another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לחצר אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara explains what the pit, the door and the fire each add beyond the cases before them.",
+     "claims": [
+      {
+       "claim": "pit and door explained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "באמגוזי צריכא"
+       }
+      },
+      {
+       "claim": "fire explained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דאפי' לחצר אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The baraita teaches that one saves a life on Shabbat without taking permission from a court, and that one who is quick is praiseworthy; the Gemara explains what each of its cases adds.",
+     "claims": [
+      {
+       "claim": "save a life without permission, quick praised",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "והזריז ה\"ז משובח ואין צריך ליטול רשות מב\"ד"
+       }
+      },
+      {
+       "claim": "Gemara explains each case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "וצריכא דאי אשמועינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway is a rule on saving life on Shabbat, a legal principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita says he need not take permission from a court, and that one who is quick is praiseworthy.",
+     "claims": [
+      {
+       "claim": "no permission needed, quick praiseworthy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "והזריז ה\"ז משובח ואין צריך ליטול רשות מב\"ד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "One must take permission from a court before saving a life on Shabbat.",
+     "claims": [
+      {
+       "claim": "the page states the opposite",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואין צריך ליטול רשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The page says he spreads the net even though he catches fish. Rashi explains that the extra words about permission teach that it holds even if he needs the thing.",
+     "claims": [
+      {
+       "claim": "spreads the net though he catches fish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואע\"ג דקא צייד כוורי"
+       }
+      },
+      {
+       "claim": "Rashi: holds even if he needs the thing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שאפי' הוא צריך לדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "If the rescuer also gains something, such as fish in the net, he may not act.",
+     "claims": [
+      {
+       "claim": "gain such as fish does not forbid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואע\"ג דקא צייד כוורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "In the sea the child is meanwhile gone. In the pit he stays where he is, so one might have said that the rule does not apply there.",
+     "claims": [
+      {
+       "claim": "sea: child is gone meanwhile",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "דאדהכי והכי אזל ליה"
+       }
+      },
+      {
+       "claim": "pit: stays, one might say no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "בור דקא יתיב אימא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why would the case of the sea alone not be enough to teach the case of the pit?",
+     "claims": [
+      {
+       "claim": "why sea alone does not teach pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "דאי אשמועינן ים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "That one acts even for another courtyard. Rashi: the fire is in this courtyard and the lives are in another courtyard.",
+     "claims": [
+      {
+       "claim": "even another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דאפי' לחצר אחרת"
+       }
+      },
+      {
+       "claim": "Rashi: fire here, lives there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דליקה בחצר זו ונפשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does the Gemara say the case of the fire comes to teach?",
+     "claims": [
+      {
+       "claim": "what the fire teaches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "למה לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The four cases, with the act and what comes along with it: sea (a net; fish), pit (a section removed; a step), locked door (broken; boards), fire (put out and blocked; flattened coals)",
+     "claims": [
+      {
+       "claim": "sea: net, fish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "פורש מצודה ומעלהו"
+       }
+      },
+      {
+       "claim": "pit: section, step",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "עוקר חוליא"
+       }
+      },
+      {
+       "claim": "step",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דמתקן"
+       }
+      },
+      {
+       "claim": "door: broken, boards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "למיתבר בשיפי"
+       }
+      },
+      {
+       "claim": "fire: put out and blocked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מכבין ומפסיקין"
+       }
+      },
+      {
+       "claim": "flattened coals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ממכיך מכוכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "table",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element lines up four cases with act and side gain, a table."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-084b-s04",
+   "lineRange": {
+    "startVilnaLine": 35,
+    "endVilnaLine": 45
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked every field of this topic against Vilna lines 35 to 45; no leftover error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Compared each step speaker with the formulas on lines 35 to 45."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary, takeaway and quiz for lines 35 to 45; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, memory anchor and aha text with the step conclusions."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and summary wording against how the discussion ends on lines 35 to 45."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked that no field states what 85a says after the catchword."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Matched each claim to Gemara lines 35 to 45 or the Rashi shown under them."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer against lines 35 to 45."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Read finalRuling if present against the rules stated on lines 35 to 45."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and the topic overview against the Hebrew."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 35 to 45 and the Rashi."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception is false and its correction true on lines 35 to 45."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugyot are bare ids with no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the visualizable element text against lines 35 to 45."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line links against the words on those Vilna lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked source links and claims stay within lines 35 to 45, apart from the marked 84a background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-084b-l35].label",
+     "class": "SEMANTIC",
+     "value": "Shmuel's rule",
+     "claims": [
+      {
+       "claim": "Shmuel's rule on majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לא הלכו בפקוח נפש אחר הרוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l35].speaker",
+     "class": "SEMANTIC",
+     "value": "Shmuel (reported by Rav Yosef in the name of Rav Yehuda)",
+     "claims": [
+      {
+       "claim": "Rav Yosef reports Rav Yehuda reports Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב יוסף אמר רב יהודה אמר"
+       }
+      },
+      {
+       "claim": "Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שמואל לא הלכו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l35].text",
+     "class": "SEMANTIC",
+     "value": "In saving a life they did not follow the majority. Rashi: if it is in doubt whether he is a gentile or a Jew, one clears, even though the majority there were gentiles.",
+     "claims": [
+      {
+       "claim": "did not follow the majority in saving a life",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לא הלכו בפקוח נפש אחר הרוב"
+       }
+      },
+      {
+       "claim": "Rashi: doubt gentile or Jew, clear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "דאם ספק כותי או ספק ישראל"
+       }
+      },
+      {
+       "claim": "even though majority were gentiles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מפקחין ואע\"ג דרובא כותים הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l35].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Shmuel's statement is put forward as a rule to be examined, a claim."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l36].label",
+     "class": "SEMANTIC",
+     "value": "What is the case? A Jewish majority, or half and half",
+     "claims": [
+      {
+       "claim": "Jewish majority or half and half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ישראל וכותי אחד בינייהו"
+       }
+      },
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "פלגא ופלגא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l36].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היכי דמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l36].text",
+     "class": "SEMANTIC",
+     "value": "What is the case? If you say there are nine Jews and one gentile among them, the majority are Jews. If half and half, a doubt of danger to life is treated leniently. Rashi: a collapse fell on one of them, and it is not known whether he is a Jew or a gentile.",
+     "claims": [
+      {
+       "claim": "what case: nine Jews one gentile",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היכי דמי אי נימא דאיכא תשעה"
+       }
+      },
+      {
+       "claim": "majority are Jews",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "רובא ישראל נינהו"
+       }
+      },
+      {
+       "claim": "half and half: doubt is lenient",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "פלגא ופלגא ספק"
+       }
+      },
+      {
+       "claim": "Rashi: collapse on one, unknown",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "ונפל' מפולת על אחד מהן ואין"
+       }
+      },
+      {
+       "claim": "whether Jew or gentile",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ידוע אם ישראל אם כותי הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l36].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36 to 38 ask what the case is and test two options, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l38].label",
+     "class": "SEMANTIC",
+     "value": "Nine gentiles and one Jew is obvious too",
+     "claims": [
+      {
+       "claim": "nine gentiles one Jew also obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "תשעה כותיים וישראל אחד הא נמי פשיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l38].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אלא דאיכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l38].text",
+     "class": "SEMANTIC",
+     "value": "Rather, there are nine gentiles and one Jew. This too is obvious, since it is fixed, and whatever is fixed is like half and half.",
+     "claims": [
+      {
+       "claim": "nine gentiles and one Jew obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אלא דאיכא תשעה כותיים וישראל אחד הא נמי פשיטא"
+       }
+      },
+      {
+       "claim": "fixed counts as half and half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דהוה ליה קבוע וכל קבוע כמחצה על מחצה דמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l38].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara objects that this case too is obvious, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l39].label",
+     "class": "SEMANTIC",
+     "value": "They separated to another courtyard",
+     "claims": [
+      {
+       "claim": "they separated to another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "לחצר אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l39].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא צריכא דפרוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l39].text",
+     "class": "SEMANTIC",
+     "value": "It is needed for when they separated to another courtyard. You might have said: whatever separates, separates from the majority. We are taught that in saving a life they did not follow the majority.",
+     "claims": [
+      {
+       "claim": "needed when they separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא צריכא דפרוש"
+       }
+      },
+      {
+       "claim": "might say separates from majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מהו דתימא כל דפריש מרובא פריש"
+       }
+      },
+      {
+       "claim": "taught they did not follow majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "קמ\"ל דלא הלכו בפקוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l39].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It is needed for separated people answers what case Shmuel teaches."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l41].label",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan: in another courtyard one does not clear",
+     "claims": [
+      {
+       "claim": "R. Yochanan: another courtyard not cleared",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בחצר אחרת אין מפקחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l41].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing R. Asi in the name of R. Yochanan",
+     "claims": [
+      {
+       "claim": "R. Asi in the name of R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "והאמר ר' אסי א\"ר יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l41].text",
+     "class": "SEMANTIC",
+     "value": "Is that so? But R. Asi said in the name of R. Yochanan: nine gentiles and one Jew, in that same courtyard one clears, in another courtyard one does not clear.",
+     "claims": [
+      {
+       "claim": "is that so, nine gentiles one Jew",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "איני והאמר ר' אסי א\"ר יוחנן תשעה כותיים וישראל"
+       }
+      },
+      {
+       "claim": "same courtyard clear, other not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "אחד באותה חצר מפקחין בחצר אחרת אין מפקחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l41].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yochanan's words are raised with is that so against the answer, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l42].label",
+     "class": "SEMANTIC",
+     "value": "All separated, or some separated",
+     "claims": [
+      {
+       "claim": "all or some separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "כולהו הא דפרוש מקצתייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l42].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "לא קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l42].text",
+     "class": "SEMANTIC",
+     "value": "It is not difficult: this is when all of them separated, and that is when some of them separated. Rashi: when all separated, a Jew is established in the courtyard where the collapse fell, so one clears even though they moved; when some separated, we do not know whether a Jew was in that courtyard, so we follow the majority.",
+     "claims": [
+      {
+       "claim": "not difficult: all versus some",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "לא קשיא הא דפרוש"
+       }
+      },
+      {
+       "claim": "some separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "הא דפרוש מקצתייהו"
+       }
+      },
+      {
+       "claim": "Rashi: all separated, Jew established, clear though moved",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "הואיל ואיתחזק ישראל בהאי חצר שנפלה בו מפולת מפקחין ואע\"ג דניידי"
+       }
+      },
+      {
+       "claim": "some: unknown so follow majority",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "ולא ידעינן אי הוה ישראל בהאי חצר אזלינן בתר רובא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l42].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It is not difficult resolves the contradiction, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l43].label",
+     "class": "SEMANTIC",
+     "value": "The Mishnah about an abandoned child",
+     "claims": [
+      {
+       "claim": "the abandoned child Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "תינוק מושלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l43].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a Mishnah and Rav",
+     "claims": [
+      {
+       "claim": "anonymous Gemara with the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "והתנן מצא בה"
+       }
+      },
+      {
+       "claim": "Rav cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ואמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l43].text",
+     "class": "SEMANTIC",
+     "value": "And did Shmuel say this? But we learned: if one found an abandoned child there, if the majority are gentiles he is a gentile, if the majority are Jews he is a Jew, and if half and half he is a Jew. And Rav said: they taught this only to sustain him, but not to give him lineage. No answer is given on this amud.",
+     "claims": [
+      {
+       "claim": "did Shmuel say this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ומי אמר שמואל הכי והתנן מצא בה"
+       }
+      },
+      {
+       "claim": "majority gentile gentile, majority Jew Jew",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "תינוק מושלך אם רוב כותיים כותי ואם רוב ישראל ישראל"
+       }
+      },
+      {
+       "claim": "half and half Jew",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "מחצה על"
+       }
+      },
+      {
+       "claim": "Rav: only to sustain, not lineage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ואמר רב לא שנו אלא להחיותו אבל לייחסו לא"
+       }
+      },
+      {
+       "claim": "no answer given by the last line of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "להחיותו אבל לייחסו לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-084b-l43].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "And did Shmuel say this challenges him from a Mishnah, an objection."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Several successive cases and two challenges, with standard majority rules, rate intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If most of the people are gentiles, in which case does it need to be said that the majority is not followed in saving a life?",
+     "claims": [
+      {
+       "claim": "nine gentiles case and which case needs saying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "תשעה כותיים וישראל אחד"
+       }
+      },
+      {
+       "claim": "rule about majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דלא הלכו בפקוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Shmuel: in saving a life they did not follow the majority",
+     "claims": [
+      {
+       "claim": "Shmuel: did not follow majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שמואל לא הלכו בפקוח נפש אחר הרוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef said in the name of Rav Yehuda in the name of Shmuel: in saving a life they did not follow the majority. The Gemara looks for the case. Nine Jews and one gentile, half and half, and nine gentiles and one Jew in a fixed place are all set aside. The new case is when they separated to another courtyard: one might have said that whatever separates, separates from the majority. R. Asi in the name of R. Yochanan seems to say the opposite, and the Gemara answers that one speaks of all of them separating and the other of some of them. A further challenge, from the Mishnah about an abandoned child, has no answer on this amud.",
+     "claims": [
+      {
+       "claim": "Rav Yosef, Rav Yehuda, Shmuel report",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב יוסף אמר רב יהודה אמר"
+       }
+      },
+      {
+       "claim": "Gemara looks for the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היכי דמי"
+       }
+      },
+      {
+       "claim": "nine Jews one gentile",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דאיכא תשעה"
+       }
+      },
+      {
+       "claim": "half and half set aside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "פלגא ופלגא"
+       }
+      },
+      {
+       "claim": "fixed nine gentiles set aside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וכל קבוע כמחצה על מחצה דמי"
+       }
+      },
+      {
+       "claim": "new case: separated, might say from majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כל דפריש מרובא פריש"
+       }
+      },
+      {
+       "claim": "R. Asi and R. Yochanan seem opposed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בחצר אחרת אין מפקחין"
+       }
+      },
+      {
+       "claim": "answered all versus some",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "כולהו הא דפרוש מקצתייהו"
+       }
+      },
+      {
+       "claim": "further challenge from the abandoned child Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "תינוק מושלך"
+       }
+      },
+      {
+       "claim": "amud ends with no answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "לייחסו לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Nine gentiles and one Jew in a fixed place does not need Shmuel's rule: the Gemara says it is obvious, since whatever is fixed is like half and half.",
+     "claims": [
+      {
+       "claim": "fixed nine gentiles one Jew obvious, half and half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "דהוה ליה קבוע וכל קבוע כמחצה על מחצה דמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara tests cases until one is not obvious. With nine Jews and one gentile the majority are Jews. With half and half, a doubt of danger to life is treated leniently. With nine gentiles and one Jew it is fixed, and whatever is fixed is like half and half. What remains is people who separated to another courtyard. When R. Yochanan's words seem to deny that case, the Gemara separates two situations: all of them separated, or some of them. Rashi: if all separated, a Jew is established in the courtyard where the collapse fell, so one clears; if some separated, we do not know whether a Jew was in that courtyard, so we follow the majority.",
+     "claims": [
+      {
+       "claim": "nine Jews: majority Jews",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "רובא ישראל נינהו"
+       }
+      },
+      {
+       "claim": "half and half lenient",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "פלגא ופלגא ספק"
+       }
+      },
+      {
+       "claim": "nine gentiles: fixed, half and half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וכל קבוע כמחצה על מחצה דמי"
+       }
+      },
+      {
+       "claim": "what remains: separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא צריכא דפרוש"
+       }
+      },
+      {
+       "claim": "two situations: all or some",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "כולהו הא דפרוש מקצתייהו"
+       }
+      },
+      {
+       "claim": "Rashi: all separated, Jew established, clear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "הואיל ואיתחזק ישראל בהאי חצר שנפלה בו מפולת מפקחין"
+       }
+      },
+      {
+       "claim": "some: unknown, follow majority",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "אזלינן בתר רובא הואיל ולא איתחזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "One might have said that whatever separates, separates from the majority. Shmuel says that in saving a life they did not follow the majority.",
+     "claims": [
+      {
+       "claim": "might say separated from majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כל דפריש מרובא פריש"
+       }
+      },
+      {
+       "claim": "Shmuel: not followed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לא הלכו בפקוח נפש אחר הרוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "In which case does Shmuel's rule teach something new, and how does it fit with what R. Yochanan said?",
+     "claims": [
+      {
+       "claim": "where the rule is new",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא צריכא דפרוש"
+       }
+      },
+      {
+       "claim": "fit with R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "והאמר ר' אסי א\"ר יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "'They did not follow the majority' can sound as if the majority is never looked at. In the Gemara's answer about R. Yochanan, when only some of them separated one does not clear, and Rashi says that there we follow the majority.",
+     "claims": [
+      {
+       "claim": "rule wording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לא הלכו בפקוח נפש אחר הרוב"
+       }
+      },
+      {
+       "claim": "some separated answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "הא דפרוש מקצתייהו"
+       }
+      },
+      {
+       "claim": "Rashi: there we follow majority",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "אזלינן בתר רובא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Another courtyard: all separated, clear; some separated, do not clear.",
+     "claims": [
+      {
+       "claim": "another courtyard: all versus some",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "לא קשיא הא דפרוש"
+       }
+      },
+      {
+       "claim": "all: clear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "מפקחין ואע\"ג דניידי"
+       }
+      },
+      {
+       "claim": "some: do not clear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בחצר אחרת אין מפקחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The contradiction with R. Yochanan is answered. The challenge from the Mishnah about the abandoned child has no answer on this amud.",
+     "claims": [
+      {
+       "claim": "contradiction answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "לא קשיא"
+       }
+      },
+      {
+       "claim": "Mishnah challenge has no answer by the last line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אבל לייחסו לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara places Shmuel's rule in the case of people who separated to another courtyard, and explains R. Yochanan's 'one does not clear' as the case where only some of them separated.",
+     "claims": [
+      {
+       "claim": "rule placed in separation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא צריכא דפרוש"
+       }
+      },
+      {
+       "claim": "R. Yochanan is the case where some separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "הא דפרוש מקצתייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway is where a rule applies and how two statements fit, conceptual."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara calls that case obvious, since whatever is fixed is like half and half. It places the rule in the case of people who separated to another courtyard.",
+     "claims": [
+      {
+       "claim": "fixed case obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וכל קבוע כמחצה על מחצה דמי"
+       }
+      },
+      {
+       "claim": "rule placed in separation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא צריכא דפרוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Shmuel's rule is needed for nine gentiles and one Jew who are fixed in one place.",
+     "claims": [
+      {
+       "claim": "Gemara calls that case obvious",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "תשעה כותיים וישראל אחד הא נמי פשיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says it is not difficult: one case is when all of them separated, and the other is when some of them separated.",
+     "claims": [
+      {
+       "claim": "not difficult: all and some",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "לא קשיא הא דפרוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan and Shmuel disagree about clearing in another courtyard.",
+     "claims": [
+      {
+       "claim": "the contradiction is resolved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "לא קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "When they separated to another courtyard. One might have said that whatever separates, separates from the majority.",
+     "claims": [
+      {
+       "claim": "separated to another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "לא צריכא דפרוש"
+       }
+      },
+      {
+       "claim": "might say from majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כל דפריש מרובא פריש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In which case does the Gemara say Shmuel's rule is needed, and what might one have said there?",
+     "claims": [
+      {
+       "claim": "where Shmuel is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא צריכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "It distinguishes between when all of them separated and when some of them separated. Rashi: when all separated, a Jew is established in the courtyard where the collapse fell, so one clears; when some separated, we do not know whether a Jew was there, so we follow the majority.",
+     "claims": [
+      {
+       "claim": "all versus some",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "כולהו הא דפרוש מקצתייהו"
+       }
+      },
+      {
+       "claim": "Rashi: all separated, clear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "הואיל ואיתחזק ישראל בהאי חצר"
+       }
+      },
+      {
+       "claim": "some: follow majority",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "ולא ידעינן אי הוה ישראל בהאי חצר אזלינן בתר רובא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara answer the contradiction from R. Yochanan's words about another courtyard?",
+     "claims": [
+      {
+       "claim": "R. Yochanan on another courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בחצר אחרת אין מפקחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "They taught it only to sustain him, but not to give him lineage.",
+     "claims": [
+      {
+       "claim": "only to sustain, not lineage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "לא שנו אלא להחיותו אבל לייחסו לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "How does Rav limit the Mishnah about the abandoned child?",
+     "claims": [
+      {
+       "claim": "Rav limits the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ואמר רב לא שנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Nine gentiles and one Jew and two courtyards: in the same courtyard one clears; in another courtyard one clears if all of them separated to it, and does not clear if only some did",
+     "claims": [
+      {
+       "claim": "nine gentiles one Jew, same courtyard clear, other not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "אחד באותה חצר מפקחין בחצר אחרת אין מפקחין"
+       }
+      },
+      {
+       "claim": "all versus some",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "כולהו הא דפרוש מקצתייהו"
+       }
+      },
+      {
+       "claim": "Rashi: all separated, clear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "הואיל ואיתחזק ישראל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element maps two courtyards and outcomes, a diagram."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-65a-c1",
+ "daf": "65a",
+ "pageReading": "Lines 1-2: continuing R. Abba in the name of Rav from 64b: all agree that if he atoned with the animal that was not lost, the lost one dies. Lines 2-5: objection: for Rav it is like setting aside two sin-offerings as a guarantee, where R. Oshaya says one atones and the second grazes. Lines 5-7: answer: Rava said Rav holds like R. Yosei, the mitzvah is with the first, so the second is from the outset like one set aside for loss. Lines 7-12: R. Yehuda's 'it shall die' fits R. Yochanan (second of the first pair dies, second of the second pair atones), but for Rav with what does he atone? Lines 12-14: R. Yehuda refers to the second of the first pair. Lines 14-19: another version asks from 'and furthermore': for Rav two clauses, two disputes (communal sin-offering, living animals); for R. Yochanan it is difficult. Lines 19-23: spilled blood is understandable since its mitzvah was not done, but why spill the blood if the scapegoat died? Lines 23-26: house of R. Yannai: it must be alive until its fellow's blood is applied. Lines 26-33: Mishnah on stolen or lost shekels; first opinion says they do not count for next year, R. Yehuda says they do. Lines 33-35: Rava: this year's obligations are offered next year. Lines 35-41: Abaye objects from the lost bull and goat of Yom Kippur and goats for idol worship: R. Yehuda says all die; R. Eliezer and R. Shimon say they graze, since a communal sin-offering does not die. Line 41: 'he said to him', cut off. Line 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sin-offerings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "שתי חטאות לאחריות"
+   },
+   "problem": "The Gemara and R. Oshaya speak of two sin-offerings set aside as a guarantee, not three. The summary, the topic glossary and the shown English all say two. The core move also says 'his three goats'.",
+   "fix": "two sin-offerings (and in the core move, 'his two goats')"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for Rav the three clauses hold three disputes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לרב רישא פליגי בחטאת צבור וסיפא"
+   },
+   "problem": "For Rav the Gemara lists two clauses, the first and the latter, with two disputes: a communal sin-offering and living animals.",
+   "fix": "for Rav the two clauses hold two disputes"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three clauses and three disputes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לרב רישא פליגי בחטאת צבור וסיפא"
+   },
+   "problem": "The step's own lines give two clauses (reisha and seifa) and two disputes, as the step text itself says.",
+   "fix": "For Rav, two clauses and two disputes"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ועוד קשיא"
+   },
+   "problem": "Nothing on the page states or derives a rule about doubts. The passage only ends with 'it is difficult'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The Gemara accepts this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "מי סברת רבי יהודה אשני שבזוג שני קאי רבי יהודה אשני שבזוג ראשון קאי"
+   },
+   "problem": "The Gemara rejects the idea that R. Yehuda speaks of the second goat of the second pair; the correction's own next sentence says so.",
+   "fix": "The Gemara rejects this."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "שאין חטאת צבור מתה א\"ל"
+   },
+   "problem": "The page says nothing about later practice, and the topic ends with an objection whose reply is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "שאין חטאת צבור מתה א\"ל"
+   },
+   "problem": "No line states a halachic ruling, and the topic is cut off with Abaye's objection standing. The field must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "כל דבר המעכב בו אינו אלא הגרלה בלבד"
+   },
+   "problem": "The Gemara only says that its mitzvah has been performed. That the lottery is the one indispensable act, which is the assumption at issue, is Rashi's explanation, as the topic's own steps say.",
+   "fix": "as Rashi explains it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker or layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ועוד אמר רבי יהודה נשפך"
+   },
+   "problem": "The step holds only R. Yehuda's statement from the Mishnah, which the Gemara quotes; the speaker label credits it to the Gemara. The step text does name R. Yehuda, so the level is doubtful.",
+   "fix": "R. Yehuda (in the Mishnah, cited by the Gemara)",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "regarding a individual sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "אחטאת צבור דקאמרי רבנן ירעה"
+   },
+   "problem": "The Hebrew says a communal sin-offering, not an individual one.",
+   "fix": "regarding a communal sin-offering, where the Rabbis say it shall graze"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "they separate the terumah on behalf of what was lost but not yet known.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ואמר [רבי יהודה] ימות וסיפא"
+   },
+   "problem": "The English translates Rashi line 68, not this line.",
+   "fix": "and Rabbi Yehuda says it shall die; and in the latter clause"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "and Rabbi Yehuda says it shall die; and in the latter clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "תורמין על האבוד שלא נודע"
+   },
+   "problem": "The English translates Rashi line 45, not this line about the terumah and 'if not'.",
+   "fix": "they separate the terumah on behalf of what was lost but not yet known. 'But if not' - if the terumah had not yet been separated,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "it is still invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "דאמר לא התודה כשר"
+   },
+   "problem": "The Hebrew says that without the confession it is valid; the English says the opposite and breaks the argument that the sending too is not indispensable.",
+   "fix": "it is still valid"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 384,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi's references to other tractates (Temurah, Ketubot 108a) and the Shekalim reference in the shown English were not checked against those texts; they are not in the packet."
+ ]
+}

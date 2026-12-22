@@ -1,0 +1,324 @@
+{
+ "reviewId": "mc1-81a-c2",
+ "daf": "81a",
+ "pageReading": "L1-3 end of the non-priest ruling: chewing teruma barley pays principal, not fifth. L3-6 Rav Sheizvi/R. Yochanan: swallowed and vomited plums; first pays principal and fifth, second pays wood value to first. L6-17 who taught eating and drinking do not combine: Rav Chisda and Reish Lakish: R. Yehoshua; Rav Nachman and R. Yochanan: even the Rabbis. L17-20 Mishnah: one chatat for eating and drinking, two for eating and labor, unfit food exempt. L20-26 Reish Lakish on no warning for affliction; Rav Hoshaya, Rav Bibi answered, Rav Ashi difficult. L26-50 tanna on added time and warning; two gezera shava attempts refuted; Ravina etzem; five verses; school of R. Yishmael; Rav Acha bar Yaakov; L50 Rav Pappa said, cut off; L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[2].question",
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].finalRuling",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "it is taught in a dispute and is Reish Lakish's view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ור' יהושע היא"
+   },
+   "problem": "R. Yehoshua and Reish Lakish are exchanged throughout the topic. The Hebrew says the Mishnah follows R. Yehoshua, whose principle is quoted, and it is Reish Lakish (line 14) who agrees with Rav Chisda.",
+   "fix": "Swap the names: the view and the principle are R. Yehoshua's; Reish Lakish says the same as Rav Chisda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר רב חסדא במחלוקת שנויה"
+   },
+   "problem": "The step's speaker is Rav Chisda, not Rav Nachman.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[2].correction",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].finalRuling",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one who ate and did labor is liable for three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אכל ועשה מלאכה חייב (שני) חטאות"
+   },
+   "problem": "The Mishnah says two sin-offerings and Rashi says two categories from two verses. The topic says three throughout, including three plain wordings and three answered before Rav Ashi's where there are two plain wordings.",
+   "fix": "Two sin-offerings, two categories, two verses; two plain wordings; the two objections before Rav Ashi's."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the Torah made one exempt for it only where the mind is settled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "והתורה לא חייבה עליו אלא ביישוב הדעת"
+   },
+   "problem": "Rashi says the Torah made one liable only where the mind is settled, not exempt.",
+   "fix": "(Rashi: but the Torah made one liable for it only where the mind is settled)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that swallowing is also their manner of eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאף היא דרך אכילתן"
+   },
+   "problem": "That explanation is Rashi's; the Gemara says nothing of the kind.",
+   "fix": "Rashi explains that swallowing is also their manner of eating."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "לאיי אפנויי מופנה"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דבי ר' ישמעאל תנא נאמר כאן עינוי"
+   },
+   "problem": "The page states no halachic ruling here; it gives several derivations and ends mid statement.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "'he shall be warned' - with a prohibition. 'what of affliction",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "בכזית וזה בכעדשה"
+   },
+   "problem": "The English belongs to another line (line 36); this line is about an olive-bulk and a lentil-bulk.",
+   "fix": "an olive's-bulk and that one is a lentil's-bulk. 'its measure but not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "an olive's-bulk and that one is a lentil's-bulk. 'its measure but not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "יהא מוזהר. בלאו: מה לעינוי"
+   },
+   "problem": "The English belongs to line 15; this line is about being warned.",
+   "fix": "day. 'he shall be warned' - with a prohibition. 'what of affliction"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "'he is exempt only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "אינו חייב אלא"
+   },
+   "problem": "Says exempt where the Hebrew says liable.",
+   "fix": "'he is liable only"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "whereas we speak of one prohibition; perhaps He did not want",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "תרי שמות נינהו"
+   },
+   "problem": "The English belongs to line 28; this line says eating and labor are two categories.",
+   "fix": "and performed labor' - they are two categories"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and performed labor' - they are two categories",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ואנן לאו אחד אמרינן"
+   },
+   "problem": "The English belongs to line 21; this line says we speak of one prohibition.",
+   "fix": "whereas we speak of one prohibition; perhaps He did not want"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 attribution of the stam",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "היכי נכתוב נכתוב רחמנא"
+   },
+   "problem": "The testing of wordings from 'how should it be written' reads as the Gemara's explanation of Reish Lakish's words.",
+   "fix": "Gemara, explaining Reish Lakish",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-081a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "a man who rapes a woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ונאמר להלן עינוי"
+   },
+   "problem": "Deuteronomy 22:24 is not the rape case (that is 22:25 onward); it speaks of a man who 'afflicted' his neighbor's wife in the city.",
+   "fix": "with regard to a man who lies with a betrothed woman",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Vilna letters against a printed edition"
+ ]
+}

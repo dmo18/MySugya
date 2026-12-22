@@ -1,0 +1,237 @@
+{
+ "reviewId": "mc1-68a-c3",
+ "daf": "68a",
+ "pageReading": "Lines 1-2: end of Rabbi's baraita begun on 67b: as there by cutting up and not flaying, so here. Lines 3-10: Gemara asks the source for 'there'; a baraita: 've-hotzi' teaches taken out whole; burned whole? no, 'head and legs' here and there (Rashi: burnt offering) teaches cutting up; then flaying too? no, 'its innards and its dung'. Gemara: how? Rav Pappa: as dung in innards, so flesh in hide. Lines 10-16: Mishnah lemma on when garments become impure; baraita on Lev 16:27: there three camps and here one? Rather, once out of one camp they render garments impure. Lines 16-25: source of three camps: a baraita: 4:12 outside three; perhaps one? extra 'outside the camp' of the community's bull gives a second, that of the ash a third. Lines 25-30: Rabbi Shimon needs the phrase for Rabbi Eliezer's comparison (Rashi: red heifer): three camps from here to there, east of Jerusalem from there to here. Line 31: and the Rabbis, where are they burned? A baraita opens, 'where are they burned?', and is cut off; line 32 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah compares taking out the hide and flesh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "שנאמר ואת עור הפר ואת כל בשרו הקיש הוצאת עור ובשר"
+   },
+   "problem": "Rashi says the verse ('as it says: and the hide of the bull and all its flesh') makes this comparison. No Mishnah is involved.",
+   "fix": "Rashi: the verse compares taking out the hide and flesh to taking out the innards and dung"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita raises this and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "יכול ישרפנו שלם נאמר כאן ראשו וכרעיו"
+   },
+   "problem": "The baraita raises burning it whole with 'yachol' and rejects it by the 'head and legs' comparison. 'Accepts' reverses this and contradicts the rest of the sentence.",
+   "fix": "The baraita raises this and rejects it"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר רב פפא כשם שפרשו בקרבו כך בשרו בעורו"
+   },
+   "problem": "The topic is an analytical derivation from verses. No line states a halachic ruling or says that the halacha follows anything; the write-up made up the ruling from its own takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: invented general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "מה כאן חוץ לשלש מחנות אף להלן חוץ לג' מחנות"
+   },
+   "problem": "Rabbi Eliezer's comparison concerns only the place (three camps, east of Jerusalem). Nothing on the page speaks of doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer (in a baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "ורבנן היכא שריף להו כדתניא היכן נשרפין"
+   },
+   "problem": "The question about the Rabbis and the citation of a new baraita are the Gemara's. Rabbi Eliezer's statement ended on line 30, and the step's own text says the Gemara speaks.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "once it has left one camp, garments become pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כיון שיצא חוץ למחנה אחת מטמאים בגדים"
+   },
+   "problem": "The Hebrew says they render garments impure once it has left one camp.",
+   "fix": "once it has left one camp, garments become impure"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "anything, for I already know that it is taken outside the camp",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "להדדי לשריפה ולטומאת בגדים"
+   },
+   "problem": "This is the translation of Rashi line 50, not of this line.",
+   "fix": "to each other for their burning and for tum'ah of garments?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to each other for their burning and for tum'ah of garments?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "כלום דאנא ידענא דאל מחוץ למחנה מוציאין אותו"
+   },
+   "problem": "This is the translation of Rashi line 30, not of this line.",
+   "fix": "anything, for I already know that it is taken outside the camp, since it is written regarding the burned bulls:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of the sin offering' - what does 'sin offering,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מייתינן לה ועיקרה בת\"כ"
+   },
+   "problem": "This is the translation of Rashi line 38. Line 35 gives the Menachot reference and says the main source is Torat Kohanim.",
+   "fix": "Menachot (27a) we bring it, though its main source is Torat Kohanim."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Menachot (27a) we bring it, though its main source is Torat Kohanim.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "החטאת מה תלמוד לומר חטאת"
+   },
+   "problem": "This is the translation of Rashi line 35. Line 38 ends the verse quotation and asks what 'sin offering' teaches.",
+   "fix": "of the sin offering' - what does 'sin offering,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "they render garments pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "כיון שיצאו חוץ למחנה אחת מטמאין בגדים"
+   },
+   "problem": "The Hebrew says they render garments impure.",
+   "fix": "they render garments impure"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 196,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Rashi's references to Zevachim, Menachot and Torat Kohanim were checked only as translations of his words, not against those works.",
+  "Verse citations were checked from knowledge of the Torah text, because the packet holds no verses.",
+  "The Hebrew letters were not checked against a printed Vilna."
+ ]
+}

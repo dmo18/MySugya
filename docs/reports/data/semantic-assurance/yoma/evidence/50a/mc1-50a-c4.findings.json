@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-50a-c4",
+ "daf": "50a",
+ "pageReading": "Lines 1-2: R. Yitzchak Nappacha objects to R. Ami from 'and he shall take out the entire bull'; answer: he takes out all of it. Lines 2-6: second verse, bull and goat of the sin-offering; R. Pappa: all agree about hide, flesh, dung, dispute only about blood. Lines 6-11: R. Ashi favors blood being called bull from Lev 16:3; other view reads it as what qualifies Aaron. Lines 11-15: let it be derived from owners having died; Ravin bar R. Adda to Rava, in R. Amram's name: communal sin-offering. Lines 15-23: inference from R. Meir's words in a mishna, rejected by R. Yaakov's parallel words. Lines 23-34: both answer the first tanna. Lines 34-38: rule of fixed time. Lines 38-45: Abaye objects from lost bull and goat. Lines 45-47: the bull is the communal error bull, 'of Yom Kippur' refers to the goat. Lines 47-52: baraita names bull of Yom Kippur. Lines 52-55: read sin-offering of partners; difference: priests bring no bull for a ruling. Line 55: come and hear, R. Eliezer asked, left open; line 56 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "everyone disagrees it is called 'bull.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "עלמא לא פליגי דמיקרי פר"
+   },
+   "problem": "Rashi says nobody disagrees that it is called bull; the English says everyone disagrees.",
+   "fix": "everyone does not disagree that it is called 'bull.'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "shall die' - since it is a sin-offering whose owners have gained atonement [through another],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "מכלל דאיכא למאן דאמר דצבור"
+   },
+   "problem": "The English of lines 21 and 32 is exchanged: line 21 speaks of one who says it is communal, line 32 of why they die.",
+   "fix": "rashi[21]: 'by inference that there is one who says it is communal.' rashi[32]: 'shall die' - since it is a sin-offering whose owners have gained atonement [through another],"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "since in any case it does not go to death, and indeed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שהרי יש לה תשלומין כל שבעה"
+   },
+   "problem": "The English of lines 31 and 51 is exchanged: line 31 is about the chagigah's seven make-up days, line 51 about not going to death.",
+   "fix": "rashi[31]: 'since it has make-up days all seven. All of them' rashi[51]: 'since in any case it does not go to death, and indeed'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].glossary[1].en",
+    "sugyot[1].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "In a mishna R. Yaakov said to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר לו ר\"מ והלא פר יום הכפורים"
+   },
+   "problem": "Throughout the topic R. Meir and R. Yaakov are exchanged: R. Meir brings the individual offerings that override (lines 15-17, 27-29) and R. Yaakov the communal ones that do not (lines 19-22, 30-34).",
+   "fix": "Exchange the two names in every listed field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the Mishnah 'and he shall take out the entire bull'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "והוציא את כל הפר"
+   },
+   "problem": "The words quoted are a verse (Leviticus 4:12), not a Mishnah.",
+   "fix": "from the verse 'and he shall take out the entire bull'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שיוציא את כולו"
+   },
+   "problem": "The answer 'he takes out all of it' is not Rav Pappa's; he first speaks on line 3, after the second verse.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מסתברא כמאן דאמר דם איקרי פר"
+   },
+   "problem": "No halachic ruling is stated; this is an analytical dispute that these lines do not decide, and the resolution field says so.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "אלא אימא שאין חטאת"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a individual sin-offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "שאין חטאת צבור מתה"
+   },
+   "problem": "The reason given speaks of a communal sin-offering, not an individual one.",
+   "fix": "'a communal sin-offering'"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "לא תימא שאין חטאת"
+   },
+   "problem": "There are only two wordings, 'communal sin-offering' and 'sin-offering of partners', not three.",
+   "fix": "two"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050a-l52].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason; gloss contradicts Rashi",
+   "quote": "Since some of the partners are still alive, the sin-offering is not left to die.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "תמורת חטאת מתה ליתא בשותפות"
+   },
+   "problem": "Rashi's reason is that the death cases were taught together with substitution, which does not apply to partners, so no partnership sin-offering dies; it is not that some partners are still alive.",
+   "fix": "Replace with Rashi's reason or delete the sentence.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050a-l38].en",
+    "segments[yoma-050a-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "P8 name; P10",
+   "quote": "Rabbi Elazar and Rabbi Shimon say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ורבי שמעון אומרים ירעו"
+   },
+   "problem": "The shown Hebrew names R. Eliezer (in parentheses); the English says R. Elazar, while the write-up says R. Eliezer.",
+   "fix": "R. Eliezer, or show the corrected Hebrew reading.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Both views can read",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "במה הוכשר אהרן"
+   },
+   "problem": "The sentence reads as if each view can accept both readings; each view has its own reading.",
+   "fix": "One view reads the verse as naming the blood, the other as naming what makes him fit to enter."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse numbers and Temurah/Horayot citations checked from memory only, not against a source.",
+  "Whether the parenthesised name (אליעזר) is meant to be read as Elazar in the print."
+ ]
+}

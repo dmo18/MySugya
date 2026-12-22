@@ -1,0 +1,841 @@
+{
+ "reviewId": "mc1-51a-d2",
+ "daf": "51a",
+ "pageReading": "Lines 1-4: anonymous Gemara (continuing 50b): firstborn and tithe take effect on a permanently blemished animal that never becomes non-sacred, so the baraita does not mean 'offering' as a category; substitution is one category but sacrifice includes firstborn and tithe. Lines 4-8: for Rav Sheshet, why not apply it to the Pesach, which overrides Shabbat and impurity, has substitution and is an individual's? He holds the Pesach is not slaughtered for an individual. Lines 8-9: why not the second Pesach? It does not override impurity. Lines 9-14: Rav Huna son of Rav Yehoshua asks Rava why the Pesach is called individual and the Chagiga communal; Rava: the second Pesach does not come in a multitude. Lines 14-18: then it should override Shabbat and impurity; yes, per the one who says so: baraita, first tanna says Shabbat only, Rabbi Yehuda says impurity too. Lines 18-21: their reasons. Line 22 catchword ותיפוק. No Mishnah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented argument",
+   "quote": "Rav Huna and Rava confirm that automatic sanctity (firstborn, tithe) still requires explicit designation",
+   "problem": "Lines 1-4 say only that firstborn and tithe take effect on a permanently blemished animal that never becomes non-sacred, to show the baraita does not mean the whole category of sacrifice. Nothing about needing designation. Rav Huna son of Rav Yehoshua asks Rava about Pesach versus Chagiga; neither speaks of designation or R. Elazar.",
+   "fix": "The Gemara explains why the baraita cannot mean sacrifices generally, asks why Rav Sheshet did not apply it to the Pesach or second Pesach, and Rav Huna son of Rav Yehoshua and Rava discuss why the Pesach is called an individual's offering.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "The Mishna then describes the pivotal moment: the HP receives the stirred bull's blood and enters the Holy of Holies",
+   "problem": "There is no Mishnah and no blood, stirring or Holy of Holies anywhere on this amud; lines 9-21 discuss the second Pesach.",
+   "fix": "The Gemara then discusses whether the second Pesach overrides Shabbat and ritual impurity (a baraita with Rabbi Yehuda's dissent).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "איכא פסח שני דלא אתי בכנופיא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented topic",
+   "quote": "Does automatic sanctity (firstborn, tithe) still require formal designation before use in service?",
+   "problem": "Lines 1-4 say only that firstborn and tithe take effect on a permanently blemished animal that never becomes non-sacred, to show the baraita does not mean the whole category of sacrifice. Nothing about needing designation. Title 'Designation Still Required' is equally invented.",
+   "fix": "Which offering did the baraita mean: why not sacrifices in general, the Pesach, or the second Pesach?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling and speakers",
+   "quote": "Rav Huna and Rava confirm: even animals with inherent automatic sanctity need explicit designation",
+   "problem": "Neither Rav Huna nor Rava appears on lines 1-8, and no designation requirement is stated.",
+   "fix": "Why can the baraita's 'offering' not mean sacrifices in general, the Pesach, or the second Pesach?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented argument",
+   "quote": "Rav Huna and Rava show from the laws of firstborn and tithe animals",
+   "problem": "Lines 1-8 have no Rav Huna, Rava, R. Elazar or designation argument. Firstborn and tithe show that sacrifices are not one category.",
+   "fix": "The Gemara shows the baraita cannot mean sacrifices generally because firstborn and tithe differ; it then rejects the Pesach and second Pesach for Rav Sheshet.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אלא שם זבח לא קתני"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented rule",
+   "quote": "Automatic sanctity (firstborn, tithe) does not substitute for explicit designation",
+   "problem": "Lines 1-4 say only that firstborn and tithe take effect on a permanently blemished animal that never becomes non-sacred, to show the baraita does not mean the whole category of sacrifice. Nothing about needing designation.",
+   "fix": "Sacrifices are not one category, since firstborn and tithe differ, while substitution is one category.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number and self-contradiction",
+   "quote": "three",
+   "problem": "The text speaks of three categories or requirements while naming only two (sanctity and designation), and the page states neither as a set of requirements.",
+   "fix": "Remove the invented categories.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented rule",
+   "quote": "Firstborn is holy automatically yet needs designation. Yom Kippur is designated exclusively and cannot be supplemented.",
+   "problem": "Lines 1-4 say only that firstborn and tithe take effect on a permanently blemished animal that never becomes non-sacred, to show the baraita does not mean the whole category of sacrifice. Nothing about needing designation. Nothing about Yom Kippur being supplemented.",
+   "fix": "Substitution is one category; sacrifices include firstborn and tithe.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "Rav Huna",
+   "problem": "Line 1 is the anonymous Gemara (no Rav Huna), and it says firstborn and tithe take effect on blemished animals, not that they need designation.",
+   "fix": "Gemara: firstborn and tithe take effect even on a blemished animal that never becomes non-sacred, so 'offering' is not the whole category.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "Rava does not speak on lines 1-3; the line is the anonymous Gemara concluding that the baraita does not teach the general name 'offering'. No agreement on designation exists.",
+   "fix": "Gemara: rather, the baraita does not teach the category of sacrifice generally.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אלא שם זבח לא קתני"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented application",
+   "quote": "This supports R. Elazar: Yom Kippur service exclusivity operates independently",
+   "problem": "Line 3 asks why temura differs from zevach: substitution is one category. No R. Elazar or Yom Kippur exclusivity.",
+   "fix": "Gemara: substitution is one category, but sacrifices include firstborn and tithe.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ומאי שנא תמורה שם תמורה אחת היא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented correction",
+   "quote": "Rav Huna and Rava demonstrate that automatic sanctity and specific designation are separate requirements",
+   "problem": "Lines 1-4 say only that firstborn and tithe take effect on a permanently blemished animal that never becomes non-sacred, to show the baraita does not mean the whole category of sacrifice. Nothing about needing designation.",
+   "fix": "Replace with a misconception from the page, e.g. that the Pesach is brought for one individual (the Gemara says it may not be, per Rav Sheshet).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented answer",
+   "quote": "Even animals with automatic inherent sanctity (firstborn, tithe) require explicit designation",
+   "problem": "Lines 1-4 say only that firstborn and tithe take effect on a permanently blemished animal that never becomes non-sacred, to show the baraita does not mean the whole category of sacrifice. Nothing about needing designation.",
+   "fix": "Ask why the Pesach cannot be the offering according to Rav Sheshet: one may not slaughter it for an individual.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "קסבר אין שוחטין הפסח על היחיד"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling",
+   "quote": "Automatic sanctity requires explicit designation; designated service exclusivity is an independent legal category.",
+   "problem": "The page states no such ruling.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S2",
+   "rule": "S2 names sages and subject not in the topic",
+   "quote": "designation",
+   "problem": "Tags name Rav Huna, Rava and designation; lines 1-8 have none of these (Rav Huna starts on line 9, in the next topic). The Pesach, substitution and Rav Sheshet are absent.",
+   "fix": "substitution, firstborn, tithe, Paschal offering, second Pesach, Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אלא שם זבח לא קתני"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose background",
+   "quote": "designated service principles",
+   "problem": "The page has no designated-service principle.",
+   "fix": "substitution (temura)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בכור ומעשר דחלין על בעל מום קבוע ואין יוצאין לחולין"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "Mishna: the HP receives the bull's blood from the stirrer and enters the Holy of Holies to sprinkle",
+   "problem": "Lines 9-21 are a Gemara dialogue about the Pesach as individual or communal offering and a baraita on whether the second Pesach overrides impurity. There is no Mishnah, blood or Holy of Holies.",
+   "fix": "Why is the Pesach called an individual offering, and does the second Pesach override Shabbat and impurity?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the amud concerns doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "The Mishna describes the critical moment",
+   "problem": "Lines 9-21 are a Gemara dialogue about the Pesach as individual or communal offering and a baraita on whether the second Pesach overrides impurity. There is no Mishnah, blood or Holy of Holies.",
+   "fix": "Rav Huna son of Rav Yehoshua asks Rava why the tanna calls the Pesach an individual offering.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "only the High Priest himself may receive the blood",
+   "problem": "Lines 9-21 are a Gemara dialogue about the Pesach as individual or communal offering and a baraita on whether the second Pesach overrides impurity. There is no Mishnah, blood or Holy of Holies.",
+   "fix": "Rava: the Pesach counts as individual because the second Pesach does not come in a multitude.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "איכא פסח שני דלא אתי בכנופיא"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "Blood stirred to stay liquid",
+   "problem": "Lines 9-21 are a Gemara dialogue about the Pesach as individual or communal offering and a baraita on whether the second Pesach overrides impurity. There is no Mishnah, blood or Holy of Holies.",
+   "fix": "The second Pesach is not brought by a multitude; tanna'im dispute whether it overrides impurity.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "איכא פסח שני דלא אתי בכנופיא"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "The bull's blood is stirred by a designee who hands it to the High Priest",
+   "problem": "Lines 9-21 are a Gemara dialogue about the Pesach as individual or communal offering and a baraita on whether the second Pesach overrides impurity. There is no Mishnah, blood or Holy of Holies.",
+   "fix": "The second Pesach overrides Shabbat; the first tanna says not impurity, Rabbi Yehuda says even impurity.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No Rambam or ruling is on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אומר אף דוחה את הטומאה"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "The HP takes the bowl of bull's blood from the one who has been stirring it",
+   "problem": "There is no Mishnah here; the topic opens with Rav Huna son of Rav Yehoshua asking Rava.",
+   "fix": "Rav Huna son of Rav Yehoshua: why is the Pesach an individual offering and the Chagiga communal?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the blood is valid if it has congealed before sprinkling",
+   "problem": "Nothing on the page concerns congealing, and the claim says congealed blood is valid, against the step's own point that stirring prevents congealing.",
+   "fix": "Delete; nothing on this amud speaks of congealing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "איכא פסח שני דלא אתי בכנופיא"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "The stirring prevents congealing",
+   "problem": "The step is credited to a Mishnah that is not on the page.",
+   "fix": "Rava: there is the second Pesach, which does not come in a multitude.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "איכא פסח שני דלא אתי בכנופיא"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented question",
+   "quote": "Does the identity of the stirrer affect the blood's validity?",
+   "problem": "No such question or Mishnah is on the page.",
+   "fix": "Gemara: if so it should override Shabbat and impurity; yes, per the one who says it does (baraita).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אם כן יהא דוחה את השבת ואת הטומאה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs",
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong Vilna line, outside topic range",
+   "quote": "yoma-051a-l04",
+   "problem": "The three steps of the topic (lines 9-20) link to Vilna lines 5-7, which are the previous topic's Pesach discussion.",
+   "fix": "Link to lines 9-10, 13-14 and 14-16.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "ששת אדמוקים לה באילו של אהרן לוקמה"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "The Mishna establishes that only the High Priest may receive the blood",
+   "problem": "Lines 9-21 are a Gemara dialogue about the Pesach as individual or communal offering and a baraita on whether the second Pesach overrides impurity. There is no Mishnah, blood or Holy of Holies.",
+   "fix": "Misconception: the second Pesach certainly does not override impurity. Correction: Rabbi Yehuda says it does.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 content not on the page",
+   "quote": "Another priest stirred the blood continuously to prevent it from congealing",
+   "problem": "Lines 9-21 are a Gemara dialogue about the Pesach as individual or communal offering and a baraita on whether the second Pesach overrides impurity. There is no Mishnah, blood or Holy of Holies.",
+   "fix": "Why is the Pesach not called communal? Because the second Pesach does not come in a multitude.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "איכא פסח שני דלא אתי בכנופיא"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 invented ruling",
+   "quote": "The HP personally receives the stirred blood and enters the Holy of Holies",
+   "problem": "Lines 9-21 are a Gemara dialogue about the Pesach as individual or communal offering and a baraita on whether the second Pesach overrides impurity. There is no Mishnah, blood or Holy of Holies.",
+   "fix": "Leave empty (tannaitic dispute).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags",
+    "sugyot[1].visualizableElements",
+    "sugyot[1].prerequisiteKnowledge"
+   ],
+   "severity": "S2",
+   "rule": "S2 subject not on the page",
+   "quote": "blood reception",
+   "problem": "Tags, visual items and prerequisites all describe the Yom Kippur blood service, none of which is on lines 9-21.",
+   "fix": "second Pesach, communal offering, ritual impurity, Shabbat, Rava, Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "איכא פסח שני דלא אתי בכנופיא"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, another line's English",
+   "quote": "here: applying to the community, overriding Shabbat, and generating",
+   "problem": "This English belongs to Rashi 11. The line quotes Numbers 18 (the firstborn ox shall not be redeemed) and begins the tithe.",
+   "fix": "concerning it (Numbers 18): 'but the firstborn of an ox you shall not redeem' - and regarding animal tithe it is also written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אך בכור שור לא תפדה"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, another line's English",
+   "quote": "'but the firstborn of an ox you shall not redeem'",
+   "problem": "This English belongs to Rashi 2. The line says: here, regarding community, overriding Shabbat and making a substitute.",
+   "fix": "here: regarding the community, overriding Shabbat, and making",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "הכא בציבור ובדחיית שבת ובעשיית"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, another line's English",
+   "quote": "'chagigah, etc.' - that Tanna being referred to is the Tanna of the substitute passage",
+   "problem": "This English belongs to Rashi 23. The line says: in the name 'sacrifice', since there is a firstborn and a tithe.",
+   "fix": "in the name 'sacrifice', since there is a firstborn and a tithe.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "בשם זבח דהא איכא בכור ומעשר"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, another line's English",
+   "quote": "regarding the name sacrifice, since there is a firstborn and a tithe, both included and differing.",
+   "problem": "This English belongs to Rashi 15. The line says: 'Chagiga, etc.' - that tanna of temura.",
+   "fix": "'Chagiga, etc.' - that tanna of the substitution baraita,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ההוא תנא דתמורה"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "we do not slaughter the Pesach-offering for an communal",
+   "problem": "The Hebrew says for an individual (היחיד), the opposite of communal.",
+   "fix": "we do not slaughter the Paschal offering for an individual",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "אין שוחטין פסח על היחיד"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 quoted verse misread in context",
+   "quote": "the Pesach-offering within one gate",
+   "problem": "Rashi cites 'באחד' to derive that the Pesach may not be slaughtered for a single person; 'within one gate' turns it into a rule about place and adds 'gate', which the line does not have.",
+   "fix": "the Paschal offering for one [person] - and since it does not come without",
+   "doubt": true,
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "את הפסח באחד"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added wrong fact",
+   "quote": "whom Rashi brought",
+   "problem": "דאייתי לעיל means the baraita was brought above by the Gemara, not by Rashi.",
+   "fix": "regarding Rabbi Meir and Rabbi Yaakov, which [the Gemara] brought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "רבי מאיר ורבי יעקב דאייתי"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "and let the Tanna",
+   "problem": "ותנא means 'and the tanna'; there is no 'let'.",
+   "fix": "'and the tanna, what is different'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 50,
+  "rashiLinesChecked": 26,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Deuteronomy and Numbers verses checked from memory, not from any file",
+  "Printed Vilna scan not available"
+ ]
+}

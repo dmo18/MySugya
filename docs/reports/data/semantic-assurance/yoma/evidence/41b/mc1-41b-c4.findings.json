@@ -1,0 +1,339 @@
+{
+ "reviewId": "mc1-41b-c4",
+ "daf": "41b",
+ "pageReading": "L1-2: answer to the question left from 41a: read 'afterward he bought and said'. L2-3: if bought, what does he add to; redemption suggested and rejected (no redemption for a bird). L4-8: Rav Pappa: one bird bought; if as olah, add to chatat money, olah becomes nedavah; if as chatat, no adding to olah money, chatat dies. L8-11: R. Elazar vs R. Chaga in R. Hoshaya's name on a rich defiler with a poor offering. L11-17: objection from the leper, answered by zot, torat, ve'im dal hu. L18-30: Mishnah: crimson strip, two goats, second confession over the bull. L30-40: tying or standing; Rav Yosef's baraita proves tying. L41-45: R. Yitzchak's two strips; Rav Yosef; Rami bar Chama, Rava on weight. L45-46: Abaye on division, 'tail of the strip'. L46-50: R. Chanin in Rav's name on flame; baraita objection; Abaye and Rava answers. L51-53: Rav Dimi in R. Yochanan's name, three strips, three weights; Ravin in R. Yonatan's name begins. L54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "א\"ר חנין אמר"
+   },
+   "problem": "The statement that cedar wood and crimson caught by the flame are valid is R. Chanin's in the name of Rav, not R. Yochanan's.",
+   "fix": "R. Chanin (in the name of Rav)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Chanin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "רב דימי א\"ר יוחנן"
+   },
+   "problem": "The report of three strips is R. Yochanan's, brought by Rav Dimi, not R. Chanin's.",
+   "fix": "R. Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "reported in three opposite ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ורבי חגא א\"ר הושעיא יצא"
+   },
+   "problem": "R. Hoshaya's ruling is reported in two opposite ways (R. Elazar and R. Chaga), not three.",
+   "fix": "reported in two opposite ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three reports of R. Hoshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ורבי חגא א\"ר הושעיא יצא"
+   },
+   "problem": "There are two reports of R. Hoshaya on this page, not three.",
+   "fix": "the two reports of R. Hoshaya"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אי עולה זבן"
+   },
+   "problem": "Rav Pappa gives two cases (bought as burnt-offering or as sin-offering), and the item itself lists two.",
+   "fix": "two cases"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "והא אין פדיון לעוף"
+   },
+   "problem": "The Gemara rejects the redemption suggestion: a bird has no redemption. The sentence says it accepts it, against the step's own label.",
+   "fix": "The Gemara rejects this: a bird has no redemption."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "מיעט רחמנא ואם דל הוא"
+   },
+   "problem": "Nothing on the page speaks of doubt or a general rule of stringency; the line is a verse exclusion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later authority beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שמע מינה אקשירה קאי"
+   },
+   "problem": "The page says nothing about the Rambam or later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שמע מינה אקשירה קאי"
+   },
+   "problem": "The lines state no halakhic ruling; the write-up derives a bottom line itself and fills it with its takeaway, including an undecided dispute.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for then they are not mixed up with one another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "והלבונה והכלי שרת אין להם פדיון"
+   },
+   "problem": "The English belongs to another line (entry 42); this line says frankincense and service vessels have no redemption.",
+   "fix": "and frankincense, and service vessels have no redemption,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "frankincense, and service vessels have no redemption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "דתו לא מערבי אהדדי שזה קשור"
+   },
+   "problem": "The English belongs to entry 12; this line says they are then not mixed up with each other, since this one is tied.",
+   "fix": "for then they are not mixed up with one another, since this one has the thread tied"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with them? For neither the inner goat nor others",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "ולא אחרת: רישא נמי. עני שהביא"
+   },
+   "problem": "The English belongs to entry 53; this line reads 'and not another. The first clause too: a poor person who brought'.",
+   "fix": "and not another. 'The first clause too' - a poor person who brought"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and not another. 'The first clause too' - a poor person who brought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "הפנימי הא שעיר פנימי ואחרים"
+   },
+   "problem": "The English belongs to entry 26; this line speaks of the inner goat and the others.",
+   "fix": "the inner goat? For neither the inner goat nor others"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the rest of those exempt for a sliding-scale",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "שאר חייבי קרבן"
+   },
+   "problem": "חייבי קרבן means those obligated in the offering, not exempt.",
+   "fix": "but the rest of those liable for a sliding-scale"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-041b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 order of terms",
+   "quote": "for the sins, and for the wrongs, and for the rebellions",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-041b-l20",
+    "quote": "לָעֲוֹנוֹת וְלַפְּשָׁעִים"
+   },
+   "problem": "The Hebrew order is avonot, pesha'im, chata'im (wrongs, rebellions, sins), and the verbs likewise end with sinned; the English puts sins first.",
+   "fix": "for the wrongs, and for the rebellions, and for the sins that I have done wrong, rebelled and sinned",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-041b-l20].layout"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer label on a segment",
+   "quote": "gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     30
+    ],
+    "quote": "בא לו אצל"
+   },
+   "problem": "Segment l20 is marked kind gemara, but it is still the Mishnah; the Gemara begins only on line 30.",
+   "fix": "kind mishna",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 74,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Rashi's Menachot and daf 67a references were not looked up (not in packet)",
+  "Verse numbers checked from memory only"
+ ]
+}

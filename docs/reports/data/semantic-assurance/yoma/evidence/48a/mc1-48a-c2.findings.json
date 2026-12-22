@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-48a-c2",
+ "daf": "48a",
+ "pageReading": "Lines 1-3 Rav Pappa: kometz stuck to the vessel's side, within the vessel or placed properly, teiku. Lines 4-7 Mar bar Rav Ashi: overturned vessel, kometz stuck to its underside, teiku. Lines 7-10 Rav Pappa: melo chofnav level or heaped; Rabbi Abba to Rav Ashi: neither, tefufot. Lines 10-12 Mishnah cited: spilled on floor disqualified, from vessel valid. Lines 12-20 Gemara asks source; baraita on the blood of the bull; blood from the bull he shall receive; Rav Yehuda; subtract, add, expound. Lines 20-23 Rav Pappa: scattered incense, hand as neck or service vessel, teiku. Lines 23-27 Rav Pappa: thought at the scooping of incense. Lines 27-32 Rav Shimi bar Ashi to Rav Pappa: Rabbi Akiva's teaching; tevul yom to lina to thought. Lines 32-33 Rav Pappa's next question begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[0].label",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[1].label",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].topicTags"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shimi bar Ashi asks: if he had a thought at the scooping of the incense",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בעי רב פפא חישב בחפינת קטורת"
+   },
+   "problem": "The two sages are exchanged through the whole topic: Rav Pappa asks the question (lines 23-24) and Rav Shimi bar Ashi says to Rav Pappa 'come and hear' (line 27). The closing sentence also gives the next question at line 32 (בעי רב פפא) to Rav Shimi bar Ashi.",
+   "fix": "Rav Pappa asks; Rav Shimi bar Ashi brings the proof to Rav Pappa; the amud ends as another question of Rav Pappa begins."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three rules are separate mishnayot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואינן זו בצד זו ושתיהן במסכת זבחים"
+   },
+   "problem": "There are only two rules (spilled on the floor; spilled from the vessel), and Rashi says 'both of them' are in Zevachim.",
+   "fix": "the two rules are separate mishnayot; 'the two cases of spilled blood'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Blood that spilled from the vessel onto the floor and was gathered is invalid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מן הכלי על הרצפה ואספו כשר"
+   },
+   "problem": "The Mishnah says this blood is valid.",
+   "fix": "Blood that spilled from the vessel onto the floor and was gathered is valid."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מה\"מ דת\"ר"
+   },
+   "problem": "The question 'from where are these matters derived' is the Gemara's; the baraita is only cited afterwards as the answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בעינן וליכא תיקו"
+   },
+   "problem": "Nothing on the amud or its Rashi mentions the Rambam or any ruling; both questions end in teiku.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בעינן וליכא תיקו"
+   },
+   "problem": "A bottom line is filled in although both questions are left unresolved (teiku); the page states no halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "to bring it through 'it enters your mind' from tevul yom.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ואם לא נתנו בשוליו"
+   },
+   "problem": "The English of Rashi lines 3 and 41 is exchanged.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "he touched all of it. 'It enters your mind: since a tevul",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כדאקשי לעיל דהנהו תרוייהו"
+   },
+   "problem": "The English of Rashi lines 22 and 31 is exchanged.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "the Mishnah in tractate Me'ilah (10a), which teaches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שזו היא מאחת עשרה מעלות"
+   },
+   "problem": "The English of Rashi lines 28 and 36 is exchanged.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-048a-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 citation reference",
+   "quote": "in <i>Zevaḥim</i> 32a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "משנה היא לעצמה בפרק אחר"
+   },
+   "problem": "The English places the whole quoted Mishnah at Zevachim 32a, but Rashi says only the 'from the vessel' clause is there (another chapter), separate from the first clause.",
+   "fix": "in mishnayot there, in Zevaḥim (the second on 32a)",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside the named segment",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מחוקות ולא גדושות אלא טפופות"
+   },
+   "problem": "The answer's key words (neither level nor heaped, but tefufot) stand on line 10, but the links give only lines 8 and 9.",
+   "fix": "Add line 10 where the checker allows it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "External references (Menachot, Me'ilah, Chagigah, Zevachim folio numbers) beyond what Rashi prints"
+ ]
+}

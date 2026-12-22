@@ -1,0 +1,1259 @@
+{
+ "reviewId": "mc1-67a-d1",
+ "daf": "67a",
+ "pageReading": "Lines 1-12 (Mishnah, continued from 66b): ninety ris, seven and a half to a mil. At each booth they offer food and water and escort him booth to booth, except the last escort, who stops and watches from afar (1-5). He splits a crimson strip, half on the rock and half between the horns, and pushes the goat backward; it is in pieces before halfway down (5-9). He sits under the last booth until dark (9-10). His garments become impure from leaving the wall of Jerusalem; R. Shimon: from the push (10-12). Lines 12-16 baraita: R. Meir ten booths and twelve mil, R. Yehuda nine and ten, R. Yosei five and ten, all by an eiruv. 16-18 R. Yosei: my son Elazar said that with an eiruv two booths would do. 18-21 the 'except the last' teaching fits R. Meir. 21-24 no one ever needed the food, but one with bread in his basket is unlike one without. 24-27 why not tie it all to the rock: it might whiten early and he would be at ease and neglect the goat. 27-28 why not all between the horns: the goat may bend its head and he would not know. 29-35 baraita: first tied outside the Hall entrance, then inside, then half on the rock and half between the horns. 35-40 R. Nachum bar Pappa for R. Elazar HaKappar: tied inside the Hall entrance, whitened when the goat reached the wilderness, Isaiah 1:18. 40-43 may the limbs be benefited from: Rav and Shmuel, one permits and one forbids, not said which. 43-44 the permitting view's reason opens and is cut off at the catchword. Rashi: last booth is two mil from the cliff, the escort goes one; the dispatcher was allowed to walk back because he was fasting, weak and afraid.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "amot to a mil, that makes seventy-five mil. 'Behold water",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "ארץ ישראל לעתיד לבוא רוחב גבול"
+   },
+   "problem": "The English belongs to Rashi line 25. Line 17 speaks of the Land of Israel in the future and the width of the border.",
+   "fix": "the Land of Israel in the future to come: the width of the border of"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "the Land of Israel in the future to come: the width of the border of",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "אמה מיל הרי עה מיל הרי מים"
+   },
+   "problem": "The English belongs to Rashi line 17. Line 25 finishes the sum (75 mil) and opens the comment on 'here is water'.",
+   "fix": "amot to a mil, that makes seventy-five mil. 'Behold water"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "who has bread in his basket, to one who does not have it.",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "ארחץ בנקיון כפות ברוחב"
+   },
+   "problem": "The English belongs to Rashi line 27. Line 20 names Kalir's piyut 'Erchatz Benikayon Kapot' and a width of 75 mil.",
+   "fix": "'Erchatz Benikayon Kapot' - with a width of seventy-five mil,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "'Erchatz Benikayon Kapai' - with a width of seventy-five mil,",
+   "hebrew": {
+    "src": "r",
+    "lines": 27,
+    "quote": "מי שיש לו פת בסלו למי שאין לו"
+   },
+   "problem": "The English belongs to Rashi line 20. Line 27 speaks of one who has bread in his basket and one who does not.",
+   "fix": "who has bread in his basket, to one who does not have it."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "'From when does he render garments pure'",
+   "hebrew": {
+    "src": "r",
+    "lines": 37,
+    "quote": "מאימתי מטמא בגדים"
+   },
+   "problem": "מטמא means renders impure; the English says the opposite.",
+   "fix": "'From when does he render garments impure' - as it is written, 'and he who sends"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong actor; P7",
+   "quote": "he bends its head under its body as it falls backward, so that it cannot see whether the thread has whitened",
+   "hebrew": {
+    "src": "r",
+    "lines": 64,
+    "quote": "יכוף ראשו תחת גופו כשיפול לאחוריו ולא יוכל לראות הלשון אם הלבין"
+   },
+   "problem": "The goat bends its own head under its body (דגמיש ליה לרישיה), and it is the man who then cannot see whether the strip whitened. The English makes the man bend the goat's head and the goat the one who cannot see.",
+   "fix": "'That it bends its head' - it [the goat] may bend its head under its body as it falls backward, and he [the man] will not be able to see whether the thread has whitened."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "the mitzva of pushing the goat",
+   "hebrew": {
+    "src": "r",
+    "lines": 62,
+    "quote": "לקיים מצות השעיר"
+   },
+   "problem": "'pushing' is an unbracketed (correct) clarification; the Hebrew says only the mitzva of the goat.",
+   "fix": "the mitzva of [pushing] the goat"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "since he is occupied with it until the end",
+   "hebrew": {
+    "src": "r",
+    "lines": 63,
+    "quote": "שהוא עסוק בו באחרונה"
+   },
+   "problem": "באחרונה means at the end, not until the end.",
+   "fix": "since he is occupied with it at the end"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "'And this calculation does not match",
+   "hebrew": {
+    "src": "r",
+    "lines": 12,
+    "quote": "והחשבון הזה אינו שוה"
+   },
+   "problem": "A stray opening quotation mark presents Rashi's own words as a quotation.",
+   "fix": "And this calculation does not match the calculation that"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[59].links",
+    "rashi[60].links",
+    "rashi[61].links",
+    "rashi[62].links",
+    "rashi[63].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi line shown under a Gemara line it does not explain",
+   "quote": "yoma-067a-l27",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "כיון דמצוה בשעיר לדחפו לאחוריו"
+   },
+   "problem": "These lines explain only the first answer, 'since the mitzva is with the goat' (Gemara lines 26-27, segment l24). They are also shown under l27, the separate question of tying it all between the horns, which only the second half of Rashi 64 explains.",
+   "fix": "Link Rashi 59-63 to yoma-067a-l24 only; keep both links on 64."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the ruling that the Azazel service is valid even after nightfall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "אותן אברים מה הן בהנאה רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "No such ruling is on this amud. The last unit asks whether the goat's limbs may be benefited from, disputed by Rav and Shmuel.",
+   "fix": "...and the question whether the limbs of the goat are permitted for benefit, a dispute of Rav and Shmuel whose reasons begin at the foot of the page."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three mil",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     10
+    ],
+    "quote": "שהוא רחוק ב מילין"
+   },
+   "problem": "Rashi says the last booth is two mil from the cliff, not three (12 mil less one to the first booth and nine between booths).",
+   "fix": "two mil"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the permitted three-thousand-amot limit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תן לכל אלפים אמה מיל"
+   },
+   "problem": "A mil, the Shabbat boundary, is two thousand amot; coreMove itself says 2,000.",
+   "fix": "the permitted two-thousand-amot limit"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "The final escort was granted an exception to go beyond the boundary to complete the mission ... The Sages permitted the escort to go beyond the normal Shabbat limit ... except at the end where they permitted extra distance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     36
+    ],
+    "quote": "לזה התירו לפי שהוא מעונה וחלש ועוד שירא לעמוד יחידי במדבר משתחשך"
+   },
+   "problem": "The leniency is for the man who sent the goat, to walk back from the cliff to the last booth. The last escort got none: he stops and watches from a distance (lines 3-5).",
+   "fix": "Rashi: the man who dispatched the goat was allowed to walk back to the last booth, because he was fasting and weak and afraid to be alone in the wilderness after dark. The last escort went only one mil and watched from afar."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "לזה התירו לפי שהוא מעונה וחלש"
+   },
+   "problem": "The Mishnah says only that he came and sat under the last booth until dark. The leniency and its reason are Rashi's.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "giving 11 stages - 10 between sukkot plus one from last sukkah to cliff",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "ומסוכה לסוכה עד י סוכות ט מסעות"
+   },
+   "problem": "Rashi counts one stage from Jerusalem to the first booth, nine between the ten booths, and one from the last booth to the cliff.",
+   "fix": "11 stages: one from Jerusalem to the first sukkah, nine between sukkot, and one from the last sukkah to the cliff."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "תשעים ריס שבעה ומחצה לכל מיל"
+   },
+   "problem": "The ninety ris at seven and a half per mil is the Mishnah (the Gemara begins on line 12), and the count of stages is Rashi's.",
+   "fix": "Mishnah, with Rashi"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והחשבון הזה אינו שוה לחשבון שיסד רבי אלעזר קליר"
+   },
+   "problem": "The note about Kalir is only in the Rashi column, as the step's own text says.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שהמיל הוא תחום שבת"
+   },
+   "problem": "That the mil is the Shabbat boundary is Rashi's explanation; the Gemara on this page does not say it.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "חוץ מאחרון שבהן שאינו מגיע עמו לצוק אלא עומד מרחוק"
+   },
+   "problem": "The rule about the last escort is the Mishnah's (and the baraita's on lines 19-20); the distances are Rashi's. The Gemara only asks whose view it follows.",
+   "fix": "Mishnah, with Rashi"
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-067a-l05",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "תשעים ריס שבעה ומחצה לכל מיל"
+   },
+   "problem": "The ris figure stands on line 1 (l01). Line 5 opens 'what did he do'.",
+   "fix": "yoma-067a-l01, line 1"
+  },
+  {
+   "id": "F22",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-067a-l12",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     12
+    ],
+    "quote": "והחשבון הזה אינו שוה"
+   },
+   "problem": "The Rashi about Kalir is on the ninety ris, line 1. Line 12 is the baraita on the number of booths.",
+   "fix": "yoma-067a-l01, line 1"
+  },
+  {
+   "id": "F23",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-067a-l16",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ומלוין אותו מסוכה לסוכה"
+   },
+   "problem": "The escorting is on line 3 (l01). Line 16 is R. Yosei quoting his son about an eiruv, by which people could walk farther than one mil each.",
+   "fix": "yoma-067a-l01, line 3"
+  },
+  {
+   "id": "F24",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[5].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-067a-l21",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בא וישב לו תחת סוכה אחרונה עד שתחשך"
+   },
+   "problem": "The leniency belongs to 'he came and sat under the last booth', line 9 (l05). Line 21 is about offering food and water.",
+   "fix": "yoma-067a-l05, line 9"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].finalRuling",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute presented as decided; key content of the topic missing",
+   "quote": "Ten relay stations were",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ר יהודה אומר תשע סוכות ועשרה מילין ר יוסי אומר חמש סוכות ועשרה מילין"
+   },
+   "problem": "The topic never says the numbers are disputed: R. Meir ten booths and twelve mil, R. Yehuda nine and ten, R. Yosei five and ten, all by an eiruv; R. Yosei's son said two would do. The Gemara says the 'last escort stops short' line fits only R. Meir. One view is given as plain fact.",
+   "fix": "State the three views, the eiruv, Elazar's remark and that the 'except the last' line follows R. Meir; present ten booths as the Mishnah and R. Meir."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Ten relay stations were arranged from Jerusalem to the cliff; each group escorted the designated man one mil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "תשע סוכות ועשרה מילין"
+   },
+   "problem": "This describes the arrangement by one side (R. Meir) of an undecided dispute; it is not a ruling stated in these lines.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading; same-screen contradiction",
+   "quote": "only the final push to the cliff was alone ... Ten relay stations allowed full coverage of the route ... how to escort the Azazel goat the full distance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "חוץ מאחרון שבהן שאינו מגיע עמו לצוק"
+   },
+   "problem": "The escort was not for the full distance: the last escort stopped, and by Rashi the man walked the last mil alone, not just the push. The display text says the same.",
+   "fix": "The escorts went with him up to the last mil; from there he went on alone while the last escort watched from a distance."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "then returned home within the permitted limit ... each escort could walk one mil out and return without violating Shabbat ... could accompany the man exactly one mil and return",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ומלוין אותו מסוכה לסוכה שהמיל הוא תחום שבת"
+   },
+   "problem": "Neither the Gemara nor Rashi says the escorts walked back or that the limit covers a return trip. Rashi says only that a mil is the boundary, so they go from booth to booth.",
+   "fix": "Drop the return trip: each group could escort him one mil, the Shabbat boundary, to the next booth.",
+   "doubt": true
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "on Shabbat without violating the boundary",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "שהמיל הוא תחום שבת"
+   },
+   "problem": "The day is Yom Kippur; the page mentions Shabbat only in the name of the boundary.",
+   "fix": "on Yom Kippur without passing the Shabbat boundary",
+   "doubt": true
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "עשר סוכות מירושלים ועד צוק"
+   },
+   "problem": "The words 'ten sukkot from Jerusalem to the cliff' stand on 66b; the step should be marked as continued.",
+   "fix": "Mishnah (continued from 66b)"
+  },
+  {
+   "id": "F31",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "22",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "אלא שאינו דומה מי שיש לו פת בסלו"
+   },
+   "problem": "The segment that begins on line 21 runs through line 23 to line 24, so line 23 is in no topic's range.",
+   "fix": "end at line 24 (shared) or 23"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ודחפו לאחוריו והוא מתגלגל ויורד"
+   },
+   "problem": "Pushing the goat backward is stated by the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "זמנין דגמיש ליה לרישיה ולאו אדעתיה"
+   },
+   "problem": "The bending of the head is the Gemara's answer (explained by Rashi), not the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong actor and wrong direction",
+   "quote": "He bent its head under its body so it fell on its back and could not see if the thread turned white before dying.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ונקטריה כוליה בין קרניו זמנין דגמיש ליה לרישיה ולאו אדעתיה"
+   },
+   "problem": "The goat may bend its own head, and then the man would not know whether the strip whitened. This is the worry that explains why the strip is not all tied between the horns, not something the man does and not a reason for pushing backward.",
+   "fix": "Why not tie it all between the horns? Sometimes the goat bends its head and the man would not know whether the strip had turned white."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Backward push prevents landing on feet ... could not land on its feet ... to prevent it from landing on its feet and surviving",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "לדחפו לאחוריו כדכתיב אל ארץ גזירה דבר המתגזר ויורד"
+   },
+   "problem": "Nothing on the page says the push was backward so that the goat would not land on its feet and survive. Rashi ties it to the verse 'a land cut off'.",
+   "fix": "Remove the reason, or give Rashi's: 'to a land that is cut off', something severed and descending."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "so the goat's eyes would be fixed on it ... to keep goat focused",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "ועיניו תלוין בו ומאחר שהוא עסוק בו באחרונה לא יניח מלדחפו"
+   },
+   "problem": "It is the man's eyes that are fixed on it, so that he, busy with it, does not neglect the push. The goat's attention is not the point.",
+   "fix": "so the man's eyes would be fixed on it and, being busy with it, he would not neglect to push the goat."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "לפיכך קושר באחרונה חציה בין קרניו"
+   },
+   "problem": "That he ties it at the end with his eyes on it is Rashi's explanation. The Gemara says only that the strip might whiten early and put his mind at ease.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "חציו קשור בסלע וחציו קשור בין שני קרניו"
+   },
+   "problem": "The rule of tying half between the horns is the Mishnah's, repeated in the baraita on lines 34-35, the cited segment; it is not the Gemara's own statement.",
+   "fix": "Baraita (as in the Mishnah)"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "the escort at the cliff watched for it turning white ... so the escort could watch for it turning white ... So the escort at the cliff could watch ... How did the relay escorts know",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     7
+    ],
+    "quote": "שאינו מגיע עמו לצוק אלא עומד מרחוק"
+   },
+   "problem": "No escort was at the cliff: the last one stops short. The man who dispatches the goat ties the strip and watches it.",
+   "fix": "the designated man at the cliff watched the strip"
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong reason",
+   "quote": "could watch for it turning white as a sign of atonement ... the sign that Israel's sins had been forgiven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "כיון דמצוה בשעיר דילמא קדים ומלבין ומיתבא דעתיה"
+   },
+   "problem": "The page's reason for tying half to the horns is that, if it were all on the rock, it might whiten early, his mind would be at ease and he would neglect the goat. The baraita adds that it was moved there after people peeked and grieved at the Hall. The write-up replaces both with 'so he could watch the sign'.",
+   "fix": "So he would not be put at ease by an early whitening of the strip on the rock and neglect to push the goat."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 the topic's main content missing",
+   "quote": "Half the crimson thread was tied between the goat's horns ... Half the crimson thread tied between the goat's horns was the signal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     35
+    ],
+    "quote": "בראשונה היו קושרין לשון של זהורית על פתח האולם מבחוץ"
+   },
+   "problem": "Most of the topic's lines are never told: the strip was first tied on the outside of the Hall entrance, then inside, then half to the rock and half to the horns because people were sad when it stayed red; and R. Nachum bar Pappa for R. Elazar HaKappar has it whiten when the goat reached the wilderness. The other half on the rock is also omitted. A learner would think the horns were always the only place.",
+   "fix": "Add the three stages and R. Nachum bar Pappa's report, and say the other half was tied to the rock.",
+   "doubt": true
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "The Talmud elsewhere records that in the last 40 years of the Second Temple the thread stopped turning white.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "הלבין היו שמחין לא הלבין היו עצבין"
+   },
+   "problem": "Nothing on this page mentions the last forty years of the Temple.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the atonement began with the confession and designation; the cliff event is the conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "היה מלבין וידעו שנעשית מצותו"
+   },
+   "problem": "The page says nothing about when atonement begins or about confession and designation.",
+   "fix": "Replace with a difficulty found on the page, for example why the strip was not tied entirely to the rock or to the horns."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The designated man pushed the Azazel goat backward off the cliff; half the crimson thread was tied between its horns as an atonement indicator.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "חציו קשור בסלע וחציו קשור בין שני קרניו"
+   },
+   "problem": "The topic is narrative and analytical and has no ruling. The push itself stands on line 7, outside the topic's range (24-38).",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F45",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-067a-l24",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ודחפו לאחוריו והוא מתגלגל ויורד"
+   },
+   "problem": "The backward push stands on line 7 (l05), in the first topic. The cited line 24 holds only the opening words 'what did he do'.",
+   "fix": "yoma-067a-l05, line 7, or drop the step from this topic"
+  },
+  {
+   "id": "F46",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-067a-l35",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "דילמא קדים ומלבין ומיתבא דעתיה"
+   },
+   "problem": "The step explains the answer on lines 25-27 (l24). Line 35 opens R. Nachum bar Pappa's report about the Hall entrance.",
+   "fix": "yoma-067a-l24, line 26"
+  },
+  {
+   "id": "F47",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "29",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "חציו בסלע וחציו בין קרניו"
+   },
+   "problem": "The words stand on line 35 of the named segment, not on its first line.",
+   "fix": "line 35"
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "al achorav",
+   "hebrew": {
+    "src": "g",
+    "lines": 7,
+    "quote": "ודחפו לאחוריו"
+   },
+   "problem": "The Mishnah's word is le'achorav.",
+   "fix": "le'achorav"
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "Why push the goat backward",
+   "hebrew": {
+    "src": "g",
+    "lines": 7,
+    "quote": "ודחפו לאחוריו"
+   },
+   "problem": "The Gemara never asks this. Its questions are why the strip is not all on the rock or all between the horns.",
+   "fix": "Why tie half the strip to the rock and half between the horns?"
+  },
+  {
+   "id": "F50",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "38",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "וידעו שנעשית מצותו שנאמר"
+   },
+   "problem": "The segment that begins on line 35 runs through line 39 into line 40, so line 39 is in no topic's range.",
+   "fix": "end at line 40 (shared) or 39"
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.hint",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Night Exception: Why Azazel Alone Is Valid After Dark ... the service is still valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "אותן אברים מה הן בהנאה רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "The lines of this topic say nothing about nightfall or the validity of the service. They ask whether the goat's limbs may be benefited from; one of Rav and Shmuel permits and one forbids.",
+   "fix": "Title: The Limbs of the Goat: Permitted or Forbidden for Benefit? Rav and Shmuel dispute; the page does not say which holds which."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the dispute here is left open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Gemara rules the Azazel service is categorically different",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "אותן אברים מה הן בהנאה רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "The Gemara makes no such ruling here. The exemption from the daytime requirement and the 'dispatch, not offering' reasoning are invented; the real question is benefit from the limbs.",
+   "fix": "Rewrite the learning block on the dilemma: are the limbs permitted or forbidden for benefit, Rav and Shmuel dispute, reasons begin at the foot of the page."
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Azazel belongs to the dispatch category, which is obligated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "אותן אברים מה הן בהנאה רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "Obligated reverses the write-up's own argument, which says a dispatch is exempt from the daytime rule (coreMove: 'This exempts it'). None of it is on the page either.",
+   "fix": "Replace the field; at the least 'exempt' for 'obligated'."
+  },
+  {
+   "id": "F55",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "What is the law if the designated man and the goat did not arrive at the cliff before Yom Kippur nightfall?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "איבעיא להו אותן אברים מה הן בהנאה"
+   },
+   "problem": "The question asked on these lines is whether the limbs are permitted for benefit, not about nightfall. The label has the same error.",
+   "fix": "They asked: what is the status of those limbs with regard to benefit?"
+  },
+  {
+   "id": "F56",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Azazel service is valid even if performed after nightfall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "The answer on these lines is a dispute of Rav and Shmuel about benefit. No ruling about night appears. The step has no source link because it has no source.",
+   "fix": "Rav and Shmuel: one said the limbs are permitted and one said they are forbidden."
+  },
+  {
+   "id": "F57",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רב ושמואל חד אמר מותרין"
+   },
+   "problem": "The reply to the question is given by Rav and Shmuel, not the anonymous Gemara.",
+   "fix": "Rav and Shmuel (which said which is not stated)"
+  },
+  {
+   "id": "F58",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The Azazel service at the cliff is invalid even after nightfall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "אותן אברים מה הן בהנאה רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "The correction says invalid where the rest of the topic, the quiz answer and the misconception itself require valid. The subject is also not on the page.",
+   "fix": "Replace with a misconception about the limbs; at the least 'valid' for 'invalid'."
+  },
+  {
+   "id": "F59",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the Azazel service at the cliff is valid even after dark, unlike most Temple services",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "אותן אברים מה הן בהנאה רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "The quiz tests a rule that the page does not contain.",
+   "fix": "Ask what the sages were unsure of about the limbs, and answer: whether they may be benefited from; Rav and Shmuel dispute it."
+  },
+  {
+   "id": "F60",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "If the Azazel goat did not reach the cliff before nightfall, the service is still valid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "No such ruling is stated, and the topic's real dispute is open and cut off at the foot of the page.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F61",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].topicTags",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].prerequisiteKnowledge"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Standard Temple service (must be day) vs Azazel cliff dispatch (valid at night)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "אותן אברים מה הן בהנאה רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "The tags, the visual and the background items serve the invented nightfall topic.",
+   "fix": "Tags such as benefit, rav-and-shmuel; visual: permitted versus forbidden limbs; background: what a prohibition of benefit means."
+  },
+  {
+   "id": "F62",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 owns lines without its words",
+   "quote": "46",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מאן דאמר מותרין דכתיב"
+   },
+   "problem": "The page has 44 Vilna lines (line 44 is the catchword). Lines 45 and 46 do not exist.",
+   "fix": "end at line 44 (or 43)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Bava Metzia, Sifri and piyut texts Rashi cites were not looked up; the helper English was checked only against Rashi's words.",
+  "The catchword on Vilna line 44 has no pointed segment in the packet, so its display could not be checked."
+ ]
+}

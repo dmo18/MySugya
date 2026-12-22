@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-72b-c2",
+ "daf": "72b",
+ "pageReading": "L1-2 (continuing R. Chama bar Chanina): without priestly garments no remnant of Israel. L2-5 R. Shmuel bar Nachmani, school of R. Shimon: garments cut from the loom complete, something left; Reish Lakish: needlework. L6-11 objection (weaver's work); Abaye: only the sleeve, baraita. L11-13 Rachava/Rav Yehuda three arks 9, 8, 10+. L14-16 baraita 11+; two views on thickness; the bit is the crown. L16-21 R. Yochanan three crowns, two taken, ark's open. L21-26 R. Yochanan zar/zeir and townspeople. L26-34 Rava, Abaye or Rabba bar Ulla, R. Yonatan. L34-37 R. Yannai, Rava. L37-41 R. Yehoshua ben Levi, Rava. L41-44 R. Yonatan, Reish Lakish. L44-46 R. Chanina, R. Chiyya bar Abba. L46-47 R. Elazar, R. Nechemya. L47-50 Rav Dimi on the war priest; Rav Adda bar Ahava's objection, cut off; L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Chiyya bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "רבי יוחנן רמי כתיב זר"
+   },
+   "problem": "The zar/zeir contrast (line 21) and the two ark verses (line 23) are both said by R. Yochanan, not R. Chiyya bar Abba.",
+   "fix": "R. Yochanan"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[12].speaker",
+    "sugyot[2].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אמר רבי חייא בר אבא"
+   },
+   "problem": "'The testimony of the Lord is faithful' is explained by R. Chiyya bar Abba, not R. Yochanan.",
+   "fix": "R. Chiyya bar Abba"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "The statement on 'from within and from without' is Rava's (the step's own text says so).",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The fear of the Lord is impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "יראת ה טהורה עומדת לעד"
+   },
+   "problem": "The verse says the fear of the Lord is pure, the opposite of impure.",
+   "fix": "'The fear of the Lord is pure, it stands forever'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the second as being forgotten by him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "משתכחת ממנו"
+   },
+   "problem": "The Gemara says only 'zarah heimenu' (a stranger to him); 'forgotten by him' is Rashi's explanation.",
+   "fix": "Rashi explains the second as being forgotten by him."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הא כמ\"ד יש בעביו טפח הא כמ\"ד אין בעביו טפח"
+   },
+   "problem": "There are two heights (ten and eleven) assigned to two views (the thickness is or is not a handbreadth), not three heights and three views.",
+   "fix": "the two heights follow two views on whether the thickness is a handbreadth"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three taken, one still there",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "זכה אהרן ונטלו של שלחן זכה דוד ונטלו"
+   },
+   "problem": "There are three crowns in all; two were taken and one is still there.",
+   "fix": "Three crowns: two taken, one still there"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 number slip inside a misconception",
+   "quote": "lesser than the other three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "שלשה זירים הן"
+   },
+   "problem": "There are only three crowns, so the ark's has two others, not three.",
+   "fix": "lesser than the other two"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בית יד של בגדי כהונה נארגת בפני עצמה"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later generations or accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "מתיב רב אדא בר אהבה"
+   },
+   "problem": "No halachic ruling is stated; an objection is raised to Rav Dimi and is cut off unresolved (the topic's own resolution says so).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "which is a handbreadth, and covers the join of the ark-cover",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "תשעה כנגד גובה האמצעי"
+   },
+   "problem": "The English of Rashi 22 and 25 is exchanged: 22 says 'and a bit, nine corresponding to the middle ark's height'; 25 says 'which is a handbreadth and covers the join of the cover'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "and there is iniquity in him. 'Darta' - courtyard.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "היה עודף למעלה על עובי הכפורת"
+   },
+   "problem": "The English of Rashi 33 and 54 is exchanged.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en",
+    "rashi[91].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "in his place. And from where do we know that the priest anointed for war",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "שרוקמין במקום שחושבים"
+   },
+   "problem": "The English of Rashi 63 and 91 is exchanged.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072b-l46a].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 inaccurate added gloss",
+   "quote": "it also states they are <b>“work of a designer”</b> (Exodus 26:31). How can both descriptions be reconciled?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "מעשה רוקם מעשה חושב"
+   },
+   "problem": "Exodus 26:36 (the entrance screen, embroiderer) and 26:31 (the veil, designer) describe two different hangings, so they do not give one item two descriptions; the Hebrew poses no contradiction.",
+   "fix": "Say that one verse uses 'embroiderer's work' and another 'designer's work', without a contradiction about the same covers.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 100,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers in the shown English were checked from memory only.",
+  "Hebrew letters against a printed Vilna."
+ ]
+}

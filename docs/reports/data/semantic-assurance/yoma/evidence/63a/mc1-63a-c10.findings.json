@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-63a-c10",
+ "daf": "63a",
+ "pageReading": "L1-2: continuing Ravina from 62b, slaughtered outside before the Heichal doors opened, exempt. L3-9: does Rav Chisda accept hoil, given Pesach slaughtered outside (own sake exempt, not own sake liable, so unspecified exempt); answer: there uprooting is needed, here not. L9-10: Rabbah bar Shimi teaches both in Rabbah's name. L10-13: Rav Dimi, R. Yirmeya, R. Yochanan: exempt either way. L13-17: Rav Dimi asks R. Yirmeya; uprooting outside is not uprooting. L17-20: Ravin: liable either way. L20-30: mishnah on lacking time, Rav Chilkiya bar Tovi, objection and answer. L30-33: Rav Ashi liable, Rav Yirmeya of Difti exempt, against Rav Chilkiya. L33-35: the Master on the goats after the lots. L35-38: baraita quoting Lev 17:3-4, continues; L39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan, citing R. Yirmeya in the name of Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כי אתא רב דימי אמר ר' ירמיה אמר ר' יוחנן"
+   },
+   "problem": "Rav Dimi and R. Yochanan are exchanged throughout the topic. Rav Dimi is the one who came and reports R. Yirmeya in the name of R. Yochanan, and Rav Dimi is the one who asked R. Yirmeya; Ravin likewise reports in R. Yochanan's name.",
+   "fix": "Rav Dimi (and Ravin) report R. Yirmeya in the name of R. Yochanan; Rav Dimi asked R. Yirmeya; the exempt version is Rav Dimi's."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[2].answer",
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבה בר שימי מתני להו בדרבה וקשיא ליה דרבה אדרבה"
+   },
+   "problem": "Only two statements of Rav Chisda are at issue (Rashi on line 9: הני תרתי שמעתתא), and the previous amud's baraita concerns two goats, not three. The fields say three statements, three cases and three goats.",
+   "fix": "the two statements / the two cases / the two goats"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "unspecified, it is for its own sake and he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "הא סתמא לשמו הוא ופטור"
+   },
+   "problem": "The Hebrew says that when unspecified he is exempt, not liable.",
+   "fix": "unspecified, it is for its own sake and he is exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "התם בעי עקירה האי לא בעי"
+   },
+   "problem": "The lines state no halakhic bottom line; this is the Gemara's analytical distinction, presented as the accepted halakha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chilkiya bar Tovi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "שהקריבו חטאתם ואשמם בחוץ פטורין"
+   },
+   "problem": "These words are still the mishnah; Rav Chilkiya bar Tovi only begins on line 25.",
+   "fix": "Mishnah (cited by the Gemara)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "who, The Gemara states, says that uprooting done outside is called uprooting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "ופליגא דרב חלקיה בר טובי"
+   },
+   "problem": "The Gemara only says the view disagrees with Rav Chilkiya bar Tovi; the explanation that he holds uprooting outside is uprooting is Rashi's.",
+   "fix": "who, Rashi explains, says that uprooting done outside is called uprooting"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it validated it only when slaughtered inside and with an uprooting of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "דאמר רב חסדא פסח ששחטו בחוץ"
+   },
+   "problem": "This English belongs to another line; the line says Rav Chisda stated about a Pesach slaughtered outside.",
+   "fix": "that Rav Chisda said: a Pesach-offering that one slaughtered outside"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Rav Chisda stated about a Pesach-offering slaughtered outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לא הכשירו אלא בפנים ובעקירת"
+   },
+   "problem": "This English belongs to line 17; the line says Scripture validated it only inside and with uprooting.",
+   "fix": "it validated it only when slaughtered inside and with an uprooting of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Pesachim and the first chapter of Zevachim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "קרבנותיהם לסוף ספירת שבעה"
+   },
+   "problem": "This English belongs to line 56; the line says their offerings come at the end of the count of seven.",
+   "fix": "their offerings, at the end of the count of seven,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "their offerings, at the end of the count of seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "פסחים ובפ\"ק דזבחים"
+   },
+   "problem": "This English belongs to line 34; the line cites Pesachim and Zevachim chapter 1 and begins the comment on Rav Ashi.",
+   "fix": "Pesachim and in the first chapter of Zevachim. 'Rav Ashi teaches: liable' - regarding that which, when [Ravin] came"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he is exempt, since something like it is fit inside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "שלמים חייב שכן ראוי"
+   },
+   "problem": "The Hebrew says he is liable (חייב), not exempt.",
+   "fix": "a peace-offering, he is liable, since something like it is fit inside"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 167,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Previous amud beyond the context lines given"
+ ]
+}

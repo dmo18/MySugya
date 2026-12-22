@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-53a-c4",
+ "daf": "53a",
+ "pageReading": "Line 1: end of the Mishnah cited by Abaye on 52b (not to begin in front of you, lest you be burned). Lines 1-12: baraita, incense placed on the fire before the Lord, not prepared outside, against the Sadducees who use 'in a cloud'; Sages: that verse teaches the smoke-raiser; omitting it or a spice is death. Lines 12-19: objection from empty entry; Rav Sheshet: unwitting entry, deliberate burning; Rav Ashi: two portions. Lines 19-31: 'a verse for a verse?'; Rav Yosef (root added), Abaye from a baraita (leaf added), Rav Sheshet (Shiloh, eternal House), objected and restated (rest of year), Rav Ashi (mitzva/indispensable), Rava (punishment/warning). Lines 31-38: baraita of R. Eliezer, warning before and punishment after the death of the two sons; Rava's derivation; they died for ruling before Moses. Lines 38-49: leaving as entering, Solomon at Gibeon; priests, Levites, Israelites, student; R. Elazar and Rava. Line 50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Ashi: unwitting entry, deliberate burning. Rav Sheshet: two portions, one complete and one lacking.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "אמר רב ששת הכא במאי עסקינן"
+   },
+   "problem": "Rav Sheshet and Rav Ashi are exchanged: Rav Sheshet gives the case of unwitting entry and deliberate burning, Rav Ashi the case of two portions. The summary and the English shown say so too.",
+   "fix": "Rav Sheshet: unwitting entry, deliberate burning. Rav Ashi: deliberate about both, two portions, one complete and one lacking. Exchange the names in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "after the death of the three sons of Aaron",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אחרי מות שני בני אהרן"
+   },
+   "problem": "The verse quoted says two sons, not three (also \"divides the three\" and \"Aaron's three sons\").",
+   "fix": "'after the death of the two sons of Aaron' in each field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "the baraita accepts that, and R. Eliezer gives a different cause",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "קודם מיתת בני אהרן ת\"ל אחרי מות"
+   },
+   "problem": "The baraita rejects the possibility that both verses were said before the death; it does not accept it.",
+   "fix": "the baraita rejects that, and R. Eliezer gives a different cause."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Abaye, after citing a Mishnah about the root, adds the leaf",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "והא איפכא תניא דתניא"
+   },
+   "problem": "Abaye cites a baraita (תניא), not a Mishnah.",
+   "fix": "Abaye, after citing a baraita about the root, adds the leaf."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The source is found in the Mishnah about Solomon at Gibeon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר קרא ויבא שלמה לבמה"
+   },
+   "problem": "The source is a verse (II Chronicles 1:13), expounded by R. Yonatan, not a Mishnah.",
+   "fix": "The source is found in the verse about Solomon at Gibeon."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "רבא אמר חד לעונש וחד לאזהרה"
+   },
+   "problem": "The page states no halachic ruling here; several answers stand side by side.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שלא תתחיל מפניך שמא תכוה"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "[he is exempt to death]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "שנאמר ולא ימות שאם לא נתן"
+   },
+   "problem": "Rashi says that if he did not put it in he is liable to death; 'exempt' reverses this.",
+   "fix": "[he is liable to death]."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "that Moses made was there, and he used to go and offer there.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "או שחיסר. דכתיב הקטורת שלימה"
+   },
+   "problem": "The English belongs to Rashi 47; this line says 'Or if he omitted: since it is written the incense, complete'.",
+   "fix": "'Or if he omitted' - since it is written 'the incense', [meaning] complete"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "'Or if he omitted' - since it is written 'the incense'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "שעשה משה והיה הולך ומקריב שם"
+   },
+   "problem": "The English belongs to Rashi 8; this line says that Moses made (the altar) and he used to go and offer there.",
+   "fix": "that Moses made was there, and he used to go and offer there."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "but about an empty entry. 'It was taught: R. Elazar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "לאזהרה. ואל יבא כי בענן אזהרה"
+   },
+   "problem": "The English belongs to Rashi 31; this line says 'for warning: and he shall not come ... for in the cloud is the warning'.",
+   "fix": "for warning' - 'and he shall not come ... for in the cloud' is the warning;"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "for warning' - 'and he shall not come ... for in the cloud' is the warning;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "אלא אביאה ריקנית: תניא ר' אלעזר"
+   },
+   "problem": "The English belongs to Rashi 28; this line says 'but about an empty entry. It was taught: R. Elazar says'.",
+   "fix": "but about an empty entry. 'It was taught: R. Elazar [the Gemara reads: R. Eliezer]"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-053a-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "as the Tabernacle had not been built",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-053a-l35",
+    "quote": "ועדיין לא נראה"
+   },
+   "problem": "The reason 'the Tabernacle had not been built' is not in the Hebrew; Rashi only contrasts before their death with the day of their death, when God had already appeared.",
+   "fix": "Drop the clause about the Tabernacle.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Rashi Hebrew against a printed edition; verse numbering checked from memory only, not against an outside text"
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-56a-c1",
+ "daf": "56a",
+ "pageReading": "The amud opens in the middle of a declaration begun on 55b (two log are teruma, ten...). Line 1: ten are first tithe, nine are second tithe. Line 2: he redeems (meichel) and drinks at once; these are the words of Rabbi Meir. Line 3 is only the catchword 'Rabbi', leading to 56b, where the disputants are named. Nothing is decided on this amud. Rashi 1 to 5 is one comment on 'he redeems': second tithe is redeemed onto coins, because what he is able to put right he puts right, and he drinks from the mixture; when he has vessels he will separate the teruma and the tithe into them, relying on bereira to say that this was the teruma and he drank non-sacred wine. Rashi 6 is the catchword of the next amud. One unit, lines 1 to 2.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומיחל ושותה מיד דברי רבי מאיר"
+   },
+   "problem": "Neither the Gemara nor Rashi states a rule about doubts here. The statement in fact lets him drink at once, which is the opposite of a stringent treatment.",
+   "fix": "Delete the sentence.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara for Rashi)",
+   "quote": "as The Gemara states it he is drinking from a mixture",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "ושותה מן התערובת וכשיהיו לו כלים יפריש"
+   },
+   "problem": "The mixture, the vessels and the later separation are stated by Rashi (entries 2 to 4). The Gemara lines on this amud say only that he redeems and drinks at once.",
+   "fix": "as Rashi explains it he is drinking from a mixture whose teruma and tithe he will separate only when he has vessels.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: outside ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "דברי רבי מאיר"
+   },
+   "problem": "The Rambam appears nowhere on the page. The page gives only the statement of Rabbi Meir and no ruling, and the resolution field says the halacha is not decided here.",
+   "fix": "Delete the sentence.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added historical claim",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ומיחל ושותה מיד דברי רבי מאיר"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page speaks of later practice. It also presents one view as accepted, although the resolution field says nothing is decided.",
+   "fix": "Delete the sentence.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 (undecided statement given as the ruling); two parts of the screen contradict each other",
+   "quote": "The halacha follows this conclusion: Rabbi Meir says that he redeems and drinks at once.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ומיחל ושותה מיד דברי רבי מאיר"
+   },
+   "problem": "The page reports the statement of Rabbi Meir and never says that the halacha follows it. The resolution field says the amud does not decide this and that the passage continues, so under P3 the bottom line must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; contradicts the context lines of 55b",
+   "quote": "three log that I will separate are teruma",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שני לוגין שאני עתיד להפריש הרי הן תרומה"
+   },
+   "problem": "The Mishnah on 55b says two log, not three.",
+   "fix": "two log that I will separate are teruma",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: the English does not translate this printed line",
+   "quote": "on retroactive designation, and say: this was the teruma, and what he drank was non-sacred.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "שיש בידו לתקן יתקן ושותה מן"
+   },
+   "problem": "This is the English of Rashi line 5. Line 2 says that whatever he is able to put right he puts right, and he drinks from.",
+   "fix": "he has the ability to fix, he fixes; and he drinks from",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: the English does not translate this printed line; P1",
+   "quote": "Catchword: 'When it bursts' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "התערובת וכשיהיו לו כלים יפריש"
+   },
+   "problem": "Line 3 is part of the comment, not the catchword. The catchword is line 6. Line 3 says: the mixture, and when he has vessels he will separate.",
+   "fix": "the mixture. And when he has vessels, he will separate",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: the English does not translate this printed line",
+   "quote": "he has the ability to fix, he fixes; and he drinks from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אברירה ולומר זה היה התרומה והוא שתה חולין"
+   },
+   "problem": "This is the English of Rashi line 2. Line 5 says: on bereira, and to say this was the teruma and he drank non-sacred wine.",
+   "fix": "on retroactive designation, and say: this was the teruma, and what he drank was non-sacred.",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: the English does not translate this printed line; P1",
+   "quote": "the mixture. And when he has vessels, he will separate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "לכשיבקע"
+   },
+   "problem": "This is the English of Rashi line 3. Line 6 is only the catchword, the first Rashi word of the next amud.",
+   "fix": "Catchword: 'When it bursts' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "id": "F10"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 76,
+  "rashiLinesChecked": 6,
+  "segmentsChecked": 1
+ },
+ "notChecked": [
+  "The Gemara catchword on line 3 has no segment of its own in the packet, so the placement of the Rashi catchword (entry 6) could only be judged against the single segment available; not filed.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

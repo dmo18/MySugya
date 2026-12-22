@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-33b-c3",
+ "daf": "33b",
+ "pageReading": "Line 1: end of Rava's words from 33a: entering the Sanctuary one meets the altar first. Lines 1-5: baraita: table north and menorah south, each two and a half cubits from its wall, altar centered and drawn a little outward. Lines 5-7: why not in line with them? 'The menorah opposite the table' requires that these two see each other. Lines 7-9: Rava infers from Reish Lakish that passing over the arm phylactery for the head one is forbidden; go from arm to head. Lines 9-11: next items in the order: five lamps, blood of the daily offering, two lamps; why? Lines 11-20: Abaye: the logs' doubled 'in the morning' is not needed there, so one goes to the five lamps (three against two) and one to the blood (two against two, and what atones takes precedence). Lines 20-25: Rav Pappa: cast one to the clearing of the inner altar and one to the blood, so the blood precedes the five lamps. Lines 25-30: if so what separates the two tendings? Fine for Reish Lakish (to stir the courtyard), but not for R. Yochanan (divide into two mornings). Lines 30-34: Ravina to Rav Ashi: the logs' phrase is needed to put them before the second arrangement; reply: 'on it' and not on its fellow implies the fellow is already there. Lines 35-38: why five first: once begun he does most; why not six: 'lamps' are at least two. Lines 39-40: two lamps before incense by verse order. Lines 41-43: incense before limbs by a baraita, twice 'in the morning' before once. Lines 43-44: limbs before the meal-offering, baraita asks from where nothing precedes the morning daily offering. Line 45: catchword; the baraita's answer is on the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three and a half cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שתי אמות ומחצה"
+   },
+   "problem": "The baraita gives two and a half cubits for both the table and the menorah, not three and a half. The page summary and the shown English also say two and a half.",
+   "fix": "two and a half cubits"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three and a half cubits is the measure of a passage for three priests side by side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שתי אמות ומחצה שיעור דרך שני כהנים"
+   },
+   "problem": "Rashi says two and a half cubits is the width of a path for two priests side by side, not three.",
+   "fix": "Rashi: two and a half cubits is the measure of a passage for two priests side by side."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "we require that the three see each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+   },
+   "problem": "The verse and the requirement concern two objects, the menorah and the table. The altar is the thing that would block them, not a third party that must be seen.",
+   "fix": "we require that the two see each other"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (verse credited as Mishnah)",
+   "quote": "The question about the altar's place is answered from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כיון דכתיב ואת המנורה נכח השלחן"
+   },
+   "problem": "The answer is introduced by 'since it is written' and quotes a verse (Exodus 26:35). No Mishnah is cited.",
+   "fix": "The question about the altar's place is answered from the verse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "passing over the arm for the head phylactery is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "עבורי דרעא אטוטפתא אסור"
+   },
+   "problem": "Rava says it is forbidden. The step reverses his ruling and contradicts its own label and the topic's bottom line.",
+   "fix": "passing over the arm for the head phylactery is forbidden"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "שלא יהא דבר קודם לתמיד של שחר"
+   },
+   "problem": "The amud ends inside the baraita's question. Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+   },
+   "problem": "The lines give only Abaye's reason, that what atones takes precedence. They say nothing about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Abaye uses the doubled 'in the morning' of the two logs for both steps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים מאי איכא למימר"
+   },
+   "problem": "No line states that the halacha follows Abaye's derivation. The topic is analytical and its own resolution says it is open in part at the end of the amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[14].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (baraita credited as Mishnah)",
+   "quote": "The limbs before the meal-offering: a Mishnah begins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ואברים למנחה דתניא מניין שלא יהא דבר קודם"
+   },
+   "problem": "The source is introduced by the formula for a baraita. The step's own text calls it a baraita.",
+   "fix": "The limbs before the meal-offering: a baraita begins"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the stir of the walking of footsteps and the sound of the start of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "משוך כלפי מזרח קימעא: משוך מן הכותל. מרוחק מן הכותל צפוני"
+   },
+   "problem": "The English belongs to Rashi line 41. This line says the altar is drawn slightly east and begins the comment on the table's distance from the north wall.",
+   "fix": "is pulled slightly toward the east. Removed from the wall - distanced from the north wall"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is pulled slightly toward the east. Removed from the wall - distanced from the north wall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הרגש מהלך פסיעות וקול תחילת"
+   },
+   "problem": "The English belongs to Rashi line 2. This line speaks of the stir of footsteps and the sound of services starting.",
+   "fix": "the stir of the walking of footsteps and the sound of the start of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "[groups of] lamps, for two mornings; these should precede one service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "מערכות של לחם הפנים בשבת ומצוותו לסדרן ולסלקן יחד וארבעה"
+   },
+   "problem": "The English belongs to Rashi line 47. This line is about the showbread arrangements on Shabbat and the four priests.",
+   "fix": "arrangements of showbread on Shabbat, whose mitzva is to arrange and clear them together, with four priests"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "arrangements of showbread on Shabbat, whose mitzva is to arrange and clear them together, with four priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "נרות לשני בקרים אלו יקדמו לעבודה"
+   },
+   "problem": "The English belongs to Rashi line 4. This line explains R. Yochanan: the lamps are divided into two mornings, so that these precede a service.",
+   "fix": "[groups of] lamps, for two mornings; these should precede one service"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 (reversed)",
+   "quote": "for the sake of the head phylactery is permitted, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "בשביל תפילין של ראש אסור דהא"
+   },
+   "problem": "Rashi says it is forbidden, since he meets the arm first. The English says the opposite.",
+   "fix": "for the sake of the head phylactery is forbidden, since"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-033b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold word not in the Hebrew",
+   "quote": "<b>precedes</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-033b-l41",
+    "quote": "וּקְטוֹרֶת לְאֵבָרִים"
+   },
+   "problem": "The Hebrew here is elliptical and has no verb, yet 'precedes' is in bold as a translated word. The meaning is right, since it carries over from the line before.",
+   "fix": "precedes, without bold",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 174,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna: no print in the packet.",
+  "Whether the related topics on 33a and 34a fit: their write-ups are not in the packet.",
+  "argumentFlow speaker fields: this packet's steps have none; speakers were checked in labels and texts.",
+  "Verse citations were checked from memory, since no Bible text is in the packet."
+ ]
+}

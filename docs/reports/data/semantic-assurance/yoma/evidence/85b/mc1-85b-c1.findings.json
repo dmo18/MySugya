@@ -1,0 +1,343 @@
+{
+ "reviewId": "mc1-85b-c1",
+ "daf": "85b",
+ "pageReading": "Lines 1-4: end of the statement of Rabba bar bar Chana in R. Yochanan's name begun on 85a (to save a life, even from on top of the altar), then R. Akiva's a fortiori: the man's words are of doubtful substance, the service overrides Shabbat, so saving life does. 4-7 R. Elazar: circumcision, one of 248 limbs. 7-9 R. Yosei son of R. Yehuda: 'but' limits. 9-11 R. Yonatan ben Yosef: Shabbat is given to you. 11-14 R. Shimon ben Menasya: desecrate one to keep many. 14-15 Rav Yehuda in Shmuel's name: live by them. 15-22 Rava: all have a refutation but Shmuel's; R. Yishmael's may be as Rava explained the burglar, R. Akiva's as Abaye's pair of rabbis; all show certain and not doubtful danger. 22-23 Ravina, or some say Rav Nachman bar Yitzchak: one sharp peppercorn. 23-33 Mishnah: what atones; one who plans to sin; between man and God or fellow; R. Elazar ben Azarya's exposition; R. Akiva's praise. 33-36 Gemara: suspended guilt-offering, two answers. 36-41 with repentance: not like Rabbi? Three exceptions; answer: even Rabbi. 41-44 a negative commandment atoned, a positive one needed? Rav Yehuda: linked to a positive one; then a full one, no? A contradicting source begins and is cut off; 45 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "נענה רבי אלעזר ואמר ומה מילה"
+   },
+   "problem": "The argument from circumcision is Rabbi Elazar's. Rav Nachman bar Yitzchak appears only at line 22, as the alternative speaker of the peppercorn saying. The page summary correctly names R. Elazar, so the screen also contradicts itself.",
+   "fix": "R. Elazar"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina, or some say R. Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "אמר רבינא ואיתימא רב נחמן בר יצחק"
+   },
+   "problem": "The alternative attribution of the peppercorn saying is Rav Nachman bar Yitzchak, not R. Elazar.",
+   "fix": "Ravina, or some say Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, added ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ודשמואל ודאי לית ליה פירכא"
+   },
+   "problem": "The page says only that Shmuel's proof has no refutation. It states no halachic ruling and never says the halacha follows it; the field turns an evaluation of proofs into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers ... answered in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "הנך מכפרי כפרה גמורה אשם תלוי אינו מכפר כפרה גמורה אי נמי הנך אין אחר מכפר כפרתן"
+   },
+   "problem": "The Gemara gives two answers, joined by one 'alternatively'. The fields say three though they list two, and the page summary says two.",
+   "fix": "two answers; answered in two ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "nothing else makes the atonement of the first three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "הנך אין אחר מכפר כפרתן"
+   },
+   "problem": "'Those' are two offerings, the sin-offering and the definite guilt-offering, not three.",
+   "fix": "nothing else makes the atonement of the first two"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "חטאת ואשם ודאי מכפרין מיתה ויוהכ מכפרין עם התשובה"
+   },
+   "problem": "Nothing on the page speaks of later generations or accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "דרש ר אלעזר בן עזריה מכל חטאתיכם"
+   },
+   "problem": "The exposition is R. Elazar ben Azarya's, within the Mishnah, before the Gemara begins on line 33. The step text 'He expounded' is left without its subject.",
+   "fix": "R. Elazar ben Azarya"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita says that for the severe ones it suspends",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "ועל החמורות הוא תולה עד שיבא"
+   },
+   "problem": "This statement is in the Mishnah (opened by the heading on line 23), not in a baraita.",
+   "fix": "The Mishnah says that for the severe ones it suspends until Yom Kippur comes and atones."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "as a mikveh purifies the pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מה מקוה מטהר את הטמאים"
+   },
+   "problem": "The mikveh purifies the impure, not the pure.",
+   "fix": "as a mikveh purifies the impure"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "since they are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לפי שחייבין עליה כרת לאחר זמן"
+   },
+   "problem": "Rashi says one is liable to karet over circumcision after its time; the English says exempt.",
+   "fix": "since they are liable"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line translated",
+   "quote": "since he comes to kill you, rise early and kill him first.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "אתא דמימר אמר כי קאי לאפאי"
+   },
+   "problem": "The English belongs to line 15. This line says the thief came thinking: if he stands before me.",
+   "fix": "he came, thinking: if he stands before me,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line translated",
+   "quote": "he came, thinking: if he stands before me,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "אחרי שבא להורגך השכם להורגו"
+   },
+   "problem": "The English belongs to line 12. This line is the Torah's instruction about one who comes to kill you.",
+   "fix": "since he comes to kill you, rise early and kill him first."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line translated",
+   "quote": "'violate for his sake' so that he will keep, for certain, many",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "נפש מחללין אבל ספק לא שמעינן"
+   },
+   "problem": "The English belongs to line 33. This line says that we override for danger to life but have not heard it for a doubt.",
+   "fix": "danger to life we override, but for a mere doubt we have not heard"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line translated",
+   "quote": "danger to life we override, but for a mere doubt we have not heard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "חלל עליו כדי שישמור ודאי שבתות"
+   },
+   "problem": "The English belongs to line 28. This line quotes 'desecrate for him' so that he will certainly keep many Shabbatot.",
+   "fix": "'violate for his sake' so that he will keep, for certain, many"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-085b-l36].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi",
+   "quote": "and denying the Holy One, Blessed be He;",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-085b-l36",
+    "quote": "חוץ מפורק עול ומגלה פנים בתורה ומיפר ברית בשר"
+   },
+   "problem": "The unbolded gloss adds denying God as a separate, fourth exception. The baraita lists three, and Rashi (54 to 55) explains throwing off the yoke itself as denying the Holy One. The topic's own misconception 2 calls this reading a mistake, so the screen contradicts itself.",
+   "fix": "with the exception of rejecting the yoke, i.e., denying the Holy One, Blessed be He; and interpreting ..."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-085b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail in an added gloss",
+   "quote": "If the accused says he has a witness in his favor,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ואמר יש לי זכות ללמד על עצמי"
+   },
+   "problem": "Rashi describes the condemned man saying he himself has an argument for his own defense, not that he has a witness.",
+   "fix": "If the accused says he has an argument in his own favor,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 495,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's outside references (Sanhedrin 43a, Keritot 25b and 26b, Tosefta Shabbat, Shevuot) were not looked up; only their form was compared with the printed line.",
+  "The Hebrew letters were not compared with a printed Vilna page.",
+  "writeupFieldsChecked counts every authored string, ids and source link strings included."
+ ]
+}

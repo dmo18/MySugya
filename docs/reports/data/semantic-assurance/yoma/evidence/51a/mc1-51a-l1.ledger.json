@@ -1,0 +1,4230 @@
+{
+ "module": "yoma",
+ "daf": "51a",
+ "candidateFingerprint": "8145835799fc705ab26af853eb36f1db12c516b25b5f2ded126ae170a33db71e",
+ "topics": [
+  {
+   "sugyaId": "yoma-051a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 9
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "50b",
+    "startVilnaLine": 14,
+    "endVilnaLine": 36,
+    "justification": "The topic opens mid-proof at line 1: the baraita, the Rav Sheshet answer and the start of the firstborn proof stand on 50b lines 14-36; used only for background prerequisites."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared every authored field with lines 1-9 and Rashi 1-22; no leftover earlier wording found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Gemara, Rashi, Rav Sheshet, Rav Huna, Rava and tanna attributions against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker names across steps, quiz and learning fields against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, aha, anchor and visuals for conclusions differing from lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and summary claim nothing decided beyond lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields against 51b opening lines; only lines 1-9 and Rashi 1-22 content used."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was matched to a Hebrew quote from lines 1-9 and Rashi 1-22 or a marked 50b background line."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, consistent with no stated ruling in lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read page summary and title fields against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read both misconceptions and corrections against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related link points to the other 51a topic only, checked against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizable element prose against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line numbers against lines 1-9 and Rashi 1-22."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked source refs fall inside the topic range covering lines 1-9 and Rashi 1-22."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A substitute. The Gemara calls it one category; Rashi: all substitutes are equal in all the matters taught here.",
+     "claims": [
+      {
+       "claim": "Gemara: substitute is one category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      },
+      {
+       "claim": "Rashi: all substitutes equal in the matters taught",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "כל התמורות שוות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "תְּמוּרָה",
+     "claims": [
+      {
+       "claim": "term temura on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "temura",
+     "claims": [
+      {
+       "claim": "transliterates temura",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A firstborn animal. Rashi: its sanctity is from the womb, whether unblemished or blemished, and it has no redemption.",
+     "claims": [
+      {
+       "claim": "a firstborn animal, sanctity from the womb, blemished or not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "קדושתו מרחם בין תם בין בעל מום"
+       }
+      },
+      {
+       "claim": "no redemption",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואין לו שום פדיון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "בְּכוֹר",
+     "claims": [
+      {
+       "claim": "term bechor on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "bechor",
+     "claims": [
+      {
+       "claim": "transliterates bechor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Here, the animal tithe (Rashi). It takes effect even on a permanently blemished animal and does not become non-sacred to be shorn and worked.",
+     "claims": [
+      {
+       "claim": "here the animal tithe (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ובמעשר בהמה נמי"
+       }
+      },
+      {
+       "claim": "takes effect on permanently blemished animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "does not become non-sacred to be shorn and worked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואין יוצאין לחולין ליגזז וליעבד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מַעֲשֵׂר",
+     "claims": [
+      {
+       "claim": "term maaser on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "ma'aser",
+     "claims": [
+      {
+       "claim": "transliterates maaser",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The second Pesach, which does not come in a gathering. In the baraita the first tanna says it overrides Shabbat but not impurity; R. Yehuda says it overrides impurity too.",
+     "claims": [
+      {
+       "claim": "second Pesach does not come in a gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "first tanna: overrides Shabbat not impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: impurity too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "פֶּסַח שֵׁנִי",
+     "claims": [
+      {
+       "claim": "term Pesach sheni on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונוקמיה בפסח שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "Pesach sheni",
+     "claims": [
+      {
+       "claim": "transliterates Pesach sheni",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונוקמיה בפסח שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "The festival offering that the tanna calls a communal offering, while he calls the Paschal offering an individual offering.",
+     "claims": [
+      {
+       "claim": "tanna calls chagigah communal and Pesach individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ותנא מ\"ש פסח דקרי ליה קרבן יחיד ומ\"ש חגיגה דקרי לה קרבן ציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "חֲגִיגָה",
+     "claims": [
+      {
+       "claim": "term chagigah on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "חגיגה דקרי לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "chagigah",
+     "claims": [
+      {
+       "claim": "transliterates chagigah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "חגיגה דקרי לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "A gathering. Rashi: on the festivals.",
+     "claims": [
+      {
+       "claim": "a gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דאתי בכנופיא"
+       }
+      },
+      {
+       "claim": "Rashi: on the festivals",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בכנופיא. ברגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "כְּנוּפְיָא",
+     "claims": [
+      {
+       "claim": "term kenufya on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דאתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "kenufya",
+     "claims": [
+      {
+       "claim": "transliterates kenufya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דאתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the Gemara showing that the word 'offering' in the teaching under discussion is not meant as a category: a firstborn and an animal tithe also take effect on a permanently blemished animal and do not go out to non-sacred status to be shorn and worked. 'Substitute' is a single category, but among offerings there are the firstborn and the tithe. The Gemara then asks why Rav Sheshet, who set the teaching as Aaron's ram, did not set it as the Paschal offering, and answers that he holds one may not slaughter the Paschal offering for an individual. The second Pesach is suggested and turned away: does it override ritual impurity? Rav Huna son of Rav Yehoshua then asks Rava why the tanna calls the Paschal offering an individual offering and the chagigah a communal offering, when both come in a gathering. The answer is that there is the second Pesach, which does not come in a gathering. If so, it should override Shabbat and impurity! Yes, like the one who says it does. A baraita brings the dispute: the first tanna says the second Pesach overrides Shabbat but not impurity, and R. Yehuda says it overrides impurity too. The Gemara gives a reason for each side and does not decide between them.",
+     "claims": [
+      {
+       "claim": "'offering' not meant as category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      },
+      {
+       "claim": "firstborn and tithe take effect on blemished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "do not go out to be shorn and worked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואין יוצאין לחולין ליגזז וליעבד"
+       }
+      },
+      {
+       "claim": "substitute one category; offerings have firstborn and tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא זבח איכא בכור ואיכא מעשר"
+       }
+      },
+      {
+       "claim": "asks why Rav Sheshet (Aaron's ram) not Paschal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "ולרב ששת אדמוקים לה באילו של אהרן לוקמה בפסח"
+       }
+      },
+      {
+       "claim": "he holds Pesach not slaughtered for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "second Pesach suggested and turned away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ונוקמיה בפסח שני מי דחי טומאה"
+       }
+      },
+      {
+       "claim": "Rav Huna asks Rava about the two names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+       }
+      },
+      {
+       "claim": "both come in a gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "second Pesach does not come in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "if so it should override",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אם כן יהא דוחה את השבת ואת הטומאה"
+       }
+      },
+      {
+       "claim": "yes, like the one who says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר ליה אין כמאן דאמר דחי"
+       }
+      },
+      {
+       "claim": "first tanna: Shabbat not impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: impurity too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "reason for first tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו ויעשה בטומאה"
+       }
+      },
+      {
+       "claim": "reason for R. Yehuda, undecided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ורבי יהודה אמר לך אמר קרא ככל חקת הפסח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l01].label",
+     "class": "SEMANTIC",
+     "value": "Firstborn and tithe: 'offering' is not taught as a category",
+     "claims": [
+      {
+       "claim": "firstborn and tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "offering not taught as category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l01].text",
+     "class": "SEMANTIC",
+     "value": "A firstborn and a tithe take effect on a permanently blemished animal and do not go out to non-sacred status to be shorn and worked. Rather, the category 'offering' is not what is taught. Rashi: the tanna took one offering for his statement. Rashi also brings verses: a firstborn's sanctity is from the womb, blemished or not, and it is not redeemed (Numbers 18); of the tithe it says 'he shall not inspect between good and bad' and 'it shall not be redeemed' (Leviticus 27).",
+     "claims": [
+      {
+       "claim": "take effect on blemished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "do not go out to be shorn and worked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואין יוצאין לחולין ליגזז וליעבד"
+       }
+      },
+      {
+       "claim": "category offering not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      },
+      {
+       "claim": "Rashi: tanna took one offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא בחד זבחא"
+       }
+      },
+      {
+       "claim": "Rashi: for his statement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "נקט למילתיה וקאמר"
+       }
+      },
+      {
+       "claim": "firstborn sanctity from womb, blemished or not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "קדושתו מרחם בין תם בין בעל מום"
+       }
+      },
+      {
+       "claim": "not redeemed, Numbers 18",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אך בכור שור לא תפדה"
+       }
+      },
+      {
+       "claim": "tithe: shall not inspect",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לא יבקר בין טוב לרע"
+       }
+      },
+      {
+       "claim": "shall not be redeemed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא יגאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l01].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proof fits because lines 1-3 close the demonstration from the firstborn and tithe that offering is not meant as a category."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l03].label",
+     "class": "SEMANTIC",
+     "value": "Why is 'substitute' different?",
+     "claims": [
+      {
+       "claim": "asks why substitute differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומאי שנא תמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l03].text",
+     "class": "SEMANTIC",
+     "value": "And what is different? Rashi: why should the tanna state his matter in two ways?",
+     "claims": [
+      {
+       "claim": "what is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומאי שנא תמורה"
+       }
+      },
+      {
+       "claim": "Rashi: state matter in two ways",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "דלינקוט תנא מילתיה"
+       }
+      },
+      {
+       "claim": "two ways",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "בתרי גווני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l03].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because line 3 asks what is different between substitute and offering."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l03b].label",
+     "class": "SEMANTIC",
+     "value": "Substitute is one category; offerings include the firstborn and the tithe",
+     "claims": [
+      {
+       "claim": "substitute one category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      },
+      {
+       "claim": "offerings include firstborn and tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זבח איכא בכור ואיכא מעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l03b].text",
+     "class": "SEMANTIC",
+     "value": "Substitute is one category; as for offering, there is the firstborn and there is the tithe. Rashi: all substitutes are equal in everything taught here, but the tanna could not teach the category 'offering', since he taught shearing and work, of which he could not say 'this is not so' for the category 'offering' when there are the firstborn and the tithe.",
+     "claims": [
+      {
+       "claim": "substitute one category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      },
+      {
+       "claim": "there is firstborn and tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זבח איכא בכור ואיכא מעשר"
+       }
+      },
+      {
+       "claim": "Rashi: substitutes equal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "כל התמורות שוות"
+       }
+      },
+      {
+       "claim": "could not teach category offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מצי למיתני שם דהא קתני גיזה"
+       }
+      },
+      {
+       "claim": "shearing and work could not say not so",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ועבודה דלא מצי למימר מה שאין כן"
+       }
+      },
+      {
+       "claim": "since firstborn and tithe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דהא איכא בכור ומעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l03b].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because lines 3-4 reply that substitute is one category while offerings include firstborn and tithe."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l04].label",
+     "class": "SEMANTIC",
+     "value": "Against Rav Sheshet: let him choose the Paschal offering",
+     "claims": [
+      {
+       "claim": "against Rav Sheshet choose Paschal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "ולרב ששת אדמוקים לה באילו של אהרן לוקמה בפסח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l04].text",
+     "class": "SEMANTIC",
+     "value": "And for Rav Sheshet: rather than setting it as Aaron's ram, let him set it as the Paschal offering, which overrides Shabbat and impurity and makes a substitute, since it is an individual offering.",
+     "claims": [
+      {
+       "claim": "rather than Aaron's ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולרב ששת אדמוקים לה באילו של אהרן"
+       }
+      },
+      {
+       "claim": "set it as Paschal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "לוקמה בפסח"
+       }
+      },
+      {
+       "claim": "overrides Shabbat and impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דדוחה את השבת ואת הטומאה"
+       }
+      },
+      {
+       "claim": "makes substitute as individual offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועושה תמורה דקרבן יחיד הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l04].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because lines 4-7 object to Rav Sheshet that he could have chosen the Paschal offering."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l07].label",
+     "class": "SEMANTIC",
+     "value": "Rav Sheshet holds it is not slaughtered for an individual",
+     "claims": [
+      {
+       "claim": "he holds not slaughtered for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l07].text",
+     "class": "SEMANTIC",
+     "value": "He holds: one may not slaughter the Paschal offering for an individual. Rashi: like R. Yehuda, who says so in Pesachim; and since it does not come without partnership, it does not make a substitute.",
+     "claims": [
+      {
+       "claim": "may not slaughter for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "like R. Yehuda in Pesachim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כר' יהודה דאמר הכי במסכת פסחים"
+       }
+      },
+      {
+       "claim": "not without partnership",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "וכיון דאינו בא בלא"
+       }
+      },
+      {
+       "claim": "no substitute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "שותפות אין עושה תמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l07].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because lines 7-8 give Rav Sheshet's reason against the Paschal offering."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l08].label",
+     "class": "SEMANTIC",
+     "value": "Then let him choose the second Pesach",
+     "claims": [
+      {
+       "claim": "choose second Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונוקמיה בפסח שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l08].text",
+     "class": "SEMANTIC",
+     "value": "And let him set it as the second Pesach!",
+     "claims": [
+      {
+       "claim": "set it as second Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונוקמיה בפסח שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l08].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because line 8 presses a second alternative, the second Pesach."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l08b].label",
+     "class": "SEMANTIC",
+     "value": "Does the second Pesach override impurity?",
+     "claims": [
+      {
+       "claim": "does it override impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מי דחי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l08b].text",
+     "class": "SEMANTIC",
+     "value": "Does it override impurity? Rashi: there is an opinion further on in this discussion that it does not override it.",
+     "claims": [
+      {
+       "claim": "does it override impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מי דחי טומאה"
+       }
+      },
+      {
+       "claim": "Rashi: an opinion later",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "איכא למאן דאמר לקמן"
+       }
+      },
+      {
+       "claim": "that it does not override",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בשמעתין דלא דחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l08b].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because the rhetorical question on line 9 rejects the second Pesach suggestion."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced fits since lines 1-9 need the background from 50b and two layered alternatives with Rashi."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the offering meant must override Shabbat and impurity and also make a substitute, why did Rav Sheshet not say it is the Paschal offering?",
+     "claims": [
+      {
+       "claim": "must override Shabbat and impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דדוחה את השבת ואת הטומאה"
+       }
+      },
+      {
+       "claim": "make a substitute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועושה תמורה דקרבן יחיד הוא"
+       }
+      },
+      {
+       "claim": "why not Paschal per Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "לוקמה בפסח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Which offering is meant: not the whole category, and why Rav Sheshet did not choose the Paschal offering",
+     "claims": [
+      {
+       "claim": "not the whole category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      },
+      {
+       "claim": "why Rav Sheshet did not choose Paschal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A firstborn and an animal tithe take effect on a permanently blemished animal and do not go out to non-sacred status to be shorn and worked. So the teaching does not use 'offering' as a category; Rashi: the tanna spoke of one particular offering. Why is 'substitute' different? Substitute is one category, while among offerings there are the firstborn and the tithe. The Gemara then asks about Rav Sheshet, who set the teaching as Aaron's ram: let him set it as the Paschal offering, which overrides Shabbat and impurity and makes a substitute, since it is an individual offering. He holds that one may not slaughter the Paschal offering for an individual. Then let him set it as the second Pesach! Does that override impurity?",
+     "claims": [
+      {
+       "claim": "take effect on blemished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "do not go out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואין יוצאין לחולין ליגזז וליעבד"
+       }
+      },
+      {
+       "claim": "offering not category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      },
+      {
+       "claim": "Rashi: one particular offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא בחד זבחא"
+       }
+      },
+      {
+       "claim": "why substitute different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומאי שנא תמורה"
+       }
+      },
+      {
+       "claim": "one category; firstborn and tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא זבח איכא בכור ואיכא מעשר"
+       }
+      },
+      {
+       "claim": "asks Rav Sheshet re Aaron's ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולרב ששת אדמוקים לה באילו של אהרן"
+       }
+      },
+      {
+       "claim": "Paschal overrides and substitutes as individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "דדוחה את השבת ואת הטומאה ועושה תמורה"
+       }
+      },
+      {
+       "claim": "he holds not slaughtered for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "set it as second Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונוקמיה בפסח שני"
+       }
+      },
+      {
+       "claim": "does it override impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מי דחי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "'Offering' as a category name; the Gemara says this is not what is taught.",
+     "claims": [
+      {
+       "claim": "offering as category is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "שֵׁם זֶבַח",
+     "claims": [
+      {
+       "claim": "term shem zevach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא שם זבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "shem zevach",
+     "claims": [
+      {
+       "claim": "transliterates shem zevach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא שם זבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A permanently blemished animal; the firstborn and the tithe take effect even on it.",
+     "claims": [
+      {
+       "claim": "permanently blemished, firstborn and tithe take effect",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "בַּעַל מוּם קָבוּעַ",
+     "claims": [
+      {
+       "claim": "term baal mum kavua",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בעל מום קבוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "ba'al mum kavua",
+     "claims": [
+      {
+       "claim": "transliterates baal mum kavua",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בעל מום קבוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Paschal offering is proposed as an individual offering, and the answer turns on exactly that point: Rav Sheshet holds it is not slaughtered for an individual. Rashi adds the result: it always involves partnership, so it does not make a substitute.",
+     "claims": [
+      {
+       "claim": "Paschal proposed as individual offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועושה תמורה דקרבן יחיד הוא"
+       }
+      },
+      {
+       "claim": "answer: not slaughtered for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "Rashi: partnership, no substitute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "שותפות אין עושה תמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara points to the firstborn and the tithe: they too take effect on a permanently blemished animal and do not go out to be shorn and worked. Rashi: so the tanna could not say of the category 'offering' that this is not so for it. Then it defends Rav Sheshet's choice of Aaron's ram: he holds that the Paschal offering is not slaughtered for an individual (Rashi: since it does not come without partnership, it does not make a substitute), and the second Pesach is met with the question whether it overrides impurity.",
+     "claims": [
+      {
+       "claim": "firstborn and tithe take effect",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "do not go out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואין יוצאין לחולין ליגזז וליעבד"
+       }
+      },
+      {
+       "claim": "Rashi: could not say not so for category",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ועבודה דלא מצי למימר מה שאין כן"
+       }
+      },
+      {
+       "claim": "because firstborn and tithe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דהא איכא בכור ומעשר"
+       }
+      },
+      {
+       "claim": "Aaron's ram defended: not for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "Rashi: no partnership no substitute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "שותפות אין עושה תמורה"
+       }
+      },
+      {
+       "claim": "second Pesach met with question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מי דחי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "'Substitute' is taken as a category, so one would expect 'offering' to be a category too. And once one particular offering is meant, the Paschal offering seems to fit: it overrides Shabbat and impurity and makes a substitute.",
+     "claims": [
+      {
+       "claim": "substitute taken as category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      },
+      {
+       "claim": "expect offering as category too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומאי שנא תמורה"
+       }
+      },
+      {
+       "claim": "Paschal seems to fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "לוקמה בפסח"
+       }
+      },
+      {
+       "claim": "overrides and makes substitute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "דדוחה את השבת ואת הטומאה ועושה תמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does 'offering' in this teaching mean offerings as a category or one particular offering, and why does Rav Sheshet not say it is the Paschal offering or the second Pesach?",
+     "claims": [
+      {
+       "claim": "offering category or particular",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      },
+      {
+       "claim": "why not Paschal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "לוקמה בפסח"
+       }
+      },
+      {
+       "claim": "or second Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונוקמיה בפסח שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take 'does it override impurity?' as a request for information. It is the Gemara's reply to the suggestion of the second Pesach. Rashi: there is an opinion further on in this discussion that it does not override it.",
+     "claims": [
+      {
+       "claim": "does it override is reply to suggestion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ונוקמיה בפסח שני מי דחי טומאה"
+       }
+      },
+      {
+       "claim": "Rashi: opinion later that it does not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "איכא למאן דאמר לקמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Substitute: one category. Offering: there is a firstborn and there is a tithe. Rav Sheshet: not the Paschal offering (not slaughtered for an individual), not the second Pesach (does it override impurity?).",
+     "claims": [
+      {
+       "claim": "substitute one category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      },
+      {
+       "claim": "firstborn and tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זבח איכא בכור ואיכא מעשר"
+       }
+      },
+      {
+       "claim": "not Paschal: not for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "not second Pesach: override question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מי דחי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes that 'offering' is not taught as a category, and it answers both suggestions raised against Rav Sheshet: the Paschal offering, because he holds one may not slaughter it for an individual, and the second Pesach, with 'does it override impurity?'",
+     "claims": [
+      {
+       "claim": "offering not taught as category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      },
+      {
+       "claim": "Paschal answered: not for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "second Pesach answered by question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מי דחי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this teaching 'substitute' is one category, but 'offering' is not, because the firstborn and the tithe share what is said of the substitute: they take effect on a permanently blemished animal and do not go out to be shorn and worked.",
+     "claims": [
+      {
+       "claim": "substitute one category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      },
+      {
+       "claim": "offering is not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      },
+      {
+       "claim": "firstborn and tithe take effect",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "do not go out to be shorn and worked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואין יוצאין לחולין ליגזז וליעבד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits since lines 1-4 draw a distinction between a category and a particular case, not a ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says the category 'offering' is not what is taught, because the firstborn and the tithe also take effect on a permanently blemished animal and do not go out to be shorn and worked. Substitute is one category.",
+     "claims": [
+      {
+       "claim": "category offering not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      },
+      {
+       "claim": "firstborn and tithe take effect",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "do not go out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואין יוצאין לחולין ליגזז וליעבד"
+       }
+      },
+      {
+       "claim": "substitute one category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The word 'offering' in this teaching covers every kind of offering, just as 'substitute' covers every substitute.",
+     "claims": [
+      {
+       "claim": "offering does not cover every kind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that it does override them. The reason given is that Rav Sheshet holds one may not slaughter the Paschal offering for an individual (Rashi: so it does not make a substitute).",
+     "claims": [
+      {
+       "claim": "it does override them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דדוחה את השבת ואת הטומאה"
+       }
+      },
+      {
+       "claim": "Rav Sheshet: not for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "Rashi: no substitute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "שותפות אין עושה תמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Sheshet passes over the Paschal offering because it does not override Shabbat and impurity.",
+     "claims": [
+      {
+       "claim": "Paschal does override (misconception refuted)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דדוחה את השבת ואת הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 50b: the Gemara is discussing a teaching that compares an offering and its substitute. An offering applies to an individual as to the community, overrides Shabbat and impurity, and makes a substitute, which is not so of a substitute; a substitute takes effect on a permanently blemished animal and does not go out to non-sacred status to be shorn and worked, which is not so of an offering.",
+     "claims": [
+      {
+       "claim": "teaching compares offering and substitute",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ת\"ש חומר בזבח מבתמורה וחומר בתמורה מבזבח"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "offering: individual as community",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "שהזבח נוהג ביחיד כבצבור"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "overrides Shabbat impurity, makes substitute, unlike substitute",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "ודוחה את השבת ואת הטומאה ועושה תמורה מה שאין כן בתמורה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "substitute on blemished, not out to be shorn and worked, unlike offering",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         19,
+         21
+        ],
+        "quote": "שהתמורה חלה על בעל מום קבוע ואינה יוצאה לחולין ליגזז וליעבד משא\"כ בזבח"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background from 50b: the Gemara asks which offering is meant and suggests the High Priest's bull; Rav Sheshet says it is Aaron's ram. The Gemara answers that it may still be the bull, with 'substitute' meant as a category. It asks whether 'offering' is then a category too, says it is not, and begins the proof from the firstborn that ends at the top of 51a.",
+     "claims": [
+      {
+       "claim": "asks which offering, High Priest bull",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "האי זבח היכי דמי"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "bull suggested",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אלא לאו דפר ודוחה את השבת"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav Sheshet: Aaron's ram",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמר רב ששת לא באילו של אהרן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "may still be bull, substitute as category",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "לא לעולם פרו ומאי תמורה שם תמורה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "asks whether offering category too, says not",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אי הכי זבח נמי שם זבח שם זבח לא קתני"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "proof from firstborn begins",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "והא איכא בכור"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "They too take effect on a permanently blemished animal and do not go out to non-sacred status to be shorn and worked. Rashi: so the tanna could not say of the category 'offering' that this is not so for it.",
+     "claims": [
+      {
+       "claim": "take effect on blemished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכור ומעשר דחלין על בעל מום קבוע"
+       }
+      },
+      {
+       "claim": "do not go out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואין יוצאין לחולין ליגזז וליעבד"
+       }
+      },
+      {
+       "claim": "Rashi: could not say not so",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ועבודה דלא מצי למימר מה שאין כן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How do the firstborn and the tithe show that 'offering' is not taught here as a category?",
+     "claims": [
+      {
+       "claim": "firstborn and tithe show offering not category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זבח איכא בכור ואיכא מעשר"
+       }
+      },
+      {
+       "claim": "not taught as category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אלא שם זבח לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "He holds that one may not slaughter the Paschal offering for an individual. Rashi: since it does not come without partnership, it does not make a substitute.",
+     "claims": [
+      {
+       "claim": "not for individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "Rashi: partnership",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "וכיון דאינו בא בלא"
+       }
+      },
+      {
+       "claim": "no substitute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "שותפות אין עושה תמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does Rav Sheshet not set the teaching as the Paschal offering, which overrides Shabbat and impurity?",
+     "claims": [
+      {
+       "claim": "why not Paschal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "לוקמה בפסח"
+       }
+      },
+      {
+       "claim": "which overrides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דדוחה את השבת ואת הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Substitute as one category beside offering, which includes the firstborn and the tithe",
+     "claims": [
+      {
+       "claim": "substitute one category",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "שם תמורה אחת היא"
+       }
+      },
+      {
+       "claim": "offering includes firstborn and tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זבח איכא בכור ואיכא מעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits because it sets the single substitute category against the divided offerings of lines 3-4."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two offerings suggested to Rav Sheshet in place of Aaron's ram, each with the reply: the Paschal offering (he holds it is not slaughtered for an individual) and the second Pesach (does it override impurity?)",
+     "claims": [
+      {
+       "claim": "two suggestions in place of Aaron's ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולרב ששת אדמוקים לה באילו של אהרן"
+       }
+      },
+      {
+       "claim": "Paschal reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "קסבר אין שוחטין הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "second Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ונוקמיה בפסח שני"
+       }
+      },
+      {
+       "claim": "reply: does it override",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מי דחי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Comparison fits because it lays two proposed offerings side by side with their replies on lines 5-9."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-051a-s02",
+   "lineRange": {
+    "startVilnaLine": 9,
+    "endVilnaLine": 21
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared every authored field with lines 9-21 and Rashi 22-26; no leftover earlier wording found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Gemara, Rashi, Rav Sheshet, Rav Huna, Rava and tanna attributions against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker names across steps, quiz and learning fields against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, aha, anchor and visuals for conclusions differing from lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and summary claim nothing decided beyond lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields against 51b opening lines; only lines 9-21 and Rashi 22-26 content used."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was matched to a Hebrew quote from lines 9-21 and Rashi 22-26 or a marked 50b background line."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, consistent with no stated ruling in lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read page summary and title fields against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read both misconceptions and corrections against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related link points to the other 51a topic only, checked against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizable element prose against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line numbers against lines 9-21 and Rashi 22-26."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked source refs fall inside the topic range covering lines 9-21 and Rashi 22-26."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-051a-l09].label",
+     "class": "SEMANTIC",
+     "value": "Rav Huna son of Rav Yehoshua asks Rava about the tanna's names",
+     "claims": [
+      {
+       "claim": "Rav Huna asks Rava about names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l09].text",
+     "class": "SEMANTIC",
+     "value": "Rav Huna son of Rav Yehoshua said to Rava: and the tanna, why is the Paschal offering different, that he calls it an individual offering, and why is the chagigah different, that he calls it a communal offering? Rashi: this is the tanna of Temurah, regarding R. Meir and R. Yaakov, brought above.",
+     "claims": [
+      {
+       "claim": "Rav Huna said to Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+       }
+      },
+      {
+       "claim": "why Pesach individual, chagigah communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ותנא מ\"ש פסח דקרי ליה קרבן יחיד ומ\"ש חגיגה דקרי לה קרבן ציבור"
+       }
+      },
+      {
+       "claim": "Rashi: tanna of substitution",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ההוא תנא דתמורה"
+       }
+      },
+      {
+       "claim": "regarding R. Meir and R. Yaakov, above",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "דגבי רבי מאיר ורבי יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: 'the tanna of Temurah' capitalised reads as the tractate, while Rashi 23 (ההוא תנא דתמורה) identifies the tanna of the substitution teaching regarding R. Meir and R. Yaakov.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Read by the lead and kept at the auditor level: 'the tanna of Temurah' capitalised reads as the tractate, while Rashi 23 (ההוא תנא דתמורה) identifies the tanna of the substitution teaching regarding R. Meir and R. Yaakov."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l09].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because lines 9-12 open with Rav Huna asking why the tanna names the two offerings differently."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l12].label",
+     "class": "SEMANTIC",
+     "value": "The gathering does not separate them",
+     "claims": [
+      {
+       "claim": "gathering does not separate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l12].text",
+     "class": "SEMANTIC",
+     "value": "If it is because the chagigah comes in a gathering, the Paschal offering also comes in a gathering. Rashi: a gathering, on the festivals.",
+     "claims": [
+      {
+       "claim": "both come in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "Rashi: festivals",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בכנופיא. ברגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l12].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because lines 12-13 reject the gathering explanation by noting Pesach also comes in a gathering."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l13].label",
+     "class": "SEMANTIC",
+     "value": "There is the second Pesach",
+     "claims": [
+      {
+       "claim": "there is second Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l13].text",
+     "class": "SEMANTIC",
+     "value": "There is the second Pesach, which does not come in a gathering.",
+     "claims": [
+      {
+       "claim": "second Pesach not in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l13].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because lines 13-14 supply the second Pesach as the reply to that objection."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l14].label",
+     "class": "SEMANTIC",
+     "value": "If so, it should override Shabbat and impurity",
+     "claims": [
+      {
+       "claim": "should override Shabbat and impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אם כן יהא דוחה את השבת ואת הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l14].text",
+     "class": "SEMANTIC",
+     "value": "He said to him: if so, it should override Shabbat and impurity!",
+     "claims": [
+      {
+       "claim": "if so it should override",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אם כן יהא דוחה את השבת ואת הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l14].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because lines 14-15 object that the second Pesach would then override Shabbat and impurity."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l15].label",
+     "class": "SEMANTIC",
+     "value": "Yes, like the one who says it overrides",
+     "claims": [
+      {
+       "claim": "yes like the one who says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר ליה אין כמאן דאמר דחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l15].text",
+     "class": "SEMANTIC",
+     "value": "He said to him: yes, like the one who says it overrides.",
+     "claims": [
+      {
+       "claim": "yes like the one who says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר ליה אין כמאן דאמר דחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l15].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because lines 15-16 accept the consequence by following the view that it overrides."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l16].label",
+     "class": "SEMANTIC",
+     "value": "The baraita: the first tanna and R. Yehuda",
+     "claims": [
+      {
+       "claim": "baraita of first tanna and R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דתניא פסח שני דוחה"
+       }
+      },
+      {
+       "claim": "R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l16].text",
+     "class": "SEMANTIC",
+     "value": "As it was taught: the second Pesach overrides Shabbat and does not override impurity. R. Yehuda says: it overrides impurity too.",
+     "claims": [
+      {
+       "claim": "Shabbat yes impurity no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda impurity too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l16].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Dispute fits because lines 16-18 cite a first tanna and R. Yehuda disagreeing over impurity."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l18].label",
+     "class": "SEMANTIC",
+     "value": "The first tanna's reason",
+     "claims": [
+      {
+       "claim": "first tanna's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו ויעשה בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l18].text",
+     "class": "SEMANTIC",
+     "value": "What is the first tanna's reason? He would say to you: because of impurity he was put off, and shall it be done in impurity?",
+     "claims": [
+      {
+       "claim": "first tanna's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו ויעשה בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l18].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation fits because lines 18-20 give the reason behind the first tanna's ruling."
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l20].label",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's reason",
+     "claims": [
+      {
+       "claim": "R. Yehuda's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ורבי יהודה אמר לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l20].text",
+     "class": "SEMANTIC",
+     "value": "And R. Yehuda would say to you: the verse says, 'according to all the statute of the Paschal offering they shall do it', even in impurity. The Torah gave him another chance to do it in purity; if he did not merit that, he does it in impurity.",
+     "claims": [
+      {
+       "claim": "verse even in impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר קרא ככל חקת הפסח יעשו אותו ואפילו בטומאה"
+       }
+      },
+      {
+       "claim": "another chance in purity else in impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "התורה החזירה עליו לעשותו בטהרה לא זכה יעשנו בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-051a-l20].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation fits because lines 20-21 give the verse and reasoning behind R. Yehuda's ruling."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits since lines 9-21 run a direct question, answers and a short two-sided baraita."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the Paschal offering also comes in a gathering, why does the tanna call it an individual offering and the chagigah a communal one?",
+     "claims": [
+      {
+       "claim": "Pesach comes in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "tanna's two names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ותנא מ\"ש פסח דקרי ליה קרבן יחיד ומ\"ש חגיגה דקרי לה קרבן ציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Why the Paschal offering is called an individual offering, and whether the second Pesach overrides impurity",
+     "claims": [
+      {
+       "claim": "why Pesach called individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ותנא מ\"ש פסח דקרי ליה קרבן יחיד ומ\"ש חגיגה דקרי לה קרבן ציבור"
+       }
+      },
+      {
+       "claim": "whether second Pesach overrides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav Huna son of Rav Yehoshua asks Rava: why does the tanna call the Paschal offering an individual offering and the chagigah a communal offering? If it is because the chagigah comes in a gathering (Rashi: on the festivals), the Paschal offering also comes in a gathering. The answer: there is the second Pesach, which does not. If so, it should override Shabbat and impurity! Yes, like the one who says it does. A baraita: the second Pesach overrides Shabbat but not impurity; R. Yehuda says it overrides impurity too. The Gemara then gives a reason for the first tanna and one for R. Yehuda.",
+     "claims": [
+      {
+       "claim": "Rav Huna asks Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אמר ליה רב הונא בריה דרב יהושע לרבא"
+       }
+      },
+      {
+       "claim": "the two names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ותנא מ\"ש פסח דקרי ליה קרבן יחיד ומ\"ש חגיגה דקרי לה קרבן ציבור"
+       }
+      },
+      {
+       "claim": "gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "Rashi festivals",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בכנופיא. ברגלים"
+       }
+      },
+      {
+       "claim": "second Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "if so override",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אם כן יהא דוחה את השבת ואת הטומאה"
+       }
+      },
+      {
+       "claim": "yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר ליה אין כמאן דאמר דחי"
+       }
+      },
+      {
+       "claim": "baraita first tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "first tanna reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו ויעשה בטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר קרא ככל חקת הפסח יעשו אותו ואפילו בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "An individual offering; what the tanna calls the Paschal offering.",
+     "claims": [
+      {
+       "claim": "tanna calls Pesach individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "פסח דקרי ליה קרבן יחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "קׇרְבַּן יָחִיד",
+     "claims": [
+      {
+       "claim": "term korban yachid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "קרבן יחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "korban yachid",
+     "claims": [
+      {
+       "claim": "transliterates korban yachid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "קרבן יחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A communal offering; what the tanna calls the chagigah.",
+     "claims": [
+      {
+       "claim": "tanna calls chagigah communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "חגיגה דקרי לה קרבן ציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "קׇרְבַּן צִיבּוּר",
+     "claims": [
+      {
+       "claim": "term korban tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "קרבן ציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "korban tzibbur",
+     "claims": [
+      {
+       "claim": "transliterates korban tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "קרבן ציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Each side of the baraita has its own way of seeing the second Pesach. First tanna: he was put off because of impurity, so shall it be done in impurity? R. Yehuda: the Torah gave him another chance to do it in purity; if he did not merit that, he does it in impurity.",
+     "claims": [
+      {
+       "claim": "first tanna: put off for impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו ויעשה בטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: chance in purity else impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "התורה החזירה עליו לעשותו בטהרה לא זכה יעשנו בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Paschal offering is set apart by the second Pesach, which does not come in a gathering. When it is objected that the second Pesach should then override Shabbat and impurity, the reply accepts this: yes, like the one who says it does. The baraita shows that this is R. Yehuda, since the first tanna says it overrides Shabbat only.",
+     "claims": [
+      {
+       "claim": "second Pesach sets apart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אם כן יהא דוחה את השבת ואת הטומאה"
+       }
+      },
+      {
+       "claim": "accepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר ליה אין כמאן דאמר דחי"
+       }
+      },
+      {
+       "claim": "baraita shows R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "first tanna Shabbat only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Paschal offering and the chagigah both come in a gathering, yet the tanna calls one individual and the other communal. The answer from the second Pesach raises a new problem: if so, it should override Shabbat and impurity.",
+     "claims": [
+      {
+       "claim": "both come in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "one individual one communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ותנא מ\"ש פסח דקרי ליה קרבן יחיד ומ\"ש חגיגה דקרי לה קרבן ציבור"
+       }
+      },
+      {
+       "claim": "if so should override",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אם כן יהא דוחה את השבת ואת הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why does the tanna call the Paschal offering an individual offering when it comes in a gathering like the chagigah, and does the second Pesach override impurity?",
+     "claims": [
+      {
+       "claim": "why individual despite gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ותנא מ\"ש פסח דקרי ליה קרבן יחיד ומ\"ש חגיגה דקרי לה קרבן ציבור"
+       }
+      },
+      {
+       "claim": "gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "does second Pesach override",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר ליה אין כמאן דאמר דחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think the first tanna and R. Yehuda disagree about Shabbat as well. The first tanna says the second Pesach overrides Shabbat, and R. Yehuda says it overrides impurity 'too'; they differ about impurity.",
+     "claims": [
+      {
+       "claim": "first tanna: overrides Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: impurity too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The second Pesach does not come in a gathering. First tanna: Shabbat yes, impurity no. R. Yehuda: impurity too, 'according to all the statute of the Paschal offering'.",
+     "claims": [
+      {
+       "claim": "second Pesach not in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "first tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר קרא ככל חקת הפסח יעשו אותו ואפילו בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The question about the tanna is answered by following the view that the second Pesach overrides impurity. The dispute in the baraita between the first tanna and R. Yehuda is left open: the Gemara gives a reason for each and does not decide.",
+     "claims": [
+      {
+       "claim": "follows view it overrides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר ליה אין כמאן דאמר דחי"
+       }
+      },
+      {
+       "claim": "reason for first tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו ויעשה בטומאה"
+       }
+      },
+      {
+       "claim": "reason for R. Yehuda, no decision",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "התורה החזירה עליו לעשותו בטהרה לא זכה יעשנו בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The answer calls the Paschal offering individual because there is a second Pesach that does not come in a gathering, and it follows the view that the second Pesach overrides impurity, which the first tanna of the baraita disputes and R. Yehuda holds.",
+     "claims": [
+      {
+       "claim": "second Pesach not in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "view it overrides impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אמר ליה אין כמאן דאמר דחי"
+       }
+      },
+      {
+       "claim": "first tanna disputes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda holds",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits since lines 9-21 explain a classification and a dispute without reaching a practical ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Paschal offering also comes in a gathering. The difference given is that there is a second Pesach, which does not come in a gathering.",
+     "claims": [
+      {
+       "claim": "Pesach also in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "second Pesach not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The tanna calls the chagigah communal because it comes in a gathering and the Paschal offering does not.",
+     "claims": [
+      {
+       "claim": "refuted: both in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "That is the first tanna's reason. R. Yehuda says it overrides impurity too, from 'according to all the statute of the Paschal offering they shall do it'.",
+     "claims": [
+      {
+       "claim": "first tanna's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו ויעשה בטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda impurity too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "from the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר קרא ככל חקת הפסח יעשו אותו ואפילו בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Everyone agrees that the second Pesach is not brought in impurity, since impurity is what put the person off.",
+     "claims": [
+      {
+       "claim": "refuted: R. Yehuda disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The second Pesach is brought by one who was put off from the first Pesach; the reason named on these lines is impurity.",
+     "claims": [
+      {
+       "claim": "impurity put him off from first Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "מפני טומאה דחיתו"
+       }
+      },
+      {
+       "claim": "second Pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because there is the second Pesach, which does not come in a gathering.",
+     "claims": [
+      {
+       "claim": "second Pesach not in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why is the Paschal offering called an individual offering, if it comes in a gathering like the chagigah?",
+     "claims": [
+      {
+       "claim": "individual though in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ותנא מ\"ש פסח דקרי ליה קרבן יחיד ומ\"ש חגיגה דקרי לה קרבן ציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The first tanna: Shabbat but not impurity. R. Yehuda: impurity too.",
+     "claims": [
+      {
+       "claim": "first tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In the baraita, what do the first tanna and R. Yehuda say the second Pesach overrides?",
+     "claims": [
+      {
+       "claim": "baraita on what it overrides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "The verse says 'according to all the statute of the Paschal offering they shall do it', even in impurity. The Torah gave him another chance to do it in purity; if he did not merit that, he does it in impurity.",
+     "claims": [
+      {
+       "claim": "verse even in impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר קרא ככל חקת הפסח יעשו אותו ואפילו בטומאה"
+       }
+      },
+      {
+       "claim": "chance in purity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "התורה החזירה עליו לעשותו בטהרה לא זכה יעשנו בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "How does R. Yehuda answer the point that impurity is what put the person off?",
+     "claims": [
+      {
+       "claim": "impurity put him off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "מ\"ט דתנא קמא אמר לך מפני טומאה דחיתו ויעשה בטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר קרא ככל חקת הפסח יעשו אותו ואפילו בטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The Paschal offering, the chagigah and the second Pesach: which come in a gathering (the first two) and which does not (the second Pesach)",
+     "claims": [
+      {
+       "claim": "Pesach and chagigah in gathering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי משום דאתי בכנופיא פסח נמי אתי בכנופיא"
+       }
+      },
+      {
+       "claim": "second Pesach not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "איכא פסח שני דלא אתי בכנופיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Comparison fits because it sets three offerings against the gathering test of lines 12-14."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The second Pesach in the baraita. First tanna: overrides Shabbat, does not override impurity. R. Yehuda: overrides impurity too",
+     "claims": [
+      {
+       "claim": "first tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דתניא פסח שני דוחה את השבת ואינו דוחה את הטומאה"
+       }
+      },
+      {
+       "claim": "R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ר' יהודה אומר אף דוחה את הטומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits because it opposes the first tanna and R. Yehuda from lines 16-18."
+    }
+   ]
+  }
+ ]
+}

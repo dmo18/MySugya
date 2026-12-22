@@ -1,0 +1,654 @@
+{
+ "reviewId": "mc1-31b-d2",
+ "daf": "31b",
+ "pageReading": "Lines 1-4: the Gemara asks why the cubit of ceiling and of plaster are not counted; the marble Temple gates were built very thin, and less than a cubit is not counted. Lines 4-8: why was the sheet linen? As Rav Kahana said, so he knows the day's service is in linen garments. Lines 8-18, Mishnah: undress, immerse, dry, golden garments, sanctify; tamid notched, another completes, he receives and sprinkles the blood; morning incense, lamps, head, limbs, griddle cakes, wine; incense timing; warm water for an old or delicate High Priest. Lines 18-21: the Sages tell Rav Pappa the mishnah is not like Rabbi Meir. Lines 22-29: Rav Pappa says all require a sanctification for removing and donning sacred garments; they differ on whether the first of these is after undressing (Meir) or while dressed (Rabbis). Lines 29-36: the Sages cite a baraita where Rabbi Meir has two sanctifications at the first immersion; Rav Pappa accepts it. Lines 37-38: 'Granted for Rabbi Meir, that is how you find ten', cut off; line 38 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "his immersion. So that it tempers - to remove its coldness right away",
+   "problem": "The English belongs to another line (Rashi 27); this line says he has a service in linen garments today.",
+   "fix": "since today he has a service that is performed in linen garments, for he is not accustomed to serve without",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "שיש היום עליו עבודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "since today he has a service that is performed in linen garments",
+   "problem": "The English belongs to Rashi 4; this line says: his immersion; that it temper, to remove its coldness.",
+   "fix": "his immersion. So that it tempers - to remove its coldness right away",
+   "hebrew": {
+    "src": "r",
+    "lines": 27,
+    "quote": "להמיר מיד צינתו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "about the second immersion with the Rabbis, who would place first",
+   "problem": "The English belongs to Rashi 35; this line explains 'and he dried himself' as wrapping in a towel.",
+   "fix": "Mishnah: and he dried himself - he wraps himself in a cloth towel",
+   "hebrew": {
+    "src": "r",
+    "lines": 7,
+    "quote": "מתעטף באלונטית"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "Mishnah: and he dried himself - he wraps himself in a cloth towel",
+   "problem": "The English belongs to Rashi 7; this line is about the second immersion, against the Rabbis who put first.",
+   "fix": "about the second immersion with the Rabbis, who would place first",
+   "hebrew": {
+    "src": "r",
+    "lines": 35,
+    "quote": "בטבילה שניה אדרבנן שהיו מקדימין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who agrees in the mishnah",
+   "problem": "The Hebrew says Rabbi Meir disputes in the mishnah, not agrees.",
+   "fix": "who disagrees in the mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": 34,
+    "quote": "דפליג במתני"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en",
+    "rashi[41].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "on account of the garments he is wearing",
+   "problem": "The argument is about donning the garments; 'wearing' blurs donning versus being dressed.",
+   "fix": "on account of the garments he is putting on",
+   "hebrew": {
+    "src": "r",
+    "lines": 61,
+    "quote": "בגדים שהוא לובש"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page mentions Rambam or a ruling between views.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "לא חשיב לה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "כיון דלא הואי אמתא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "P16",
+   "quote": "The Gemara completes the calculation begun on 31a: the twenty-cubit gate plus the chamber's own minimum of three cubits",
+   "problem": "States figures and a calculation found only on 31a as this topic's move; on this amud the Gemara objects that the ceiling and plaster cubits are missing and answers that they were thin. 'Three separately established figures' then lists only two.",
+   "fix": "The Gemara asks why the cubit of ceiling and the cubit of plaster are not counted: the Temple gates were marble and built very thin, and less than a cubit is not counted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמה תקרה ואמה מעזיבה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading; content of the page missing",
+   "quote": "the immersion chamber added at least three more",
+   "problem": "The only step states the 31a total and drops the whole exchange on this amud: the ceiling and plaster objection, the marble answer, the follow-up and its answer.",
+   "fix": "Add steps: objection (cubit of ceiling and of plaster); answer (marble, made very thin); objection (still a small amount); answer (not a cubit, so not counted).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "במשהו עבדי להו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The immersion chamber was at least twenty-three cubits above the Temple floor.",
+   "problem": "An analytical measurement is shown as a ruling; no ruling is stated on these lines.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לא חשיב לה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "laying groundwork, literally, for later discussions about the High Priest's path through the Temple",
+   "problem": "The page does not say this serves any later discussion.",
+   "fix": "Delete the claim.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "שערים דבית המקדש"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "It has legal significance for the privacy and access arrangements.",
+   "problem": "The page says nothing about privacy or access arrangements in connection with the height.",
+   "fix": "Replace with a misconception about the ceiling and plaster thickness.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "כיון דלא הואי אמתא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "Architectural conclusion from the previous discussion.",
+   "problem": "Only places the text against the previous amud, and is not a question.",
+   "fix": "Why are the ceiling and plaster not counted in the gate's height?"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page concerns doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כדי שיכיר שעבודת"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading; the Gemara's question and answer are missing",
+   "quote": "For privacy and dignity - to separate the High Priest from the assembled people while he immersed.",
+   "problem": "The topic's lines ask why the sheet was of fine linen and answer, citing Rav Kahana, so that he is aware the day's service is in linen garments; no field says this.",
+   "fix": "Say: the sheet was of linen so that he be aware the service of the day is in linen garments (as Rav Kahana said).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "כדי שיכיר שעבודת היום בבגדי בוץ"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "not for purity reasons but for human dignity",
+   "problem": "The page draws no purity versus dignity contrast and states no dignity reason; the only reason discussed is why it was linen. finalRuling also presents a derived reason as a ruling (P3).",
+   "fix": "Drop the contrast and the ruling; give the linen reason.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "מאי שנא של בוץ"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "beyond the lines, minor",
+   "quote": "during each immersion",
+   "problem": "The page does not say the sheet was spread at each immersion.",
+   "fix": "during the immersion",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir reconciles",
+   "problem": "The answer is Rav Pappa's, not Rabbi Meir's.",
+   "fix": "Rav Pappa explains: both the Rabbis and Rabbi Meir require one sanctification for removing sacred garments and one for donning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "אמר להו רב פפא בין לרבנן בין לר\"מ"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "The Sages say this mishna cannot follow Rav Pappa's position",
+   "problem": "The Sages tell Rav Pappa the mishnah is not like Rabbi Meir, because he requires two sanctifications (not an extra immersion) at a change of garments.",
+   "fix": "The Sages said before Rav Pappa: the mishnah is not like Rabbi Meir, who requires two sanctifications upon donning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "הא דלא כר\"מ"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content of the dispute",
+   "quote": "R. Meir: requires immersion between each garment change",
+   "problem": "The dispute is whether the undressing sanctification is made after undressing (Rabbi Meir) or while still dressed (Rabbis), not about immersions or whether the first immersion is required.",
+   "fix": "Rabbi Meir: undress, then sanctify; the Rabbis: sanctify while still dressed, then undress.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "כשהוא לבוש מקדש"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented objection",
+   "quote": "how do we account for five immersions when some transitions happen outside the sacred area?",
+   "problem": "No such question exists. Lines 29-36 bring a baraita against Rav Pappa, he accepts it, and line 37 opens 'granted for Rabbi Meir, that is how you find' (cut off at 'ten').",
+   "fix": "The Sages object from a baraita in which Rabbi Meir has two sanctifications at the first immersion; Rav Pappa accepts it; the Gemara then begins: granted for Rabbi Meir, that is how you find ten (continues).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "בשלמא לרבי מאיר היינו דמשכחת לה"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].display.whats",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 content not on the page",
+   "quote": "changes to white for the inner service, back to gold for the musaf, then white and gold again",
+   "problem": "The mishnah here covers only the first immersion, golden garments and the morning service; no white garments, musaf or later changes.",
+   "fix": "He immerses, dons golden garments, sanctifies, slaughters the tamid, receives and sprinkles its blood, burns the morning incense, tends the lamps and offers the limbs, griddle cakes and wine.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     16
+    ],
+    "quote": "נכנס להקטיר קטורת של שחר"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "In white garments: burn incense in the Holy of Holies",
+   "problem": "These lines are the morning incense, lamps, limbs and offerings in golden garments, not the inner service; no Holy of Holies or Kapporet.",
+   "fix": "Morning service in golden garments: morning incense, lamps, head and limbs, griddle cakes, wine; timing of the incense; warm water for an old or delicate High Priest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "להקטיר קטורת של שחר ולהיטיב את הנרות"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between three sets of garments",
+   "problem": "The text itself names only two kinds (golden and white), and the page has no three sets.",
+   "fix": "between two sets of garments, golden and white",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אפשיטה דבגדי קודש וחד אלבישה"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].visualizableElements[0].item",
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Five immersions punctuate each transition",
+   "problem": "The five-immersion, gold-white sequence is not on this amud (it is on 31a).",
+   "fix": "Limit to this page: the first immersion and the sanctifications around it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "היינו דמשכחת לה"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "identifying exactly where three opinions diverge",
+   "problem": "There are two opinions here (Rabbis and Rabbi Meir), and Rav Pappa's reading is then corrected by a baraita.",
+   "fix": "where the two opinions diverge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "בין לרבנן בין לר\"מ"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "Rav Pappa reconciles the views",
+   "problem": "Omits that a baraita refutes Rav Pappa's account for the first immersion and that he accepts it.",
+   "fix": "Rav Pappa explains the dispute, then concedes to a baraita about the first immersion.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אמר להו אי תניא תניא"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "between each service segment",
+   "problem": "The sanctification goes with each change of garments, not each service segment.",
+   "fix": "at each change of garments"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].translit"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "kedushah yadayim",
+   "problem": "Absolute form for a construct.",
+   "fix": "kedushat yadayim veraglayim"
+  },
+  {
+   "id": "F31",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-031b-l08].en"
+   ],
+   "severity": "S1",
+   "rule": "S1; gloss contradicts Rashi",
+   "quote": "removed</b> the white garments that he was wearing",
+   "problem": "At this first immersion he removes ordinary weekday garments, not white ones.",
+   "fix": "removed the ordinary garments that he was wearing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זו שהפשיטה של בגדי חול"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-031b-l27].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicts Rashi",
+   "quote": "at that point he does not remove any other garments",
+   "problem": "He does remove garments, his ordinary ones; the point is that they are not sacred garments.",
+   "fix": "since he removes only ordinary garments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זו שהפשיטה של בגדי חול"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-031b-l12].layout",
+    "segments[yoma-031b-l16].layout"
+   ],
+   "severity": "S3",
+   "rule": "layout",
+   "quote": "נִכְנַס לְהַקְטִיר",
+   "problem": "Both segments are tagged kind gemara but are still the Mishnah (Gemara starts on line 18).",
+   "fix": "Tag as mishnah.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Outside references (Rambam, Nehemiah verse number) beyond what the page shows",
+  "Whether segment kind tags are shown to the reader"
+ ]
+}

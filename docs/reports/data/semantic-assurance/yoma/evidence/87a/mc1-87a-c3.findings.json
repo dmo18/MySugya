@@ -1,0 +1,328 @@
+{
+ "reviewId": "mc1-87a-c3",
+ "daf": "87a",
+ "pageReading": "Lines 1-8: the amud opens inside a statement whose speaker is named on 86b. He says of himself that by his own will he goes out to be killed (Rashi: to bear punishment if he errs in judgment), neglects his household, goes home empty, and wishes to come in as he went out. Seeing a crowd he says Job 20:6-7. Rav Zutra, carried on shoulders, says Proverbs 27:24.\nLines 8-17: Proverbs 18:5 expounded. Favor in this world is not good for the wicked (Ahab); lack of it is good for the righteous (Moses).\nLines 17-26: the righteous bring merit to descendants (Aaron's sons); the wicked bring guilt on them (Canaan's sons, Tavi).\nLines 26-31: no sin comes through one who brings merit to the many; one who makes the many sin is hardly given the chance to repent; a reason and verse for each.\nLines 31-33: why the Mishnah says 'I will sin and repent' twice: Rav Huna in the name of Rav, a repeated sin becomes as though permitted.\nLines 33-35: 'I will sin and Yom Kippur atones' is suggested to be against Rabbi, then fitted to Rabbi: on account of it is different.\nLines 35-38: Rav Yosef bar Chavu raises I Samuel 2:25 to Rabbi Abbahu; Elohim is a judge; the end of the verse is raised; the verse is reread as forgiveness, and repentance and good deeds.\nLines 38-44: Rabbi Yitzchak (appease even for words), Rav Chisda (three rows of three), Rabbi Yosei bar Chanina (at most three requests; ten people at the grave).\nLines 44-51: stories: Rabbi Yirmeya at Rabbi Abba's door, Rabbi Zeira making himself available, Rav and the butcher with Rav Huna's remark.\nLines 51-52: Rav was reciting a portion before Rabbi; 'came in' opens a sentence that breaks off. Line 52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "do this and save yourself, for you have come into your fellow's grip - regarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בני אדם הולכין אחריו לכבודו"
+   },
+   "problem": "The Hebrew line explains ambuha (people walking after him in his honor) and opens the next quotation 'if'. The English belongs to Rashi line 41 on Proverbs 6:3.",
+   "fix": "people walking after him in his honor. 'if'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "people walking after him in his honor. 'if'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "עשה זאת והנצל כי באת בכף רעך"
+   },
+   "problem": "The Hebrew line quotes 'do this and be saved, for you have come into the hand of your fellow'. The English belongs to Rashi line 5.",
+   "fix": "'do this and save yourself, for you have come into your fellow's grip' - regarding"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מחויב בנפש שאבדה על ידו"
+   },
+   "problem": "Rashi says he is liable (mechuyav) for the life lost through him; the English says the opposite.",
+   "fix": "from causing him to stumble. 'oppressed through the blood of a life' - liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "Rabbi Yirmiyah, and sat at the door of Rabbi Abba's house.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "לעיל אפי' לא עשה תשובה מכפר"
+   },
+   "problem": "The Hebrew says that Rabbi said above that even if he did not repent it atones. The English belongs to Rashi line 56.",
+   "fix": "above that even if he did not repent, it atones."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "above that even if he did not repent, it atones.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ר' ירמיה איתיב אדשא דר' אבא"
+   },
+   "problem": "The Hebrew says Rabbi Yirmeya sat at Rabbi Abba's door. The English belongs to Rashi line 23.",
+   "fix": "Rabbi Yirmiyah, and sat at the door of Rabbi Abba's house."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולואי שתהא ביאה כיציאה"
+   },
+   "problem": "Nothing in these lines or in Rashi derives a rule about doubts; the words are only a wish to come home as he went out.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לא טוב להם לרשעים"
+   },
+   "problem": "The topic is an exposition of verses with no halachic ruling, and no line says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it becomes forbidden to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "הותרה לו"
+   },
+   "problem": "Rav's wording is 'it becomes permitted to him'; the text gives the opposite, and the Gemara's surprise then makes no sense.",
+   "fix": "Rav's own wording, 'it becomes permitted to him', is stopped at once"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three times?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אחטא ואשוב אחטא ואשוב תרי זימני"
+   },
+   "problem": "The Gemara asks why the phrase is said twice (trei zimnei), not three times.",
+   "fix": "... twice?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אחטא ויום הכפורים מכפר אין יום הכפורים מכפר"
+   },
+   "problem": "In this topic the Gemara explains two clauses of the Mishnah ('I will sin and repent' doubled, and 'I will sin and Yom Kippur atones') with two explanations, not three. The topic's own text lists only a first and a second.",
+   "fix": "two clauses; two different explanations"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "רמי ליה רב יוסף בר חבו לרבי אבהו"
+   },
+   "problem": "Rav Yosef bar Chavu raises the contradiction to Rabbi Abbahu, who is the one asked. The step's own text says so.",
+   "fix": "Rav Yosef bar Chavu"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "רב חסדא וצריך לפייסו בשלש שורות"
+   },
+   "problem": "The statement on three rows of three people is Rav Chisda's, not Rabbi Yirmeya's. The page summary and the glossary name Rav Chisda correctly.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[5].label",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].misconceptions[1].correction",
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ר' ירמיה הוה ליה מילתא לר' אבא בהדיה"
+   },
+   "problem": "The one who sat at Rabbi Abba's door and was splashed is Rabbi Yirmeya, not Rav Chisda; Rashi also names Rabbi Yirmeya.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah's three phrases count as three times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "חטאתי הרי פעם אחת וישר העויתי הרי שתים"
+   },
+   "problem": "Rashi counts the three phrases of the verse in Job 33:27; no Mishnah is quoted here.",
+   "fix": "the verse's three phrases count as three times"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בצבו נפשיה לקטלא נפיק"
+   },
+   "problem": "This amud does not name the speaker; Rava is named only at the foot of 86b. These fields name him without the 'continued from 86b' mark. The step labels and the background item do carry it, so a learner is not misled.",
+   "fix": "Say 'the speaker' or 'Rava (continued from 86b)' at first mention.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 331,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page (only the packet was available).",
+  "Verse references were checked from general knowledge, not against a Bible text in the packet."
+ ]
+}

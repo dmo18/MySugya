@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-67b-c1",
+ "daf": "67b",
+ "pageReading": "Lines 1-2: the verse for each side on benefit from the goat's limbs: permitted from 'bamidbar' (the formula begins at the foot of 67a), prohibited from 'gezeira'. 2-5: the one who prohibits uses 'midbar' for a baraita, three phrases including Nov and Givon, Shiloh and the Temple. 5-10: the one who permits uses 'gezeira' for a baraita: cut; a thing that breaks apart going down; or I the Lord decreed it. 10-12: Rava finds the permitting view reasonable, the Torah did not say 'send' for a mishap. 12-14: baraita, Azazel is fierce and hard, in the wilderness, at a cliff. 14-15: another baraita, hardest of the mountains. 16-17: school of R. Yishmael, atones for the deed of Uzza and Azael. 17-25: baraita, ordinances (would have to be written anyway) and statutes (the Satan challenges them), five items each, the scapegoat last; answer 'I am the Lord'. 26-35: baraita, the sender makes garments impure and not his escorts; R. Yehuda from outside Jerusalem's wall, R. Yosei on reaching the cliff, R. Shimon on throwing it headlong; undecided. 35-40: Mishnah, bull and goat that are burned: torn, portions in a bowl, plaited, taken out; garments impure from outside the courtyard wall, R. Shimon when fire catches in most of them. 41-42: Gemara reads 'to burn them'. 42-43: R. Yochanan, like a braid. 43-44: taught, not dissected like a burnt-offering but hide upon flesh. 44-46: source, Rabbi compares hide, flesh and dung here and there; cut off at the catchword on line 47.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "below; rather, say: to burn them, he put them in the tray to burn them in it on the altar when their time comes. 'He would not dissect them': the one who burns them, with the dissection of a burnt offering's flesh, which is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "שיהא עז וקשה"
+   },
+   "problem": "The English belongs to Rashi entry 66 (the portions and the dissection), not to this line, which ends the comment on the mishap and opens the comment on Azazel.",
+   "fix": "the goat. 'That it be fierce and hard': 'el' is a term of"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "the goat. 'That it be fierce and hard': 'el' is a term of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "אלא אימא להקטירן נתן למגס"
+   },
+   "problem": "The English belongs to Rashi entry 12. This line speaks of putting the portions in the tray to burn when their time comes and of not dissecting the animals.",
+   "fix": "below; rather, say: to burn them, he put them in the tray to burn them in it on the altar when their time comes. 'He would not dissect them': the one who burns them, with the dissection of a burnt offering's flesh, which is"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "their sacrificial portions, as taught in the Gemara, that he takes them out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "על העריות מכפר"
+   },
+   "problem": "The English belongs to Rashi entry 52. This line says that Azazel atones for forbidden relations.",
+   "fix": "(Genesis 6); that is, it atones for sexual immorality."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "(Genesis 6); that is, it atones for sexual immorality.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "אימוריהן כדתניא בגמרא שמוציאן"
+   },
+   "problem": "The English belongs to Rashi entry 18. This line speaks of the sacrificial portions and the baraita that he takes them out whole.",
+   "fix": "their sacrificial portions, as taught in the Gemara, that he takes them out"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "garments pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "מאימתי מטמאים בגדים"
+   },
+   "problem": "The Hebrew asks from when they make garments impure; the English says pure.",
+   "fix": "garments impure': those occupied with them, as it is written:"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר רבא מסתברא כמאן דאמר מותרין"
+   },
+   "problem": "The page has only Rava's statement that the permitting view is reasonable; no later ruling by the Rambam is on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the view that forbids is reasonable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "מסתברא כמאן דאמר מותרין"
+   },
+   "problem": "Rava supports the view that permits, not the view that forbids. The sentence also contradicts the rest of the topic.",
+   "fix": "Rava says the opposite: the view that permits is reasonable, because the Torah did not say 'send' to cause a mishap."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that for him the push and the throw are the sending",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "קסבר דחיפתו וזריקתו היא שילוחו"
+   },
+   "problem": "This explanation is Rashi's. The Gemara lines give only R. Shimon's verse and that he throws it headlong.",
+   "fix": "Rashi explains that for him the push and the throw are the sending."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "זורקו בבת ראש ומטמא"
+   },
+   "problem": "Nothing in this topic speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "דברי ר' יהודה רבי יוסי אומר"
+   },
+   "problem": "The baraita leaves three views undecided and states no halacha. The topic's own resolution says these lines do not decide, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction, speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דברי ר' יהודה"
+   },
+   "problem": "The derivation on lines 28 to 31 is closed with \"these are the words of R. Yehuda\", and the step's label and the rest of the topic credit him. The speaker field gives only an anonymous baraita, and the step text never names him as speaker.",
+   "fix": "R. Yehuda, in a baraita",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four men carry them on three poles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ארבעה בני אדם נושאין שני מוטות"
+   },
+   "problem": "Rashi says four men carry two poles, not three.",
+   "fix": "four men carry them on two poles"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Four men carrying three poles, three in front and three behind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מוטות שנים לפנים שנים לאחור"
+   },
+   "problem": "Rashi has two poles, with two men in front and two behind. Three and three also cannot make four men.",
+   "fix": "Four men carrying two poles, two in front and two behind"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in three places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ונאמר להלן עור ובשר ופרש"
+   },
+   "problem": "Rabbi compares two places, here and there; the same sentence then lists only two.",
+   "fix": "who compares 'hide and flesh and dung' in two places"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "according to the three views in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ר' שמעון אומר משיצית האור ברובן"
+   },
+   "problem": "The Mishnah has two views on this, the first view and R. Shimon, and the answer gives only two.",
+   "fix": "according to the two views in the Mishnah"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-067b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "and the nations of the world",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-067b-l20",
+    "quote": "דְּבָרִים שֶׁהַשָּׂטָן מֵשִׁיב עֲלֵיהֶן"
+   },
+   "problem": "The Hebrew names only the Satan, and Rashi explains him as the evil inclination. The nations of the world are an unbolded addition not found on this page.",
+   "fix": "matters that Satan challenges",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 430,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the 'I am the Lord' of line 9 is Leviticus 18:5 (as the shown English of yoma-067b-l08 cites) or 18:4 (as yoma-067b-l20 cites): the page does not settle it.",
+  "Rashi's cross references to Sotah and Pesachim and the Hebrew letters against a printed Vilna: outside the packet.",
+  "What Rabbi's comparison concludes: it stands on 68a.",
+  "writeupFieldsChecked counts every non-empty text value, ids and types included."
+ ]
+}

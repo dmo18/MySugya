@@ -1,0 +1,763 @@
+{
+ "reviewId": "mc1-81b-d1",
+ "daf": "81b",
+ "pageReading": "Lines 1 to 3: end of Rav Pappa's statement from 81a: the day itself is called Shabbat ('tishbetu shabbatchem'). The Gemara: Rav Pappa prefers a verse about the matter itself to Rav Acha bar Yaakov's analogy. Lines 4 to 15: why did Rav Acha not say as Rav Pappa? He needs the verse for a baraita: 'on the ninth' and 'at evening' teach starting the fast while still day; 'evening to evening' teaches the exit; 'tishbetu' Festivals; 'shabbatchem' Shabbat. Rashi: the verse refers to other holy days, not Yom Kippur. Lines 15 to 22: the tanna of 'etzem etzem' uses 'on the ninth' for Chiyya bar Rav of Difti's teaching that eating on the ninth is credited as fasting ninth and tenth. Lines 22 to 34: Mishnah lemma on unfit food; Rava exempts chewing pepper and ginger; objection from Rabbi Meir on orla (tree whose wood and fruit taste the same is pepper); moist versus dry; Ravina to Mareimar from Rav Nachman's himalta, same answer. Lines 34 to 38: baraita: reed leaves exempt, vine shoots liable; Rabbi Yitzchak of Migdal: sprouted from Rosh HaShana to Yom Kippur; Rav Kahana: thirty days; a baraita supports Rabbi Yitzchak. Lines 38 to 42: brine exempt, so vinegar liable, which is Rabbi's view; Rav Giddel taught the halacha is not like Rabbi; people drank diluted vinegar the next year; he objected: only after the fact, a little, undiluted. Line 43: catchword of the next Mishnah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov derives the warning for affliction from the fact that Yom Kippur is itself called Shabbat ... Why Rav Acha did not use Rav Acha bar Yaakov's verse ... Rav Pappa needs 'keep your Shabbat' ... Why does Rav Acha bar Yaakov prefer ... The accepted derivation is Rav Acha bar Yaakov's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     5
+    ],
+    "quote": "בשלמא רב פפא לא אמר כרב אחא בר יעקב דקרא דכתיב בגופיה עדיף אלא רב אחא בר יעקב מאי טעמא לא אמר כרב פפא"
+   },
+   "problem": "The two sages are exchanged. Rav Pappa holds that the day itself is called Shabbat and prefers a verse written about the matter itself; Rav Acha bar Yaakov uses the verbal analogy and needs 'you shall rest on your Shabbat' for the baraita. Step 2's label even has Rav Acha not using his own verse, and its text says 'Rav Pappa needs' the verse for the baraita.",
+   "fix": "Give the 'itself called Shabbat' derivation and the preference for a direct verse to Rav Pappa; label step 2 'Why Rav Acha bar Yaakov did not use Rav Pappa's verse' and begin 'Rav Acha bar Yaakov needs'; ask the quiz about Rav Pappa."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "הוא גופיה שבת איקרי"
+   },
+   "problem": "The step opens inside Rav Pappa's statement, whose speaker is named at the foot of 81a; the Gemara's comparison on lines 2 to 3 confirms he is the speaker. The step is labelled only Gemara.",
+   "fix": "Rav Pappa (continued from 81a); then the Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].topicTags[0]",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi; also claims beyond the page",
+   "quote": "The Gemara reads 'Shabbat Shabbaton' as intensifying YK's rest beyond regular Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אבל יומא לא איקרי שבת"
+   },
+   "problem": "The Gemara here quotes 'tishbetu shabbatchem', not 'Shabbat Shabbaton', and Rashi (4 to 13) says that 'Shabbat Shabbaton' does not mean the day is called Shabbat, which is why the other verse was cited. Nothing on the page speaks of a doubled term, a superlative, a deeper rest or six afflictions. The real subjects (source of the warning for affliction, adding time, eating on the ninth) are missing from the learning fields.",
+   "fix": "Rewrite around 'you shall rest on your Shabbat': Rav Pappa derives from the day's own name, Rav Acha bar Yaakov needs the verse for adding from the ordinary to the sacred, and the other tanna reads 'on the ninth' for eating on the ninth."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].topicTags[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "implications for the work prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דכיון דאיקרי שבת לענין עינוי הוה ליה כשבת לעונש ואזהרה"
+   },
+   "problem": "The page draws no implication for the work prohibition. The name Shabbat is used as the source for punishment and warning for affliction, and the verse is then used for adding time.",
+   "fix": "Yom Kippur itself is called 'Shabbat': the source for the warning about affliction, and adding time from the ordinary to the sacred"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 against Rashi on the lines",
+   "quote": "needs 'keep your Shabbat' for a separate baraita teaching the obligation to add time before Yom Kippur",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "לשאר ימים טובים ולא איום כפורים קאי"
+   },
+   "problem": "Within the baraita the added time before Yom Kippur comes from 'on the ninth' and 'at evening'. 'You shall rest' and 'your Shabbat' supply Festivals and Shabbat (lines 12 to 14), and Rashi says the verse is needed for the other holy days and not for Yom Kippur. The step gives the wrong thing learned from this phrase.",
+   "fix": "Rav Acha bar Yaakov needs 'you shall rest on your Shabbat' for a baraita that extends adding time to Festivals and Shabbat. The baraita first shows from 'on the ninth' and 'at evening' that one begins the Yom Kippur fast while it is still day."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "extends the duty to add sanctified time before and after Festivals as well",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שבתות מנין תל שבתכם"
+   },
+   "problem": "The baraita's third extension, to Shabbat from 'your Shabbat', is left out.",
+   "fix": "Add: 'and your Shabbat' extends it to Shabbat."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer credited, speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואין לי אלא בכניסתו ביציאתו מנין"
+   },
+   "problem": "These lines are still the baraita introduced by 'as it was taught' on line 5, not the Gemara's own derivation, and this step's text does not say so.",
+   "fix": "Baraita",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah teaches that whoever eats and drinks on the ninth",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לכדתני חייא בר רב מדיפתי"
+   },
+   "problem": "This is a teaching recited by Chiyya bar Rav of Difti, not a Mishnah.",
+   "fix": "the verse teaches, in Chiyya bar Rav's reading, that whoever eats and drinks on the ninth"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "two readings merged",
+   "quote": "the ninth's mention teaches the obligation to add time before Yom Kippur and credits eating on the ninth as part of the mitzva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "ותנא דעצם עצם האי בתשעה לחודש מאי עביד ליה"
+   },
+   "problem": "The page gives these as readings of two different tannaim: the baraita uses 'on the ninth' for adding time, and the tanna of 'same day' uses it for eating on the ninth. The correction joins them as one teaching. For the first tanna one does begin the fast while it is still the ninth.",
+   "fix": "The fast day is the tenth. One tanna learns from 'on the ninth' to begin while it is still day; the other learns that eating on the ninth is credited as fasting on both days.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The accepted derivation is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מאי טעמא לא אמר כרב פפא מיבעי ליה לכדתניא"
+   },
+   "problem": "The Gemara explains why each sage did not use the other's source and never decides between them. Calling one derivation accepted presents an undecided dispute as decided. The analogy at issue is also to Shabbat, not 'to labor'.",
+   "fix": "Leave empty, or state only the baraita's rule that one adds from the ordinary to the sacred, named as the baraita's."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].topicTags[2]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "bile",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     25
+    ],
+    "quote": "אמר רבא כס פלפלי ביומא דכפורי פטור כס זנגבילא ביומא דכפורי פטור"
+   },
+   "problem": "Bile and bitter herbs are nowhere on this page. The foods discussed are pepper, ginger, reed leaves, grapevine shoots, brine and vinegar. The learner is told that the Gemara discusses and rules on foods it never mentions.",
+   "fix": "Replace bile and bitter herbs with dry pepper and ginger, reed leaves, and brine, and mention vinegar."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "do not count toward the date-bulk measure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "כס פלפלי ביומא דכפורי פטור"
+   },
+   "problem": "No measure, and no date-bulk, is discussed on these lines. They say that one who chews these things is exempt, because this is not eating, not that they fail to add up to a measure.",
+   "fix": "One who chews dry pepper or ginger on Yom Kippur is exempt."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].topicTags[1]",
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "framing",
+   "quote": "count toward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     25
+    ],
+    "quote": "שאין ראוין לאכילה"
+   },
+   "problem": "The same measure framing in the other fields: the page speaks of exempt or liable, not of counting toward a measure.",
+   "fix": "Say 'one who eats it is exempt'.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אכל אוכלין שאין ראוין לאכילה"
+   },
+   "problem": "The Rambam's ruling is not on this page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "P5 added reason",
+   "quote": "Inedible food relieves nothing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אין זה יישוב הדעת שאין זה דרך אכילתו"
+   },
+   "problem": "The hunger and relief theory is presented as the Gemara's. The Gemara gives no reason; Rashi says chewing pepper does not settle the mind because it is not the normal way of eating it.",
+   "fix": "Rashi explains that chewing dry pepper is not the normal way of eating and does not settle the mind.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita exempts one who eats food unfit for eating",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אכל אוכלין שאין ראוין לאכילה"
+   },
+   "problem": "These words are the lemma of the Mishnah (81a lines 18 to 20), as the shown English beside them also says. They are not a baraita.",
+   "fix": "The Mishnah exempts one who eats food unfit for eating."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "since that is not the normal way of eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שאין זה דרך אכילתו"
+   },
+   "problem": "This reason is Rashi's and is worded as part of Rava's ruling.",
+   "fix": "Rashi explains: this is not the normal way of eating it.",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אל רבינא למרימר"
+   },
+   "problem": "Named speakers carry these steps: Rava (step 1), Ravina to Mareimar (step 4), a baraita with Rabbi Yitzchak of Migdal and Rav Kahana (step 5), Rav Giddel (step 7). The step texts name them but the label says only Gemara.",
+   "fix": "Rava; Ravina to Mareimar; Baraita, Rabbi Yitzchak of Migdal and Rav Kahana; Rav Giddel bar Menashe",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misquotation",
+   "quote": "a tree 'whose wood is eaten'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "עץ שטעם עצו ופריו שוה"
+   },
+   "problem": "The words in quotation marks are not what Rabbi Meir says. He says a tree whose wood and fruit taste the same.",
+   "fix": "a tree 'whose wood and fruit taste the same'"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].type",
+    "sugyot[1].argumentFlow[2].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "elaboration",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "מיתיבי היה רבי מאיר אומר"
+   },
+   "problem": "Step 2 is an objection and step 3 is its resolution; 'elaboration' and 'case' fit loosely.",
+   "fix": "challenge; resolution"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "called edible",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שריא ומברכינן עליה בורא פרי האדמה"
+   },
+   "problem": "Rav Nachman says it is permitted (Rashi: no prohibition of gentile cooking) and that a blessing is said over it; that it is food is the inference.",
+   "fix": "which Rav Nachman permitted and said requires the blessing 'who creates the fruit of the ground'"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "Rabbi Yitzchak of Migdal counts shoots",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "תניא כוותיה דר' יצחק מגדלאה"
+   },
+   "problem": "The baraita taught in support of Rabbi Yitzchak is left out, so the two views look evenly placed.",
+   "fix": "Add: a baraita is taught in accordance with Rabbi Yitzchak."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "implying one is exempt for vinegar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "הא חומץ חייב"
+   },
+   "problem": "The Gemara infers that one who drinks vinegar is liable. The next sentence of the step (vinegar counts as a beverage) also requires liable.",
+   "fix": "implying one is liable for vinegar"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "Only that one incurs no liability after the fact",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אימר דאמרי אנא פורתא טובא מי אמרי אימר דאמרי אנא חי מזוג מי אמרי"
+   },
+   "problem": "Rav Giddel gives three limits: after the fact, a little, and undiluted. The last two are left out, though the people drank it diluted.",
+   "fix": "Add that he spoke only of a small amount and of undiluted vinegar.",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "brine is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "שתה ציר או מורייס פטור"
+   },
+   "problem": "One who drinks brine is exempt.",
+   "fix": "one who drinks brine is exempt"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "following Rabbi Yehuda HaNasi, vinegar counts as a beverage and creates liability, a ruling Rav Giddel later clarified he had only exempted after the fact",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דרש רב גידל בר מנשה מבירי דנרש אין הלכה כרבי"
+   },
+   "problem": "The bottom line gives Rabbi's view as the ruling and does not say that Rav Giddel taught the halacha is not like Rabbi. It reads as if Rav Giddel was only clarifying Rabbi's rule.",
+   "fix": "State that the Mishnah's implied liability for vinegar follows Rabbi, and that Rav Giddel taught that the halacha is not like Rabbi, limited to after the fact, a little, and undiluted; or leave empty."
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "since since it is called Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "דכיון דאיקרי שבת"
+   },
+   "problem": "Doubled word.",
+   "fix": "since it is called Shabbat"
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added word changes the sense",
+   "quote": "and not specifically for Yom Kippur",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ולא איום כפורים קאי"
+   },
+   "problem": "Rashi says the verse refers to the other holy days and not to Yom Kippur. 'Not specifically' tells the learner that it covers Yom Kippur too.",
+   "fix": "Yom Tovim, and not to Yom Kippur"
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that it is raw, and also not the prohibition of gentile-absorption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "אלמא מאכל קרי ליה שהפלפלין"
+   },
+   "problem": "This is the English of Rashi line 32, not of this line.",
+   "fix": "etc.' - so it implies it is called food. 'that pepper"
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "so it implies it is called food. 'that pepper",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "שהוא חי ולא משום גיעולי נכרים"
+   },
+   "problem": "This is the English of Rashi line 26, not of this line.",
+   "fix": "that it is raw, and also not the prohibition of gentile-absorption"
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "that they spice with crushed seeds in honey",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שמפטמים בשמים כתושים בדבש"
+   },
+   "problem": "The Hebrew says crushed spices, mixed into honey. There are no seeds in the line.",
+   "fix": "in which they blend crushed spices with honey. 'from"
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "'it is forbidden'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "שריא ואין בו משום בישולי נכרים"
+   },
+   "problem": "The quoted word means 'it is permitted', and Rashi goes on to say why no prohibition applies.",
+   "fix": "'it is permitted'"
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "'diluted it' - they put water in it to weaken its strength.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "כשהוא חי מרה עד יום הכפורים"
+   },
+   "problem": "This is the English of Rashi line 39, not of this line.",
+   "fix": "is when it is raw. 'from Rosh Hashanah until Yom Kippur' -"
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "is when it is raw. 'from Rosh Hashanah until Yom Kippur' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מזגו נתנו בו מים להתיש כחו"
+   },
+   "problem": "This is the English of Rashi line 35, not of this line.",
+   "fix": "'diluted it' - they put water in it to weaken its strength."
+  },
+  {
+   "id": "F35",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-081b-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "this cooked ginger",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     35
+    ],
+    "quote": "שנאכל כמות שהוא חי"
+   },
+   "problem": "The bold word 'cooked' is not in the Hebrew, and Rashi explains the permission by its being eaten raw, not by there being no concern that gentiles cooked it.",
+   "fix": "this ginger preserve [himalta]",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 143,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: no print in the packet.",
+  "Verse citations were checked from memory of the verses, since no Bible text is in the packet."
+ ]
+}

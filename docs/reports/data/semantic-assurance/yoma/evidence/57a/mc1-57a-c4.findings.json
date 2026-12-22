@@ -1,0 +1,201 @@
+{
+ "reviewId": "mc1-57a-c4",
+ "daf": "57a",
+ "pageReading": "Lines 1-4: end of the exchange begun on 56b: the Sadducee says they are now certainly impure (Lam 1:9); the reply cites Lev 16:16, the Divine Presence dwells with them even when impure. Lines 4-10: does a matter learned by hekkesh teach again by hekkesh? Answer: from it and something else, not a hekkesh (5-6); for the one who says it is, places are learned from one another (8-9), or outside was learned from inside at one time (9-10). Lines 10-13: taught that he sprinkles opposite the curtain, not on it; R. Elazar b. R. Yosei saw Yom Kippur bull and goat drops on it in Rome. 14-18: perhaps communal-error bull or idolatry goats; they were in order; a like Mishnah about that bull. 18-22: second version naming the communal bull and idolatry goats; they were not in order. 22-24: mixed bloods, Rava: one above seven below count for both. 24-30: R. Yirmeya objects from Lev 16:20, bull must be finished before goat. 30-32: one set for bull, one for goat. 33-36: mixed in the last sprinklings, R. Pappa: seven below for both, one above for goat. 36-40: Rava objects, goat's below before its above. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "now you are certainly pure",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "ברי טמאים אתון"
+   },
+   "problem": "The Hebrew says certainly impure; the label says pure, against the same step's text.",
+   "fix": "A Sadducee (continued from 56b): now you are certainly impure"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "you are certainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "ודאי טמאים אתון"
+   },
+   "problem": "Rashi says certainly impure; the English says pure.",
+   "fix": "'Now, indeed' - you are certainly impure, and the Divine Presence does not dwell among you in impurity."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "was learned from inside at one time.' Or alternatively,",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "מקומות הוא דגמרי מהדדי"
+   },
+   "problem": "The English of Rashi 20 and Rashi 32 is exchanged: line 20 quotes 'the places are learned from one another', line 32 quotes 'from inside at one time'.",
+   "fix": "Rashi 20: 'It is the places that are learned from one another' - this is not. Rashi 32: was learned from inside at one time.' Or alternatively,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "from top to bottom, like the motion of a whip",
+   "hebrew": {
+    "src": "r",
+    "lines": 44,
+    "quote": "גבי בן תלמיון נעשה נס"
+   },
+   "problem": "The English of Rashi 44 and Rashi 52 is exchanged: line 44 is about Ben Talmiyon and the miracle, line 52 is 'from top to bottom, like one who whips'.",
+   "fix": "Rashi 44: (17b), regarding Ben Talmiyon: a miracle occurred for R. Rashi 52: from top to bottom, like the motion of a whip. 'Blood"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ועולה לו לכאן ולכאן"
+   },
+   "problem": "Nothing on the page states or derives a general rule about treating doubt stringently; neither topic discusses a doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rabbi Yirmeya objects from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והתורה אמרה וכלה מכפר את"
+   },
+   "problem": "Rabbi Yirmeya objects from the Torah's verse (Leviticus 16:20), not from a Mishnah.",
+   "fix": "Rabbi Yirmeya objects from the verse 'and he shall finish atoning'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (accepts for rejects)",
+   "quote": "Rabbi Yirmeya accepts Rava's single set",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אלא אמר רבי ירמיה נותן אחת"
+   },
+   "problem": "Rabbi Yirmeya rejects Rava's single set and replaces it with two full sets.",
+   "fix": "Rabbi Yirmeya rejects Rava's single set and requires one above and seven below for the bull, then again for the goat."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases of mixed blood",
+   "hebrew": {
+    "src": "g",
+    "lines": 33,
+    "quote": "נתערבו לו דמים בדמים במתנות האחרונות"
+   },
+   "problem": "The page has two cases of mixed blood (lines 22 and 33), and the same field goes on to name only a first and a second.",
+   "fix": "the two cases of mixed blood"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר ליה רבא"
+   },
+   "problem": "The page states no halachic conclusion in these words; the field derives its own ruling from two objections and calls it the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss not in the Hebrew or Rashi",
+   "quote": "during the final presentations</b> that he performs in the Sanctuary",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-057a-l33",
+    "quote": "בְּמַתָּנוֹת הָאַחֲרוֹנוֹת"
+   },
+   "problem": "The Hebrew says only 'the last sprinklings' and Rashi places the case after the one upward sprinkling of the bull; neither says these are the sprinklings in the Sanctuary.",
+   "fix": "during the final presentations (after he had sprinkled once upward from the bull)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The cross references to Zevachim 49b and 57a and Meilah 17b were checked only as translations of Rashi's words."
+ ]
+}

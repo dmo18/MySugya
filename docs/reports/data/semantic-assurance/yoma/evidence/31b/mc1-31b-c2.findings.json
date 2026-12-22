@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-31b-c2",
+ "daf": "31b",
+ "pageReading": "Lines 1-4: Gemara continuing from 31a; objection that there is a cubit of ceiling and a cubit of plaster; answer: the Temple gates are marble so made with a minimal thickness; objection that the minimal amount remains; answer: not a cubit, not counted. Lines 4-8: on 'they spread a sheet of fine linen', why linen; as Rav Kahana said, so that he recognizes the day's service is in linen. Lines 8-18: Mishnah: immersion, gold garments, sanctification, tamid, another finishes slaughter, blood, incense, lamps, limbs, griddle cakes, wine; incense timing; hot water for an old or delicate High Priest. Lines 18-29: Rabbis before Rav Pappa: not like Rabbi Meir; Rav Pappa: all agree one sanctification for removing sacred and one for donning, dispute is whether after undressing (R. Meir) or while dressed (Rabbis). Lines 29-36: baraita has Rabbi Meir sanctify twice at the first change; Rav Pappa: if taught, taught. Line 37: 'granted for Rabbi Meir, that is how you find it' cut off; line 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "the first ones; and they say the mishnah is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "וגמר כהן אחר שחיטה"
+   },
+   "problem": "The English of Rashi lines 16 and 42 is exchanged. Line 16 says another priest completed the slaughtering; line 42 ends the argument about the first ones and the mishnah.",
+   "fix": "rashi[16]: 'and another priest completed the slaughtering, since'; rashi[42]: 'the first ones; and they say the mishnah is not'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "both are on account of the garments he is putting on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "קבלת הדם כשירה אלא בכהן גדול"
+   },
+   "problem": "The English of Rashi lines 17 and 61 is exchanged. Line 17 speaks of receiving the blood; line 61 speaks of the two sanctifications and 'if it was taught'.",
+   "fix": "rashi[17]: 'the receiving of the blood is valid only by the High Priest'; rashi[61]: the text now shown at rashi[17]."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "who agrees in the mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "דפליג במתני"
+   },
+   "problem": "Rashi says Rabbi Meir disagrees in the mishnah; the English says he agrees.",
+   "fix": "first immersion. This is not according to Rabbi Meir - who disagrees in the mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמה תקרה ואמה מעזיבה"
+   },
+   "problem": "The objection raises two thicknesses (ceiling and plaster), not three, and the coreMove announces three steps but the page gives two answers (the field itself lists only two).",
+   "fix": "'The Gemara answers in two steps' and 'What two thicknesses does the opening objection raise?'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "כיון דלא הואי אמתא לא חשיב לה"
+   },
+   "problem": "The page states no halachic ruling; the passage is an analytical question about a reckoning.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כדי שיכיר שעבודת"
+   },
+   "problem": "The page gives a reason for the material of the sheet and states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כדי שיכיר שעבודת"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Mishnah then shows Rabbi Meir requiring two sanctifications at the first change itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "הכי והתניא"
+   },
+   "problem": "The source in which Rabbi Meir requires two sanctifications is a baraita, not the Mishnah.",
+   "fix": "A baraita then shows Rabbi Meir requiring two sanctifications at the first change itself"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he rejects it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אי תניא תניא"
+   },
+   "problem": "Rav Pappa accepts the baraita ('if it was taught, it was taught'); he does not reject it.",
+   "fix": "he accepts the baraita, 'if it was taught, it was taught'"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita: the first immersion, the gold garments and the daily offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "פשט ירד וטבל"
+   },
+   "problem": "These lines are the Mishnah (it opens with מתני'), not a baraita.",
+   "fix": "Mishnah: the first immersion, the gold garments and the daily offering"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "one for undressing and one for dressing at every change of the day's garments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "היא לא הוצרך לקדש על הפשיטה"
+   },
+   "problem": "Rashi adds that at the first immersion no sanctification is needed for the undressing; the entry says every change has both.",
+   "fix": "Add: except that at the first immersion the undressing of ordinary garments needs none."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "had you not found an explicit mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "אשכחייתו מתני"
+   },
+   "problem": "The teaching Rashi means is the baraita just cited, so 'mishnah' can be read as the Mishnah of this page.",
+   "fix": "had you not found an explicit teaching (the baraita)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "to change its coldness right away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "להמיר מיד צינתו"
+   },
+   "problem": "'right away somewhat' is a doubtful reading of מיד here; Rashi means to change it somewhat from its coldness.",
+   "fix": "to change it somewhat from its coldness",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim could not be opened",
+  "Bava Metzia, Beitza, Jeremiah and Nehemiah citations checked from memory only"
+ ]
+}

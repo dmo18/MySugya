@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-65a-c2",
+ "daf": "65a",
+ "pageReading": "Lines 1-2 finish Rav's statement (via R. Abba, begun on 64b): all agree that if atonement was made with the animal not lost, the lost one dies. Lines 2-5: for Rav this is like two sin-offerings set aside as a guarantee, where R. Oshaya says one atones and the other grazes. 5-7: Rava said Rav holds like R. Yosei (mitzvah with the first), so the second is from the outset like one set aside for loss. 7-10: R. Yehuda says it shall die; fine for R. Yochanan (second of first pair dies, second of second pair atones). 10-14: for Rav, what atones? R. Yehuda refers to the second of the first pair. 14-19: some raise it from 'and furthermore'; for Rav the first clause disputes a communal sin-offering and the latter living animals; for R. Yochanan it is difficult. 19-23: spilled blood, scapegoat dies (mitzvah not done); but if the scapegoat died why spill the blood? 23-26: house of R. Yannai: it must stand alive until its fellow's blood is applied. 26-33: Mishnah on lost or stolen shekels, oaths, recovered shekels, R. Yehuda says they count for next year. 33-35: Rava's reason. 35-41: Abaye objects from the lost Yom Kippur bull and goat and idolatry goats (R. Yehuda: die; R. Eliezer and R. Shimon: graze, sold, freewill); 'he said to him', reply on the next amud; line 42 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sin-offerings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "שתי חטאות לאחריות"
+   },
+   "problem": "The page and R. Oshaya speak of two sin-offerings set aside as a guarantee, not three (and coreMove's 'his three goats' repeats the error).",
+   "fix": "two sin-offerings (and 'his two goats' in coreMove)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רישא פליגי בחטאת צבור וסיפא פליגי בבעלי חיים"
+   },
+   "problem": "The Gemara names two disputes for Rav, one in the first clause and one in the latter clause, not three clauses with three disputes.",
+   "fix": "for Rav, two clauses hold two disputes"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (individual / communal)",
+   "quote": "a dispute about a individual sin-offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "רישא פליגי בחטאת צבור"
+   },
+   "problem": "The first clause disputes a communal sin-offering, not an individual one.",
+   "fix": "a dispute about a communal sin-offering"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Eliezer and R. Shimon, in the teaching Abaye cites",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמרי דבי ר' ינאי אמר קרא"
+   },
+   "problem": "The answer from the verse is given by the house of R. Yannai, not R. Eliezer and R. Shimon.",
+   "fix": "The house of R. Yannai"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "עד מתי יהא זקוק להיות חי"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "חובות של שנה זו קריבות לשנה הבאה"
+   },
+   "problem": "The page states no rule about doubts and derives none from this passage.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "אמר קרא יעמד חי לפני ה' לכפר"
+   },
+   "problem": "The topic's lines state no halachic ruling; the field also bundles an open objection into a supposed ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that when the blood spilled, what is missing is the blood; when the scapegoat died, what was already performed is the lottery",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "הא איתעביד ליה מצותיה"
+   },
+   "problem": "The Gemara says only that its mitzvah was or was not performed; identifying it as the lottery, the only indispensable act, is Rashi's explanation.",
+   "fix": "Rashi explains that when the blood spilled it is the blood's mitzvah that is missing, and when the scapegoat died the lottery, the only indispensable act, was already done."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to say that this one shall die and the second shall be offered. 'But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "נדחין כדקתני נשפך הדם ימות"
+   },
+   "problem": "The English does not translate this line (it belongs to the line beginning 'lememar hu yamut').",
+   "fix": "become rejected, as it teaches: 'if the blood spilled, shall die"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "animals can become rejected, as it teaches: if the blood spilled, there shall die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "למימר הוא ימות והשני יקרב"
+   },
+   "problem": "The English does not translate this line.",
+   "fix": "to say that this one shall die and the second shall be offered. 'But"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "they separate the terumah on behalf of what was lost but not yet known. 'But if not'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "דאותיבנא לעיל לרב איכא דמותיב"
+   },
+   "problem": "The English does not translate this line (it belongs to the later line about the terumah).",
+   "fix": "which we raised above against Rav; some instead raise"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which we raised above against Rav - some instead raise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     68
+    ],
+    "quote": "תורמין על האבוד שלא נודע"
+   },
+   "problem": "The English does not translate this line.",
+   "fix": "they separate the terumah on behalf of what was lost but not yet known. 'But if not' - if the terumah had not been separated, the"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (exempt / obligated)",
+   "quote": "the owners are not exempt to contribute the shekel again",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67,
+     67
+    ],
+    "quote": "שאין הבעלים חייבים לשקול עוד"
+   },
+   "problem": "Rashi says the owners are not obligated to give again; the English says they are not exempt, which is the opposite.",
+   "fix": "for the owners are not obligated to contribute the shekel again"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Mishnah wording elsewhere in the tractate and Shekalim or Temurah parallels, not on the page",
+  "Vilna page layout against a scan"
+ ]
+}

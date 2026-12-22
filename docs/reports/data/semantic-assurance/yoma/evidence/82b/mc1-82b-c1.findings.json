@@ -1,0 +1,202 @@
+{
+ "reviewId": "mc1-82b-c1",
+ "daf": "82b",
+ "pageReading": "Line 1: the Gemara asks from where we know the murderer himself (Rashi 1: be killed and not transgress) and answers that it is sevara. Lines 1-5: a man came before Rava (printed in parentheses): the lord of my village told me to kill so-and-so or be killed. Rava: let him kill you and do not kill; what makes you think your blood is redder, perhaps that man's is. Rashi 2-9: one might permit it from 'and he shall live by them', where a commandment gives way to save a life, but here a life is lost and the commandment is nullified too. Lines 6-9: a pregnant woman smelled food; Rabbi said to whisper to her that it is Yom Kippur; it was accepted (Rashi 13-14: the fetus ceased its craving); he read Jeremiah 1:5; Rabbi Yochanan came from her. Lines 9-10: another woman before Rabbi Chanina; whisper to her; not accepted; 'he read about him' and the verse is left for the next amud. Line 11 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the whisper, that the fetus ceased its craving. ... let the commandment be nullified and let this one live; but now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "תבטל המצוה ויחיה זה אבל עכשיו"
+   },
+   "problem": "The English of Rashi 5 and Rashi 14 is exchanged. Line 5 says the commandment should be nullified and this one live; line 14 (הלחישה שפסק העובר מתאותו) is about the whisper and the fetus.",
+   "fix": "rashi 5: 'let the commandment be nullified and let this one live; but now'. rashi 14: 'the whisper, that the fetus ceased its craving.'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in her ear, that today is Yom Kippur, perhaps she will be able ... since here there is an Israelite being killed, and the commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "שיש כאן ישראל נהרג והמצוה"
+   },
+   "problem": "The English of Rashi 6 and Rashi 12 is exchanged. Line 6 speaks of an Israelite being killed; line 12 (באזנה שיוה\"כ הוא היום אולי תוכל) speaks of whispering in her ear.",
+   "fix": "rashi 6: 'since here there is an Israelite being killed, and the commandment'. rashi 12: 'in her ear, that today is Yom Kippur, perhaps she will be able'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to restrain herself. 'and she accepted the whisper' - she accepted ... to transgress His commandment? Why should your blood be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "לעבור על מצותו למה יהיה דמך"
+   },
+   "problem": "The English of Rashi 8 and Rashi 13 is exchanged. Line 8 asks about transgressing His commandment and your blood; line 13 (להתאפק: ואלחישה. קיבלה את) is about restraining herself and accepting the whisper.",
+   "fix": "rashi 8: 'to transgress His commandment? Why should your blood be'. rashi 13: 'to restrain herself. 'and she accepted the whisper' - she accepted'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "נקטלך ולא תקטול"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam or a later codified ruling. The sentence credits the page with something it does not contain.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דילמא דמא דההוא גברא סומק טפי"
+   },
+   "problem": "Rava's 'perhaps' answers this man's case. The page states no general rule about doubts and does not present this as the source of one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'and he shall live by them' forbids the man to kill in order to live",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מאי דעתיך למשרי מילתא משום וחי בהם"
+   },
+   "problem": "Reversed. Rashi says the man might think to permit (למשרי) the killing on account of 'and he shall live by them', and explains why it does not permit it. The next sentence ('Rashi explains why it does not') and the quiz also require 'permits'.",
+   "fix": "Learners may think that 'and he shall live by them' permits the man to kill in order to live."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three pregnant women ... The Gemara sets three stories side by side ... report the three outcomes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ההיא עוברה דארחא אתו לקמיה דרבי חנינא"
+   },
+   "problem": "The amud has two stories only: the woman before Rabbi (line 6) and the woman before Rabbi Chanina (lines 9-10). The title, summary and core tension also say two.",
+   "fix": "'each of the two pregnant women'; 'The Gemara sets two stories side by side'; 'report the two outcomes'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the accepted whisper through the child",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "קיבלה את הלחישה שפסק העובר מתאותו"
+   },
+   "problem": "The Gemara says only ואילחישא. That the fetus ceased its craving is Rashi's explanation, as the other fields say.",
+   "fix": "Rashi explains the accepted whisper through the child: she accepted the whisper in that the fetus ceased its craving."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In the story before Rabbi the whisper was accepted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "ולא אילחישא קרי עליה"
+   },
+   "problem": "The topic is narrative and its second story is cut off on this amud. Its lines state no ruling, so no halacha follows from the outcomes of the two stories.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 102,
+  "rashiLinesChecked": 15,
+  "segmentsChecked": 3
+ },
+ "notChecked": [
+  "Whether the parenthesised name Rava on line 2 is the correct reading in other editions; it cannot be settled from the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

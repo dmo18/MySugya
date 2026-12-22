@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-50b-c5",
+ "daf": "50b",
+ "pageReading": "Lines 1-4: the end of R. Elazar's question begun on the previous amud (on the view that the Yom Kippur bull is an individual offering, does it make a substitute); the Gemara infers that someone holds it is communal and answers no, that someone holds it is of partners. Lines 4-7: the question itself is taken up; what is the doubt? Lines 7-8: whether we follow the consecrator or the one who gains atonement. Lines 8-11: that is obvious, from R. Abbahu in the name of R. Yochanan (consecrator adds a fifth, the one atoned for makes the substitute, one who gives terumah for another has the benefit of discretion). Lines 11-14: the doubt is whether the fellow priests gain atonement in a fixed way or only floating on the High Priest's. Lines 14-21: a baraita on stringencies of sacrifice and substitute. Lines 21-25: the sacrifice must be the bull, with a fixed time and individual. Lines 25-26: Rav Sheshet: Aaron's ram. Lines 26-30: support, since a sin-offering's substitute goes to die. Lines 30-31: rejected, substitute means the name substitute. Lines 31-32: then sacrifice too? It does not teach the name sacrifice. Lines 32-35: proof from the baraita's second half, cut off mid sentence. Line 36: catchword. Left open: whether the bull makes a substitute.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yochanan's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "בעי רבי (אליעזר) לדברי האומר"
+   },
+   "problem": "The asker is R. Elazar (printed Eliezer in brackets), as the page summary, topic 1 and the shown English say. R. Yochanan is the source of the statement R. Abbahu transmits, not the asker. The glossary also misreports the shown English, which reads Rabbi Elazar.",
+   "fix": "Name R. Elazar as the asker in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of R. Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "דא\"ר אבהו א\"ר יוחנן המקדיש מוסיף חומש"
+   },
+   "problem": "R. Abbahu transmits the statement in the name of R. Yochanan, not R. Elazar.",
+   "fix": "R. Abbahu in the name of R. Yochanan, in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא מכלל דאיכא למאן דאמר דשותפין"
+   },
+   "problem": "Nothing on the page speaks of later practice; the lines only analyse the wording of a question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "only three possibilities, individual and communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא מכלל דאיכא למאן דאמר דשותפין"
+   },
+   "problem": "The mistake described is thinking there are only two possibilities; partners is the third. The sentence says three, lists two, and contradicts the ahaMoment.",
+   "fix": "Learners may think there are only two possibilities, individual and communal"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar (continued from 50a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא מכלל דאיכא למאן דאמר דשותפין"
+   },
+   "problem": "The rejection of the inference is the Gemara speaking about the wording of R. Elazar's question. R. Elazar does not say it, and the topic's other fields credit the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is an communal offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לדברי האומר פר יום הכפורים קרבן יחיד"
+   },
+   "problem": "The quoted words say an individual offering, not a communal one. The question as written makes the inference senseless.",
+   "fix": "is an individual offering"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "לאו מכלל דאיכא למאן דאמר דצבור לא מכלל דאיכא למאן דאמר דשותפין"
+   },
+   "problem": "The topic is purely analytical and states no ruling; the page says nothing about the halacha here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah speaks of Aaron's ram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ת\"ש חומר בזבח מבתמורה"
+   },
+   "problem": "The source discussed is the baraita brought with come and hear, as the misconception itself and the rest of the topic call it, not a Mishnah.",
+   "fix": "Rav Sheshet answers that the baraita speaks of Aaron's ram."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "Rabbi Meir called it above an communal offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ר' מאיר קרייה לעיל קרבן יחיד"
+   },
+   "problem": "Rashi says R. Meir called it an individual offering.",
+   "fix": "Rabbi Meir called it above an individual offering."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to give it to whichever priest he wishes; and if another comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "חומש דגבי חומש כתיב"
+   },
+   "problem": "The English of Rashi lines 15 and 22 is exchanged. Line 15 is about the added fifth; line 22 is about giving the terumah to any priest.",
+   "fix": "Line 15: the fifth, since regarding the fifth it is written (Leviticus 27):. Line 22: to give it to whichever priest he wishes; and if another comes"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'you shall slaughter and eat meat' - 'slaughter', and not shearing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "שהתמורה חלה עלה קדושת הגוף"
+   },
+   "problem": "The English of Rashi lines 46 and 52 is exchanged. Line 46 says inherent sanctity comes upon the substitute; line 52 expounds Deuteronomy 12.",
+   "fix": "Line 46: 'that the substitute takes effect' - inherent sanctity comes upon it,. Line 52: (Deuteronomy 12): 'you shall slaughter and eat meat' - 'slaughter', and not shearing; 'meat', and not milk; but"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050b-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "Brief step 6, added gloss against Rashi",
+   "quote": "it is considered a communal sacrifice",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-050b-l07",
+    "quote": "אי בתר מתכפר אזלינן"
+   },
+   "problem": "The added gloss says that following those who gain atonement makes the bull communal. Rashi (entries 3, 5 and 6) explains this side as a partnership offering with many atoners, and the Gemara has just separated communal from partners.",
+   "fix": "it is considered an offering of partners",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 305,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the bracketed name Eliezer in the Hebrew should read Elazar cannot be settled from the page alone; the shown English and page summary use Elazar.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

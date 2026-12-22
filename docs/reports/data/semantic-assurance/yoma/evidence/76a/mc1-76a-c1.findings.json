@@ -1,0 +1,319 @@
+{
+ "reviewId": "mc1-76a-c1",
+ "daf": "76a",
+ "pageReading": "Lines 1-5: the 'man' of the verse is Joshua, for whom manna came down corresponding to all Israel; ish from ish, not from veha'ish said of Moses. 5-16: R. Shimon ben Yochai's students ask why manna did not fall once a year; parable of the king and his one son; so too the father of four or five children worries, and all direct their hearts to Heaven. 16-17: two further reasons: eaten hot; burden of the road. 18-24: R. Tarfon, R. Yishmael and elders sit over the manna passage; R. Elazar HaModa'i says sixty cubits; R. Tarfon protests. 24-31: he expounds Genesis 7: water does not stand in rows and the ark could not travel, so the deep first levelled with the mountains and then fifteen cubits above. 31-37: goodness exceeds punishment; windows against doors; four and four are eight windows, so sixty cubits (Rashi: two windows gave fifteen). 37-39: baraita, Isi ben Yehuda: manna rose until all kings of east and west saw it. 39-40: Abaye: David's cup holds 221 log. 40-41: objection, forty days against one hour, whole world against Israel alone; answer, opening from opening. 41-43: these five afflictions, against what? Rav Chisda: five in the Torah. 43-45: but we learned six; drinking is in eating, Reish Lakish from tirosh. 45-46: perhaps in anigron. 46-47: Rav Acha bar Yaakov from sheikhar. 47-49: perhaps anigron; no, something that intoxicates; perhaps a pressed fig of Ke'ilah, baraita cut off, with chayav as the last word. Left open: the proof from sheikhar.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The page adds three more, each opened with 'another explanation' ... What three further reasons are given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דבר אחר מפני משאוי הדרך"
+   },
+   "problem": "The Hebrew has two further explanations (hot; burden of the road), each opened with davar acher. With the parable there are three in all, not three more; the same fields and the topic's resolution list only two more.",
+   "fix": "The page adds two more, each opened with 'another explanation'... / What two further reasons are given for why the manna did not come down once a year?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In R. Shimon ben Yochai's parable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמשול לכם משל למה הדבר דומה"
+   },
+   "problem": "The topic is an aggadic parable. No line states a ruling, and nothing on the page says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong named sage, P8",
+   "quote": "R. Tarfon, Abaye and elders",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רבי טרפון ורבי ישמעאל וזקנים"
+   },
+   "problem": "The Hebrew names R. Tarfon, R. Yishmael and elders as the ones sitting over the passage of the manna. Abaye is not there.",
+   "fix": "R. Tarfon, R. Yishmael and elders"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yishmael learns that David's cup ... R. Yishmael: David's cup in the world to come ... R. Yishmael said: learn from this ... R. Yishmael counts its letters as 221",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר אביי ש\"מ כסא דדוד לעלמא דאתי"
+   },
+   "problem": "The statement on David's cup of 221 log is Abaye's, not R. Yishmael's. The page summary and the shown English also name Abaye.",
+   "fix": "Name Abaye as the speaker in all four fields."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "וארובות השמים נפתחו במדה טובה הוא אומר"
+   },
+   "problem": "Nothing on the page speaks of any practice or of later generations; the lines compare two verses.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "R. Elazar HaModa'i accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "וכי מיא שורי שורי קיימי ועוד תיבה היכי סגיא"
+   },
+   "problem": "He rejects the reading that the fifteen cubits were measured from the ground in each place, with two rhetorical questions. 'Accepts' reverses him and contradicts the rest of the same correction.",
+   "fix": "R. Elazar HaModa'i rejects this"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what the six afflictions correspond to ... the six afflictions in the Torah ... these six afflictions, to what do they correspond? ... Are these six? But we learned six in the mishnah! ... the mishnah's six count as six",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "הני חמשה ענויין כנגד מי אמר רב חסדא כנגד ה' ענויין שבתורה"
+   },
+   "problem": "The Gemara asks about five afflictions, Rav Chisda matches them to five in the Torah (five phrases are listed), and the objection is 'are these five? we learned six'. Six is only the mishnah's list. Saying six for both erases the question and its answer.",
+   "fix": "Use 'five' for the afflictions the Gemara asks about, for Rav Chisda's count and for the reconciled count; keep 'six' only for the mishnah's list."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the amud ends in the middle of a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "דתניא אכל דבילה קעילית ושתה דבש וחלב ונכנס למקדש"
+   },
+   "problem": "The cut-off text is introduced by detanya, so it is a baraita, not a Mishnah. Other fields of the topic say baraita.",
+   "fix": "the amud ends in the middle of a baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the 'opening' stated regarding the Flood's windows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "למדנו שלא היה עמהם ושם היה יורד לו מן כנגד כל ישראל"
+   },
+   "problem": "The English belongs to Rashi line 34. This line says Joshua was not with the people and that manna came down for him there.",
+   "fix": "from which we learn he was not with them, and there manna fell for him equal to all of Israel. 'How"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from which we learn he was not with them, and there manna fell for him equal to all of Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "פתיחה האמורה בארובות המבול"
+   },
+   "problem": "The English belongs to Rashi line 4. This line speaks of the opening stated of the Flood's windows.",
+   "fix": "the 'opening' stated regarding the Flood's windows"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "gave fifteen cubits for two windows, so too the 'opening' stated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "על ידי גשמים גברו ט\"ו אמה ומן"
+   },
+   "problem": "The English belongs to Rashi line 35. This line says that through rain the waters prevailed fifteen cubits.",
+   "fix": "through rain, the waters rose fifteen cubits, and from"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "through rain, the waters rose fifteen cubits, and from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "לב' ארובות אף פתיחה האמורה"
+   },
+   "problem": "The English belongs to Rashi line 12. This line says fifteen for two windows, so too the opening stated (of the manna's doors).",
+   "fix": "gave fifteen cubits for two windows, so too the 'opening' stated"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "types of vegetables. 'Something intoxicating' - and drunkenness is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "פתיחה פתיחה גמר"
+   },
+   "problem": "The English belongs to Rashi line 45. This line ends 'refers to R. Elazar HaModa'i's words' and opens the comment on deriving opening from opening.",
+   "fix": "statement. 'He derived opening from opening' - just as"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "statement. 'He derived opening from opening' - just as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "מידי דמשכר ואין שכרות"
+   },
+   "problem": "The English belongs to Rashi line 33. This line finishes 'other kinds of vegetables' and opens the comment on something that intoxicates.",
+   "fix": "types of vegetables. 'Something intoxicating' - and drunkenness is not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 240,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: no outside source allowed.",
+  "argumentFlow speaker fields: this packet has none, so speakers were checked in labels and texts.",
+  "Verse references in the shown English were checked from memory only, since no Bible text is in the packet."
+ ]
+}

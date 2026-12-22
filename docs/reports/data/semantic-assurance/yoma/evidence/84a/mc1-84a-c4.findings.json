@@ -1,0 +1,324 @@
+{
+ "reviewId": "mc1-84a-c4",
+ "daf": "84a",
+ "pageReading": "Lines 1-4: end of the answer on killing the mad dog with a thrown object; baraita like Shmuel (only with a thrown object); Gemara: one it rubs is endangered, one it bites dies. 4-7: remedy for rubbing is to strip and run; Rav Huna son of Rav Yehoshua. 8-17: Abaye's remedy for a bite (text on male hyena skin, clothes buried twelve months, burned and scattered, drink by copper tube; Abba bar Marta). 17-23: Mishnah heading; Rabbi Yochanan's tzefidna, the matron, the oath, two objections and two answers. 23-27: what the remedy was (Rav Acha b. Rav Ami, Rav Yeimar, Rav Ashi; Abaye's olive pits). 27-30: cause and sign; R. Yochanan did it on Shabbat; Rav Nachman b. Yitzchak. 30-32: Rav Chiyya bar Abba asks, R. Yochanan: in this and not another. 32-40: attempted support from the baraita, rejected (bloodletting); second baraita of R. Yishmael b. R. Yosei; 'in these' may mean first two; unresolved. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אין הורגין אותו אלא בדבר הנזרק"
+   },
+   "problem": "Nothing on the amud or in its Rashi speaks of practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three dangers ... three kinds of contact ... three remedies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דחייף ביה מסתכן דנכית ליה מיית"
+   },
+   "problem": "The Gemara names only two dangers (rubbing and a bite) and gives two remedies, not three.",
+   "fix": "two dangers; two kinds of contact; the two remedies"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "on three counts ... three separate objections ... read in three parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "והא אישתבע לה לאלהא דישראל"
+   },
+   "problem": "There are two objections (the oath, desecration of God's name) with two answers, and the oath is read two ways, not three.",
+   "fix": "two counts; two separate objections; read in two parts"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר ליה רב חייא בר אבא"
+   },
+   "problem": "The questioner of Rabbi Yochanan is Rav Chiyya bar Abba, not Rabbi Yosei (the page summary says Rav Chiyya bar Abba).",
+   "fix": "Rav Chiyya bar Abba"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rabbi Yishmael son of Rav Chiyya bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "א\"ר ישמעאל בר' יוסי"
+   },
+   "problem": "The baraita is reported by Rabbi Yishmael son of Rabbi Yosei.",
+   "fix": "Rabbi Yishmael son of Rabbi Yosei"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (general rule added)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא אתרתי דרישא קמייתא ולמעוטי דסיפא"
+   },
+   "problem": "The page states no rule about doubts and draws no such conclusion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah brought to back it up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "מסתברא דתניא"
+   },
+   "problem": "The source brought in support is a baraita (דתניא), not a Mishnah.",
+   "fix": "The baraita brought to back it up"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unsettled discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא אתרתי דרישא קמייתא ולמעוטי דסיפא"
+   },
+   "problem": "The topic states no ruling and its own resolution says it is not settled on this amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this Rashi line",
+   "quote": "a third [of their growth]. 'a new hoe' - on a new hoe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "חולי השינים והחניכים"
+   },
+   "problem": "The line defines tzefidna; the English belongs to another line.",
+   "fix": "'Tzafdina' - a sickness of the teeth and gums"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this Rashi line",
+   "quote": "'Tzafdina' - a sickness of the teeth and gums",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "אמרא חדתא. על מר חדש"
+   },
+   "problem": "The line reads 'a third. a new hoe - on a new hoe'; the English belongs to another line.",
+   "fix": "a third [of their growth]. 'a new hoe' - on a new hoe"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this Rashi line",
+   "quote": "'Jaundice' - a sickness where the face turns yellow-green. 'this is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "מטרוניתא. נכרית היתה"
+   },
+   "problem": "The line says it is dangerous and that the matron was a gentile; the English belongs to another line.",
+   "fix": "and it is dangerous. 'a matron' - she was a gentile."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this Rashi line",
+   "quote": "and it is dangerous. 'a matron' - she was a gentile.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "חולי שפניו מוריקות"
+   },
+   "problem": "The line defines yerakon; the English belongs to another line.",
+   "fix": "'Jaundice' - a sickness where the face turns yellow-green. 'this is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this Rashi line",
+   "quote": "complete enough to override a Torah prohibition on their account",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "קשייתא דזיתי. גרעיני"
+   },
+   "problem": "The line reads 'on his temples. olive pits - pits of'; the English belongs to another line.",
+   "fix": "on his temples. 'olive pits' - the pits of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this Rashi line",
+   "quote": "on his temples. 'olive pits' - the pits of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "לעבור עליהן דבר תורה"
+   },
+   "problem": "The line reads 'complete, to transgress a Torah law on their account'; the English belongs to another line.",
+   "fix": "complete enough to override a Torah prohibition on their account,"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084a-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 added gloss",
+   "quote": "the first two items of the first <i>baraita</i>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא אתרתי דרישא קמייתא ולמעוטי דסיפא"
+   },
+   "problem": "The Sages' words being read here are those of the second baraita (bloodletting, liver, medicine), so the gloss 'of the first baraita' appears to point to the wrong list.",
+   "fix": "the first two items of the first part of the baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Old French glosses in Rashi (putois, fossoir, estrangullion) beyond their plain transliteration",
+  "Rashi's variant readings against other editions"
+ ]
+}

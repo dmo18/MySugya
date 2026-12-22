@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-81b-c1",
+ "daf": "81b",
+ "pageReading": "Lines 1-2: end of a statement whose speaker (Rav Pappa) is named at the foot of 81a: the day itself is called Shabbat, from תשבתו שבתכם. Lines 2-3: the Gemara: Rav Pappa did not say as Rav Acha bar Yaakov because a verse about the matter itself is preferable. Lines 4-5: why did Rav Acha bar Yaakov not say as Rav Pappa? The Gemara answers: he needs the verse for a baraita. Lines 5-15, the baraita: 'on the ninth' with 'at evening' teaches beginning the fast while it is still day, adding from weekday to holy; exit from 'from evening until evening'; Festivals from תשבתו; Shabbat from שבתכם; wherever rest is stated one adds. Lines 15-22: the Gemara asks what the tanna of etzem etzem does with 'on the ninth'; answer: Chiyya bar Rav of Difti, whoever eats and drinks on the ninth is counted as fasting ninth and tenth. No ruling is given between the views. Lines 22-25: Mishnah words on foods not fit to eat; Rava: chewing pepper or ginger, exempt. Lines 25-31: objection from Rabbi Meir, who reads the verse of orlah to include pepper. Lines 31-32: moist against dry. Lines 32-34: Ravina to Mareimar from Rav Nachman on himalta from India, permitted, with a blessing; again moist against dry. Lines 34-38: baraita, reed leaves exempt, vine shoots liable; Rabbi Yitzchak of Migdal (from Rosh HaShana to Yom Kippur) and Rav Kahana (thirty days); a baraita agrees with Rabbi Yitzchak. Lines 38-39: brine and muries exempt, so vinegar liable; the Mishnah is Rabbi. Lines 39-42: Rav Giddel bar Menashe: the halakha is not like Rabbi; the next year all diluted and drank vinegar; he was upset and limited his words: after the fact, a little, undiluted. Line 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "כל האוכל ושותה בתשיעי מעלה עליו הכתוב"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; the lines end with the teaching about eating on the ninth.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that 'Shabbat shabbaton' does not mean that the day is called Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "שבת שבתון היא לאו יומא איקרי שבת"
+   },
+   "problem": "This is Rashi's explanation, not a statement of the Gemara. The Gemara only cites 'you shall rest your Shabbat'.",
+   "fix": "Rashi explains that 'Shabbat shabbaton' does not mean that the day is called Shabbat."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa (continued from 81a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אלא רב אחא בר יעקב מאי טעמא לא אמר כרב פפא מיבעי ליה לכדתניא"
+   },
+   "problem": "The Gemara answers its own question about why Rav Acha bar Yaakov did not say as Rav Pappa did. Rav Pappa is not speaking here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The baraita uses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "ותנא דעצם עצם האי בתשעה לחודש מאי עביד ליה"
+   },
+   "problem": "The lines state no ruling that the halacha follows either use of 'on the ninth'; they explain how two tannaim use the words. The ruling is the write-up's own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sages define which shoots are meant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבי יצחק מגדלאה כל שלבלבו מר\"ה ועד יוה\"כ ורב כהנא אמר כל שלשים יום"
+   },
+   "problem": "Only two sages define the shoots: Rabbi Yitzchak of Migdal and Rav Kahana.",
+   "fix": "two sages define which shoots are meant"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "yet one who chews it on Yom Kippur be liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כס פלפלי ביומא דכפורי פטור"
+   },
+   "problem": "Rava says that one who chews pepper is exempt, not liable. The question as worded reverses the ruling and loses the contradiction.",
+   "fix": "How can pepper be food for orlah, and yet one who chews it on Yom Kippur be exempt?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "under the words 'food tree' in the Mishnah of orlah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "ממשמע שנאמר וערלתם ערלתו את פריו איני יודע שעץ מאכל הוא אלא מה תלמוד לומר עץ מאכל"
+   },
+   "problem": "Rabbi Meir expounds the words 'food tree' in the Torah's verse of orlah, not in a Mishnah.",
+   "fix": "under the words 'food tree' in the verse of orlah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'diluted it' - they put water in it to weaken its strength. ... yourself on the ninth so that you will be able to fast",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "עצמך בתשעה שתוכל להתענות"
+   },
+   "problem": "The English of Rashi 21 and Rashi 39 is exchanged. Line 21 speaks of preparing yourself on the ninth; line 39 (מזגו. נתנו בו מים להתיש כחו) explains 'diluted it'.",
+   "fix": "rashi[21]: 'yourself on the ninth so that you will be able to fast'. rashi[39]: ''diluted it' - they put water in it to weaken its strength.'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is when it is raw. 'from Rosh Hashanah until Yom Kippur' - ... etc.' - so it implies it is called food. 'that pepper",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "אלמא מאכל קרי ליה: שהפלפלין"
+   },
+   "problem": "The English of Rashi 26 and Rashi 35 is exchanged. Line 26 says 'so he calls it food'; line 35 (כשהוא חי: מר\"ה עד יום הכפורים) says 'when it is raw' and opens the comment on the shoots.",
+   "fix": "rashi[26]: 'etc.' - so it implies it is called food. 'that pepper'. rashi[35]: 'is when it is raw. 'from Rosh Hashanah until Yom Kippur' -'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says the opposite",
+   "quote": "'it is forbidden' - and it does not have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "שריא. ואין בו משום בישולי נכרים"
+   },
+   "problem": "שריא means it is permitted. The English gives the opposite, and the rest of the comment explains why there is no prohibition.",
+   "fix": "'it is permitted' - and it does not have"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-081b-l32].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, gloss that contradicts Rashi",
+   "quote": "this cooked ginger [<i>himalta</i>] that comes from India",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     32
+    ],
+    "quote": "הימלתא. ליטוריג\"ה שמפטמים בשמים כתושים בדבש"
+   },
+   "problem": "The Hebrew says only 'himalta'. Rashi explains it as crushed spices blended with honey and says it is eaten raw (שנאכל כמות שהוא חי), so the bold words 'cooked ginger' do not fit Rashi, and they disagree with the write-up's glossary on the same screen.",
+   "fix": "this himalta [a blend of crushed spices with honey] that comes from India",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 188,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether the printed Hebrew letters match a Vilna print: only the packet was available.",
+  "Rashi 1 opens with a comment on the word עינוי, which stands on 81a and not in the segment it is shown under. No precedent in the standard covers a comment on the previous amud's words, so it is noted here and not filed.",
+  "Verse references were checked from memory, since no Bible text was in the folder."
+ ]
+}

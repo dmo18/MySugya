@@ -1,0 +1,740 @@
+{
+ "reviewId": "mc1-81a-d2",
+ "daf": "81a",
+ "pageReading": "Lines 1-3: continuing a statement begun on 80b (Rabbi Yirmeya citing Rabbi Yochanan), one who chews teruma barley pays principal, not the fifth (verse excludes one who damages). 3-6: Rav Sheizvi citing Rabbi Yochanan on swallowed and vomited plums. 6-17: Mishnah clause that eating and drinking do not combine; Rav Chisda and Reish Lakish: Rabbi Yehoshua; Rav Nachman and Rabbi Yochanan: even the Rabbis (settling the mind). 17-20: Mishnah on one lapse, labor, unfit food and brine. 20-26: Reish Lakish on why no warning for affliction; Rav Hoshaya, Rav Beivai answered, Rav Ashi left as difficulty. 26-48: baraita on karet and warning for added time, then derivation of the warning for affliction with two a fortiori and refutations; 45-48 Ravina and free words. 48-51: school of Rabbi Yishmael, Rav Acha bar Yaakov, Rav Pappa begins (cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].finalRuling",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "without swallowing",
+   "problem": "The page asks no question and never mentions not swallowing. It states that one who chews teruma barley pays principal without the fifth because he damages (Rashi: eats not in the normal way).",
+   "fix": "A ruling: a non-priest who eats teruma barley raw (chewing it, not the normal way of eating) pays the principal but not the fifth.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שכוסס שעורים של תרומה משלם את הקרן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Because the Mishnah says 'eats,'",
+   "problem": "'Eats' is the verse (Leviticus 22:14), not a Mishnah.",
+   "fix": "Because the Torah says 'eats' (Leviticus 22:14)...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "כי יאכל פרט"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "problem": "The statement is Rabbi Yirmeya citing Rabbi Yochanan, continued from 80b.",
+   "fix": "Rabbi Yochanan (continued from 80b)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three categories, three measures ... three substances",
+   "problem": "The page speaks of eating and drinking (two) and Rabbi Yehoshua gives a general rule with no number three.",
+   "fix": "Eating and drinking: two acts that do not combine; items combine only when impurity and measure are equal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "כל שטומאתו ושיעורו שוה מצטרף"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "cheekful",
+   "problem": "The date-bulk and cheekful measures are not stated anywhere on this amud.",
+   "fix": "Say only that eating and drinking do not combine.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "האוכל והשותה אין מצטרפין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "eating and drinking are separate prohibitions with separate rationales",
+   "problem": "Eating and drinking are one affliction prohibition (one sin-offering, line 17-18); the page's reason for non-combination is that the mix does not settle the mind.",
+   "fix": "They do not combine because the mixture does not settle the mind (or, per Rav Chisda, their measures differ).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "משום יתובי דעתא הוא והאי לא מיתבא דעתיה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "האוכל והשותה אין מצטרפין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "P16 / beyond the page",
+   "quote": "the combination rule (all foods combine) established in the previous sugya",
+   "problem": "The preceding topic on this page is teruma chewing; the all-foods-combine rule is on the previous amud and is not established here.",
+   "fix": "Drop the reference to a previous sugya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "האוכל והשותה אין מצטרפין"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara rules they do not combine",
+   "problem": "The ruling is the Mishnah's; the Gemara asks which tanna taught it.",
+   "fix": "The Mishnah rules they do not combine; the Gemara asks whose view that is.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מאן תנא אמר רב חסדא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "since even on Rav Nachman and Rabbi Yochanan's reading",
+   "problem": "The bottom line folds one side's reasoning of an undecided dispute into the Mishnah's ruling.",
+   "fix": "The Mishnah rules that eating and drinking do not combine.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "במחלוקת שנויה ורבי יהושע היא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Mishnah",
+   "problem": "These steps are Gemara (Reish Lakish, Rav Hoshaya, Rav Beivai bar Abaye, Rav Ashi), not the Mishnah.",
+   "fix": "Reish Lakish; Rav Hoshaya and Rav Beivai bar Abaye; Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "גמ' אמר ר\"ל מפני מה לא נאמרה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi asks why the Torah never states ... Reish Lakish proposes 'do not stray from afflicting yourself,'",
+   "problem": "Reish Lakish and Rav Ashi are exchanged: Reish Lakish asks and says no wording was possible; Rav Ashi proposes 'do not stray from the affliction'.",
+   "fix": "Exchange the two names in these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "רב אשי נכתוב אל תסור מן העינוי"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "A single period of unawareness unifies all violations committed within it",
+   "problem": "The Mishnah says eating plus labor in one lapse brings two sin-offerings, so one lapse does not unify all violations.",
+   "fix": "One lapse covering eating and drinking brings one sin-offering; eating and labor still bring two.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "אכל ועשה מלאכה חייב"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page is about doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אכל ושתה בהעלם אחד אינו חייב אלא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "It is not that brine is forbidden",
+   "problem": "The Mishnah only says one is exempt; the correction tells the learner brine is not forbidden, which the page does not say.",
+   "fix": "Brine is not thereby permitted; one who drinks it is only exempt from a sin-offering.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ושתה ציר או מורייס פטור"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-081a-l23",
+   "problem": "Rav Ashi's wording stands on line 25; the link gives the segment's first line 23.",
+   "fix": "vilnaLine 25"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].display.title",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / S2 beyond the page",
+   "quote": "YK and Shabbat have the same labor prohibition ... 39 categories and penalties",
+   "problem": "The topic is a baraita deriving the scope of karet and warning for affliction and labor on Yom Kippur; it never compares the Shabbat labor prohibition, 39 categories, sin-offerings, five afflictions or equal penalties.",
+   "fix": "Reframe: how karet and the warning for labor and affliction on Yom Kippur are derived, and that they do not apply to the added time.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ועניתם את נפשותיכם וכל מלאכה לא"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "affliction has no forbidden exceptions",
+   "problem": "Affliction has no PERMITTED exceptions; also the refutation blocks learning labor from affliction, not carrying labor's rule to affliction.",
+   "fix": "Affliction has no permitted exceptions, while labor does (Temple service), so labor cannot be learned from affliction.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "מה לעינוי שלא הותר מכללו"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 argument direction",
+   "quote": "It proposes deriving it from labor by a fortiori",
+   "problem": "The a fortiori learns labor's punishment from affliction; the warning for affliction is then learned from labor by gezerah shavah, not by a fortiori.",
+   "fix": "It argues that labor's punishment could be learned from affliction a fortiori, which frees it for a verbal analogy.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "לא יאמר עונש במלאכה דגמר מעינוי"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Ravina establishes that the warning",
+   "problem": "The page goes on to give other derivations (school of Rabbi Yishmael, Rav Acha bar Yaakov, Rav Pappa); this analytical topic has no bottom line.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דבי ר' ישמעאל תנא נאמר כאן עינוי"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-081a-l44",
+   "problem": "The first refutation is on line 41 (segment l41a); line 44 holds the second refutation.",
+   "fix": "lineId yoma-081a-l41a, vilnaLine 41",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "מה לעינוי שלא הותר מכללו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].sourceRefs",
+    "sugyot[3].argumentFlow[2].sourceRefs",
+    "sugyot[3].argumentFlow[3].sourceRefs",
+    "sugyot[3].argumentFlow[4].sourceRefs",
+    "sugyot[3].argumentFlow[6].sourceRefs",
+    "sugyot[3].argumentFlow[8].sourceRefs",
+    "sugyot[3].argumentFlow[9].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 neighbouring segment",
+   "quote": "yoma-081a-l29",
+   "problem": "Each link lands on the segment after the one that holds the step's argument (only its tail stands on the cited line).",
+   "fix": "l26, l29, l32, l34, l37, l41b/l44, l45"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].argumentFlow[11].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 generic speaker",
+   "quote": "Gemara",
+   "problem": "Named sages or the quoted Mishnah/baraita speak on these steps.",
+   "fix": "Name the sage or layer for each step."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge",
+    "sugyot[1].prerequisiteKnowledge",
+    "sugyot[2].prerequisiteKnowledge",
+    "sugyot[3].prerequisiteKnowledge"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Background knowledge of chewing context",
+   "problem": "Stock, uninformative items; the teruma topic is not about Yom Kippur.",
+   "fix": "State the actual background needed."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "before and after Yom Kippur",
+   "problem": "The page speaks of the added time without saying 'after'.",
+   "fix": "the added time",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P6",
+   "quote": "'goses'",
+   "problem": "The word is kosses (chewing); goses means a dying person.",
+   "fix": "'kosses'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "קרי ליה כוסס"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "'Unripe dates'",
+   "problem": "Shizfin are glossed by Rashi as prunes/plums, not unripe dates.",
+   "fix": "'Plums (shizfin)'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "שזפין. פרונ\"ש בלע\"ז"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "from the first, and became exempt for their payment",
+   "problem": "Rashi says the first one (who acquired them) became liable to pay for them.",
+   "fix": "the first one, and he became liable to pay for them, and they are no longer fit for anything but burning.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "הראשון ונתחייב בתשלומיהן"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text",
+   "quote": "free (mufneh), for if you come to derive it from affliction",
+   "problem": "The English belongs to another line (entry 38).",
+   "fix": "one. 'its impurity but not its measure' - for example",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "טומאתו ולא שיעורו. כגון"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text",
+   "quote": "measure. 'its impurity but not its measure' - for example",
+   "problem": "The English belongs to another line (entry 12).",
+   "fix": "free, for if you come to derive it from affliction",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "מופנה הוא שאם באת ללמדו מעינוי"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text",
+   "quote": "'take heed that you shall be afflicted.' 'and the Tanna brings'",
+   "problem": "The English belongs to another line (entry 32).",
+   "fix": "to multiply prohibitions with it. 'take heed' used for a prohibition -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "להרבות בו לאוין: השמר דלאו"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text",
+   "quote": "to multiply prohibitions with it. 'take heed' used for a prohibition",
+   "problem": "The English belongs to another line (entry 29).",
+   "fix": "take heed that you shall be afflicted. 'and a tanna cites it'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "השמר שתתענה: ותנא מייתי"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added fact",
+   "quote": "we normally say together they form one prohibition",
+   "problem": "The line says 'whereas we speak of one prohibition'; it does not say the two words together normally form one.",
+   "fix": "whereas we speak of one prohibition; perhaps He did not want",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "ואנן לאו אחד אמרינן"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F34",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links",
+    "rashi[37].links",
+    "rashi[38].links",
+    "rashi[39].links",
+    "rashi[40].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi under wrong line",
+   "quote": "yoma-081a-l37",
+   "problem": "This comment has the lemma 'mah le-inui' and explains the rebuttal in segment l41a, but none of its lines is shown under l41a.",
+   "fix": "Add yoma-081a-l41a to the links of entries 36 to 40.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "מה לעינוי"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-081a-l48a].en"
+   ],
+   "severity": "S2",
+   "rule": "wrong verse number",
+   "quote": "Exodus 31:15, 32:5",
+   "problem": "Exodus 32:5 has no 'Shabbat shabbaton'; the verse is Exodus 35:2.",
+   "fix": "Exodus 31:15, 35:2",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "יליף שבת שבתון משבת"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-081a-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "Therefore, it is written",
+   "problem": "The Hebrew here ends with 'get up and eat'; the added sentence and verse are not in it.",
+   "fix": "Drop the added sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Rashi on 80b and 81b beyond the context lines",
+  "Whether the Hebrew letters match a printed Vilna"
+ ]
+}

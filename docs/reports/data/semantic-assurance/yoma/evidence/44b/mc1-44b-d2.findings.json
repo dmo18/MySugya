@@ -1,0 +1,976 @@
+{
+ "reviewId": "mc1-44b-d2",
+ "daf": "44b",
+ "pageReading": "L1-5: end of the 44a question (incense only), a further difference (from the Sanctuary they withdraw for both sanctifications, from between Entrance Hall and altar only for the Sanctuary's), Rava: one removal. L5-8: removal also at blood presentations of the anointed priest's bull, communal error bull, idolatry goats; R. Pedat: atonement/atonement. L8-15: R. Aha bar Ahava: levels are Torah law; proof, then rejection (no partition vs outer altar). L15-20: Rava: Entrance Hall and Sanctuary one sanctity; rejected. L20-22: silver, to spare Israel's money. L22-23: one gold pan on YK, High Priest's weakness. L23-33: spilled kav or two kav; R. Hisda (R. Yishmael b. R. Yohanan b. Beroka); Rav Ashi (R. Yosei). L33-39: heavy/light, wall, handle, ring (Ben HaSegan). L39-44: greenish gold; R. Hisda's seven golds, cut at mufaz.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / beyond page",
+   "quote": "fine gold from Sheba",
+   "problem": "Sheba appears nowhere on this page or its Rashi, and the daily pan's gold is called only greenish.",
+   "fix": "greenish gold of the daily pan; Rav Ḥisda's seven kinds of gold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     42
+    ],
+    "quote": "היה זהבה ירוק"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Ancient kingdom (modern Yemen/Ethiopia) whose gold had a distinctive greenish-yellow color, used for the daily incense pan.",
+   "problem": "No Sheba gold is named on the page; Rav Ḥisda's seven kinds do not include it.",
+   "fix": "Remove the Sheba entry.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שבעה זהבים הן"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[0].speaker",
+    "sugyot[5].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and invented reason",
+   "quote": "The daily pan's gold was yellow-green (yarok) because it came from Sheba.",
+   "problem": "The greenness is the Mishnah's clause, not Rav Ḥisda's; Rav Ḥisda lists seven kinds of gold and never mentions Sheba.",
+   "fix": "Mishnah: daily its gold was greenish. Rav Ḥisda: there are seven kinds of gold.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "היה זהבה ירוק"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.hint",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].quizSeeds[0].answer",
+    "sugyot[5].visualizableElements[0].item",
+    "sugyot[5].finalRuling",
+    "sugyot[5].topicTags[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Sheba",
+   "problem": "The topic says the daily pan's gold came from Sheba; nothing on the page says so.",
+   "fix": "Say only that the daily gold was greenish, then give Rav Ḥisda's seven kinds.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שבעה זהבים הן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "used for the Yom Kippur incense pan",
+   "problem": "The page lists good gold among seven kinds but never assigns it to any pan.",
+   "fix": "Drop 'used for the Yom Kippur incense pan'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "זהב טוב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.title",
+    "sugyot[5].learning.learnerQuestion",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "Fine Gold for Yom Kippur ... zahav tov",
+   "problem": "The page does not say the Yom Kippur pan was of zahav tov or any finer grade.",
+   "fix": "Remove the assignment of a grade to the Yom Kippur pan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "זהב טוב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "the three coal pans differ in size and weight",
+   "problem": "The page establishes no three pans and no silver default for the gold discussion.",
+   "fix": "The Gemara turns to the Mishnah's clause that the daily gold was greenish and lists the kinds of gold.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "היה זהבה ירוק"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Chisda preserves this ethnographic-archaeological detail.",
+   "problem": "A narrative topic has no ruling, and Rav Ḥisda preserves no such detail.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שבעה זהבים הן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page says nothing about doubts.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "שמע מינה מעלות דאורייתא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The list of kinds of gold is no source for any rule about doubts.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שבעה זהבים הן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].topicTags[2]",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "between the curtains ... bein haparakhot",
+   "problem": "The area discussed is between the Entrance Hall and the outer altar, not between the curtains.",
+   "fix": "between the Entrance Hall and the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מבין האולם ולמזבח לא פרשי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "they are separate prohibitions with separate scopes, not one continuous rule",
+   "problem": "Rava says it is one category of removal, the opposite of separate prohibitions.",
+   "fix": "It is one and the same removal (Rava).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "רבא שם פרישה אחת היא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].argumentFlow[0].text",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false ruling",
+   "quote": "only during incense burning",
+   "problem": "The page says they also remove themselves during the blood presentations of the anointed priest's bull, the communal error bull and the idolatry goats.",
+   "fix": "They remove themselves during the incense burning and also during those blood presentations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "פורשין בשעת מתן פר כהן"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 misstated step",
+   "quote": "blood sprinkling has a lesser exclusion",
+   "problem": "The step drops the objection about a further distinction and Rava's answer.",
+   "fix": "Objection: there is also this distinction between Sanctuary and Entrance Hall area; Rava: it is one removal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבא שם פרישה אחת היא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "There is a prohibition in the space between the curtains even during blood sprinkling.",
+   "problem": "The step's point is Rabbi Pedat's verbal analogy of 'atonement' from Yom Kippur; Rabbi Pedat is not named.",
+   "fix": "Rabbi Pedat: derived by 'atonement' - 'atonement' from Yom Kippur.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "פדת אתיא כפרה כפרה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Graduated exclusion: Kodesh Kodashim for incense; Hekhal area for inner blood sprinkling.",
+   "problem": "Rav Aḥa bar Ahava says the levels are of Torah law and received by tradition, not this.",
+   "fix": "Learn from this: the graduated levels are Torah law, received as tradition.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שמע מינה מעלות דאורייתא"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 missing core of topic",
+   "quote": "Graduated exclusion",
+   "problem": "The flow omits the proof and its rejection and Rava's inference and its rejection (lines 10 to 20), so it reads as if Rav Aḥa's statement closes the topic.",
+   "fix": "Add the challenge, the answer, Rava's inference and its rejection.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "קדושת אולם והיכל חדא מילתא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the blood sprinkling that immediately follows also occurs in the Holy of Holies",
+   "problem": "The blood presentations discussed are those of the anointed priest's bull, the communal bull and the idolatry goats, not a rite following the incense in the Holy of Holies.",
+   "fix": "The baraita also requires removal during the blood presentations of those offerings.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מתן פר כהן משיח"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "absolute solitude is required only during incense burning",
+   "problem": "The page extends removal to blood presentations and states no depends-on-rite system.",
+   "fix": "Removal applies at incense burning and at those blood presentations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "פורשין בשעת מתן פר כהן"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "Incense-Only or All Tumah?",
+   "problem": "Ritual impurity is not discussed anywhere on the page.",
+   "fix": "Incense only, or blood presentations too?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "פורשין בשעת מתן פר כהן"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong reason",
+   "quote": "Silver is used for the ordinary daily service to distinguish it from the elevated Yom Kippur service",
+   "problem": "The Gemara's reason for silver is that the Torah spared the money of Israel.",
+   "fix": "Because the Torah spared the money of the Jewish people.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "התורה חסה על ממונן"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong reason",
+   "quote": "material switch itself as a deliberate halachic distinction marking Yom Kippur's incense service as elevated",
+   "problem": "The whole topic explains silver as marking rank, and never gives the page's reason of saving money.",
+   "fix": "Silver is used daily to spare Israel's money, since the scooping wears the vessel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "התורה חסה על ממונן"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "Gold by Night",
+   "problem": "The contrast is every day against Yom Kippur; nothing concerns night.",
+   "fix": "Silver Daily, Gold on Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "והיום חותה בשל זהב"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "used for the daily incense offering on the golden altar in the Sanctuary",
+   "problem": "The silver pan is for scooping the coals; the page does not say it serves at the golden altar (Rashi: daily one pours from vessel to vessel).",
+   "fix": "Silver pan used on ordinary days to scoop the coals.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "היה חותה בשל"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].finalRuling",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].topicTags[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented reason",
+   "quote": "inside the Holy of Holies everything is gold",
+   "problem": "The Gemara's reason is the High Priest's weakness (no pouring from pan to pan); gold interior, ark and cherubim appear nowhere.",
+   "fix": "So as not to tire the High Priest: he scoops and brings in with the same pan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "משום חולשא דכ"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong question and answer",
+   "quote": "harmonizes with the other gold vessels",
+   "problem": "The question is why on Yom Kippur the same pan is used to scoop and carry in; the answer is the High Priest's weakness, not matching gold.",
+   "fix": "Why does he scoop and carry in with one pan? Because of the High Priest's weakness.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "משום חולשא דכ"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].finalRuling",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].misconceptions[0].correction",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Yom Kippur firepan: 3 kavim",
+   "problem": "The three-kav measure on this page is the pan the daily coals are poured into (a kav spills and is swept into the channel), not a Yom Kippur pan.",
+   "fix": "Daily: scoop with four kav and pour into three; a kav spills.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "קב גחלים מכבדן לאמה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.title",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false topic",
+   "quote": "3 kavim on Yom Kippur vs 4 kavim daily",
+   "problem": "The topic is how many coals spill in the daily pouring and whose view the two-kav baraita follows, not daily against Yom Kippur sizes.",
+   "fix": "Reframe around the spilled kav or two kav and the answers of Rav Ḥisda and Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תני חדא קב ותניא"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false step",
+   "quote": "High Priest carries alone on Yom Kippur - reduced quantity makes it manageable.",
+   "problem": "These lines set out two baraitot (one kav or two spilled) and ask whose view the second follows.",
+   "fix": "One baraita says a kav spilled, another two kav; whose view is two?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תני חדא קב ותניא"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "Kodesh Kodashim is smaller - 3 kavim is sufficient for the cloud to fill it.",
+   "problem": "Rav Ḥisda speaks and attributes the two-kav baraita to Rabbi Yishmael son of Rabbi Yoḥanan ben Beroka; nothing about space or cloud. Rav Ashi's answer is absent.",
+   "fix": "Rav Ḥisda: it follows Rabbi Yishmael b. R. Yoḥanan b. Beroka; Rav Ashi: even Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רב חסדא רבי ישמעאל"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.hint",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented reason",
+   "quote": "designed for team carry during public service",
+   "problem": "No team carries any pan; the page gives a reason (the High Priest's arm helps him) only for the longer handle.",
+   "fix": "Daily heavy, today light; thinner wall; longer handle so the High Priest's arm can support it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כדי שתהא זרועו"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "team carry",
+   "problem": "The contrast of a team daily against a solo carrier is not on the page.",
+   "fix": "Remove the team claim.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כדי שתהא זרועו"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "weighed less overall because it was smaller in size",
+   "problem": "The baraita explains lightness by a thinner wall, not a smaller size.",
+   "fix": "It was lighter because its wall was thin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "היתה גלדה עבה והיום"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The Rambam is not on the page or in its Rashi.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כדי שתהא זרועו"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[4].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "wrong source line",
+   "quote": "yoma-044b-l37",
+   "problem": "The step about the lighter pan links to line 37 segment l37, which is about the ring and Ben HaSegan; the light pan is stated on line 34.",
+   "fix": "Link to yoma-044b-l33.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "היה לה ניאשתיק"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 missing content",
+   "quote": "designed for solo carry by the High Priest alone",
+   "problem": "The flow omits the thin wall, long handle and the ring (with Ben HaSegan's name).",
+   "fix": "Add the baraitot on wall, handle and ring.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "היה לה ניאשתיק"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "into the Amah channel of the Courtyard that goes out",
+   "problem": "The English belongs to another Rashi line and says nothing of this line.",
+   "fix": "and the Sanctuary more than the area between the Entrance Hall and the Altar - these are from the Torah,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "וההיכל מבין האולם ולמזבח"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and the Sanctuary more than the area between the Entrance Hall and the Altar",
+   "problem": "The English belongs to another Rashi line and says nothing of this line.",
+   "fix": "into the channel, the Courtyard conduit that goes out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "סילון של עזרה היוצאת"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "coals wears down the vessel and diminishes it.",
+   "problem": "The English belongs to another Rashi line and says nothing of this line.",
+   "fix": "in itself, and the rest of the Courtyard is its own single level of sanctity,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ושאר כל העזרה קדושה אחת"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in itself, and the rest of the Courtyard is its own single level of sanctity,",
+   "problem": "The English belongs to another Rashi line and says nothing of this line.",
+   "fix": "coals wears down the vessel and diminishes it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "שוחקת את הכלי ומחסרתו"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a kav of coals spills out for him; he sweeps it",
+   "problem": "The English belongs to another Rashi line and says nothing of this line.",
+   "fix": "they decreed concerning the Entrance Hall on account of the Sanctuary, the air-space",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "גזור אולם אטו היכל"
+   }
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "they decreed concerning the Entrance Hall on account of the Sanctuary, the air-space",
+   "problem": "The English belongs to another Rashi line and says nothing of this line.",
+   "fix": "a kav of coals spills out for him; he sweeps it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "מתפזר לו קב גחלים"
+   }
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 omission",
+   "quote": "for from the Sanctuary they separate, whether for the burning or",
+   "problem": "The words 'on account of the innermost sanctuary' are dropped.",
+   "fix": "of sanctity, for from the Sanctuary they separate on account of the innermost chamber, whether for burning or",
+   "doubt": true
+  },
+  {
+   "id": "F44",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 actor",
+   "quote": "They were considerate",
+   "problem": "The quoted words have the Torah as subject (it spared), not 'they'.",
+   "fix": "'[The Torah] spared",
+   "doubt": true
+  },
+  {
+   "id": "F45",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[15].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 line alignment",
+   "quote": "Therefore regarding separation too",
+   "problem": "Words of lines 15 and 16 are shifted into the English of lines 14 and 15.",
+   "fix": "Keep each line's words on its own line."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers in the shown English were checked from memory only, not against a text"
+ ]
+}

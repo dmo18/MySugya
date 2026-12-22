@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-62a-c1",
+ "daf": "62a",
+ "pageReading": "Lines 1-2: Rava's retort to Rav Nachman, continued from 61b (Rashi 1): by your reasoning, does he burn his flock? The reply: not comparable; of burning 'it' is not written, of sending 'it' is written. Lines 2-8: Rav Pappi in Rava's name, he sends the first; Rav Shimi in Rava's name, he sends the last. Rav Shimi: atonement was completed with it. Rav Pappi: like Rabbi Yosei, the mitzvah is with the first. Lines 8-14: which Rabbi Yosei? Suggestion: the three baskets of three se'ah marked alef, bet, gimmel, with a baraita giving the reason. Lines 14-15: rejected, perhaps when the first became fit the last was not yet fit. Lines 15-20: rather Rabbi Yosei of the Paschal offering lost and found: Sages, whichever he wants; Rabbi Yosei, the first, unless the second is choicer. No decision between the two reports. Line 21: end of chapter. Lines 22-25: Mishnah, the two goats should be alike in appearance, height, price and bought together, valid if not. Lines 25-31: one died before the lots, a mate for the second; after, a new pair, new lots and a declaration. Lines 31-33: the second grazes, is sold, money to a gift offering, since a communal sin offering does not die; Rabbi Yehuda says it dies. Lines 34-35: Rabbi Yehuda further: blood spilled, the sent goat dies; sent goat died, the blood is spilled. Line 36: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three are not comparable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "התם לא כתיב אותו הכא כתיב אותו"
+   },
+   "problem": "The page compares only two things, burning (there) and sending (here), not three.",
+   "fix": "the two are not comparable"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "התם לא כתיב אותו הכא כתיב אותו"
+   },
+   "problem": "Nothing on the page speaks of practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 61b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מי דמי התם לא כתיב אותו"
+   },
+   "problem": "Rava raises the objection 'And does he burn his flock?' against Rav Nachman (Rashi 1). 'Is it comparable?' rejects Rava's objection, so it is the reply to Rava and not Rava's own words. The shown English also gives it to Rav Nachman.",
+   "fix": "Rav Nachman's side, replying to Rava (unnamed in the Hebrew on this amud)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In the baraita, Rabbi Yehuda disagrees about the second goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "רבי יהודה אומר תמות"
+   },
+   "problem": "Rabbi Yehuda's dispute about the second goat stands in the Mishnah that opens the new chapter, not in a baraita.",
+   "fix": "In the Mishnah, Rabbi Yehuda disagrees about the second goat"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "even if they are not alike they are invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ואף על פי שאין שוין כשרין"
+   },
+   "problem": "The Mishnah says goats that are not alike are valid. The correction states the opposite and repeats the misconception.",
+   "fix": "even if they are not alike they are valid"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for a individual sin offering does not die",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שאין חטאת צבור מתה"
+   },
+   "problem": "The Mishnah's reason is that a communal sin offering does not die. Rashi says the rule of death was received about an individual's sin offering, so this is the reverse.",
+   "fix": "for a communal sin offering does not die"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Shimi's report (send the last) rests on",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אמר ראשון משלח ורב שימי משמיה דרבא אמר אחרון משלח"
+   },
+   "problem": "The Gemara leaves the two reports in Rava's name undecided, as the topic's own resolution says, and states no halacha. The field presents an undecided dispute and an analytical summary as a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "the individual offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "קרבנות צבור תמידין"
+   },
+   "problem": "Rashi says communal offerings, not individual ones.",
+   "fix": "to purchase from them the communal offerings, the daily"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for slaughtering the Paschal offering has not arrived, the first does not become fit either.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "קמייתא להקריב ממנה"
+   },
+   "problem": "The line is about the first basket being fit to offer from. The English belongs to Rashi line 18, on the Paschal offering.",
+   "fix": "first, to offer from it. 'Not yet fit was"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "first, to offer from it. 'Not yet fit was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שחיטת הפסח לא איחזי קמא"
+   },
+   "problem": "The line says that until the time for slaughtering the Paschal offering the first is not fit either. The English belongs to Rashi line 7, on the baskets.",
+   "fix": "for slaughtering the Paschal offering has not arrived, the first does not become fit either."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "this comes to add. 'The one to be sent away shall die' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ובתמורה (דף טו.) מה מצינו ולד"
+   },
+   "problem": "The line cites Temurah 15a and begins the comparison with the offspring of a sin-offering. The English belongs to Rashi line 42.",
+   "fix": "and in Temurah (15a): just as we find that the offspring of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and in Temurah (15a): just as we find that the offspring of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "אתא לאוסופי: ימות המשתלח"
+   },
+   "problem": "The line finishes 'what this comes to add' and opens the comment on 'the goat that is sent shall die'. The English belongs to Rashi line 36.",
+   "fix": "this comes to add. 'The one to be sent away shall die' -"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rashi says it is Rava (continued from 61b) answering Rav Nachman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "רבא קא מהדר ליה לרב נחמן"
+   },
+   "problem": "The 'continued from 61b' label is put inside what Rashi says. Rashi says only that Rava is answering Rav Nachman.",
+   "fix": "Rashi says it is Rava answering Rav Nachman"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-062a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 source label",
+   "quote": "as it was taught</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דפסח (דתנן) המפריש פסחו"
+   },
+   "problem": "The printed Hebrew, in parentheses, has the formula for a Mishnah ('we learned'), while the English says a baraita. The parentheses may mark the word as doubtful.",
+   "fix": "as we learned (noting that the printed word is in parentheses)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 163,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The printed color word in Rashi line 22 is unclear on the page and its true reading could not be settled from the packet.",
+  "Rashi's references to Horayot and Temurah were not compared with those tractates."
+ ]
+}

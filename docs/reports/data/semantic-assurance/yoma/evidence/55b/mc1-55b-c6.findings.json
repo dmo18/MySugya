@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-55b-c6",
+ "daf": "55b",
+ "pageReading": "Lines 1-5: (continuing from 55a) R. Yehuda does not accept writing; mishnah: R. Yehuda says there was only one stand; two were not made because they get switched; they could be labelled bull and goat, so he does not accept writing. Lines 5-13: objection: thirteen inscribed horns in the Temple (new and old shekels, nests, young birds for olah, wood, frankincense, gold for kapporet, six for voluntary); explanation: nests are turtledoves, young birds pigeons, all burnt-offerings, words of R. Yehuda. 13-15: Rav Dimi: in the West they say it is a decree because of a sin-offering whose owners died. 15-17: are we concerned? mishnah: sin-offering sent from overseas is offered presuming owner alive. 17-18: rather owners who certainly died. 18-19: pick out four zuz, throw into water, rest permitted? R. Yehuda does not accept bereira. 19-22: source? mishnah of wine bought from Samaritans on Shabbat eve: two log I will separate are teruma (cut off). Line 23 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לית ליה ברירה מנא לן"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / P3",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לית ליה ברירה מנא לן"
+   },
+   "problem": "The page gives no ruling and does not mention the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לית ליה ברירה מנא לן"
+   },
+   "problem": "The page states no halachic ruling; the discussion is analytical and cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as The Gemara states it, the money of an owner who died lies among valid money and invalidates it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "גזירה משום חטאת שמתו בעליה"
+   },
+   "problem": "The Gemara states only a decree because of a sin-offering whose owners died; the mixing and invalidating of valid money is Rashi's explanation.",
+   "fix": "as Rashi explains it, the money of an owner who died lies among valid money and invalidates it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts that from the mishnah of the sin-offering sent from overseas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "ומי חיישינן והתנן השולח"
+   },
+   "problem": "The Gemara uses the mishnah to reject the concern that an owner may have died, not to accept it.",
+   "fix": "The Gemara rejects that from the mishnah of the sin-offering sent from overseas"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and the rest will be forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והנך נישתרו"
+   },
+   "problem": "The Hebrew says the remaining coins will be permitted.",
+   "fix": "and the rest will be permitted"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "we do not rely on bereira to permit something permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "אברירה למשרי איסורא"
+   },
+   "problem": "Rashi says we do not rely on bereira to permit something forbidden.",
+   "fix": "to permit something forbidden"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "on retroactive designation to permit something permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אברירה למשרי איסורא"
+   },
+   "problem": "למשרי איסורא means to permit a prohibition.",
+   "fix": "on retroactive designation to permit something forbidden."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "one who is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מי שעליו להביא שקלי שנה זו"
+   },
+   "problem": "מי שעליו להביא is one who is obligated to bring, the opposite of exempt.",
+   "fix": "one who is obligated"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and this is [what is meant by] 'because of the mixtures.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "לתת לתוכן מעות שלוקחין"
+   },
+   "problem": "The English of Rashi 37 and 47 is exchanged: each shows the other line's translation.",
+   "fix": "rashi[37]: to put into them money obtained from all the animals left to graze, of the surplus of guilt-offerings and sin-offerings. rashi[47]: and this is [what is meant by] 'because of the mixtures.' 'Whose owner has certainly died' - that we know of him that he died"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l05].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, added gloss contradicting the Hebrew and Rashi",
+   "quote": "for obligatory offerings consisting of pairs of pigeons or turtledoves",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055b-l05",
+    "quote": "וקינין וגוזלי עולה"
+   },
+   "problem": "In this source nests are turtledoves and all are burnt-offerings (l09), and Rashi 28 says there were no horns for obligatory bird-offerings; the gloss says the opposite.",
+   "fix": "for turtledoves brought as burnt-offerings"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "due to the potential mixture between the two",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055b-l09",
+    "quote": "וכולן עולות, דברי רבי יהודה"
+   },
+   "problem": "The gloss gives the reason as a mixture of sin-offerings with burnt-offerings. The page does not say this: the previous amud gives obligatory with voluntary, and Rashi here ties the mixtures to money of an owner who died.",
+   "fix": "due to the mixtures (delete 'between the two')"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[30].links",
+    "rashi[31].links",
+    "rashi[32].links",
+    "rashi[33].links",
+    "rashi[34].links",
+    "rashi[35].links"
+   ],
+   "severity": "S3",
+   "rule": "S2 test: Rashi shown under a line it does not explain",
+   "quote": "yoma-055b-l09",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "המתנדב עצים"
+   },
+   "problem": "Rashi 30 to 35 explain only wood, frankincense and gold, which stand in segment l05, but are also shown under l09, which has none of these words.",
+   "fix": "Link rashi 30 to 35 to yoma-055b-l05 only.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "The mishnah texts of Shekalim, Demai and the verses in Ezra and Chronicles cited by Rashi are not in the packet"
+ ]
+}

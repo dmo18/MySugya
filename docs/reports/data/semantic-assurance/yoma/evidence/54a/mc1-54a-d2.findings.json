@@ -1,0 +1,1024 @@
+{
+ "reviewId": "mc1-54a-d2",
+ "daf": "54a",
+ "pageReading": "L1-3: end of Ulla's report: 'all her splendor' is her chamber; the reply 'I say the Ark was buried in its place', from the staves verse. L3-9: Rabba asks Ulla for the proof ('there to this day' = forever) and objects from Judges 1:21. L9-16: two baraitot (R. Yehuda 52 years; R. Yosei 7 years, explained by R. Yohanan). L16-21: Ulla: 'there' is written here; objection from the sons of Simeon and Sennacherib; refuted. L21-27: Sages: wood chamber; Mishnah of the priest; R. Helbo (axe); school of R. Yishmael. L27-32: Rav Yehuda's staves contradiction, baraita, two breasts. L32-35: Rav Ketina, cheruvim shown to pilgrims. L35-40: Rav Hisda objects, Rav Nahman's bride; Rav Hana bar Rav Ketina objects, answer: divorced. L40-47: which Temple and curtain: First Temple, gate curtains (13 curtains); Rav Aha bar Yaakov: Second Temple, drawn cheruvim. L47-48: kema'ar ish veloyot, Rabba bar Rav Sheila, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "is interpreted as the cheruvim facing each other (symbol of divine love) being exposed at the Temple's destruction",
+   "problem": "The page reads 'all her splendor' (hadarah) as her chamber (hadrah), meaning the hidden Ark. It says nothing about cheruvim being exposed.",
+   "fix": "'All her splendor' is read as 'her chamber', the Ark hidden innermost.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כל הדרה חדרה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "R. Yehuda teaches that the world's ends converge in Jerusalem",
+   "problem": "R. Yehuda teaches that no one passed through Judea for fifty-two years. Nothing about the ends of the world.",
+   "fix": "R. Yehuda teaches that no one passed through Judea for fifty-two years.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "חמשים ושתים שנה לא עבר איש ביהודה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong position",
+   "quote": "R. Shimon ben Yochai says it is hidden under the Temple",
+   "problem": "On this page the view is that the Ark was buried in its place, and the Sages say it was hidden in the wood chamber. 'Under the Temple' is not said, and the Babylon view of R. Eliezer is on 53b only.",
+   "fix": "R. Shimon ben Yochai says the Ark was buried in its place; the Sages say in the Chamber of the Woodshed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ארון במקומו נגנז"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The HP's service in the Second Temple was performed toward the even ha-shetiya regardless.",
+   "problem": "No line of this amud mentions the High Priest's service or the foundation stone. The second half of the page (staves, cheruvim, curtains) is missing.",
+   "fix": "Replace with the staves contradiction, Rav Ketina's cheruvim and the curtains.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "how the cheruvim in the Holy of Holies were facing each other ... Cheruvim Facing Each Other as a Sign of Divine Favor",
+   "problem": "Lines 1-25 discuss where the Ark is (buried in its place or in the wood chamber) and the meaning of 'to this day'. There are no cheruvim in this range.",
+   "fix": "Where the Ark was hidden, and what 'to this day' means.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ארון במקומו נגנז"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "when the Temple was destroyed, the cheruvim on the Ark were seen facing each other",
+   "problem": "The verse is explained as the hidden Ark (her chamber), not cheruvim seen at the destruction.",
+   "fix": "Was the Ark exiled or buried in its place?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כל הדרה חדרה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "R. Yehuda notes the world's extremities meet in Jerusalem.",
+   "problem": "R. Yehuda says no one passed through Judea for fifty-two years.",
+   "fix": "R. Yehuda says no one passed through Judea for fifty-two years.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "חמשים ושתים שנה לא עבר איש ביהודה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Their exposure during destruction was the ultimate violation of sacred privacy. ... their exposed intimacy at destruction = Israel's deepest humiliation.",
+   "problem": "Neither lines 1-25 nor the rest of the amud says the cheruvim were exposed at the destruction.",
+   "fix": "State the page's points: the Ark buried in its place, 'there ... to this day', the wood chamber.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ארון במקומו נגנז"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "What did the position of the cheruvim on the Ark indicate about the relationship between God and Israel ... the Talmud connects their facing position to the state of the divine-human relationship",
+   "problem": "The cheruvim appear only from line 32, outside this topic (lines 1-25). The topic's own question is where the Ark is.",
+   "fix": "Ask whether the Ark was exiled or hidden, and where.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "ומראין להם את הכרובים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "like three people facing each other in intimacy",
+   "problem": "The page compares the cheruvim to the love of a male and female, two, not three people.",
+   "fix": "like the love of a male and female",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כחבת זכר ונקבה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "like three people facing each other in closeness and affection",
+   "problem": "The comparison on the page is a male and a female, not three people.",
+   "fix": "like the love of a male and female",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כחבת זכר ונקבה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "When Israel would sin, the cheruvim would turn away.",
+   "problem": "No line says the cheruvim turned away when Israel sinned.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שהיו מעורים זה בזה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The cheruvim facing each other was a sign of divine favor and love toward Israel; the Talmud records that pilgrims were shown this during festivals",
+   "problem": "Rav Ketina's teaching is on lines 32-35, outside this topic's lines 1-25.",
+   "fix": "State the takeaway of lines 1-25 about the Ark's hiding and 'to this day'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ישראל עולין לרגל מגללין להם את הפרוכת"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false added claim",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the amud derives any rule about doubts.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כחבת זכר ונקבה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "the disclosure of the cheruvim's position during festivals",
+   "problem": "The festival display is on lines 32-35, outside this topic.",
+   "fix": "Describe the difficulty of 'to this day' meaning forever.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ישראל עולין לרגל"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the cheruvim were facing each other (as in divine favor) even as the Temple was destroyed.",
+   "problem": "The line says 'all her splendor' means her chamber, the hidden Ark.",
+   "fix": "'All her splendor' means her chamber: the Ark, hidden innermost.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כל הדרה חדרה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The world's extremities all meet in Jerusalem - it is the geographic and cosmological center.",
+   "problem": "Line 2 is the statement that the Ark was buried in its place. Nothing about the world's extremities.",
+   "fix": "R. Shimon ben Yochai: the Ark was buried in its place, as the staves verse shows.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שאני אומר ארון במקומו נגנז"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The cheruvim's intimate posture at the moment of destruction shows God's love persisted even through the destruction.",
+   "problem": "Line 3 onward is Rabba asking Ulla how the verse shows the Ark stayed. The whole exchange, the objections and Ulla's refutation and the wood chamber traditions are missing.",
+   "fix": "Rabba asks Ulla for the proof: 'there to this day' means forever.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "רבה לעולא מאי משמע"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "step speaker",
+   "quote": "Gemara",
+   "problem": "Line 1 continues Ulla's report and line 3 is Rabba speaking to Ulla, not an anonymous Gemara voice.",
+   "fix": "Ulla's report (continued from 53b); Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר ליה רבה לעולא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose tags",
+   "quote": "cheruvim",
+   "problem": "Tags (cheruvim, divine love, Jerusalem centrality) do not describe lines 1-25.",
+   "fix": "Use tags about the Ark's hiding place."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements"
+   ],
+   "severity": "S3",
+   "rule": "secondary",
+   "quote": "kapporet",
+   "problem": "Visual items (cheruvim, kapporet, divine love) are not in lines 1-25.",
+   "fix": "Ark, wood chamber, floor tile, axe."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "pilgrims were shown this as evidence of God's enduring love.",
+   "problem": "The misconception and its correction rest on lines 32-35, outside this topic.",
+   "fix": "Replace with a misconception about 'to this day'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ישראל עולין לרגל"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Their exposed intimate posture at the moment of destruction shows that even in the moment God allowed destruction, the love persisted - yet was violated by the gentiles' intrusion.",
+   "problem": "The page says nothing about cheruvim at the destruction or gentiles intruding.",
+   "fix": "Ask how 'there to this day' shows the Ark is still in its place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ארון במקומו נגנז"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "their exposed intimacy at destruction was Israel's deepest humiliation and paradoxically, a sign of God's enduring love.",
+   "problem": "An aggadic topic has no bottom line, and this one is not stated anywhere on the page.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ארון במקומו נגנז"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Where was the Ark hidden? Various traditions about its location",
+   "problem": "Lines 27-47 treat the staves, the cheruvim shown to pilgrims and the curtains, not where the Ark was hidden.",
+   "fix": "The staves, the cheruvim shown to pilgrims, and the curtain.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 false added claim",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "No rule about doubts appears on the amud.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "under the Temple, in a cave in Beit Shemesh, carried to Babylon, or hidden elsewhere",
+   "problem": "No Beit Shemesh cave appears, and this topic's lines do not list hiding places at all.",
+   "fix": "Ask how the staves could be seen and not seen.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "בלשכת דיר העצים היה גנוז"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Mishna preserves the tradition that it was hidden by the Sages of Josiah's generation.",
+   "problem": "The Mishnah quoted here tells of a priest who saw an odd floor tile. It does not mention Josiah or his Sages.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "מעשה בכהן אחד שהיה מתעסק"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Ark Fate Traditions and the Second Temple Sprinkling Target",
+   "problem": "Neither subject is in lines 27-47.",
+   "fix": "The staves, the cheruvim and the curtains.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong position",
+   "quote": "Babylon (R. Shimon ben Yochai) or under the Temple (R. Eliezer). Both preserve hope of finding it.",
+   "problem": "R. Eliezer is the one who says Babylon (53b) and the view on line 2 is buried in its place; the positions are exchanged, the hope claim is invented, and none of it is in lines 27-47.",
+   "fix": "Rewrite from lines 27-47.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ארון במקומו נגנז"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "does uncertainty about the Ark's fate undermine the validity of the Second Temple Yom Kippur service? ... if the Ark's fate is uncertain, so might be the sprinkling target.",
+   "problem": "Lines 27-47 raise no question about the validity of the service or a sprinkling target.",
+   "fix": "Use the topic's own questions: staves, cheruvim, curtain.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Talmud resolves this by establishing that regardless of what happened to the Ark, the even ha-shetiya marks the precise spot where the Ark stood.",
+   "problem": "The foundation stone is not mentioned anywhere on this amud.",
+   "fix": "Delete; describe the page's answers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the even ha-shetiya marks the permanent location of the Ark's original position; the High Priest always sprinkles toward that spot",
+   "problem": "The page states no such principle.",
+   "fix": "The staves pressed against the curtain; the cheruvim were shown to pilgrims.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "legal_principle",
+   "problem": "The topic is aggadic and descriptive, not a legal principle.",
+   "fix": "conceptual"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the Talmud establishes that the spatial location was always the true target.",
+   "problem": "No line establishes this.",
+   "fix": "Describe the difficulty of the curtain in the First Temple.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Shimon ben Yochai",
+   "problem": "Line 9 is R. Yehuda's baraita about fifty-two years; it says nothing of the Ark going to Babylon, and line 9 is outside this topic.",
+   "fix": "Rav Yehuda raises the staves contradiction (lines 27-28).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "ר' יהודה אומר חמשים ושתים שנה לא עבר איש ביהודה"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Eliezer ... The Ark is hidden under the Temple sanctuary - it was not taken to Babylon.",
+   "problem": "R. Eliezer holds the Ark went to Babylon (53b), and line 10 is part of R. Yehuda's baraita.",
+   "fix": "Replace with the baraita on the staves (lines 29-32).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "עבר איש ביהודה שנאמר"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Josiah hid the Ark (as noted on 53b) to prevent its exile.",
+   "problem": "Line 11 is the verse in R. Yehuda's baraita. R. Shimon ben Yochai says nothing here about Josiah, and the step imports content from 53b.",
+   "fix": "Replace with Rav Ketina's teaching (lines 32-35).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ההרים אשא בכי ונהי"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The HP in the Second Temple sprinkled blood toward the even ha-shetiya where the Ark had stood",
+   "problem": "Line 12 is the Jeremiah verse; no sprinkling or foundation stone is mentioned. The objections, the curtain discussion and the cut-off end of the amud are missing.",
+   "fix": "Replace with the curtain discussion (lines 40-47).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ועד בהמה נדדו הלכו"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs",
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-054a-l09",
+   "problem": "All four links point to lines 9-12, outside the topic's lines 27-47 and unrelated to the steps.",
+   "fix": "Link steps to lines 27-47.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose tags",
+   "quote": "hidden under Temple",
+   "problem": "Tags describe traditions not in lines 27-47.",
+   "fix": "staves, cheruvim, curtain"
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the HP always sprinkles toward that spot, making the ritual spatially anchored",
+   "problem": "Not stated on this amud.",
+   "fix": "Replace with a misconception from lines 27-47.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements"
+   ],
+   "severity": "S3",
+   "rule": "secondary",
+   "quote": "even ha-shetiya",
+   "problem": "The listed items are not in lines 27-47.",
+   "fix": "staves, curtain, cheruvim"
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong position",
+   "quote": "R. Shimon ben Yochai: taken to Babylon. R. Eliezer: hidden under the Temple. Josiah hid it (Mishna).",
+   "problem": "R. Eliezer says Babylon, the Mishnah names no Josiah and places the Ark by the odd tile; 'All agree it was not destroyed' and the sprinkling claim are not on the page.",
+   "fix": "Ask about lines 27-47.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "וידעו ביחוד ששם ארון גנוז"
+   }
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "the HP's service location (even ha-shetiya) is independent of where the Ark is.",
+   "problem": "No ruling is stated; the topic is aggadic.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יהודה רמי כתיב ויראו ראשי הבדים"
+   }
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge"
+   ],
+   "severity": "S3",
+   "rule": "secondary",
+   "quote": "HP service location",
+   "problem": "The service location is not needed for lines 27-47.",
+   "fix": "cheruvim, staves, Temple curtains"
+  },
+  {
+   "id": "F47",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'and they shall cover it with a covering of tachash hide, and take",
+   "problem": "The English belongs to another line (it matches entry 39).",
+   "fix": "and the doorway was in the middle of the amah-width screen wall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "והפתח באמצע אמה טרקסין היה"
+   }
+  },
+  {
+   "id": "F48",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and the doorway was in the middle of the amah-width screen wall",
+   "problem": "The English belongs to another line (it matches entry 25).",
+   "fix": "'and they shall cover it with a covering of tachash hide, and take",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "וכסו אותו במכסה עור תחש ולקחו"
+   }
+  },
+  {
+   "id": "F49",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "cheruvim' - since one might think this refers to the cheruvim that",
+   "problem": "The English belongs to another line (it matches entry 49).",
+   "fix": "Beitza (7a): 'if they were attached by sinews",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "אם היו מעורות בגידין"
+   }
+  },
+  {
+   "id": "F50",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Beitza (7a): 'if they were attached by sinews",
+   "problem": "The English belongs to another line (it matches entry 31).",
+   "fix": "cheruvim' - since one might think this refers to the cheruvim that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "כרובים דקס\"ד בכרובים שעשה"
+   }
+  },
+  {
+   "id": "F51",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "they are permitted.'",
+   "problem": "אסורות means forbidden, not permitted.",
+   "fix": "they are forbidden.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אסורות ולא יבאו לראות"
+   }
+  },
+  {
+   "id": "F52",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[5].links",
+    "rashi[26].links",
+    "rashi[43].links",
+    "rashi[52].links"
+   ],
+   "severity": "S3",
+   "rule": "missing second link on a shared printed line",
+   "quote": "",
+   "problem": "Each line ends one comment and starts or finishes another, but links to only one of the two segments (5 lacks l13, 26 lacks l31, 43 lacks l36, 52 lacks l42).",
+   "fix": "Add the second link."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 50,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Wording of the 53b statements beyond the context lines in the packet",
+  "Verse numbers checked from memory, not against a Bible text",
+  "Vilna page layout"
+ ]
+}

@@ -368,12 +368,6 @@
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "label",
-   "key": "yoma-047b-l37",
-   "finding": "47b: yoma-047b-l37 is labelled line 37 but its first word is on printed line 39",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
-  },
-  {
    "kind": "catchword-row",
    "key": "47b",
    "finding": "47b: printed catchword row 40 ('רב') has no segment",
@@ -390,12 +384,6 @@
    "key": "48a",
    "finding": "48a: printed catchword row 33 ('חישב') has no segment",
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
-  },
-  {
-   "kind": "label",
-   "key": "yoma-048b-l01b",
-   "finding": "48b: yoma-048b-l01b is labelled line 1 but its first word is on printed line 2",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
   },
   {
    "kind": "catchword-row",
@@ -662,12 +650,6 @@
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "range",
-   "key": "yoma-067a-s03",
-   "finding": "yoma-067a-s03: lineRange 40-46 does not fit its lines (first line starts 40, last line spans 43-43)",
-   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
-  },
-  {
    "kind": "catchword-row",
    "key": "67b",
    "finding": "67b: printed catchword row 47 ('מה') has no segment",
@@ -680,34 +662,16 @@
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "range",
-   "key": "yoma-068a-s02",
-   "finding": "yoma-068a-s02: lineRange 10-35 does not fit its lines (first line starts 10, last line spans 31-31)",
-   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
-  },
-  {
    "kind": "catchword-row",
    "key": "68b",
    "finding": "68b: printed catchword row 43 ('וסיפא') has no segment",
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "range",
-   "key": "yoma-068b-s02",
-   "finding": "yoma-068b-s02: lineRange 13-45 does not fit its lines (first line starts 13, last line spans 42-42)",
-   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
-  },
-  {
    "kind": "catchword-row",
    "key": "69a",
    "finding": "69a: printed catchword row 45 ('אין') has no segment",
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
-  },
-  {
-   "kind": "range",
-   "key": "yoma-069a-s04",
-   "finding": "yoma-069a-s04: lineRange 44-46 does not fit its lines (first line starts 44, last line spans 44-44)",
-   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
   },
   {
    "kind": "catchword-row",
@@ -726,12 +690,6 @@
    "key": "70b",
    "finding": "70b: printed catchword row 35 ('שכל') has no segment",
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
-  },
-  {
-   "kind": "range",
-   "key": "yoma-070b-s03",
-   "finding": "yoma-070b-s03: lineRange 32-35 does not fit its lines (first line starts 32, last line spans 32-34)",
-   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
   },
   {
    "kind": "catchword-row",
@@ -854,12 +812,6 @@
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "label",
-   "key": "yoma-081a-l48b",
-   "finding": "81a: yoma-081a-l48b is labelled line 48 but its first word is on printed line 50",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
-  },
-  {
    "kind": "catchword-row",
    "key": "81a",
    "finding": "81a: printed catchword row 51 ('הוא') has no segment",
@@ -890,12 +842,6 @@
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "label",
-   "key": "yoma-083b-l01b",
-   "finding": "83b: yoma-083b-l01b is labelled line 1 but its first word is on printed line 2",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
-  },
-  {
    "kind": "catchword-row",
    "key": "83b",
    "finding": "83b: printed catchword row 43 ('למקטליה') has no segment",
@@ -912,18 +858,6 @@
    "key": "84b",
    "finding": "84b: printed catchword row 46 ('ושמואל') has no segment",
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
-  },
-  {
-   "kind": "label",
-   "key": "yoma-085a-l01b",
-   "finding": "85a: yoma-085a-l01b is labelled line 1 but its first word is on printed line 3",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
-  },
-  {
-   "kind": "uncovered-line",
-   "key": "85a:5",
-   "finding": "85a: printed line 5 ('להאכילו נבלות אם רוב ישראל ישראל') is covered by no segment",
-   "reason": "Printed line 5 of 85a is covered by no segment, a consequence of the 85a l01b label error. Fixed with that label."
   },
   {
    "kind": "catchword-row",
@@ -1025,12 +959,6 @@
    "kind": "break",
    "key": "yoma-059a-l06",
    "finding": "59a: yoma-059a-l06 line breaks differ from the print: remove break after וסבר, before רבי (printed line 7 starts there)",
-   "reason": "Same defect as this segment's listed label finding: the segment is labelled one printed line off, so its internal breaks sit one printed line off too. Fixed together with the label."
-  },
-  {
-   "kind": "break",
-   "key": "yoma-083b-l01b",
-   "finding": "83b: yoma-083b-l01b line breaks differ from the print: remove break after בשבת, before נמי, (printed line 2 starts there)",
    "reason": "Same defect as this segment's listed label finding: the segment is labelled one printed line off, so its internal breaks sit one printed line off too. Fixed together with the label."
   },
   {

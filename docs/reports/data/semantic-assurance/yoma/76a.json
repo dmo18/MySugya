@@ -1,0 +1,152 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "yoma",
+ "daf": "76a",
+ "candidateFingerprint": "f1cc5a8975e1760fb0db614a35a63a1f512a25ed88c79b90a2923d1346decad7",
+ "layerFingerprints": {
+  "writeup": "c931650bcab01afedcea07ec13fbaf2b782a829d2ab4b3ef714877ac6558851b",
+  "rashiEn": "f08d8efd291189ceb365ef048ca598bc24b5586ae60396a169e54dcf322be3ee",
+  "rashiLink": "dd14915d04474e3b7984c241cc719bdd19a750c8cd85dc381e4ec87bee5c8149",
+  "segmentEn": "280cd1421610a9fe6699e198d84645c873cba4cc2ebc76d0ff0c16c9623fbba9",
+  "layout": "c237e96f2a002e0aabe114445c678675df6c575cfb4fed4a5ee4110b6e19beb8",
+  "rashiHe": "01d7b28169625af97db65f38c0dbfc2b91f3993f228192f0ed43f848ae872d9c"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-76a-d1",
+   "contextId": "ab3d97d853150e4d5",
+   "role": "discovery",
+   "candidateFingerprint": "3292ab4b7d01d67fa1db4ed2e5acb4bd7aef8996ca33ccabc5f3092f3fc41fd5",
+   "reviewerModel": "opus",
+   "agentId": "ab3d97d853150e4d5",
+   "provenance": "not-recorded",
+   "provenanceNote": "The harness gave this review its own session (agent id above) and its findings and seed key are kept in full, but the lead saved its closing message only in the conversation, and the text was lost before it was filed. It is not reconstructed. This is a discovery review of the page as found, before the rewrite.",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 11,
+    "S2": 22,
+    "S3": 13
+   },
+   "evidence": {
+    "findings": "b567f95105e97730c0930e47381b787e80494e4424b9f1d2737115db208772a8",
+    "key": "a2903c8a82bc6a98388c4981745513009cae5712ebef52c7bdf3d3582e2003cd"
+   }
+  },
+  {
+   "reviewId": "mc1-76a-d2",
+   "contextId": "ab5103da672c95749",
+   "role": "discovery",
+   "candidateFingerprint": "3292ab4b7d01d67fa1db4ed2e5acb4bd7aef8996ca33ccabc5f3092f3fc41fd5",
+   "reviewerModel": "sonnet",
+   "agentId": "ab5103da672c95749",
+   "provenance": "not-recorded",
+   "provenanceNote": "The harness gave this review its own session (agent id above) and its findings and seed key are kept in full, but the lead saved its closing message only in the conversation, and the text was lost before it was filed. It is not reconstructed. This is a discovery review of the page as found, before the rewrite.",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 9,
+    "S2": 11,
+    "S3": 10
+   },
+   "evidence": {
+    "findings": "0a6180a8333917128e5fcfbf53ddfaa57823701fe5dc256454fd4f44b18f6b11",
+    "key": "aa456a924f2e39f82a6cbae9f8a56913ec0d0b57c8140bbdba776010237d5e05"
+   }
+  },
+  {
+   "reviewId": "mc1-76a-c1",
+   "contextId": "aaa6cd0b5b9724e5a",
+   "role": "confirmation",
+   "candidateFingerprint": "f1cc5a8975e1760fb0db614a35a63a1f512a25ed88c79b90a2923d1346decad7",
+   "reviewerModel": "opus",
+   "agentId": "aaa6cd0b5b9724e5a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f9591670880dd3c049866d893bc74e6e421d84cc520f55e15fe0413f8d468260",
+    "handback": "f1637a862eaf3012f770b9de566c6f896aa00f6f7e0ee0e2dc32f6556f0f88b4",
+    "key": "db2bfc270066b35121a61f9ad952d60e4c0538f1cb061e0bf42f78d890bc4694"
+   }
+  },
+  {
+   "reviewId": "mc1-76a-c2",
+   "contextId": "afb40592e78dd1236",
+   "role": "confirmation",
+   "candidateFingerprint": "f1cc5a8975e1760fb0db614a35a63a1f512a25ed88c79b90a2923d1346decad7",
+   "reviewerModel": "sonnet",
+   "agentId": "afb40592e78dd1236",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "717764367dbd9a68da204b1f2db8872f3f002eb7a6ef091c717762a700e7770b",
+    "handback": "99349371fcfc58f658dcd794b36cc5c0f42225f8df60a6f41898c1a45117fd92",
+    "key": "ce88985e25ef4216b77d2435e0666780c8601f79be6aaa0148bb21c6cdad2ca6"
+   }
+  },
+  {
+   "reviewId": "mc1-76a-l1",
+   "contextId": "a565c1f98fb729b02",
+   "role": "ledger",
+   "candidateFingerprint": "f1cc5a8975e1760fb0db614a35a63a1f512a25ed88c79b90a2923d1346decad7",
+   "reviewerModel": "sonnet",
+   "agentId": "a565c1f98fb729b02",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "a22ad50328aca8e1b11ca2284021e0803c5be511436f685c9612c9d634c5a88b",
+    "handback": "f08719e5738498cc114baad188d356e87c87c6657de1a7766453f1c2f83bc506"
+   },
+   "ledgerEntries": 221,
+   "ledgerClaims": 431,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "d65145a1fcdab5b09f3d814eab8e946f1653ef5386b063e4955c76a1c7e83829",
+ "independentRulingsSha256": "8e8fd3e76dcfd3edae37152551a91e359eab6d6bf353810ebef0a8d2fe2ff6b7",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The write-up of the page as found was largely wrong or about other pages. It was rewritten from the Hebrew by one author and cross-checked by a second author against the Hebrew and the discovery findings before the first repaired version was measured.",
+  "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
+  "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
+  "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md)."
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "reviewId": "mc1-54a-c2",
+ "daf": "54a",
+ "pageReading": "L1-3: end of Ulla's report: 'all her splendor' is her chamber; 'you, what do you say?'; answer: the Ark was hidden in its place, 'the staves were long'. L3-9: Rabba to Ulla: how is it shown (and there to this day); challenge from the Jebusites (Judges 1:21). L9-16: baraitot of R. Yehuda (52 years, behema) and R. Yosei (7 years, R. Yochanan's verbal analogy). L16-21: 'there' means forever; refuted from sons of Simeon and Sennacherib. L21-27: Rav Nachman: Sages say woodshed chamber; Rav Nachman bar Yitzchak: priest and floor tile; R. Chelbo: axe; school of R. Yishmael: two blemished priests, fire. L27-32: Rav Yehuda's contradiction, seen and not seen; baraita: bulged like two breasts. L32-35: Rav Ketina: cherubs shown to pilgrims. L35-40: Rav Chisda objects, Rav Nachman's bride parable; Rav Chana bar Rav Ketina objects from the priest; reply: divorced. L40-47: which Temple: First with curtain of gates (R. Zeira: 13 curtains, 7+2+2+2), or Rav Acha bar Yaakov: Second with cherubs of form; verse kemaar ish veloyot, Rabba bar Rav Sheila begins (open at page end; L48 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yishmael",
+   "problem": "The one who questions and challenges Ulla is Rabba, not R. Yishmael.",
+   "fix": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבה לעולא מאי משמע"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].label",
+    "sugyot[0].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "School of Rabba",
+   "problem": "The teaching about the two blemished priests is from the school of R. Yishmael.",
+   "fix": "School of R. Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "תנא דבי רבי ישמעאל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "It is taught in a Mishnah",
+   "problem": "R. Yehuda's teaching is a baraita (tanya), not a Mishnah.",
+   "fix": "It is taught in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "והתניא ר' יהודה אומר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page says nothing about the Rambam, and the view just described is refuted on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ואסיר גבולות עמים ועתודותיהם שושתי תיובתא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah says 'and the staves were long'",
+   "problem": "The words are a verse cited by the baraita (talmud lomar), not a Mishnah.",
+   "fix": "the verse says 'and the staves were long'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "ת\"ל ויאריכו הבדים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a woman's three breasts",
+   "problem": "The Hebrew says two breasts.",
+   "fix": "a woman's two breasts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ונראין כשני דדי אשה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The ends of three staves pressing into a curtain from behind, making three bulges",
+   "problem": "There are two staves making two bulges, like two breasts.",
+   "fix": "The ends of the two staves ... making two bulges",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ונראין כשני דדי אשה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three in the inner sanctuary (devir)",
+   "problem": "Each of these groups is two (entrances of Sanctuary and Entrance Hall, devir, upper chamber), not three.",
+   "fix": "seven; two (one for the Sanctuary, one for the Entrance Hall); two in the devir; two corresponding above",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "שתים בדביר ושתים כנגדן בעליה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three objections are raised against his statement",
+   "problem": "Only two objections are raised, by Rav Chisda (line 35) and Rav Chana bar Rav Ketina (line 38).",
+   "fix": "two objections are raised",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מתיב רב חסדא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers",
+   "problem": "Only two answers are given to which Temple: First with the curtain of the gates, or Second with cherubs of form (also 'met in three ways').",
+   "fix": "two answers / two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "רב אחא בר יעקב אמר לעולם במקדש שני"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three phrases",
+   "problem": "Rav Yehuda sets two phrases against each other, and the baraita rules out two readings, not three.",
+   "fix": "two phrases; 'A baraita rules out two readings'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "כתיב ויראו ראשי הבדים וכתיב ולא יראו החוצה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The baraita accepts this from",
+   "problem": "The baraita rejects the idea that the staves tore through, from that verse.",
+   "fix": "The baraita rejects this from 'and they were not seen outside'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ת\"ל ולא יראו החוצה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling; the topic is aggadic and analytical and leaves the Temple question open.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר רב קטינא בשעה שהיו ישראל עולין לרגל"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "are we dealing' - this 'they would roll up the curtain for them",
+   "problem": "This English belongs to another Rashi line (entry 47); the Hebrew says 'as we learned (Middot 2:5): any wood that has'.",
+   "fix": "as we learned (Middot 2:5): any wood that has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "כל עץ שיש"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "as we learned (Middot 2:5): any wood that has",
+   "problem": "This English belongs to entry 17; the Hebrew says 'are we dealing: this they would roll up the curtain for them'.",
+   "fix": "'are we dealing' - this 'they would roll up the curtain for them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "מגללין להן הפרוכת"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "were not forbidden",
+   "problem": "Lo hayu rashain means they were not permitted; 'not forbidden' reverses it.",
+   "fix": "the sacred vessels on their shoulders, were not permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "לא היו רשאין"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "covering. 'In her father's house' - during her betrothal; so too",
+   "problem": "This English belongs to entry 41; the Hebrew says 'from its place, until Aaron and his sons covered'.",
+   "fix": "from its place, until Aaron and his sons covered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "עד שהיו אהרן ובניו מכסין"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English",
+   "quote": "from its place, until Aaron and his sons covered",
+   "problem": "This English belongs to entry 37; the Hebrew says 'covering. In her father's house: during her betrothal; so too'.",
+   "fix": "covering. 'In her father's house' - during her betrothal; so too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "בבית אביה. באירוסיה אף"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers checked from memory only; no outside text consulted.",
+  "Vilna page layout not checked."
+ ]
+}

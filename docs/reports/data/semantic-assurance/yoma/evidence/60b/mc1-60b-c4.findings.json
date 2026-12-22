@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-60b-c4",
+ "daf": "60b",
+ "pageReading": "1-3: (R' Yochanan's account continued from 60a) R' Yehuda: place atoned once a year; R' Nechemya: things atoned once a year. 3: Gemara: is 'place' written? 4-7: rather, R' Yehuda from 'this' and 'once': one excludes white outside, one gold; R' Nechemya: one gold, one remainder, not indispensable. 7-9: R' Yehuda: remainder follows the others. 9-14: baraita, R' Akiva and R' Yehuda on 'he shall finish atoning'. 14-17: what is between them: R' Yochanan and R' Yehoshua ben Levi, wording only or remainder indispensable. 17-19: R' Yochanan contradiction, difficult. 19-21: R' Chanina: incense scooped before slaughter is nothing. 21-23: not like R' Yehuda. 24: even R' Yehuda, need of inside is like inside. 25-27: objection from the Mishnah (blood spilled): should say scoop again; open. 28 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three limiting words",
+   "problem": "The page has two limiting words ('this', 'once'), two Sages in the baraita and two answers to 'what is between them'. These fields say three (three limits, three statements of Rabbi Yochanan, three Sages, three readings, three answers).",
+   "fix": "Say two in each place (two limiting words, two Sages, two statements, two answers).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כתיב זאת וכתיב אחת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan and Rabbi Yehoshua ben Levi",
+   "problem": "The step on Rabbi Nechemya's two exclusions is the Gemara's own explanation; Rabbi Yochanan and Rabbi Yehoshua ben Levi appear only on lines 14-15.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ור' נחמיה חד למעוטי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "which is not dispensable",
+   "problem": "The Hebrew says the remainder is not indispensable; 'not dispensable' says the opposite.",
+   "fix": "which is not indispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "שירים דלא מעכבי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "performed in white garments outside are dispensable in their sequence",
+   "problem": "Rashi says the other acts are indispensable in their sequence; the English says dispensable.",
+   "fix": "performed in white garments outside are indispensable in their sequence,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מבחוץ בכסדרן מעכבי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "dispensable' - meaning if the other acts performed in",
+   "problem": "Completes 'And if they are not' from rashi 12, so it reads 'not dispensable', the reverse of ואי לא מעכבי (not indispensable).",
+   "fix": "indispensable' - meaning if the other acts performed in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מעכבי. שאר דברים הנעשים בבגדי לבן לא מעכבי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "since they too are a service indispensable to atonement, and what",
+   "problem": "The English is that of rashi 15; this line speaks of the Heikhal and courtyards, even acts done in white garments.",
+   "fix": "regarding the Sanctuary and the courtyards, even acts performed in white garments whose atonement by the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אהיכל ואעזרות אפי' דברים הנעשים בבגדי לבן שאין כפרתן בכהן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "regarding the Sanctuary and the courtyards, even acts performed in white garments",
+   "problem": "The English is that of rashi 2; this line says it is a service indispensable to atonement, and what.",
+   "fix": "since they too are a service indispensable to atonement, and what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "עבודה המעכבת כפרה היא ומאי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda said: incense that he scooped before the slaughter of the bull, he did nothing.",
+   "problem": "Rabbi Chanina and Rabbi Yehuda are exchanged throughout the topic: Rabbi Chanina states the incense ruling, and Rabbi Yehuda is the one who says 'statute' is about acts inside in white garments.",
+   "fix": "Swap the two names back: Rabbi Chanina states the ruling; the question and answer concern Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "אמר רבי חנינא קטורת שחפנה קודם שחיטתו של פר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing the baraita",
+   "problem": "The cited text is introduced by תנן, so it is the Mishnah (60a), not a baraita.",
+   "fix": "Gemara, citing the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "תנן אם עד שלא גמר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halacha and ends on an open objection.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יחזור ויחפון מבעי ליה בקטורת"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Later practice that nothing on the page or its Rashi states.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "שירים מעכבי קשיא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-060b-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "The fact that the mishna did not say this proves that the order of scooping the incense is not indispensable.",
+   "problem": "The Hebrew only raises the objection; the unbolded gloss presents it as proven, though the amud ends with it unanswered.",
+   "fix": "Drop the sentence or word it as the objection's inference.",
+   "doubt": true,
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-060b-l24",
+    "quote": "יַחְזוֹר וְיַחְפּוֹן מִבְּעֵי לֵיהּ"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 255,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Zevachim citations and other off-page references (Rashi 24, 38) could not be checked from the packet",
+  "Sefaria cross references to Zevachim 111a not verified outside the page"
+ ]
+}

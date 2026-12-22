@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-46a-c1",
+ "daf": "46a",
+ "pageReading": "Line 1-2: end of the 45b argument that both phrases about the coals are needed: otherwise one might say 'no' of either side. 2-5: R. Elazar for bar Kappara: R. Meir would say that leftover burnt-offering limbs get their own arrangement, even on Shabbat. 5-7: What is new, we learned four arrangements every day? R. Avin: needed only for disqualified limbs. 7-8: only if the fire took hold. 8-10: others say valid and disqualified alike need the fire to have taken hold. 10-11: 'even on Shabbat' is also learned, 'and today five'. 11-15: Rav Acha bar Yaakov: one might limit that to Yom Kippur right after Shabbat, whose fats are offered on Yom Kippur. 15-16: Rava objects from 'every day'; left difficult. 16-17: this disagrees with Rav Huna, beginning overrides, end does not (Rashi: against bar Kappara and Rava; 'every day' excludes Shabbat). 18-22: Rav Huna's statement itself; Rav Chisda: overrides Shabbat, not impurity; (Rava): overrides impurity, not Shabbat. Rashi gives two explanations, preferring the first. 22-26: Abaye objects to both from 'in its season'. 26-27: reply: neither is difficult; for me, its end is like its beginning; cut off. 28: catchword 'impurity'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "א\"ר אבין לא נצרכה אלא לפסולין"
+   },
+   "problem": "The answer is given by R. Avin by name, not by the anonymous Gemara; the summary, whats, coreMove and quiz all say R. Avin.",
+   "fix": "R. Avin"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "איכא דאמרי אחד כשירין ואחד פסולין"
+   },
+   "problem": "The second version is introduced anonymously, 'there are those who say'. Rav Huna is not the speaker; he first appears on lines 16-17.",
+   "fix": "Gemara (others say)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rav Huna agrees with this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ופליגא דרב הונא"
+   },
+   "problem": "The Hebrew says this disagrees with Rav Huna; the field says he agrees.",
+   "fix": "Rav Huna disagrees with this"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "לא לדידי קשיא ולא לרב חסדא קשיא"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the discussion is still open when the amud ends.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "מאי שנא טומאה דכתיב במועדו"
+   },
+   "problem": "Abaye argues from one word that impurity and Shabbat should be alike. No rule about doubts is stated or derived here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Bar Kappara reports",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ופליגא דרב הונא דאמר תחילתו דוחה סופו אינו דוחה"
+   },
+   "problem": "The page rules nothing: it sets out a disagreement and a dispute about its meaning, cut off mid reply, as the field itself and learning.resolution say. The bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "לישנא אחרינא תחילתו הקטר חלבים"
+   },
+   "problem": "Rashi gives two explanations: a first, and 'another version' which he heard; he prefers the first. The step itself describes only two.",
+   "fix": "Rashi gives two explanations."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Each says that it overrides one of the three ... Learners may mix up the three views of the end of the daily offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "אמר דוחה את השבת ואינו דוחה את הטומאה"
+   },
+   "problem": "There are two matters (Shabbat and impurity) and two views (Rav Chisda and Rava), not three. Both fields go on to list only two.",
+   "fix": "'one of the two' and 'the two views'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "overrides - the Shabbat daily-offering is slaughtered on Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מאי קמ\"ל דקאמר עושה"
+   },
+   "problem": "The English belongs to Rashi line 21. This line ends 'another [challenge]' and opens the comment on 'What is he teaching us', by saying one makes.",
+   "fix": "challenge. What is he teaching us - by saying one makes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "difficulty. What is he teaching us - by saying one makes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "דוחה תמיד של שבת נשחט בשבת"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says the Shabbat daily offering is slaughtered on Shabbat.",
+   "fix": "overrides - the Shabbat daily-offering is slaughtered on Shabbat"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and Yom Kippur is like Shabbat, and it teaches that for the limbs of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "לאיברים שניתותרו לפסולין"
+   },
+   "problem": "The English belongs to Rashi line 13. This line ends 'for limbs that were left over' and opens the comment on 'for disqualified ones'.",
+   "fix": "for limbs that were left over. For disqualified offerings -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for limbs that were left over. For disqualified offerings -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "והרי יוה\"כ כשבת וקתני דאיברי"
+   },
+   "problem": "The English belongs to Rashi line 9. This line says Yom Kippur is like Shabbat and that it is taught that the limbs of.",
+   "fix": "and Yom Kippur is like Shabbat, and it teaches that for the limbs of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong direction",
+   "quote": "And Rav Huna's view agrees - with bar Kappara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "ופליגא דרב הונא אדבר קפרא"
+   },
+   "problem": "The Hebrew says it disagrees: Rav Huna is against bar Kappara (and Rava, next line).",
+   "fix": "And this disagrees with Rav Huna - [he disagrees] with bar Kappara"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l19].en",
+    "segments[yoma-046a-l22].en",
+    "segments[yoma-046a-l26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 speaker named differently from the Hebrew, P8, P10",
+   "quote": "And Rabba said",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046a-l19",
+    "quote": "(וְרָבָא) אָמַר"
+   },
+   "problem": "The Hebrew shown (and the write-up) names Rava here and in Abaye's address (line 23, in parentheses), but the English says Rabba in all three segments. The parentheses mark the name as textually questioned, so the owner should decide; as shown, the screen names two different sages.",
+   "fix": "And Rava said; Abaye said to Rava; Rava said to him (or a note on the variant)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 197,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Whether the original reading in lines 21 and 23 is Rava or Rabba: the page prints the name in parentheses and no other witness is in the packet.",
+  "The Mishnah cited on lines 5-6 and 10-11 (four arrangements, today five) is not on this page, so its attribution to R. Meir in the shown English was not checked."
+ ]
+}

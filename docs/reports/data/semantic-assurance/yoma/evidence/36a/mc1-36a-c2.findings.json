@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-36a-c2",
+ "daf": "36a",
+ "pageReading": "Lines 1-2: who holds that between vestibule and altar is north? Rabbi Elazar b. Rabbi Shimon. Lines 2-9: baraita, Rabbi Yosei b. Rabbi Yehuda (altar's north wall to courtyard wall, opposite the altar), Rabbi Elazar b. Rabbi Shimon adds between vestibule and altar, Rebbi adds the priests' and Israelites' treading areas; from the chalifot inward all agree invalid. Lines 9-17: not Rebbi? Even Rebbi; restated: for Rebbi stand it anywhere, but for Rabbi Elazar too between altar and wall; reason is the High Priest's weakness. Lines 17-20: head south, face west; Rav bent head; Abaye decree lest it defecate. Lines 20-29: baraita on laying hands and confession, Rabbi Yosei HaGelili vs Rabbi Akiva on the olah; Gemara asks what they dispute; Rabbi Yirmeya's answer begins and continues on 36b. Line 30 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].glossary[1].en",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hands between",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "שתי ידיו בין שתי"
+   },
+   "problem": "The baraita says two hands between the two horns, not three.",
+   "fix": "two hands between its two horns"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ראשו לדרום ופניו למערב"
+   },
+   "problem": "The phrase names two directions, south for the head and west for the face.",
+   "fix": "two directions"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "על עשה ועל לא תעשה שניתק"
+   },
+   "problem": "Rabbi Akiva names two kinds: a positive commandment and a prohibition transformed into one.",
+   "fix": "two kinds"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "which all agree is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "הכל מודים שפסול"
+   },
+   "problem": "All agree the area is invalid.",
+   "fix": "which all agree is invalid"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The Gemara accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ולא רבי אפילו תימא רבי"
+   },
+   "problem": "The Gemara rejects the idea that Rebbi does not count this area: 'you may even say it is Rebbi'.",
+   "fix": "The Gemara rejects this"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: can one say that the farther place is valid and the nearer one invalid?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "אפשר לומר כן"
+   },
+   "problem": "These words are Rashi's, not the Gemara's.",
+   "fix": "Rashi: can one say that the farther place is valid and the nearer one invalid?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "משום חולשא דכהן גדול"
+   },
+   "problem": "The page states no halachic ruling; this is an analytical explanation.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "משום חולשא דכהן גדול"
+   },
+   "problem": "Nothing on the page speaks of doubt or a stringency rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   },
+   "problem": "The Rambam is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "All agree it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "הכל מודים שפסול"
+   },
+   "problem": "Rashi's line says all agree it is invalid.",
+   "fix": "from the beit hachalifot. All agree it is invalid"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "that it is not said as exclusively so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "העודף לבין כותל העזרה"
+   },
+   "problem": "The English belongs to line 37; this line says the space between the excess and the courtyard wall is called inward.",
+   "fix": "of the excess and the wall of the courtyard, is called inward"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "of the excess and the wall of the courtyard, is called inward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דלאו דוקא קא"
+   },
+   "problem": "The English belongs to line 30.",
+   "fix": "that it is not said as exclusively so; for is it that Rebbi,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "to us that Rebbi too holds that between the vestibule and the altar is north",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "מרוחק מקדושת היכל"
+   },
+   "problem": "The English belongs to line 42; this line says 'far from the sanctity of the Sanctuary, to Rabbi Yosei's view'.",
+   "fix": "far from the sanctity of the Sanctuary, only to Rabbi Yosei's view"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "far from the sanctity of the Sanctuary, only to Rabbi Yosei's view",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לן דרבי נמי אית ליה"
+   },
+   "problem": "The English belongs to line 39.",
+   "fix": "to us that Rebbi too holds that between the vestibule and the altar is north, and the difficulty is that the Mishnah's tanna does not hold like Rebbi"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "relatedSugyot links to 35b (target topic not in packet)",
+  "Printed layout against a scan"
+ ]
+}

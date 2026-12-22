@@ -1,0 +1,1042 @@
+{
+ "reviewId": "mc1-72a-d1",
+ "daf": "72a",
+ "pageReading": "Lines 1-7: the Gemara continues from 71b explaining the robe's twelve strands: kelil tekhelet, six by verbal analogy from the curtain (Rashi: a twisted cord is at least two). Challenge (2-3): derive eight from the hem and pomegranates. Answer (4): vessel from vessel, not from its ornament. Counter (5): better a thing from itself. Answer (6-7): this is the baraita's 'other garments where shesh is not stated'. Line 7-8: curtain 24, four kinds of six, beyond dispute. Lines 8-13: breastplate and ephod 28 from Exodus 28:15, 4x6=24 plus 4 gold. Lines 14-16: why not six of gold? Rav Acha bar Yaakov: cord, cords gives four. Lines 16-20: Rav Ashi: gold goes within each color; four doubled would be eight, uneven is excluded by 'all its makings equal'. Lines 20-24: Rachava in the name of Rav Yehuda: one who tears priestly vestments is lashed, 'it shall not be torn'; Rav Acha bar Yaakov: perhaps only the reason for the hem; answer: it does not say 'so that'. Lines 24-27: Rabbi Elazar: lashes for detaching the breastplate or removing the Ark staves; same objection and answer. Lines 27-29: Rabbi Yosei b. Rabbi Chanina: contradiction of verses on the staves; they are loose but do not slip out. Lines 29-32: a baraita supports this. Lines 32-34: Rabbi Chama b. Rabbi Chanina on 'standing' acacia boards: as they grew; holding their plating; standing forever. Line 35: Rabbi Chama bar Chanina asks about the serad garments; the answer is on the next amud. Line 36: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: teaching about boards given as one about scholars",
+   "quote": "aggadic statements on Torah scholars enduring like standing acacia wood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "עצי שטים עומדים שעומדים דרך גדילתן"
+   },
+   "problem": "The passage is about the Tabernacle boards: they stand as they grew, they hold their plating, and they stand forever. No line of the page mentions Torah scholars.",
+   "fix": "closes with teachings on the \"standing\" acacia boards of the Tabernacle and the opening of a question about the serad garments"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise scope",
+   "quote": "gezerah shavah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     17
+    ],
+    "quote": "וקצץ פתילים"
+   },
+   "problem": "Only the robe count uses the verbal analogy from the curtain; the breastplate count and its gold strands rest on other verses.",
+   "fix": "Say the thread counts are derived from verses, the robe by verbal analogy from the curtain."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     20
+    ],
+    "quote": "ועשית שיהיו כל עשיותיו שוות"
+   },
+   "problem": "Nothing on the page speaks of doubts or stringency. The gold passage only fixes the number of gold strands.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong arithmetic",
+   "quote": "so it multiplied each material's count rather than just adding on top",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ארבעה דשיתא שיתא עשרין וארבעה זהב ארבעה הא עשרין ותמניא"
+   },
+   "problem": "The Gemara adds: four times six is 24, plus four of gold is 28. Gold does not multiply any count.",
+   "fix": "One gold strand is added to the six strands of each of the four materials: 24 plus 4 makes 28."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "interwoven through each of the five ... seven for each of five materials ... seven strands per each of five materials",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ארבעה דשיתא שיתא עשרין וארבעה"
+   },
+   "problem": "There are four materials (sky-blue, purple, scarlet, linen), each six strands plus one of gold. Seven times five would be 35, not 28, and coreMove itself lists only four.",
+   "fix": "four materials"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "gold permeated every strand rather than running as a separate element ... woven inside every other strand ... gold is actually twisted into every thread of every color ... not a fifth color added on",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "זהב ארבעה הא עשרין ותמניא"
+   },
+   "problem": "The gold is counted as four strands of its own, one joined to each kind. It is not inside every other strand, and the page draws no lesson about gold being inseparable from the fabric.",
+   "fix": "One separate gold strand is twisted together with the six strands of each of the four materials."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "אדרבה דנין גופו מגופו ואין דנין גופו מעלמא"
+   },
+   "problem": "This exchange is the anonymous Gemara. Rav Ashi first speaks on line 16, about the gold.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Body from body ... Better to derive a garment's rule from another garment, not ornaments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "אדרבה דנין גופו מגופו ואין דנין גופו מעלמא היינו דאמרינן לשאר בגדים שלא נאמר בהן שש"
+   },
+   "problem": "\"Its body from its body\" is the objection against the answer in the text (vessel from vessel, not from ornament, line 4). The step presents the objection as the response and leaves out the real resolution: the baraita's \"other garments about which shesh is not stated\".",
+   "fix": "Split: response (line 4) derive vessel from vessel, not from its ornament; objection (line 5) derive the robe from its own hem; answer (lines 6-7) this is what the baraita meant by other garments where shesh is not stated."
+  },
+  {
+   "id": "F9",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Better to derive from another garment, linked to line 5",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "דנין כלי מכלי ואין דנין כלי מתכשיט כלי"
+   },
+   "problem": "The reasoning given in the step stands on line 4 (segment l02). The linked line 5 (segment l05) holds the opposing argument.",
+   "fix": "Link the vessel/ornament answer to segment yoma-072a-l02, line 4."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated derivation",
+   "quote": "The verse 'cut into threads' means each gold wire winds through the colors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "וקצץ פתילים פתיל פתילים הרי כאן ד"
+   },
+   "problem": "Rav Acha bar Yaakov answers why gold is not six strands: \"cord\" and \"cords\" together give four. He derives a number and says nothing about gold winding through colors.",
+   "fix": "Why not six gold strands? 'And cut it into cords': the wording 'cord ... cords' yields four strands."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Parokhet: twenty-five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "פרכת עשרים וארבעה"
+   },
+   "problem": "The curtain thread has twenty-four strands (four kinds of six).",
+   "fix": "Parokhet: twenty-four."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: partial count given as the total",
+   "quote": "Robe: six strands ... Robe has six strands",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "מעיל שנים עשר מנא לן"
+   },
+   "problem": "The derivation on this page answers how the robe thread has twelve strands: six by analogy, each a doubled cord (Rashi 1: a twisted cord is no less than two). Giving six as the final count contradicts the baraita being explained.",
+   "fix": "Robe: twelve strands (six, each doubled).",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer: Gemara explanation under a baraita label",
+   "quote": "Four materials, six each ... Four materials plus gold, seven each",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ד דשיתא שיתא לא דינא ולא דיינא"
+   },
+   "problem": "The baraita gives only the totals 24 and 28; the breakdown and the verse are the Gemara's.",
+   "fix": "Speaker: Baraita, explained by the Gemara."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "The verse 'within the blue' means gold entwined in each color strand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "ועשית שיהיו כל עשיותיו שוות"
+   },
+   "problem": "The step omits how Rav Ashi reaches four: four doubled strands would be eight, and an uneven split is excluded by \"all its makings equal\".",
+   "fix": "Add the elimination and the equality requirement."
+  },
+  {
+   "id": "F15",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 segment tail beyond the declared range",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "לעשות בתוך התכלת"
+   },
+   "problem": "Topic 1 ends at line 16 though its last segment runs to line 20; topic 2 ends at line 32 though its last segment runs to line 34.",
+   "fix": "Topic 1: 1-20; topic 2: 20-34."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 stock text",
+   "quote": "The logical argument flow of this sugya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "זהב ארבעה"
+   },
+   "problem": "Generic filler that names nothing on the page.",
+   "fix": "Name a concrete element, such as the 4 x 6 + 4 strand count, or the staves in the rings."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source verse",
+   "quote": "The same verse that says the vestments must be worn continuously ... derived from the continuous-wearing requirement ... Derives from verse requiring vestments to be worn continuously ... the vestment must remain continuously 'upon him,'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "המקרע בגדי כהונה לוקה שנאמר לא יקרע"
+   },
+   "problem": "The source for lashes is \"it shall not be torn\", said of the robe. No verse or rule of continuous wearing appears on the page.",
+   "fix": "Derived from \"it shall not be torn\" (Exodus 28:32)."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 statement credited wrongly",
+   "quote": "Rabbi Elazar adds the source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "המזיח חושן מעל האפוד והמסיר בדי ארון לוקה שנאמר לא יזח ולא יסורו"
+   },
+   "problem": "Rabbi Elazar does not supply a source for tearing. He states a separate ruling: lashes for detaching the breastplate from the ephod and for removing the Ark's staves, each with its own verse.",
+   "fix": "Rabbi Elazar adds two further cases: one who detaches the breastplate from the ephod or removes the staves of the Ark is lashed."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later authority not on the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "אמר רב יהודה המקרע בגדי כהונה לוקה"
+   },
+   "problem": "The page says nothing of later codification.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 invented question and reason",
+   "quote": "is this ordinary property damage, a Temple violation, or its own distinct prohibition ... not merely damage to sacred property ... distinct from general Temple damage ... part of the service requirement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "ודילמא הכי קאמר רחמנא נעביד ליה שפה כי היכי דלא ניקרע מי כתיב שלא יקרע"
+   },
+   "problem": "The Gemara never weighs property damage or a service requirement. Its real question is Rav Acha bar Yaakov's: perhaps the verse only gives the reason for the hem; answer: it does not say \"so that it not be torn\".",
+   "fix": "Tension: is \"it shall not be torn\" a prohibition, or only the reason for making the hem?",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail not on the page",
+   "quote": "attached to the ephod by chains and rings ... the breastplate's chains to the ephod must not be loosened",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "המזיח חושן מעל האפוד"
+   },
+   "problem": "The page speaks only of detaching the breastplate from the ephod; chains are not mentioned.",
+   "fix": "the breastplate must not be detached from the ephod"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 transmission left out",
+   "quote": "Rachava rules tearing priestly vestments incurs lashes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר רחבא אמר רב יהודה"
+   },
+   "problem": "Rachava reports the ruling in the name of Rav Yehuda.",
+   "fix": "Rachava, in the name of Rav Yehuda, rules"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר רחבא אמר רב יהודה המקרע"
+   },
+   "problem": "The ruling is an amoraic statement by Rachava in the name of Rav Yehuda, not a baraita.",
+   "fix": "Rachava in the name of Rav Yehuda"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "removing ark staves from rings is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "והמסיר בדי ארון לוקה"
+   },
+   "problem": "One who removes the staves of the Ark is lashed; it is forbidden, not permitted.",
+   "fix": "Also: one who removes the ark staves is lashed"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 move left out",
+   "quote": "Tearing vestments = lashes ... Detaching breastplate = prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "מתקיף לה רב אחא בר יעקב ודילמא כי קאמר רחמנא חדקינהו"
+   },
+   "problem": "No step covers Rav Acha bar Yaakov's two objections and their answers (lines 22-24 and 25-27), the only debate on these rulings.",
+   "fix": "Add objection and answer steps.",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to a baraita",
+   "quote": "Thick at ends, thin in middle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "בראשיהם היו עבים"
+   },
+   "problem": "The shape of the staves is Rashi's explanation. The baraita only says they are loosened but do not slip out.",
+   "fix": "Baraita: they shift in the rings but do not slip out. (Rashi: they are thick at the ends and thin in the middle.)"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 resolution first given by Rabbi Yosei",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "הא כיצד מתפרקין ואין נשמטין תניא נמי הכי"
+   },
+   "problem": "Rabbi Yosei b. Rabbi Chanina already gives this resolution; the baraita is brought as support.",
+   "fix": "Rabbi Yosei b. Rabbi Chanina, supported by a baraita"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rachava/Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אמר רבי חמא ברבי חנינא מאי דכתיב עצי שטים עומדים"
+   },
+   "problem": "The speaker is Rabbi Chama son of Rabbi Chanina.",
+   "fix": "Rabbi Chama b. Rabbi Chanina"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "Torah scholars stand upright and do not decay ... Standing acacia = Torah scholars",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "עומדים שמעמידין את צפויין"
+   },
+   "problem": "The three readings concern the boards: they stand in the direction of growth, they hold their plating, and they stand forever and their hope is not lost. Scholars are not mentioned.",
+   "fix": "The boards stand as they grew; they hold up their plating; they stand forever."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 ruling not named as its source's",
+   "quote": "Tearing priestly vestments is a Torah prohibition punishable by lashes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "אמר רב יהודה המקרע בגדי כהונה לוקה"
+   },
+   "problem": "The ruling is stated without its author.",
+   "fix": "Rav Yehuda (via Rachava): one who tears priestly vestments is lashed."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].sourceRefs",
+    "sugyot[1].quizSeeds[0].sourceRefs",
+    "sugyot[2].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 no source link on quiz answers",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "הא עשרין ותמניא"
+   },
+   "problem": "The quiz answers carry no source line links.",
+   "fix": "Add links."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content attributed to a named sage",
+   "quote": "Torah scholars who endure ... teach about Torah scholars ... The Scholar Who Does Not Decay ... permanent allusion to scholars ... the scholar who internalizes Torah stands ... Torah scholars stand upright and their learning preserves them from spiritual decay ... Torah scholars do not decay ... Torah scholars stand upright and do not decay",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "שמא תאמר אבד סברן ובטל סכויין ת\"ל עומדים שעומדין לעולם ולעולמים"
+   },
+   "problem": "Rabbi Chama son of Rabbi Chanina speaks of the Tabernacle boards only. No scholars, no Torah learning and no contrast of standing with fallen or decaying wood are on the page.",
+   "fix": "Remove the scholar reading. The boards stand as they grew, hold their plating, and stand forever."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Standing acacia wood ... planks as 'standing acacia wood,' ... planks were made from 'standing' acacia wood ... just as standing wood does not decay ... derive from 'standing acacia wood'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מאי דכתיב את בגדי השרד לשרת בקודש"
+   },
+   "problem": "This topic owns only line 35, the opening of a teaching on the serad garments. Everything written here is about the acacia boards on lines 32-34, which belong to the previous topic.",
+   "fix": "Rewrite the topic about the question on the serad garments, which is cut off at the foot of the page."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "P1 states an answer the page does not show",
+   "quote": "garments that make wearers endure ... Service garments cause endurance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מאי דכתיב את בגדי השרד לשרת בקודש"
+   },
+   "problem": "Line 35 only asks what the verse means; the answer is on the next amud. Rashi here says only that serad is a term of remnant (sarid), not that the garments make their wearers endure.",
+   "fix": "Rabbi Chama bar Chanina asks what the verse \"the serad garments, to serve in the Sanctuary\" means; the amud ends before the answer."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "The Gemara embeds these teachings in the legal corpus because they express essential truths about Torah's role in sustaining the scholar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמר רבי חמא בר חנינא מאי דכתיב"
+   },
+   "problem": "The page gives no reason for including these teachings and says nothing about Torah sustaining a scholar.",
+   "fix": "Delete; explain instead that serad is an unusual word (Rashi: remnant) and the answer comes on the next amud."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 bottom line should be empty",
+   "quote": "Non-halachic aggadic passage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מאי דכתיב את בגדי השרד"
+   },
+   "problem": "A narrative topic has no ruling, so the field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose tags",
+   "quote": "Torah-study ... acacia-wood ... endurance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "בגדי השרד"
+   },
+   "problem": "The tags do not fit line 35.",
+   "fix": "priestly-vestments, serad-garments"
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "below. 'That they hold their overlay in place' - the gold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "גדיל ואין גדיל פחות משנים"
+   },
+   "problem": "The English is that of line 25. This line explains kelil as a twisted cord of no fewer than two strands.",
+   "fix": "'Entirely' [of turquoise wool] - a twisted cord, and a twisted cord is no fewer than two strands. 'And we do not derive the law of one vessel from an ornament of a vessel'"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "'Entirely' [of turquoise wool] - a twisted cord, and a twisted cord is no fewer than two strands. 'And we do not derive the law of one vessel from an ornament of a vessel'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "שמעמידין את ציפויין"
+   },
+   "problem": "The English is that of line 1. This line opens the comment on the boards holding their overlay.",
+   "fix": "below. 'That they hold their overlay in place' - the gold"
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "hope and look forward to for them. 'Serad' - a term of remnant.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "כל אחד לשנים הוה להו"
+   },
+   "problem": "The English is that of line 30. This line says each cord cut in two makes four.",
+   "fix": "each one into two, that makes four. 'Rav Ashi"
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "each one into two, that makes four. 'Rav Ashi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "וצופין להן שרד לשון שריד"
+   },
+   "problem": "The English is that of line 6. This line ends the comment on hope and explains serad as remnant.",
+   "fix": "hope and look forward to for them. 'Serad' - a term of remnant."
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "Catchword: 'Were it not' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ולכאן אבל אינן נשמטין לצאת מהן"
+   },
+   "problem": "The English calls this line a catchword. It is part of the comment on the staves: they shift but do not slip out.",
+   "fix": "and that way, but they would not slip out from them entirely,"
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "and that way, but they would not slip out from them entirely,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "אלמלא"
+   },
+   "problem": "This line is the one-word catchword; the English given is that of line 22.",
+   "fix": "Catchword: 'Were it not' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F44",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation: shesh (linen) given as the number six",
+   "quote": "since 'six' is stated regarding it ... items regarding which 'six' is stated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דהא נאמר בו שש ואמר מר דברים שנאמר בהן שש"
+   },
+   "problem": "The verse states the word shesh, the linen term, from which the count of six is learned. The English makes the Torah state the number six.",
+   "fix": "of six each, since 'shesh' is stated regarding it, and the Master said: items regarding which 'shesh' is stated,",
+   "doubt": true
+  },
+  {
+   "id": "F45",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "their thread is doubled six times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "חוטן כפול ששה"
+   },
+   "problem": "The phrase means a sixfold thread (six strands); \"doubled six times\" suggests repeated doubling.",
+   "fix": "their thread is sixfold."
+  },
+  {
+   "id": "F46",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[21].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "They come apart but do not ... but rather would come apart and move this way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אלא מתפרקין והולכין לכאן ולכאן"
+   },
+   "problem": "Rashi explains that the staves are loose and slide back and forth; \"come apart\" suggests they break or separate.",
+   "fix": "They are loose / but are loose and move this way"
+  },
+  {
+   "id": "F47",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072a-l20].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 mistranslation in bold",
+   "quote": "An opening should be made in order that it not tear.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-072a-l20",
+    "quote": "נַעֲבֵיד לֵיהּ שָׂפָה כִּי הֵיכִי דְּלָא נִיקְּרַע"
+   },
+   "problem": "Safah is the hem or border, as the same segment's own verse translation says (\"a hem of woven work around the opening\"). A hem, not an opening, keeps the robe from tearing.",
+   "fix": "Let us make a hem for it in order that it not tear.",
+   "doubt": true
+  },
+  {
+   "id": "F48",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072a-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss misplaces the verse",
+   "quote": "implying that when the Ark is used the staves are inserted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והובא את בדיו בטבעות"
+   },
+   "problem": "The verse cited, Exodus 27:7, speaks of the outer altar's staves, not of the Ark; the gloss presents it as said of the Ark.",
+   "fix": "Note that the cited verse is about the altar (Rashi quotes \"and you shall bring\", Exodus 25, about the Ark).",
+   "doubt": true
+  },
+  {
+   "id": "F49",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072a-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss names the wrong object",
+   "quote": "The Gemara cites other statements concerning the ark.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "עצי שטים עומדים"
+   },
+   "problem": "The verse and the teachings are about the Tabernacle boards, as the same English says next, not the Ark.",
+   "fix": "other statements concerning the Tabernacle"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 192,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Glossary background (for example the twelve gemstones of the breastplate), which the page neither states nor contradicts",
+  "The Rambam's actual ruling, which is not on the page",
+  "Verse citations were checked from memory, without an outside text"
+ ]
+}

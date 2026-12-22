@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-81b-c4",
+ "daf": "81b",
+ "pageReading": "Lines 1-2 end Rav Pappa's statement from 81a: the day itself is called Shabbat (tishbetu shabbatchem). Lines 2-5 Gemara: Rav Pappa's verse about the day itself is preferable; why did Rav Acha bar Yaakov not say so? He needs it for a baraita. Lines 5-15 baraita: 'on the ninth' and 'at evening' teach starting while still day and adding to the holy; extended to the exit, Festivals, Shabbat. Lines 15-22: the etzem tanna uses 'on the ninth' for Chiyya bar Rav of Difti (eating on the ninth). Lines 22-25 Rava: chewing pepper or ginger is exempt. Lines 25-32 objection from Rabbi Meir (orlah), answered moist/dry. Lines 32-34 Ravina to Mareimar from Rav Nachman on himalta, answered moist/dry. Lines 34-38 baraita on reed leaves and vine shoots; Rabbi Yitzchak of Migdal (RH to YK) and Rav Kahana (thirty days); baraita supports Rabbi Yitzchak. Lines 38-39 brine exempt, so vinegar liable, Mishnah is Rabbi's. Lines 39-42 Rav Giddel: halakha not like Rabbi; people drank diluted vinegar; he limits his teaching three ways. Line 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Kahana of Migdal said: all that sprouted from Rosh HaShana until Yom Kippur. Rabbi Yitzchak said: all thirty days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבי יצחק מגדלאה כל שלבלבו"
+   },
+   "problem": "The two sages are exchanged: Rabbi Yitzchak of Migdal says from Rosh HaShana until Yom Kippur, and Rav Kahana says all thirty days.",
+   "fix": "Rabbi Yitzchak of Migdal said: all that sprouted from Rosh HaShana until Yom Kippur. Rav Kahana said: all thirty days. Speaker: Rabbi Yitzchak of Migdal and Rav Kahana."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "in accordance with Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "תניא כוותיה דר' יצחק מגדלאה"
+   },
+   "problem": "The baraita supports Rabbi Yitzchak of Migdal, not Rav Kahana; the summary on the same page says Rabbi Yitzchak.",
+   "fix": "It was taught in accordance with Rabbi Yitzchak of Migdal (and the quiz asks which shoots Rabbi Yitzchak of Migdal means)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Giddel bar Menashe",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "ל\"ק הא ברטיבתא"
+   },
+   "problem": "The moist and dry answer about pepper is the anonymous Gemara; Rav Giddel bar Menashe first appears on line 39.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sages define which shoots are meant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מגדלאה כל שלבלבו"
+   },
+   "problem": "Only two sages define the shoots: Rabbi Yitzchak of Migdal and Rav Kahana.",
+   "fix": "two sages define which shoots are meant"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ל\"ק הא ברטיבתא והא ביבישתא"
+   },
+   "problem": "Nothing on the page speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "מיבעי ליה לכדתני חייא בר רב מדיפתי"
+   },
+   "problem": "The lines state no halakhic ruling in these words; they only explain what each tanna derives from the phrase.",
+   "fix": "Empty"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the verse: prepare yourself on the ninth so that you can fast on the tenth.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "התקן עצמך בתשעה שתוכל להתענות"
+   },
+   "problem": "The gloss 'prepare yourself on the ninth' is Rashi's; the Gemara says only that eating and drinking on the ninth is counted as fasting on both days.",
+   "fix": "Rashi explains the verse: prepare yourself on the ninth so that you can fast on the tenth."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Shabbat.' 'he needs it for what was taught' - to the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "שבות אי נמי שבת שבתון היא לאו"
+   },
+   "problem": "This English belongs to another line (entry 13); it does not translate this line.",
+   "fix": "means rest; or alternatively, 'it is [hi, feminine] a Shabbat shabbaton' - it does not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "means rest; or alternatively, 'it is [hi, feminine] a Shabbat shabbaton' - it does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "מיבעיא ליה לכדתניא. לשאר"
+   },
+   "problem": "This English belongs to another line (entry 6); it does not translate this line.",
+   "fix": "Shabbat.' 'he needs it for what was taught' - to the other"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the prohibition of gentile-cooking, we learn that its normal manner of eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "והאי ועניתם בתשעה מאי"
+   },
+   "problem": "This English belongs to entry 34; it does not translate this line.",
+   "fix": "and this 'you shall afflict on the ninth,' what does he do with it:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and this 'you shall afflict on the ninth,' what does he do with it:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "משום בישולי נכרים"
+   },
+   "problem": "This English belongs to entry 18; it does not translate this line.",
+   "fix": "the prohibition of gentile-cooking, we learn that its normal manner of eating"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'it is forbidden'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "שריא. ואין בו"
+   },
+   "problem": "שריא means it is permitted, not forbidden.",
+   "fix": "'it is permitted' - and it does not have"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail",
+   "quote": "Rashi explains that 'Shabbat shabbaton' does not mean that the day is called Shabbat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "לרבויי כל הענין"
+   },
+   "problem": "Rashi first gives another reason (shabbaton is needed for the rest of the matter); the reading cited is only the alternative (אי נמי).",
+   "fix": "Rashi gives two explanations: 'shabbaton' is needed for another derivation, or 'Shabbat shabbaton' does not call the day Shabbat."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Text of 74a that Rashi cites",
+  "Rashi letters against a printed edition"
+ ]
+}

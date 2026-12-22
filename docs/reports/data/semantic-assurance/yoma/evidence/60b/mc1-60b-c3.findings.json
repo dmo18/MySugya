@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-60b-c3",
+ "daf": "60b",
+ "pageReading": "Line 1-3: (continuing Rabbi Yochanan from 60a) R. Yehuda: the place where atonement is made once a year; R. Nechemya: the things by which atonement is made once a year. 3: Gemara objects, is 'place' written for R. Yehuda? 4-6: rather, 'this' and 'once' are two limits: one excludes white garments outside, one gold garments. 6-7: R. Nechemya: one excludes gold garments, one the remainder, which is not indispensable. 7-9: R. Yehuda: if they are indispensable it is, if not it is not (Rashi: follows the other white-garment acts outside). 9-14: baraita on 'and he shall finish atoning': R. Akiva, if he atoned he finished; R. Yehuda, if he finished he atoned, so leaving out one placing undoes all. 14-17: R. Yochanan and R. Yehoshua ben Levi, unassigned: only the reading of the verse differs, or whether the remainder is indispensable. 17-19: did R. Yochanan say this of R. Nechemya? He said R. Nechemya taught like the one who holds the remainder indispensable. Difficult, unanswered. 19-21: R. Chanina: incense scooped before the slaughter of the bull is nothing. 21-23: not like R. Yehuda, who says 'statute' is written about acts in white garments inside. 24: even R. Yehuda, a need of the inside is like the inside. 25-27: objection from the Mishnah: when blood spilled he brings other blood and sprinkles again inside; it should have said he scoops again. 28: catchword; reply is on 61a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda said: incense that he scooped before the slaughter of the bull, he did nothing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "אמר רבי חנינא קטורת שחפנה קודם שחיטתו של פר לא עשה ולא כלום כמאן דלא כר' יהודה"
+   },
+   "problem": "The two Sages are exchanged through the whole second topic. The incense statement is Rabbi Chanina's, and the view it may not follow (statute is written about white garments inside) is Rabbi Yehuda's. The topic also contradicts the page summary, glossary[0], glossary[4] and the English beside it.",
+   "fix": "Exchange the names back in every listed field: Rabbi Chanina makes the incense statement; Rabbi Yehuda is the one who says 'statute' is written about acts done in white garments inside."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Rabbi Akiva and Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "אטו לר' יהודה מקום כתיב"
+   },
+   "problem": "The objection 'is place written, for Rabbi Yehuda?' is the Gemara's own. The baraita of Rabbi Akiva and Rabbi Yehuda begins only on line 9, and the step's own text says 'The Gemara objects'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "ומי אמר ר' יוחנן הכי והאמר רבי יוחנן תנא ר' נחמיה כדברי האומר שירים מעכבי קשיא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating it stringently. The topic ends with 'difficult' about Rabbi Yochanan.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     17
+    ],
+    "quote": "חד אמר משמעות דורשין"
+   },
+   "problem": "No general rule about doubts is stated or derived here; the lines discuss only how the verse is read and whether the remainder is indispensable.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: As the Gemara explains them, both Sages exclude gold garments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "שירים מעכבי קשיא"
+   },
+   "problem": "The topic's lines state no halachic ruling. They explain two disputing Sages and end in an unresolved difficulty, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which was the conclusion reached for him from the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "לעיל שניהן מקרא אחד דרשו ומסקנא לר' נחמיה חד למעוטי שירים דלא מעכבי"
+   },
+   "problem": "Rashi says the conclusion about Rabbi Nechemya came from the one verse both expounded (one limiting word excludes the remainder), not from the Mishnah.",
+   "fix": "which was the conclusion reached for him from the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "it is dispensable if the others are and not if they are not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "אי מעכבי מעכבי ואי לא מעכבי לא מעכבי"
+   },
+   "problem": "The Gemara's first clause is 'if they are indispensable, it is indispensable'. The sentence uses the opposite term, 'dispensable'. Read as a whole it comes out logically equivalent, but it reverses the term of the source and of the rest of the topic and can easily be misread.",
+   "fix": "it is indispensable if the others are and not if they are not",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "since they too are a service dispensable to atonement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "עבודה המעכבת כפרה היא"
+   },
+   "problem": "המעכבת כפרה means a service that holds back atonement, that is, indispensable to it. 'Dispensable' says the opposite.",
+   "fix": "since they too are a service indispensable to atonement, and what"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "Yehuda the remainder is dispensable to atonement like the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "יהודה שירים מעכבי כפרה כשאר"
+   },
+   "problem": "Rashi says that for Rabbi Yehuda the remainder does hold back atonement (is indispensable) like the other placings. The English says the opposite.",
+   "fix": "Yehuda the remainder is indispensable to atonement like the other"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "'other blood and begin' - but the incense has already been burned, and this one is [now] slaughtering a bull.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "מר משמע ליה הכי ומר משמע ליה"
+   },
+   "problem": "This English belongs to Rashi line 42. Line 25 explains 'mashma'ut dorshin': one master understands it this way and the other that way.",
+   "fix": "one master understands it this way and one master understands it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong translation",
+   "quote": "one master understands it this way and one master understands it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "דם אחר ויתחיל. והרי כבר נקטר הקטורת וזה שוחט פר"
+   },
+   "problem": "This English belongs to Rashi line 25. Line 42 is about bringing other blood: the incense was already burned and this one is slaughtering a bull.",
+   "fix": "'other blood and begin' - but the incense has already been burned, and this one is [now] slaughtering a bull."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-060b-l03].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "<b>white garments outside</b> the Sanctuary",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-060b-l03",
+    "quote": "בִּגְדֵי לָבָן מִבַּחוּץ"
+   },
+   "problem": "The unbolded gloss 'the Sanctuary' is loose: 'outside' here is outside the Holy of Holies. Rashi lines 1 to 3 count the Heikhal (Sanctuary) together with the courtyards as the area where the statute is not written for Rabbi Yehuda, and the English of the first segment itself says Holy of Holies.",
+   "fix": "white garments outside the Holy of Holies",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 257,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rabbi Yochanan's statement in Zevachim 111a and the Zevachim 52b discussion beyond what this page and its Rashi quote.",
+  "Verse numbers (Leviticus 16:20, 16:34, chapter 17) were checked from knowledge, since no Bible text is in the packet."
+ ]
+}

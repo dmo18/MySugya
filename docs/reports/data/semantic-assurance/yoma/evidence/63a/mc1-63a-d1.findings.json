@@ -1,0 +1,1388 @@
+{
+ "reviewId": "mc1-63a-d1",
+ "daf": "63a",
+ "pageReading": "Lines 1-3: end of the statement begun on 62b: slaughtered outside before the Sanctuary doors opened, exempt, because lacking the opening is like lacking an action. Lines 3-7: does Rav Chisda accept hoil (since it is fit)? He says a Pesach slaughtered outside during the rest of the year is exempt for its own sake and liable not for its own sake; so unspecified counts as for its own sake and is exempt, and why not say hoil? Lines 8-9: answer, a Pesach needs uprooting of its designation, the goat does not. Lines 9-10: Rabba bar Shimi teaches both statements in Rabba's name, asks Rabba against Rabba and gives the same answer. Lines 10-17: Rav Dimi, R. Yirmeya, R. Yochanan: exempt either way; Rav Dimi asked R. Yirmeya, who said uprooting outside is not called uprooting. Lines 17-20: Ravin reports liable either way. Lines 20-24: challenge from the Mishnah on offerings lacking time: sin-offerings and guilt-offerings outside exempt, burnt-offerings and peace-offerings liable. Lines 25-26: Rav Chilkiya bar Tovi: only for its own sake, but not for its own sake liable. Lines 26-29: why exempt for its own sake, say hoil? There uprooting is needed; a Pesach during the year is a peace-offering. Lines 30-33: Rav Ashi teaches liable, Rav Yirmeya of Difti exempt, disagreeing with Rav Chilkiya. Not decided. Lines 33-35: the Master said: after the lots, liable for the goat for God and exempt for the one for Azazel. Lines 35-38: a baraita opens with Leviticus 17:3-4 and is cut off. Line 39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted; content not on the page",
+   "quote": "slaughtering the Yom Kippur animals outside the Temple invalidates the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רב חסדא פסח ששחטו בחוץ בשאר ימות השנה לשמו פטור שלא לשמו חייב"
+   },
+   "problem": "Rav Chisda's ruling on this page is about a Pesach slaughtered outside during the rest of the year and whether the slaughterer is liable or exempt. He says nothing here about the Yom Kippur service being invalidated.",
+   "fix": "The page asks when one who slaughters an offering outside the Temple is liable: before the doors open, a Pesach during the rest of the year, offerings lacking time, and the two goats after the lots."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong direction",
+   "quote": "supported by Rav Dimi's report from Eretz Yisrael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "פסח ששחטו בחוץ בשאר ימות השנה בין לשמו בין שלא לשמו פטור"
+   },
+   "problem": "Rav Dimi's report does not support Rav Chisda. It exempts the slaughterer even when the Pesach was slaughtered not for its own sake, where Rav Chisda (line 5) makes him liable.",
+   "fix": "Rav Dimi reports in Rabbi Yochanan's name that he is exempt either way, which differs from Rav Chisda."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 beyond the page",
+   "quote": "a detailed analysis of the biblical basis for this requirement - both the positive obligation to slaughter inside and the negative prohibition against slaughtering outside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "כי אתא רבין אמר רבי ירמיה אמר רבי יוחנן פסח ששחטו בחוץ"
+   },
+   "problem": "The second unit contains no biblical derivation of a positive and a negative command. It is about two reports in Rabbi Yochanan's name, uprooting of designation, and offerings lacking time.",
+   "fix": "Rewrite from lines 10-33: Rav Dimi's report (exempt either way, because an uprooting done outside is not called uprooting), Ravin's report (liable either way), the Mishnah about offerings lacking time, Rav Chilkiya bar Tovi's limit, the answer that a Pesach during the rest of the year is a peace-offering, and the dispute of Rav Ashi (liable) and Rav Yirmeya of Difti (exempt)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The page concludes with the theological principle that the Temple's sacred geography is intrinsic to the Yom Kippur service, not incidental",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "תנו רבנן איש איש מבית ישראל"
+   },
+   "problem": "The page ends with the Master's statement about the two goats and the opening verse of a baraita. It states no theological principle about sacred geography.",
+   "fix": "Rewrite from lines 33-38: the Master's statement that after the lots he is liable for the goat for God and exempt for the one for Azazel, then a baraita opens by quoting Leviticus 17:3-4 and is cut off at the foot of the page."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "slaughtering Yom Kippur animals outside the Temple invalidates the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "The topic never says this. It says that one who slaughtered outside before the doors opened is exempt, and discusses liability and the principle of hoil.",
+   "fix": "Rewrite from lines 1-9: one who slaughters outside before the Sanctuary doors open is exempt, because lacking the opening is like lacking an action; the Gemara asks whether Rav Chisda accepts 'since it is fit' (hoil), given his Pesach ruling (for its own sake exempt, not for its own sake liable), and answers that a Pesach needs uprooting of its designation and the goats do not; Rabba bar Shimi teaches both statements in Rabba's name."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 invented derivation",
+   "quote": "Rav Chisda derives that the Yom Kippur animals must be slaughtered in the Temple courtyard",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "ומי אית ליה לרב חסדא הואיל והאמר רב חסדא פסח ששחטו בחוץ"
+   },
+   "problem": "Rav Chisda derives nothing of the kind here. The Gemara asks whether he accepts hoil. (The hint is also a statement, not a question.)",
+   "fix": "Does Rav Chisda really accept 'since it is fit', given what he says about a Pesach slaughtered outside?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מחוסר פתיחה כמחוסר מעשה דמי"
+   },
+   "problem": "No rule about doubt appears anywhere on these lines.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מחוסר פתיחה כמחוסר מעשה דמי"
+   },
+   "problem": "No rule about doubt appears anywhere on these lines.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].topicTags[0]",
+    "sugyot[0].topicTags[2]",
+    "sugyot[0].topicTags[3]"
+   ],
+   "severity": "S2",
+   "rule": "S2 names a subject the lines do not discuss",
+   "quote": "Slaughter Must Be in the Azarah: Location as Service Requirement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "The topic is about when outside slaughter carries liability (closed doors, hoil, uprooting), not about location as a condition of valid service.",
+   "fix": "Title such as: Slaughtered outside before the doors opened, and does Rav Chisda accept 'since it is fit'?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Performing the service in the wrong location is not a lesser version of the service - it is not the service at all",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "Neither the insight nor the memory anchor about sacred zones rests on any words of lines 1-9.",
+   "fix": "Rewrite from lines 1-9: one who slaughters outside before the Sanctuary doors open is exempt, because lacking the opening is like lacking an action; the Gemara asks whether Rav Chisda accepts 'since it is fit' (hoil), given his Pesach ruling (for its own sake exempt, not for its own sake liable), and answers that a Pesach needs uprooting of its designation and the goats do not; Rabba bar Shimi teaches both statements in Rabba's name."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "one might think location is incidental if procedure and intent are correct",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ואמאי לימא הואיל וראוי שלא לשמו בפנים"
+   },
+   "problem": "The tension on the page is Rav Chisda against Rav Chisda on hoil: why not say of an unspecified Pesach that it is fit inside not for its own sake?",
+   "fix": "Rewrite from lines 1-9: one who slaughters outside before the Sanctuary doors open is exempt, because lacking the opening is like lacking an action; the Gemara asks whether Rav Chisda accepts 'since it is fit' (hoil), given his Pesach ruling (for its own sake exempt, not for its own sake liable), and answers that a Pesach needs uprooting of its designation and the goats do not; Rabba bar Shimi teaches both statements in Rabba's name."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "location within the azarah is itself a required element of invalid Temple slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "Being inside the azarah is a condition of valid slaughter, not of invalid slaughter. The sentence reverses itself.",
+   "fix": "Say 'valid', or better, replace the whole field from lines 1-9."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong claim put in Rav Chisda's mouth",
+   "quote": "slaughtering outside violates the prohibition against offering consecrated animals outside their designated location and simultaneously invalidates the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "הכי השתא התם בעי עקירה האי לא בעי עקירה"
+   },
+   "problem": "Rav Chisda establishes nothing about location here. The real move is the distinction that a Pesach requires uprooting of its designation and the goats do not.",
+   "fix": "Rewrite from lines 1-9: one who slaughters outside before the Sanctuary doors open is exempt, because lacking the opening is like lacking an action; the Gemara asks whether Rav Chisda accepts 'since it is fit' (hoil), given his Pesach ruling (for its own sake exempt, not for its own sake liable), and answers that a Pesach needs uprooting of its designation and the goats do not; Rabba bar Shimi teaches both statements in Rabba's name."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "slaughtering outside the azarah violates the prohibition against outside offering and invalidates the service entirely",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "The first line gives a case of outside slaughter that is exempt. A flat rule that outside slaughter violates the prohibition, and invalidates the Yom Kippur service, is not what the topic teaches.",
+   "fix": "Rewrite from lines 1-9: one who slaughters outside before the Sanctuary doors open is exempt, because lacking the opening is like lacking an action; the Gemara asks whether Rav Chisda accepts 'since it is fit' (hoil), given his Pesach ruling (for its own sake exempt, not for its own sake liable), and answers that a Pesach needs uprooting of its designation and the goats do not; Rabba bar Shimi teaches both statements in Rabba's name."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong ruling",
+   "quote": "Slaughtering the Yom Kippur animals outside the Temple invalidates the service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "Line 1 rules that one who slaughtered outside before the doors opened is exempt. It is the end of the statement begun on the previous amud and is not a ruling by Rav Chisda.",
+   "fix": "If he slaughtered them outside before the Sanctuary doors were opened, he is exempt: lacking the opening is like lacking an action. Speaker: Ravina (continued from 62b)."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "Rabbi Yochanan's tradition supports this ruling.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ומי אית ליה לרב חסדא הואיל"
+   },
+   "problem": "These lines hold the Gemara's challenge to Rav Chisda from his own Pesach statement. Rabbi Yochanan is not mentioned in the topic, and the tradition in his name on lines 10-13 exempts where Rav Chisda obligates.",
+   "fix": "Challenge: does Rav Chisda accept hoil? He says a Pesach slaughtered outside during the rest of the year is exempt for its own sake and liable not for its own sake."
+  },
+  {
+   "id": "F17",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line, outside the topic's range",
+   "quote": "yoma-063a-l10",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אדרבה ומשני כדשנינן כי"
+   },
+   "problem": "The step (id l03a) links to segment l10 on line 10, which belongs to the next topic, while this topic ends at line 9.",
+   "fix": "Link to yoma-063a-l03a, Vilna line 3."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 invented derivation",
+   "quote": "The location requirement flows from the prohibition on slaughtering sacrifices outside their proper place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "טעמא דשלא לשמו הא סתמא לשמו הוא ופטור"
+   },
+   "problem": "These lines infer that an unspecified Pesach counts as for its own sake and is exempt, and ask why hoil is not applied. No location requirement is derived.",
+   "fix": "An unspecified Pesach is treated as for its own sake and is exempt. But why not say: since it is fit inside not for its own sake?"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi from Eretz Yisrael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "הכי השתא התם בעי עקירה האי לא בעי עקירה"
+   },
+   "problem": "Lines 8-9 are the Gemara's unattributed answer. Rav Dimi first appears on line 11, in the next topic.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 content not on the lines",
+   "quote": "The Temple's sacred geography is essential to the validity of each service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "הכי השתא התם בעי עקירה האי לא בעי עקירה"
+   },
+   "problem": "The step's lines say that a Pesach needs uprooting and the goat does not. Nothing is said about sacred geography.",
+   "fix": "How can you compare? There (the Pesach) uprooting is required; this (the goat) does not require uprooting."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "slaughtering the Yom Kippur animals outside the azarah violates the prohibition against outside offering and invalidates the service entirely, regardless of correct procedure and intent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "השנה לשמו פטור שלא לשמו חייב"
+   },
+   "problem": "The page makes liability depend on intent (for its own sake or not) and on whether the offering is then fit inside. 'Regardless of intent' contradicts this.",
+   "fix": "Rewrite from lines 1-9: one who slaughters outside before the Sanctuary doors open is exempt, because lacking the opening is like lacking an action; the Gemara asks whether Rav Chisda accepts 'since it is fit' (hoil), given his Pesach ruling (for its own sake exempt, not for its own sake liable), and answers that a Pesach needs uprooting of its designation and the goats do not; Rabba bar Shimi teaches both statements in Rabba's name."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 quiz not based on the lines",
+   "quote": "The service is invalidated and a prohibition is violated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "The page discusses liability and exemption, and its opening case is exempt. It does not say the service is invalidated.",
+   "fix": "Ask why slaughter outside before the doors opened is exempt. Answer: lacking the opening is like lacking an action."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 and P3",
+   "quote": "Slaughtering the Yom Kippur animals outside the Temple violates a prohibition and invalidates the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "No line of the topic states this ruling. The only ruling at the opening is 'exempt'.",
+   "fix": "Leave empty, or state only the ruling of lines 1-3: exempt before the doors were opened."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "S3 does not serve the topic",
+   "quote": "location as intrinsic to service validity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו דלתות ההיכל פטור"
+   },
+   "problem": "These items illustrate the invented theme, not the topic's content.",
+   "fix": "Use the closed Sanctuary doors, and the Pesach against the goat (uprooting needed or not)."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong subject",
+   "quote": "its source, scope, and relationship to the positive obligation to slaughter inside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "פסח ששחטו בחוץ בשאר ימות השנה בין לשמו בין שלא לשמו פטור"
+   },
+   "problem": "The topic is about a Pesach slaughtered outside during the rest of the year and whether he is liable. It does not discuss a source or a positive obligation.",
+   "fix": "Rewrite from lines 10-33: Rav Dimi's report (exempt either way, because an uprooting done outside is not called uprooting), Ravin's report (liable either way), the Mishnah about offerings lacking time, Rav Chilkiya bar Tovi's limit, the answer that a Pesach during the rest of the year is a peace-offering, and the dispute of Rav Ashi (liable) and Rav Yirmeya of Difti (exempt)."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רב אשי מתני חייב כדאמרינן רב ירמיה מדפתי מתני פטור"
+   },
+   "problem": "The Rambam is not on the page, and the page leaves the dispute between Rav Ashi and Rav Yirmeya of Difti undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 invented derivation",
+   "quote": "The Gemara derives both the prohibition of slaughtering sacrifices outside the Temple and the positive obligation to slaughter inside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ואמר לי עקירת חוץ לאו שמה עקירה"
+   },
+   "problem": "Nothing is derived from verses in this topic. (The hint is also not a question.)",
+   "fix": "If a Pesach is slaughtered outside during the year not for its own sake, is he liable, and does uprooting its designation outside count?"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "they are three sides of the same requirement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בין לשמו בין שלא לשמו"
+   },
+   "problem": "The sentence names two things and calls them three; the title says two. The page sets out no three sides of a requirement.",
+   "fix": "Replace the field; the number would in any case be two."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and content not on the page",
+   "quote": "A location rule has three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "פסח בשאר ימות השנה שלמים נינהו"
+   },
+   "problem": "It says three sides and lists two ('both'). Neither is on the page, whose insight is that a Pesach during the rest of the year is a peace-offering.",
+   "fix": "Rewrite from lines 10-33: Rav Dimi's report (exempt either way, because an uprooting done outside is not called uprooting), Ravin's report (liable either way), the Mishnah about offerings lacking time, Rav Chilkiya bar Tovi's limit, the answer that a Pesach during the rest of the year is a peace-offering, and the dispute of Rav Ashi (liable) and Rav Yirmeya of Difti (exempt)."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and content not on the page",
+   "quote": "The Temple location requirement has three independent biblical aspects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "קסבר פסח בשאר ימות השנה בעי עקירה ועקירת חוץ לאו שמה עקירה"
+   },
+   "problem": "It counts three and lists two, and no such aspects are derived here. The topic turns on whether a Pesach needs uprooting and whether uprooting outside counts.",
+   "fix": "Rewrite from lines 10-33: Rav Dimi's report (exempt either way, because an uprooting done outside is not called uprooting), Ravin's report (liable either way), the Mishnah about offerings lacking time, Rav Chilkiya bar Tovi's limit, the answer that a Pesach during the rest of the year is a peace-offering, and the dispute of Rav Ashi (liable) and Rav Yirmeya of Difti (exempt)."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and content not on the page",
+   "quote": "it has three distinct biblical derivations with potentially different scopes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הכי השתא התם בעי עקירה הכא פסח"
+   },
+   "problem": "The same field then says 'both aspects', and there are no biblical derivations in the topic.",
+   "fix": "Rewrite from lines 10-33: Rav Dimi's report (exempt either way, because an uprooting done outside is not called uprooting), Ravin's report (liable either way), the Mishnah about offerings lacking time, Rav Chilkiya bar Tovi's limit, the answer that a Pesach during the rest of the year is a peace-offering, and the dispute of Rav Ashi (liable) and Rav Yirmeya of Difti (exempt)."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 invented derivation",
+   "quote": "The Gemara derives both aspects from separate biblical verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא שנו אלא לשמו אבל שלא לשמו חייב"
+   },
+   "problem": "No verse is cited in lines 10-33. The moves are the two reports, the challenge from the Mishnah with Rav Chilkiya's limit, and the answer about uprooting.",
+   "fix": "Rewrite from lines 10-33: Rav Dimi's report (exempt either way, because an uprooting done outside is not called uprooting), Ravin's report (liable either way), the Mishnah about offerings lacking time, Rav Chilkiya bar Tovi's limit, the answer that a Pesach during the rest of the year is a peace-offering, and the dispute of Rav Ashi (liable) and Rav Yirmeya of Difti (exempt)."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].topicTags[1]",
+    "sugyot[1].topicTags[3]",
+    "sugyot[1].topicTags[4]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the Temple's exclusivity is enforced by both a positive command and a negative prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "בשלמא לשמו דהא לא חזי ליה אלא שלא לשמו אמאי"
+   },
+   "problem": "The topic does not discuss positive against negative commands. Its question is why he is exempt not for its own sake when it is fit so inside.",
+   "fix": "Rewrite from lines 10-33: Rav Dimi's report (exempt either way, because an uprooting done outside is not called uprooting), Ravin's report (liable either way), the Mishnah about offerings lacking time, Rav Chilkiya bar Tovi's limit, the answer that a Pesach during the rest of the year is a peace-offering, and the dispute of Rav Ashi (liable) and Rav Yirmeya of Difti (exempt)."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].type",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "What is the biblical source for the prohibition against slaughtering sacrifices outside the Temple?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     13
+    ],
+    "quote": "כי אתא רב דימי אמר ר' ירמיה אמר ר' יוחנן"
+   },
+   "problem": "These lines are Rav Dimi's report of Rabbi Yirmeya in Rabbi Yochanan's name, a ruling. No question about a biblical source is asked.",
+   "fix": "Speaker: Rav Dimi, in Rabbi Yirmeya's report of Rabbi Yochanan. A Pesach slaughtered outside during the rest of the year is exempt, whether or not for its own sake."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, verse not on the page",
+   "quote": "The verse 'you shall not offer your burnt-offerings in every place' gives the negative prohibition.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "אמר רב דימי אמריתה לשמעתא קמיה דר' ירמיה"
+   },
+   "problem": "No such verse is cited. Rav Dimi relates his question to Rabbi Yirmeya and the reply.",
+   "fix": "Rav Dimi: I asked Rabbi Yirmeya why he is exempt when not for its own sake, since it is fit so inside. He told me: uprooting outside is not called uprooting."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, verse not on the page",
+   "quote": "The positive obligation: 'to the place which the Lord your God shall choose.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "כי אתא רבין אמר רבי ירמיה אמר רבי יוחנן"
+   },
+   "problem": "No such verse is cited. These lines are Ravin's opposite report: liable either way.",
+   "fix": "Speaker: Ravin. Rabbi Yirmeya said in Rabbi Yochanan's name: liable, whether or not for its own sake."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content, layer and number",
+   "quote": "How the three aspects interact - positive and negative sides of the location requirement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "ואיזהו מחוסר זמן בבעלים הזב והזבה והיולדת והמצורע"
+   },
+   "problem": "The lines are the Mishnah's list of owners whose offerings lack time (zav, zava, woman after childbirth, metzora). There are no 'three aspects', and even the write-up's own list has two.",
+   "fix": "Mishnah: offerings lacking time because of the owner. Their sin-offerings and guilt-offerings brought outside are exempt; their burnt-offerings and peace-offerings are liable."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "These three-sided requirements apply to the Yom Kippur service as they do to all sacrificial service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הכא פסח בשאר ימות השנה שלמים נינהו"
+   },
+   "problem": "The lines ask why the guilt-offering for its own sake is exempt despite hoil, and answer that it needs uprooting while a Pesach during the year is a peace-offering. Yom Kippur is not mentioned, and nothing is three-sided.",
+   "fix": "Why is he exempt for its own sake? Say hoil. There uprooting is required; here a Pesach during the rest of the year is a peace-offering."
+  },
+  {
+   "id": "F39",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0]",
+    "sugyot[1].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link to lines that do not hold the claim",
+   "quote": "yoma-063a-l13",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רב דימי אמריתה לשמעתא קמיה"
+   },
+   "problem": "The linked lines contain no verse, though the steps present them as the place where the two verses are cited.",
+   "fix": "Keep the links and rewrite the steps to what the lines say.",
+   "doubt": true
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 dispute omitted, closing unit not represented",
+   "quote": "These three-sided requirements apply to the Yom Kippur service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     33
+    ],
+    "quote": "רב אשי מתני חייב כדאמרינן רב ירמיה מדפתי מתני פטור"
+   },
+   "problem": "The topic's closing dispute (segment l30) has no step, so the learner is not told that the matter ends in a disagreement.",
+   "fix": "Add a step: Rav Ashi teaches liable; Rav Yirmeya of Difti teaches exempt, holding that uprooting is needed and uprooting outside does not count, which disagrees with Rav Chilkiya bar Tovi."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and content not on the page",
+   "quote": "The Gemara derives three independent aspects from separate biblical verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "עקירת חוץ לאו שמה עקירה"
+   },
+   "problem": "No verses and no aspects are derived; the sentence also says three and lists two.",
+   "fix": "Use a real error: thinking that intent 'not for its own sake' always changes the offering. According to Rav Dimi's report, uprooting outside is not called uprooting."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three legal aspects of the Temple's location requirement for sacrifices?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בין לשמו בין שלא לשמו פטור"
+   },
+   "problem": "The question asks for three and its answer gives two. The page lists no such aspects.",
+   "fix": "Ask: why did Rabbi Yirmeya exempt a Pesach slaughtered outside not for its own sake?"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "A positive obligation: bring sacrifices to the place God chooses. And a negative prohibition: do not offer sacrifices outside that place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ואמר לי עקירת חוץ לאו שמה עקירה"
+   },
+   "problem": "The answer cannot be found on the topic's lines.",
+   "fix": "Answer: because uprooting its designation outside is not called uprooting."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and P3",
+   "quote": "The Temple's location requirement has three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רב אשי מתני חייב כדאמרינן רב ירמיה מדפתי מתני פטור"
+   },
+   "problem": "It says three and lists two, no line states this, and the topic ends in an undecided dispute, so the bottom line should be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "S3 does not serve the topic",
+   "quote": "biblical sources for both aspects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בין לשמו בין שלא לשמו פטור"
+   },
+   "problem": "These items serve the invented theme.",
+   "fix": "Use a comparison of Rav Dimi's and Ravin's reports, and background on slaughter for or not for its own sake."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Gemara concludes that location is not incidental to Temple service but is intrinsic to it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The Gemara concludes nothing here. It cites the Master's statement about the two goats and begins a baraita. (The hint is also not a question.)",
+   "fix": "Rewrite from lines 33-38: the Master's statement that after the lots he is liable for the goat for God and exempt for the one for Azazel, then a baraita opens by quoting Leviticus 17:3-4 and is cut off at the foot of the page."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].topicTags[0]",
+    "sugyot[2].topicTags[1]",
+    "sugyot[2].topicTags[3]",
+    "sugyot[2].topicTags[4]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "they encode a theology of sacred gradations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "No theology of zones appears on lines 33-38.",
+   "fix": "Rewrite from lines 33-38: the Master's statement that after the lots he is liable for the goat for God and exempt for the one for Azazel, then a baraita opens by quoting Leviticus 17:3-4 and is cut off at the foot of the page."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, put in the Gemara's mouth",
+   "quote": "The Gemara concludes that the Temple's nested sacred zones are theological architecture, not administrative convention",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The Gemara says nothing like this. The real distinction is liable for the goat for God and exempt for the one for Azazel.",
+   "fix": "Rewrite from lines 33-38: the Master's statement that after the lots he is liable for the goat for God and exempt for the one for Azazel, then a baraita opens by quoting Leviticus 17:3-4 and is cut off at the foot of the page."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 content not on the lines",
+   "quote": "Location is intrinsic to service validity: each zone has its required service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The lines cite the Master's (earlier baraita's) ruling: after the lots, liable for the goat for God and exempt for the one for Azazel.",
+   "fix": "The Master said: once he drew lots for them, he is liable for the one for God and exempt for the one for Azazel."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].type"
+   ],
+   "severity": "S2",
+   "rule": "S2 content not on the lines, wrong layer",
+   "quote": "The Temple's sacred geography reflects the designed architecture of atonement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "תנו רבנן איש איש מבית ישראל אשר ישחט שור או כשב או עז"
+   },
+   "problem": "The lines are the opening of a baraita quoting Leviticus 17:3-4, not a statement of the Gemara about atonement.",
+   "fix": "Speaker: Baraita. It opens with the verses on one who slaughters a bull, lamb or goat and does not bring it to the entrance of the Tent of Meeting."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, put in the Gemara's mouth",
+   "quote": "The Gemara establishes that the Temple's zoning is theological architecture",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The Gemara establishes no such thing here.",
+   "fix": "Use a real error: thinking that after the lots he is liable for both goats. He is exempt for the goat for Azazel."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Yom Kippur service is unique in spanning all zones - from the Holy of Holies (innermost) to outside the city (for burning)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The Holy of Holies, burning outside the city and a service spanning all zones are not on this page.",
+   "fix": "Ask: after the lots, for which goat is he liable if he slaughters outside? The one for God, not the one for Azazel."
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The Temple's sacred geography is intrinsic to the Yom Kippur service: each zone has its specific role",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "No line states this. The only ruling stated is the Master's about the two goats.",
+   "fix": "After the lots, one who slaughters them outside is liable for the goat for God and exempt for the one for Azazel (the baraita's ruling), or leave empty."
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 does not serve the topic",
+   "quote": "Temple zones from innermost to outermost",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "Zones are not discussed here.",
+   "fix": "The two goats after the lots: liable and exempt."
+  },
+  {
+   "id": "F55",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 end of a segment that begins inside the range",
+   "quote": "30",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "מדפתי מתני פטור קסבר פסח בשאר ימות השנה"
+   },
+   "problem": "The topic's last segment starts on line 30 and runs to line 33, but the range stops at 30. The same small point applies to topics 1 (runs into line 10) and 3 (runs to line 38).",
+   "fix": "End the range at line 33 (shared with the next topic)."
+  },
+  {
+   "id": "F56",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 mistranslation",
+   "quote": "them as a dispute on Rabbah's own reasoning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מתני להו בדרבה הני תרתי שמעתתא"
+   },
+   "problem": "The phrase means he taught them in Rabbah's name. There is no dispute about Rabbah's reasoning.",
+   "fix": "them in the name of Rabbah' - these two teachings"
+  },
+  {
+   "id": "F57",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 mistranslation and added fact",
+   "quote": "as built on Rabbah's own reasoning, since Rabbah first stated these principles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "בדרבה דרבה אמרינהו"
+   },
+   "problem": "Rashi says only: in Rabbah's name, that Rabbah said them. 'Built on his reasoning' and 'first stated these principles' are not in the line.",
+   "fix": "in Rabbah's name: it was Rabbah who said them. 'A Pesach-offering"
+  },
+  {
+   "id": "F58",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S2",
+   "rule": "S2/P7 wrong scope",
+   "quote": "he teaches this latter one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הני תרתי שמעתתא דרב חסדא"
+   },
+   "problem": "Rashi's subject is both statements of Rav Chisda. 'This latter one' tells the learner that only the Pesach statement was taught in Rabbah's name, so there would be no Rabbah against Rabbah contradiction.",
+   "fix": "during the rest of the year, etc. - he teaches it",
+   "doubt": true
+  },
+  {
+   "id": "F59",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "'Who offered' - before their time, their sin-offering and guilt-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "זבחים מחוסר זמן פטור על"
+   },
+   "problem": "The English belongs to Rashi line 36. This line ends 'Zevachim' and opens the comment on 'lacking time': exempt for.",
+   "fix": "Zevachim? 'One lacking its time' - is exempt from liability for"
+  },
+  {
+   "id": "F60",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "Zevachim? 'One lacking its time' - is exempt from liability for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "שהקריבו לפני הזמן חטאתן ואשמן"
+   },
+   "problem": "The English belongs to Rashi line 28. This line says: 'who offered' before the time their sin-offering and guilt-offering.",
+   "fix": "'Who offered' - before their time, their sin-offering and guilt-offering"
+  },
+  {
+   "id": "F61",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 reversed term",
+   "quote": "is liable only when for its own sake",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "מחוסר זמן בבעלים פטור אלא לשמו"
+   },
+   "problem": "The Hebrew says exempt. The English says liable, the opposite.",
+   "fix": "by one lacking time because of its owner is exempt only when for its own sake,"
+  },
+  {
+   "id": "F62",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 reversed term",
+   "quote": "is called a invalid uprooting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאמר עקירת חוץ שמה עקירה"
+   },
+   "problem": "Rav Chilkiya holds that an uprooting done outside is called an uprooting (it is effective). The English says the opposite.",
+   "fix": "who says that an uprooting performed outside is called an uprooting."
+  },
+  {
+   "id": "F63",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "even though the metzora was not taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ואף מצורע לא שנינו במשנה"
+   },
+   "problem": "The Hebrew adds a parallel point (the metzora too is not taught in the Mishnah), not a concession.",
+   "fix": "the nazirite along with them. And the metzora too was not taught"
+  },
+  {
+   "id": "F64",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added name",
+   "quote": "bar Tovi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ואמר רב חלקיה לא שנו"
+   },
+   "problem": "Rashi's heading has only 'Rav Chilkiya'; the father's name is a correct addition without brackets.",
+   "fix": "Put [bar Tovi] in brackets."
+  },
+  {
+   "id": "F65",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-063a-l30].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss that contradicts Rashi",
+   "quote": "slaughtered outside the Temple during the rest of the year, and not for its own sake",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "מתני פטור בין לשמו בין שלא לשמו"
+   },
+   "problem": "The gloss limits the dispute to slaughter not for its own sake. Rashi says Rav Yirmeya exempts whether for its own sake or not, like Rav Dimi, and that Rav Ashi's 'liable' refers to Ravin's report, which also covers both.",
+   "fix": "Drop 'and not for its own sake', or write 'whether or not for its own sake'."
+  },
+  {
+   "id": "F66",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-063a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "even without the principle: Since, etc.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "האי לא בעי עקירה"
+   },
+   "problem": "The Gemara keeps Rav Chisda's 'since it is fit' for the goats and only explains why it applies there and not to a Pesach. The gloss says the principle is not needed at all.",
+   "fix": "Say that hoil applies to the goats because no uprooting is needed.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 164,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The text of Zevachim and Pesachim that Rashi cites, which is not in the packet.",
+  "Whether the doors ruling on line 1 is Ravina's own words or part of the Shmuel tradition he cites; this rests on 62b lines 43-47 only."
+ ]
+}

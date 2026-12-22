@@ -1,0 +1,362 @@
+{
+ "reviewId": "mc1-41b-c1",
+ "daf": "41b",
+ "pageReading": "1-2: end of the question carried from 41a; the baraita is emended to 'afterward he bought and said'. 2-4: objection, if he bought what does he add to; redemption suggested and rejected, no redemption for a bird. 4-8: Rav Pappa, he bought one bird: burnt-offering bought, he adds to the sin-offering money and the bird is a freewill offering; sin-offering bought, he does not add and the bird dies. 8-11: two reports of R. Hoshaya on a rich defiler of the Temple who brought a poor offering: R. Elazar not fulfilled, R. Chaga fulfilled. 11-17: objection from the leper; answered by 'this', 'the law of', 'if he is poor'; the two reports are not decided. 18-30: Mishnah, crimson strip on the goat sent away, its place, the goat to be slaughtered, second confession on the bull and response. 30-40: does 'and the slaughtered one' refer to tying or standing; Rav Yosef's teaching proves tying. 41-42: R. Yitzchak, two strips, one needs a measure. 42-44: Rav Yosef, the goat's, which is divided. 44-45: Rami bar Chama, the heifer's needs weight; Rava, weight is a tannaitic dispute. 45-46: Abaye objects from 'remnants of the strip'; answer, 'tail'. 46-48: R. Chanin in Rav's name, caught by flame is valid; objection; Abaye, rising or bent flame. 48-50: Rava, weight is a tannaitic dispute, Rabbi and R. Elazar son of R. Shimon. 51-53: Rav Dimi in R. Yochanan's name, three strips, three weights, cannot explain. 53: Ravin explains in R. Yonatan's name; cut off. 54: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava's teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "דתני רב יוסף"
+   },
+   "problem": "The teaching about the goats (line 32) and the 'let us see' reasoning about the measure (lines 42-44) are Rav Yosef's, not Rava's. The page summary itself says Rav Yosef.",
+   "fix": "Rav Yosef's teaching; Rav Yosef: let us see; Rav Yosef reasons (in every listed field)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[11].label",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "א\"ל רבא כובד תנאי היא"
+   },
+   "problem": "The reply 'weight is a dispute of tanna'im' (line 45, and again lines 48-49) is Rava's, not Rav Yosef's.",
+   "fix": "Rava said to him; Rava: weight is a dispute of tanna'im; the dispute that Rava cites"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "לא יצא ורבי חגא"
+   },
+   "problem": "There are two reports of R. Hoshaya, R. Elazar's (not fulfilled) and R. Chaga's (fulfilled), not three.",
+   "fix": "reported in two opposite ways; the two reports of R. Hoshaya"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "אי עולה זבן"
+   },
+   "problem": "Rav Pappa gives two cases, burnt-offering bought or sin-offering bought, and the item itself lists only two.",
+   "fix": "One bird bought, two cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "הוקבעו מעות צבור"
+   },
+   "problem": "Nothing in the Gemara or Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara raises this and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "והא אין פדיון לעוף"
+   },
+   "problem": "The Gemara rejects the redemption suggestion: a bird has no redemption.",
+   "fix": "The Gemara raises this and rejects it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita: the second confession over the bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בא לו אצל פרו שניה"
+   },
+   "problem": "The confession is part of the Mishnah that begins on line 18 and runs until the Gemara marker on line 30, not a baraita.",
+   "fix": "Mishnah: the second confession over the bull"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שמע מינה אקשירה קאי"
+   },
+   "problem": "The page states no halachic ruling. The field holds an analytical takeaway presented as halacha, including an undecided dispute of tanna'im about weight.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "his obligation, and this burnt-offering that he bought goes to a freewill-offering.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "והלבונה והכלי שרת אין להם פדיון"
+   },
+   "problem": "The English is that of Rashi line 18. This line says frankincense and service vessels have no redemption.",
+   "fix": "frankincense, and service vessels have no redemption,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "frankincense, and service vessels have no redemption,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "חובתו והאי עולה דזבן אזלא לנדבה"
+   },
+   "problem": "The English is that of Rashi line 12. This line says the bought burnt-offering goes to a freewill offering.",
+   "fix": "his obligation, and this burnt-offering that he bought goes to a freewill-offering."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "there, 'into the midst of the burning of the heifer.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שכשירה בכל שהוא"
+   },
+   "problem": "The English is that of Rashi line 67. This line explains that a strip needing no measure is fit at any size, then opens 'That requires division'.",
+   "fix": "for it is fit at any amount. 'That requires division' -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for it is fit at any amount. 'That requires division' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "אל תוך שרפת הפרה"
+   },
+   "problem": "The English is that of Rashi line 61. This line cites 'into the midst of the burning of the heifer' and opens the comment on 'tanna'im'.",
+   "fix": "there, 'into the midst of the burning of the heifer.' 'It is a matter of dispute"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "the rest of those exempt for a sliding-scale",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אבל שאר חייבי קרבן"
+   },
+   "problem": "The Hebrew says those obligated in a sliding-scale offering, not those exempt.",
+   "fix": "the rest of those obligated in a sliding-scale"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P10",
+   "quote": "a Mishnah is brought against him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא תימא ואח\"כ אמר אלא אימא"
+   },
+   "problem": "The text brought on 41a with 'come and hear' and emended here is a baraita; the English shown for lines 1-4 calls it a baraita repeatedly. Nothing on either amud marks it as a Mishnah.",
+   "fix": "a baraita is brought against him",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "summary",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 same-screen agreement",
+   "quote": "opposite the place of its slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אקשירה קאי שמע מינה"
+   },
+   "problem": "The Gemara concludes that 'opposite the place of its slaughter' describes the tying (Rashi: at its neck), not where the second goat stands. These fields still present it, or 'the places where the two goats stand', as the position of the goat.",
+   "fix": "Say the second goat has its strip tied opposite the place of its slaughter, at its neck (Rashi); in the summary, 'the place where the goat to be sent away stands, and the goat to be slaughtered'.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-041b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "for the sins, and for the wrongs, and for the rebellions that I have sinned, and done wrong, and rebelled",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כפר נא לעונות ולפשעים ולחטאים"
+   },
+   "problem": "The Hebrew order here is wrongs, rebellions, sins; the shown English uses sins, wrongs, rebellions.",
+   "fix": "for the wrongs, and for the rebellions, and for the sins that I have done wrong, and rebelled, and sinned"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-041b-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 typo",
+   "quote": "(Number 19:6)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "עץ ארז ושני תולעת"
+   },
+   "problem": "Book name misspelled.",
+   "fix": "(Numbers 19:6)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 173,
+  "rashiLinesChecked": 74,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Related-topic links to 41a and 42a, whose topics are not in the packet",
+  "The original source of the text cited on 41a, beyond what the packet shows"
+ ]
+}

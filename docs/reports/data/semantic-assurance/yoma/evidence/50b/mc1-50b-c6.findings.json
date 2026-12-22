@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-50b-c6",
+ "daf": "50b",
+ "pageReading": "L1-3: on the view that the YK bull is an individual offering, does it make temurah? Does this imply someone holds it communal? L3-4: no, partners. L4-7: gufa, R. Elazar (Eliezer) asked the same; what is the doubt? L7-8: consecrator or atoner? L8-11: obvious, the atoner, R. Abbahu citing R. Yochanan (fifth, temurah, terumah discretion). L11-14: rather, do the fellow priests atone fixedly or incidentally? L14-21: ta shma baraita, stringencies of zevach over temurah and of temurah over zevach. L21-25: which zevach? must be the bull (fixed time, individual). L25-26: Rav Sheshet: no, Aaron's ram. L26-30: support, a sin-offering's substitute dies. L30-31: rejected, the bull, and temurah means the name temurah. L31-32: then zevach too is the name? not taught. L32-35: from the second clause; if it meant the name zevach, there is (cut off). L36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Abbahu in the name of Rav Sheshet",
+   "problem": "The Hebrew says R. Abbahu said in the name of R. Yochanan, not Rav Sheshet.",
+   "fix": "R. Abbahu in the name of R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "דא\"ר אבהו א\"ר יוחנן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan answers that it is Aaron's ram",
+   "problem": "The answer that the baraita speaks of Aaron's ram is Rav Sheshet's, not R. Yochanan's (every listed field names R. Yochanan for it).",
+   "fix": "Rav Sheshet answers that it is Aaron's ram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אמר רב ששת לא באילו של אהרן"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא מכלל דאיכא למאן דאמר דשותפין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number / S2 self-contradiction",
+   "quote": "there are only three possibilities, individual and communal",
+   "problem": "It says three possibilities and names two; the point is that a learner may think there are only two.",
+   "fix": "Learners may think there are only two possibilities, individual and communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דאמר דצבור לא מכלל דאיכא למאן דאמר דשותפין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they imply a view that the bull is individual",
+   "problem": "The first inference is that someone holds the bull is communal, not individual.",
+   "fix": "It suggests that they imply a view that the bull is communal, and answers no: they imply a view that it belongs to partners.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לאו מכלל דאיכא למאן דאמר דצבור"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling; this is an analytical inference about what a wording implies.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא מכלל דאיכא למאן דאמר דשותפין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Gemara",
+   "problem": "This step is the second half of the baraita introduced by ta shma, not the Gemara's own words.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "חומר בתמורה מבזבח"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "cites the Mishnah 'it and its substitute shall be'",
+   "problem": "Rashi cites these words as a Torah verse (dikhtiv, Leviticus 27), not as a Mishnah.",
+   "fix": "Rashi on this amud cites the verse 'it and its substitute shall be' (Leviticus 27).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "דכתיב והיה הוא ותמורתו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "this stringency in the sacrifice over the substitute that is taught does not refer to its own substitute",
+   "problem": "The helper English of Rashi 5 and Rashi 59 is exchanged.",
+   "fix": "rashi 5: 'it comes, and not from partnership property. or if we follow'; rashi 59: 'referring to the bull, and this stringency in the sacrifice over the substitute that is taught does not refer to its own substitute,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "הוא בא ולא משל שותפות"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "here is this sela, and give this terumah to the son of",
+   "problem": "The helper English of Rashi 23 and Rashi 56 is exchanged.",
+   "fix": "Exchange the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ואמר הילך סלע זה ותן תרומה זו לבן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is an communal offering",
+   "problem": "Rashi says it is an individual offering, not communal.",
+   "fix": "and it is an individual offering.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "וקרבן יחיד הוא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[7].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link",
+   "quote": "",
+   "problem": "The step states the bull is an individual offering, whose words stand on line 25, but the links stop at line 24.",
+   "fix": "Add line 25 if the checker allows it for this segment."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi's Targum wording and the Bechorot and Chullin page numbers were not checked against those texts"
+ ]
+}

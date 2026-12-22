@@ -1,0 +1,591 @@
+{
+ "reviewId": "mc1-34a-d2",
+ "daf": "34a",
+ "pageReading": "Lines 1-2: end of the proof that nothing precedes the morning tamid ('he shall place the burnt-offering', Rava: the first). 2-5: meal-offering before griddle-cakes, griddle-cakes before libations, libations before musaf, musaf before the frankincense vessels; a baraita says vessels before musaf, a tannaitic dispute. 5-8: Abaye sides with musaf first (bayom bayom: later). 8-11: the other view learns chukah chukah from griddle-cakes; bayom bayom delays them past libations. 12-16: morning incense between blood and limbs; Rabbis or Abba Shaul; it is the Rabbis, not giving the full order. 16-24: afternoon incense between limbs and libations, R. Yochanan from 'like the meal-offering of the morning', not like the limbs. 24-25: baraita, morning learned from afternoon regarding libations. 26: catchword Rabbi.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "it is logical that the frankincense vessels should precede the musaf offerings because they are part of the regular inner-service cycle",
+   "problem": "Abaye sides with the opinion that the additional offerings precede the frankincense vessels, the reverse; the 'inner-service cycle' reason is nowhere on the page (his reason is 'bayom bayom', to postpone).",
+   "fix": "Abaye: it is reasonable that the additional offerings precede the frankincense vessels, since 'on the day, on the day' postpones them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כמאן דאמר מוספין קודמין לבזיכין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "adds that the frankincense vessels precede musaf because they are linked to the shewbread's daily association",
+   "problem": "Abaye says the musaf precede the vessels. The reasons given (shewbread association; musaf more standard and frequent) are not on the page, which gives chukah/chukah and bayom bayom.",
+   "fix": "Abaye holds that the additional offerings precede the vessels (bayom bayom: later); the other tanna puts the vessels first, learning 'statute' from the griddle-cakes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כמאן דאמר מוספין קודמין לבזיכין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Abaye says the frankincense vessels precede the musaf; an alternative view holds the musaf comes first because it is more standard.",
+   "problem": "The two sides are reversed and the reason is invented.",
+   "fix": "Abaye sides with the view that the musaf precede the vessels; the other view puts the vessels first, from the verbal analogy 'statute, statute' with the griddle-cakes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כמאן דאמר מוספין קודמין לבזיכין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Abaye says before musaf (part of inner service); alternative view: musaf first (more standard/frequent)",
+   "problem": "Abaye's position is reversed and both reasons are invented.",
+   "fix": "Abaye: musaf first, then the vessels ('bayom bayom'); other view: vessels first ('chukah chukah').",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כמאן דאמר מוספין קודמין לבזיכין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Neither topic discusses doubt or any stringency rule.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מאן דאמר בזיכין קודמין למוספין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "תנאי היא אמר אביי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No Rambam ruling appears on the page or in Rashi.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דאמר קרא כמנחת הבקר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of a proof",
+   "quote": "confirms the wood arrangement's primacy in the sequence",
+   "problem": "The proof is from 'and he shall place the burnt-offering upon it' with Rava's reading that the burnt-offering (tamid) is first; it does not make the wood arrangement first.",
+   "fix": "'He shall place the burnt-offering upon it': Rava says 'the burnt-offering' means it is the first offering.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואמר רבא העולה היא עולה ראשונה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and direction; P1",
+   "quote": "Rabbi Yehuda HaNasi's derivation of the afternoon tamid from the morning offering.",
+   "problem": "The baraita on this page derives the morning offering from the afternoon one, anonymously. Rabbi's opposite view is only on 34b (only the catchword stands here).",
+   "fix": "A baraita begins: from 'its libation a quarter-hin' the morning offering is learned from the afternoon one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "ילמד של שחרית משל ערבית"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject and wrong names",
+   "quote": "whether the mishna about afternoon incense follows R. Yehuda HaNasi or the Rabbis",
+   "problem": "The question is about the morning incense ('between blood and limbs') and asks whether it follows the Rabbis or Abba Shaul; Rabbi Yehuda HaNasi is not involved.",
+   "fix": "Whose view is the mishna's morning incense 'between blood and limbs': the Rabbis' or Abba Shaul's?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מני אי רבנן בין דם לנרות מיבעי ליה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong resolution",
+   "quote": "by acknowledging a nuance in how the afternoon musaf sequence relates to the morning",
+   "problem": "The answer is that the mishna follows the Rabbis and is not dealing with the full order; nothing concerns an afternoon musaf.",
+   "fix": "It is the Rabbis' view; the mishna is not speaking of the full sequence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לעולם רבנן היא ובסידרא לא קא מיירי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah derives from the verse",
+   "problem": "The source is a baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "A baraita derives from the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "תנו רבנן ונסכו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of derivation",
+   "quote": "the quantity and order of the afternoon tamid's wine libation",
+   "problem": "The baraita learns the morning offering from the afternoon one (that it needs libations), not the afternoon libation from the verse.",
+   "fix": "A baraita: 'its libation a quarter-hin' (of the afternoon lamb) teaches that the morning one is learned from it and also needs libations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "ילמד של שחרית משל ערבית"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs",
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs",
+    "sugyot[1].argumentFlow[4].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Yoma.34a.6",
+   "problem": "All five links are two segments early: the steps stand on 34a.8 (line 12), .9 (line 15), .10 (line 16), .11 (line 21) and .12 (line 24), but cite .6 to .10.",
+   "fix": "Use Yoma.34a.8, .9, .10, .11, .12.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "קטורת של שחר היתה קריבה בין דם"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the difference between the three services",
+   "problem": "There are only two services here, morning and afternoon.",
+   "fix": "the difference between the two services",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מי כתיב כאיברי הבקר כמנחת הבקר כתיב"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading; beyond the page",
+   "quote": "derivation from the morning verse about the tamid",
+   "problem": "The verse (Numbers 28:8) is about the afternoon lamb, comparing it to the morning meal-offering; coreMove also calls it 'the same morning verse used earlier', but it was not used earlier.",
+   "fix": "derived from the verse about the afternoon lamb, 'like the meal-offering of the morning'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כמנחת הבקר וכנסכו תעשה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content",
+   "quote": "even when that means the same verse yields different orders for morning and afternoon",
+   "problem": "The verse on the page yields only the afternoon rule, by comparison with the morning; it yields no separate morning order.",
+   "fix": "the afternoon order is learned by comparison with the morning meal-offering, not with the morning limbs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כמנחת הבקר ולא כאיברי הבקר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "incense helps create the sacred atmosphere before the main offering",
+   "problem": "The page gives no atmosphere or closing-the-service rationale; the only basis is the verse comparison.",
+   "fix": "Delete the rationale; say the order is learned from 'like the meal-offering of the morning'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מה מנחת הבקר קטורת קודמת לנסכים"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "R. Yehuda HaNasi",
+   "problem": "Rabbi Yehuda HaNasi says nothing in these lines; only the catchword stands at the foot.",
+   "fix": "Remove the tag.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תנו רבנן ונסכו רביעית ההין"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "the morning - the evening's meal-offering shall be the same. Just as",
+   "problem": "The English belongs to a different Rashi line and does not say what this line says.",
+   "fix": "meal-offering. Since the griddle-cakes too are a meal-offering,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "הואיל וחביתין אף הן מנחה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "meal-offering - since the griddle-cakes too are a meal-offering,",
+   "problem": "The English belongs to a different Rashi line and does not say what this line says.",
+   "fix": "of the morning - the evening's meal-offering shall be so. Just as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "תהא מנחת ערב"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "it does not speak - it is not precise. Between the limbs",
+   "problem": "The English belongs to a different Rashi line and does not say what this line says.",
+   "fix": "24) - and the term 'on the day' implies in the strong light of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "ולשון ביום משמע באור עצום"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "24) - and the term 'on the day' implies in the strong light of",
+   "problem": "The English belongs to a different Rashi line and does not say what this line says.",
+   "fix": "it does not speak - it is not precise. Between the limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "לא קא מיירי"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and the libations - meaning the libation-meal-offering. Like the meal-offering of",
+   "problem": "The English belongs to a different Rashi line and does not say what this line says.",
+   "fix": "the day, and not at its morning. Statute, statute -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "היום ולא בבקרו"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "the day itself, not at its dawn. Statute, statute -",
+   "problem": "The English belongs to a different Rashi line and does not say what this line says.",
+   "fix": "and the libations - meaning the libation-meal-offering. Like the meal-offering of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "למנחת נסכים"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[16].links",
+    "rashi[24].links"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 line shown under a segment it does not explain",
+   "quote": "yoma-034a-l05",
+   "problem": "Rashi 16 only closes the tannaim-dispute comment yet also shows under l05; Rashi 24 only closes the chukah comment yet also shows under l10.",
+   "fix": "Drop the l05 link from 16 and the l10 link from 24.",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Morning sequence concludes",
+   "problem": "The bottom lines are the write-up's summaries, not named as the source's ruling; topic 0 omits that Abaye sides with musaf before the vessels.",
+   "fix": "Name the source or leave empty.",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 fit",
+   "quote": "[Frankincense vessels?] - Musaf",
+   "problem": "The diagram places the vessels before the musaf, against the order the page starts with and Abaye supports.",
+   "fix": "Wine libation - Musaf - Frankincense vessels (disputed)"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 beyond the page",
+   "quote": "Both services end with the wine libation.",
+   "problem": "The page does not say this, and topic 0 has musaf and vessels after the morning libation.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2]"
+   ],
+   "severity": "S3",
+   "rule": "S3 form",
+   "quote": "musafin",
+   "problem": "The key is misspelled 'transrit' instead of 'translit', so the transliteration may not show.",
+   "fix": "Rename to translit."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Cross references to Pesachim 58a and Yoma 15a beyond what the page and Rashi state",
+  "Whether related sugya ids on other amudim are apt"
+ ]
+}

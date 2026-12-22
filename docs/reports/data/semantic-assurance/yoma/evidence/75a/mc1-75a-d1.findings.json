@@ -1,0 +1,1146 @@
+{
+ "reviewId": "mc1-75a-d1",
+ "daf": "75a",
+ "pageReading": "Line 1-3: end of a dispute begun on 74b (one said, and one said): for one who sets his eye on his cup, forbidden relations (or: the whole world, Rashi: others' money) seem level. 3-5: 'Worry in a man's heart', Rabbi Ami and Rabbi Asi: push it out of his mind, or tell it to others (Rashi: for advice). 5-9: serpent's dust: all delicacies taste of dust, or its mind is unsettled until it eats dust. 9-17: baraita, Rabbi Yosei: God's curses (serpent, Canaan, woman, ground) leave provision. 17-25: 'the fish we ate for nothing', Rav and Shmuel unassigned: fish or forbidden relations; proofs from 'ate' and 'for nothing'; euphemism; ownerless fish in the jugs; 'garden locked' and 'sealed spring' (not promiscuous with those already forbidden); 'weeping for their families' (both happened). 25-27: cucumbers and melons, Rabbi Ami and Rabbi Asi: five flavors missing, or flavor without substance. 27-30: gad and white: Rabbi Asi round like coriander and white like a pearl; like flax seed; others, like a tale; another baraita, tells whose child, whitens sins. 30-35: baraita, Rabbi Yosei: manna reveals hidden things like a prophet: stolen or sold slave, husband and wife, by the house where the omer is found. 35-38: three verses on gathering and three on form: righteous, average, wicked. 38-40: ornaments and seasonings fell with the manna. 40-42: Rabbi Shmuel bar Nahmani in the name of Rabbi Yonatan: gems fell every morning; nesi'im are actual clouds. 42-44: Rabbi Abbahu: breast, many flavors; some say a demon that changes. 44-45: in the name of Rabbi Yehoshua ben Korha: meat asked for improperly was given improperly. 46: catchword 'bread'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed",
+   "quote": "money looks forbidden to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אחרים דומה לו היתר"
+   },
+   "problem": "Rashi says other people's money seems PERMITTED (heter) to him; the English says forbidden.",
+   "fix": "money looks permitted to him."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong text",
+   "quote": "latter's house, it is known that he is the latter's child.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מקנחת פיה של מטה"
+   },
+   "problem": "The English belongs to Rashi 31 (the second husband's child). This line explains 'and wipes her mouth'.",
+   "fix": "'And she wipes her mouth' - she cleans her lower mouth,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong text",
+   "quote": "'And she wipes her mouth' - she cleans her lower mouth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "האחרון בידוע שבן האחרון הוא"
+   },
+   "problem": "The English belongs to Rashi 7. This line says that if the extra is in the second husband's house, the child is the second's.",
+   "fix": "latter's house, it is known that he is the latter's child."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong text",
+   "quote": "to gather the manna, as it is stated, 'and they gathered it'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וכתב ויצא העם ולקטו יציאה"
+   },
+   "problem": "The English belongs to Rashi 45. This line cites 'the people went out and gathered', which implies going out.",
+   "fix": "itself; yet it is written, 'and the people went out and gathered,' implying a going out"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 wrong text",
+   "quote": "itself; yet it is written, 'and the people went out and gathered,' implying a going out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ללקוט את המן שנאמר וילקטו אותו"
+   },
+   "problem": "The English belongs to Rashi 34. This line reads 'to gather the manna, as it is stated, and they gathered it'.",
+   "fix": "to gather the manna, as it is stated, 'and they gathered it'"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "'Like a breast, this an infant finds in it every",
+   "problem": "Garbled English for 'this breast, an infant finds in it every'.",
+   "fix": "'This breast, an infant finds in it every"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "taste matched desire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מוצאין בו כמה טעמים"
+   },
+   "problem": "The page says many flavors were found in the manna (and that five were missing or lacked substance). It never says the taste matched what each person desired.",
+   "fix": "it held many flavors",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "drunk men see all women as forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "עריות כולן דומות עליו כמישור"
+   },
+   "problem": "Reversed: forbidden women seem like level ground to him, that is, permitted.",
+   "fix": "Eyes on the cup: to a drinker, forbidden relations seem permitted"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts Rashi and the same screen",
+   "quote": "This is not about drunkenness but about a pattern that erodes discernment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "עינו בכוסו אוהב שכרות"
+   },
+   "problem": "Rashi explains the phrase precisely as one who loves drunkenness, and the step text on the same screen says 'Habitual drunkenness'.",
+   "fix": "This is about one who loves drunkenness: boundaries stop looking like boundaries to him."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 dispute presented as one view",
+   "quote": "habitual drinking trains the eye to see all moral distinctions as flat, until forbidden women appear as permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "וחד אמר כל הנותן עינו בכוסו כל העולם"
+   },
+   "problem": "Two separate opinions stand on the page: one speaks of forbidden relations, the other of the whole world (Rashi: other people's money). The topic merges them into one process and never says there is a dispute.",
+   "fix": "One says forbidden relations look level to him; the other says the whole world does, which Rashi explains as other people's money seeming permitted.",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "וחד אמר כל הנותן עינו בכוסו"
+   },
+   "problem": "The words are one side of a dispute of named sages continued from the previous amud ('and one said' follows), not the Gemara's own statement.",
+   "fix": "Rabbi Ami/Rabbi Asi (continued from 74b)",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "meishar",
+   "problem": "The Hebrew word is mishor.",
+   "fix": "mishor"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "מדעתו וחד אמר ישיחנה לאחרים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling; the page only records two views.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "P5 inference put in the Talmud's mouth",
+   "quote": "implying the right approach depends on the person and context",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "חד אמר ישחנה"
+   },
+   "problem": "The page gives two readings of a verse and stops. It does not teach that neither is universally right, that it depends on the person, or that the preserved dispute is itself the instruction.",
+   "fix": "The page records two readings of the verse and does not decide between them."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "suppress worry to contain it (speaking it out amplifies anxiety)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ישחנה מדעתו"
+   },
+   "problem": "No such reason is on the page or in Rashi. The view says only to push the worry out of his mind.",
+   "fix": "push the worry out of his mind"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "suppress to avoid spreading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ישחנה מדעתו"
+   },
+   "problem": "The page gives no reason of spreading; it says to remove it from his mind.",
+   "fix": "One: push it out of his mind. One: tell it to others."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason against Rashi",
+   "quote": "share worry to lighten it (others can help carry the burden)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שמא ישיאוהו עצה"
+   },
+   "problem": "Rashi gives a different reason for telling others: perhaps they will give him advice.",
+   "fix": "tell it to others, who may offer him advice (Rashi)"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 misstates the view",
+   "quote": "share it or hold it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ישחנה מדעתו"
+   },
+   "problem": "The first view is to drive the worry out of his mind, not to hold it or keep it inwardly.",
+   "fix": "push it out of mind or tell it to others",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "whether the Mishnah is literal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "זכרנו את הדגה"
+   },
+   "problem": "Rav and Shmuel dispute a verse (Numbers 11:5), not a Mishnah.",
+   "fix": "whether the verse is literal"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 attribution the page does not give",
+   "quote": "Shmuel reads 'fish' as a euphemism for sexual immorality",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "רב ושמואל חד אמר דגים וחד אמר עריות"
+   },
+   "problem": "The page says 'one said, and one said' and never says which sage held which view.",
+   "fix": "One of Rav and Shmuel reads 'fish' as a euphemism for forbidden relations"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "the manna's purity imposed moral constraints on behavior that Egypt lacked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "על עסקי משפחותיו שנאסרו להם לשכב אצלם"
+   },
+   "problem": "The page says they wept because relations became forbidden to them. It never ties this to the manna's purity or holiness, nor says the manna purified body or morals.",
+   "fix": "they wept over relatives who had now become forbidden to them"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute presented as decided",
+   "quote": "What Israel resented was not the lack of fish but the loss of license.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "הא והא הואי"
+   },
+   "problem": "The dispute is not decided, and the answer for the fish view is that both this and that happened.",
+   "fix": "On one view they missed fish, on the other forbidden relations; the fish view answers that both happened."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "when the literal meaning conflicts with the theological context",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ומאן דאמר עריות דכתיב חנם"
+   },
+   "problem": "The page bases this reading on the word 'for nothing', not on a conflict with theology.",
+   "fix": "when a word in the verse, here 'for nothing', points that way",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated view",
+   "quote": "blessing: always finds food",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אין דעתו מיושבת עליו עד שיאכל עפר"
+   },
+   "problem": "The second view of Rabbi Ami and Rabbi Asi is that the serpent's mind is not settled until it eats dust. That its food is always with it is Rabbi Yosei's separate baraita (lines 13 to 14).",
+   "fix": "One: all delicacies taste of dust to it. One: its mind is not settled until it eats dust."
+  },
+  {
+   "id": "F25",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "רב ושמואל חד אמר דגים"
+   },
+   "problem": "The Rav and Shmuel dispute is in segment l17, line 18; the link goes to Rabbi Yosei's baraita on line 9.",
+   "fix": "yoma-075a-l17, line 18"
+  },
+  {
+   "id": "F26",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "הא כתיב נאכל לישנא מעליא"
+   },
+   "problem": "The euphemism answer is in segment l19, lines 19 to 20, not segment l17, line 17.",
+   "fix": "yoma-075a-l19, line 19"
+  },
+  {
+   "id": "F27",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[4].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אבל עריות לא פריצי בהו"
+   },
+   "problem": "The words are in segment l22, line 22, not segment l19, line 19.",
+   "fix": "yoma-075a-l22, line 22"
+  },
+  {
+   "id": "F28",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[5].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "משה את העם בוכה למשפחותיו"
+   },
+   "problem": "The weeping verse is in segment l23, lines 23 to 24, not segment l22, line 22.",
+   "fix": "yoma-075a-l23, line 23"
+  },
+  {
+   "id": "F29",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[7].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "עגול כגידא ולבן כמרגלית"
+   },
+   "problem": "Rabbi Asi on coriander is in segment l27, line 27, not segment l25, line 25.",
+   "fix": "yoma-075a-l27, line 27"
+  },
+  {
+   "id": "F30",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[8].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אחרים אומרים גד שדומה להגדה"
+   },
+   "problem": "The 'Others' reading is in segment l28, line 28, not segment l27, line 27.",
+   "fix": "yoma-075a-l28, line 28"
+  },
+  {
+   "id": "F31",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[9].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "לבן שמלבין"
+   },
+   "problem": "The 'white' reading is in segment l29, line 29, not segment l28, line 28.",
+   "fix": "yoma-075a-l29, line 29"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 one side presented as proof",
+   "quote": "Evidence for actual fish: Israelites were not promiscuous in Egypt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "מהנך דאסירין לא פריצי בהו"
+   },
+   "problem": "The Gemara asks how the other view reads the verse and answers that they were not promiscuous with those already forbidden. The step leaves out the answer and so presents the point as evidence for one side.",
+   "fix": "The fish view fits 'a garden locked'; the other view answers that they kept away from those already forbidden.",
+   "doubt": true
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 one side presented as settled",
+   "quote": "Moses heard them weeping by their family tents - about relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "הא והא הואי"
+   },
+   "problem": "The Gemara reads 'for their families' as about family matters, not a place, and answers for the fish view that both happened. The step gives only one side as fact.",
+   "fix": "One view: they wept over relatives now forbidden. The fish view answers: both happened.",
+   "doubt": true
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated dispute",
+   "quote": "Real vegetables missed; or euphemism for forbidden things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "טעם חמשת המינין הללו לא טעמו בו"
+   },
+   "problem": "The dispute is about the manna's flavors: either the five foods could not be tasted in it, or their flavor was tasted without their substance. No euphemism is mentioned.",
+   "fix": "One: the manna had every flavor except these five. One: other foods had flavor and substance, these five flavor only."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Round like a pearl",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "עגול כגידא ולבן כמרגלית"
+   },
+   "problem": "Rabbi Asi says round like coriander seed and WHITE like a pearl.",
+   "fix": "Round like coriander seed and white like a pearl"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "gad = tale drawing the heart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אחרים אומרים גד שדומה להגדה"
+   },
+   "problem": "This reading is said by 'Others', but the step's speaker is Rabbi Asi.",
+   "fix": "Remove from Rabbi Asi's step."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "תניא אידך גד שמגיד להם לישראל"
+   },
+   "problem": "The reading of 'white' continues the baraita introduced by 'it was taught in another'; it is not the Gemara's own statement.",
+   "fix": "Baraita",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text",
+    "sugyot[2].argumentFlow[11].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page and contradicted by it",
+   "quote": "The manna tasted like tomorrow's food - a daily prophecy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כך המן מגיד להם לישראל מה שבחורין ומה שבסדקין"
+   },
+   "problem": "Rabbi Yosei says the manna, like a prophet, told Israel what was in the holes and cracks (hidden matters), as in the lawsuits. Nothing is said about tomorrow's food.",
+   "fix": "Like a prophet, the manna revealed what was hidden in holes and cracks. Link: yoma-075a-l30, line 30."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].text"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "the manna fell near the innocent party",
+   "problem": "The page says the omer was found in a certain house (first or second master, husband or father), not that manna fell near a party.",
+   "fix": "The omer was found in the house of the rightful master, or of the husband or the wife's father."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "representing spiritual purification alongside physical nourishment",
+   "problem": "The page says only that it whitens Israel's sins; Rashi explains that worry over the next day's manna turned their hearts to God.",
+   "fix": "It whitens Israel's sins; Rashi: their worry over tomorrow's manna turned their hearts to God."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].display.title",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Manna as prophecy, and its prophetic function in legal disputes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "הא כיצד צדיקים ירד על פתח"
+   },
+   "problem": "The manna as evidence in disputes is on lines 30 to 35, in the previous topic. This topic (lines 35 to 40) is about where the manna fell and in what form for the righteous, average and wicked, and what fell with it. None of that is in its headline, learning fields or quiz.",
+   "fix": "Rewrite around lines 35 to 40: how the manna came to the righteous, average and wicked, and the ornaments and seasonings that fell with it."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "in cases of suspected adultery, the manna settled wrongly in the guilty person's body",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אם נמצא עומרה בבית"
+   },
+   "problem": "The sign was in whose house her omer was found, not the manna's taste or its effect in anyone's body.",
+   "fix": "the house where the omer was found showed who was in the wrong (lines 31 to 35, previous topic)"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, not on the page",
+   "quote": "Manna preserved between three layers of dew",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "וברדת הטל על"
+   },
+   "problem": "No layers of dew are counted on this page, and the step's own text names two (upper and lower), not three.",
+   "fix": "Where the manna fell: righteous, average, wicked"
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Upper and lower dew layers like a chest preserving the manna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "הא כיצד צדיקים ירד על פתח"
+   },
+   "problem": "Nothing about upper and lower dew or a chest is on this page. The linked lines reconcile three verses: at the door for the righteous, the average went out, the wicked roamed.",
+   "fix": "For the righteous it fell at their doors; the average went out and gathered; the wicked roamed to gather."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated answer",
+   "quote": "Raw: bread; baked: cakes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "צדיקים לחם בינונים"
+   },
+   "problem": "The Gemara answers by people: righteous bread, average cakes, wicked ground it. Rashi says bread means baked and cakes means before baking, the opposite of the step.",
+   "fix": "Righteous: bread (baked); average: cakes (not yet baked); wicked: they ground it."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated teaching",
+   "quote": "The verse teaches it could be ground",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "לישראל עם המן תכשיטי נשים"
+   },
+   "problem": "The teaching is that women's ornaments (Rashi: spices pounded in a mortar) fell with the manna, not that the manna could be ground.",
+   "fix": "'Beat it in a mortar' teaches that women's perfumes, which are pounded in a mortar, fell with the manna."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "omitted detail",
+   "quote": "Rav Yehuda/Rav",
+   "problem": "The Gemara adds 'and some say Rabbi Hama son of Rabbi Hanina', and the next teaching (seasonings) is Rabbi Hama's; both are left out.",
+   "fix": "Rav Yehuda in the name of Rav, or Rabbi Hama son of Rabbi Hanina"
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].display.hint",
+    "sugyot[4].display.title",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Between the apparent contradiction among the verses (raw, baked, ground, beaten in mortar)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "והם הביאו אליו עוד נדבה בבקר בבקר"
+   },
+   "problem": "The bread, cakes, ground and mortar verses are on lines 37 to 39, in the previous topic. This topic (lines 40 to 45) is about gems that fell with the manna, the many flavors, and meat and bread.",
+   "fix": "Rewrite around lines 40 to 45."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated answer",
+   "quote": "different people experienced the manna differently according to their needs and preferences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "צדיקים לחם בינונים"
+   },
+   "problem": "The Gemara's resolution divides people into righteous, average and wicked. It is by merit, not needs or preferences.",
+   "fix": "the manna came differently to the righteous, the average and the wicked (previous topic)"
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שמואל בר נחמני אר יונתן"
+   },
+   "problem": "The teaching is by Rabbi Shmuel bar Nahmani in the name of Rabbi Yonatan.",
+   "fix": "Rabbi Shmuel bar Nahmani in the name of Rabbi Yonatan"
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated teaching",
+   "quote": "Two mornings: one portion for each day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "מלמד שירדו להם לישראל אבנים טובות ומרגליות"
+   },
+   "problem": "'Morning by morning' is read as donations from what fell each morning, teaching that precious stones and pearls fell with the manna. Nothing is said of two mornings or portions.",
+   "fix": "They donated from what fell each morning: precious stones and pearls fell with the manna."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[1].label",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 misstated comparison",
+   "quote": "like the taste of nursing itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "תינוק טועם בה כמה טעמים"
+   },
+   "problem": "Rabbi Abbahu compares variety: as an infant tastes many flavors at the breast, so Israel found many flavors in the manna. He does not say it tasted like nursing.",
+   "fix": "As an infant finds many flavors at the breast, Israel found many flavors in the manna."
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the most intimate and perfectly calibrated form of nourishment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אף המן כל זמן שישראל אוכלין אותו מוצאין בו כמה טעמים"
+   },
+   "problem": "Intimacy and calibration are not on the page; the point is many flavors.",
+   "fix": "It had many flavors, as an infant tastes many flavors at the breast."
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker and layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "תנא משמיה דר יהושע בן קרחה"
+   },
+   "problem": "The teaching is a tanna's in the name of Rabbi Yehoshua ben Korha.",
+   "fix": "A tanna in the name of Rabbi Yehoshua ben Korha"
+  },
+  {
+   "id": "F55",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misses and replaces the teaching",
+   "quote": "Pattern of provision: meat came with evening, bread with morning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "בשר ששאלו שלא כהוגן ניתן להם שלא כהוגן"
+   },
+   "problem": "The teaching on this line is that meat they asked for improperly was given to them improperly. The step turns it into a neutral schedule.",
+   "fix": "The meat they asked for improperly was given to them improperly.",
+   "doubt": true
+  },
+  {
+   "id": "F56",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "omitted detail",
+   "quote": "'Taste of cake in oil'",
+   "problem": "The second reading (shed, a demon that changes form, as the manna changes flavor) is left out.",
+   "fix": "Add: some say shed, a demon that changes into many forms."
+  },
+  {
+   "id": "F57",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[1].finalRuling",
+    "sugyot[2].finalRuling",
+    "sugyot[3].finalRuling",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Non-halachic aggadah",
+   "problem": "The field must be empty for narrative topics; this is a label, not a ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F58",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].type",
+    "sugyot[2].argumentFlow[2].type",
+    "sugyot[2].argumentFlow[4].type",
+    "sugyot[2].argumentFlow[5].type",
+    "sugyot[2].argumentFlow[7].type",
+    "sugyot[2].argumentFlow[8].type",
+    "sugyot[2].argumentFlow[9].type",
+    "sugyot[2].argumentFlow[10].type",
+    "sugyot[2].argumentFlow[11].type",
+    "sugyot[2].argumentFlow[12].type",
+    "sugyot[3].argumentFlow[0].type",
+    "sugyot[3].argumentFlow[1].type",
+    "sugyot[3].argumentFlow[2].type",
+    "sugyot[4].argumentFlow[0].type",
+    "sugyot[4].argumentFlow[1].type",
+    "sugyot[4].argumentFlow[2].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "ruling",
+   "problem": "These are readings of verses and aggadic teachings, not rulings.",
+   "fix": "aggadah or an interpretation type"
+  },
+  {
+   "id": "F59",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-075a-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi",
+   "quote": "which are bound [<i>agud</i>] in a bundle",
+   "problem": "Rashi 26 explains the likeness to flax seed by roundness ('it too is round'); the added gloss gives another reason.",
+   "fix": "which are also round",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 283,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's references to Sotah, Sanhedrin and the Sifrei were not looked up; verse citations were checked from memory only"
+ ]
+}

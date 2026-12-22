@@ -1,0 +1,736 @@
+{
+ "reviewId": "mc1-33b-d2",
+ "daf": "33b",
+ "pageReading": "L1-7: continuing from 33a (Rava, citing Reish Lakish's rule of not passing over mitzvot): on entering the Sanctuary he meets the altar first; baraita on table north, menorah south, altar centred and drawn outward; why not level with them: table and menorah must see each other. L7-9: Rava concludes from Reish Lakish that arm tefillin may not be passed over for head tefillin. L9-19: five lamps before tamid blood, blood before two lamps; Abaye casts the spare 'in the morning, in the morning' of the two logs to these (3 vs 2; then 2 vs 2, atonement first). L20-25: Rav Pappa proposes inner altar clearing before blood and blood before five lamps; then nothing would separate the two tendings. L26-29: fine for Reish Lakish (stir the courtyard), not for Rabbi Yochanan (two mornings). L30-34: Ravina asks Rav Ashi whether the logs phrase is spare; answered from 'upon it'. L35-38: why five first; why not six. L39-40: two lamps before incense by verse. L41-43: incense before limbs (baraita). L43-44: limbs before meal-offering, baraita breaks off; L45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rava derives the principle 'ein ma'avirin al hamitzvot' (do not bypass a mitzva) from the Yom Kippur service order",
+   "problem": "Rava does not derive the principle from the service order. He takes Reish Lakish's principle and concludes from it that one may not pass over the arm tefillin for the head tefillin.",
+   "fix": "Rava concludes from Reish Lakish's rule that one does not pass over mitzvot that the arm tefillin may not be passed over for the head tefillin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מדריש לקיש עבורי דרעא אטוטפתא אסור"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "from the Yom Kippur service order",
+   "problem": "The order on this amud is the daily morning service (tamid, lamps, incense); nothing on the page makes it a Yom Kippur order.",
+   "fix": "from the daily morning service order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "חמש נרות קודם לדם התמיד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "meal-offering before libations",
+   "problem": "The amud ends inside the baraita opened for limbs before meal-offering. Meal-offering before libations and its derivation from 'offerings and libations' are only on 34a.",
+   "fix": "End the sequence at limbs before meal-offering, where the amud breaks off; delete the libation step.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].translit",
+    "glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Ramp; the inclined ramp leading up to the altar from the south",
+   "problem": "No ramp appears on this amud. The only occurrence of this word here is in the verse Rashi quotes, where it means the lamb.",
+   "fix": "Delete the entry, or define keves as lamb (the daily offering).",
+   "hebrew": {
+    "src": "r",
+    "lines": 28,
+    "quote": "את הכבש האחד תעשה בבקר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "this teaches the general principle",
+   "problem": "The page does not derive Reish Lakish's principle from the Sanctuary layout or service order. The principle is given and is used to explain the order and to conclude the tefillin rule.",
+   "fix": "Reish Lakish's principle explains why the altar, met first, is served first, and Rava concludes from it the tefillin rule.",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "מדריש לקיש עבורי דרעא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he encounters the inner altar (for incense) after passing the menorah. The sequence: menorah is closer to the entrance; altar is further in",
+   "problem": "The Gemara says he meets the altar first; the altar is drawn outward toward the entrance.",
+   "fix": "When he enters the Sanctuary he meets the inner altar first, since it stands between table and menorah, drawn slightly outward.",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "במזבח פגע ברישא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Don't skip past the menorah to reach the altar",
+   "problem": "All these fields put the menorah first and the altar further in. The page says the altar is encountered first and so is served before the lamps.",
+   "fix": "Do not pass the altar to reach the menorah: the altar is met first and is cleared first.",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "במזבח פגע ברישא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and direction",
+   "quote": "Reish Lakish concludes from Rava: do not bypass a mitzva when you encounter it. The priest must clean the five closer menorah lamps before proceeding to the inner altar",
+   "problem": "Rava concludes from Reish Lakish, not the reverse; his conclusion is about arm and head tefillin (omitted here), and the lamps are not served before the inner altar.",
+   "fix": "Rava: conclude from Reish Lakish that one may not pass over the arm tefillin for the head tefillin; he proceeds from arm to head.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false attribution",
+   "quote": "Rava explains the split using ein ma'avirin al hamitzvot: the five lamps closer to the entrance are encountered first",
+   "problem": "Rava does not explain the lamp split, no lamps are said to be closer to the entrance, and the altar, not the lamps, is met first.",
+   "fix": "The principle explains why the altar, met first, is served before the lamps; Rava applies it to tefillin.",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "במזבח פגע ברישא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three separate cleaning sessions - five before the tamid offering, and three after",
+   "problem": "The lamps are cleaned in two sessions, five and then two, not three sessions or five and three.",
+   "fix": "two sessions: five before the tamid's blood and two after it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "חמש נרות קודם לדם התמיד ודם התמיד קודם להטבת שתי נרות"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the page concerns doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "מדריש לקיש עבורי דרעא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "This principle governs many areas beyond Temple service",
+   "problem": "The topic's lines do not say this. The ruling they state is Rava's: passing over the arm tefillin for the head tefillin is forbidden.",
+   "fix": "Rava: one may not pass over the arm tefillin for the head tefillin; he proceeds from arm to head.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "עבורי דרעא אטוטפתא אסור"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "No Rambam and no later ruling appears on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הניחא לריש לקיש דאמר למה מטיבין"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר ליה רב פפא לאביי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Five lamps set up for the tamid; tamid's blood enables incense; incense enables the limb placement on the fire",
+   "problem": "The page derives the order from verses (repeated 'in the morning', verse order) and atonement priority; no service is said to enable the next.",
+   "fix": "The order is derived from the repeated 'in the morning' phrases, the wording of the verses and the priority of atonement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "יוקדם דבר שנאמר בו בבקר בבקר"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong reasons attributed",
+   "quote": "According to Reish Lakish: ein ma'avirin - the priest encounters the five lamps on the way in and must clean them first. According to R. Yochanan: the morning incense verse requires lamps first",
+   "problem": "Reish Lakish says the lamps are tended in two rounds to stir the whole courtyard, and Rabbi Yochanan reads 'in the morning, in the morning' as dividing them over two mornings. Neither gives the reason stated here, and the dispute concerns the split, not why five come first.",
+   "fix": "Reish Lakish: the split is to stir the courtyard, so no service need intervene. Rabbi Yochanan: the verse divides the tending into two mornings, so a service must come between.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "למה מטיבין וחוזרים ומטיבין כדי להרגיש כל העזרה כולה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case made general",
+   "quote": "each linkage was actively challenged and had to be defended",
+   "problem": "Several links (two lamps before incense, incense before limbs, limbs before meal-offering) are supported by a verse or baraita and are not challenged.",
+   "fix": "several of the early links were challenged and defended",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "וקטורת לאברים דתניא יוקדם דבר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "the priest cleans what he encounters before burning the incense",
+   "problem": "The Gemara derives this from the verse order (when he tends the lamps, then he shall burn it), not from what the priest encounters.",
+   "fix": "the verse says 'when he tends the lamps' and then 'he shall burn it'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר קרא בהיטיבו את הנרות והדר יקטירנה"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs",
+    "sugyot[1].argumentFlow[4].sourceRefs",
+    "sugyot[1].argumentFlow[5].sourceRefs",
+    "sugyot[1].argumentFlow[6].sourceRefs",
+    "sugyot[1].argumentFlow[7].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Yoma.33b",
+   "problem": "The links are shifted: blood before two lamps (33b.3/33b.5) points to 33b.4; Rav Pappa (33b.6) to 33b.5; the Reish Lakish and Yochanan views (33b.7-8) to 33b.6-7; two lamps before incense (33b.11) to 33b.8; incense before limbs (33b.12) to 33b.9; limbs before meal-offering (33b.13) to 33b.10; the libation step has no source on this amud.",
+   "fix": "Link to 33b.3, 33b.6, 33b.7-8, 33b.11, 33b.12, 33b.13 respectively.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר ליה רב פפא לאביי"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order",
+   "quote": "then two more after the inner altar ash removal",
+   "problem": "The two lamps follow the tamid's blood. The inner altar's ash removal comes before the five lamps (33a).",
+   "fix": "then the other two after the tamid's blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ודם התמיד קודם להטבת שתי נרות"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Complete morning sequence: Wood - 5 lamps - Tamid blood - 2 lamps - Ketoret - Limbs - Meal-offering - Wine",
+   "problem": "No line states this ruling; it is a sequence assembled by the write-up, includes a step from 34a and omits the inner altar clearing.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-033b-l09].en",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss beyond the Hebrew",
+   "quote": "precedes the slaughter",
+   "problem": "The Hebrew orders the five lamps only before the tamid's blood; the slaughter is not mentioned, and this adds that the slaughter follows the lamps.",
+   "fix": "precedes the blood of the daily offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "חמש נרות קודם לדם התמיד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "why not apply one 'in the morning' to the blood first",
+   "problem": "Rav Pappa's proposal also casts one phrase to the inner altar's clearing, which is omitted.",
+   "fix": "why not cast one to the inner altar's clearing (before the blood) and one to the blood (before the five lamps)?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "חד שדייה לדישון מזבח הפנימי"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "is permitted",
+   "problem": "The Hebrew says forbidden.",
+   "fix": "for the sake of the head phylactery is forbidden, since",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "של ראש אסור"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "the more atoning act",
+   "problem": "The word means the act that enables (preparatory act), not atonement.",
+   "fix": "since we said the enabling act takes precedence",
+   "hebrew": {
+    "src": "r",
+    "lines": 21,
+    "quote": "אמרן מכשיר"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "three instances of",
+   "problem": "With line 26 the English says three instances of 'in the morning' are written; only two are written, and the cast one makes three.",
+   "fix": "Here there are three: regarding the tending of the lamps is written",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "הכא תלתא בהטבת נרות כתיב"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "the mitzva; and there is no other service left to bring forward",
+   "problem": "The English belongs to another line; this line speaks of a positive commandment and a prohibition converted into one.",
+   "fix": "for a positive commandment and for a prohibition that is converted",
+   "hebrew": {
+    "src": "r",
+    "lines": 32,
+    "quote": "על עשה ועל לא תעשה שניתק"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "for a positive commandment and for a negative commandment convertible",
+   "problem": "The English belongs to another line (swapped with line 32).",
+   "fix": "the mitzvot; and there is no other service to bring earlier",
+   "hebrew": {
+    "src": "r",
+    "lines": 52,
+    "quote": "ועבודה תו ליכא להקדים"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong direction",
+   "quote": "since it precedes the blood of the daily offering",
+   "problem": "The Hebrew says you are putting the daily offering's blood earlier, not that something precedes the blood.",
+   "fix": "since you put the daily offering's blood first, its separation:",
+   "hebrew": {
+    "src": "r",
+    "lines": 34,
+    "quote": "דמקדמת ליה לדם התמיד"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "them, asked to Abba",
+   "problem": "'Le-Abba' opens 'according to Abba Shaul'; nobody is asked anything.",
+   "fix": "with what do you separate the tending of the lamps? According to Abba",
+   "hebrew": {
+    "src": "r",
+    "lines": 35,
+    "quote": "להטבת הנרות לאבא"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong subject",
+   "quote": "the daily offering's blood is offered - the lamp-tending would precede",
+   "problem": "The line says he burns the incense afterward, and that you would put the daily offering's blood earlier; the lamp tending is not what precedes.",
+   "fix": "burns the incense; you would put the daily offering's blood earlier and the incense",
+   "hebrew": {
+    "src": "r",
+    "lines": 37,
+    "quote": "דם התמיד תקדים והקטורת"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "Catchword: 'The verse teaches'",
+   "problem": "This line is not the catchword; its English was exchanged with line 60.",
+   "fix": "here according to the verses. To the matter that",
+   "hebrew": {
+    "src": "r",
+    "lines": 54,
+    "quote": "כאן ע\"פ המקראות"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "here according to the verses. To the matter that",
+   "problem": "This is the catchword line, which only says the next amud's first word.",
+   "fix": "Catchword: 'The verse teaches'.",
+   "hebrew": {
+    "src": "r",
+    "lines": 60,
+    "quote": "ת\"ל"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "each on its own side",
+   "problem": "The Hebrew says one beside the other.",
+   "fix": "this one alongside that one",
+   "hebrew": {
+    "src": "r",
+    "lines": 10,
+    "quote": "זה בצד זה"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "But since he enters",
+   "problem": "The words mean 'and when he enters'.",
+   "fix": "And when he enters the Sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "וכי עייל להיכל"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 omission",
+   "quote": "and place between them",
+   "problem": "'From its place' is dropped.",
+   "fix": "from its place to set it between them",
+   "hebrew": {
+    "src": "r",
+    "lines": 53,
+    "quote": "מקומה לתתה ביניהם"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "authoring contract: hint is a question",
+   "quote": "The sequence follows a pattern",
+   "problem": "Both hints are statements, not questions.",
+   "fix": "Rewrite as questions."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "",
+   "problem": "The Ravina and Rav Ashi exchange and the question why five lamps come first (and not six) have no step.",
+   "fix": "Add steps."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "33a's full discussion beyond the context lines",
+  "Tosafot",
+  "verse wording beyond what the page quotes, checked from memory"
+ ]
+}

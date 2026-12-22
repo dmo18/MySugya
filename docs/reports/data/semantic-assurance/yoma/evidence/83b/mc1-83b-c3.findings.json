@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-83b-c3",
+ "daf": "83b",
+ "pageReading": "1-3: 'possible with chullin' is obvious; needed for Shabbat; there too obvious, as moving is rabbinic; answer: an imperforate pot, rabbinic (Rashi: the Shabbat prohibition yields and he is not fed even rabbinic tevel). 4: one holds tevel more severe, one teruma. 5-9: is Rabba's rule a tannaitic dispute? Snakebite baraita: Rabbi, no need to tithe; R. Elazar b. R. Shimon, not until he tithes. 9-15: it can fit even Rabbi, who spoke of vegetables (rabbinic); in grain he agrees, lest one come to eat from a perforated pot. 15-21: baraita, honey and sweets for bulmos, with Jonathan's verse as an allusion only, since that was not bulmos. 21-24: Abaye, only after eating, from the verse of the Egyptian. 24-27: Rav Nachman/Shmuel fat tail, Rav Huna b. R. Yehoshua fine flour, Rav Pappa barley flour, all with honey; R. Yochanan and the fig tree, Rav Yosef's teaching. 27-29: R. Yehuda robs the shepherd, R. Yosei 'robs' the town. 29-37: R. Meir reads names, R. Yehuda and R. Yosei do not; Kidor; those two deposit purses, R. Meir hides his at the grave of the host's father, the dream, the denial, suspicion versus establishing, lentils as a sign to the wife, the host kills her. 37-38: first waters fed pork, final waters killed a person. 38-40: in the end they too read names, Bala. 40-42: mad dog: five signs, 'some say' a bark not heard; Rav sorceresses, Shmuel evil spirit; difference between them begins and is cut off. 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "בעציץ שאינו נקוב דרבנן"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah he cites",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דכתיב וימצאו איש מצרי בשדה"
+   },
+   "problem": "Abaye cites a verse (I Samuel 30), introduced by \"as it is written\", not a Mishnah. The answer itself says \"in the verse\".",
+   "fix": "what order does Rashi point out in the verse he cites?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "R. Yosei paid attention to names; R. Yehuda and R. Meir did not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ר' מאיר הוה דייק בשמא ר' יהודה ור' יוסי לא הוו דייקו בשמא"
+   },
+   "problem": "R. Meir and R. Yosei are exchanged through the whole topic. R. Meir is the one who read names, kept his purse back, guarded it and answered the companions (lines 30, 32, 34, 35); R. Yehuda and R. Yosei left their purses. The page summary and the shown English have it right.",
+   "fix": "Exchange the names back: R. Meir for R. Yosei and R. Yosei for R. Meir in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a Jewish innkeeper sold forbidden food to Jews",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "לישראל דברים המותרים ומאכילם"
+   },
+   "problem": "Rashi says he sold permitted things to Jews, the opposite of what is written.",
+   "fix": "a Jewish innkeeper sold permitted food to Jews"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what the difference between the three is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "Only two views are given, Rav and Shmuel; there is no third.",
+   "fix": "The Gemara asks what the difference between the two is."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that they show their sorcery on it in play",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מראות בו כשפיהם לשחוק"
+   },
+   "problem": "This explanation is Rashi, not the Gemara; the Gemara says only that they play with it.",
+   "fix": "Rav says they play with it, and Rashi explains that they show their sorcery on it in play."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "No ruling is stated on these lines; the dispute is open and cut off, as the topic's own resolution says. The field must be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 wrong line translated",
+   "quote": "we separate teruma for him on Shabbat, and we should not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שאסור להפריש תרומה ומעשר יפרישוה ולא יאכילוהו טבלים"
+   },
+   "problem": "The English belongs to entry 16. This line says that it is forbidden to separate on Shabbat, yet they should separate and not feed him tevel; the English shown ends \"and we should not\", the reverse for the learner.",
+   "fix": "it is Shabbat, when it is forbidden to separate teruma and tithe, they should separate it and not feed him tevel."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 wrong line translated",
+   "quote": "it is Shabbat, when it is forbidden to separate teruma and tithe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מפרישין לו תרומה בשבת ואל"
+   },
+   "problem": "The English belongs to entry 2. This line says only \"we separate teruma for him on Shabbat, and should not\", continued in entry 17; it says nothing about a prohibition.",
+   "fix": "we separate teruma for him on Shabbat, and we should not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 wrong line translated",
+   "quote": "since when a person is at rest, he ponders",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מעשר ירק דרבנן. דלא מיחלף בטבל"
+   },
+   "problem": "The English belongs to entry 38 (dreams). This line is about vegetable tithe, which is not confused with tevel.",
+   "fix": "vegetable tithe which is rabbinic' - since it is not confused with"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 wrong line translated",
+   "quote": "vegetable tithe which is rabbinic' - since it is not confused with",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ממשא. מתוך שאדם במנוחה מהרהר"
+   },
+   "problem": "The English belongs to entry 20. This line explains why such dreams have no substance: a person at rest ponders.",
+   "fix": "substance' - since when a person is at rest, he ponders"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 reversed term",
+   "quote": "even Rebbi disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אפי' רבי מודה דאף בעציץ שאינו"
+   },
+   "problem": "מודה means agrees (concedes); the English says the opposite.",
+   "fix": "even Rebbi agrees, that even in an unperforated pot"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "and therefore one must tithe the fruit although it is prohibited to separate",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-083b-l04",
+    "quote": "מָר סָבַר טֶבֶל חָמוּר"
+   },
+   "problem": "The added gloss makes tithing on Shabbat the result of the view that tevel is more severe. By the context lines (83a 36 to 39) all agree that one tithes where that is possible, and this dispute is about which food to give where it is not.",
+   "fix": "and therefore one feeds him teruma rather than untithed produce",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-083b-l15].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 punctuation",
+   "quote": "",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-083b-l15",
+    "quote": "תָּנוּ רַבָּנַן מִי: שֶׁאֲחָזוֹ"
+   },
+   "problem": "The colon stands after מי instead of after רבנן, splitting \"one who was seized\".",
+   "fix": "Move the colon to follow רבנן."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 469,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The continuation of the last sentence on 84a beyond the context lines.",
+  "Bible verse references were checked from memory only, since no outside source was allowed."
+ ]
+}

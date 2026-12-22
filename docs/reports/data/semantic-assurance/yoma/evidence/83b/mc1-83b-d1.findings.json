@@ -1,0 +1,1155 @@
+{
+ "reviewId": "mc1-83b-d1",
+ "daf": "83b",
+ "pageReading": "Lines 1-3: on Rabba's rule (83a) that where the produce can be made permitted one does so, the Gemara asks: obvious; answers: needed for Shabbat; objects: that is only a rabbinic prohibition of moving; answers: the case is an imperforate pot, untithed only rabbinically. Line 4: one Sage holds untithed produce more severe, one holds teruma more severe. Lines 5-9: is this a dispute of Tannaim? Snakebite baraita: Rabbi permits cutting leeks and feeding them without tithing; Rabbi Elazar son of Rabbi Shimon requires tithing. Lines 9-15: is Rabba only like Rabbi Elazar? No, even Rabbi was lenient only for vegetables (rabbinic; Rashi: not confused with Torah-level), but for grain he agrees, lest one eat from a perforated pot. Lines 15-21: baraita, honey and sweets for bulmos, Jonathan as an allusion only since he did not have bulmos. Lines 21-24: Abaye, only after eating; before eating it draws the appetite; the Egyptian. Lines 24-27: remedies by Rav Nachman in the name of Shmuel, Rav Huna son of Rav Yehoshua, Rav Pappa; Rabbi Yochanan and the fig tree; Rav Yosef. Lines 27-29: Rabbi Yehuda and the shepherd, Rabbi Yosei and the city. Lines 29-38: Rabbi Meir, Rabbi Yehuda and Rabbi Yosei at Kidor's inn; two deposit purses, Rabbi Meir hides his at the father's grave; dream; denial; suspicion, not established; shop, lentils, sign to the wife, he kills her; first and last waters. Lines 38-40: later they too are careful with names, Bala. Lines 40-43: five signs of a mad dog, some add a silent bark; cause: Rav witches, Shmuel evil spirit; practical difference, cut off at the catchword 'to kill it'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "R. Meir and R. Yehuda's incident with a student who had bulmos",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אחזיה בולמוס לר' יהודה קפחיה לרועה"
+   },
+   "problem": "No student appears. Rabbi Yehuda and then Rabbi Yosei were themselves seized with bulmos, and Rabbi Meir belongs to the separate story of the innkeeper Kidor.",
+   "fix": "Rabbi Yehuda and Rabbi Yosei each seized with bulmos on the road; Rabbi Meir, Rabbi Yehuda and Rabbi Yosei at the inn of Kidor"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Mad dog bite on Yom Kippur: danger overrides YK",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "חמשה דברים נאמרו בכלב שוטה"
+   },
+   "problem": "The mad dog lines give five signs, the cause of the madness and the start of a practical difference. Nothing on this amud rules about a bite on Yom Kippur or says danger overrides it.",
+   "fix": "Five signs of a mad dog, and Rav and Shmuel on what causes the madness"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "Two sages' approaches to treating bulmos; the principle behind the dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "מר סבר טבל חמור ומר סבר תרומה חמורה"
+   },
+   "problem": "The two views are about whether untithed produce or teruma is the more severe prohibition, not about two ways of treating bulmos.",
+   "fix": "Whether untithed produce or teruma is more severe; Rabba's rule and the baraita of the snakebite victim; foods that help bulmos"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "if possible, satisfy bulmos with non-forbidden food first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אפשר בחולין פשיטא לא צריכא בשבת"
+   },
+   "problem": "The lines are about making untithed produce permitted by tithing it, even on Shabbat and even for imperforate-pot produce. They do not discuss trying other permitted food before non-kosher food, nor qualify the Mishnah.",
+   "fix": "Where the produce can be made permitted, one tithes it for him, even on Shabbat, rather than feed it untithed"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added reason, wrong case)",
+   "quote": "Rabba qualifies: the Mishna's non-kosher ruling applies when non-kosher is faster or more available.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בשבת נמי פשיטא טלטול מדרבנן הוא הכא במאי עסקינן בעציץ שאינו נקוב דרבנן"
+   },
+   "problem": "The whole learning panel teaches a rule about speed and availability of kosher versus non-kosher food, credited to Rabba. The page never says it; the subject is separating tithes on Shabbat from imperforate-pot produce rather than feeding it untithed.",
+   "fix": "Rewrite around the page: tithing on Shabbat is only rabbinically forbidden, so tithing first seems obvious; the novelty is that this holds even when the untithed status is itself only rabbinic"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "הכא במאי עסקינן בעציץ שאינו נקוב"
+   },
+   "problem": "The objection 'on Shabbat too it is obvious' and the answer 'what are we dealing with here' are the anonymous Gemara discussing Rabba's rule, not Rabba speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 and P16",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "פשיטא לא צריכא בשבת"
+   },
+   "problem": "The question 'obvious' and the answer 'needed for Shabbat' are the Gemara's. Only the rule being quoted is Rabba's, he is not named in this amud's Gemara, and the label has no 'continued from 83a' mark.",
+   "fix": "Gemara, on Rabba's rule (continued from 83a)",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "is not obvious, since normal Shabbat tithing is only a lesser rabbinic prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "בשבת נמי פשיטא טלטול מדרבנן הוא"
+   },
+   "problem": "Reversed. The Gemara says that because the Shabbat prohibition is only rabbinic, the rule IS obvious; that is why it moves to the imperforate-pot case. The field is also an explanation of the discussion, not a stated ruling (P3).",
+   "fix": "Leave empty, or: where the produce can be made permitted one tithes it even on Shabbat, even when it is untithed only by rabbinic law"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise reason",
+   "quote": "lighter than feeding untithed produce, even for rabbinically-untithed container produce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דאתו למשרי נמי טבל דאורייתא"
+   },
+   "problem": "For imperforate-pot produce both prohibitions are rabbinic. Rashi's reason is that they would come to permit Torah-level untithed produce, not that the Shabbat prohibition is lighter.",
+   "fix": "Add Rashi's reason: lest people come to permit produce untithed by Torah law",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "where one might have thought feeding it as is would be simpler",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ולא יאכילוהו טבל דרבנן"
+   },
+   "problem": "'Simpler' is not on the page. The novelty is that a rabbinic Shabbat prohibition is overridden although the untithed status is also only rabbinic.",
+   "fix": "where one might have thought not to override the Shabbat prohibition, since the untithed status is also only rabbinic"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "one prefers to start with permitted foods; the other goes straight to the most effective remedy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "מר סבר טבל חמור ומר סבר תרומה חמורה"
+   },
+   "problem": "The dispute on the page is which is the more severe prohibition, untithed produce or teruma. No Tanna here says to go to the most effective remedy or disputes a priority order of that kind.",
+   "fix": "Is untithed produce or teruma more severe, does Rabba's rule fit Rabbi, and which foods help a person with bulmos?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "minimize-violation first vs. maximize-effect first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "מר סבר טבל חמור ומר סבר תרומה חמורה"
+   },
+   "problem": "An invented pair of emergency frameworks is presented as the Tannaim's dispute. The page's dispute is about the relative severity of untithed produce and teruma, and separately whether leeks must be tithed for a snakebite victim.",
+   "fix": "Rewrite from lines 4 to 29: severity of untithed produce versus teruma; Rabbi versus Rabbi Elazar son of Rabbi Shimon on tithing; remedies for bulmos"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason; P16",
+   "quote": "so one tithes it even though separating teruma is forbidden on Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "The line only says one holds untithed produce more severe and one holds teruma more severe. Tithing where possible is not the consequence of one side's view: the previous amud says all agree on that, and the dispute is which to feed when it is not possible. The names Ben Teima and first tanna come only from 83a.",
+   "fix": "One Sage holds untithed produce is more severe, and one Sage holds teruma is more severe."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l04].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts the Hebrew context",
+   "quote": "and therefore one must tithe the fruit although it is prohibited to separate",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-083b-l04",
+    "quote": "מָר סָבַר טֶבֶל חָמוּר"
+   },
+   "problem": "The gloss makes tithing on Shabbat the result of Ben Teima's view. Context line 83a says they do not disagree where it can be made permitted; the dispute is whether to feed untithed produce or teruma when it cannot.",
+   "fix": "and therefore feeds him teruma rather than untithed produce",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rabbi Yehuda HaNasi forbids harvesting and feeding leeks untithed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "וגוזזין לו את הכרישין ומאכילין אותו ואין צריך לעשר דברי רבי"
+   },
+   "problem": "Reversed. Rabbi permits cutting the leeks and feeding them to him, and says one need not tithe.",
+   "fix": "Rabbi Yehuda HaNasi permits harvesting and feeding leeks untithed"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "The Gemara accepts the forced reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אפי' תימא רבי עד כאן לא קאמר רבי התם אלא"
+   },
+   "problem": "The Gemara rejects the suggestion that Rabba fits only Rabbi Elazar son of Rabbi Shimon: 'even if you say Rabbi'. It does not accept that reading.",
+   "fix": "The Gemara rejects this"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts Rashi",
+   "quote": "untithed rabbinically and decreed lest they be confused with grain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מעשר ירק דרבנן. דלא מיחלף בטבל"
+   },
+   "problem": "Rashi says the opposite: Rabbi was lenient with vegetables because they are NOT confused with Torah-level untithed produce. Confusion is the reason for strictness with grain in an imperforate pot. The step says the same ('decreed only to avoid confusion with grain').",
+   "fix": "vegetables, whose tithe is rabbinic and which are not confused with Torah-level untithed produce"
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "This requirement was decreed lest one come to confuse vegetables with produce that is untithed by Torah law.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דלא מיחלף בטבל דאורייתא"
+   },
+   "problem": "The added sentence is not in the Hebrew and contradicts Rashi, who says vegetables are not confused with Torah-level untithed produce, which is why Rabbi is lenient.",
+   "fix": "Remove the sentence, or: vegetables will not be confused with produce that is untithed by Torah law"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "for grain, untithed by Torah law, he too would require tithing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "דאי שרית ליה בעציץ שאינו נקוב אתי למיכל בעציץ שהוא נקוב"
+   },
+   "problem": "The key step is missing: the grain in question grew in an imperforate pot and is untithed only rabbinically; Rabbi agrees one tithes it lest he eat from a perforated pot.",
+   "fix": "add: even grain from an imperforate pot, lest he come to eat grain from a perforated one"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah calls it only an allusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "ת\"ר מי שאחזו בולמוס"
+   },
+   "problem": "The words 'although there is no proof' are in the baraita introduced by 'the Sages taught', not in the Mishnah.",
+   "fix": "The baraita calls it only an allusion"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "merely very hungry",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דהתם לאו בולמוס אחזיה"
+   },
+   "problem": "The Gemara says only that Jonathan was not seized with bulmos; 'merely very hungry' is taken from the English gloss.",
+   "fix": "Jonathan was not seized with bulmos"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label (P15 same-screen contradiction)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "אמר אביי ל\"ש אלא לאחר אכילה"
+   },
+   "problem": "The statement is Abaye's by name, and the step's own text says so.",
+   "fix": "Abaye",
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר ר\"נ אמר שמואל מי שאחזו בולמוס"
+   },
+   "problem": "All the statements on this step are by named amoraim, not the anonymous Gemara.",
+   "fix": "Rav Nachman in the name of Shmuel; Rav Huna son of Rav Yehoshua; Rav Pappa; Rabbi Yochanan",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ת\"ר מי שאחזו בולמוס"
+   },
+   "problem": "Both steps report a baraita ('the Sages taught'); the label says Gemara while the text says baraita.",
+   "fix": "Baraita",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "Shmuel prescribes a sheep's tail with honey",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "אמר ר\"נ אמר שמואל"
+   },
+   "problem": "The transmitter, Rav Nachman, is left out.",
+   "fix": "Rav Nachman in the name of Shmuel"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; S2 misleading",
+   "quote": "is shown to fit either view, since Rabbi Yehuda HaNasi's own leniency",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "נימא ר' אלעזר בר' שמעון היא ולא רבי אפי' תימא רבי"
+   },
+   "problem": "Two disputes are merged. The Gemara shows Rabba can fit Rabbi as well as Rabbi Elazar son of Rabbi Shimon; it does not show this for Ben Teima and the first tanna. The field also reports an undecided dispute instead of a stated ruling.",
+   "fix": "Leave empty, or give only the baraita's rule: one seized with bulmos is fed honey and all kinds of sweet foods"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and false",
+   "quote": "the four rabbis entrusted him with their purses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ר' יהודה ור' יוסי אשלימו ליה כיסייהו ר\"מ לא אשלים ליה כיסיה"
+   },
+   "problem": "There were three rabbis, and only two, Rabbi Yehuda and Rabbi Yosei, gave him their purses. Rabbi Meir did not, and put his at the grave of the innkeeper's father.",
+   "fix": "Rabbi Yehuda and Rabbi Yosei entrusted their purses to him, but Rabbi Meir did not and hid his at the grave of the innkeeper's father"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אימר דאמרי אנא חששא אחזוקי מי אמרי"
+   },
+   "problem": "The page states no such rule. Rabbi Meir only says he meant a suspicion, not an established fact.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אימר דאמרי אנא חששא אחזוקי מי אמרי"
+   },
+   "problem": "This is a narrative. No halachic decision is stated, and the field must be empty.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "those who dismissed both the name and the warning dream",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמאי לא אמרת לן מר"
+   },
+   "problem": "The colleagues did not dismiss or ignore a warning about the name: they complain that Rabbi Meir never told them. The aha text says they 'ignored the warning' and the core move that they 'dismiss both the name-omen and a warning dream'.",
+   "fix": "his colleagues, who did not analyze names and were not told of his suspicion"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling",
+    "sugyot[2].topicTags[3]"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts Rashi",
+   "quote": "warning dream",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ומתכוון היה לדחותו שלא ילך ויטלנו"
+   },
+   "problem": "The dream was the innkeeper's own and told him where Rabbi Meir's purse lay. It was no warning to the rabbis, and per Rashi the reply that such dreams mean nothing was meant to put the innkeeper off from taking the purse. Their loss did not come from dismissing it.",
+   "fix": "the innkeeper's dream about the hidden purse"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "wine loosens the innkeeper's tongue, a physical tell signals his wife to return the money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "חזו טלפחי אשפמיה אזלו ויהבו סימנא לדביתהו"
+   },
+   "problem": "The innkeeper says nothing. The rabbis themselves saw lentils on his mustache and themselves went and gave that as a sign to his wife.",
+   "fix": "they notice lentils on his mustache and give that to his wife as a sign from him to return the purses"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].topicTags[4]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "They plied the innkeeper with wine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "משכוהו ועיילוהו לחנותא"
+   },
+   "problem": "The Hebrew says only that they drew him along and brought him into a shop. Wine appears in neither the Gemara nor Rashi, only as an unbolded gloss in the English, yet it is made the centre of the trick.",
+   "fix": "They brought the innkeeper into a shop",
+   "doubt": true
+  },
+  {
+   "id": "F34",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "and gave him wine to drink. After he drank the wine",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-083b-l36",
+    "quote": "וְעַיְּילוּהוּ לַחֲנוּתָא"
+   },
+   "problem": "Wine is not in the Hebrew or in Rashi.",
+   "fix": "Remove the gloss",
+   "doubt": true
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 added lesson",
+   "quote": "small warning signs, ignored, can escalate into disaster",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מים אחרונים הרגו את הנפש"
+   },
+   "problem": "The page draws no such moral. It links the killing to neglect of the final washing, and the Kidor story to noticing names.",
+   "fix": "Delete, or word it as the app's own reflection",
+   "doubt": true
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts Rashi",
+   "quote": "laxity in the after-meal washing led to a killing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "מים אחרונים הרגו את הנפש. זו היא אשתו של זה"
+   },
+   "problem": "The write-up presents a separate killing that merely parallels the Kidor story. Rashi says the person killed IS this innkeeper's wife: had he washed, the lentils would not have been seen.",
+   "fix": "the final washing 'killed the person': per Rashi, this innkeeper's wife, since washing would have removed the lentils",
+   "doubt": true
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 source label",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "היינו (דתנן) מים"
+   },
+   "problem": "The page introduces the saying with 'as we learned' (ditnan), not with a baraita formula.",
+   "fix": "a taught saying",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "The custom of entrusting valuables to a fellow traveler before Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "ערב שבת היה והפקידו אצלו כיסם"
+   },
+   "problem": "The purses were left with the innkeeper, the host, not with a fellow traveler. The fellow travelers were the ones who gave their purses.",
+   "fix": "Travelers would deposit their money with someone, here the innkeeper, before Shabbat",
+   "doubt": true
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 general rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "חמשה דברים נאמרו בכלב שוטה"
+   },
+   "problem": "No rule about doubt is stated or derived in the mad dog lines.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the healing measures that might violate YK are performed immediately because the danger to life is extreme",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "חמשה דברים נאמרו בכלב שוטה פיו פתוח ורירו נוטף"
+   },
+   "problem": "The topic's lines describe the signs of a mad dog and the cause of its madness. They say nothing of treatment, Yom Kippur or immediate danger.",
+   "fix": "How is a mad dog recognized, and what makes it mad?"
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, put in the mouth of the Gemara",
+   "quote": "The Gemara rules that a rabid dog bite constitutes immediate life-threatening danger, and all healing measures are performed without delay.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ממאי הוי רב אמר נשים כשפניות משחקות בו"
+   },
+   "problem": "The Gemara makes no such ruling here; the quoted Mishnah on 83a even forbids feeding him the dog's liver lobe. The panel should teach the five signs and the dispute of Rav and Shmuel.",
+   "fix": "Rewrite around the five signs, the extra sign of 'some say', and Rav (witches) versus Shmuel (evil spirit)"
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "P1; S2 beyond the page",
+   "quote": "bears directly on the halachot of how it may be killed and how its bite is treated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "מאי בינייהו איכא בינייהו למקטליה"
+   },
+   "problem": "The baraita attaches no law to the signs on this amud. Killing comes up only as the cut-off practical difference between Rav and Shmuel, not as a result of the signs, and treatment of a bite is not mentioned.",
+   "fix": "The amud lists the signs and says the dispute over the cause has a practical difference, spelled out on the next amud"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "the Gemara opens, but does not yet resolve within this passage, a dispute between Rav and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "A list of signs and an undecided, cut-off dispute are not a ruling; the field must be empty.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 mistranslation, same-screen contradiction",
+   "quote": "a tail tucked between its legs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "וזנבו מונח על ירכותיו"
+   },
+   "problem": "The Hebrew says its tail lies on its thighs, not between its legs. Step 1 and the quiz say 'rests on its legs'.",
+   "fix": "its tail resting on its thighs",
+   "doubt": true
+  },
+  {
+   "id": "F45",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[1].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-083b-l42",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "רב אמר נשים כשפניות"
+   },
+   "problem": "The views of Rav and Shmuel stand in segment l40; the link names the segment that begins later on the same Vilna line 42.",
+   "fix": "yoma-083b-l40, line 42"
+  },
+  {
+   "id": "F46",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange",
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 1, 27, 38",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "טלטול מדרבנן הוא"
+   },
+   "problem": "The ranges stop at the line where the last segment begins, so lines 2 to 3, 28 and 39 belong to no declared range though the topics own those segments.",
+   "fix": "End the ranges at 3, 29 and 40"
+  },
+  {
+   "id": "F47",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of cooked dishes. 'he scrutinized the name' - the name of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "רבי מודה דאף בעציץ שאינו"
+   },
+   "problem": "This is the English of another line (33). The Hebrew says that even Rabbi agrees that also in an unperforated pot.",
+   "fix": "even Rebbi agrees, that even in an unperforated pot"
+  },
+  {
+   "id": "F48",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "even Rebbi agrees, that even in an unperforated pot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "של תבשילין: דייק בשמא. בשמו של"
+   },
+   "problem": "This is the English of line 22. The Hebrew says: of cooked dishes; he scrutinized the name, the name of.",
+   "fix": "of cooked dishes. 'he scrutinized the name' - the name of"
+  },
+  {
+   "id": "F49",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "lentils. 'the first waters caused pork to be eaten' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "כתיב: הכי גר' מאי אין ראיה לדבר"
+   },
+   "problem": "This is the English of line 44. The Hebrew gives a reading note: 'this is the reading: what is meant by there is no proof'.",
+   "fix": "it is written. 'this is the correct reading: what is meant by there is no proof for the matter'"
+  },
+  {
+   "id": "F50",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this is the correct reading: what is meant by there is no proof for the matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "עדשים: מים ראשונים האכילו בשר"
+   },
+   "problem": "This is the English of line 25. The Hebrew says: lentils; the first waters caused pork to be eaten.",
+   "fix": "lentils. 'the first waters caused pork to be eaten' -"
+  },
+  {
+   "id": "F51",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "forbidden things to Jews and feeding them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "לישראל דברים המותרים ומאכילם"
+   },
+   "problem": "Reversed: the innkeeper sold Jews permitted foods.",
+   "fix": "permitted things to Jews and feeding them"
+  },
+  {
+   "id": "F52",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor link",
+   "quote": "yoma-083b-l29",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "דבי שמשי"
+   },
+   "problem": "The line ends with the first word of the comment on 'dreams of twilight' (segment l33), but it links only to l29. Other lines of this kind carry both links.",
+   "fix": "add yoma-083b-l33"
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rabba: if possible, satisfy bulmos with non-forbid",
+   "problem": "Texts are cut mid word ('non-forbid', 'the prin', 'what cons...').",
+   "fix": "Write complete texts taken from the page"
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]",
+    "sugyot[1].prerequisiteKnowledge[1]",
+    "sugyot[3].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor",
+   "quote": "Understanding of Yom Kippur halachic framework",
+   "problem": "Generic; these lines do not discuss Yom Kippur. Useful background would be untithed produce, teruma, perforated and imperforate pots, and bulmos.",
+   "fix": "Name the concrete concepts needed"
+  },
+  {
+   "id": "F55",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].type",
+    "sugyot[1].argumentFlow[4].type",
+    "sugyot[1].argumentFlow[8].type",
+    "sugyot[2].argumentFlow[2].type",
+    "sugyot[2].argumentFlow[3].type",
+    "sugyot[3].argumentFlow[0].type",
+    "sugyot[3].topicTags[3]"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "conclusion",
+   "problem": "Loose types: a story as 'conclusion', the innkeeper's denial as 'ruling', the recovery as 'distinction', a list of signs as 'ruling', and a tag 'YK override' that nothing on these lines carries.",
+   "fix": "Use narrative, elaboration and similar types; drop the tag"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 266,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Verse citations were checked from memory, since no Bible text is in the packet"
+ ]
+}

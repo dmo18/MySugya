@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-63a-c2",
+ "daf": "63a",
+ "pageReading": "1-3: (continuing Ravina) one who slaughtered them outside before the Heichal doors opened is exempt, lacking opening is like lacking an action. 3-9: does Rav Chisda accept 'since'? He said a Pesach slaughtered outside in the rest of the year is exempt for its own sake, liable not for its own sake; unspecified counts as its own sake; answer: there uprooting is needed, here not. 9-10: Rabbah bar Shimi taught them in Rabbah's name. 10-17: Rav Dimi: R. Yirmeya, R. Yochanan: exempt either way; asked why, R. Yirmeya: uprooting outside is not uprooting. 17-20: Ravin, same chain: liable either way. 20-29: objection from the mishnah on lacking time with Rav Chilkiya bar Tovi's limitation; answer: there uprooting is needed, a Pesach in the rest of the year is a peace offering. 30-33: Rav Ashi teaches liable, Rav Yirmeya of Difti exempt, disagreeing with Rav Chilkiya bar Tovi; left in dispute. 33-35: the Master: after lots liable for the one for God, exempt for Azazel. 35-38: baraita on Lev 17:3-4, continues. 39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi, citing Rav Chilkiya bar Tovi in the name of R. Yochanan",
+   "problem": "R. Yirmeya and Rav Chilkiya bar Tovi are exchanged through the whole topic. Rav Dimi and Ravin cite R. Yirmeya, who also answers Rav Dimi (lines 11, 14, 18). Rav Chilkiya bar Tovi says לא שנו אלא לשמו (line 25), and the closing view disagrees with him (line 33).",
+   "fix": "Rav Dimi and Ravin cite R. Yirmeya in the name of R. Yochanan; R. Yirmeya answers Rav Dimi; Rav Chilkiya bar Tovi limits the mishnah and is the one Rav Yirmeya of Difti disagrees with.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "אתא רב דימי אמר ר' ירמיה אמר ר' יוחנן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "slaughtering the three goats outside",
+   "problem": "There are two Yom Kippur goats, one for God and one for Azazel, not three.",
+   "fix": "two goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (P7)",
+   "quote": "'For its own sake, he is liable'",
+   "problem": "Rashi's lemma says exempt (פטור); the English says liable.",
+   "fix": "'For its own sake, he is exempt' - since it is not fit for its own sake inside.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "לשמו פטור. דאינו ראוי לשמו בפנים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (P7)",
+   "quote": "for the sake of a peace-offering, he is exempt",
+   "problem": "Rashi says he is liable (חייב); the English says exempt.",
+   "fix": "but rather for the sake of a peace-offering, he is liable, since it is fit for that purpose inside.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אלא לשם שלמים חייב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "And we answer: teach a metzora along with them.",
+   "problem": "The English belongs to another Rashi line; this line speaks of a Pesach during the rest of the year as a peace offering.",
+   "fix": "a Pesach during the rest of the year as a peace offering,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "פסח בשאר ימות השנה בשלמים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "a Pesach-offering during the rest of the year as a peace-offering,",
+   "problem": "The English belongs to another Rashi line; this line says: they are, and we answer, teach a metzora along with them.",
+   "fix": "are they? And we answer: teach a metzora along with them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ומשנינן תני מצורע בהדייהו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi says anything about the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "ומשני כדשנינן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Two points divide the views here",
+   "problem": "The page leaves Rav Ashi and Rav Yirmeya of Difti in dispute and states no halakhic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רב אשי מתני חייב כדאמרינן רב ירמיה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita (cited by the Gemara)",
+   "problem": "These words continue the mishnah introduced by והתנן, not a baraita.",
+   "fix": "Mishnah (cited by the Gemara)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "מחוסר זמן בין בגופו בין בבעלים ואיזהו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Mishnah (cited by the Gemara)",
+   "problem": "This is the Gemara's explanation of Rav Yirmeya of Difti (קסבר), not a Mishnah.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "קסבר פסח בשאר ימות השנה בעי עקירה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "if he slaughtered them outside before the doors of the Heichal were opened",
+   "problem": "'Them' has no referent: the text never says they are peace offerings (named at the foot of 62b).",
+   "fix": "if one slaughtered peace offerings outside before the doors were opened (the statement begins on 62b)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 362,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Sefaria's bracketed verse continuation on line 38 against a full Tanakh text (not in the packet; matched from memory only)"
+ ]
+}

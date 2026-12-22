@@ -1,0 +1,1364 @@
+{
+ "reviewId": "mc1-41a-d1",
+ "daf": "41a",
+ "pageReading": "Lines 1-4: the anonymous Sifra is R. Yehuda, and it teaches that the lottery and not naming makes the sin-offering, so the lottery is indispensable; the view that it is not is conclusively refuted. Lines 4-6: Rav Chisda: bird pairs are designated only at the owner's taking or the priest's performance. Lines 6-8: Rav Shimi bar Ashi gives the reason: 'she shall take', 'he shall make'. Lines 8-15: objection from the goat baraita (a fortiori that naming should consecrate, rejected by the verse): at the lottery it is neither taking nor performance, yet it is taught that naming would fix. Lines 15-22: Rava rereads the a fortiori: naming at taking or performance. Lines 22-28: second objection: a poor person who defiled the Temple set aside money for his pair, became rich and afterward specified; he adds to the sin-offering money but not to the burnt-offering money; again neither taking nor performance, yet fixed. Lines 28-31: Rav Sheshet: R. Elazar in the name of R. Hoshaya says a rich person who brought a poor person's offering has not fulfilled his duty, so how could it be fixed? Lines 31-33: so he must have specified while poor, and equally at the time of setting aside. Lines 33-34: but according to R. Chaga in the name of R. Yoshiya, who says he has fulfilled it: cut off, catchword 'what'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "only designated at the moment of slaughter (first slaughtered = chatat)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Rav Chisda names two points at which a bird pair is designated: the owner's taking or the priest's performance. The text drops the owner's taking, makes slaughter the only point and adds a first-bird rule that is nowhere on the page.",
+   "fix": "Rav Chisda: bird pairs are designated only at the owner's taking or at the priest's performance, not in between."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, fabricated dispute",
+   "quote": "R. Yochanan's counter that explicit prior designation is also binding",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "אמר רבא הכי קאמר"
+   },
+   "problem": "R. Yochanan does not appear on this amud and no such counter is made. The speakers after Rav Chisda are Rav Shimi bar Ashi, Rava, Rav Sheshet and R. Elazar in the name of R. Hoshaya, with R. Chaga in the name of R. Yoshiya.",
+   "fix": "Two sources are raised against Rav Chisda; Rava answers the first and Rav Sheshet the second."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated content",
+   "quote": "multiple kinnim scenarios about what happens when birds die or are mixed up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     26
+    ],
+    "quote": "מטמא מקדש עני והפריש מעות לקינו והעשיר"
+   },
+   "problem": "No bird dies or is mixed up on this amud. The second half discusses a poor person who defiled the Temple, set aside money for a bird pair and became rich.",
+   "fix": "The case of a poor person who set aside money for his bird pair, became rich and then specified the money."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 main point of the page left out",
+   "quote": "the anonymous Sifra follows R. Yehuda (setam Sifra = R. Yehuda)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אלמא הגרלה מעכבא תיובתא דמאן דאמר הגרלה לא מעכבא"
+   },
+   "problem": "The attribution is only a premise. The page uses it to refute conclusively the view that the lottery is not indispensable, and the summary never says so.",
+   "fix": "Because the anonymous Sifra is R. Yehuda, its teaching that the lottery makes the goat a sin-offering refutes the view that the lottery is not indispensable.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject",
+   "quote": "the goat going to Azazel belongs to this ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הגורל עושה חטאת ואין השם עושה חטאת"
+   },
+   "problem": "The lines speak of the goat that the lottery makes a sin-offering. The goat to Azazel is not mentioned.",
+   "fix": "The anonymous Sifra is R. Yehuda, and it teaches that the lottery, not naming, makes the goat a sin-offering."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "סתם סיפרא מני רבי יהודה"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject",
+   "quote": "this affects rulings about the Azazel goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הגורל עושה חטאת ואין השם עושה חטאת"
+   },
+   "problem": "The lines speak of the goat that the lottery makes a sin-offering. The goat to Azazel is not mentioned.",
+   "fix": "If the anonymous Sifra is R. Yehuda, what does its teaching about the lottery prove?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "סתם סיפרא מני רבי יהודה"
+   },
+   "problem": "The Rambam is not on the page, in the Gemara or in Rashi.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "leaving its halachic weight and scope ambiguous until the author is identified",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אלמא הגרלה מעכבא תיובתא דמאן דאמר הגרלה לא מעכבא"
+   },
+   "problem": "The Gemara raises no worry about weight or scope. What is at stake is whether the lottery is indispensable according to R. Yehuda.",
+   "fix": "Is the lottery indispensable according to R. Yehuda, or not?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject and wrong argument",
+   "quote": "then applies it to the goat-to-Azazel provisions, fixing their authorship",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אלמא הגרלה מעכבא תיובתא דמאן דאמר הגרלה לא מעכבא"
+   },
+   "problem": "The Gemara applies the attribution to the teaching about the sin-offering goat and concludes a refutation. Azazel provisions are not discussed.",
+   "fix": "The Gemara identifies the anonymous Sifra as R. Yehuda, cites its teaching that the lottery and not naming makes the sin-offering, and concludes that the view that the lottery is not indispensable is refuted."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject",
+   "quote": "a default attribution rule applied here to the goat-to-Azazel provisions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הגורל עושה חטאת ואין השם עושה חטאת"
+   },
+   "problem": "The lines speak of the goat that the lottery makes a sin-offering. The goat to Azazel is not mentioned.",
+   "fix": "The attribution is applied to the teaching that the lottery makes the goat a sin-offering."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "סתם סיפרא מני רבי יהודה"
+   },
+   "problem": "The page has no rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject",
+   "quote": "the goat-to-Azazel rulings follow this attribution",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הגורל עושה חטאת ואין השם עושה חטאת"
+   },
+   "problem": "The lines speak of the goat that the lottery makes a sin-offering. The goat to Azazel is not mentioned.",
+   "fix": "The anonymous Sifra is R. Yehuda, and it teaches: the lottery makes it a sin-offering, naming does not."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 the argument's conclusion left out",
+   "quote": "The anonymous Sifra is R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "תיובתא דמאן דאמר הגרלה לא מעכבא תיובתא"
+   },
+   "problem": "The only step of the topic presents a bare attribution. The inference that the lottery is indispensable and the conclusive refutation are missing.",
+   "fix": "Add steps for the quoted teaching, the inference and the conclusive refutation.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Anonymous Sifra = R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "סתם סיפרא מני רבי יהודה"
+   },
+   "problem": "This is a statement of authorship, not a halachic bottom line.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3, claim not on the page",
+   "quote": "Content analysis alone does not identify authorship",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "סתם סיפרא מני רבי יהודה"
+   },
+   "problem": "The page says nothing about content analysis; the misconception is also a strawman.",
+   "fix": "Address the mistake that naming the goat can replace the lottery according to R. Yehuda."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "Azazel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הגורל עושה חטאת ואין השם עושה חטאת"
+   },
+   "problem": "The topic is about the lottery and the sin-offering goat, not Azazel.",
+   "fix": "lottery"
+  },
+  {
+   "id": "F18",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 1",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "תיובתא דמאן דאמר הגרלה לא מעכבא תיובתא"
+   },
+   "problem": "The topic's text runs to the middle of line 4, but its range ends at line 1, so lines 2 and 3 belong to no declared range.",
+   "fix": "startVilnaLine 1, endVilnaLine 4",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "Designated by Slaughter, Not by Intent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Rav Chisda names two points at which a bird pair is designated: the owner's taking or the priest's performance. The text drops the owner's taking, makes slaughter the only point and denies the owner's designation.",
+   "fix": "Bird Pairs: Designated at Taking or at Performance"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "bird pairs (kinnim) are only designated at the moment of slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Rav Chisda names two points at which a bird pair is designated: the owner's taking or the priest's performance. The text drops the owner's taking, makes slaughter the only point and presents it as his whole ruling.",
+   "fix": "Rav Chisda: bird pairs are designated only at the owner's taking or at the priest's performance, not in between."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "The Rambam is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "they become specific only when the first is slaughtered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אם כשקנאן אמר זה אני לוקח לעולה ואת זה לחטאת שוב אין הכהן יכול לשנותן"
+   },
+   "problem": "If the owner specified when acquiring the birds they are already fixed, and the priest can no longer change them.",
+   "fix": "When can a pair of birds be designated, one as a sin-offering and one as a burnt-offering?"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "Bird pair designation is activated by the act of slaughter, not by prior intent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אם כשקנאן אמר זה אני לוקח לעולה ואת זה לחטאת שוב אין הכהן יכול לשנותן"
+   },
+   "problem": "Naming at the time of acquisition does fix the birds.",
+   "fix": "Naming works only at one of two moments, taking or performance; naming in between does nothing."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "which is cut first = that becomes the chatat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Rav Chisda names two points at which a bird pair is designated: the owner's taking or the priest's performance. The text drops the owner's taking, makes slaughter the only point and adds an order-of-cutting rule.",
+   "fix": "Taking or performance; in between, no."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew and Rashi",
+   "quote": "Rav Chisda holds that intent alone does not fix their identity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אם כשקנאן אמר זה אני לוקח לעולה ואת זה לחטאת שוב אין הכהן יכול לשנותן"
+   },
+   "problem": "The issue is when a designation counts, not whether stated intent counts. The owner's statement at taking is binding.",
+   "fix": "Rav Chisda limits designation to taking or performance, yet two sources seem to show it taking effect at another time."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "Rav Chisda rules that designation occurs only at the moment of slaughter, the first bird slaughtered for chatat becomes the chatat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Rav Chisda names two points at which a bird pair is designated: the owner's taking or the priest's performance. The text drops the owner's taking, makes slaughter the only point and adds a first-bird rule.",
+   "fix": "Rav Chisda: bird pairs are designated only at the owner's taking or at the priest's performance, not in between."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, fabricated dispute",
+   "quote": "R. Yochanan counters that explicit prior naming is also binding even before slaughter, and the Gemara traces the practical fallout",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רב ששת ותסברא והאמר ר' אלעזר אמר ר' הושעיא"
+   },
+   "problem": "R. Yochanan is not on the page. The actual moves are two objections from sources, answered by Rava and by Rav Sheshet; no replacement pairs or mix-ups are discussed.",
+   "fix": "The Gemara objects from the lottery teaching (Rava answers) and from the poor person who became rich (Rav Sheshet answers), then asks about the view of R. Chaga in the name of R. Yoshiya."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "kinnim are designated only at the moment of slaughter, the first bird slaughtered becomes the chatat and the second the olah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Rav Chisda names two points at which a bird pair is designated: the owner's taking or the priest's performance. The text drops the owner's taking, makes slaughter the only point and adds a first-bird rule.",
+   "fix": "Rav Chisda: bird pairs are designated only at the owner's taking or at the priest's performance, not in between."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, fabricated dispute",
+   "quote": "R. Yochanan holds that explicit prior designation is also binding, which determines what happens if a bird dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רב ששת ותסברא והאמר ר' אלעזר אמר ר' הושעיא"
+   },
+   "problem": "No R. Yochanan, no such view and no dying or mixed-up birds on the page.",
+   "fix": "Delete; state the two objections and their answers."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "The Rambam is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "the act of slaughter, not stated intent, is what fixes it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אם כשקנאן אמר זה אני לוקח לעולה ואת זה לחטאת שוב אין הכהן יכול לשנותן"
+   },
+   "problem": "A statement made at acquisition does fix the birds.",
+   "fix": "Learners may assume naming works at any time, missing that Rav Chisda limits it to taking or performance."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "not specifically designated until slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "The owner's taking, one of Rav Chisda's two points, is denied.",
+   "fix": "Rav Chisda: bird pairs are designated only at the owner's taking or at the priest's performance, not in between."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "The first bird slaughtered determines which is chatat and which is olah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "מ\"ט דרב חסדא דכתיב ולקחה ועשה"
+   },
+   "problem": "The lines are Rav Shimi bar Ashi giving the scriptural reason: 'and she shall take', 'and he shall make'. There is no first-bird rule.",
+   "fix": "Rav Shimi bar Ashi: his reason is the verses, which write 'she shall take' and 'he shall make', so either at taking or at performance."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "What happens if one bird dies before slaughter?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מיתיבי ועשהו חטאת הגורל עושה חטאת"
+   },
+   "problem": "The lines are an objection from the teaching on the Yom Kippur goat, not a question about a dead bird.",
+   "fix": "Objection from a baraita: the lottery makes it a sin-offering, naming does not."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "the surviving bird is both chatat and olah in potential",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "ומה במקום שלא קידש הגורל קידש השם"
+   },
+   "problem": "The lines are the baraita's a fortiori argument from places where the lottery does not consecrate and naming does.",
+   "fix": "A fortiori: where the lottery does not consecrate, naming does; where the lottery does, should naming not consecrate?"
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "A new pair must be brought.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ת\"ל ועשהו חטאת הגורל עושה חטאת"
+   },
+   "problem": "The lines give the verse that rejects the a fortiori argument. No new pair is mentioned.",
+   "fix": "The verse teaches that the lottery makes it a sin-offering and naming does not."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "Various scenarios: both die, one flies away, buyer and seller disputes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "דלאו שעת לקיחה ולאו שעת עשייה היא וקתני דקבע"
+   },
+   "problem": "The lines state the objection to Rav Chisda: here it is neither taking nor performance, yet it teaches that designation is fixed. None of the listed scenarios exists.",
+   "fix": "The objection: this is neither the time of taking nor of performance, yet it teaches that it fixes."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "Rav Chisda's principle extends to many kinnim scenarios.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "אמר רבא הכי קאמר מה במקום שלא קידש הגורל"
+   },
+   "problem": "The lines are Rava's answer, rereading the a fortiori so that naming is at taking or performance.",
+   "fix": "Rava: the baraita means naming done at the time of taking or performance."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "the woman specified which is which in advance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ת\"ל ועשהו חטאת הגורל עושה חטאת"
+   },
+   "problem": "The lines finish Rava's reading with the verse; no woman specifies anything.",
+   "fix": "On Rava's reading the verse still teaches that only the lottery makes it a sin-offering."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "some say the designation shifts at slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     25
+    ],
+    "quote": "מטמא מקדש עני והפריש מעות לקינו והעשיר"
+   },
+   "problem": "The lines open a second objection: a poor person who defiled the Temple, set aside money for his bird pair, became rich and then specified the money.",
+   "fix": "Come and hear: a poor person set aside money, became rich, and afterward said 'these for his sin-offering, these for his burnt-offering'."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].argumentFlow[9].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "R. Yochanan disagrees: prior explicit designation binds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מוסיף ומביא חובתו מדמי חטאתו ואין מוסיף"
+   },
+   "problem": "R. Yochanan is not here. The lines are the baraita's rule on which money may be used toward the obligation.",
+   "fix": "He adds to the sin-offering money and brings his obligation, but not from the burnt-offering money."
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].argumentFlow[10].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "The dispute has practical consequences for mixed-up pairs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "והא הכא דלאו שעת לקיחה ולאו שעת עשייה"
+   },
+   "problem": "The lines state the objection from that baraita to Rav Chisda. No dispute over mixed-up pairs is mentioned.",
+   "fix": "The objection: neither taking nor performance, yet it teaches that the money is fixed."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[11].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "what if the kinin were mixed with other birds?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "מטמא מקדש עשיר והביא קרבן עני לא יצא"
+   },
+   "problem": "The lines are Rav Sheshet's reply from R. Elazar in the name of R. Hoshaya: a rich person who brings a poor person's offering has not fulfilled his duty, so how could it be fixed?",
+   "fix": "Rav Sheshet: a rich person who brought a poor person's offering has not fulfilled his obligation, so how could it be fixed?"
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].argumentFlow[12].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "The entire tractate Kinnim deals with these complex scenarios.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "שכבר אמר מעניותו ה\"נ שכבר אמר משע' הפרשה"
+   },
+   "problem": "Tractate Kinnim is not mentioned. The lines give Rav Sheshet's solution: he had already specified while poor, and so too at the time of setting aside.",
+   "fix": "Rav Sheshet: you must say he had already specified while poor; so too, he specified when setting the money aside."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[13].text",
+    "sugyot[1].argumentFlow[13].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not say what its lines say",
+   "quote": "designation is by slaughter order; prior explicit naming is also accepted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ולר' חגא א\"ר יאשיה דאמר יצא מאי"
+   },
+   "problem": "The lines are a new question, cut off at the foot of the page, according to R. Chaga in the name of R. Yoshiya who says he has fulfilled his obligation. The step presents a closing ruling (type ruling) that contradicts Rav Chisda's own words.",
+   "fix": "Question: but according to R. Chaga in the name of R. Yoshiya, who says he fulfilled his obligation... (cut off here). Type: question."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 a true statement presented as an error",
+   "quote": "becomes specifically designated the moment the woman says 'this one is the chatat.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אם כשקנאן אמר זה אני לוקח לעולה ואת זה לחטאת שוב אין הכהן יכול לשנותן"
+   },
+   "problem": "If it is said when the birds are acquired this is exactly right, so calling it a misconception without that limit is wrong.",
+   "fix": "Naming the birds at any time fixes them.",
+   "doubt": true
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "the birds remain potentially either the chatat or the olah until the moment of slaughter, when the first one slaughtered becomes the chatat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אם כשקנאן אמר זה אני לוקח לעולה ואת זה לחטאת שוב אין הכהן יכול לשנותן"
+   },
+   "problem": "A statement at acquisition fixes the birds, and no first-bird rule appears.",
+   "fix": "Naming at acquisition fixes them; naming afterward does not, and the priest may still change them."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction, self-contradiction, wrong speaker",
+   "quote": "R. Yochanan agrees and holds explicit prior naming is binding even before slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רב ששת ותסברא והאמר ר' אלעזר אמר ר' הושעיא"
+   },
+   "problem": "The sentence says R. Yochanan agrees and then that the two positions disagree. R. Yochanan and this dispute are not on the page at all.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew, fabricated",
+   "quote": "first slaughtered = chatat; second = olah; if one dies before, new pair needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Neither the slaughter order rule nor the dead bird rule is on the page.",
+   "fix": "Timeline: taking (can fix), in between (cannot fix), performance (can fix)."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew",
+   "quote": "At the moment of slaughter; the first bird slaughtered becomes the chatat and the second the olah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "The right answer is either at the owner's taking or at the priest's performance.",
+   "fix": "Either when the owner takes them or when the priest performs the rite."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Hebrew; P3",
+   "quote": "kinnim are designated at slaughter; first slaughtered = chatat, second = olah; prior explicit naming may also bind",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "It misstates Rav Chisda, and the topic ends in an open question cut off at the foot of the page, so no bottom line belongs here.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F53",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "From the fact that it is taught here that the lot sanctified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "אף על פי שקרא להם שם"
+   },
+   "problem": "This is the translation of line 16. Line 7 says that even though he called them by name.",
+   "fix": "specify, even though he called them by name"
+  },
+  {
+   "id": "F54",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "specify, even though he called them by name",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "מדקתני כאן שקידש הגורל"
+   },
+   "problem": "This is the translation of line 7. Line 16 says: from what is taught here, that the lot sanctified.",
+   "fix": "etc. From the fact that it is taught here that the lot sanctified,"
+  },
+  {
+   "id": "F55",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed",
+   "quote": "he is exempt for an offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "הנכנס למקדש טמא והוא בקרבן"
+   },
+   "problem": "He is liable to an offering, not exempt.",
+   "fix": "one who enters the Sanctuary impure, and he is liable for an offering"
+  },
+  {
+   "id": "F56",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "from them a chatat. 'But here' - that after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "קרבן עשיר תביא מוסיף מביתו"
+   },
+   "problem": "This is the translation of line 44.",
+   "fix": "'bring a rich person's offering.' 'He adds' - from his own house"
+  },
+  {
+   "id": "F57",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "'bring a rich person's offering.' 'He adds' - from his own house",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מהן חטאת והא הכא דלאחר"
+   },
+   "problem": "This is the translation of line 38.",
+   "fix": "from them a chatat. 'But here' - that after"
+  },
+  {
+   "id": "F58",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 mistranslation",
+   "quote": "he cannot change them into monies",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "שאין יכול לשנותן למעות שהפרישן שקרא להן שם עולה ליקח מהן חטאת"
+   },
+   "problem": "Rashi says he cannot change the monies he set aside and named for an olah so as to buy a chatat with them. Nothing is changed into money.",
+   "fix": "his olah, since he cannot change them, the monies / that he set aside, which he called by the name olah, to buy"
+  },
+  {
+   "id": "F59",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "Is this a resolution?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ותסברא הך מתרצתא היא"
+   },
+   "problem": "Rashi asks whether this baraita is sound as worded. The contrast in Rashi 49 to 52 is between a corrupt and a sound text. No resolution has been offered at this point.",
+   "fix": "Is this [baraita] sound as worded?",
+   "doubt": true
+  },
+  {
+   "id": "F60",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "it must be understood as a disruption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "על כרחך מיבעיא לשבושא"
+   },
+   "problem": "The sense is that the text must be declared corrupt; 'disruption' is unclear, though the next line says error.",
+   "fix": "Perforce it must be declared corrupt"
+  },
+  {
+   "id": "F61",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite sense",
+   "quote": "perforce it is acknowledged as an emendation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "דעל כרחך משבשתא היא"
+   },
+   "problem": "The Hebrew says that the baraita is perforce corrupt, not that it is an emendation.",
+   "fix": "perforce it is corrupt,",
+   "doubt": true
+  },
+  {
+   "id": "F62",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong actor",
+   "quote": "Rav Chisda too resolved it thus",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "לרב חסדא נמי הכי תרצה"
+   },
+   "problem": "Rav Chisda resolves nothing. Rav Sheshet's point is that for Rav Chisda's view too, one should correct the baraita this way.",
+   "fix": "for Rav Chisda too, correct it thus: he already said",
+   "doubt": true
+  },
+  {
+   "id": "F63",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "because of this it is not disrupted, and this is a resolution",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "ומשום הא לא משתבש ומתרצתא היא"
+   },
+   "problem": "Rashi says that on this view the baraita is not corrupt and is sound as worded. 'This is a resolution' says something else and hides why the question arises against Rav Chisda.",
+   "fix": "and on this account it is not corrupt, and it is sound as worded",
+   "doubt": true
+  },
+  {
+   "id": "F64",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "And one might have thought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "וקא סלקא דעתיה"
+   },
+   "problem": "The phrase describes what the questioner assumes, not a possibility that is raised and rejected.",
+   "fix": "and he assumes"
+  },
+  {
+   "id": "F65",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links",
+    "rashi[37].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-041a-l25",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     38
+    ],
+    "quote": "בהמה כשבא לב\"ד יאמרו לו ב\"ד קרבן עשיר תביא"
+   },
+   "problem": "These lines continue the comment on 'and afterward he said' (segment l22). The comment on 'he adds' starts only in line 38. They show only under l25.",
+   "fix": "link both to yoma-041a-l22",
+   "doubt": true
+  },
+  {
+   "id": "F66",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[35].links",
+    "rashi[38].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 link coordinate",
+   "quote": "yoma-041a-l25",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "קרבן עשיר תביא מוסיף מביתו"
+   },
+   "problem": "Line 35 is wholly part of the comment on l22 and needs no l25 link; line 38 ends that comment and should also link to l22.",
+   "fix": "rashi 35: l22 only; rashi 38: l22 and l25"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 163,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the shown English of segment l01 is right to name Rabbi Yannai and a second version of his dispute: this rests on an earlier amud not in the packet.",
+  "Rashi's references to Sanhedrin 86a and Shevuot 7a were not looked up.",
+  "The Hebrew letters were not compared with a printed Vilna. The catchword on Vilna line 34 has no pointed segment."
+ ]
+}

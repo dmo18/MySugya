@@ -1,0 +1,759 @@
+{
+ "reviewId": "mc1-74b-d2",
+ "daf": "74b",
+ "pageReading": "L1-5: conclusion begun on 74a: the koy is its own creature, else Rav Idi bar Avin's 'all' to include it would be a verse for a doubt. L5-9: baraita: affliction is not sitting in heat or cold; like labor it is sit and do not do. L9-13: Gemara objects, say he need not leave sun or shade; answer: like labor, no distinctions. L14-18: another baraita: like labor liable elsewhere, so piggul and notar. L18-31: baraita includes tevel, neveilah, chullin, teruma, kodashim by the repeated afflict verses. L31-34: 'if you wish to say': 'I will destroy', affliction tied to loss of life, eating and drinking. L34-36: Gemara: in case you say arayot. L36-37: school of R. Yishmael: hunger, as below. L37-40: why not from Laban's daughters (individual) or Egypt (by man). L41-43: manna, R. Ami and R. Asi. L43-45: Rav Yosef blind, Abaye eat by day, R. Zeira verse. L45-47: Reish Lakish. L47-48: wine verse, R. Ami and R. Asi, cut off at 'whoever casts his eye'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "active food and drink deprivation",
+   "problem": "The page says affliction is 'sit and do not do', a passive refraining; the write-up calls it active deprivation or a deliberate act.",
+   "fix": "Affliction, like the ban on labor, is passive: one refrains (sit and do nothing).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מלאכה שב ואל תעשה אף ענוי נפש"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "active deprivation",
+   "problem": "The baraita defines affliction as 'sit and do not do', the opposite of active.",
+   "fix": "No need to sit in heat or cold: affliction is passive refraining.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מלאכה שב ואל תעשה אף ענוי נפש"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Active food and drink deprivation",
+   "problem": "The quiz answer calls the affliction active; the page says it is passive refraining.",
+   "fix": "Passive refraining from eating and drinking, not sitting in heat or cold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מלאכה שב ואל תעשה אף ענוי נפש"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Temperature Exposure Does Not Count as Affliction",
+   "problem": "This topic owns the koy passage (lines 1 to 5); its heading and questions are about affliction, which belongs to the next topic.",
+   "fix": "Heading and questions about why the koy is its own species.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כוי בריה בפני עצמה היא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Exposure to extreme heat or cold produces genuine suffering",
+   "problem": "The learning fields of the koy topic are entirely about heat, cold and fasting, none of which is in its lines.",
+   "fix": "Rewrite about the koy: a separate creature needs a verse to include it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לאתויי כוי כוי ספיקא הוא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Yom Kippur affliction means denying food and drink.",
+   "problem": "The koy topic states no such ruling.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כוי בריה בפני עצמה היא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or Rashi mentions the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ת\"ר תענו את נפשותיכם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "six specific active deprivations",
+   "problem": "The page lists no six afflictions.",
+   "fix": "Delete; the page concludes affliction refers to eating and drinking.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אכילה ושתיה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Gemara climbs from most to least severe: karet (willful full-measure eating), death by heaven",
+   "problem": "The baraita's list is of categories of food carrying other prohibitions (piggul, notar, tevel, neveilah, and so on) included in Yom Kippur affliction, not levels of penalty for Yom Kippur eating violations.",
+   "fix": "The baraita shows that affliction covers every category of food, whatever other prohibition it does or does not carry.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "אביא פגול ונותר שהן בכרת ולא אביא את הטבל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the half-measure",
+   "problem": "No half-measure prohibition is taught anywhere on this amud; it was discussed on 74a.",
+   "fix": "Remove all mention of the half-measure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ולא אביא את התרומה שהיא בקום אכול"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed comparison",
+   "quote": "Even more severe foods are included",
+   "problem": "Tevel carries death by Heaven and is brought as less severe than piggul and notar, which carry karet.",
+   "fix": "A lighter category, tevel, is also included",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "שהן בכרת ולא אביא את הטבל שאינו בכרת"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The neveilah step is part of the same baraita, not the Gemara.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "אביא הטבל שהוא במיתה ולא אביא את הנבילה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Even normally forbidden food is included",
+   "problem": "Chullin is ordinary permitted food, with no prohibition.",
+   "fix": "Even ordinary, normally permitted food is included",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "ולא אביא את החולין שאינן בלאו"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Terumah excluded",
+   "problem": "The baraita concludes that teruma is included.",
+   "fix": "Terumah included",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "ריבה אביא את התרומה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Terumah has death penalty but is restricted to kohanim",
+   "problem": "The page distinguishes teruma only as having a mitzva to eat it; no death penalty or restriction to priests is given.",
+   "fix": "Teruma, which carries a mitzva to eat it, is included too",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "התרומה שהיא בקום אכול"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The verse broadens Yom Kippur prohibition to all forms",
+   "problem": "'I will destroy' is used to limit affliction to what causes loss of life, namely eating and drinking.",
+   "fix": "The verse shows the affliction meant is the one bound up with loss of life: eating and drinking",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ענוי שהוא אבידת הנפש ואי זה זה זה אכילה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "'ואם נפשך לומר' is the baraita; the Gemara only asks about it afterwards.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ואם נפשך לומר הרי הוא אומר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Inuy on Yom Kippur derived from inuy by the metzora",
+   "problem": "Line 34 is the Gemara explaining 'and if you wish to say' (perhaps the verse means forbidden relations). No metzora and no analogy appear, and the speaker is not the school of Rabbi Yishmael.",
+   "fix": "Speaker Gemara: perhaps the verse means relations? 'I will destroy' shows it means eating and drinking",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "וכי תימא בעריות קא מישתעי קרא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false source",
+   "quote": "Inuy on YK = food deprivation, like metzora",
+   "problem": "The analogy is to affliction of hunger (the manna verse, per Rashi), not a metzora.",
+   "fix": "Verbal analogy from the manna verse: affliction there is hunger, so here too",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מה להלן ענוי רעבון אף כאן ענוי רעבון"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong reason",
+   "quote": "Egypt was different; the manna verse teaches: denying food = affliction",
+   "problem": "The page's answer is that affliction by Heaven is learned only from affliction by Heaven, not from affliction by man; the step omits this.",
+   "fix": "Learn affliction by Heaven from affliction by Heaven, not from the Egyptians' affliction, which was by man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ואין דנין ענוי בידי שמים מענוי בידי אדם"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnahs about manna and hunger",
+   "problem": "The sources are Torah verses; no Mishnah appears.",
+   "fix": "What do the verses about manna teach about eating and satisfaction?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "המאכילך מן במדבר למען ענותך"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page or Rashi says this.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מכאן רמז לסומין שאוכלין ואין שבעין"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "P1",
+   "quote": "One says it causes moral blindness; one says it makes women look permitted",
+   "problem": "The amud breaks off at 'whoever casts his eye'; neither opinion's content is on this page.",
+   "fix": "Rabbi Ami and Rabbi Asi disagree about the verse; the first opinion begins and is cut off",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "חד אמר כל הנותן עינו"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, P1",
+   "quote": "loosens moral restraint",
+   "problem": "The page gives no teaching about wine beyond the verse and the cut-off words; the dual-edged eyes theory is not on it.",
+   "fix": "State only that the verse on wine is quoted and the dispute begins.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כי יתן בכוס עינו יתהלך במישרים"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Gemara connects them directly",
+   "problem": "The Gemara draws no link between eyes, satisfaction and wine; the passage follows only as another Rabbi Ami and Rabbi Asi dispute.",
+   "fix": "The passage follows as another dispute of the same two sages over a verse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "ר' אמי ור' אסי חד אמר"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Manna, hunger, and blindness",
+   "problem": "This topic is the wine verse; manna, hunger and blindness are not in its lines.",
+   "fix": "What does the verse about wine in the cup teach?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "כי יתן בכוס עינו"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "What does Rav Yosef derive from the manna verse about blind people?",
+   "problem": "Rav Yosef's statement belongs to the previous topic, not to lines 47 to 48.",
+   "fix": "A question about the Rabbi Ami and Rabbi Asi dispute over the wine verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "כי יתן בכוס עינו"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this, here is another proof",
+   "problem": "The English does not translate this line (liable for it elsewhere: karet, for); it belongs to another line.",
+   "fix": "for which one is liable elsewhere - karet, for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "שחייבין עליו במקום אחר"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for which one is liable elsewhere' - meaning karet",
+   "problem": "The English does not translate this line (this, here is another proof, the verse 'you shall afflict').",
+   "fix": "this, here is another proof: that the verse 'you shall afflict",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "זה הרי ראיה אחרת דקרא של תענו"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "one is exempt for it with karet",
+   "problem": "Rashi says one is liable to karet for it, not exempt.",
+   "fix": "and one is liable to karet for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "וחייבין עליו כרת"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "such as for permitted relations",
+   "problem": "Arayot are forbidden relations.",
+   "fix": "elsewhere, such as forbidden relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "אחר כגון עריות"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[7].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "something",
+   "problem": "Rashi says: sit and do not do a thing that would cancel the affliction. The English drops 'do not do', so the commandment reads as something that removes the affliction.",
+   "fix": "so too the commandment of affliction is: sit and do not do a thing / that would cancel your affliction",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "שב ואל תעשה דבר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "definitively establishes the koy",
+   "problem": "The passage only deflects a proof by holding the koy a separate creature, and the wine dispute does not arise from the manna verse; blindness is not a dispute.",
+   "fix": "The Gemara explains the koy as its own species; ... manna, sight and a verse about wine."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[1].topicTags",
+    "sugyot[2].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "koy",
+   "problem": "Tags carry subjects of other topics (affliction on the koy topic, koy on the affliction topic, wine on the manna topic).",
+   "fix": "Use tags matching each topic's lines."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 omission",
+   "quote": "Paradox: afflicted with hunger yet provided food",
+   "problem": "The Rabbi Ami and Rabbi Asi answers, and later Abaye's, Rabbi Zeira's and Reish Lakish's statements, are not shown in the flow.",
+   "fix": "Add the two explanations of the manna's affliction and the later statements."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "that alone is not what the verse requires",
+   "problem": "The answer's reason, that affliction like labor makes no distinctions, is left out.",
+   "fix": "Like labor, affliction makes no distinction between circumstances."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Non-halachic aggadah connecting manna, affliction, blindness, and wine.",
+   "problem": "A bottom line that is a note, not a ruling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F38",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-074b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "the uncertainty pertains not only to whether it is a wild or domestic animal",
+   "problem": "The Hebrew concludes the koy is a separate creature rather than a case of doubt; the gloss speaks of its uncertainty.",
+   "fix": "Drop the uncertainty gloss."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The printed text of the Rambam (not on the page)",
+  "Content of 77a cited by Rashi"
+ ]
+}

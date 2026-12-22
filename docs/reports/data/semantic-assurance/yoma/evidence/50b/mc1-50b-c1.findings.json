@@ -1,0 +1,314 @@
+{
+ "reviewId": "mc1-50b-c1",
+ "daf": "50b",
+ "pageReading": "Lines 1-3: the end of R. Elazar's question from 50a (on the view that the Yom Kippur bull is an individual offering, does it make a substitute?). Lines 2-4: the Gemara infers a view that it is communal; no, a view that it is of partners. Lines 4-6: the matter itself, the question is repeated. Lines 6-8: is the doubt whether to follow the consecrator or the one atoned for? Lines 8-11: obviously the one atoned for, as R. Abbahu said in the name of R. Yochanan (added fifth, substitution, discretion over terumah). Lines 11-14: the real doubt is whether the fellow priests are atoned for in a fixed way or incidentally. Lines 14-21: baraita, stringencies of sacrifice over substitute and of substitute over sacrifice. Lines 21-25: the Gemara argues that the sacrifice is the bull. Lines 25-26: Rav Sheshet: Aaron's ram. Lines 26-30: support, a sin-offering's substitute goes to die. Lines 30-31: rejected, substitute means the name substitute. Lines 31-32: then sacrifice too is the name sacrifice? It does not teach that. Lines 32-35: the proof from the second list begins and is cut off mid sentence. Line 36: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דאיכא למאן דאמר דשותפין"
+   },
+   "problem": "Nothing on this page, in Gemara or Rashi, cites the Rambam or rules for the partners view. The Gemara only says the wording implies such a view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "only three possibilities, individual and communal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא מכלל"
+   },
+   "problem": "The sentence names two possibilities, and its point is that the learner overlooks the third (partners). The number is wrong and contradicts the rest of the field.",
+   "fix": "only two possibilities, individual and communal"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar (continued from 50a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מכלל דאיכא למאן דאמר דצבור"
+   },
+   "problem": "The inference about the wording of R. Elazar's question is the Gemara's, not R. Elazar's. His words end with 'or does it not make a substitute'. The summary and display.whats also credit the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (transmission reversed), P8",
+   "quote": "in the name of R. Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "דא\"ר אבהו א\"ר יוחנן"
+   },
+   "problem": "The Hebrew has R. Abbahu reporting R. Yochanan. The write-up reverses the two sages throughout this topic, against the page summary, the main glossary and the English shown.",
+   "fix": "R. Abbahu in the name of R. Yochanan, in every field listed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is not called by their name and is an communal offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "וקרבן יחיד הוא"
+   },
+   "problem": "Rashi says that if the atonement is only incidental the bull is an individual offering. The takeaway says communal, the reverse.",
+   "fix": "it is not called by their name and is an individual offering"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah's two lists",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ת\"ש חומר בזבח"
+   },
+   "problem": "The lists come from the source brought with 'come and hear', which is a baraita, as every other field of the topic and the English shown say.",
+   "fix": "The baraita's two lists"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "סלקא דעתך מאי זבח שם זבח"
+   },
+   "problem": "The topic's own resolution says the question is not settled on this amud and the text stops mid sentence. No line states a halachic ruling, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "designated service laws",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לדברי האומר פר יוה\"כ קרבן יחיד"
+   },
+   "problem": "The three background items of this topic ('designated service laws', 'HP Yom Kippur obligations', 'exclusive designation') are vague labels that tell the learner nothing usable about this discussion.",
+   "fix": "Replace with real background, for example what temurah is, that a partners' or communal offering does not make a substitute, and that a sin-offering's substitute is left to die."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "'substitute' that overrides Shabbat, even substitutes that are offered.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הוי בעלים לענין תוספת חומש אם"
+   },
+   "problem": "The English belongs to Rashi line 61. This line says the consecrator counts as the owner regarding the added fifth.",
+   "fix": "is the owner regarding the added fifth, if"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "is the owner regarding the added fifth, if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "תמורה דוחה שבת ואפילו התמורות הקריבות"
+   },
+   "problem": "The English belongs to Rashi line 12. This line completes: nothing whose name is substitute overrides Shabbat, even substitutes that are offered.",
+   "fix": "'substitute' that overrides Shabbat, even substitutes that are offered. 'if so' - that it teaches the NAME,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "Catchword: 'A firstborn animal'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "תלה הכתוב הנתינה במי"
+   },
+   "problem": "The line is not a catchword. It says the verse makes the giving depend on the one who tithes. Its English is printed at line 67.",
+   "fix": "(Deuteronomy 26) - the verse makes the giving dependent on the one"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line, P1",
+   "quote": "the verse makes the giving dependent on the one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "בכור"
+   },
+   "problem": "The line is only the catchword 'firstborn'. The English about the giving belongs to Rashi line 27.",
+   "fix": "Catchword: 'A firstborn animal' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 reversed term",
+   "quote": "and it is an communal offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "וקרבן יחיד הוא"
+   },
+   "problem": "Rashi says it is an individual offering, not a communal one.",
+   "fix": "and it is an individual offering"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050b-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss, against Rashi",
+   "quote": "it is considered a communal sacrifice",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וקרבן השותפין אין עושין תמורה"
+   },
+   "problem": "The gloss calls the bull communal because the fellow priests gain atonement. Rashi explains the doubt by the rule for a partners' offering, and the Gemara has just preferred partners to communal. The practical result (no substitution) is the same.",
+   "fix": "it is considered an offering of partners",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050b-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 name differs from the Hebrew shown, P8",
+   "quote": "Rabbi Elazar asked:",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-050b-l04",
+    "quote": "(אֱלִיעֶזֶר)"
+   },
+   "problem": "The Hebrew shown has Eliezer in round brackets, while the bold English reads Elazar. The write-up's glossary already discloses this, so a learner is not misled.",
+   "fix": "Owner to decide; keep the glossary note.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 307,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; no scan was given.",
+  "Whether the questioner is R. Elazar or R. Eliezer; the page alone cannot settle the bracketed name."
+ ]
+}

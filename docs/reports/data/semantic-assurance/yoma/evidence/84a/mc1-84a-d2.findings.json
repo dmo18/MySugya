@@ -1,0 +1,661 @@
+{
+ "reviewId": "mc1-84a-d2",
+ "daf": "84a",
+ "pageReading": "L1 end of the difference: kill with a thrown object. L1-3 baraita supporting Shmuel: kill only by throwing; rubbed is endangered, bitten dies. L3-8 remedy for rubbed; R. Huna b. R. Yehoshua. L8-17 Abaye's remedy for the bitten (hyena skin, clothes buried twelve months, copper tube). L17-23 Mishnah lemma R. Matya; R. Yohanan's tzefidna, matron, oath. L23-27 the remedy (R. Aha b. R. Ami, R. Yeimar, R. Ashi, Abaye). L27-30 cause, sign, R. Yohanan treated on Shabbat; R. Nahman b. Yitzhak. L30-32 R. Hiyya b. Abba and R. Yohanan. L32-35 baraita support, 'these' deflected to bloodletting. L36-40 second baraita proof rejected. L41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name/term",
+   "quote": "Tzefardea (snake-related illness)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שאני צפידנא"
+   },
+   "problem": "The illness is tzefidna, an ailment of teeth and gums, not tzefardea and nothing to do with snakes.",
+   "fix": "tzefidna, a gum ailment that reaches the intestines"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].topicTags[2]",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong day",
+   "quote": "throat pain on YK",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "החושש בפיו מטילין לו סם"
+   },
+   "problem": "R. Matya's leniency is about medicine on Shabbat; the page says nothing about Yom Kippur.",
+   "fix": "mouth or throat pain on Shabbat"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "forbids taking medicine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מטילין לו סם"
+   },
+   "problem": "R. Matya permits medicine; he does not forbid it.",
+   "fix": "permits taking medicine"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "as the throat is near vital organs and danger to life is present",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ומתחיל בפה וגומר בבני מעיים"
+   },
+   "problem": "No line here gives a throat-anatomy reason; the only reason is that tzefidna begins in the mouth and ends in the intestines. The topic is about R. Yohanan's tzefidna, the oath and the remedy.",
+   "fix": "Retitle and rewrite the topic around R. Yohanan's tzefidna, the oath and the remedy."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ועוד אמר ר' מתיא"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "The Gemara brings the case of Rabbi Matya, who suffered tzefidna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ר' יוחנן חש בצפידנא"
+   },
+   "problem": "It was R. Yohanan who had tzefidna, went to the matron, swore and publicized the remedy. The step also calls the Mishnah's sage 'Rabbi Yochanan ben Charash' when he is R. Matya ben Harash.",
+   "fix": "Swap the names back: R. Matya ben Harash is the Mishnah's sage; R. Yohanan suffered tzefidna and swore the oath."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Matya ben Harash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ר' יוחנן חש בצפידנא"
+   },
+   "problem": "These steps are the Gemara's narrative and discussion about R. Yohanan; R. Matya speaks none of it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line in narrative topic",
+   "quote": "Rabbi Matya could publicize the cure despite swearing not to reveal it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "לא מגלינא הא לעמו ישראל מגלינא"
+   },
+   "problem": "An account of an oath is narrative; the lines state no ruling to put in finalRuling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תניא כוותיה דשמואל"
+   },
+   "problem": "The page never mentions the Rambam or later rulings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 content from the previous amud",
+   "quote": "The Gemara details the signs of rabies (mouth open, saliva dripping, tail hanging, ears flopping, gait off)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "למקטליה בדבר הנזרק תניא כוותיה דשמואל"
+   },
+   "problem": "The signs of a mad dog are listed on 83b. This amud begins with how to kill it and then treats rubbing and biting; it has no symptoms.",
+   "fix": "Describe killing with a thrown object, the dangers of rubbing and biting, and the remedies."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].topicTags[3]"
+   ],
+   "severity": "S2",
+   "rule": "S2 ruling not on the page",
+   "quote": "may be killed even on Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כשהורגין אותו אין הורגין אותו אלא בדבר הנזרק"
+   },
+   "problem": "No line of this amud discusses killing the dog on Shabbat or Yom Kippur; the only rule is how to kill it.",
+   "fix": "When it is killed, it is killed only with a thrown object."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for thirty months",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "תריסר ירחי שתא"
+   },
+   "problem": "The clothes are buried for twelve months.",
+   "fix": "for twelve months"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 and P16",
+   "quote": "The practical difference between Rav and Shmuel is that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כשהורגין אותו אין הורגין אותו אלא בדבר"
+   },
+   "problem": "Rav and the dispute are on 83b, and the bottom line is a derived summary including remedies rather than the baraita's stated rule.",
+   "fix": "Baraita: when a mad dog is killed, it is killed only with a thrown object."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "P16 previous amud content",
+   "quote": "Following Shmuel's view that an evil spirit rests on the mad dog",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תניא כוותיה דשמואל"
+   },
+   "problem": "The view that an evil spirit rests on the dog is stated only on 83b; this amud shows only that a baraita supports Shmuel.",
+   "fix": "Place it as continued from 83b or drop the reason.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah supports this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "לימא מסייע ליה מי שאחזו ירקון"
+   },
+   "problem": "The source with donkey meat and yerakon is a baraita, not a Mishnah.",
+   "fix": "A baraita supports this",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 open question presented as decided",
+   "quote": "The Gemara concludes that the Rabbis' word 'these' excludes a different remedy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא אתרתי דרישא קמייתא ולמעוטי דסיפא"
+   },
+   "problem": "The Gemara offers bloodletting only to deflect the proof, and then rejects the proof from the second baraita that 'these' excludes the first item: it may instead exclude the last (mouth medicine). The amud ends with a new attempt, so nothing is concluded or confirmed, and 'all agree it works' is not stated.",
+   "fix": "The Gemara deflects that 'these' may exclude bloodletting; the second baraita does not prove it, and the discussion continues."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "P3 one side of an open question",
+   "quote": "this ruling reflects the Sages' agreement with Rabbi Matya ben Charash specifically on mouth medicine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ולמעוטי דסיפא"
+   },
+   "problem": "The Sages' agreement is R. Yohanan's claim, which the Gemara is still testing when the amud ends.",
+   "fix": "R. Yohanan says the Sages agree on this; the amud does not settle it. Leave finalRuling empty."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 garbled, group word for individual view",
+   "quote": "not merely his communal minority view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "כמאן כר' מתיא בן חרש"
+   },
+   "problem": "R. Matya's view is an individual view; 'communal minority view' misstates whose it is.",
+   "fix": "not merely his individual view"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר ר\"נ בר"
+   },
+   "problem": "The named speakers are R. Nahman bar Yitzhak and R. Hiyya bar Abba with R. Yohanan.",
+   "fix": "Name them."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תניא כוותיה דשמואל"
+   },
+   "problem": "The step is a baraita.",
+   "fix": "Baraita, then Gemara"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "and the phrase excludes medicine, since it does constitute a remedy.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ומתחיל בפה וגומר בבני מעיים"
+   },
+   "problem": "English does not translate this line.",
+   "fix": "'and it begins in the mouth and ends in the intestines,'"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "that begins in the mouth and ends in the intestines,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "ולמעוטי סם דיש בו משום רפואה"
+   },
+   "problem": "English does not translate this line.",
+   "fix": "'and to exclude medicine, which does have remedial value.'"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "we bloodlet for sronchi on Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מההיא שעתא גלי לה לא נשבעתי"
+   },
+   "problem": "English is that of another line.",
+   "fix": "'from that moment he revealed to her: I did not swear'"
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "from that very moment he revealed to her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מקיזין דם לסרונכי בשבת"
+   },
+   "problem": "English is that of another line.",
+   "fix": "'we let blood for serunkhi on Shabbat, one bitten by a mad dog is fed its liver lobe, one with mouth pain has medicine placed on Shabbat, and the Sages say'"
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "he disagrees with him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "מודה ליה"
+   },
+   "problem": "The Hebrew says he agrees with him.",
+   "fix": "he agrees with him."
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong actor",
+   "quote": "he anoints it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "סכה אותו"
+   },
+   "problem": "The verb is feminine: she (the healer) smears him.",
+   "fix": "she smears him with it",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[22].en"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 mistranslated object",
+   "quote": "'a new fire-pan' - regarding a new pan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "על מר חדש"
+   },
+   "problem": "Mar is a hoe (the vernacular gloss is for a hoe), not a pan, and 'al' here means on; the segment English also says hoe.",
+   "fix": "'on a new hoe', called fossoir",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "a basket of harsana",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "כסא דהרסנא"
+   },
+   "problem": "Kasa is a dish of fish, not a basket.",
+   "fix": "a dish of harsana"
+  },
+  {
+   "id": "F29",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0].lineId",
+    "sugyot[1].argumentFlow[2].sourceRefs[0].lineId",
+    "sugyot[2].argumentFlow[1].sourceRefs[0].lineId",
+    "sugyot[2].argumentFlow[2].sourceRefs[0].lineId",
+    "sugyot[2].argumentFlow[3].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 link to the segment beginning later",
+   "quote": "yoma-084a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מעיקרא מאי עבדא ליה"
+   },
+   "problem": "Several steps link to the segment that starts after most of the step's words.",
+   "fix": "Link the segment holding the quoted words."
+  },
+  {
+   "id": "F30",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084a-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss",
+   "quote": "of the first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אתרתי דרישא קמייתא"
+   },
+   "problem": "The gloss sends 'the first two' to the first baraita, while the second baraita's first two items are under discussion.",
+   "fix": "the first two items of this baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Mishnah text of 83a is not in the packet"
+ ]
+}

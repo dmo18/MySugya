@@ -1,0 +1,27 @@
+{
+ "adjudicatorId": "mc1-63a-x2",
+ "candidateFingerprint": "babeaa116eb983ea72088ab923f48644f995374b61eb9decae4cbc808f3a16b9",
+ "rulings": [
+  {
+   "finding": "mc1-63a-c5/F8",
+   "verdict": "REJECTED",
+   "severity": "S1",
+   "ownerLayer": false,
+   "reason": "Describes only a planted change. On the clean page sugyot[1].argumentFlow[5].speaker reads 'Mishnah (cited by the Gemara)', not 'Gemara', which is the very fix the finding asks for. That label fits the Hebrew: והתנן מחוסר זמן בין בגופו בין בבעלים ואיזהו מחוסר זמן בבעלים הזב והזבה runs on with no new speaker formula, and Rashi takes ואיזהו מחוסר זמן בבעלים הזב as one lemma after והא תנן. במסכת זבחים. Nothing else in the clean field is wrong."
+  },
+  {
+   "finding": "mc1-63a-c5/F14",
+   "verdict": "CONFIRMED",
+   "severity": "S2",
+   "ownerLayer": true,
+   "reason": "The clean English shown on yoma-063a-l21 opens 'The Gemara explains:', but the Hebrew has no Gemara voice there: והתנן מחוסר זמן בין בגופו בין בבעלים ואיזהו מחוסר זמן בבעלים הזב והזבה והיולדת והמצורע continues the cited mishnah straight on to שהקריבו חטאתם ואשמם בחוץ פטורין, and Rashi quotes ואיזהו מחוסר זמן בבעלים הזב והזבה וכו' as the mishnah's own words after והא תנן. במסכת זבחים. Rashi's ואף מצורע לא שנינו במשנה concerns only the word והמצורע and does not make the question Gemara. Wrong layer credited (S2, P10): the error is in Sefaria's unbolded gloss on that segment only; the write-up says Mishnah (cited by the Gemara)."
+  },
+  {
+   "finding": "mc1-63a-c7/F12",
+   "verdict": "CONFIRMED",
+   "severity": "S2",
+   "ownerLayer": true,
+   "reason": "Same defect as c5/F14, present in the clean page: 'The Gemara explains: And what is an offering that is lacking time due to its owners?' credits the Gemara for words of the mishnah. והתנן מחוסר זמן בין בגופו בין בבעלים ואיזהו מחוסר זמן בבעלים has no opening formula between the citation and the question, the list runs on into שהקריבו חטאתם ואשמם בחוץ פטורין, and Rashi's lemma ואיזהו מחוסר זמן בבעלים הזב follows his מחוסר זמן lemma within the mishnah. Wrong layer credited (S2, P10); the words are Sefaria's English on yoma-063a-l21 (not a project correction) and the write-up is right, so it is owner layer."
+  }
+ ]
+}

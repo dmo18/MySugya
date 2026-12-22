@@ -1,0 +1,1272 @@
+{
+ "reviewId": "mc1-76b-d1",
+ "daf": "76b",
+ "pageReading": "Line 1: 'liable' ends the 76a baraita on entering the Temple after fig, honey or milk. 1-2: rather, shekhar is learned from shekhar of the nazir: wine there, wine here. 2-4: is tirosh wine? A baraita says one who vows off tirosh is forbidden sweet foods and permitted wine. 4-8: verses are brought that tirosh is wine; the first two are deflected (what comes from tirosh, the grapes), the third (Hosea) is not. 8-10: all agree tirosh is wine; vows follow common speech. 10-13: Gemara: yayin brings wailing, tirosh makes one who indulges poor. 13-14: Rav Kahana: tirash/tirosh, poor or head. 15-17: Rava: gladdens or desolates; wine and scents made me clever. 17-22: source that bathing and anointing are called affliction: Daniel 10:3; Rav Yehuda son of Rav Shmuel bar Sheilat explains pleasant bread as pure wheat bread. 22-27: it counts as affliction from Daniel 10:12. 27-31: bathing: Rav Zutra son of Rabbi Toviya from Psalms 109:18; perhaps drinking? No, like oil, from outside. 31-34: but the Mishnah uses the verse the other way, anointing is like drinking. 34-36: Rav Ashi: bathing from Daniel's own verse 'I did not anoint at all'. 36-41: Gemara: what is 'I have come due to your words'? Ezekiel 8:11 and 8:3, cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction and subject of the derivation",
+   "quote": "Yom Kippur's drinking prohibition applies to all liquids (via gezerah shavah from nazir)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "The shekhar analogy to the nazir shows only that shekhar means wine. It says nothing about all liquids, and shekhar is not a Yom Kippur word; the opening closes the 76a proof that drinking is called eating.",
+   "fix": "The Gemara learns from the nazir that 'shekhar' means wine"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a word that spells either wealth or poverty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "זכה נעשה ראש לא זכה נעשה רש"
+   },
+   "problem": "Rav Kahana says he becomes a head (rosh) or poor (rash). Rashi explains head as a heart opened in wisdom, not wealth.",
+   "fix": "a word read as either becoming a head (rosh) or becoming poor (rash)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; contradicts the vow rule",
+   "quote": "New wine (grape juice at various stages of fermentation); the Gemara identifies it with wine generally.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ובנדרים הלך אחר לשון בני אדם"
+   },
+   "problem": "The page never defines tirosh by stages of fermentation. It concludes that tirosh is wine in Scripture, while in vows, by common speech, it means sweet fruit and not wine.",
+   "fix": "In Scripture, wine; in the everyday speech that governs vows, sweet fruit such as grapes, not wine.",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "1-13",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "זכה משמחו לא זכה משממו"
+   },
+   "problem": "The range ends at line 13, but Rav Kahana's and Rava's teachings run to line 17. The last segment starts on line 13, so this is a coordinate point.",
+   "fix": "End the range at line 17.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject",
+   "quote": "the YK drinking prohibition scope",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "The topic does not discuss the scope of a Yom Kippur drinking prohibition. It asks what shekhar and tirosh mean.",
+   "fix": "What 'shekhar' and 'tirosh' mean: are they wine?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Does the Yom Kippur prohibition apply to all beverages or only wine?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ותירוש חמרא הוא"
+   },
+   "problem": "This question is never raised on these lines. The question asked is whether tirosh is wine.",
+   "fix": "Is tirosh wine, and if so why does one who vows off tirosh remain permitted wine?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong case linked",
+   "quote": "Linking Yom Kippur to the Nazir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "יליף שכר שכר מנזיר"
+   },
+   "problem": "The analogy links the word shekhar in another verse with shekhar of the nazir. No Yom Kippur verse contains shekhar.",
+   "fix": "Shekhar and Tirosh: Are They Wine?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "The word 'sheikhar' in the YK verse is a hook, not a scope limit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "No Yom Kippur verse has shekhar, and the analogy fixes the meaning of the word as wine; it is not a hook for a wider prohibition.",
+   "fix": "The analogy defines the word: shekhar here means wine, as it does for the nazir."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "the shared word imports the nazir's full prohibition into YK",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "Only the meaning wine is transferred, not the nazir's prohibition, and not into Yom Kippur.",
+   "fix": "Shekhar there is wine, so shekhar here is wine."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 false premise",
+   "quote": "Why does the Yom Kippur verse use the word 'sheikhar' (strong drink) if the prohibition covers all liquids?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "יליף שכר שכר מנזיר"
+   },
+   "problem": "The Yom Kippur verse does not use shekhar and the page does not say so.",
+   "fix": "How do we know that shekhar means wine and not another intoxicating food?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "the gezerah shavah that extends the prohibition to all drinking via the nazir's prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "The analogy narrows shekhar to wine; it does not extend anything to all drinking. The real tension is between verses where tirosh is wine and the vow baraita where it is not.",
+   "fix": "Between the baraita on vows, where tirosh is not wine, and the verses, where it is."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "imports the nazir's total prohibition on all drink into YK, expanding far beyond the literal meaning of sheikhar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "The nazir's shekhar is said to be wine, not all drink, and the result is that shekhar here is wine. Nothing is expanded and Yom Kippur is not the target.",
+   "fix": "Shekhar means wine as with the nazir; tirosh too is wine in Scripture, while vows follow common speech."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; general rule not stated",
+   "quote": "A gezerah shavah uses a shared word as a legal hook to import the full framework of one context into another; the word need not define the scope of the prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "The page draws no such rule. Here the analogy does exactly the opposite: it defines what the word means.",
+   "fix": "A word can mean one thing in Scripture and another in common speech; vows follow common speech."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "Students may think 'sheikhar' limits the prohibition to strong drink; the gezerah shavah mechanism is what matters, not the word's literal meaning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "The analogy is entirely about the word's meaning: it is wine.",
+   "fix": "Students may think the vow baraita proves tirosh is not wine; it only shows how people speak."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong case",
+   "quote": "Liable for drinking on YK",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "משום שכר אל תשת"
+   },
+   "problem": "'Liable' ends the baraita about one who ate fig or drank honey or milk and entered the Temple. Rashi ties it to 'drink no strong drink' (Leviticus 10), not to Yom Kippur.",
+   "fix": "Liable for entering the Temple after such food or drink"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and wrong content",
+   "quote": "'Sheikhar' in the Mishnah establishes a drinking prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "משום שכר אל תשת"
+   },
+   "problem": "Shekhar is a word of the verse (Leviticus 10), not of a Mishnah, and the line is the end of a baraita holding him liable under that verse.",
+   "fix": "The baraita ends: he is liable, under the verse 'drink no strong drink'"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "חייב"
+   },
+   "problem": "The word is the end of the baraita introduced by דתניא on the previous amud, not the Gemara's own statement.",
+   "fix": "Baraita (continued from 76a)",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong term and wrong case",
+   "quote": "Tirosh = wine on Yom Kippur as for the nazir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "יליף שכר שכר מנזיר"
+   },
+   "problem": "The word derived from the nazir is shekhar, not tirosh, and the subject is not Yom Kippur.",
+   "fix": "Shekhar here means wine, as shekhar of the nazir means wine"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "only new wine permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אסור בכל מיני מתיקה ומותר ביין"
+   },
+   "problem": "The baraita forbids all kinds of sweet foods and permits wine. It says nothing about only new wine being permitted.",
+   "fix": "One who vows off tirosh is forbidden all sweet foods but permitted wine"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation of the baraita",
+   "quote": "Tirosh = new wine, not fully fermented",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אסור בכל מיני מתיקה ומותר ביין"
+   },
+   "problem": "In the baraita tirosh means sweet foods (Rashi: fruits, apples, grapes), not partly fermented wine.",
+   "fix": "In vows, tirosh = sweet foods, not wine"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "is also tirosh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ולעולם אין היין נקרא תירוש אלא הענבים"
+   },
+   "problem": "The reply says the opposite: the verse speaks of something that comes from tirosh, so tirosh is the grapes and the wine itself is not called tirosh.",
+   "fix": "The verse means the wine that comes from tirosh; tirosh itself is the grapes"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the conclusion",
+   "quote": "in general",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "עלמא תירוש חמרא הוא ובנדרים הלך אחר לשון בני אדם"
+   },
+   "problem": "Tirosh is wine in Scripture. In general (everyday) usage it is not: Rashi says people do not call wine tirosh, which is why the vower may drink wine. The step hides this key distinction.",
+   "fix": "In Scripture tirosh is wine; vows follow common speech, where it is not"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ואמאי קרי ליה יין"
+   },
+   "problem": "This is the Gemara's own question and answer in Aramaic, with no baraita formula.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by these lines",
+   "quote": "wealth",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שכל המתגרה בו נעשה רש"
+   },
+   "problem": "These lines say only that whoever indulges in it becomes poor. The merit distinction is Rav Kahana's next statement, and there the good outcome is becoming a head, not wealth.",
+   "fix": "Yayin brings wailing to the world; tirosh makes whoever indulges in it poor (rash)"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "(vai)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "שמביא יללה"
+   },
+   "problem": "The printed word is yelalah (wailing); 'vai' is not on the page.",
+   "fix": "wailing (yelalah)"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "read with vav (tirosh=inherit)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "זכה נעשה ראש"
+   },
+   "problem": "Rav Kahana explains the reading tirosh as rosh, head. Inheriting is not mentioned.",
+   "fix": "Written tirash: without merit he becomes poor (rash); read tirosh: with merit he becomes a head (rosh)"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Tirash vs tirosh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ישמח זכה משמחו לא זכה משממו"
+   },
+   "problem": "No step gives Rava's parallel reading (gladdens or desolates) or his saying on wine and scents.",
+   "fix": "Add a step for Rava."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "tirosh means inheritance if used meritoriously, poverty if not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "זכה נעשה ראש לא זכה נעשה רש"
+   },
+   "problem": "The good outcome is becoming a head, not inheritance.",
+   "fix": "yayin brings wailing; tirosh makes one a head (rosh) with merit, poor (rash) without"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; also P3",
+   "quote": "YK drinking prohibition extends to all beverages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "להלן יין אף כאן יין"
+   },
+   "problem": "The lines contain no ruling on Yom Kippur drinks; they say shekhar means wine. The topic's only practical rule is that vows follow common speech.",
+   "fix": "Leave empty, or: in vows, follow common speech, so one who vows off tirosh may drink wine."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; also P3",
+   "quote": "with its dual potential for wealth or poverty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "זכה נעשה ראש לא זכה נעשה רש"
+   },
+   "problem": "The pair is head or poor, not wealth or poverty, and it is a homily, not a ruling.",
+   "fix": "Remove."
+  },
+  {
+   "id": "F31",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "vilnaLine 2",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "הנודר מן התירוש אסור"
+   },
+   "problem": "The baraita stands on lines 3 to 4; the link gives the segment's first line.",
+   "fix": "vilnaLine 3"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+   },
+   "problem": "The Rambam is nowhere on the page and no ruling of his is cited.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "it reclassifies anointing from luxury to genuine bodily need",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ומנא לן דחשיב כעינוי"
+   },
+   "problem": "The page never speaks of luxury or bodily need. The proof is that Daniel's abstaining is called 'to afflict yourself' in Daniel 10:12.",
+   "fix": "Daniel's not anointing is counted as affliction because the angel calls what he did afflicting himself."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the verse",
+   "quote": "Daniel abstained from bread, water, and anointing - four items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ובשר ויין לא בא אל פי"
+   },
+   "problem": "The verse lists pleasant bread, meat, wine and anointing. Water is not in it, and three items are named as four.",
+   "fix": "Daniel abstained from pleasant bread, meat, wine and anointing, and this was called affliction."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 misstates the structure",
+   "quote": "multiple proofs to establish that abstaining from anointing counts as inui",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אשכחן סיכה רחיצה מנא לן"
+   },
+   "problem": "Anointing has one proof, in two linked verses of Daniel. The further proofs are for bathing.",
+   "fix": "How do Daniel's words show that not anointing is affliction, and where is bathing learned from?",
+   "doubt": true
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "anointing is a luxury (not a need, so abstaining from it should not count as affliction)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+   },
+   "problem": "The Gemara asks only for a source. It never argues that anointing is a luxury.",
+   "fix": "The Gemara needs a verse that calls abstaining from bathing and anointing affliction."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the verse",
+   "quote": "Daniel's text groups bread, water, and anointing together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ובשר ויין לא בא אל פי"
+   },
+   "problem": "The verse has bread, meat, wine and anointing, not water.",
+   "fix": "Daniel lists pleasant bread, meat, wine and anointing, and the angel calls this afflicting himself."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "This grouping elevates anointing from luxury to genuine need.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "להבין ולהתענות לפני אלהיך"
+   },
+   "problem": "The proof rests on the word 'to afflict yourself', not on grouping or on need.",
+   "fix": "The angel's words 'to afflict yourself' show it is affliction."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "When a verse groups multiple abstentions together as a single act of self-deprivation, each item in the group gains the halakhic status of affliction, even items that seem like luxuries.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ומנא לן דחשיב כעינוי"
+   },
+   "problem": "The Gemara states no rule about grouping. It cites a second verse that calls Daniel's conduct affliction.",
+   "fix": "Not anointing counts as affliction because Scripture calls Daniel's abstaining affliction."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+   },
+   "problem": "Nothing here deals with doubts or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "the Gemara needs multiple proofs because bathing and anointing seem like luxuries rather than necessities",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "והא תנא איפכא קא נסיב לה"
+   },
+   "problem": "The second proof for bathing comes because the first was refuted from a Mishnah that reads the verse the other way, not because these are luxuries.",
+   "fix": "A second source for bathing is needed because Rav Zutra's proof is challenged from a Mishnah."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the verse",
+   "quote": "Daniel abstained from bread, water, and anointing - inuy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ובשר ויין לא בא אל פי"
+   },
+   "problem": "Water is not in Daniel's list; meat and wine are.",
+   "fix": "Daniel abstained from pleasant bread, meat, wine and anointing, and this is called affliction"
+  },
+  {
+   "id": "F43",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-076b-l22, vilnaLine 22",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "וסוך לא סכתי"
+   },
+   "problem": "The step states Daniel's abstentions, which stand on lines 18 to 20 (segment l17). The link goes only to the segment with the angel's reply.",
+   "fix": "Link segment yoma-076b-l17, line 18, and keep l22 for 'to afflict yourself'.",
+   "doubt": true
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source and wrong speaker for the derivation",
+   "quote": "Daniel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר קרא ותבא כמים בקרבו וכשמן בעצמותיו"
+   },
+   "problem": "Rav Zutra derives bathing from Psalms 109:18, 'like water in his innards and like oil in his bones'. The derivation from Daniel's verse is Rav Ashi's, on lines 35 to 36.",
+   "fix": "Bathing derived from 'like water in his innards': water, like oil, from outside"
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "mourner",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "זכר לדבר שנאמר ותבא כמים בקרבו וכשמן בעצמותיו"
+   },
+   "problem": "No mourner is mentioned. The tanna finds a hint in Psalms 109:18 that anointing is like drinking on Yom Kippur; it is cited as an objection to Rav Zutra.",
+   "fix": "The tanna uses the verse the other way: anointing is like drinking, a hint and not a proof"
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "קא נסיב לה דתנן"
+   },
+   "problem": "The source is introduced by דתנן, so it is a Mishnah.",
+   "fix": "Mishnah, cited by the Gemara"
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Zutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "מאי ואני באתי בדבריך"
+   },
+   "problem": "The question and answer are the Gemara's, with no named speaker. Rav Zutra spoke only on lines 27 to 29.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading omission: accepted answer missing",
+   "quote": "Bathing derived from same Daniel verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רב אשי רחיצה מגופיה דקרא"
+   },
+   "problem": "Rav Ashi, who gives the answer after Rav Zutra's proof is challenged, is never named, and his derivation is given to Rav Zutra.",
+   "fix": "Add a step: Rav Ashi derives bathing from 'neither did I anoint myself at all'.",
+   "doubt": true
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 misquoted verse",
+   "quote": "'bread of affliction I did not eat, water I did not drink, and anointing I did not anoint'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לחם חמודות לא אכלתי"
+   },
+   "problem": "The verse says pleasant bread, the opposite of bread of affliction, then meat and wine. Water is not mentioned.",
+   "fix": "'Pleasant bread I did not eat, meat and wine did not enter my mouth, and I did not anoint myself at all'"
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew; also P3",
+   "quote": "or from the mourner parallel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+   },
+   "problem": "There is no mourner parallel. The other proof offered for bathing is Psalms 109:18, and it is challenged.",
+   "fix": "Remove."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling derived by the write-up",
+   "quote": "Bathing and anointing are Yom Kippur prohibitions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+   },
+   "problem": "The lines look for a source that these are called affliction; they do not state a ruling in so many words.",
+   "fix": "Leave empty.",
+   "doubt": true
+  },
+  {
+   "id": "F52",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "17-36",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "עומד בתוכם עומדים לפניהם"
+   },
+   "problem": "The last segment runs to the foot of the amud (line 41) while the range ends at its first line.",
+   "fix": "End the range at line 41.",
+   "doubt": true
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].type",
+    "sugyot[1].argumentFlow[0].type",
+    "sugyot[1].argumentFlow[3].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מנא לן דאיקרי עינוי"
+   },
+   "problem": "Every step is typed 'ruling', though these are a challenge, a question and an objection.",
+   "fix": "Use challenge or question types."
+  },
+  {
+   "id": "F54",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "anointing, we derive it from an extension of the language, 'and anointing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בענבים ומותר ביין בן ארבעים"
+   },
+   "problem": "This is the English of Rashi line 37. Line 3 speaks of grapes, forty-day-old wine and the verse on maidens.",
+   "fix": "with grapes. 'But permitted with wine' - forty days old. 'And new wine makes maidens speak' - this is"
+  },
+  {
+   "id": "F55",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "with grapes. 'But permitted with wine' - forty days old. 'And new wine makes maidens speak' - this is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "סיכה נפקא לן מריבויא דלישנא"
+   },
+   "problem": "This is the English of Rashi line 3. Line 37 says anointing is derived from the extra wording.",
+   "fix": "anointing, we derive it from an extension of the language, 'and anointing"
+  },
+  {
+   "id": "F56",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "and punishment comes into the world; 'yayin' is a term",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אשר ינובב בתולות ותירוש יקביך"
+   },
+   "problem": "This is the English of Rashi line 19.",
+   "fix": "that makes maidens speak. 'And your vats will overflow"
+  },
+  {
+   "id": "F57",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "that makes maidens speak. 'And your vats will overflow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ופורענות באה לעולם יין לשון"
+   },
+   "problem": "This is the English of Rashi line 7.",
+   "fix": "and punishment comes into the world; 'yayin' is a term"
+  },
+  {
+   "id": "F58",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "therefore it is forbidden with wine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לכך מותר ביין"
+   },
+   "problem": "Rashi says he is permitted wine.",
+   "fix": "therefore he is permitted wine"
+  },
+  {
+   "id": "F59",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "yishmam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כתיב ישמח"
+   },
+   "problem": "The printed word is ישמח with a shin (yishamach), not yishmam.",
+   "fix": "'It is written yishamach' - with a shin, a term",
+   "doubt": true
+  },
+  {
+   "id": "F60",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "'The clear-sighted'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "פקחין פקחוני עשאוני פקח"
+   },
+   "problem": "Rashi explains the word as a verb, 'they made me clear-sighted'; the heading gives it as a noun for people.",
+   "fix": "'Made me clear-sighted' - they opened me up, they made me clear-sighted.",
+   "doubt": true
+  },
+  {
+   "id": "F61",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "for regarding Daniel, concerning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "דדניאל דגבי"
+   },
+   "problem": "דדניאל belongs to the verse ('the verse itself, that of Daniel'); a new clause starts at דגבי.",
+   "fix": "'bathing is derived from the verse itself' - that of Daniel, for concerning"
+  },
+  {
+   "id": "F62",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 person",
+   "quote": "when was I expelled from within it, that I needed to enter?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "מתי נגרש מתוכו שהוצרך ליכנס"
+   },
+   "problem": "The verbs are third person: when was he (the angel) expelled, that he needed to enter. The same figure is meant.",
+   "fix": "- when was he expelled from within it, that he needed to enter?",
+   "doubt": true
+  },
+  {
+   "id": "F63",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-076b-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong verse citation in the gloss",
+   "quote": "which Rashi (on Job 2:5) explains as lament",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "תאניה ויללה"
+   },
+   "problem": "The phrase ta'aniya va'aniya is in Lamentations 2:5 (and Isaiah 29:2), not Job 2:5, which has no such words.",
+   "fix": "which Rashi (on Lamentations 2:5) explains as lament",
+   "doubt": true
+  },
+  {
+   "id": "F64",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-076b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "tempts the heart and mouth of the drinker, even of virgins, who are modest and reticent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לגלות סתרי לבו האטומים כבתולה"
+   },
+   "problem": "Rashi reads the maiden as an image: wine makes a person reveal the secrets of the heart, sealed like a maiden. The gloss speaks of actual virgins.",
+   "fix": "wine makes a person reveal the secrets of the heart, sealed like a maiden",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Verse references were checked from memory, since no outside source may be opened.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

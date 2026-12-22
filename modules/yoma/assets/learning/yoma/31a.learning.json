@@ -1,26 +1,41 @@
 {
  "daf": "31a",
  "canonicalRef": "Yoma 31a",
- "summary": "The Gemara continues analyzing the Temple immersion: do interpositions (chatzitzot) invalidate this pre-service immersion? Does partial body entry count? These questions apply differently to Ben Zoma and Rabbi Yehuda and their respective Rabbinic frameworks. The Mishna then states that the High Priest immerses and sanctifies five times and ten times on Yom Kippur, and the Gemara begins examining the immersion chamber's height.",
+ "summary": "The amud opens with a question of Abaye (continued from 30b): does an interposition invalidate this immersion? Rashi: the question is according to R. Yehuda. Rav Yosef answers that all that the Sages instituted, they instituted on the model of Torah law. Abaye then asks him whether partial entry is called entry, and Rav Yosef answers from the thumbs, which are partial entry, and from the baraita that a leper immerses and stands at the Gate of Nicanor. A question is then raised: what if one makes a long knife and slaughters? Rashi: he stands outside the courtyard and reaches his hand inside, to exempt himself from immersion. It is asked both according to Ben Zoma and according to the Rabbis who disagree with R. Yehuda, and it stands unresolved (teiku). The next topic is the High Priest's five immersions and ten sanctifications. A baraita says that all are in the sacred area, in the Hall of Parva, except the first, which was in the non-sacred area on top of the Water Gate, beside his chamber. Abaye infers that Ein Eitam is twenty-three cubits higher than the courtyard floor. The support is a mishnah that the entrances were twenty cubits high, and a baraita that the water needed for immersion is one cubit by one cubit by a height of three cubits.",
  "review": {
   "status": "enriched",
   "version": "10.63"
  },
  "glossary": [
   {
-   "he": "חֲצִיצָה",
-   "translit": "chatzitza",
-   "en": "Interposition; anything between the body and the immersion water that could invalidate the tevila."
+   "he": "חוֹצֵץ",
+   "translit": "chotzetz",
+   "en": "Interposes; the amud opens by asking whether something interposes in this immersion. Rashi: whether an interposition (chatzitza) invalidates it like other immersions."
   },
   {
-   "he": "קִדּוּשׁ",
-   "translit": "kiddush",
-   "en": "Sanctification; the priestly washing of hands and feet from the Temple basin (kiyor) required before service."
+   "he": "בִּיאָה בְּמִקְצָת",
+   "translit": "bi'ah bemiktzat",
+   "en": "Partial entry; Rashi's case is one who comes to put one of his limbs into the courtyard."
   },
   {
-   "he": "כִּיּוֹר",
-   "translit": "kiyor",
-   "en": "Basin (laver); the bronze vessel in the Temple courtyard from which priests sanctified their hands and feet."
+   "he": "תֵּיקוּ",
+   "translit": "teiku",
+   "en": "Let it stand; said here of the question about the long knife, which is left unresolved."
+  },
+  {
+   "he": "קִידּוּשִׁין",
+   "translit": "kiddushin",
+   "en": "Sanctifications; here the ten that the High Priest performs on that day. The English shown explains them as sanctifying his hands and feet."
+  },
+  {
+   "he": "בֵּית הַפַּרְוָה",
+   "translit": "Beit HaParva",
+   "en": "The Hall of Parva, in the sacred area; the baraita places all there except the first immersion."
+  },
+  {
+   "he": "עֵין עֵיטָם",
+   "translit": "Ein Eitam",
+   "en": "A spring. Rashi: a water channel came from it to the immersion place of the Water Gate. Abaye: it is twenty-three cubits higher than the courtyard floor."
   }
  ],
  "rashiTranslations": [
@@ -294,7 +309,7 @@
    "id": "yoma-031a-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 10
+    "endVilnaLine": 14
    },
    "lines": [
     {
@@ -321,112 +336,290 @@
     "Yoma.31a.4"
    ],
    "display": {
-    "whats": "Do interpositions (chatzitzot) invalidate the pre-service immersion? Does partial body entry count? These dilemmas apply differently depending on whether one follows Ben Zoma (biblical immersion) or Rabbi Yehuda (rabbinic).",
-    "hint": "If the immersion is biblical, the standard mikveh rules apply (including chatzitzot). If rabbinic, perhaps the rabbis were lenient about such technicalities.",
-    "title": "Two unresolved immersion dilemmas: interpositions and partial entry"
+    "whats": "Abaye's question (continued from 30b): does something interpose in this immersion or not? Rav Yosef: all that the Sages instituted, they instituted on the model of Torah law. Abaye asks him: is partial entry called entry? Rav Yosef: the thumbs prove it, for they are partial entry, and a baraita teaches that a leper immerses and stands at the Gate of Nicanor. Then a question is raised: what if one makes a long knife and slaughters? Rashi: he stands outside the courtyard and reaches his hand inside, to exempt himself from immersion. According to Ben Zoma, perhaps only one who goes inside must immerse, or perhaps one outside must too, since he may come to be drawn in. According to the Rabbis who disagree with R. Yehuda, perhaps they waived immersion only where no service is done, or perhaps there is no difference. Teiku.",
+    "hint": "Can one avoid the immersion by standing outside the courtyard and slaughtering with a long knife?",
+    "title": "Interposition, partial entry, and slaughtering from outside with a long knife"
    },
    "learning": {
-    "ahaMoment": "The status of the pre-service immersion (biblical vs rabbinic) affects not just whether it can be skipped but how strictly it must be performed - interpositions, partial entry, and other technicalities all depend on this underlying question.",
-    "memoryAnchor": "Biblical immersion = all mikveh rules apply. Rabbinic immersion = maybe lighter standards. The dilemma is left unresolved.",
-    "learnerQuestion": "If a chatzitza blocks part of the priest's body, or if he only partially enters the immersion chamber, does the pre-service immersion still count?",
-    "coreTension": "The two dilemmas only make sense once daf 30b established that the pre-service immersion's validity might depend on whether it is biblical (Ben Zoma) or rabbinic (R. Yehuda): a chatzitza or partial entry would clearly invalidate a biblical immersion, but it is unclear whether the rabbis who made it a precaution insisted on the same strict mikveh standards.",
-    "coreMove": "Abaye frames both dilemmas through the lens of the Ben Zoma/R. Yehuda dispute, asking whether a precautionary rabbinic immersion must follow the same chatzitza and full-entry rules as a biblical one - and the Gemara leaves both questions unresolved (teiku).",
+    "learnerQuestion": "Does an interposition invalidate this immersion, does partial entry count as entry, and must one immerse if he slaughters with a long knife from outside the courtyard?",
+    "coreTension": "One who slaughters with a long knife stands outside, but he is doing a service. According to Ben Zoma the doubt is about standing outside; according to the Rabbis who disagree with R. Yehuda the doubt is about doing a service.",
+    "coreMove": "Rav Yosef answers the first two questions: what the Sages instituted follows the model of Torah law, and the thumbs prove that partial entry is called entry. The question of the long knife is then asked twice. Ben Zoma: does he require immersion only for inside, or also for outside, since one may come to be drawn in? The Rabbis: did they waive immersion only where no service is done, or is there no difference?",
+    "resolution": "Rav Yosef answers the questions of interposition and of partial entry. The question of the long knife stands unresolved (teiku).",
     "takeaway": {
      "type": "open_question",
-     "text": "Some halachic dilemmas in the Gemara are left formally unresolved (teiku) precisely because the underlying obligation's status (biblical vs. rabbinic) is itself disputed; downstream questions about how strictly to apply standard mikveh rules to it can remain open as well."
+     "text": "Rav Yosef answers that this immersion follows the model of Torah law and that partial entry is called entry; whether one who slaughters with a long knife from outside must immerse is left as teiku."
     },
-    "learningBlocker": "It's tempting to assume an unresolved teiku means the question doesn't matter practically, but here it bears directly on whether a priest with a chatzitza, or one who enters the chamber only partway, has performed a valid pre-service immersion at all."
+    "ahaMoment": "The same case is doubtful for opposite reasons. For Ben Zoma, who requires immersion, standing outside may be a reason not to require it; for the Rabbis who disagree with R. Yehuda, doing a service may be a reason to require it.",
+    "learningBlocker": "Learners may take the teiku as covering all three questions. It is said only of the long knife; Rav Yosef answers the other two.",
+    "memoryAnchor": "Interposition: like Torah law. Partial entry: the thumbs prove it. Long knife: teiku."
    },
    "argumentFlow": [
     {
      "id": "yoma-031a-l01",
      "type": "question",
-     "label": "Chatzitza in pre-service immersion?",
-     "text": "Does a standard interposition between the body and the water invalidate the pre-service immersion?",
+     "label": "Abaye (continued from 30b): does it interpose?",
+     "text": "Abaye's (continued from 30b) question ends: does it interpose or does it not interpose? Rashi: according to R. Yehuda, does an interposition invalidate this immersion like other immersions, or perhaps not, since it comes only to remind him of old impurity and not to purify him?",
      "sourceRefs": [
-      "Yoma.31a.1"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l01",
+       "vilnaLine": 1
+      }
      ]
     },
     {
-     "id": "yoma-031a-l03",
-     "type": "question",
-     "label": "Ben Zoma's framework",
-     "text": "Raise the dilemma according to Ben Zoma (biblical): if biblical, standard mikveh rules apply - but do they?",
+     "id": "yoma-031a-l01b",
+     "type": "answer",
+     "label": "Rav Yosef: on the model of Torah law",
+     "text": "He said to him: all that the Sages instituted, they instituted on the model of Torah law (כעין דאורייתא תקון).",
      "sourceRefs": [
-      "Yoma.31a.2"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l01",
+       "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l01",
+       "vilnaLine": 2
+      }
      ]
     },
     {
-     "id": "yoma-031a-l05",
+     "id": "yoma-031a-l02",
      "type": "question",
-     "label": "Partial body entry?",
-     "text": "Similarly: does partial body entry into the immersion chamber count as a valid immersion?",
+     "label": "Abaye: is partial entry called entry?",
+     "text": "Abaye said to Rav Yosef: partial entry, is it called entry or not? Rashi: regarding this immersion, so that he must immerse if he comes to put one of his limbs into the courtyard.",
      "sourceRefs": [
-      "Yoma.31a.3"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l02",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l02",
+       "vilnaLine": 3
+      }
+     ]
+    },
+    {
+     "id": "yoma-031a-l04",
+     "type": "answer",
+     "label": "Rav Yosef: the thumbs prove it",
+     "text": "He said to him: the thumbs prove it, for they are partial entry, and it was taught in a baraita: a leper immerses and stands at the Gate of Nicanor.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l02",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l02",
+       "vilnaLine": 5
+      }
+     ]
+    },
+    {
+     "id": "yoma-031a-l06",
+     "type": "question",
+     "label": "A question is raised: a long knife",
+     "text": "A question was raised before them: what if one makes a long knife and slaughters? Rashi: to exempt himself from immersion he stands outside the courtyard, reaches his hand inside and slaughters. Is he exempt in this way, or does he need immersion? The validity of the offering is not in question.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l02",
+       "vilnaLine": 6
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l02",
+       "vilnaLine": 7
+      }
      ]
     },
     {
      "id": "yoma-031a-l08",
-     "type": "question",
-     "label": "Rabbis' framework on chatzitza",
-     "text": "Even according to the Rabbis (who say it is rabbinic): do they apply the chatzitza rules strictly or leniently?",
+     "type": "explanation",
+     "label": "According to Ben Zoma: inside only, or outside too?",
+     "text": "It may be asked according to Ben Zoma: perhaps Ben Zoma requires it only for inside, but for outside not; or perhaps he may come to be drawn in.",
      "sourceRefs": [
-      "Yoma.31a.4"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l07",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l07",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l07",
+       "vilnaLine": 9
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l07",
+       "vilnaLine": 10
+      }
+     ]
+    },
+    {
+     "id": "yoma-031a-l10",
+     "type": "explanation",
+     "label": "According to the Rabbis who disagree with R. Yehuda: does service change it?",
+     "text": "It may be asked according to the Rabbis who disagree with R. Yehuda: perhaps the Rabbis said what they said only there, where he is not doing a service, but not here, where he is doing a service; or perhaps there is no difference. Rashi: these Rabbis said that no person requires immersion.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 10
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 11
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 13
+      }
+     ]
+    },
+    {
+     "id": "yoma-031a-l14a",
+     "type": "question",
+     "label": "Teiku: the question stands",
+     "text": "The question of the long knife stands unresolved (תיקו).",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 14
+      }
      ]
     }
    ],
    "topicTags": [
     "chatzitza",
-    "interposition",
-    "partial entry",
-    "Ben Zoma",
-    "R. Yehuda",
-    "unresolved dilemma",
-    "Temple immersion"
+    "partial-entry",
+    "long-knife",
+    "abaye",
+    "rav-yosef",
+    "ben-zoma",
+    "teiku"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The pre-service immersion definitely follows all standard mikveh rules.",
-     "correction": "These requirements are explicitly left as unresolved dilemmas."
+     "misconception": "Because this immersion was instituted by the Sages, an interposition does not matter in it.",
+     "correction": "Rav Yosef answers that all that the Sages instituted, they instituted on the model of Torah law."
     },
     {
-     "misconception": "A partial immersion would never count.",
-     "correction": "The question of partial body entry is raised and left unresolved."
+     "misconception": "The question whether partial entry is called entry is left unresolved.",
+     "correction": "Rav Yosef answers it: the thumbs prove it, for they are partial entry, and a baraita teaches that a leper immerses and stands at the Gate of Nicanor. Teiku is said only of the long knife."
+    },
+    {
+     "misconception": "The question of the long knife is whether an offering slaughtered from outside is valid.",
+     "correction": "Rashi: the validity of the offering is not in question, since it is valid even if he stood outside and slaughtered. The question is whether he is exempt from immersion."
     }
    ],
    "relatedSugyot": [
     {
      "daf": "30b",
      "sugyaId": "yoma-030b-s01"
-    },
-    {
-     "daf": "31a",
-     "sugyaId": "yoma-031a-s02"
     }
    ],
    "visualizableElements": [
     {
-     "item": "Chatzitza: if biblical - apply full mikveh rules; if rabbinic - perhaps leniency. Both remain unresolved.",
-     "type": "contrast",
-     "label": "Biblical vs rabbinic immersion rules"
+     "item": "A man standing outside the courtyard, reaching his hand inside and slaughtering with a long knife (Rashi's description of the case)",
+     "type": "scene",
+     "label": "The long knife"
+    },
+    {
+     "item": "Three questions and their outcomes: interposition (answered: on the model of Torah law), partial entry (answered: the thumbs prove it), long knife (teiku)",
+     "type": "comparison",
+     "label": "Two answers and a teiku"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Are the questions about interpositions (chatzitzot) and partial entry in the pre-service immersion resolved in the Gemara?",
-     "answer": "No - both dilemmas are left as unresolved questions (teiku), partly because they depend on the unresolved dispute between Ben Zoma and Rabbi Yehuda about the nature of the immersion."
+     "question": "How does Rav Yosef answer the question whether something interposes in this immersion?",
+     "answer": "All that the Sages instituted, they instituted on the model of Torah law.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l01",
+       "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l01",
+       "vilnaLine": 2
+      }
+     ]
+    },
+    {
+     "question": "What does Rav Yosef bring to show that partial entry is called entry?",
+     "answer": "The thumbs, which are partial entry, with the baraita that a leper immerses and stands at the Gate of Nicanor.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l02",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l02",
+       "vilnaLine": 5
+      }
+     ]
+    },
+    {
+     "question": "Why is the long knife a question even according to the Rabbis who disagree with R. Yehuda?",
+     "answer": "Perhaps they spoke only of a case where he is not doing a service, while here he is doing a service; or perhaps there is no difference. It is left as teiku.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 11
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 13
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l10",
+       "vilnaLine": 14
+      }
+     ]
     }
    ],
-   "finalRuling": "Both the chatzitza and partial-entry questions remain unresolved. The underlying dispute (Ben Zoma vs R. Yehuda) controls the analysis but is itself unresolved.",
+   "finalRuling": "",
    "difficulty": "advanced",
    "alternateAngles": [],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "chatzitza (interposition)",
-    "mikveh rules",
-    "Ben Zoma vs R. Yehuda dispute from 30a-30b"
+    "Background from 30b: Abaye says to Rav Yosef that, according to R. Yehuda, who calls it an ancillary immersion (serekh tevila), there is a question about interposition. The question's words 'does it interpose or does it not interpose' stand at the top of 31a (Abaye, continued from 30b).",
+    "Background from 30b: the Gemara says that Ben Zoma and R. Yehuda differ on whether one stands under a positive commandment: according to Ben Zoma he does, according to R. Yehuda he does not.",
+    "Background from 30b: the Rabbis distinguish a leper, who is used to impurity, from other people, who are not."
    ]
   },
   {
@@ -434,7 +627,7 @@
    "id": "yoma-031a-s02",
    "lineRange": {
     "startVilnaLine": 14,
-    "endVilnaLine": 20
+    "endVilnaLine": 25
    },
    "lines": [
     {
@@ -451,61 +644,152 @@
     "Yoma.31a.6"
    ],
    "display": {
-    "whats": "The Mishna: the High Priest immerses five times and sanctifies (kiddush yadayim veraglayim) ten times on Yom Kippur. The immersion chamber was above the Water Gate, so the gate height determines the chamber's minimum height.",
-    "hint": "Five immersions, each accompanied by two sanctifications (before undressing and after dressing), gives ten total sanctifications.",
-    "title": "The Mishna's count: five immersions, ten sanctifications"
+    "whats": "A baraita: the High Priest immerses five immersions and sanctifies ten sanctifications on that day (Yom Kippur), all in the sacred area, in the Hall of Parva, except the first, which was in the non-sacred area on top of the Water Gate, beside his chamber. Abaye: learn from this that Ein Eitam is twenty-three cubits higher than the courtyard floor. A mishnah gives the entrances as twenty cubits high and ten wide, except that of the Entrance Hall, and a baraita gives the water needed as one cubit by one cubit by a height of three cubits, which the Sages measured as forty se'ah. Rashi: twenty-three is the height of the Water Gate with a vessel of three cubits on top of it, and water cannot rise to a place higher than its source.",
+    "hint": "What does the place of the High Priest's first immersion show about the height of Ein Eitam?",
+    "title": "Five immersions, ten sanctifications, and the height of Ein Eitam"
    },
    "learning": {
-    "ahaMoment": "Ten sanctifications from five immersions: each immersion is accompanied by two sanctifications - one before undressing (before the garment change) and one after dressing (before beginning the new service). Five changes of garments = five immersions = ten total sanctifications.",
-    "memoryAnchor": "5 immersions x 2 sanctifications = 10 sanctifications. Each garment change requires: sanctify, undress, immerse, dress, sanctify.",
-    "learnerQuestion": "Why does the High Priest immerse five times and sanctify his hands and feet ten times over the course of Yom Kippur?",
-    "coreTension": "The Mishna asserts specific numbers - five immersions, ten sanctifications - without yet explaining why; the Gemara must establish both the geometry of where these immersions happened (the chamber above the Water Gate) and, in the sugyot that follow, the textual basis for the numbers themselves.",
-    "coreMove": "The Gemara opens its explanation with an architectural detail: the immersion chamber stood above the twenty-cubit Water Gate, making the chamber itself at least twenty-three cubits above ground - a feature it needs to account for in describing the High Priest's movement through the Temple precincts.",
+    "learnerQuestion": "Where did the five immersions take place, and how does Abaye learn from this how high Ein Eitam is?",
+    "coreTension": "The baraita speaks only of places: the first immersion was on top of the Water Gate and the rest in the Hall of Parva. Abaye draws from it a measure that it does not state, the height of Ein Eitam above the courtyard floor.",
+    "coreMove": "The support for Abaye joins two sources: a mishnah that the entrances were twenty cubits high, and a baraita that the water needed is one cubit by one cubit by a height of three. Rashi joins them: a gate of twenty cubits with a three-cubit vessel on top reaches twenty-three, and water cannot rise to a place higher than where it springs.",
+    "resolution": "On this amud Abaye's inference is stated with its two supports. The discussion continues on the next amud.",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "The Mishna's headline numbers (five immersions, ten sanctifications) are not arbitrary; the Gemara grounds them first in physical layout and afterward in textual derivation, treating the architecture of the Temple as part of the legal record."
+     "type": "conceptual",
+     "text": "From the first immersion's place on top of the Water Gate, Abaye learns that Ein Eitam is twenty-three cubits higher than the courtyard floor: twenty for the gate and three for the water."
     },
-    "learningBlocker": "A reader can take the 'five immersions, ten sanctifications' figure as a simple count to memorize, missing that the Gemara treats both the physical setting (chamber height) and each individual transition as halachically significant and in need of justification."
+    "ahaMoment": "Rashi supplies the link between the bath and the spring: the water channel to the immersion place of the Water Gate came from Ein Eitam, and water cannot rise higher than its source.",
+    "learningBlocker": "Learners may think all five immersions were in one place. The baraita puts the first in the non-sacred area on top of the Water Gate and the rest in the sacred area, in the Hall of Parva.",
+    "memoryAnchor": "First immersion: on top of the Water Gate. The rest: Hall of Parva. 20 (gate) + 3 (water) = 23 (Ein Eitam)."
    },
    "argumentFlow": [
     {
      "id": "yoma-031a-l14",
      "type": "ruling",
-     "label": "Mishna: 5 immersions, 10 sanctifications",
-     "text": "The High Priest immerses five times and sanctifies his hands and feet ten times on Yom Kippur, all in a sacred area with a linen privacy screen.",
+     "label": "Baraita: the numbers and the places",
+     "text": "The Gemara quotes the words 'five immersions and ten sanctifications he immerses' and brings a baraita: five immersions and ten sanctifications the High Priest immerses and sanctifies on that day, all in the sacred area, in the Hall of Parva, except the first, which was in the non-sacred area on top of the Water Gate, and it was beside his chamber.",
      "sourceRefs": [
-      "Yoma.31a.5"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 14
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 15
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 16
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 17
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 18
+      }
+     ]
+    },
+    {
+     "id": "yoma-031a-l18",
+     "type": "derivation",
+     "label": "Abaye: Ein Eitam is twenty-three cubits higher",
+     "text": "Abaye said: learn from this that Ein Eitam is twenty-three cubits higher than the courtyard floor. Rashi: a water channel comes from it to the immersion place of the Water Gate, and water cannot rise to a place higher than where it springs.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 18
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 19
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 20
+      }
      ]
     },
     {
      "id": "yoma-031a-l20",
-     "type": "premise",
-     "label": "Chamber height explanation",
-     "text": "The immersion chamber was above the Water Gate (twenty cubits tall), requiring the chamber to be at least twenty-three cubits above the ground.",
+     "type": "proof",
+     "label": "Mishnah: entrances twenty cubits high",
+     "text": "As we learned in a mishnah: all the entrances that were there, their height is twenty cubits and their width ten cubits, except that of the Entrance Hall. Rashi: its height was forty and its width twenty.",
      "sourceRefs": [
-      "Yoma.31a.6"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 20
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 21
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 22
+      }
+     ]
+    },
+    {
+     "id": "yoma-031a-l22",
+     "type": "proof",
+     "label": "Baraita: three cubits of water",
+     "text": "And it was taught in a baraita: 'and he shall wash his flesh in water', in the water of a ritual bath; 'all his flesh', water that his whole body goes into. How much is that? One cubit by one cubit by a height of three cubits; and the Sages measured the water of a ritual bath as forty se'ah.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 23
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 24
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 25
+      }
      ]
     }
    ],
    "topicTags": [
-    "High Priest",
-    "Yom Kippur",
-    "five immersions",
-    "ten sanctifications",
-    "immersion chamber",
-    "Water Gate",
-    "linen screen"
+    "high-priest",
+    "five-immersions",
+    "ten-sanctifications",
+    "beit-haparva",
+    "water-gate",
+    "ein-eitam",
+    "mikveh",
+    "abaye"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Ten sanctifications means ten immersions.",
-     "correction": "Five immersions paired with two sanctifications each gives ten total (not ten separate immersions)."
+     "misconception": "All five immersions were in the Hall of Parva.",
+     "correction": "The baraita excepts the first, which was in the non-sacred area on top of the Water Gate."
     },
     {
-     "misconception": "The immersion chamber was at ground level.",
-     "correction": "It was elevated above the Water Gate, placing it well above the Temple courtyard floor."
+     "misconception": "Twenty-three cubits is the height of the Water Gate.",
+     "correction": "It is how much higher Ein Eitam is than the courtyard floor. The entrances were twenty cubits high, and the water adds a height of three cubits."
     }
    ],
    "relatedSugyot": [
@@ -515,40 +799,78 @@
     },
     {
      "daf": "31b",
+     "sugyaId": "yoma-031b-s01"
+    },
+    {
+     "daf": "31b",
      "sugyaId": "yoma-031b-s03"
+    },
+    {
+     "daf": "34b",
+     "sugyaId": "yoma-034b-s03"
     }
    ],
    "visualizableElements": [
     {
-     "item": "Sanctify - undress - immerse - dress - sanctify. Repeated five times for each of the five garment changes.",
-     "type": "sequence",
-     "label": "Five immersion cycle"
+     "item": "The Water Gate, twenty cubits high, with a three-cubit vessel of water on top of it, compared with the spring Ein Eitam at twenty-three cubits above the courtyard floor (as Rashi explains)",
+     "type": "diagram",
+     "label": "Twenty plus three"
     },
     {
-     "item": "Elevated chamber, at least 23 cubits high, with a linen privacy screen for the High Priest",
-     "type": "place",
-     "label": "Immersion chamber above Water Gate"
+     "item": "Places of the immersions: the first on top of the Water Gate (non-sacred area), the rest in the Hall of Parva (sacred area)",
+     "type": "contrast",
+     "label": "Where he immersed"
     }
    ],
    "quizSeeds": [
     {
-     "question": "How many times does the High Priest immerse and sanctify on Yom Kippur?",
-     "answer": "Five immersions and ten sanctifications (two per immersion: one before undressing and one after dressing)."
+     "question": "Where was the High Priest's first immersion, and where were the others?",
+     "answer": "The first was in the non-sacred area, on top of the Water Gate, beside his chamber; the others were in the sacred area, in the Hall of Parva.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 16
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 17
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l14",
+       "vilnaLine": 18
+      }
+     ]
     },
     {
-     "question": "Why was the immersion chamber so high above the ground?",
-     "answer": "It was located above the Water Gate, which was twenty cubits tall, placing the chamber at least twenty-three cubits above ground level."
+     "question": "Which two measures add up to the twenty-three cubits of Ein Eitam?",
+     "answer": "The twenty-cubit height of the entrances (a mishnah) and the three-cubit height of the water needed for immersion (a baraita).",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 21
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 24
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031a-l20",
+       "vilnaLine": 25
+      }
+     ]
     }
    ],
-   "finalRuling": "The High Priest immerses five times and sanctifies ten times on Yom Kippur. The immersion chamber was elevated above the Water Gate.",
+   "finalRuling": "",
    "difficulty": "intro",
    "alternateAngles": [],
    "review": "reviewed",
-   "prerequisiteKnowledge": [
-    "kiddush yadayim veraglayim (sanctification of hands and feet)",
-    "Yom Kippur garment changes",
-    "linen vs golden garments"
-   ]
+   "prerequisiteKnowledge": []
   }
  ]
 }

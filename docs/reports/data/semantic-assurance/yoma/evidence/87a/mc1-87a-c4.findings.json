@@ -1,0 +1,349 @@
+{
+ "reviewId": "mc1-87a-c4",
+ "daf": "87a",
+ "pageReading": "Lines 1-5: continuation of Rava's saying on going out to judgment (speaker named at foot of 86b), the wish to return without sin, the verse Job 20:6-7 at sight of a crowd. 5-8: Rav Zutra carried on shoulders, Proverbs 27:24. 8-17: unnamed exposition of Proverbs 18:5 (Ahab, Moses). 17-26: merit and guilt passed to descendants (Aaron, Canaan). 26-31: one who brings merit or sin to the many, with reasons and verses. 31-33: why the Mishnah doubles 'I will sin and repent' (Rav Huna in name of Rav; 'as though permitted'). 33-35: Yom Kippur clause and Rabbi. 35-38: Rav Yosef bar Chavu to Rabbi Abbahu on I Samuel 2:25. 38-41: Rabbi Yitzchak on appeasing. 41-42: Rav Chisda. 42-44: Rabbi Yosei bar Chanina. 44-47: Rabbi Yirmeya and Rabbi Abba. 47-48: Rabbi Zeira. 48-51: Rav and the butcher. 51: Rav before Rabbi, breaks off; 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "אמר ר' יצחק כל המקניט"
+   },
+   "problem": "The statement that one who angers his fellow must appease him, with its verse and application, is Rabbi Yitzchak's, not Rabbi Zeira's.",
+   "fix": "Rabbi Yitzchak"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].label",
+    "sugyot[4].argumentFlow[7].text",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Yitzchak",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-087a-l47",
+    "quote": "רַבִּי זֵירָא כִּי הֲוָה לֵיהּ"
+   },
+   "problem": "The one who passed back and forth before the person so that he would come and appease him is Rabbi Zeira, not Rabbi Yitzchak.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "רב חסדא וצריך לפייסו בשלש שורות"
+   },
+   "problem": "The three rows of three people is Rav Chisda's statement.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what the three sages said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "זוטרא כי הוו מכתפי ליה"
+   },
+   "problem": "The topic reports sayings of two sages only, Rava and Rav Zutra.",
+   "fix": "The lines report what the two sages said; no question is raised about them on this amud."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts that reading at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "לו סלקא דעתך אלא נעשית לו כהיתר"
+   },
+   "problem": "The Gemara rejects the literal reading that it becomes permitted; it does not accept it.",
+   "fix": "The Gemara rejects that reading at once"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "תשובה ומעשים טובים"
+   },
+   "problem": "Nothing on the page speaks of doubts or of any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "הכי קאמר אם יחטא איש לאיש"
+   },
+   "problem": "The lines give an exegetical exchange and state no halachic ruling; the field also carries analysis.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; speaker",
+   "quote": "as The Gemara states the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "רמי ליה רב יוסף בר חבו לרבי אבהו"
+   },
+   "problem": "The question is put by Rav Yosef bar Chavu, and 'The' is wrongly capitalized.",
+   "fix": "as Rav Yosef bar Chavu states the question"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "for the life that was lost through him. 'let them not support him'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "יעלה לשמים שיאו"
+   },
+   "problem": "This English belongs to another line (rashi 17); the Hebrew here quotes 'though his height rises to heaven, in the end like his dung'.",
+   "fix": "his greatness rises to the heavens, etc., in the end like his dung"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "his greatness rises to the heavens, etc., in the end like his dung",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "בנפש שאבדה על ידו"
+   },
+   "problem": "This English belongs to rashi 6; the Hebrew here says 'for the life lost through him; let them not support him'.",
+   "fix": "for the life that was lost through him. 'let them not support him' -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "עשוק בדם נפש מחויב"
+   },
+   "problem": "מחויב means liable or guilty, the opposite of exempt.",
+   "fix": "liable"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "to sin, it does not atone. 'but is it not written, ufilelo'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "שלא יפול אלא מניחין אותו"
+   },
+   "problem": "This is the English of rashi 25; the line says he is left to fall into the pit.",
+   "fix": "so that he should not fall; rather, they leave him and he falls into the pit"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "so that he should not fall; rather, they leave him and he falls into the pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "לחטוא אינו מכפר"
+   },
+   "problem": "This is the English of rashi 18; the line says it does not atone, then quotes 'but is it not written ufilelo'.",
+   "fix": "to sin, it does not atone. 'but is it not written, ufilelo'"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P15 speaker not named",
+   "quote": "a statement in which the speaker says of himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בצבו נפשיה לקטלא נפיק"
+   },
+   "problem": "The summary leaves the speaker unnamed although the topic names Rava, continued from 86b.",
+   "fix": "a statement in which Rava (continued from 86b) says of himself",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss; layer",
+   "quote": "It was further taught",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "שאת פני רשע לא טוב"
+   },
+   "problem": "The Hebrew has no formula marking a baraita, and the added statement that Ahab lost his share in the World-to-Come is also not on the page.",
+   "fix": "Drop 'It was further taught' and the World-to-Come clause.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087a-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "person",
+   "quote": "your time still would not have come",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "עדיין לא הגיע זמנם"
+   },
+   "problem": "The Hebrew says 'their time', not 'your time'.",
+   "fix": "their time would still not have come"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 430,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse citations were checked from memory of the verses, not against an outside text.",
+  "Page layout and printed line breaks against a scan."
+ ]
+}

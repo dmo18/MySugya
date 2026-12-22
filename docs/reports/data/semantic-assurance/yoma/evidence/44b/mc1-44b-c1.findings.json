@@ -1,0 +1,317 @@
+{
+ "reviewId": "mc1-44b-c1",
+ "daf": "44b",
+ "pageReading": "Lines 1 to 5: the amud opens on the end of a quotation from 44a (except during the burning). An objection: there is a further difference, since from the Sanctuary they withdraw for its own sanctification and for that of the innermost chamber, but from between the Entrance Hall and the altar only for that of the Sanctuary. Rava: it is one category of withdrawal. Lines 5 to 8: 'the Master said', they likewise withdraw during the blood presentations of the anointed priest's bull, the communal unwitting bull and the goats of idol worship; the source, Rabbi Pedat: atonement, atonement from Yom Kippur. Lines 8 to 13: Rav Acha bar Ahava infers that the levels are Torah law, for if rabbinic they should withdraw from the whole courtyard too. Lines 13 to 15: rejected, nothing separates before the altar, while the outer altar separates the courtyard. Lines 15 to 18: Rava infers that the Entrance Hall and Sanctuary are one sanctity, otherwise there is a decree upon a decree. Lines 18 to 20: rejected, the Hall and the area before it are one sanctity, the Sanctuary and the Hall two. Lines 20 to 22: silver daily, the Torah spared Israel's money. Lines 22 to 23: one gold pan today, the High Priest's weakness. Lines 23 to 33: a scattered kav is swept to the channel; one baraita says one kav, another two; one is the Rabbis; two is Rabbi Yishmael son of Rabbi Yochanan ben Beroka, who brings in with two kav (Rav Chisda), or even Rabbi Yosei with a desert se'a, five Jerusalem kav, into three (Rav Ashi). Undecided. Lines 33 to 39: heavy and light, thick and soft, short and long so that the arm helps; the niashtik, words of the son of the Deputy. Lines 39 to 43: Rav Chisda's seven golds; gold and good gold from the verse, Ophir from Ophir, mufaz begun. Line 44 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Ahava: it is one category of withdrawal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רבא שם פרישה אחת היא"
+   },
+   "problem": "Rava and Rav Acha bar Ahava are exchanged through the whole topic. Rava says it is one category (lines 4 to 5) and infers one sanctity for the Entrance Hall and the Sanctuary (lines 15 to 18: אמר רבא ש\"מ קדושת אולם והיכל). Rav Acha bar Ahava infers that the levels are Torah law (lines 8 to 12: אמר רב אחא בר אהבה שמע מינה מעלות דאורייתא). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names at every listed path: Rava for the 'one category' answer and the one-sanctity inference with 'decree upon a decree'; Rav Acha bar Ahava for the Torah-law inference. In learningBlocker the first name becomes Rav Acha; its second sentence already names Rav Acha correctly."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Pedat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "לא אולם ובין האולם ולמזבח חדא קדושה היא"
+   },
+   "problem": "The rejection 'No, the Entrance Hall and the area before it are one sanctity' is the anonymous Gemara. Rabbi Pedat speaks only on line 8, on the source from Yom Kippur.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts the argument.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "כיון דלא מפסיק מידי לא מינכרא מילתא עזרה כיון דאיכא מזבח החיצון דמפסיק מינכרא מילתא"
+   },
+   "problem": "The Gemara rejects the inference: the area can be singled out even if the levels are rabbinic, because nothing separates there while the outer altar separates the courtyard. The step's own type is refutation and the resolution says the inference is rejected.",
+   "fix": "The Gemara rejects the argument."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that scooping wears the vessel down",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "וחתיית גחלים שוחקת את הכלי ומחסרתו"
+   },
+   "problem": "The Gemara says only that the Torah spared Israel's money. That scooping wears down the vessel is Rashi's explanation, as the other fields of the topic say.",
+   "fix": "Rashi explains that scooping wears the vessel down."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On every other day the coals were scooped with silver",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מ\"ט התורה חסה על ממונן של ישראל"
+   },
+   "problem": "The lines give a reason for a Temple practice. They state no ruling and never say that the halacha follows anything.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One baraita teaches one kav and another teaches three kav.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ותניא אידך קביים"
+   },
+   "problem": "The second baraita says kabbayim, two kav, and Rabbi Yishmael's pan is also two kav (line 30, בשל קביים היה מכניס). 'Two' has been replaced by 'three' through the topic, which makes the sums false (four less three is three; five less three is three) and also gives 'three ways', 'three pans' and 'three measures' where there are two. The summary has two.",
+   "fix": "Restore 'two' for the second baraita, for Rabbi Yishmael's pan, for the amount scattered according to Rav Chisda and Rav Ashi, and for 'two ways', 'two pans' and 'two measures' (four less three is one; four less two is two; five less three is two). Keep 'three' for the Rabbis' and Rabbi Yosei's receiving pan, for Rashi's 'according to Rabbi Yosei three would scatter' and for 'Three pourings'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "והיום היה לה ניאשתיק דברי בן הסגן"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks of doubt or of any general rule; the lines only describe the pan.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a kav of coals spills out for him; he sweeps it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מעלות דאורייתא. מעלות"
+   },
+   "problem": "The English of entries 6 and 45 is exchanged. Entry 6 is about the blood and the Torah-law levels; entry 45 (מתפזר לו קב גחלים הוא מכבדו) is about the spilled coals.",
+   "fix": "rashi[6]: \"blood. 'The levels are from the Torah' - the levels\". rashi[45]: \"a kav of coals spills out for him; he sweeps it\"."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from one vessel into another. 'A kav of coals' - when he pours",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "הבית מקודש מירושלים והחיל מהר"
+   },
+   "problem": "The English of entries 9 and 43 is exchanged. Entry 9 says the Temple Mount is holier than Jerusalem; entry 43 (מכלי אל כלי: קב גחלים. כשמערה) is about pouring.",
+   "fix": "rashi[9]: \"Mount is more sanctified than Jerusalem, and the Chel more than\". rashi[43]: \"from one vessel into another. 'A kav of coals' - when he pours\"."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and the Altar, lest one happen to enter the Sanctuary,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "וההיכל מבין האולם ולמזבח דאורייתא"
+   },
+   "problem": "The English of entries 13 and 19 is exchanged. Entry 13 says the Sanctuary is holier than the area before it and that these levels are from the Torah; entry 19 (ולמזבח דילמא מיקרי ועייל להיכל) gives the reason for the decree.",
+   "fix": "rashi[13]: \"and the Sanctuary more than the area between the Entrance Hall and the Altar - these are from the Torah,\". rashi[19]: \"and the Altar, lest one happen to enter the Sanctuary,\"."
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[3].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "4 ... 7",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "א\"ר פדת אתיא כפרה כפרה"
+   },
+   "problem": "The words of these steps stand on the next line: 'one category' on line 5 and Rabbi Pedat's answer on line 8. The links give an earlier line of the right segment; the right line is shared with the next segment.",
+   "fix": "Lines 5 and 8 once the checker allows them."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose layer label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בכל יום היתה קצרה והיום ארוכה"
+   },
+   "problem": "The first half of this step, short on every day and long today, is still the words of the teaching opened by תנא on line 34. Only the question and answer that follow are the Gemara's. The label covers both without saying so.",
+   "fix": "Gemara, citing the teaching and explaining it",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-044b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew",
+   "quote": "<b>of silver and pour</b> the coals from there <b>into</b> a coal pan <b>of gold.</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-044b-l20",
+    "quote": "בשל כסף וכו"
+   },
+   "problem": "The Hebrew here has only 'of silver, etc.'. The bold 'and pour', 'into' and 'of gold' fill in the etc. from the Mishnah and are not words of this line.",
+   "fix": "Unbold 'and pour', 'into' and 'of gold'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 571,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The Tamid 33a and other outside citations in the shown English, beyond recall of the verses",
+  "Whether the related topic on 44a (yoma-044a-s01) is the best link, since its write-up is not in the packet"
+ ]
+}

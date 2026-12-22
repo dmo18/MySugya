@@ -1,0 +1,7388 @@
+{
+ "module": "yoma",
+ "daf": "80a",
+ "candidateFingerprint": "b8a59c66b23e6c2363eb0e295cf1528326327b20c433977ac920b373ce6d3ee7",
+ "topics": [
+  {
+   "sugyaId": "yoma-080a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 7
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "79b",
+    "startVilnaLine": 38,
+    "endVilnaLine": 39,
+    "justification": "The formula naming Rabbi as speaker stands at the foot of 79b and the rule opens 80a without a new speaker."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked all fields against their lines for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": true,
+     "note": "Page summary and finalRuling name Rabbi from 79b without the continued mark."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Checked speakers across steps, summary and quiz for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, memory anchor and resolution for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and last steps against line 47 for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields near the foot of the amud for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked whats, core move and glossary against Hebrew and Rashi for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked all quiz seeds for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked finalRuling against its lines for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Checked page summary and display text for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked both halves of each misconception for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Checked related sugya entries and prerequisites for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked visualizable element items for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line links for yoma-080a-s01; nothing stale."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked line numbers cited in fields and links for yoma-080a-s01; nothing stale."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "An olive's bulk; the measure of 'all the measures' in the opening rule. In R. Elazar's statement the Gemara speaks of a small olive and a large olive.",
+     "claims": [
+      {
+       "claim": "olive bulk is the measure of the opening rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      },
+      {
+       "claim": "small olive discussed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דמחייבי קרבן אכזית קטן"
+       }
+      },
+      {
+       "claim": "large olive discussed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "כְּזַיִת",
+     "claims": [
+      {
+       "claim": "the term kezayit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכזית חוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kezayit",
+     "claims": [
+      {
+       "claim": "transliterates kezayit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בכזית חוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The size of a date; the measure the Sages set for Yom Kippur, where the verse changed its wording.",
+     "claims": [
+      {
+       "claim": "size of a date for Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      },
+      {
+       "claim": "verse changed wording there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שינה הכתוב במשמעו מלא תעונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "כְּכוֹתֶבֶת",
+     "claims": [
+      {
+       "claim": "the term kekhotevet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "kekhotevet",
+     "claims": [
+      {
+       "claim": "transliterates kekhotevet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The impurity of foods; its measure is an egg's bulk, and the Gemara asks for the source.",
+     "claims": [
+      {
+       "claim": "egg bulk and its source asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "טוּמְאַת אוֹכָלִין",
+     "claims": [
+      {
+       "claim": "the term tumat okhalin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "tum'at okhalin",
+     "claims": [
+      {
+       "claim": "transliterates tumat okhalin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "A law given to Moses at Sinai; said by R. Yochanan and a baraita of the measures of punishments.",
+     "claims": [
+      {
+       "claim": "R. Yochanan says it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"ר יוחנן שיעורין"
+       }
+      },
+      {
+       "claim": "baraita says it of measures of punishments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "הֲלָכָה לְמֹשֶׁה מִסִּינַי",
+     "claims": [
+      {
+       "claim": "the term halakha from Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ועונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "halakhah leMoshe miSinai",
+     "claims": [
+      {
+       "claim": "transliterates the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ועונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "A cheekful; the Mishnah's measure for drinking, which Shmuel explains as an amount that looks like a cheekful when moved to one side.",
+     "claims": [
+      {
+       "claim": "Mishnah measure for drinking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "השותה מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "Shmuel: appears full when moved to a side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "מְלֹא לוּגְמָיו",
+     "claims": [
+      {
+       "claim": "the term melo lugmav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "השותה מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "melo lugmav",
+     "claims": [
+      {
+       "claim": "transliterates melo lugmav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "השותה מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "A quarter [log]; Beit Shammai's measure for drinking. Rashi: an amount that looks like a cheekful when moved to one side is less than this.",
+     "claims": [
+      {
+       "claim": "Beit Shammai measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "Rashi: cheekful by side is less",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "הוה ליה בציר מרביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "רְבִיעִית",
+     "claims": [
+      {
+       "claim": "the term reviit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "revi'it",
+     "claims": [
+      {
+       "claim": "transliterates reviit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with a rule of Rabbi: all the measures (Rashi: those said about foods) are an olive's bulk, except the impurity of foods, where the verse changed its wording and the Sages changed the measure; Yom Kippur is a proof of this. On Yom Kippur the verse says 'shall not be afflicted', and the Sages set the measure at the size of a date. The Gemara explains why the proof is needed. It then asks where the egg's bulk for the impurity of foods comes from. R. Abbahu, citing R. Elazar, reads the verse as 'food that comes from food', a hen's egg; the Gemara raises a kid, a ben pekua, the egg of the bar yokhani and the egg of a small bird. R. Abbahu's own reading is food that you eat at one time, and the Sages estimated that the throat holds no more than a hen's egg. R. Elazar says that one who eats forbidden fat nowadays must write down the measure for himself, lest another court come and increase the measures, and the Gemara asks what 'increase' means. R. Yochanan's statement that measures and punishments are a law given to Moses at Sinai is restated as the measures of punishments; others say the court of Yaavetz instituted them, and the Gemara explains that they had been forgotten and were established again. Last, on the Mishnah's 'one who drinks a cheekful', Rav Yehuda cites Shmuel: not an actual cheekful, but an amount that, moved to one side, looks like a cheekful. A baraita is raised against this and explained the same way. Rav Hoshaya objects that Beit Shammai would then be the lenient side and Beit Hillel the stringent side. The amud ends as a reply to him begins.",
+     "claims": [
+      {
+       "claim": "opening rule: all measures olive except food impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      },
+      {
+       "claim": "Rashi: food measures",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האמורין באוכלין"
+       }
+      },
+      {
+       "claim": "verse changed, Sages changed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      },
+      {
+       "claim": "Yom Kippur proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וראיה לדבר יוה\"כ"
+       }
+      },
+      {
+       "claim": "shall not be afflicted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מלא תעונה"
+       }
+      },
+      {
+       "claim": "size of a date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      },
+      {
+       "claim": "why proof is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      },
+      {
+       "claim": "source of egg bulk asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      },
+      {
+       "claim": "R. Abbahu citing R. Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "א\"ר אבהו א\"ר אלעזר דאמר קרא מכל"
+       }
+      },
+      {
+       "claim": "food from food, hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואיזה זה ביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "kid and ben pekua raised",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואימא גדי מחוסר"
+       }
+      },
+      {
+       "claim": "ben pekua",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואימא בן פקועה טעון קריעה"
+       }
+      },
+      {
+       "claim": "bar yokhani",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ואימא ביצת בר יוכני"
+       }
+      },
+      {
+       "claim": "small bird egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דציפורתא דזוטר טובא"
+       }
+      },
+      {
+       "claim": "own reading: eaten at one time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אוכלו בבת אחת ושיערו חכמים"
+       }
+      },
+      {
+       "claim": "throat holds no more than a hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הבליעה מחזיק יותר מביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "fat: write measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר האוכל חלב בזמן הזה צריך שיכתוב"
+       }
+      },
+      {
+       "claim": "another court increases",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שמא יבא בית דין אחר וירבה"
+       }
+      },
+      {
+       "claim": "what increase means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מאי ירבה בשיעורין אי נימא"
+       }
+      },
+      {
+       "claim": "R. Yochanan Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ועונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "restated as measures of punishments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "others: Yaavetz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אחרים אומרים בית דינו של יעבץ תיקנום"
+       }
+      },
+      {
+       "claim": "forgotten and reestablished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא שכחום וחזרו"
+       }
+      },
+      {
+       "claim": "cheekful Mishnah, Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      },
+      {
+       "claim": "looks like a cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      },
+      {
+       "claim": "baraita raised",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כמלא לוגמיו מיתיבי"
+       }
+      },
+      {
+       "claim": "explained the same way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דאוקימנא כדי שיראה הכי נמי כדי שיראה"
+       }
+      },
+      {
+       "claim": "Rav Hoshaya objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      },
+      {
+       "claim": "reply begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אמר ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: The summary calls the opening rule 'a rule of Rabbi', a speaker named only at the foot of 79b, without the 'continued from 79b' mark (P15, P16); nothing on 80a names Rabbi.",
+     "leadRuling": {
+      "severity": "S2",
+      "ruling": "Confirmed and repaired in the next version of the page, which was then measured in full."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l01].label",
+     "class": "SEMANTIC",
+     "value": "All measures are an olive's bulk, except the impurity of foods",
+     "claims": [
+      {
+       "claim": "all measures olive except food impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi (continued from 79b)",
+     "claims": [
+      {
+       "claim": "Rabbi is named on 79b, continued",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "תניא רבי אומר כל"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l01].text",
+     "class": "SEMANTIC",
+     "value": "All the measures are an olive's bulk, except the impurity of foods, because the verse changed its wording and the Sages changed the measure. A proof of the matter is Yom Kippur. Rashi: 'all the measures' means those said about foods.",
+     "claims": [
+      {
+       "claim": "rule stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      },
+      {
+       "claim": "verse changed wording and Sages changed measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      },
+      {
+       "claim": "Yom Kippur proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וראיה לדבר יוה\"כ"
+       }
+      },
+      {
+       "claim": "Rashi: food measures",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האמורין באוכלין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l01].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 to 3 lay down a rule with its exception, so teaching fits."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l03].label",
+     "class": "SEMANTIC",
+     "value": "What changed in the case of Yom Kippur",
+     "claims": [
+      {
+       "claim": "what changed for Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שינה הכתוב במשמעו מלא תעונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question and answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "יוה\"כ מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l03].text",
+     "class": "SEMANTIC",
+     "value": "How did the verse change its wording? From 'shall not be afflicted'. And how did the Sages change its measure? To the size of a date. Rashi: the verse does not say 'that eats'.",
+     "claims": [
+      {
+       "claim": "verse changed from shall not be afflicted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מלא תעונה"
+       }
+      },
+      {
+       "claim": "measure changed to a date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      },
+      {
+       "claim": "Rashi: not written that eats",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "כתיב אשר תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l03].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 to 5 spell out the changed wording and measure, which is explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l05].label",
+     "class": "SEMANTIC",
+     "value": "What does the proof from Yom Kippur add?",
+     "claims": [
+      {
+       "claim": "asks what Yom Kippur proof adds",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומאי ראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומאי ראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l05].text",
+     "class": "SEMANTIC",
+     "value": "And what is the proof from Yom Kippur? Rashi: why bring a proof, when in the impurity of foods too we see that the verse changed its wording and the Sages changed the measure?",
+     "claims": [
+      {
+       "claim": "what is the proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומאי ראיה"
+       }
+      },
+      {
+       "claim": "Rashi: impurity too shows the change",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "התם בטומאה נמי חזינן דשינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l05].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 5 asks what the proof is, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l06].label",
+     "class": "SEMANTIC",
+     "value": "From impurity alone: it is the way of the verse",
+     "claims": [
+      {
+       "claim": "from impurity alone it is verse style",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l06].text",
+     "class": "SEMANTIC",
+     "value": "If from there, I would have said: it is the way of the verse. Rashi: from the impurity of foods alone I would have said there is no change there, since it is ordinary to write 'which may be eaten', as it is written 'which may be drunk' about a drink. Yom Kippur teaches that in impurity too the Sages changed the measure because the verse changed its wording.",
+     "claims": [
+      {
+       "claim": "I would have said it is the way of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      },
+      {
+       "claim": "Rashi: ordinary wording",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "למיכתב מכל האוכל אשר יאכל כי"
+       }
+      },
+      {
+       "claim": "like drink",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "גבי משקה אשר ישתה"
+       }
+      },
+      {
+       "claim": "Yom Kippur teaches",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "את ששינו בטומאה נמי משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 6 to 7 supply the reply to that question, an answer."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 to 7 need one inference about verse style, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the verse on the impurity of foods already has changed wording and a changed measure, why does the rule need Yom Kippur as a proof?",
+     "claims": [
+      {
+       "claim": "impurity verse changed wording and measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      },
+      {
+       "claim": "why Yom Kippur proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומאי ראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "All the measures are an olive's bulk, except the impurity of foods",
+     "claims": [
+      {
+       "claim": "rule with exception",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with a rule: all the measures (Rashi: those said about foods) are an olive's bulk, except the impurity of foods, because the verse changed its wording there and the Sages changed the measure. Yom Kippur is a proof of this. On Yom Kippur the verse changed its wording by saying 'shall not be afflicted' (Rashi: it does not say 'that eats'), and the Sages changed the measure to the size of a date. The Gemara asks what the proof from Yom Kippur adds. It answers that from the impurity of foods alone, I would have said that this is just the way of the verse. Rashi explains: one could think 'which may be eaten' is the ordinary way to write, like 'which may be drunk' about a drink; Yom Kippur shows that in impurity too the Sages changed the measure because the verse changed its wording.",
+     "claims": [
+      {
+       "claim": "rule with exception",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      },
+      {
+       "claim": "reason: changed wording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      },
+      {
+       "claim": "Rashi: foods",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האמורין באוכלין"
+       }
+      },
+      {
+       "claim": "Yom Kippur proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וראיה לדבר יוה\"כ"
+       }
+      },
+      {
+       "claim": "shall not be afflicted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מלא תעונה"
+       }
+      },
+      {
+       "claim": "Rashi: not eats",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "כתיב אשר תאכל"
+       }
+      },
+      {
+       "claim": "date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      },
+      {
+       "claim": "asks about the proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומאי ראיה"
+       }
+      },
+      {
+       "claim": "answer: way of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      },
+      {
+       "claim": "Rashi: ordinary like drink",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "גבי משקה אשר ישתה"
+       }
+      },
+      {
+       "claim": "impurity changed for that reason",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "את ששינו בטומאה נמי משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "Rabbi's rule, lines 1 to 3: all the measures are an olive's bulk, except the impurity of foods.",
+     "claims": [
+      {
+       "claim": "rule: all measures olive except food impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: The bottom line says 'Rabbi's rule', a speaker found only on 79b, without the 'continued from 79b' mark (P15, P16).",
+     "leadRuling": {
+      "severity": "S2",
+      "ruling": "Confirmed and repaired in the next version of the page, which was then measured in full."
+     }
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "'Because the verse changed their wording'; the reason the rule gives for the changed measure.",
+     "claims": [
+      {
+       "claim": "reason given for changed measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "שֶׁשִּׁינָּה הַכָּתוּב בְּמַשְׁמָעָן",
+     "claims": [
+      {
+       "claim": "phrase of the rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "sheshinnah hakatuv bemashma'an",
+     "claims": [
+      {
+       "claim": "transliterates phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "'The way of the verse'; what one would have said about the wording in the impurity of foods, without the proof from Yom Kippur.",
+     "claims": [
+      {
+       "claim": "what one would say without Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "אוֹרְחָא דִקְרָא",
+     "claims": [
+      {
+       "claim": "way of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "orcha dikra",
+     "claims": [
+      {
+       "claim": "transliterates way of verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Yom Kippur is not listed after the word 'except'; it is brought as the proof for the exception that is listed, the impurity of foods.",
+     "claims": [
+      {
+       "claim": "exception listed is food impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      },
+      {
+       "claim": "Yom Kippur brought as proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וראיה לדבר יוה\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara first spells out the Yom Kippur case: the changed wording is 'shall not be afflicted', and the changed measure is the size of a date. It then asks what this proof is for, and answers that from the impurity of foods alone I would have said, 'It is the way of the verse.' Rashi completes the thought: in Yom Kippur the verse certainly changed its wording and the Sages changed the measure, so in impurity too the measure was changed for that reason.",
+     "claims": [
+      {
+       "claim": "changed wording: shall not be afflicted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מלא תעונה"
+       }
+      },
+      {
+       "claim": "measure: date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      },
+      {
+       "claim": "asks purpose of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומאי ראיה"
+       }
+      },
+      {
+       "claim": "answer: way of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      },
+      {
+       "claim": "Rashi: Yom Kippur certainly changed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ודאי שינה הכתוב במשמעו ושינו"
+       }
+      },
+      {
+       "claim": "so impurity too",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "את ששינו בטומאה נמי משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The rule says the measure for the impurity of foods changed because the verse changed its wording. But from the impurity of foods alone, I would have said that its wording is just the way of the verse.",
+     "claims": [
+      {
+       "claim": "measure changed for changed wording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      },
+      {
+       "claim": "could be mere verse style",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why is the impurity of foods not measured by an olive's bulk like the other measures, and what does Yom Kippur prove about it?",
+     "claims": [
+      {
+       "claim": "impurity measured differently",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      },
+      {
+       "claim": "Yom Kippur as proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וראיה לדבר יוה\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take Yom Kippur for the exception named in the rule. The exception named is the impurity of foods, and Yom Kippur is brought as its proof.",
+     "claims": [
+      {
+       "claim": "exception named is impurity of foods",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      },
+      {
+       "claim": "Yom Kippur is proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וראיה לדבר יוה\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "'Shall not be afflicted', and the size of a date: Yom Kippur is the proof for the impurity of foods.",
+     "claims": [
+      {
+       "claim": "shall not be afflicted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מלא תעונה"
+       }
+      },
+      {
+       "claim": "date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      },
+      {
+       "claim": "proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וראיה לדבר יוה\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The proof from Yom Kippur is needed because from the impurity of foods alone one could say that its wording is simply the way of the verse.",
+     "claims": [
+      {
+       "claim": "proof needed because of verse style",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this rule the impurity of foods departs from the olive's bulk because the verse changed its wording, and Yom Kippur, with 'shall not be afflicted' and the size of a date, is brought to prove it.",
+     "claims": [
+      {
+       "claim": "impurity departs for changed wording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      },
+      {
+       "claim": "Yom Kippur proves it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וראיה לדבר יוה\"כ"
+       }
+      },
+      {
+       "claim": "shall not be afflicted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מלא תעונה"
+       }
+      },
+      {
+       "claim": "date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states why a measure differs, a conceptual point."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says the Sages changed its measure to the size of a date (ומאי שינו חכמים בשיעוריה ככותבת, lines 4 to 5).",
+     "claims": [
+      {
+       "claim": "Sages set date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Yom Kippur is measured by an olive's bulk like the other measures.",
+     "claims": [
+      {
+       "claim": "false claim that Yom Kippur is olive bulk, denied by date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The rule itself says the verse changed its wording there (line 2). The proof is needed because, from there alone, I would have said that it is the way of the verse (lines 6 to 7).",
+     "claims": [
+      {
+       "claim": "rule says wording changed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      },
+      {
+       "claim": "needed because of verse style",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The proof from Yom Kippur is brought because the verse on the impurity of foods has no unusual wording.",
+     "claims": [
+      {
+       "claim": "false claim of no unusual wording, denied by line 2",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששינה הכתוב במשמען ושינו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (79b): its last words are 'It was taught: Rabbi says: All' (תניא רבי אומר כל). So the rule that opens this amud is a statement of Rabbi in a baraita, and this amud repeats its first word.",
+     "claims": [
+      {
+       "claim": "79b ends with taught: Rabbi says: All",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "תניא רבי אומר כל"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "this amud repeats the word all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The verse says 'shall not be afflicted' (Rashi: and not 'that eats'), and the Sages set the measure at the size of a date.",
+     "claims": [
+      {
+       "claim": "shall not be afflicted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מלא תעונה"
+       }
+      },
+      {
+       "claim": "Rashi: not eats",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "כתיב אשר תאכל"
+       }
+      },
+      {
+       "claim": "date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "On Yom Kippur, how did the verse change its wording, and how did the Sages change the measure?",
+     "claims": [
+      {
+       "claim": "changed wording and measure on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שינה הכתוב במשמעו מלא תעונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because I would have said that it is the way of the verse. Rashi: 'which may be eaten' could be the ordinary way to write, like 'which may be drunk' about a drink.",
+     "claims": [
+      {
+       "claim": "way of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      },
+      {
+       "claim": "Rashi: ordinary wording",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "למיכתב מכל האוכל אשר יאכל כי"
+       }
+      },
+      {
+       "claim": "like drink",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "גבי משקה אשר ישתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why is the impurity of foods not enough by itself to show that the measure changed because of the wording?",
+     "claims": [
+      {
+       "claim": "why impurity alone is not enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two cases side by side: in the impurity of foods the wording could be taken as the way of the verse; on Yom Kippur 'shall not be afflicted' is a clear change (Rashi)",
+     "claims": [
+      {
+       "claim": "impurity wording could be verse style",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאי מהתם הוה אמינא אורחא"
+       }
+      },
+      {
+       "claim": "Rashi: Yom Kippur certainly changed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ודאי שינה הכתוב במשמעו ושינו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets two verse cases side by side, a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "An olive beside a date: the measure of 'all the measures' and the measure for Yom Kippur",
+     "claims": [
+      {
+       "claim": "olive measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השיעורין כולן בכזית חוץ מטומאת"
+       }
+      },
+      {
+       "claim": "date measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חכמים בשיעוריה ככותבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets an olive against a date, a contrast."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-080a-s02",
+   "lineRange": {
+    "startVilnaLine": 7,
+    "endVilnaLine": 36
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked all fields against their lines for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked speaker fields and named sages for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Checked speakers across steps, summary and quiz for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, memory anchor and resolution for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and last steps against line 47 for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields near the foot of the amud for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked whats, core move and glossary against Hebrew and Rashi for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked all quiz seeds for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked finalRuling against its lines for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Checked page summary and display text for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked both halves of each misconception for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Checked related sugya entries and prerequisites for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked visualizable element items for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line links for yoma-080a-s02; nothing stale."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked line numbers cited in fields and links for yoma-080a-s02; nothing stale."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-080a-l07].label",
+     "class": "SEMANTIC",
+     "value": "Where does the egg's bulk come from?",
+     "claims": [
+      {
+       "claim": "source of egg bulk asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l07].text",
+     "class": "SEMANTIC",
+     "value": "The impurity of foods is by an egg's bulk: from where do we know this?",
+     "claims": [
+      {
+       "claim": "impurity by egg bulk, from where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l07].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 7 asks for a source, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l08].label",
+     "class": "SEMANTIC",
+     "value": "Food that comes from food: a hen's egg",
+     "claims": [
+      {
+       "claim": "food from food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אוכל הבא מחמת אוכל"
+       }
+      },
+      {
+       "claim": "hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואיזה זה ביצת תרנגולת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l08].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Abbahu, citing R. Elazar",
+     "claims": [
+      {
+       "claim": "R. Abbahu in the name of R. Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "א\"ר אבהו א\"ר אלעזר דאמר קרא מכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l08].text",
+     "class": "SEMANTIC",
+     "value": "The verse says, 'of all the food which may be eaten': food that comes from food. And which is this? A hen's egg.",
+     "claims": [
+      {
+       "claim": "verse quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "האוכל אשר יאכל"
+       }
+      },
+      {
+       "claim": "food from food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אוכל הבא מחמת אוכל"
+       }
+      },
+      {
+       "claim": "hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואיזה זה ביצת תרנגולת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l08].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 8 to 10 reply with a verse, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l10].label",
+     "class": "SEMANTIC",
+     "value": "Say a kid, or a ben pekua",
+     "claims": [
+      {
+       "claim": "kid suggested",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואימא גדי מחוסר"
+       }
+      },
+      {
+       "claim": "ben pekua suggested",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואימא בן פקועה טעון קריעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l10].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואימא גדי מחוסר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l10].text",
+     "class": "SEMANTIC",
+     "value": "But say a kid! It lacks slaughter. Rashi: when it came out of the food in which it was formed, neither it nor its mother was called food for impurity, since they lacked slaughter. But say a ben pekua! It needs tearing. Rashi: it is found inside a slaughtered animal, and its mother's slaughter purifies it, but one tears it and removes its blood.",
+     "claims": [
+      {
+       "claim": "kid lacks slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "גדי מחוסר"
+       }
+      },
+      {
+       "claim": "Rashi: not food when born",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "טומאה לא הוא ולא אמו דהא"
+       }
+      },
+      {
+       "claim": "ben pekua needs tearing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואימא בן פקועה טעון קריעה"
+       }
+      },
+      {
+       "claim": "Rashi: found in slaughtered animal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שנמצא בתוך בהמה שנשחטה"
+       }
+      },
+      {
+       "claim": "Rashi: mother's slaughter purifies",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "שחיטת אמו"
+       }
+      },
+      {
+       "claim": "Rashi: tear and remove blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "קורעו ומוציא את דמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l10].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 10 to 11 raise alternative foods against the reading, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l12].label",
+     "class": "SEMANTIC",
+     "value": "Say the egg of the bar yokhani",
+     "claims": [
+      {
+       "claim": "bar yokhani egg suggested",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ואימא ביצת בר יוכני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l12].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ואימא ביצת בר יוכני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l12].text",
+     "class": "SEMANTIC",
+     "value": "But say the egg of the bar yokhani (Rashi: a large bird)! If you grasped much, you have not grasped; if you grasped little, you have grasped.",
+     "claims": [
+      {
+       "claim": "bar yokhani egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ואימא ביצת בר יוכני"
+       }
+      },
+      {
+       "claim": "Rashi: large bird",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "עוף גדול הוא"
+       }
+      },
+      {
+       "claim": "grasp rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תפסת תפסת מועט תפסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l12].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 12 to 13 raise a larger egg against the reading, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l13].label",
+     "class": "SEMANTIC",
+     "value": "Say the egg of a small bird",
+     "claims": [
+      {
+       "claim": "small bird egg suggested",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דציפורתא דזוטר טובא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l13].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ואימא ביעתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l13].text",
+     "class": "SEMANTIC",
+     "value": "But say a bird's egg, which is very small! No answer to this is given here. Rashi does not read the words 'very small'.",
+     "claims": [
+      {
+       "claim": "very small bird egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דציפורתא דזוטר טובא"
+       }
+      },
+      {
+       "claim": "no answer: next words are R. Abbahu's own reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "רבי אבהו דידיה"
+       }
+      },
+      {
+       "claim": "Rashi does not read very small",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "זוטר טובא לא גרסינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l13].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 13 to 14 raise a smaller egg, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l14].label",
+     "class": "SEMANTIC",
+     "value": "R. Abbahu's own reading: food eaten at one time",
+     "claims": [
+      {
+       "claim": "own reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "רבי אבהו דידיה"
+       }
+      },
+      {
+       "claim": "eaten at one time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אוכלו בבת אחת ושיערו חכמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l14].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Abbahu",
+     "claims": [
+      {
+       "claim": "R. Abbahu himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "רבי אבהו דידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l14].text",
+     "class": "SEMANTIC",
+     "value": "R. Abbahu's own statement: 'of all the food which may be eaten' means food that you eat at one time, and the Sages estimated that the throat holds no more than a hen's egg. Rashi: this is another explanation, which his teacher R. Elazar did not give, and there is nothing to object against it.",
+     "claims": [
+      {
+       "claim": "verse read as food eaten at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אוכלו בבת אחת ושיערו חכמים"
+       }
+      },
+      {
+       "claim": "throat holds no more than hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הבליעה מחזיק יותר מביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "Rashi: another explanation",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "פירוש אחר שלא פירש בו ר' אלעזר"
+       }
+      },
+      {
+       "claim": "Rashi: nothing to object",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "רבו ואין להשיב עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l14].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14 to 17 give a second reading of the verse, an explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l17].label",
+     "class": "SEMANTIC",
+     "value": "Forbidden fat nowadays: write down the measure",
+     "claims": [
+      {
+       "claim": "fat nowadays write measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר האוכל חלב בזמן הזה צריך שיכתוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l17].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Elazar",
+     "claims": [
+      {
+       "claim": "R. Elazar states it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "תרנגולת א\"ר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l17].text",
+     "class": "SEMANTIC",
+     "value": "One who eats forbidden fat nowadays must write down a measure for himself, lest another court come and increase the measures.",
+     "claims": [
+      {
+       "claim": "must write measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר האוכל חלב בזמן הזה צריך שיכתוב"
+       }
+      },
+      {
+       "claim": "lest court increase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שמא יבא בית דין אחר וירבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l17].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 17 to 20 state an amoraic rule, a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l20].label",
+     "class": "SEMANTIC",
+     "value": "Does 'increase' mean an offering for a small olive?",
+     "claims": [
+      {
+       "claim": "increase as small olive offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דמחייבי קרבן אכזית קטן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l20].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מאי ירבה בשיעורין אי נימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l20].text",
+     "class": "SEMANTIC",
+     "value": "What is 'increase the measures'? If we say that they will obligate an offering for a small olive... Rashi: then one who eats less than an olive's bulk nowadays should write down how much he ate, in case the Temple is built in his days and a new court says that one is liable to an offering for a small olive.",
+     "claims": [
+      {
+       "claim": "what is increase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מאי ירבה בשיעורין אי נימא"
+       }
+      },
+      {
+       "claim": "offering for small olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דמחייבי קרבן אכזית קטן"
+       }
+      },
+      {
+       "claim": "Rashi: eats less than olive",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "האוכל פחות מכזית בזמן הזה"
+       }
+      },
+      {
+       "claim": "Rashi: Temple and new court",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בית המקדש בימיו ויתחדש בית דין"
+       }
+      },
+      {
+       "claim": "Rashi: liable for small olive",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "על כזית קטן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l20].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 20 asks what increase means, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l21].label",
+     "class": "SEMANTIC",
+     "value": "The baraita: only one who turns back because of his knowledge",
+     "claims": [
+      {
+       "claim": "baraita on turning back through knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לא תעשינה בשגגה ואשם השב מידיעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l21].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "Gemara cites baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "והתניא אשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l21].text",
+     "class": "SEMANTIC",
+     "value": "But it was taught: 'which shall not be done, in error, and he is guilty': one who turns back because of his knowledge brings an offering for his error; one who does not turn back because of his knowledge does not bring an offering for his error. Rashi: this man is not one who turns back because of his knowledge, since even had he known it was forbidden fat he would have eaten it, as we now hold that the Torah obligates only for a medium olive.",
+     "claims": [
+      {
+       "claim": "verse and teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לא תעשינה בשגגה ואשם השב מידיעתו"
+       }
+      },
+      {
+       "claim": "one who turns back brings offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מביא קרבן על שגגתו"
+       }
+      },
+      {
+       "claim": "one who does not brings none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אין מביא קרבן על שגגתו"
+       }
+      },
+      {
+       "claim": "Rashi: would have eaten anyway",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "הוא דאי נמי הוה ידע דחלב הוא הוה"
+       }
+      },
+      {
+       "claim": "Rashi: medium olive",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "כזית איגורי שהוא כזית בינוני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l21].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 21 to 24 bring a baraita against the suggestion, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l24].label",
+     "class": "SEMANTIC",
+     "value": "Rather, no offering until there is a large olive",
+     "claims": [
+      {
+       "claim": "no offering until large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l24].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אלא דלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l24].text",
+     "class": "SEMANTIC",
+     "value": "Rather, 'increase' means that they will not obligate an offering until there is a large olive. Rashi: one who eats a medium olive should not write 'I am obligated in a sin-offering' but 'I ate a medium olive', lest a court come and exempt him, and he would be bringing an unconsecrated animal into the Temple courtyard.",
+     "claims": [
+      {
+       "claim": "no offering until large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      },
+      {
+       "claim": "Rashi: write not obligated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "אל יכתוב מחוייבני חטאת אלא יכתוב"
+       }
+      },
+      {
+       "claim": "Rashi: would bring unconsecrated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "ויפטרנו מקרבן ונמצא מביא חולין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l24].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 24 to 25 give the preferred meaning, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l25].label",
+     "class": "SEMANTIC",
+     "value": "How the first suggestion understood 'increase'",
+     "claims": [
+      {
+       "claim": "how first suggestion understood increase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דסליק אדעתיה מעיקרא דמחייבי קרבן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l25].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דסליק אדעתיה מעיקרא דמחייבי קרבן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l25].text",
+     "class": "SEMANTIC",
+     "value": "And according to what we first thought, that they will obligate an offering for a small olive, what is 'increase the measures'? Perhaps he will increase offerings because of the measures. Rashi gives the difficulty: it should have said 'reduce the measures'.",
+     "claims": [
+      {
+       "claim": "first thought small olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דסליק אדעתיה מעיקרא דמחייבי קרבן"
+       }
+      },
+      {
+       "claim": "what is increase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מאי ירבה בשיעורין שמא ירבה"
+       }
+      },
+      {
+       "claim": "increase offerings because of measures",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בקרבנות מחמת שיעורין"
+       }
+      },
+      {
+       "claim": "Rashi: should say reduce",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "בשיעורין מבעי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l25].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 25 to 28 explain the first suggestion, an explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l28].label",
+     "class": "SEMANTIC",
+     "value": "Measures and punishments are from Sinai",
+     "claims": [
+      {
+       "claim": "measures and punishments from Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ועונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l28].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan",
+     "claims": [
+      {
+       "claim": "R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "א\"ר יוחנן שיעורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l28].text",
+     "class": "SEMANTIC",
+     "value": "Measures and punishments are a law given to Moses at Sinai.",
+     "claims": [
+      {
+       "claim": "Sinai law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ועונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l28].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 28 to 29 state R. Yochanan's rule, a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l29].label",
+     "class": "SEMANTIC",
+     "value": "Punishments are written; it means the measures of punishments",
+     "claims": [
+      {
+       "claim": "punishments written, means measures",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עונשין מכתב"
+       }
+      },
+      {
+       "claim": "measures of punishments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l29].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עונשין מכתב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l29].text",
+     "class": "SEMANTIC",
+     "value": "Punishments are written! Rather, this is what he said: the measures of punishments are a law given to Moses at Sinai. Rashi: the measure for which a person is punished.",
+     "claims": [
+      {
+       "claim": "punishments are written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "עונשין מכתב"
+       }
+      },
+      {
+       "claim": "measures of punishments from Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "Rashi: measure for which punished",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "באיזה שיעור הוא ענוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l29].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29 to 31 object that punishments are written, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l31].label",
+     "class": "SEMANTIC",
+     "value": "A baraita agrees; others say the court of Yaavetz",
+     "claims": [
+      {
+       "claim": "baraita agrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "תניא נמי"
+       }
+      },
+      {
+       "claim": "others: Yaavetz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אחרים אומרים בית דינו של יעבץ תיקנום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l31].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "baraita cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "תניא נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l31].text",
+     "class": "SEMANTIC",
+     "value": "It was also taught so: the measures of punishments are a law given to Moses at Sinai. Others say: the court of Yaavetz instituted them. Rashi: Yaavetz is Otniel son of Kenaz.",
+     "claims": [
+      {
+       "claim": "also taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "תניא נמי"
+       }
+      },
+      {
+       "claim": "measures of punishments Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שיעורין של עונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "others say Yaavetz court",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אחרים אומרים בית דינו של יעבץ תיקנום"
+       }
+      },
+      {
+       "claim": "Rashi: Otniel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "הוא עתניאל בן קנז"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l31].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31 to 33 quote a baraita, a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l34].label",
+     "class": "SEMANTIC",
+     "value": "But a prophet may not introduce anything new",
+     "claims": [
+      {
+       "claim": "prophet may not innovate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והכתיב אלה המצות שאין נביא רשאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l34].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והכתיב אלה המצות שאין נביא רשאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l34].text",
+     "class": "SEMANTIC",
+     "value": "But it is written, 'These are the commandments', that a prophet is not permitted to introduce anything new from now on! Rather, they forgot them, and they established them again.",
+     "claims": [
+      {
+       "claim": "verse cited, no prophet innovates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "המצות שאין נביא רשאי"
+       }
+      },
+      {
+       "claim": "forgot and reestablished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא שכחום וחזרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l34].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 34 to 36 raise a verse against innovation, an objection."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 7 to 36 chain several objections and readings, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How does each of the two readings of 'of all the food which may be eaten' lead to a hen's egg, and what could a later court change about the measures?",
+     "claims": [
+      {
+       "claim": "two readings of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אוכל הבא מחמת אוכל"
+       }
+      },
+      {
+       "claim": "second reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אוכלו בבת אחת ושיערו חכמים"
+       }
+      },
+      {
+       "claim": "later court may change measures",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שמא יבא בית דין אחר וירבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The egg's bulk for the impurity of foods, writing down a measure, and measures from Sinai",
+     "claims": [
+      {
+       "claim": "egg bulk source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      },
+      {
+       "claim": "writing a measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר האוכל חלב בזמן הזה צריך שיכתוב"
+       }
+      },
+      {
+       "claim": "measures from Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ועונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Where does the egg's bulk for the impurity of foods come from? R. Abbahu, citing R. Elazar, reads 'of all the food which may be eaten' as food that comes from food: a hen's egg. The Gemara suggests other cases. A kid lacks slaughter, and a ben pekua (Rashi: found inside a slaughtered animal) needs tearing. The egg of the bar yokhani is set aside because 'if you grasped much, you have not grasped'. The egg of a small bird is suggested, and no answer follows. R. Abbahu's own reading: food that you eat at one time, and the Sages estimated that the throat holds no more than a hen's egg. R. Elazar: one who eats forbidden fat nowadays must write down the measure for himself, lest another court come and increase the measures. This cannot mean an offering for a small olive, since a baraita gives an offering only to one who turns back because of his knowledge. Rather, 'increase' means that a later court might require a large olive before it obligates an offering. R. Yochanan: measures and punishments are a law given to Moses at Sinai. Since punishments are written, this is restated as the measures of punishments, and a baraita teaches the same. Others say the court of Yaavetz instituted them. But a prophet may not introduce anything new! Rather, they were forgotten and established again.",
+     "claims": [
+      {
+       "claim": "source asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      },
+      {
+       "claim": "R. Abbahu citing R. Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "א\"ר אבהו א\"ר אלעזר דאמר קרא מכל"
+       }
+      },
+      {
+       "claim": "food from food hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואיזה זה ביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "kid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואימא גדי מחוסר"
+       }
+      },
+      {
+       "claim": "ben pekua",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואימא בן פקועה טעון קריעה"
+       }
+      },
+      {
+       "claim": "Rashi ben pekua",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שנמצא בתוך בהמה שנשחטה"
+       }
+      },
+      {
+       "claim": "bar yokhani set aside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תפסת תפסת מועט תפסת"
+       }
+      },
+      {
+       "claim": "small bird, no answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דציפורתא דזוטר טובא"
+       }
+      },
+      {
+       "claim": "own reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אוכלו בבת אחת ושיערו חכמים"
+       }
+      },
+      {
+       "claim": "throat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הבליעה מחזיק יותר מביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "fat: write measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר האוכל חלב בזמן הזה צריך שיכתוב"
+       }
+      },
+      {
+       "claim": "not small olive per baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לא תעשינה בשגגה ואשם השב מידיעתו"
+       }
+      },
+      {
+       "claim": "large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      },
+      {
+       "claim": "Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ועונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "punishments written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עונשין מכתב"
+       }
+      },
+      {
+       "claim": "measures of punishments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "תניא נמי"
+       }
+      },
+      {
+       "claim": "others Yaavetz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אחרים אומרים בית דינו של יעבץ תיקנום"
+       }
+      },
+      {
+       "claim": "prophet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והכתיב אלה המצות שאין נביא רשאי"
+       }
+      },
+      {
+       "claim": "forgot and restored",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא שכחום וחזרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "R. Elazar's rule (lines 17 to 20): one who eats forbidden fat nowadays must write down a measure for himself, lest another court come and increase the measures.",
+     "claims": [
+      {
+       "claim": "fat rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר האוכל חלב בזמן הזה צריך שיכתוב"
+       }
+      },
+      {
+       "claim": "lest court increases",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שמא יבא בית דין אחר וירבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Rashi: an animal found inside an animal that was slaughtered; its mother's slaughter purifies it, but it needs tearing.",
+     "claims": [
+      {
+       "claim": "Rashi: inside slaughtered animal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שנמצא בתוך בהמה שנשחטה"
+       }
+      },
+      {
+       "claim": "mother's slaughter purifies",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "שחיטת אמו"
+       }
+      },
+      {
+       "claim": "needs tearing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואימא בן פקועה טעון קריעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "בֶּן פְּקוּעָה",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בן פקועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "ben pekua",
+     "claims": [
+      {
+       "claim": "transliterates the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בן פקועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Rashi: a large bird; he cites that its egg drowned sixty towns.",
+     "claims": [
+      {
+       "claim": "Rashi: large bird",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "עוף גדול הוא"
+       }
+      },
+      {
+       "claim": "egg drowned sixty towns",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שטבעה ביצתו ששים כרכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "בַּר יוֹכָנִי",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בר יוכני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "bar yokhani",
+     "claims": [
+      {
+       "claim": "transliterates the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בר יוכני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "'If you grasped much, you have not grasped'; the answer to the suggestion of the bar yokhani's egg.",
+     "claims": [
+      {
+       "claim": "grasp rule answers bar yokhani",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תפסת תפסת מועט תפסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "תָּפַסְתָּ מְרוּבֶּה לֹא תָּפַסְתָּ",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "תפסת מרובה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "tafasta merubeh lo tafasta",
+     "claims": [
+      {
+       "claim": "transliterates the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "תפסת מרובה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "One who turns back because of his knowledge. Rashi: had he known, he would not have done it.",
+     "claims": [
+      {
+       "claim": "one who turns back",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לא תעשינה בשגגה ואשם השב מידיעתו"
+       }
+      },
+      {
+       "claim": "Rashi: had he known",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "משמע שאילו ידע לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "הַשָּׁב מִידִיעָתוֹ",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "השב מידיעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "hashav miyedi'ato",
+     "claims": [
+      {
+       "claim": "transliterates the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "השב מידיעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Jabez; others say his court instituted the measures of punishments. Rashi: he is Otniel son of Kenaz.",
+     "claims": [
+      {
+       "claim": "others: his court instituted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אחרים אומרים בית דינו של יעבץ תיקנום"
+       }
+      },
+      {
+       "claim": "Rashi: Otniel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "הוא עתניאל בן קנז"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "יַעְבֵּץ",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "של יעבץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "Yaavetz",
+     "claims": [
+      {
+       "claim": "transliterates the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "של יעבץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "'Increase the measures' is explained as no offering until there is a large olive. Rashi: so one who ate a medium olive should not write 'I am obligated in a sin-offering', lest a court come and exempt him, and he would be bringing an unconsecrated animal into the Temple courtyard.",
+     "claims": [
+      {
+       "claim": "large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      },
+      {
+       "claim": "Rashi: do not write obligated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "אל יכתוב מחוייבני חטאת אלא יכתוב"
+       }
+      },
+      {
+       "claim": "Rashi: unconsecrated into courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "לעזרה:"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara tests the reading R. Abbahu cites from R. Elazar with a kid, a ben pekua, the egg of the bar yokhani and the egg of a small bird, and then brings R. Abbahu's own reading, food eaten at one time. On R. Elazar's rule about forbidden fat, it tests 'increase the measures' as an offering for a small olive, rejects this from the baraita, and explains it as no offering until there is a large olive. It also explains how the first suggestion understood 'increase': an increase of offerings because of the measures. On R. Yochanan's statement, it objects that punishments are written, and restates it as the measures of punishments. Against those who credit the court of Yaavetz, it cites 'These are the commandments', and answers that the measures were forgotten and established again.",
+     "claims": [
+      {
+       "claim": "tests with kid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואימא גדי מחוסר"
+       }
+      },
+      {
+       "claim": "bar yokhani",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ואימא ביצת בר יוכני"
+       }
+      },
+      {
+       "claim": "small bird",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דציפורתא דזוטר טובא"
+       }
+      },
+      {
+       "claim": "own reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אוכלו בבת אחת ושיערו חכמים"
+       }
+      },
+      {
+       "claim": "tests small olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דמחייבי קרבן אכזית קטן"
+       }
+      },
+      {
+       "claim": "rejects by baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לא תעשינה בשגגה ואשם השב מידיעתו"
+       }
+      },
+      {
+       "claim": "large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      },
+      {
+       "claim": "increase of offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בקרבנות מחמת שיעורין"
+       }
+      },
+      {
+       "claim": "punishments written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עונשין מכתב"
+       }
+      },
+      {
+       "claim": "restated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "cites These are the commandments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והכתיב אלה המצות שאין נביא רשאי"
+       }
+      },
+      {
+       "claim": "forgot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא שכחום וחזרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "'Food that comes from food' could fit other foods and other eggs, so why a hen's egg? And what does 'increase the measures' mean for one who ate forbidden fat before another court came?",
+     "claims": [
+      {
+       "claim": "food from food could fit others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אוכל הבא מחמת אוכל"
+       }
+      },
+      {
+       "claim": "other eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ואימא ביצת בר יוכני"
+       }
+      },
+      {
+       "claim": "meaning of increase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מאי ירבה בשיעורין אי נימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What is the source of the egg's bulk for the impurity of foods, and why must one who eats forbidden fat nowadays write down a measure?",
+     "claims": [
+      {
+       "claim": "source of egg bulk",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טומאת אוכלין כביצה מנלן"
+       }
+      },
+      {
+       "claim": "why write measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר האוכל חלב בזמן הזה צריך שיכתוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think the written measure is there so that a later court can make him liable for a small olive. The Gemara rejects this from the baraita: one who does not turn back because of his knowledge brings no offering for his error.",
+     "claims": [
+      {
+       "claim": "small olive reading raised",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דמחייבי קרבן אכזית קטן"
+       }
+      },
+      {
+       "claim": "rejected by baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אין מביא קרבן על שגגתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Egg: food from food, or one throatful. Fat: write it down, a later court may require a large olive. Measures: from Sinai, forgotten, established again.",
+     "claims": [
+      {
+       "claim": "food from food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אוכל הבא מחמת אוכל"
+       }
+      },
+      {
+       "claim": "one throatful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הבליעה מחזיק יותר מביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "later court may require large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      },
+      {
+       "claim": "Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "forgotten and restored",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא שכחום וחזרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The suggestion of a small bird's egg gets no answer on these lines; R. Abbahu's own reading follows, and Rashi says there is nothing to object against it. 'Increase the measures' is explained as requiring a large olive for an offering. The measures of punishments are a law given to Moses at Sinai, and the words about the court of Yaavetz are explained as establishing again what had been forgotten.",
+     "claims": [
+      {
+       "claim": "small bird unanswered, own reading follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "רבי אבהו דידיה"
+       }
+      },
+      {
+       "claim": "Rashi: nothing to object",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "רבו ואין להשיב עליו"
+       }
+      },
+      {
+       "claim": "large olive required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      },
+      {
+       "claim": "measures from Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      },
+      {
+       "claim": "reestablished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא שכחום וחזרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "R. Abbahu's own reading ties the egg's bulk to what the throat holds at one time, R. Elazar has one who eats forbidden fat nowadays write down the measure in case another court increases the measures, and R. Yochanan calls the measures of punishments a law given to Moses at Sinai.",
+     "claims": [
+      {
+       "claim": "throat at one time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הבליעה מחזיק יותר מביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "write measure for later court",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שמא יבא בית דין אחר וירבה"
+       }
+      },
+      {
+       "claim": "measures of punishments Sinai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway collects ideas about how measures are grounded, which is conceptual."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "That rule is the answer to the egg of the bar yokhani (lines 12 to 13). The small bird's egg is suggested after it and gets no answer; R. Abbahu's own reading follows (lines 13 to 17).",
+     "claims": [
+      {
+       "claim": "rule answers bar yokhani",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תפסת תפסת מועט תפסת"
+       }
+      },
+      {
+       "claim": "small bird after it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דציפורתא דזוטר טובא"
+       }
+      },
+      {
+       "claim": "own reading follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "רבי אבהו דידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers the suggestion of a small bird's egg by the rule 'if you grasped much, you have not grasped'.",
+     "claims": [
+      {
+       "claim": "grasp rule belongs to bar yokhani, not small bird",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תפסת תפסת מועט תפסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara raises this and rejects it from the baraita. It explains 'increase' as a later court not obligating an offering until there is a large olive (lines 20 to 25).",
+     "claims": [
+      {
+       "claim": "rejected from baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לא תעשינה בשגגה ואשם השב מידיעתו"
+       }
+      },
+      {
+       "claim": "large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Elazar's reason for writing down the measure is that a later court may obligate an offering for a small olive.",
+     "claims": [
+      {
+       "claim": "small olive reading is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דמחייבי קרבן אכזית קטן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara objects that punishments are written, and restates his words as the measures of punishments (lines 29 to 31).",
+     "claims": [
+      {
+       "claim": "objects written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עונשין מכתב"
+       }
+      },
+      {
+       "claim": "restated as measures",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "של עונשין הלכה למשה מסיני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan means that the punishments themselves are a law given to Moses at Sinai and are not written.",
+     "claims": [
+      {
+       "claim": "punishments are written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עונשין מכתב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].correction",
+     "class": "SEMANTIC",
+     "value": "It cites 'These are the commandments', that a prophet may not introduce anything new, and answers that they forgot them and established them again (lines 34 to 36).",
+     "claims": [
+      {
+       "claim": "verse cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והכתיב אלה המצות שאין נביא רשאי"
+       }
+      },
+      {
+       "claim": "forgot and restored",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא שכחום וחזרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes that the court of Yaavetz introduced the measures as something new.",
+     "claims": [
+      {
+       "claim": "innovation is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והכתיב אלה המצות שאין נביא רשאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "R. Abbahu citing R. Elazar: food that comes from food, which is a hen's egg. R. Abbahu's own: food that you eat at one time, and the Sages estimated that the throat holds no more than a hen's egg.",
+     "claims": [
+      {
+       "claim": "food from food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אוכל הבא מחמת אוכל"
+       }
+      },
+      {
+       "claim": "hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואיזה זה ביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "eaten at one time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אוכלו בבת אחת ושיערו חכמים"
+       }
+      },
+      {
+       "claim": "throat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הבליעה מחזיק יותר מביצת תרנגולת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What are the two readings of 'of all the food which may be eaten' that lead to a hen's egg?",
+     "claims": [
+      {
+       "claim": "verse read two ways to hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אוכל הבא מחמת אוכל"
+       }
+      },
+      {
+       "claim": "second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "רבי אבהו דידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "A kid lacks slaughter, and a ben pekua needs tearing. Rashi: one tears it and removes its blood.",
+     "claims": [
+      {
+       "claim": "kid lacks slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "גדי מחוסר"
+       }
+      },
+      {
+       "claim": "ben pekua tearing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואימא בן פקועה טעון קריעה"
+       }
+      },
+      {
+       "claim": "Rashi tear and remove blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "קורעו ומוציא את דמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why are a kid and a ben pekua not the 'food that comes from food'?",
+     "claims": [
+      {
+       "claim": "kid and ben pekua",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואימא גדי מחוסר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "That the court will not obligate an offering until there is a large olive. Rashi: so one who ate a medium olive writes 'I ate a medium olive', not 'I am obligated in a sin-offering'.",
+     "claims": [
+      {
+       "claim": "large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      },
+      {
+       "claim": "Rashi: write medium olive",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "כזית בינוני אכלתי"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "אל יכתוב מחוייבני חטאת אלא יכתוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara finally explain 'lest another court come and increase the measures'?",
+     "claims": [
+      {
+       "claim": "lest court increase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שמא יבא בית דין אחר וירבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "They forgot the measures, and they established them again.",
+     "claims": [
+      {
+       "claim": "forgot and reestablished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא שכחום וחזרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara answer the verse 'These are the commandments' for those who say the court of Yaavetz instituted the measures?",
+     "claims": [
+      {
+       "claim": "verse against Yaavetz view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והכתיב אלה המצות שאין נביא רשאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The candidates for 'food that comes from food' in order: a hen's egg, a kid, a ben pekua, the egg of the bar yokhani, the egg of a small bird",
+     "claims": [
+      {
+       "claim": "hen egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואיזה זה ביצת תרנגולת"
+       }
+      },
+      {
+       "claim": "kid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואימא גדי מחוסר"
+       }
+      },
+      {
+       "claim": "ben pekua",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואימא בן פקועה טעון קריעה"
+       }
+      },
+      {
+       "claim": "bar yokhani",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ואימא ביצת בר יוכני"
+       }
+      },
+      {
+       "claim": "small bird",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דציפורתא דזוטר טובא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item lists candidates in page order, a sequence."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "A hen's egg as the most that the throat holds at one time (R. Abbahu)",
+     "claims": [
+      {
+       "claim": "throat limit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הבליעה מחזיק יותר מביצת תרנגולת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "object",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item pictures a physical egg and throat, an object."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "A person writing 'I ate a medium olive' after eating forbidden fat (Rashi)",
+     "claims": [
+      {
+       "claim": "Rashi: write I ate a medium olive",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "כזית בינוני אכלתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item pictures a person writing, an action."
+    },
+    {
+     "path": "visualizableElements[3].item",
+     "class": "SEMANTIC",
+     "value": "Two meanings of 'increase the measures': an offering for a small olive (rejected), or no offering until there is a large olive",
+     "claims": [
+      {
+       "claim": "small olive offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דמחייבי קרבן אכזית קטן"
+       }
+      },
+      {
+       "claim": "large olive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מחייבי קרבן עד דאיכא כזית גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[3].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets two meanings of increase against each other, a contrast."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-080a-s03",
+   "lineRange": {
+    "startVilnaLine": 36,
+    "endVilnaLine": 47
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked all fields against their lines for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked speaker fields and named sages for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Checked speakers across steps, summary and quiz for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, memory anchor and resolution for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and last steps against line 47 for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields near the foot of the amud for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked whats, core move and glossary against Hebrew and Rashi for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked all quiz seeds for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked finalRuling against its lines for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Checked page summary and display text for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked both halves of each misconception for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Checked related sugya entries and prerequisites for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked visualizable element items for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line links for yoma-080a-s03; nothing stale."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked line numbers cited in fields and links for yoma-080a-s03; nothing stale."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-080a-l36].label",
+     "class": "SEMANTIC",
+     "value": "Shmuel: not an actual cheekful",
+     "claims": [
+      {
+       "claim": "not an actual cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l36].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda, citing Shmuel",
+     "claims": [
+      {
+       "claim": "Rav Yehuda citing Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l36].text",
+     "class": "SEMANTIC",
+     "value": "On 'one who drinks a cheekful': not an actual cheekful, but any amount that, if he moves it to one side, looks like a cheekful.",
+     "claims": [
+      {
+       "claim": "on drinking a cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "השותה מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "not actual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      },
+      {
+       "claim": "moved to a side looks full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l36].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36 to 39 explain the Mishnah's term, an explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l39].label",
+     "class": "SEMANTIC",
+     "value": "But the Mishnah says 'a cheekful'",
+     "claims": [
+      {
+       "claim": "Mishnah says cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והא אנן תנן מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l39].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והא אנן תנן מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l39].text",
+     "class": "SEMANTIC",
+     "value": "But we learned 'a cheekful'! Say: 'like a cheekful'.",
+     "claims": [
+      {
+       "claim": "we learned cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והא אנן תנן מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "say like a cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "אימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l39].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 39 challenges Shmuel from the Mishnah wording, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l40].label",
+     "class": "SEMANTIC",
+     "value": "A baraita: how much must one drink to be liable?",
+     "claims": [
+      {
+       "claim": "how much to be liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כמה ישתה ויהא חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l40].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "Gemara raises baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מיתיבי כמה ישתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l40].text",
+     "class": "SEMANTIC",
+     "value": "They raised an objection: how much must one drink to be liable? Beit Shammai say: a quarter [log]. Beit Hillel say: a cheekful. R. Yehuda says in the name of R. Eliezer: like a cheekful. R. Yehuda ben Beteira says: enough for a swallow. Rashi: the objection is from Beit Hillel.",
+     "claims": [
+      {
+       "claim": "how much",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כמה ישתה ויהא חייב"
+       }
+      },
+      {
+       "claim": "BS and BH",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "אומר משום ר\"א כמלא לוגמיו"
+       }
+      },
+      {
+       "claim": "swallow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בתירא אומר כדי גמיעה"
+       }
+      },
+      {
+       "claim": "Rashi: from Beit Hillel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "מדבית הלל קפריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l40].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 40 to 43 bring a baraita as a challenge (meitivi), an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l43].label",
+     "class": "SEMANTIC",
+     "value": "The baraita is explained like the Mishnah",
+     "claims": [
+      {
+       "claim": "baraita explained like Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "מי עדיפא ממתניתין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l43].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "מי עדיפא ממתניתין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l43].text",
+     "class": "SEMANTIC",
+     "value": "Is it better than our Mishnah, which we explained as enough to look like it? Here too: enough to look like it.",
+     "claims": [
+      {
+       "claim": "not better than Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "מי עדיפא ממתניתין"
+       }
+      },
+      {
+       "claim": "enough to look",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דאוקימנא כדי שיראה הכי נמי כדי שיראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l43].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 43 to 44 reply to the baraita challenge, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l45].label",
+     "class": "SEMANTIC",
+     "value": "Is that not R. Eliezer? A tight cheekful is the difference",
+     "claims": [
+      {
+       "claim": "is it R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אי הכי היינו ר\"א"
+       }
+      },
+      {
+       "claim": "tight cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "איכא בינייהו מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l45].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אי הכי היינו ר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l45].text",
+     "class": "SEMANTIC",
+     "value": "If so, this is R. Eliezer! The difference between them is a tight cheekful. Rashi: for Beit Hillel, when moved to one side it must look like a cheekful with room; for R. Eliezer, like a tight cheekful.",
+     "claims": [
+      {
+       "claim": "same as R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אי הכי היינו ר\"א"
+       }
+      },
+      {
+       "claim": "tight cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "בינייהו מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "Rashi: with room vs tight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "כמלא לוגמיו בריוח ולרבי אליעזר כמלא לוגמיו דחוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l45].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 45 challenges that this equals R. Eliezer, an objection that the same line answers."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l46].label",
+     "class": "SEMANTIC",
+     "value": "Then Beit Shammai are the lenient side",
+     "claims": [
+      {
+       "claim": "BS become lenient",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l46].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Hoshaya",
+     "claims": [
+      {
+       "claim": "Rav Hoshaya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "מתקיף לה רב הושעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l46].text",
+     "class": "SEMANTIC",
+     "value": "If so, this is among the leniencies of Beit Shammai and the stringencies of Beit Hillel! Rashi: Beit Hillel's amount is less than a quarter [log], so it should have been taught in tractate Eduyot with the leniencies of Beit Shammai.",
+     "claims": [
+      {
+       "claim": "leniencies of BS",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      },
+      {
+       "claim": "Rashi: less than quarter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "הוה ליה בציר מרביעית"
+       }
+      },
+      {
+       "claim": "Rashi: Eduyot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "וליתנייה במסכת עדיות גבי קולי בית שמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l46].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 46 to 47 open with matkif lah, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l47].label",
+     "class": "SEMANTIC",
+     "value": "A reply begins",
+     "claims": [
+      {
+       "claim": "reply begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אמר ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l47].speaker",
+     "class": "SEMANTIC",
+     "value": "Unnamed speaker, replying to Rav Hoshaya",
+     "claims": [
+      {
+       "claim": "unnamed reply to Rav Hoshaya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אמר ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l47].text",
+     "class": "SEMANTIC",
+     "value": "He said to him: ... The amud ends here, and the reply continues on the next amud.",
+     "claims": [
+      {
+       "claim": "he said to him, continues",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אמר ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-080a-l47].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 47 has only amar leh, so answer names the kind of reply before its content appears.",
+     "defect": "S3: The cut-off sentence has only 'amar leh' on this amud, so labelling it an answer names the kind of move before its content is on the page (P13).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Minor wording or completeness point; the facts stated are those of the cited lines. Logged as S3."
+     }
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36 to 47 compare four measures and two challenges, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If 'a cheekful' means only an amount that looks like a cheekful, how do Beit Hillel still differ from R. Eliezer and from Beit Shammai?",
+     "claims": [
+      {
+       "claim": "looks like cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      },
+      {
+       "claim": "differs from R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אי הכי היינו ר\"א"
+       }
+      },
+      {
+       "claim": "BS comparison",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "How much is 'a cheekful' of drink?",
+     "claims": [
+      {
+       "claim": "cheekful of drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "השותה מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "On the words 'one who drinks a cheekful', Rav Yehuda cites Shmuel: not an actual cheekful, but any amount that, if he moves it to one side, looks like a cheekful. But the Mishnah says 'a cheekful'! Say: 'like a cheekful'. A baraita is raised against this: how much must one drink to be liable? Beit Shammai say a quarter [log]; Beit Hillel say a cheekful; R. Yehuda says in the name of R. Eliezer, like a cheekful; R. Yehuda ben Beteira says, enough for a swallow. (Rashi: the objection is from Beit Hillel.) The Gemara answers that the baraita is no better than the Mishnah, and here too it means enough to look like a cheekful. Then Beit Hillel say the same as R. Eliezer! The difference between them is a tight cheekful. Rav Hoshaya objects: if so, this belongs to the leniencies of Beit Shammai and the stringencies of Beit Hillel. The amud ends as a reply to him begins.",
+     "claims": [
+      {
+       "claim": "Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      },
+      {
+       "claim": "looks full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      },
+      {
+       "claim": "Mishnah objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והא אנן תנן מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "say like",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כמלא לוגמיו מיתיבי"
+       }
+      },
+      {
+       "claim": "baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כמה ישתה ויהא חייב"
+       }
+      },
+      {
+       "claim": "BS BH",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "אומר משום ר\"א כמלא לוגמיו"
+       }
+      },
+      {
+       "claim": "swallow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בתירא אומר כדי גמיעה"
+       }
+      },
+      {
+       "claim": "Rashi BH",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "מדבית הלל קפריך"
+       }
+      },
+      {
+       "claim": "answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דאוקימנא כדי שיראה הכי נמי כדי שיראה"
+       }
+      },
+      {
+       "claim": "is it R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אי הכי היינו ר\"א"
+       }
+      },
+      {
+       "claim": "tight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "איכא בינייהו מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "Rav Hoshaya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      },
+      {
+       "claim": "reply begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אמר ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Enough for a swallow; the measure of R. Yehuda ben Beteira in the baraita.",
+     "claims": [
+      {
+       "claim": "swallow measure of Ben Beteira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בתירא אומר כדי גמיעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "כְּדֵי גְמִיעָה",
+     "claims": [
+      {
+       "claim": "term on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בתירא אומר כדי גמיעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kedei gemi'ah",
+     "claims": [
+      {
+       "claim": "transliterates term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בתירא אומר כדי גמיעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A tight cheekful; the difference between Beit Hillel and R. Eliezer. Rashi: for R. Eliezer the measure is like a tight cheekful, and for Beit Hillel it must look like a cheekful with room.",
+     "claims": [
+      {
+       "claim": "tight cheekful difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "איכא בינייהו מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "Rashi room vs tight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "כמלא לוגמיו בריוח ולרבי אליעזר כמלא לוגמיו דחוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "מְלֹא לוּגְמָיו דָּחוּק",
+     "claims": [
+      {
+       "claim": "term on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "melo lugmav dachuk",
+     "claims": [
+      {
+       "claim": "transliterates term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "With this explanation Beit Hillel's amount is smaller than Beit Shammai's quarter [log] (Rashi), and so Rav Hoshaya objects that Beit Hillel would be the stringent side.",
+     "claims": [
+      {
+       "claim": "Rashi: less than quarter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "הוה ליה בציר מרביעית"
+       }
+      },
+      {
+       "claim": "Hoshaya: BH stringent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara rewords the Mishnah as 'like a cheekful' and explains Beit Hillel in the baraita the same way. To keep Beit Hillel apart from R. Eliezer it points to a tight cheekful. Rashi: Beit Hillel require enough that, moved to one side, it looks like a cheekful with room, and for R. Eliezer the measure is like a tight cheekful. Rav Hoshaya then objects that, if so, this is among the leniencies of Beit Shammai and the stringencies of Beit Hillel. Rashi: Beit Hillel's amount is then less than a quarter [log], and the case should have been taught in tractate Eduyot with the leniencies of Beit Shammai.",
+     "claims": [
+      {
+       "claim": "reword Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "אימא"
+       }
+      },
+      {
+       "claim": "explain baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דאוקימנא כדי שיראה הכי נמי כדי שיראה"
+       }
+      },
+      {
+       "claim": "tight cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "איכא בינייהו מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "Rashi with room",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "כמלא לוגמיו בריוח ולרבי אליעזר כמלא לוגמיו דחוק"
+       }
+      },
+      {
+       "claim": "Rav Hoshaya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      },
+      {
+       "claim": "Rashi less than quarter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "הוה ליה בציר מרביעית"
+       }
+      },
+      {
+       "claim": "Rashi Eduyot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "וליתנייה במסכת עדיות גבי קולי בית שמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Shmuel says the measure is not an actual cheekful, but both the Mishnah and Beit Hillel in the baraita say 'a cheekful', and in the baraita R. Eliezer's view has the separate wording 'like a cheekful'.",
+     "claims": [
+      {
+       "claim": "Shmuel not actual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      },
+      {
+       "claim": "Mishnah says cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והא אנן תנן מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "BH say cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "R. Eliezer says like",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "אומר משום ר\"א כמלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does 'a cheekful' mean an actual cheekful, and if not, how much is it?",
+     "claims": [
+      {
+       "claim": "actual cheekful or not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take the larger measure as the stricter one. Rashi: Beit Hillel's amount is less than a quarter [log], Beit Shammai's measure. Rav Hoshaya counts this as a leniency of Beit Shammai and a stringency of Beit Hillel.",
+     "claims": [
+      {
+       "claim": "Rashi: less than quarter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "הוה ליה בציר מרביעית"
+       }
+      },
+      {
+       "claim": "BS measure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "leniency and stringency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Move it to one side and look: 'like a cheekful'. With room is Beit Hillel, tight is R. Eliezer (Rashi).",
+     "claims": [
+      {
+       "claim": "move aside and look",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      },
+      {
+       "claim": "Rashi: room vs tight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "כמלא לוגמיו בריוח ולרבי אליעזר כמלא לוגמיו דחוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The objection from the baraita is answered, and Beit Hillel and R. Eliezer are told apart by a tight cheekful. Rav Hoshaya's objection is not answered on this amud: the words 'he said to him' begin a reply that continues on the next amud.",
+     "claims": [
+      {
+       "claim": "baraita answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דאוקימנא כדי שיראה הכי נמי כדי שיראה"
+       }
+      },
+      {
+       "claim": "told apart by tight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "איכא בינייהו מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "Hoshaya objection open, reply begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אמר ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Shmuel explains the Mishnah's 'a cheekful' as an amount that looks like a cheekful when moved to one side, and the Gemara explains Beit Hillel in the baraita in the same way.",
+     "claims": [
+      {
+       "claim": "Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      },
+      {
+       "claim": "BH explained the same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "דאוקימנא כדי שיראה הכי נמי כדי שיראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states how a measure term is understood, which is conceptual."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda says in Shmuel's name: not an actual cheekful, but an amount that looks like a cheekful if he moves it to one side (lines 37 to 39).",
+     "claims": [
+      {
+       "claim": "not actual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      },
+      {
+       "claim": "looks full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Shmuel holds that one must drink an actual cheekful.",
+     "claims": [
+      {
+       "claim": "actual cheekful denied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says the difference between them is a tight cheekful (lines 45 to 46).",
+     "claims": [
+      {
+       "claim": "tight cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "איכא בינייהו מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Beit Hillel and R. Eliezer end up with exactly the same measure.",
+     "claims": [
+      {
+       "claim": "they differ",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "איכא בינייהו מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "He objects that this would be among the leniencies of Beit Shammai and the stringencies of Beit Hillel (lines 46 to 47).",
+     "claims": [
+      {
+       "claim": "leniencies of BS, stringencies of BH",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Hoshaya objects that Beit Shammai would be too strict.",
+     "claims": [
+      {
+       "claim": "objection is about BS leniency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Not an actual cheekful, but any amount that looks like a cheekful if he moves it to one side.",
+     "claims": [
+      {
+       "claim": "not actual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      },
+      {
+       "claim": "looks full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rav Yehuda citing Shmuel, what is the measure of 'a cheekful'?",
+     "claims": [
+      {
+       "claim": "Rav Yehuda citing Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהודה אמר שמואל לא מלא לוגמיו ממש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Beit Shammai: a quarter [log]. Beit Hillel: a cheekful. R. Yehuda in the name of R. Eliezer: like a cheekful. R. Yehuda ben Beteira: enough for a swallow.",
+     "claims": [
+      {
+       "claim": "BS BH",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "אומר משום ר\"א כמלא לוגמיו"
+       }
+      },
+      {
+       "claim": "swallow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בתירא אומר כדי גמיעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What are the four measures in the baraita, and who holds each?",
+     "claims": [
+      {
+       "claim": "four measures",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "He says that if Beit Hillel's cheekful is explained this way, it is among the leniencies of Beit Shammai and the stringencies of Beit Hillel. Rashi: Beit Hillel's amount is then less than Beit Shammai's quarter [log].",
+     "claims": [
+      {
+       "claim": "leniency and stringency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      },
+      {
+       "claim": "Rashi less than quarter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "הוה ליה בציר מרביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Why does Rav Hoshaya say that Beit Shammai would be the lenient side?",
+     "claims": [
+      {
+       "claim": "Hoshaya says BS lenient",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Drink moved to one side of the mouth so that it looks like a cheekful (Shmuel)",
+     "claims": [
+      {
+       "claim": "moved to one side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שאילו יסלקנו לצד אחד ויראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item shows drink being moved aside, an action."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The four measures of the baraita: a quarter [log], a cheekful, like a cheekful, enough for a swallow, each with the name of the one who holds it",
+     "claims": [
+      {
+       "claim": "quarter and cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "בש\"א רביעית ובה\"א מלא לוגמיו"
+       }
+      },
+      {
+       "claim": "like a cheekful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "אומר משום ר\"א כמלא לוגמיו"
+       }
+      },
+      {
+       "claim": "swallow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בתירא אומר כדי גמיעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "list",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item enumerates four measures, a list."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "A cheekful with room and a tight cheekful, as Beit Hillel and R. Eliezer are told apart (Rashi)",
+     "claims": [
+      {
+       "claim": "Rashi room vs tight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "כמלא לוגמיו בריוח ולרבי אליעזר כמלא לוגמיו דחוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets roomy against tight cheekful, a contrast."
+    }
+   ]
+  }
+ ]
+}
