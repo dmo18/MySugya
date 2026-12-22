@@ -1279,17 +1279,15 @@ try:
     # =========================================================================
     # 28-31. THE CRITICAL MERGE-BASE-RATCHET REGRESSION TEST. This is the test
     # that justifies the whole enrichment-regression-vs-merge-base gate: a
-    # genuine, already-merged improvement to a REAL baselined-invalid value
+    # genuine, already-merged improvement to a baselined-invalid value
     # must never be silently regressed by a later, unrelated PR -- even
     # though the frozen historical baseline ALONE would still accept the
     # regression, because that baseline enumerates ORIGINAL legacy debt and
     # is never rewritten by ordinary repairs, so a value inside its envelope
     # compares clean forever no matter what happened on main in between.
     #
-    # Step 1: pick a sugya whose display.hint is CURRENTLY invalid in the
-    #         REAL frozen baseline (scripts/baselines/yoma_enrichment_
-    #         contract_debt.json) -- not an invented synthetic value, a value
-    #         the frozen baseline already carries, confirmed by fingerprint.
+    # Step 1: plant a sugya whose display.hint is invalid and freeze it into
+    #         the fixture's baseline, confirmed by fingerprint.
     # Step 2: commit a legitimate improvement turning it into a
     #         contract-valid question. This is the simulated new main /
     #         merge-base (BASE_A_SHA).
@@ -1304,42 +1302,29 @@ try:
         del sys.modules["validate_enrichment_contracts"]
     import validate_enrichment_contracts as VEC
 
-    # The sugya is chosen from the live data, not hard-coded: certification
-    # repairs fix baselined hints one daf at a time (19b's was fixed in the
-    # 16a to 20b campaign), so a fixed pick goes stale. Take the first
-    # baseline occurrence whose sugya still carries that exact invalid hint.
-    real_baseline = json.loads(
-        (ROOT / "scripts/baselines/yoma_enrichment_contract_debt.json").read_text())
-    daf_28 = sid_28 = ORIGINAL_INVALID_HINT = fp28 = doc28 = sug28 = None
-    for occ in sorted(real_baseline["occurrences"].get("hint_not_a_question", []),
-                      key=lambda o: o["sugyaId"]):
-        cand_sid = occ["sugyaId"]
-        cand_daf = cand_sid.split("-")[1].lstrip("0")
-        try:
-            cand_doc = load_learning(cand_daf)
-        except Exception:
-            continue
-        cand = next((s for s in cand_doc["sugyot"] if s["id"] == cand_sid), None)
-        if cand is None:
-            continue
-        cand_hint = (cand.get("display") or {}).get("hint")
-        if not isinstance(cand_hint, str):
-            continue
-        cand_fp = VEC.fingerprint_occurrence("hint_not_a_question", cand_sid,
-                                             "display.hint", cand_hint)
-        if cand_fp == occ["fingerprint"]:
-            daf_28, sid_28, ORIGINAL_INVALID_HINT, fp28 = cand_daf, cand_sid, cand_hint, cand_fp
-            doc28, sug28 = cand_doc, cand
-            break
-    check("28 (setup). the live data still has a baselined-invalid display.hint to test with",
-          sid_28 is not None, "no remaining hint_not_a_question baseline occurrence")
-    if sid_28 is None:
-        raise SystemExit(1)
-    real_fps_28 = {o["fingerprint"] for o in real_baseline["occurrences"].get("hint_not_a_question", [])
-                  if o["sugyaId"] == sid_28}
-    check("28. picked a REAL baselined-invalid value: its fingerprint matches the "
-         "frozen baseline's own occurrence for this sugya (not an invented value)",
-          fp28 in real_fps_28, (fp28, sorted(real_fps_28)))
+    # The old invalid value is planted in the fixture and frozen into the
+    # fixture's own baseline (as in test 17). It used to be looked up in the
+    # live data, but every baselined hint there has now been repaired.
+    daf_28, sid_28 = "7b", "yoma-007b-s01"
+    ORIGINAL_INVALID_HINT = "The dispute over ritual impurity in the community"
+    doc28 = load_learning(daf_28)
+    sug28 = next(s for s in doc28["sugyot"] if s["id"] == sid_28)
+    sug28["display"]["hint"] = ORIGINAL_INVALID_HINT
+    save_learning(daf_28, doc28)
+    rebuild_yoma()
+    r28 = run([sys.executable, "scripts/validate_enrichment_contracts.py", "--module", "yoma",
+               "--update-baseline"], cwd=FIXTURE)
+    check("28 (setup). the fixture baseline is rewritten with the planted invalid hint",
+          r28.returncode == 0, out(r28))
+    commit("28. fixture only: a frozen baseline that carries an invalid hint")
+    fixture_baseline = json.loads(
+        (FIXTURE / "scripts/baselines/yoma_enrichment_contract_debt.json").read_text())
+    fp28 = VEC.fingerprint_occurrence("hint_not_a_question", sid_28, "display.hint",
+                                      ORIGINAL_INVALID_HINT)
+    fps_28 = {o["fingerprint"] for o in fixture_baseline["occurrences"]["hint_not_a_question"]
+              if o["sugyaId"] == sid_28}
+    check("28. the frozen baseline carries exactly the planted invalid value",
+          fps_28 == {fp28}, (fp28, sorted(fps_28)))
 
     # ---- 29. Base A: a legitimate improvement PR merges, turning the
     #          invalid hint into a contract-valid question. Simulated new

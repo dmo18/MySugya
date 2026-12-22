@@ -88,5 +88,5 @@ Then re-run all validation gates and commit learning_data.js.
 - Sugyot: 492
 - rashiLines (runtime, in learning_data.js): 8,854
 - rashiTranslations (source enrichment layer): 8,854
-- linkedGemaraLineIds declared associations: 10,047 (7,648 single-link, 1,186 multi-link, 279 Mishnah, 447 suffixed-id, 0 sparse, 20 boundary/empty-link, all 20 authorized in `scripts/allowlists/rashi_boundary_authorizations.json`); 0 broken, 0 cross-daf
+- linkedGemaraLineIds declared associations: live counts from `npm run audit:rashi-association:yoma -- --exhaustive-corpus` (they move with every certified page; 2 boundary/empty-link, both authorized in `scripts/allowlists/rashi_boundary_authorizations.json`); 0 broken, 0 cross-daf
 - Platform VERSION: see repository root `VERSION` (data-layer versions such as `DATA_VERSION` in this module's `learning_data.js` are tracked independently; see CLAUDE.md's Version management section)

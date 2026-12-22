@@ -7,14 +7,12 @@
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
       "module": "yoma",
-      "daf": "61a",
+      "daf": "25a",
       "sugyaIds": [
-        "yoma-061a-s01",
-        "yoma-061a-s02",
-        "yoma-061a-s03",
-        "yoma-061a-s04"
+        "yoma-025a-s01",
+        "yoma-025a-s02"
       ],
-      "firstReviewId": "mc1-61a-d1",
+      "firstReviewId": "mc1-25a-d1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -27,13 +25,14 @@
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
       "module": "yoma",
-      "daf": "71b",
+      "daf": "26a",
       "sugyaIds": [
-        "yoma-071b-s01",
-        "yoma-071b-s02",
-        "yoma-071b-s03"
+        "yoma-026a-s01",
+        "yoma-026a-s02",
+        "yoma-026a-s03",
+        "yoma-026a-s04"
       ],
-      "firstReviewId": "mc1-71b-d1",
+      "firstReviewId": "mc1-26a-d1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -46,15 +45,13 @@
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
       "module": "yoma",
-      "daf": "78a",
+      "daf": "26b",
       "sugyaIds": [
-        "yoma-078a-s01",
-        "yoma-078a-s02",
-        "yoma-078a-s03",
-        "yoma-078a-s04",
-        "yoma-078a-s05"
+        "yoma-026b-s01",
+        "yoma-026b-s02",
+        "yoma-026b-s03"
       ],
-      "firstReviewId": "mc1-78a-d1",
+      "firstReviewId": "mc1-26b-d1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -67,14 +64,11 @@
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
       "module": "yoma",
-      "daf": "78b",
+      "daf": "42a",
       "sugyaIds": [
-        "yoma-078b-s01",
-        "yoma-078b-s02",
-        "yoma-078b-s03",
-        "yoma-078b-s04"
+        "yoma-042a-s01"
       ],
-      "firstReviewId": "mc1-78b-d1",
+      "firstReviewId": "mc1-42a-d1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
@@ -87,13 +81,62 @@
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
       "module": "yoma",
-      "daf": "80b",
+      "daf": "86b",
       "sugyaIds": [
-        "yoma-080b-s01",
-        "yoma-080b-s02",
-        "yoma-080b-s03"
+        "yoma-086b-s01",
+        "yoma-086b-s02",
+        "yoma-086b-s03",
+        "yoma-086b-s04",
+        "yoma-086b-s05"
       ],
-      "firstReviewId": "mc1-80b-d1",
+      "firstReviewId": "mc1-86b-d1",
+      "policy": {
+        "sourceFirst": true,
+        "independentSecondPassRequired": true,
+        "rawSourceImmutable": true,
+        "rashiTranslationsImmutable": true,
+        "certificationRegistryRequired": true
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "type": "semantic-daf-repair",
+      "module": "yoma",
+      "daf": "87b",
+      "sugyaIds": [
+        "yoma-087b-s01",
+        "yoma-087b-s02",
+        "yoma-087b-s03"
+      ],
+      "firstReviewId": "mc1-87b-d1",
+      "policy": {
+        "sourceFirst": true,
+        "independentSecondPassRequired": true,
+        "rawSourceImmutable": "Hebrew and English letter for letter; segment placement only (segmentPlacement)",
+        "rashiTranslationsImmutable": "except linkedGemaraLineIds that follow a declared line id rename",
+        "certificationRegistryRequired": true
+      },
+      "segmentPlacement": {
+        "authorization": "ownerApprovedSegmentPlacement",
+        "approval": "D chose 'Fix all four now' on the decision card in the Yoma 81a to 88a thread (cmsg_01S9Qp6SdGLURg9CpaL7vX2KR41QSzqGtKFQg2wrYjbv9g), 2026-12-22 12:30 UTC: renumber the four Gemara lines on 81a, 83b, 85a and 87b and the line breaks that go with them.",
+        "changes": [
+          "The segment of Rabbi Yehuda's and Rav Hamnuna's confessions is labelled with its printed line 27, not 26, and its first display break follows the printed line."
+        ],
+        "lineIdRenames": {
+          "yoma-087b-l26": "yoma-087b-l27"
+        }
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "type": "semantic-daf-repair",
+      "module": "yoma",
+      "daf": "88a",
+      "sugyaIds": [
+        "yoma-088a-s01",
+        "yoma-088a-s02"
+      ],
+      "firstReviewId": "mc1-88a-d1",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,

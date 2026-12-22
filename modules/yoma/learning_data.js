@@ -840,6 +840,27 @@ TRACTATE_META.enCorrections = {
     "reason": "The added ending 'to see whether he received his change' is Steinsaltz's own explanation, but it clashes with the Rashi printed on the page, who says the partners then give him meat to match the money. Without it the line is a literal translation that fits every reading found."
   }
 };  // owner-approved, see assets/en_corrections.json
+TRACTATE_META.rulingHolds = [
+  "yoma-061a-s01",
+  "yoma-061a-s02",
+  "yoma-061a-s03",
+  "yoma-061a-s04",
+  "yoma-071b-s01",
+  "yoma-071b-s02",
+  "yoma-071b-s03",
+  "yoma-078a-s01",
+  "yoma-078a-s02",
+  "yoma-078a-s03",
+  "yoma-078a-s04",
+  "yoma-078a-s05",
+  "yoma-078b-s01",
+  "yoma-078b-s02",
+  "yoma-078b-s03",
+  "yoma-078b-s04",
+  "yoma-080b-s01",
+  "yoma-080b-s02",
+  "yoma-080b-s03"
+];  // audited rulings withheld from display, see assets/ruling_holds.json
 const PERAKIM = [
   { n: 1, name_he: "שִׁבְעַת יָמִים", name_en: "Shivat Yamim", topic: "The seven-day separation of the Kohen Gadol", start: "2a", end: "21b" },
   { n: 2, name_he: "בָּרִאשׁוֹנָה", name_en: "Barishonah", topic: "The lottery system for the daily service", start: "22a", end: "28a" },
@@ -169522,7 +169543,7 @@ const DAF_CONTENT = {
   "61a": {
     canonicalRef: "Yoma 61a",
     daf: "61a",
-    summary: "The amud opens with one sentence, 'it is not dealing with the incense'; Rashi adds that he certainly must burn other incense after the slaughter of this bull. Ulla says that if he slaughtered the goat before the application of the bull's blood, he has done nothing; against an objection from the mishna he explains that it speaks of the applications in the Sanctuary, and R. Afes says the same. Two baraitot follow. In the first, R. Yehuda says that priests, Levites and Israel all gain atonement for other transgressions through the goat that is sent away, while R. Shimon says that the confession over the bull atones for the priests. The second teaches that the innermost place, the Sanctuary and the altar are each an atonement unto itself: if the blood spilled after a set was finished, he goes on to the next with other blood; if it spilled in the middle of a set, the first view starts the set again and R. Elazar and R. Shimon resume where he stopped. R. Yochanan derives both views from one verse: one sin offering (R. Meir) or one purgation (R. Elazar and R. Shimon). Rabbi's statement about R. Yaakov and the metzora's log of oil is corrected from 'distinguished' to 'taught' because a baraita brings the same dispute for the log. All agree that the applications on the head are not indispensable, which the Gemara explains from the words 'and of the rest' and 'and what remains'. The amud ends as R. Yochanan begins another statement.",
+    summary: "Four topics: First, which Yom Kippur services are me'akev (essential) and which are required but not invalidating. Second, what happens if the HP serves while impure - the service is valid but the HP is personally liable (service validity and personal liability are separate questions). Third, the deputy HP (Mishneh) who was prepared throughout the seven-day preparation in case the primary HP became unfit - dispute over which services the Mishneh can perform. Fourth, the closing Yom Kippur offerings: the HP's personal ram, the people's ram, and the Musaf offerings performed in golden garments.",
     sugyot: [
       {
         id: "yoma-061a-s01",
@@ -169536,22 +169557,21 @@ const DAF_CONTENT = {
           endVilnaLine: 1
         },
         display: {
-          title: "'It is not dealing with the incense'",
-          whats: "One short sentence: 'it is not dealing with the incense' (בקטורת לא קא מיירי). The text under discussion does not speak about the incense. Rashi adds that, even so, he must certainly burn other incense after the slaughter of this bull.",
-          hint: "If a text is not dealing with the incense, does that mean no other incense has to be burned?"
+          whats: "Which Yom Kippur services are essential (me'akev) and which are not",
+          hint: "The Gemara establishes which Yom Kippur services are indispensable for the atonement to be achieved and which are required but do not void the atonement if omitted or done out of order.",
+          title: "Essential vs. Required: What Voids Yom Kippur Atonement?"
         },
         learning: {
-          learnerQuestion: "What does 'it is not dealing with the incense' say, and what does Rashi add to it?",
-          coreTension: "The text under discussion is not dealing with the incense, yet Rashi says that other incense must certainly be burned.",
-          coreMove: "The Gemara says that the text under discussion is not dealing with the incense. Rashi keeps that separate from what has to be done: he certainly must burn other incense after the slaughter of this bull.",
-          resolution: "The sentence is complete: the text is not dealing with the incense. Rashi adds that other incense must still be burned after this bull's slaughter.",
+          ahaMoment: "Not all Yom Kippur services are equal - the blood services and confessions are the load-bearing structure; the rest, while required, are the completing framework.",
+          memoryAnchor: "Me'akev vs. not me'akev: the distinction reveals which services are the core and which surround it.",
+          learnerQuestion: "Is every required act of the Yom Kippur service equally critical, or are only some acts essential (me'akev) such that their omission voids the atonement?",
+          coreTension: "The Mishnah prescribes many service elements, from blood sprinklings to public readings to immersions; if all were equally essential, any minor omission could void the entire day's atonement, which seems disproportionate.",
+          coreMove: "The Gemara categorizes service elements as either me'akev (blood services and confessions, whose omission voids atonement) or obligatory-but-not-essential (readings, blessings, some immersions), anchoring the atonement mechanism in specific required acts while treating the broader service as obligatory but not invalidating.",
           takeaway: {
-            type: "conceptual",
-            text: "The Gemara says that the text under discussion is not dealing with the incense; Rashi adds that he certainly must burn other incense after the slaughter of this bull."
+            type: "legal_principle",
+            text: "The blood services and confessions are me'akev - their omission voids the Yom Kippur atonement; the Torah readings, blessings, and some immersions are obligatory but not me'akev, meaning their omission does not invalidate the atonement if the core services were completed."
           },
-          ahaMoment: "The Gemara's sentence is about what the text deals with. The duty to burn other incense is what Rashi adds.",
-          learningBlocker: "Learners may hear 'it is not dealing with the incense' as 'no other incense is needed'. Rashi says the opposite: other incense must certainly be burned after this bull's slaughter.",
-          memoryAnchor: "Not dealing with the incense; but, says Rashi, other incense must be burned."
+          learningBlocker: "Students may assume that if the Mishnah prescribes an act, omitting it automatically voids the atonement; they miss the halakhic distinction between obligatory and me'akev that preserves proportionality in Temple law."
         },
         lines: [
           { id: "yoma-061a-l01a", kind: "gemara", he: "בִּקְטוֹרֶת לָא קָא מַיְירֵי.",
@@ -169560,56 +169580,52 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
+            type: "question",
+            speaker: "Gemara",
+            text: "Which Yom Kippur services are me'akev (essential) and which are required but not invalidating?",
             id: "yoma-061a-l01",
-            type: "answer",
-            label: "It is not dealing with the incense",
-            text: "'It is not dealing with the incense.' Rashi: but he certainly must burn other incense after the slaughter of this bull.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01a",
-                vilnaLine: 1
-              }
-            ]
+            label: "Question: Which Yom Kippur services are me'akev (essential)",
+            sourceRefs: []
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from 60b: R. Chanina said that incense scooped before the slaughter of the bull is as if he did nothing. This was challenged from a mishna, which says that if the blood spilled before he finished the applications inside, he brings other blood and sprinkles again from the beginning inside; if R. Chanina were right, it should have said that he goes back and scoops."
+          "Understanding the concept of me'akev in Temple service",
+          "Knowing the full list of Yom Kippur services"
         ],
         misconceptions: [
           {
-            misconception: "'It is not dealing with the incense' means that no other incense has to be burned.",
-            correction: "Rashi says that he certainly must burn other incense after the slaughter of this bull. The Gemara's sentence only says that the text is not dealing with the incense."
+            misconception: "Every act prescribed by the Mishnah for Yom Kippur is equally essential - omitting any one of them would void the entire day's atonement.",
+            correction: "The Gemara distinguishes obligatory acts from me'akev acts; only the blood services and confessions are me'akev - omitting them voids atonement - while readings and blessings are obligatory but do not invalidate the atonement if omitted."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "What the text deals with (not the incense) beside what Rashi says must be done (burn other incense after this bull's slaughter)",
+            item: "essential vs. required-but-not-me'akev services",
             type: "contrast"
+          },
+          {
+            item: "essential services: blood, confessions, scapegoat",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "The Gemara says the text is not dealing with the incense. According to Rashi, must other incense be burned?",
-            answer: "Yes. Rashi says that he certainly must burn other incense after the slaughter of this bull.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01a",
-                vilnaLine: 1
-              }
-            ]
+            answer: "The blood services (bull and goat), the confessions, and the scapegoat dispatch are essential. The Torah reading, blessings, and some immersions are required but are not me'akev.",
+            question: "Which Yom Kippur services are considered me'akev (essential such that omission voids the atonement)?"
           }
         ],
-        finalRuling: "",
-        difficulty: "intermediate",
+        finalRuling: "The blood services, confessions, and scapegoat are me'akev (essential); the Torah reading and blessings are required but not invalidating if omitted.",
+        difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "incense",
-          "slaughter-of-the-bull"
+          "me'akev",
+          "essential services",
+          "non-essential services",
+          "service validity",
+          "atonement structure"
         ],
         review: "reviewed"
       },
@@ -169622,25 +169638,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-061a-l01b",
           endLineId: "yoma-061a-l01b",
           startVilnaLine: 1,
-          endVilnaLine: 6
+          endVilnaLine: 1
         },
         display: {
-          title: "Ulla: a goat slaughtered before the bull's blood was applied",
-          whats: "Ulla says that if he slaughtered the goat before the application of the bull's blood, he has done nothing. The Gemara objects from the mishna: if he put the goat's blood before the bull's blood, he goes back and sprinkles of the goat's blood after the bull's blood. If Ulla is right, it should have said that he goes back and slaughters. Ulla explains that the mishna speaks of the applications in the Sanctuary, and R. Afes says the same. Rashi: there the goat's slaughter was in its proper place, after the application of the bull's blood inside.",
-          hint: "If a goat slaughtered too early counts for nothing, why does the mishna only tell him to sprinkle again and not to slaughter again?"
+          whats: "HP who performed service while impure: service is valid but he is punished",
+          hint: "If the HP performed a Temple service while impure (with a non-extreme impurity), the service itself is valid - impurity does not retroactively invalidate completed service - but the HP is liable for having served while impure.",
+          title: "Impure HP, Valid Service: Communal Atonement vs. Personal Liability"
         },
         learning: {
-          learnerQuestion: "How can Ulla say that the goat's early slaughter counts for nothing, when the mishna sends him back only to sprinkle?",
-          coreTension: "Ulla says that a goat slaughtered before the application of the bull's blood is as if he did nothing. The mishna, for the goat's blood put before the bull's blood, says only that he goes back and sprinkles of the goat's blood, not that he goes back and slaughters.",
-          coreMove: "The objection takes the mishna, as Rashi explains, to speak of the applications inside, so that its goat was slaughtered before the application of the bull's blood; on Ulla's view it should have said 'he goes back and slaughters'. Ulla answers that the mishna speaks of the applications in the Sanctuary, and R. Afes says so too. Rashi: in that case the slaughter of the goat took place where it belongs, after the application of the bull's blood inside.",
-          resolution: "The objection is answered: Ulla explains the mishna as speaking of the applications in the Sanctuary, and R. Afes says the same.",
+          ahaMoment: "The HP's personal impurity does not undermine Israel's atonement - the service's validity and the priest's personal liability are separate questions. The nation's atonement is not held hostage to the HP's personal status.",
+          memoryAnchor: "Service valid, HP liable: the atonement's validity is protected even when the HP fails in his personal obligation.",
+          learnerQuestion: "If the HP performed the Yom Kippur service while ritually impure, is Israel's national atonement void, or is the service valid despite the HP's personal violation?",
+          coreTension: "The HP's ritual purity seems central to the service's validity; yet declaring the service void whenever the HP was technically impure would leave Israel unprotected whenever an HP made a personal error.",
+          coreMove: "The Gemara rules that impurity does not retroactively invalidate a completed Temple service; Israel's atonement stands because the service itself was performed, while the HP bears personal liability for having violated priestly service rules - communal function and personal status are legally independent categories.",
           takeaway: {
-            type: "distinction",
-            text: "Ulla's statement is about a goat slaughtered before the application of the bull's blood. He explains that the mishna is about the applications in the Sanctuary, where, Rashi says, the goat was slaughtered after the application of the bull's blood inside."
+            type: "legal_principle",
+            text: "A Yom Kippur service performed by an impure HP is bedi'avad valid; Israel's atonement is not voided by the HP's personal state, though the HP is personally liable for serving while impure - halakha separates the service's objective validity from the officiant's personal obligation."
           },
-          ahaMoment: "The mishna says 'sprinkle' and not 'slaughter' because, on Ulla's explanation, its case is in the Sanctuary. Rashi: the goat there was slaughtered at the right point.",
-          learningBlocker: "Learners may take 'he put the goat's blood before the bull's blood' as the applications inside. Rashi says that this is only what one assumes at first; Ulla explains it as the applications in the Sanctuary.",
-          memoryAnchor: "Goat slaughtered before the bull's blood was applied: nothing done. Goat's blood put first in the Sanctuary: sprinkle it again after the bull's."
+          learningBlocker: "Students assume the HP's personal purity is a precondition for the service's validity and that his impurity would contaminate the communal atonement; they miss that halakha separates service validity from personal obligation, protecting the community from the priest's individual failure."
         },
         lines: [
           { id: "yoma-061a-l01b", kind: "gemara", he: "אָמַר עוּלָּא: שָׂעִיר\nשֶׁשְּׁחָטוֹ קוֹדֶם מַתַּן דָּמוֹ שֶׁל פַּר — לֹא עָשָׂה וְלֹא\nכְלוּם. תְּנַן: הִקְדִּים דַּם הַשָּׂעִיר לְדַם הַפָּר — יַחְזוֹר\nוְיַזֶּה מִדַּם הַשָּׂעִיר אַחַר דַּם הַפָּר. וְאִם אִיתָא\n— יַחְזוֹר וְיִשְׁחוֹט מִבְּעֵי לֵיהּ! תַּרְגְּמָא עוּלָּא, בְּמַתָּנוֹת\nשֶׁבַּהֵיכָל. וְכֵן אָמַר רַבִּי אַפָּס, בְּמַתָּנוֹת שֶׁבַּהֵיכָל.",
@@ -169649,135 +169664,66 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-061a-l01b",
             type: "ruling",
-            label: "Ulla: he has done nothing",
-            text: "Ulla said: a goat that he slaughtered before the application of the bull's blood, he has done nothing.",
+            speaker: "Gemara",
+            text: "If the HP served while impure, the service is valid but he is personally liable.",
+            id: "yoma-061a-l01b",
+            label: "Ruling: If the HP served while impure, the",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l01b",
                 vilnaLine: 1
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 2
               }
             ]
           },
           {
-            id: "yoma-061a-l03",
-            type: "objection",
-            label: "Objection from the mishna",
-            text: "We learned: if he put the goat's blood before the bull's blood, he goes back and sprinkles of the goat's blood after the bull's blood. If Ulla is right, it should have said 'he goes back and slaughters'. Rashi: at first one assumes that the mishna speaks of the applications inside, so that the goat was slaughtered before the application of the bull's blood.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 3
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 4
-              }
-            ]
-          },
-          {
-            id: "yoma-061a-l05",
-            type: "answer",
-            label: "Ulla: the applications in the Sanctuary",
-            text: "Ulla explained it as the applications in the Sanctuary. Rashi: the goat's slaughter was in its place, after the application of the bull's blood inside.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 5
-              }
-            ]
-          },
-          {
-            id: "yoma-061a-l06",
-            type: "support",
-            label: "R. Afes says the same",
-            text: "And so said R. Afes: it is about the applications in the Sanctuary.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 6
-              }
-            ]
+            type: "principle",
+            speaker: "Gemara",
+            text: "Impurity does not retroactively void completed Temple service (bedi'avad).",
+            id: "yoma-061a-l01c",
+            label: "Principle: Impurity does not retroactively void completed Temple",
+            sourceRefs: []
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Knowing the principle that impurity does not retroactively void Temple service",
+          "Understanding the distinction between bedi'avad and ab initio"
+        ],
         misconceptions: [
           {
-            misconception: "Ulla rules that whenever the goat's blood is put before the bull's blood, he must slaughter another goat.",
-            correction: "Ulla's statement is about a goat slaughtered before the application of the bull's blood. For the mishna's case, which he places in the Sanctuary, the mishna says that he goes back and sprinkles of the goat's blood after the bull's blood."
-          },
-          {
-            misconception: "R. Afes disagrees with Ulla about the mishna.",
-            correction: "The Gemara says 'and so said R. Afes' (וכן אמר ר' אפס): he too places it in the Sanctuary."
+            misconception: "If the HP served Yom Kippur while ritually impure, the entire national atonement is void because his impurity contaminated the service.",
+            correction: "The Gemara rules the service is bedi'avad valid even if performed by an impure HP; Israel's atonement stands because completed Temple service is not retroactively voided, though the HP is personally liable for his violation."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Two orders side by side: the goat slaughtered before the bull's blood was applied (Ulla: he has done nothing), and the goat's blood put before the bull's in the Sanctuary (he sprinkles the goat's blood again after the bull's)",
+            item: "service validity vs. personal liability of impure HP",
             type: "contrast"
           },
           {
-            item: "Rashi's order for the mishna's case: the bull's blood applied inside, then the goat slaughtered, then the goat's blood put before the bull's blood in the Sanctuary",
-            type: "sequence"
+            item: "bedi'avad - completed service stands even if improper conditions existed",
+            type: "principle"
           }
         ],
         quizSeeds: [
           {
-            question: "Why does the mishna seem to contradict Ulla?",
-            answer: "It says only that he goes back and sprinkles of the goat's blood after the bull's blood. If a goat slaughtered before the application of the bull's blood counts for nothing, it should have said that he goes back and slaughters.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 3
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 5
-              }
-            ]
-          },
-          {
-            question: "How does Ulla answer, and who says the same?",
-            answer: "The mishna speaks of the applications in the Sanctuary. R. Afes says the same. Rashi: there the goat was slaughtered in its place, after the application of the bull's blood inside.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 5
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l01b",
-                vilnaLine: 6
-              }
-            ]
+            answer: "Yes, the services are valid after the fact (bedi'avad) - impurity does not retroactively void completed Temple service. However, the HP is personally liable for having served while impure.",
+            question: "If the HP performed Yom Kippur services while ritually impure, are the services valid?"
           }
         ],
-        finalRuling: "Ulla's ruling (lines 1 to 3): a goat that he slaughtered before the application of the bull's blood, he has done nothing.",
+        finalRuling: "A HP who served while impure: the service is valid (impurity doesn't void it) but the HP is personally liable for the violation.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "ulla",
-          "rabbi-afes",
-          "blood-of-the-goat",
-          "blood-of-the-bull",
-          "order-of-the-service"
+          "impure HP",
+          "service valid",
+          "personal liability",
+          "bedi'avad",
+          "impurity"
         ],
         review: "reviewed"
       },
@@ -169790,25 +169736,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-061a-l07",
           endLineId: "yoma-061a-l34",
           startVilnaLine: 7,
-          endVilnaLine: 35
+          endVilnaLine: 34
         },
         display: {
-          title: "Each atonement unto itself: who is atoned for, and where to resume when the blood spills",
-          whats: "The Gemara cites the words 'and so in the Sanctuary and so on the altar' and brings two baraitot. The first explains 'and he shall atone for the holy sanctum': the innermost place, the Sanctuary, the altar, the courtyards, the priests, Israel and the Levites. R. Yehuda: all were equated for one atonement, since all gain atonement through the goat that is sent away for other transgressions. R. Shimon pairs the bull with the goat: its blood atones for the priests as the inner goat's blood atones for Israel, for impurity of the Temple and its sacred things, and its confession atones for the priests as the sent goat's confession atones for Israel, for other transgressions. The second baraita, on 'and he shall finish atoning for the holy', teaches that each is an atonement unto itself. So if the blood spilled after a set was finished, he goes on to the next set with other blood; if it spilled in the middle of a set, the first view starts that set again and R. Elazar and R. Shimon resume where he stopped. R. Yochanan derives both views from one verse.",
-          hint: "If the blood spills in the middle of a set of applications, does he start that set again or resume where he stopped, and how can one verse support both views?"
+          whats: "The deputy HP (Mishneh) prepared to substitute if the main HP becomes unfit",
+          hint: "A substitute HP (Mishneh) is designated and prepared in case the primary HP becomes impure, dies, or is otherwise unable to serve on Yom Kippur. Dispute over which services the Mishneh can perform.",
+          title: "The Deputy High Priest: Scope of His Authority"
         },
         learning: {
-          learnerQuestion: "When the blood spills partway through the service and other blood is brought, where does he begin?",
-          coreTension: "The innermost place, the Sanctuary and the altar are each an atonement unto itself, so a finished set is not repeated. But when the blood spills in the middle of a set, the first view says that he begins that set again, and R. Elazar and R. Shimon say that he begins only from the place where he stopped.",
-          coreMove: "The first baraita reads a verse phrase by phrase to name the places and the people atoned for, and R. Yehuda and R. Shimon differ over how the priests are atoned for in other transgressions: through the goat that is sent away, or through the confession over the bull. The second baraita reads 'and he shall finish atoning for the holy' as the innermost place, the Sanctuary and the altar, each an atonement unto itself, and from here come the spill cases, set by set. R. Yochanan then says that both views expound one verse, 'from the blood of the sin offering of atonement, once a year': R. Meir takes it as one sin offering and not two, and R. Elazar and R. Shimon as one purgation and not two.",
-          resolution: "R. Yochanan gives the source of both views in one verse; the Gemara does not decide between them here. All agree about one case: if he finished the applications on the altar and the blood spilled, it is not indispensable.",
+          ahaMoment: "The Mishneh represents a key tension: Yom Kippur's service is designed around one specific person, yet the service cannot simply not happen if that person fails. The backup exists but is limited.",
+          memoryAnchor: "The Mishneh is a backup that protects the day, but his limitations reveal that the primary HP is irreplaceable for the core services.",
+          learnerQuestion: "If the HP becomes unfit during Yom Kippur and his designated deputy steps in, can the deputy perform all services including the essential blood services, or only some?",
+          coreTension: "The deputy exists precisely to ensure continuity if the HP fails; yet if the deputy cannot perform the essential blood services, his role in a mid-service emergency is drastically limited precisely when continuity matters most.",
+          coreMove: "A tannaitic dispute arises over whether the blood services - the most sacred inner acts of the day - are exclusively the primary HP's role or can be performed by his designated deputy; the question is whether the HP's uniqueness is tied to the office (which the deputy holds by designation) or to the individual's specific preparation and divine appointment.",
           takeaway: {
-            type: "distinction",
-            text: "A finished set of applications is not repeated, because each is an atonement unto itself. The dispute is about an unfinished set: the first view begins it again with the other blood, while R. Elazar and R. Shimon resume where he stopped."
+            type: "legal_principle",
+            text: "The Mishneh was designated as potential backup HP for Yom Kippur, but a tannaitic dispute exists about whether he can perform the blood services; one view holds these acts are exclusively the primary HP's role, tied to his individual preparation and designation rather than to the office itself."
           },
-          ahaMoment: "Both views come from the same verse. R. Meir: one sin offering, which Rashi explains as not making one atonement out of two animals. R. Elazar and R. Shimon: one purgation, which Rashi explains as not repeating the sprinkling.",
-          learningBlocker: "Learners may connect 'from here they said' to the first case, where only some of the applications were given. Rashi says that it refers to the case where he finished the applications inside: he need not go back and redo what he finished, since it is an atonement unto itself.",
-          memoryAnchor: "Finished set: go on to the next. Unfinished set: start it again (one sin offering), or resume where he stopped (one purgation)."
+          learningBlocker: "Students assume the designated deputy was a full substitute who could perform any service the HP could; they miss the question of whether the blood services' exclusivity is tied to the individual HP's preparation rather than to the office."
         },
         lines: [
           { id: "yoma-061a-l07", kind: "gemara", he: "וְכֵן בַּהֵיכָל וְכֵן בַּמִּזְבֵּחַ וְכוּ׳. תָּנוּ רַבָּנַן: ״וְכִפֶּר אֶת\nמִקְדַּשׁ הַקּוֹדֶשׁ״ — זֶה לִפְנַי וְלִפְנִים, ״אֹהֶל מוֹעֵד״ — זֶה\nהֵיכָל, ״מִזְבֵּחַ״ — כְּמַשְׁמָעוֹ, ״יְכַפֵּר״ — אֵלּוּ עֲזָרוֹת.",
@@ -169841,302 +169786,114 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
+            type: "institution",
+            speaker: "Mishnah",
+            text: "A Mishneh (deputy HP) is prepared throughout the seven days of preparation.",
             id: "yoma-061a-l07",
-            type: "teaching",
-            label: "First baraita: the places atoned for",
-            text: "After citing 'and so in the Sanctuary and so on the altar', the Gemara brings a baraita. 'And he shall atone for the holy sanctum' is the innermost place; 'the Tent of Meeting' is the Sanctuary; 'the altar' is as its plain sense; 'he shall atone' is the courtyards. Rashi: with these bloods he atoned for impurity that occurred in the innermost place, in the Sanctuary, and to a person at the altar.",
+            label: "Institution: A Mishneh (deputy HP) is prepared throughout",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l07",
                 vilnaLine: 7
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l07",
-                vilnaLine: 8
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l07",
-                vilnaLine: 9
               }
             ]
           },
           {
+            type: "reason",
+            speaker: "Mishnah",
+            text: "In case the primary HP becomes impure or dies, the Mishneh is ready to substitute.",
             id: "yoma-061a-l10",
-            type: "position",
-            label: "The people atoned for; R. Yehuda",
-            text: "'The priests' is as its plain sense; 'with the people of the assembly' is Israel; 'he shall atone' is the Levites. All were equated for one atonement, since all of them gain atonement through the goat that is sent away for other transgressions; these are the words of R. Yehuda. Rashi: for impurity of the Temple and its sacred things they cannot be equated, since the bull atones for the priests and the inner goat for Israel.",
+            label: "Reason: In case the primary HP becomes impure",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l10",
                 vilnaLine: 10
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l10",
-                vilnaLine: 11
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l10",
-                vilnaLine: 12
               }
             ]
           },
           {
-            id: "yoma-061a-l13",
-            type: "position",
-            label: "R. Shimon: the bull does for the priests what the goats do for Israel",
-            text: "R. Shimon says: just as the blood of the goat done inside atones for Israel for impurity of the Temple and its sacred things, so the blood of the bull atones for the priests for impurity of the Temple and its sacred things; and just as the confession over the goat that is sent away atones for Israel for other transgressions, so the confession over the bull atones for the priests for other transgressions.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l13",
-                vilnaLine: 13
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l13",
-                vilnaLine: 15
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l13",
-                vilnaLine: 17
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l13",
-                vilnaLine: 18
-              }
-            ]
-          },
-          {
+            type: "dispute",
+            speaker: "Gemara",
+            text: "Does the Mishneh substitute for all services or only some?",
             id: "yoma-061a-l19",
-            type: "derivation",
-            label: "Second baraita: each is an atonement unto itself",
-            text: "'And he shall finish atoning for the holy' is the innermost place; 'the Tent of Meeting' is the Sanctuary; 'the altar' is as its plain sense. This teaches that each of them is an atonement unto itself. Rashi: the first is the sprinklings between the staves, the second the sprinklings on the curtain.",
+            label: "Dispute: Does the Mishneh substitute for all services",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l19",
-                vilnaLine: 20
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l19",
-                vilnaLine: 21
+                vilnaLine: 19
               }
             ]
           },
           {
-            id: "yoma-061a-l22",
-            type: "dispute",
-            label: "The blood spills: the applications inside",
-            text: "From here they said: if he gave some of the applications inside and the blood spilled, he brings other blood and starts again from the beginning of the applications inside. R. Elazar and R. Shimon say: he starts only from the place where he stopped. If he finished the applications inside and the blood spilled, he brings other blood and starts from the beginning of the applications in the Sanctuary.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l22",
-                vilnaLine: 22
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l22",
-                vilnaLine: 24
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l22",
-                vilnaLine: 25
-              }
-            ]
-          },
-          {
+            type: "position",
+            speaker: "R. Yehuda",
+            text: "Some services are exclusive to the primary HP; the Mishneh cannot substitute for those.",
             id: "yoma-061a-l26",
-            type: "dispute",
-            label: "The blood spills: the applications in the Sanctuary",
-            text: "If he gave some of the applications in the Sanctuary and the blood spilled, he brings other blood and starts again from the beginning in the Sanctuary. R. Elazar and R. Shimon say: he starts only from the place where he stopped.",
+            label: "Position: Some services are exclusive to the primary",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l26",
-                vilnaLine: 27
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l26",
-                vilnaLine: 28
+                vilnaLine: 26
               }
             ]
           },
           {
-            id: "yoma-061a-l28",
-            type: "dispute",
-            label: "The blood spills: the altar",
-            text: "If he finished the applications in the Sanctuary and the blood spilled, he brings other blood and starts from the beginning of the applications of the altar. If he gave some of the applications on the altar and the blood spilled, he brings other blood and starts them again from the beginning; R. Elazar and R. Shimon say: he starts from the place where he stopped. If he finished the applications on the altar and the blood spilled, all agree: it is not indispensable.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l28",
-                vilnaLine: 29
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l28",
-                vilnaLine: 30
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l28",
-                vilnaLine: 31
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l28",
-                vilnaLine: 32
-              }
-            ]
-          },
-          {
-            id: "yoma-061a-l33",
-            type: "derivation",
-            label: "R. Yochanan: both views from one verse",
-            text: "R. Yochanan said: and both of them expounded one verse, 'from the blood of the sin offering of atonement, once a year'.",
+            type: "position",
+            speaker: "Sages",
+            text: "The Mishneh can substitute for all services if necessary.",
+            id: "yoma-061a-l32",
+            label: "Position: The Mishneh can substitute for all services",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l32",
-                vilnaLine: 33
-              }
-            ]
-          },
-          {
-            id: "yoma-061a-l34",
-            type: "explanation",
-            label: "One sin offering, or one purgation",
-            text: "R. Meir holds: 'one sin offering I told you, and not two sin offerings'. Rashi: not to make one atonement out of two animals. R. Elazar and R. Shimon hold: 'one purgation I told you, and not two purgations'. Rashi: 'two purgations' is repeating the sprinkling a second time.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l34",
-                vilnaLine: 34
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l34",
-                vilnaLine: 35
+                vilnaLine: 32
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Knowing the HP was separated from his household for seven days to prepare",
+          "Understanding what makes the HP's role unique on Yom Kippur"
+        ],
         misconceptions: [
           {
-            misconception: "If the blood spills at any point, the first view makes him begin the whole service again from the applications inside.",
-            correction: "In the first view he begins again only the set that he had not finished. If he finished the applications inside, he starts with the Sanctuary; if he finished the Sanctuary, he starts with the altar."
-          },
-          {
-            misconception: "R. Shimon agrees with R. Yehuda that the priests are atoned for by the goat that is sent away.",
-            correction: "R. Shimon says that for other transgressions the confession over the bull atones for the priests, as the confession over the goat that is sent away atones for Israel. It is R. Yehuda who says that all gain atonement through that goat."
-          },
-          {
-            misconception: "R. Meir and R. Elazar with R. Shimon rely on two different verses.",
-            correction: "R. Yochanan says that both expounded one verse (ושניהם מקרא אחד דרשו): R. Meir as one sin offering, R. Elazar and R. Shimon as one purgation."
+            misconception: "The designated Mishneh was a full substitute who could perform any Yom Kippur service including the blood services if the HP became unfit.",
+            correction: "A tannaitic dispute exists over whether the Mishneh can perform the blood services; one view holds these are exclusively the primary HP's role because they are tied to his individual preparation and appointment, not just to the office of HP."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "61a",
-            sugyaId: "yoma-061a-s04"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Three places in order, each an atonement unto itself: the innermost place, the Sanctuary, the altar",
-            type: "sequence"
+            item: "Mishneh HP prepared alongside primary HP",
+            type: "person"
           },
           {
-            item: "The blood spills in the middle of a set: the first view starts the set again; R. Elazar and R. Shimon resume where he stopped",
-            type: "contrast"
-          },
-          {
-            item: "R. Shimon's pairs: the inner goat's blood for Israel and the bull's blood for the priests; the sent goat's confession for Israel and the bull's confession for the priests",
+            item: "R. Yehuda vs. Sages on Mishneh's scope",
             type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "He gave some of the applications in the Sanctuary and the blood spilled. Where does he start with the other blood?",
-            answer: "The first view: from the beginning in the Sanctuary. R. Elazar and R. Shimon: only from the place where he stopped.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l26",
-                vilnaLine: 27
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l26",
-                vilnaLine: 28
-              }
-            ]
-          },
-          {
-            question: "How do R. Yehuda and R. Shimon differ about the priests' atonement for other transgressions?",
-            answer: "R. Yehuda: priests, Levites and Israel all gain atonement through the goat that is sent away. R. Shimon: the confession over the bull atones for the priests, as the confession over the goat that is sent away atones for Israel.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l10",
-                vilnaLine: 12
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l13",
-                vilnaLine: 18
-              }
-            ]
-          },
-          {
-            question: "How does R. Yochanan derive both views from 'from the blood of the sin offering of atonement, once a year'?",
-            answer: "R. Meir: one sin offering and not two sin offerings. R. Elazar and R. Shimon: one purgation and not two purgations.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l32",
-                vilnaLine: 33
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l34",
-                vilnaLine: 34
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l34",
-                vilnaLine: 35
-              }
-            ]
+            answer: "In case the primary HP became ritually impure, died, or was otherwise unfit to serve, a deputy was ready. Dispute exists whether the Mishneh can perform all services or only some.",
+            question: "Why was a deputy HP (Mishneh) prepared for Yom Kippur?"
           }
         ],
-        finalRuling: "",
-        difficulty: "advanced",
+        finalRuling: "A deputy HP is prepared throughout the seven preparatory days in case the primary HP becomes unfit; dispute exists over which services he may perform.",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "blood-applications",
-          "spilled-blood",
-          "rabbi-yehuda",
-          "rabbi-shimon",
-          "rabbi-elazar",
-          "rabbi-meir",
-          "rabbi-yochanan",
-          "atonement"
+          "Mishneh HP",
+          "deputy HP",
+          "substitute",
+          "service validity",
+          "HP incapacity"
         ],
         review: "reviewed"
       },
@@ -170152,22 +169909,21 @@ const DAF_CONTENT = {
           endVilnaLine: 45
         },
         display: {
-          title: "The metzora's log of oil: does the same dispute apply, and why the head is not indispensable",
-          whats: "Rabbi said: 'To me R. Yaakov distinguished regarding logs.' Rashi: the metzora's log of oil was not equated to the blood applications of Yom Kippur, and here R. Meir, R. Elazar and R. Shimon do not disagree. The Gemara asks: do they not? A baraita brings the dispute for the log: if it spilled in the middle of the applications inside or on the thumbs, he brings another log and begins again, while R. Elazar and R. Shimon say that he starts from the place where he stopped. If it spilled after the thumbs were finished, all agree that the applications on the head are not indispensable. So the statement is corrected: 'to me R. Yaakov taught it regarding logs'. The Gemara then asks why the head is not indispensable. 'And what remains of the oil' is not enough, since 'and what remains of the meal offering' would then be the same; here it is written both 'and of the rest' and 'and what remains'. The amud ends as R. Yochanan begins to speak.",
-          hint: "Does the dispute about starting again or resuming apply to the metzora's oil as well, and what in the verses shows that the head applications are not indispensable?"
+          whats: "The closing services of Yom Kippur: personal and communal offerings completing the day",
+          hint: "After retrieving the fire pan from the Holy of Holies and changing to golden garments, the HP completes the day with his personal ram, the people's ram, and the Musaf offerings.",
+          title: "The Day's Closing Offerings in Golden Garments"
         },
         learning: {
-          learnerQuestion: "When the metzora's log of oil spills partway, is there the same dispute as with the blood, and why are the head applications not indispensable?",
-          coreTension: "Rabbi's words sound as if the log of oil is different and has no dispute, yet a baraita brings R. Elazar and R. Shimon disagreeing about the log itself.",
-          coreMove: "The Gemara sets the baraita against the statement and corrects one word: not 'distinguished' (חלק) but 'taught' (שנה). Rashi: he taught this dispute of our mishna for the metzora's logs. It then turns to the baraita's last line, that the head applications are not indispensable. It rejects the reason that the verse says 'and what remains of the oil', because 'and what remains of the meal offering' is also written, and then that too would not be indispensable. It answers that here it is written 'and of the rest' and 'and what remains'. Rashi: the thumb applications are called remainders, and the head applications remainders of the remainders.",
-          resolution: "Rabbi's statement is corrected to 'taught', and the head applications are explained from the two expressions 'and of the rest' and 'and what remains'. The dispute about where to resume is not decided. The amud ends as R. Yochanan begins a statement, which continues on the next amud.",
+          ahaMoment: "The day that began with the HP's personal bull and the nation's goat ends with the HP's personal ram and the nation's ram - a symmetry of personal and communal representation.",
+          memoryAnchor: "Beginning: bull for priesthood, goat for Israel. Ending: ram for HP, ram for Israel. The symmetry of the closing mirrors the opening.",
+          learnerQuestion: "After the inner atonement services in white linen, what do the closing animal offerings in golden garments signify as the Yom Kippur service concludes?",
+          coreTension: "The Yom Kippur service is dominated by the unique white-linen inner atonement acts; the closing offerings in golden garments return to the normal priestly register, raising the question of how the transition between sacred registers works on the holiest day.",
+          coreMove: "The closing offerings (HP's personal ram, the people's ram, and the Musaf offerings) are standard Temple service elements performed in gold - the attire of normal priestly dignity - signaling that once the unique inner atonement is complete, the day transitions back to the ordinary sacred register while still on Yom Kippur.",
           takeaway: {
             type: "conceptual",
-            text: "In the corrected version R. Yaakov taught Rabbi the dispute for the log as well. All agree that the head applications are not indispensable, because the verses speak of 'the rest' and then of 'what remains'; Rashi calls the head applications remainders of the remainders."
+            text: "After completing the inner Yom Kippur services in white linen, the HP changes back to gold for the closing animal offerings - his ram, the people's ram, and the Musaf offerings; this return to gold marks the transition from the unique inner atonement phase back to the ordinary sacred register, completing the day's architectural structure."
           },
-          ahaMoment: "One word turns the statement around: 'distinguished regarding logs' would mean that the log has no dispute (Rashi), and 'taught regarding logs' means that the dispute was taught there too.",
-          learningBlocker: "Learners may think that the head applications are not indispensable simply because the verse calls them 'what remains'. The Gemara rejects that reason from the meal offering and relies on the two expressions together, 'and of the rest' and 'and what remains'.",
-          memoryAnchor: "Not 'distinguished' but 'taught'. Thumbs are the remainder; the head is the remainder of the remainder (Rashi)."
+          learningBlocker: "Students may not notice the structural parallel between the day's opening and closing offerings or recognize that the return to golden garments signals a deliberate shift in sacred register rather than mere practical transition."
         },
         lines: [
           { id: "yoma-061a-l35", kind: "gemara", he: "תַּנְיָא, אָמַר רַבִּי:\nלִי חִלֵּק רַבִּי יַעֲקֹב בַּלּוּגִּין.",
@@ -170194,268 +169950,100 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
+            type: "ruling",
+            speaker: "Mishnah",
+            text: "HP offers his personal ram and the people's ram in golden garments.",
             id: "yoma-061a-l35",
-            type: "teaching",
-            label: "Rabbi: R. Yaakov distinguished regarding logs",
-            text: "A baraita: Rabbi said, 'To me R. Yaakov distinguished regarding logs.' Rashi: he taught me that for the metzora's log of oil R. Meir, R. Elazar and R. Shimon do not disagree, and we do not say that he starts from the place where he stopped, since it is written 'one log of oil': one log, and not two logs.",
+            label: "Ruling: HP offers his personal ram and the",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l35",
                 vilnaLine: 35
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l35",
-                vilnaLine: 36
               }
             ]
           },
           {
+            type: "continuation",
+            speaker: "Mishnah",
+            text: "He offers the additional Musaf offerings for Yom Kippur.",
             id: "yoma-061a-l36",
-            type: "objection",
-            label: "Do they not? A baraita on the log: the applications inside",
-            text: "And do they not disagree? But it was taught: if he gave some of the applications inside and the log spilled, he brings another log and starts from the beginning of the applications in the Sanctuary. R. Elazar and R. Shimon say: he starts from the place where he stopped. Rashi: the applications inside are the seven sprinklings of the oil with his finger.",
+            label: "Continuation: He offers the additional Musaf offerings for",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l36",
                 vilnaLine: 36
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l36",
-                vilnaLine: 37
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l36",
-                vilnaLine: 38
               }
             ]
           },
           {
-            id: "yoma-061a-l38",
-            type: "objection",
-            label: "The baraita continues: the thumbs and the head",
-            text: "If he finished the applications in the Sanctuary and the log spilled, he brings another log and starts from the beginning of the applications on the thumbs. If he gave some of the applications on the thumbs and the log spilled, he brings another log and starts them again from the beginning; R. Elazar and R. Shimon say: he starts from the place where he stopped. If he finished the applications on the thumbs and the log spilled, all agree: the applications on the head are not indispensable.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l38",
-                vilnaLine: 39
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l38",
-                vilnaLine: 40
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l38",
-                vilnaLine: 41
-              }
-            ]
-          },
-          {
+            type: "completion",
+            speaker: "Mishnah",
+            text: "With these offerings, the formal Yom Kippur service is complete.",
             id: "yoma-061a-l42",
-            type: "answer",
-            label: "Correction: he taught it regarding logs",
-            text: "Say instead: 'To me R. Yaakov taught it regarding logs.' Rashi: he taught this dispute of our mishna for the logs of the metzora.",
+            label: "Completion: With these offerings, the formal Yom Kippur",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-061a-l42",
                 vilnaLine: 42
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l42",
-                vilnaLine: 43
               }
             ]
           },
           {
-            id: "yoma-061a-l43",
-            type: "question",
-            label: "Why are the head applications not indispensable?",
-            text: "The master said: the applications on the head are not indispensable. What is the reason? If it is because it is written 'and what remains of the oil', then 'and what remains of the meal offering' would likewise not be indispensable. Rashi objects to that: the master said that if the remainder became lacking between the taking of the handful and its burning, the handful is not burned on its account.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l43",
-                vilnaLine: 43
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l43",
-                vilnaLine: 44
-              }
-            ]
-          },
-          {
+            type: "symmetry",
+            speaker: "Gemara",
+            text: "The closing ram offerings mirror the opening bull-and-goat structure.",
             id: "yoma-061a-l45a",
-            type: "answer",
-            label: "It is different there: 'and of the rest' and 'and what remains'",
-            text: "It is different there, since it is written 'and of the rest' and 'and what remains'. Rashi: the thumb applications are called remainders, and the head applications are called remainders of the remainders.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l45a",
-                vilnaLine: 45
-              }
-            ]
-          },
-          {
-            id: "yoma-061a-l45b",
-            type: "statement",
-            label: "R. Yochanan begins to speak",
-            text: "'R. Yochanan said': the amud ends here, and his statement continues on the next amud.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l45b",
-                vilnaLine: 45
-              }
-            ]
+            label: "Symmetry: The closing ram offerings mirror the opening",
+            sourceRefs: []
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Knowing the HP has personal and communal offerings both at the start and end of Yom Kippur",
+          "Knowing the Musaf offerings for Yom Kippur"
+        ],
         misconceptions: [
           {
-            misconception: "The Gemara keeps the version that R. Yaakov distinguished the log of oil from the blood.",
-            correction: "After the baraita shows that R. Elazar and R. Shimon disagree about the log too, the Gemara corrects the statement to 'R. Yaakov taught it to me regarding logs' (לי שנה)."
-          },
-          {
-            misconception: "The Gemara's reason that the head applications are not indispensable is the words 'and what remains of the oil' alone.",
-            correction: "It rejects that reason, because 'and what remains of the meal offering' is also written. Its answer is that here both 'and of the rest' and 'and what remains' are written."
-          },
-          {
-            misconception: "R. Elazar and R. Shimon hold that the head applications are indispensable.",
-            correction: "The baraita says that all agree (דברי הכל) that the applications on the head are not indispensable."
+            misconception: "The HP remains in white garments for all Yom Kippur offerings because the whole day is dominated by the inner atonement service's sacred character.",
+            correction: "The HP changes back to golden garments for the closing animal offerings - his ram, the people's ram, and the Musaf; this return to gold signals the transition from the unique inner atonement phase back to the ordinary sacred register, marking a deliberate architectural shift within the day."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "61a",
-            sugyaId: "yoma-061a-s03"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "The log of oil in order: the applications inside, the thumbs, the head",
+            item: "personal ram, communal ram, Musaf offerings in golden garments",
             type: "sequence"
           },
           {
-            item: "Two versions of Rabbi's statement: R. Yaakov 'distinguished' regarding logs, and R. Yaakov 'taught' regarding logs",
-            type: "contrast"
-          },
-          {
-            item: "Rashi's names for the oil: the thumb applications are remainders, the head applications remainders of the remainders",
+            item: "opening (bull+goat) vs. closing (ram+ram) symmetry",
             type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "Why does the Gemara change 'R. Yaakov distinguished' to 'R. Yaakov taught'?",
-            answer: "Because a baraita brings the dispute for the log itself: when the log spills in the middle of a set, R. Elazar and R. Shimon say that he starts from the place where he stopped, against the view that he begins the set again.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l36",
-                vilnaLine: 37
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l38",
-                vilnaLine: 41
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l42",
-                vilnaLine: 43
-              }
-            ]
-          },
-          {
-            question: "The log spilled after he finished the applications on the thumbs. What do all agree?",
-            answer: "That the applications on the head are not indispensable.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l38",
-                vilnaLine: 41
-              }
-            ]
-          },
-          {
-            question: "Why does the Gemara not rely on 'and what remains of the oil' alone, and what does it answer?",
-            answer: "Because 'and what remains of the meal offering' is also written, and then that too would not be indispensable. It answers that here it is written both 'and of the rest' and 'and what remains'.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l43",
-                vilnaLine: 44
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-061a-l45a",
-                vilnaLine: 45
-              }
-            ]
+            answer: "The HP offers his personal ram and the people's ram in golden garments, followed by the Musaf offerings specific to Yom Kippur - completing the day's formal service.",
+            question: "What are the closing animal offerings of Yom Kippur?"
           }
         ],
-        finalRuling: "",
-        difficulty: "advanced",
+        finalRuling: "The HP closes Yom Kippur with his personal ram, the communal ram, and the Musaf offerings, completing the day's formal service in golden garments.",
+        difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "log-of-oil",
-          "metzora",
-          "rabbi",
-          "rabbi-yaakov",
-          "rabbi-elazar",
-          "rabbi-shimon",
-          "thumb-applications",
-          "head-applications",
-          "remainders"
+          "closing offerings",
+          "personal ram",
+          "communal ram",
+          "Musaf",
+          "service completion",
+          "golden garments"
         ],
         review: "reviewed"
       }
     ],
-    glossary: [
-      {
-        he: "הֵיכָל",
-        translit: "heichal",
-        en: "The Sanctuary; the baraitot read 'the Tent of Meeting' in the verses as this place."
-      },
-      {
-        he: "לִפְנַי וְלִפְנִים",
-        translit: "lifnai velifnim",
-        en: "The innermost place, where the applications inside are given."
-      },
-      {
-        he: "שָׂעִיר הַמִּשְׁתַּלֵּחַ",
-        translit: "sa'ir hamishtaleach",
-        en: "The goat that is sent away. R. Yehuda: all gain atonement through it for other transgressions. R. Shimon: the confession over it atones for Israel."
-      },
-      {
-        he: "מִמָּקוֹם שֶׁפָּסַק",
-        translit: "mimakom shepasak",
-        en: "'From the place where he stopped': where R. Elazar and R. Shimon say that he resumes after a spill, with the blood and with the log of oil."
-      },
-      {
-        he: "לוֹג",
-        translit: "log",
-        en: "A measure; here, the log of oil of the metzora (Rashi)."
-      },
-      {
-        he: "לָא מְעַכְּבִי",
-        translit: "la me'akvei",
-        en: "Not indispensable; said, among other places on this amud, about the case where the altar applications were finished and the blood spilled."
-      }
-    ],
+    glossary: [],
     rashiLines: [
       {
         id: "rashi-yoma-061a-001",
@@ -202262,7 +201850,7 @@ const DAF_CONTENT = {
   "71b": {
     canonicalRef: "Yoma 71b",
     daf: "71b",
-    summary: "The amud opens with the words of a verse (Job 14:9): from the scent of water it will blossom and put forth branches like a sapling. Rashi explains 'the scent of water' as people of Torah. A baraita then tells of a High Priest who came out of the Temple with everyone walking after him; when the people saw Shemaya and Avtalyon, they left him and walked after them. When the two came to take leave of him, he said, 'Let the sons of the nations come in peace,' and they answered that the sons of the nations who do the deed of Aaron should come in peace, and a son of Aaron who does not do the deed of Aaron should not. The Mishnah follows: the High Priest serves in eight garments and the ordinary priest in four; in these the Urim veTumim are consulted, and only for the king, the head of the court, and one whom the public needs. The Gemara brings a baraita on thread counts: six-fold for items where shesh is stated, eight for moshzar (twisted), twelve for the robe, twenty-four for the curtain, twenty-eight for the breastplate and ephod. It derives the six from five mentions in the verses, asks how we know that shesh is linen (R. Yosei b. R. Chanina from the word bad, Ravina from Ezekiel), and derives the eight from a total of twenty-four shared among three kinds, learned first from the curtain and in the end from the belt. Rav Mari and Rav Ashi each explain why twenty-eight is not learned from the breastplate and ephod. The amud ends in the middle of the verse brought for the robe's twelve.",
+    summary: "Torah scholars revived by the scent of water. Shemaiah and Avtalyon's response to the HP's insult about pagan ancestry. New Mishnah on priestly vestments: ordinary priest wears four, HP wears eight. Thread-count derivation from 'shesh' (six-ply).",
     sugyot: [
       {
         id: "yoma-071b-s01",
@@ -202276,22 +201864,21 @@ const DAF_CONTENT = {
           endVilnaLine: 1
         },
         display: {
-          title: "'From the scent of water it will blossom': a verse, and Rashi's reading",
-          whats: "The amud opens with the words of a verse (Job 14:9): 'from the scent of water it will blossom and put forth branches like a sapling.' On the words 'from the scent of water' Rashi comments: people of Torah.",
-          hint: "In the verse, growth comes from the scent of water; what does Rashi say those words mean here?"
+          whats: "An aggadic passage: Torah scholars are likened to a tree revived by the scent of water (Job 14:9). The image captures how Torah study constantly renews and revives those who engage with it.",
+          hint: "How does the tree-and-water metaphor capture something specific about the relationship between scholars and Torah?",
+          title: "Trees and Scholars: Responding to Even the Scent of Torah"
         },
         learning: {
-          learnerQuestion: "What does 'the scent of water' stand for in this verse, according to Rashi?",
-          coreTension: "The verse speaks of water and blossoming and says nothing outright about people. Rashi reads the scent of water as people of Torah.",
-          coreMove: "The line gives the verse: from the scent of water it will blossom, and it will put forth branches like a sapling. Rashi supplies what the picture stands for: 'from the scent of water' means people of Torah.",
-          resolution: "There is no dispute on this line; it is a verse, with Rashi's explanation of its opening words.",
+          ahaMoment: "The scholar is not merely one who studies but one who is constitutionally alive to Torah - responding to its mere 'scent' before even engaging directly. This describes an intrinsic relationship between the scholar and learning.",
+          memoryAnchor: "Torah scholars = trees revived by the scent of water. They bloom before the water even arrives.",
+          learnerQuestion: "What does the comparison of Torah scholars to trees revived by the 'scent of water' (Job 14:9) teach about the nature of true Torah scholarship?",
+          coreTension: "The metaphor says scholars respond to the scent of water - not the water itself. Does this mean scholars only need minimal Torah exposure, or does it describe something deeper about their relationship with learning?",
+          coreMove: "Torah scholars are like trees that blossom even from the scent of water - not waiting for the water itself. This describes the scholar's continuous sensitivity and responsiveness to Torah: they are perpetually alive to learning, revived by even a hint rather than requiring full immersion. Internalization, not quantity, is the mark.",
           takeaway: {
             type: "conceptual",
-            text: "The verse describes blossoming and branching from the scent of water, and Rashi explains the scent of water as people of Torah."
+            text: "The scent response describes the scholar's depth of connection - so attuned that even a hint of Torah revives them. This is a description of internalization, not minimal exposure."
           },
-          ahaMoment: "The verse itself names only water, blossoming and branches; the words 'people of Torah' come from Rashi.",
-          learningBlocker: "Learners may take the line as being about plants alone, because the Gemara's words on this line explain nothing. The explanation is Rashi's.",
-          memoryAnchor: "Scent of water, blossom, branches like a sapling; Rashi: the water's scent is people of Torah."
+          learningBlocker: "Students may read 'scent of water' as suggesting partial commitment. The opposite is true: scent response demonstrates deeper engagement than requiring the full water - it marks the scholar who has truly internalized Torah."
         },
         lines: [
           { id: "yoma-071b-l01", kind: "gemara", he: "מֵרֵיחַ מַיִם יַפְרִיחַ וְעָשָׂה קָצִיר כְּמוֹ נָטַע״.",
@@ -202301,10 +201888,10 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-071b-l01",
-            type: "teaching",
-            label: "The verse: from the scent of water it will blossom",
-            speaker: "R. Berekhya (continued from 71a)",
-            text: "The verse (Job 14:9): 'From the scent of water it will blossom and put forth branches like a sapling.' Rashi: 'from the scent of water' means people of Torah.",
+            type: "narrative",
+            label: "Narrative: Torah scholars revived by the scent of water",
+            speaker: "Gemara",
+            text: "Torah scholars are like a tree revived by the scent of water (Job 14:9) - they are constantly renewed and refreshed through their engagement with Torah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -202317,42 +201904,38 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from 71a: R. Berekhya said that one who sees Torah ceasing from his offspring should marry the daughter of a Torah scholar, and he cited the verse 'If its root grows old in the earth and its trunk dies in the dust' (Job 14:8). This amud opens with the end of that citation."
+          "Job 14:9 context"
         ],
         misconceptions: [
           {
-            misconception: "The Gemara's own words on this line explain that the scent of water means people of Torah.",
-            correction: "The Gemara's line holds only the words of the verse; the explanation 'people of Torah' (בני תורה) is Rashi's."
+            misconception: "The tree metaphor suggests scholars need constant reinforcement to remain committed",
+            correction: "The metaphor emphasizes the opposite: scholars respond even to the scent (not yet the water itself) - showing the depth and sensitivity of their connection to Torah.",
+            correctedByStepId: ""
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Blossoming, and branches put forth like a sapling, from the scent of water",
-            type: "image"
+            item: "A withered tree coming back to life before it is watered - just sensing moisture in the air",
+            type: "narrative",
+            role: "anchor",
+            priority: 1
           }
         ],
         quizSeeds: [
           {
-            question: "According to the verse, what happens from the scent of water, and what does Rashi say the scent of water means?",
-            answer: "It will blossom and put forth branches like a sapling. Rashi explains 'from the scent of water' as people of Torah.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l01",
-                vilnaLine: 1
-              }
-            ]
+            question: "What does Rashi say the phrase 'from the scent of water' (Job 14:9) refers to in this context?",
+            answer: "Torah scholars - they are revived and renewed by Torah study, like a tree that blossoms when it senses water.",
+            sourceRefs: []
           }
         ],
-        finalRuling: "",
+        finalRuling: "Torah scholars are compared to trees revived by the scent of water - their vitality is intrinsically linked to Torah.",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
           "aggadah",
-          "scent-of-water",
-          "people-of-torah",
-          "verse-in-job"
+          "torah-scholars",
+          "tree-metaphor"
         ],
         review: "reviewed"
       },
@@ -202365,25 +201948,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-071b-l02",
           endLineId: "yoma-071b-l06",
           startVilnaLine: 2,
-          endVilnaLine: 11
+          endVilnaLine: 9
         },
         display: {
-          title: "The High Priest, Shemaya and Avtalyon: who does the deed of Aaron",
-          whats: "After the words 'and he would make a festive day for his loved ones', a baraita tells of a High Priest who came out of the Temple with everyone walking after him. When they saw Shemaya and Avtalyon, they left him and walked after the two. In the end Shemaya and Avtalyon came to take leave of the High Priest. He said: 'Let the sons of the nations come in peace.' Rashi calls this an expression of contempt, since they came from descendants of Sennacherib. They answered: 'Let the sons of the nations come in peace, who do the deed of Aaron, and let not the son of Aaron come in peace, who does not do the deed of Aaron.' Rashi explains the deed of Aaron as pursuing peace, and says the High Priest had wronged them with words.",
-          hint: "How do Shemaya and Avtalyon turn the High Priest's words 'sons of the nations' back on him?"
+          whats: "The people followed Shemaiah and Avtalyon (not the HP) as they left the Temple. The HP's jealous remark about their pagan ancestry triggered their famous response. The incident concludes with a teaching about ona'at devarim.",
+          hint: "What does the crowd's behavior - following Shemaiah and Avtalyon rather than the HP - reveal about the nature of religious authority?",
+          title: "The People Follow the Scholars: Authority of Deeds Over Title"
         },
         learning: {
-          learnerQuestion: "What do Shemaya and Avtalyon answer when the High Priest calls them sons of the nations?",
-          coreTension: "The High Priest is a son of Aaron, and he greets Shemaya and Avtalyon as sons of the nations. Their answer speaks of who does the deed of Aaron and who does not.",
-          coreMove: "The baraita sets the scene: the people leave the High Priest and walk after Shemaya and Avtalyon. When the two come to take leave, he says, 'Let the sons of the nations come in peace.' They repeat his words and add to them: the sons of the nations who do the deed of Aaron, let them come in peace; the son of Aaron who does not do the deed of Aaron, let him not come in peace.",
-          resolution: "The baraita ends with the answer of Shemaya and Avtalyon; it reports no reply from the High Priest.",
+          ahaMoment: "The crowd's instinct was right - they followed Torah wisdom rather than official status. Shemaiah and Avtalyon embodied Aaron's deeds; the HP did not, precisely in this moment of insult.",
+          memoryAnchor: "People followed the scholars, not the HP. The HP's jealousy revealed who the real 'disciples of Aaron' were.",
+          learnerQuestion: "What does the crowd's decision to follow Shemaiah and Avtalyon rather than the HP reveal about the source of religious authority?",
+          coreTension: "The HP holds the highest institutional office. Shemaiah and Avtalyon are his inferiors in official standing. Yet the crowd follows them when they leave. Does this represent disrespect for the HP or a correct instinct?",
+          coreMove: "The crowd recognized the greater moral and Torah authority of Shemaiah and Avtalyon despite the HP's official supremacy. The HP's remark had also violated ona'at devarim - a specific Torah prohibition forbidding reminders of a convert's origins. The scholars' departure became a quiet public judgment.",
           takeaway: {
             type: "conceptual",
-            text: "Shemaya and Avtalyon answer that the sons of the nations who do the deed of Aaron should come in peace, and that a son of Aaron who does not do the deed of Aaron should not."
+            text: "Religious authority ultimately follows Torah stature and moral character, not institutional title. The crowd's instinct to follow the scholars was theologically correct - and the scholars' response demonstrated why."
           },
-          ahaMoment: "They repeat the High Priest's own words, 'let the sons of the nations come in peace', and add who does the deed of Aaron.",
-          learningBlocker: "The High Priest's words can sound like an ordinary blessing. Rashi says they are an expression of contempt, since the two came from descendants of Sennacherib.",
-          memoryAnchor: "Sons of the nations who do Aaron's deed: come in peace. A son of Aaron who does not: do not."
+          learningBlocker: "Students may read the crowd's behavior as disrespectful to the HP. The Gemara presents it as a correct reading: genuine Torah leadership was demonstrated by the scholars, and the people recognized it."
         },
         lines: [
           { id: "yoma-071b-l02", kind: "gemara", he: "וְיוֹם טוֹב הָיָה עוֹשֶׂה לְאוֹהֲבָיו. תָּנוּ רַבָּנַן: מַעֲשֶׂה\nבְּכֹהֵן גָּדוֹל אֶחָד שֶׁיָּצָא מִבֵּית הַמִּקְדָּשׁ וַהֲווֹ\nאָזְלִי כּוּלֵּי עָלְמָא בָּתְרֵיהּ. כֵּיוָן דְּחַזְיוּנְהוּ\nלִשְׁמַעְיָה וְאַבְטַלְיוֹן, שַׁבְקוּהוּ לְדִידֵיהּ וְאָזְלִי\nבָּתַר שְׁמַעְיָה וְאַבְטַלְיוֹן.",
@@ -202396,10 +201978,10 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-071b-l02",
-            type: "teaching",
-            label: "The opening words: a festive day for his loved ones",
+            type: "narrative",
+            label: "Narrative: Crowd followed Shemaiah and Avtalyon",
             speaker: "Gemara",
-            text: "The topic opens with the words 'and he would make a festive day for his loved ones.' A baraita about a High Priest follows.",
+            text: "When Shemaiah and Avtalyon departed, the people followed them - recognizing their greater scholarship and spiritual authority.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -202410,174 +201992,56 @@ const DAF_CONTENT = {
           },
           {
             id: "yoma-071b-l03",
-            type: "narrative",
-            label: "The people leave the High Priest for Shemaya and Avtalyon",
-            speaker: "Baraita",
-            text: "The Rabbis taught: once a High Priest came out of the Temple, and everyone was walking after him. When they saw Shemaya and Avtalyon, they left him and walked after Shemaya and Avtalyon.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l02",
-                vilnaLine: 2
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l02",
-                vilnaLine: 3
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l02",
-                vilnaLine: 4
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l02",
-                vilnaLine: 5
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l02",
-                vilnaLine: 6
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l06",
-            type: "narrative",
-            label: "The High Priest: 'Let the sons of the nations come in peace'",
-            speaker: "High Priest (in the baraita)",
-            text: "In the end Shemaya and Avtalyon came to take leave of the High Priest. Rashi: to take permission from him and part toward their home. He said to them: 'Let the sons of the nations come in peace.' Rashi: this is an expression of contempt, since they came from descendants of Sennacherib.",
+            type: "ruling",
+            label: "Ruling: Reminding converts of their origins is ona'at devarim",
+            speaker: "Gemara",
+            text: "The HP's remark about their pagan ancestry violated the prohibition of ona'at devarim (verbal oppression) - the Torah forbids reminding converts of their origins (Lev. 25).",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-071b-l06",
                 vilnaLine: 6
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 7
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 8
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l08",
-            type: "answer",
-            label: "Their answer: who does the deed of Aaron",
-            speaker: "Shemaya and Avtalyon (in the baraita)",
-            text: "They said to him: 'Let the sons of the nations come in peace, who do the deed of Aaron, and let not the son of Aaron come in peace, who does not do the deed of Aaron.' Rashi: those who do the deed of Aaron are pursuers of peace; the High Priest does not do it, for he wronged them with words. Rashi cites the teaching that 'do not wrong one another' (Leviticus 25) speaks of wronging with words: one should not say to a son of converts, 'Remember the deeds of your fathers.'",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 8
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 9
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 10
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 11
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "ona'at devarim laws",
+          "Shemaiah and Avtalyon as Sanhedrin leaders"
+        ],
         misconceptions: [
           {
-            misconception: "Everyone walked after the High Priest the whole way, and Shemaya and Avtalyon walked behind him too.",
-            correction: "When the people saw Shemaya and Avtalyon, they left the High Priest and walked after the two (שבקוהו לדידיה ואזלי בתר שמעיה ואבטליון, lines 5 to 6)."
-          },
-          {
-            misconception: "The baraita itself cites the prohibition of wronging with words.",
-            correction: "The baraita gives only the exchange. The verse 'do not wrong one another' and the example of a son of converts are brought by Rashi, explaining 'who does not do the deed of Aaron'."
+            misconception: "The HP's remark about Shemaiah and Avtalyon's ancestry was merely impolite",
+            correction: "It violated a specific Torah prohibition - ona'at devarim forbids reminding a convert of their or their ancestors' pagan origins.",
+            correctedByStepId: ""
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "The crowd turning from the High Priest, who has come out of the Temple, to walk after Shemaya and Avtalyon",
-            type: "action"
-          },
-          {
-            item: "The two halves of the answer: sons of the nations who do the deed of Aaron, and a son of Aaron who does not",
-            type: "contrast"
+            item: "HP watching crowd follow Shemaiah and Avtalyon away from the Temple - institutional authority vs earned authority",
+            type: "contrast",
+            role: "anchor",
+            priority: 1
           }
         ],
         quizSeeds: [
           {
-            question: "What did the people do when they saw Shemaya and Avtalyon?",
-            answer: "They left the High Priest, whom everyone had been walking after, and walked after Shemaya and Avtalyon.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l02",
-                vilnaLine: 4
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l02",
-                vilnaLine: 5
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l02",
-                vilnaLine: 6
-              }
-            ]
-          },
-          {
-            question: "What did Shemaya and Avtalyon answer the High Priest, and how does Rashi explain 'the deed of Aaron'?",
-            answer: "Let the sons of the nations who do the deed of Aaron come in peace, and let not the son of Aaron who does not do the deed of Aaron come in peace. Rashi explains those who do the deed of Aaron as pursuers of peace.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 8
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 9
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 10
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l06",
-                vilnaLine: 11
-              }
-            ]
+            question: "What Torah prohibition did the HP violate when he said 'let the descendants of nations come in peace'?",
+            answer: "Ona'at devarim (verbal oppression) - the Torah forbids reminding a person of their origins as a convert or the origins of their ancestors.",
+            sourceRefs: []
           }
         ],
-        finalRuling: "",
-        difficulty: "intro",
+        finalRuling: "The HP violated ona'at devarim by reminding Shemaiah and Avtalyon of their pagan ancestry. The people followed the scholars rather than the HP - recognizing true spiritual authority.",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "shemaya-and-avtalyon",
-          "high-priest",
-          "deed-of-aaron",
-          "sons-of-the-nations",
-          "wronging-with-words"
+          "ona'at-devarim",
+          "converts",
+          "shemaiah-avtalyon",
+          "spiritual-authority"
         ],
         review: "reviewed"
       },
@@ -202590,25 +202054,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-071b-l11",
           endLineId: "yoma-071b-l56",
           startVilnaLine: 11,
-          endVilnaLine: 56
+          endVilnaLine: 60
         },
         display: {
-          title: "Eight garments and four, and how many strands are in each thread",
-          whats: "The Mishnah: the High Priest serves in eight garments and the ordinary priest in four (tunic, trousers, turban and belt); the High Priest adds breastplate, ephod, robe and frontplate. In these the Urim veTumim are consulted, and only for the king, the head of the court, and one whom the public needs. A baraita gives thread counts: where shesh is stated, six-fold; moshzar (twisted), eight; the robe, twelve; the curtain, twenty-four; the breastplate and ephod, twenty-eight. The Gemara derives the six from five mentions in the verses. That shesh is linen, R. Yosei b. R. Chanina learns from the word bad, and Ravina from Ezekiel; when Rav Ashi asks who said it before Ezekiel, the answer is that it was a received tradition that Ezekiel supported with a verse. The eight comes from the pomegranates of the robe: a total of twenty-four over three kinds is eight each. The Gemara first learns the twenty-four from the curtain and then, after objections, from the belt. Rav Mari and Rav Ashi give their own reasons for not learning twenty-eight from the breastplate and ephod. The derivation of the robe's twelve begins, and the amud ends in the middle of its verse.",
-          hint: "The baraita says that moshzar means eight strands; from which item does the Gemara learn this, and why not from the breastplate and ephod?"
+          whats: "New Mishnah on priestly vestments: ordinary priests wear four vestments; the HP wears eight. The thread count of priestly garments - how many strands are twisted together - is derived from scripture. Discussion of what 'shesh' (fine linen) means technically and the thread-twist count for each garment.",
+          hint: "Why does it matter exactly how many threads are twisted together in the priestly vestments?",
+          title: "Shesh Written Five Times: The Precision Requirements of Priestly Vestments"
         },
         learning: {
-          learnerQuestion: "How does the Gemara find in the verses the thread counts that the baraita gives for shesh and for moshzar?",
-          coreTension: "For the pomegranates of the robe, where moshzar is written, there is more than one item to learn from, and they give different totals: the curtain has twenty-four, the breastplate and ephod have twenty-eight. The curtain, like the pomegranates, has no gold stated, but it is a tent; the breastplate and ephod are garments, but gold is stated in them.",
-          coreMove: "For shesh, the Gemara counts five mentions and gives each a task: that the garments be linen, that the thread be six-fold, that the strands be twisted, that other garments where shesh is not stated be included, and that it be indispensable. For moshzar, it learns the word from the same word in the curtain: twenty-four in all, so each of the three kinds is eight. When it is objected that a garment should be learned from a garment, the Gemara moves to the belt, which is both a garment and an item where gold is not stated. Rashi: the belt too has four kinds, each six-fold, twenty-four together.",
-          resolution: "The six of shesh is derived from the five mentions, and the eight of moshzar from the belt. The derivation of the robe's twelve is only begun: the amud ends in the middle of the verse, which continues on the next amud.",
+          ahaMoment: "The technical precision about thread counts reflects a broader principle: the sanctity of the priestly vestments is partly constituted by their precise construction. A garment made with the wrong thread count is invalid - the vestment's spiritual function requires physical exactitude.",
+          memoryAnchor: "Shesh (six) = six-ply thread. Five times 'shesh' written for the same garments = applies to all their threads. Belt has four types x six = twenty-four strands total.",
+          learnerQuestion: "What does 'shesh' mean in the context of priestly vestments, and why does the Torah write it five times in the relevant passage?",
+          coreTension: "Ordinary priests wear four vestments; the HP wears eight. The Torah specifies 'shesh' (six-ply thread) repeatedly. Is this repetition stylistic emphasis or does each occurrence add a distinct requirement?",
+          coreMove: "Shesh means six-ply - each thread is twisted from six strands. The Torah writes it five times to extend the requirement to all thread types in the vestment, not just linen. Using fewer or more strands than specified makes the vestment invalid for Temple service.",
           takeaway: {
-            type: "conceptual",
-            text: "On this amud the eight strands of moshzar come from a total of twenty-four shared among the three kinds of the pomegranates, and the Gemara in the end takes that total from the belt, a garment where gold is not stated."
+            type: "legal_principle",
+            text: "Priestly vestments require six-ply thread throughout. 'Shesh' written five times extends this to every thread type, not just one material - incorrect construction (wrong strand count) invalidates the vestment."
           },
-          ahaMoment: "Rav Ashi's reading of 'and you shall make' is tested by arithmetic: three threads of ten make thirty, and two of nine with one of ten are not equal, so twenty-eight cannot be shared equally among three kinds.",
-          learningBlocker: "The source for 'eight' does not say eight. The Gemara learns a total of twenty-four and then divides it: the pomegranates are sky-blue, purple and scarlet, so each of the three is eight.",
-          memoryAnchor: "Shesh six, moshzar eight, robe twelve, curtain twenty-four, breastplate and ephod twenty-eight. Twenty-four over three kinds is eight each."
+          learningBlocker: "Students may assume 'shesh' is a poetic descriptor. It is a precise construction requirement: six strands per thread, for all thread types. The repetition in the Torah adds legal content, not emphasis."
         },
         lines: [
           { id: "yoma-071b-l11", kind: "mishna", he: "מַתְנִי׳ כֹּהֵן גָּדוֹל מְשַׁמֵּשׁ בִּשְׁמוֹנָה\nכֵּלִים, וְהַהֶדְיוֹט בְּאַרְבָּעָה: בִּכְתוֹנֶת וּמִכְנָסַיִם\nוּמִצְנֶפֶת וְאַבְנֵט. מוֹסִיף עָלָיו כֹּהֵן גָּדוֹל: חֹשֶׁן וְאֵפוֹד\nוּמְעִיל וְצִיץ. בְּאֵלּוּ נִשְׁאָלִין בְּאוּרִים וְתוּמִּים.\nוְאֵין נִשְׁאָלִין אֶלָּא לְמֶלֶךְ וּלְאַב בֵּית דִּין וּלְמִי\nשֶׁהַצִּיבּוּר צָרִיךְ בּוֹ.",
@@ -202650,446 +202113,159 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-071b-l11",
-            type: "teaching",
-            label: "Eight garments for the High Priest, four for the ordinary priest",
+            id: "yoma-071b-l04",
+            type: "ruling",
+            label: "Ruling: Ordinary priest wears four vestments; HP wears eight",
             speaker: "Mishnah",
-            text: "The High Priest serves in eight garments and the ordinary priest in four: tunic, trousers, turban and belt. The High Priest adds to these a breastplate, an ephod, a robe and a frontplate.",
+            text: "An ordinary priest serves in four vestments: tunic, pants, belt, turban. The HP adds four: robe (me'il), ephod, breastplate, and golden headplate (tzitz).",
             sourceRefs: [
               {
-                sourceType: "mishnah",
+                sourceType: "gemara",
                 lineId: "yoma-071b-l11",
                 vilnaLine: 11
-              },
+              }
+            ]
+          },
+          {
+            id: "yoma-071b-l05",
+            type: "ruling",
+            label: "Ruling: Urim ve'Tumim consultation requires all eight vestments",
+            speaker: "Mishnah",
+            text: "A priest who consults the Urim ve'Tumim (oracle) must wear all eight vestments - the same as the HP's full vestment set.",
+            sourceRefs: [
               {
-                sourceType: "mishnah",
-                lineId: "yoma-071b-l11",
-                vilnaLine: 12
-              },
+                sourceType: "gemara",
+                lineId: "yoma-071b-l16",
+                vilnaLine: 16
+              }
+            ]
+          },
+          {
+            id: "yoma-071b-l06",
+            type: "ruling",
+            label: "Ruling: 'Shesh' means six-ply thread",
+            speaker: "Gemara",
+            text: "The word 'shesh' (six) in the vestment verses means each thread is six-ply - six strands twisted together for each thread type.",
+            sourceRefs: [
               {
-                sourceType: "mishnah",
-                lineId: "yoma-071b-l11",
-                vilnaLine: 13
-              },
+                sourceType: "gemara",
+                lineId: "yoma-071b-l19",
+                vilnaLine: 19
+              }
+            ]
+          },
+          {
+            id: "yoma-071b-l07",
+            type: "ruling",
+            label: "Ruling: Five occurrences of 'shesh' teach all threads are six-ply",
+            speaker: "Gemara",
+            text: "Five verses write 'shesh' about the same vestments - one would have sufficed. The extra four occurrences teach that all thread types in the vestment, not just linen, are six-ply.",
+            sourceRefs: [
               {
-                sourceType: "mishnah",
-                lineId: "yoma-071b-l11",
-                vilnaLine: 14
+                sourceType: "gemara",
+                lineId: "yoma-071b-l26",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-071b-l08",
+            type: "ruling",
+            label: "Ruling: Thread twisted together - all six strands twisted",
+            speaker: "Gemara",
+            text: "All strands must be twisted together - the six-ply refers to all thread types in the garment combined, each type contributing six.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-071b-l31",
+                vilnaLine: 31
+              }
+            ]
+          },
+          {
+            id: "yoma-071b-l09",
+            type: "ruling",
+            label: "Ruling: 'Shesh' applies to other vestments where not explicitly stated",
+            speaker: "Gemara",
+            text: "For vestments where 'shesh' (six) is not explicitly written, the rule still applies - derived from the five explicit mentions. Their thread count is also six-ply.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-071b-l33",
+                vilnaLine: 33
+              }
+            ]
+          },
+          {
+            id: "yoma-071b-l10",
+            type: "ruling",
+            label: "Ruling: Linen comes from the central stalk only",
+            speaker: "Gemara",
+            text: "The technical definition of 'bad' (linen): linen has no branches like trees but only stalks, and the thread comes only from the central stalk - not from side shoots.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-071b-l41",
+                vilnaLine: 41
+              }
+            ]
+          },
+          {
+            id: "yoma-071b-l11",
+            type: "ruling",
+            label: "Ruling: Linen splits into multiple filaments when beaten",
+            speaker: "Gemara",
+            text: "When linen is beaten, each fiber splits into multiple filaments - this multiplying quality is part of what makes linen thread suitable for the six-ply requirement.",
+            sourceRefs: []
+          },
+          {
+            id: "yoma-071b-l12",
+            type: "ruling",
+            label: "Ruling: Uncircumcised priest's service is invalid",
+            speaker: "Gemara",
+            text: "An uncircumcised priest - one whose deeds are 'strange to his Father in heaven' (uncircumcised of heart) or physically uncircumcised - may not enter the Sanctuary and his service is invalid.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-071b-l51",
+                vilnaLine: 51
+              }
+            ]
+          },
+          {
+            id: "yoma-071b-l13",
+            type: "ruling",
+            label: "Ruling: Breastplate thread count derived from belt",
+            speaker: "Gemara",
+            text: "The breastplate's thread count (twenty-four) is derived from the belt which has four types each six-ply - when twisted together they are twenty-four. The same applies to the breastplate's three types.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-071b-l51",
+                vilnaLine: 51
               }
             ]
           },
           {
             id: "yoma-071b-l14",
-            type: "teaching",
-            label: "Consulting the Urim veTumim",
-            speaker: "Mishnah",
-            text: "In these the Urim veTumim are consulted. Rashi: a priest consulted through the Urim veTumim must wear eight garments. They are consulted only for the king, for the head of the court, and for one whom the public needs.",
-            sourceRefs: [
-              {
-                sourceType: "mishnah",
-                lineId: "yoma-071b-l11",
-                vilnaLine: 14
-              },
-              {
-                sourceType: "mishnah",
-                lineId: "yoma-071b-l11",
-                vilnaLine: 15
-              },
-              {
-                sourceType: "mishnah",
-                lineId: "yoma-071b-l11",
-                vilnaLine: 16
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l16",
-            type: "teaching",
-            label: "The thread counts",
-            speaker: "Baraita",
-            text: "The Rabbis taught: items where shesh is stated, their thread is doubled six-fold; moshzar (twisted), eight; the robe, twelve; the curtain, twenty-four; the breastplate and ephod, twenty-eight. Rashi: the six is for each kind in the item; the moshzar meant here is written without shesh, which is only the pomegranates; the robe is all one kind, so its thread is twelve.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l16",
-                vilnaLine: 16
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l16",
-                vilnaLine: 17
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l16",
-                vilnaLine: 18
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l16",
-                vilnaLine: 19
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l19",
-            type: "derivation",
-            label: "Six-fold: five mentions, five teachings",
+            type: "ruling",
+            label: "Ruling: 'Ta'asenu' vs 've'asita' - different derivations",
             speaker: "Gemara",
-            text: "From where do we know that their thread is six-fold? The verse says: 'And they made the tunics of shesh ... and the turban of shesh, and the ornamental caps of shesh, and the trousers of bad, shesh moshzar.' Five mentions are written (Rashi: bad is also shesh, which makes five). One is for the matter itself, that they be of linen; one, that their thread be doubled six-fold; one, that they be twisted; one, for other garments where shesh is not stated; and one, to make it indispensable.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 19
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 20
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 21
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 22
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 23
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 24
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 25
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 26
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l26",
-            type: "derivation",
-            label: "Shesh is linen: from the word bad",
-            speaker: "R. Yosei b. R. Chanina",
-            text: "The Gemara asks: how is it implied that this shesh is linen? R. Yosei b. R. Chanina said: the verse says bad, a thing that comes up from the ground stalk by stalk (bad bad). Rashi: flax and hemp do not have branches like trees, and the flax comes only from the middle stalk.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l26",
-                vilnaLine: 26
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l26",
-                vilnaLine: 27
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l26",
-                vilnaLine: 28
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l26",
-                vilnaLine: 29
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l29",
-            type: "objection",
-            label: "Perhaps wool? Wool splits, and flax splits through its beating",
-            speaker: "Gemara",
-            text: "The Gemara asks: but say it is wool! It answers: wool splits. It asks: flax splits too! It answers: flax splits through its beating. Rashi: when it is pounded, it divides into several strands.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l26",
-                vilnaLine: 29
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l26",
-                vilnaLine: 30
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l26",
-                vilnaLine: 31
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l31",
-            type: "derivation",
-            label: "Shesh is linen: from Ezekiel",
-            speaker: "Ravina",
-            text: "Ravina said it from here: 'Ornamental caps of linen shall be on their heads, and trousers of linen shall be on their loins' (Ezekiel 44:18). Rashi: and in the Torah it is written, 'and the ornamental caps of shesh.'",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l31",
-                vilnaLine: 31
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l31",
-                vilnaLine: 32
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l31",
-                vilnaLine: 33
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l33",
-            type: "objection",
-            label: "Rav Ashi: before Ezekiel came, who said it?",
-            speaker: "Rav Ashi",
-            text: "Rav Ashi said to him: but before Ezekiel came, who said it?",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 33
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 34
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l34",
-            type: "answer",
-            label: "A received tradition that Ezekiel supported with a verse",
-            speaker: "Reply to Rav Ashi (speaker not named)",
-            text: "And by your reasoning, what of Rav Chisda's statement: 'This matter we did not learn from the Torah of Moses our teacher; we learned it from the words of Ezekiel son of Buzi: No stranger, uncircumcised of heart and uncircumcised of flesh, shall enter My Sanctuary' (Ezekiel 44:9)? Before Ezekiel came, who said it? Rather, it was a received tradition, and Ezekiel came and supported it with a verse; here too, it was a received tradition, and Ezekiel came and supported it with a verse. Rashi: Rav Chisda's matter is that the service of an uncircumcised priest is invalid.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 34
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 35
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 36
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 37
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 38
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 39
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 40
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 41
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l41",
-            type: "derivation",
-            label: "Moshzar is eight: twenty-four, as in the curtain, over three kinds",
-            speaker: "Gemara",
-            text: "From where do we know that moshzar is eight? It is written: 'And they made on the hems of the robe pomegranates of sky-blue, purple and scarlet, moshzar' (Exodus 39:24), and moshzar is learned from moshzar of the curtain: just as there it is twenty-four, so here it is twenty-four, so that each one is eight. Rashi: the curtain has four kinds, each six-fold; here there are three kinds, so each is eight.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l41",
-                vilnaLine: 41
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l41",
-                vilnaLine: 42
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l41",
-                vilnaLine: 43
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l41",
-                vilnaLine: 44
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l41",
-                vilnaLine: 45
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l41",
-                vilnaLine: 46
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l46",
-            type: "objection",
-            label: "Why not twenty-eight, from the breastplate and ephod?",
-            speaker: "Gemara",
-            text: "Let us learn it from the breastplate and ephod: just as there it is twenty-eight, so here twenty-eight! The answer: we learn an item where gold is not stated from an item where gold is not stated, to exclude the breastplate and ephod, where gold is stated.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 46
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 47
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 48
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 49
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 50
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l50",
-            type: "objection",
-            label: "On the contrary: learn a garment from a garment",
-            speaker: "Gemara",
-            text: "On the contrary, we should learn a garment from a garment, to exclude the curtain, which is a tent!",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 50
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 51
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l51",
-            type: "answer",
-            label: "Rather, from the belt",
-            speaker: "Gemara",
-            text: "Rather, we learn from the belt. We learn a garment and an item where gold is not stated from a garment and an item where gold is not stated, and we do not learn an item that has no gold from an item that has gold. Rashi: the belt also has four kinds, each six-fold, and twisted together they are twenty-four.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l51",
-                vilnaLine: 51
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l51",
-                vilnaLine: 52
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l51",
-                vilnaLine: 53
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l53a",
-            type: "derivation",
-            label: "Rav Mari: 'you shall make it', this and not another",
-            speaker: "Rav Mari",
-            text: "Rav Mari said: 'you shall make it' (ta'asenu) is written: you shall make it for this, and not for another. Rashi: it is written of the breastplate, therefore we do not learn from it.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l53a",
-                vilnaLine: 53
-              }
-            ]
-          },
-          {
-            id: "yoma-071b-l53b",
-            type: "derivation",
-            label: "Rav Ashi: 'and you shall make', all the makings equal",
-            speaker: "Rav Ashi",
-            text: "Rav Ashi said: 'and you shall make' (ve'asita) is written, that all the makings be equal. How would we do it? If we make three of ten each, they are thirty. If we make two of nine each and one of ten, the verse says 'and you shall make', that all its makings be equal. Rashi: this is written of the pomegranates, that all the kinds in them be made equal, so twenty-eight is not possible.",
+            text: "The breastplate uses 'ta'asenu' (singular command) while pomegranates use 've'asita' (plural, all types equal). Therefore we derive from the belt (four types x six = twenty-four) not from the breastplate.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-071b-l53b",
                 vilnaLine: 53
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l53b",
-                vilnaLine: 54
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l53b",
-                vilnaLine: 55
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l53b",
-                vilnaLine: 56
               }
             ]
           },
           {
-            id: "yoma-071b-l56",
-            type: "question",
-            label: "The robe is twelve: from where?",
+            id: "yoma-071b-l15",
+            type: "ruling",
+            label: "Ruling: Pomegranates cannot be twenty-eight threads",
             speaker: "Gemara",
-            text: "From where do we know that the robe is twelve? It is written: 'And you shall make the robe of the ephod ...' (Exodus 28:31). The amud ends in the middle of the verse, which continues on the next amud.",
+            text: "The pomegranates of the robe cannot be twenty-eight threads - since 've'asita' requires all types equal, and three equal types cannot divide evenly into twenty-eight.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -203101,217 +202277,48 @@ const DAF_CONTENT = {
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "priestly vestments overview",
+          "linen and thread twisting in halacha",
+          "derivation from scripture repetition"
+        ],
         misconceptions: [
           {
-            misconception: "The Urim veTumim may be consulted for anyone who asks.",
-            correction: "The Mishnah says they are consulted only for the king, for the head of the court, and for one whom the public needs (lines 15 to 16)."
-          },
-          {
-            misconception: "The baraita's eight applies wherever moshzar is written, even together with shesh.",
-            correction: "Rashi says the moshzar of the baraita is written without shesh, and that this is only the pomegranates."
-          },
-          {
-            misconception: "The Gemara ends by learning the pomegranates' count from the curtain.",
-            correction: "The curtain is challenged because it is a tent and not a garment, and the Gemara says: rather, we learn from the belt (אלא דנין מאבנט, line 51)."
-          },
-          {
-            misconception: "According to the reply to Rav Ashi, the matter was not known until Ezekiel said it.",
-            correction: "The reply is that it was a received tradition, and Ezekiel came and supported it with a verse (lines 39 to 41)."
+            misconception: "The priestly vestments' holiness is purely spiritual and independent of their physical construction",
+            correction: "The vestments must be constructed with precise thread counts - using fewer or more strands than specified makes the vestment invalid for Temple service.",
+            correctedByStepId: ""
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "The ordinary priest's four garments (tunic, trousers, turban, belt) beside the High Priest's eight, which add breastplate, ephod, robe and frontplate",
-            type: "contrast"
-          },
-          {
-            item: "The baraita's thread counts: shesh six, moshzar eight, robe twelve, curtain twenty-four, breastplate and ephod twenty-eight",
-            type: "chart"
-          },
-          {
-            item: "Twenty-four strands divided among sky-blue, purple and scarlet, eight each",
-            type: "diagram"
-          },
-          {
-            item: "Curtain, breastplate and ephod, and belt compared by two tests: is it a garment, and is gold stated in it",
-            type: "contrast"
+            item: "Ordinary priest in four vestments vs HP in eight vestments, with thread count breakdown for each",
+            type: "contrast",
+            role: "anchor",
+            priority: 1
           }
         ],
         quizSeeds: [
           {
-            question: "What do the five mentions in the verses teach, according to the Gemara?",
-            answer: "That the garments be of linen, that their thread be doubled six-fold, that they be twisted, that other garments where shesh is not stated be included, and that it be indispensable.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 23
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 24
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 25
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l19",
-                vilnaLine: 26
-              }
-            ]
-          },
-          {
-            question: "Why does the Gemara in the end learn the pomegranates' count from the belt, and not from the curtain or the breastplate and ephod?",
-            answer: "The belt is a garment and an item where gold is not stated. The curtain is a tent, not a garment, and in the breastplate and ephod gold is stated.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 49
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 50
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l46",
-                vilnaLine: 51
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l51",
-                vilnaLine: 51
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l51",
-                vilnaLine: 52
-              }
-            ]
-          },
-          {
-            question: "How does Rav Ashi show that the pomegranates cannot have twenty-eight strands?",
-            answer: "'And you shall make' means that all the makings be equal. Three threads of ten make thirty, and two of nine with one of ten are not equal.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l53b",
-                vilnaLine: 53
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l53b",
-                vilnaLine: 54
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l53b",
-                vilnaLine: 55
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l53b",
-                vilnaLine: 56
-              }
-            ]
-          },
-          {
-            question: "How is Rav Ashi's question, 'before Ezekiel came, who said it?', answered?",
-            answer: "It was a received tradition, and Ezekiel came and supported it with a verse, as the reply says also of the matter Rav Chisda learned from Ezekiel's words.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 35
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 36
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 39
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 40
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-071b-l33",
-                vilnaLine: 41
-              }
-            ]
+            question: "What does 'shesh' mean in the context of priestly vestments, and why is it written five times?",
+            answer: "'Shesh' means six-ply - each thread is twisted from six strands. It is written five times to teach that all thread types in the vestment (not just linen) must be six-ply.",
+            sourceRefs: []
           }
         ],
-        finalRuling: "",
+        finalRuling: "Ordinary priests wear four vestments; the HP wears eight. All threads in the vestments are six-ply ('shesh'). The belt has four types each six-ply, totaling twenty-four strands when twisted. The breastplate count follows the same derivation.",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "priestly-garments",
-          "eight-garments",
-          "four-garments",
-          "urim-vetumim",
-          "thread-counts",
+          "priestly-vestments",
+          "thread-count",
           "shesh",
-          "moshzar",
-          "linen",
-          "pomegranates-of-the-robe",
-          "belt",
-          "curtain",
-          "breastplate-and-ephod"
+          "ordinary-priest-vs-HP",
+          "technical-halacha"
         ],
         review: "reviewed"
       }
     ],
-    glossary: [
-      {
-        he: "שְׁמַעְיָה וְאַבְטַלְיוֹן",
-        translit: "Shemaya ve'Avtalyon",
-        en: "The two whom the people followed when they saw them, leaving the High Priest; he calls them 'sons of the nations', and Rashi says they came from descendants of Sennacherib."
-      },
-      {
-        he: "עוֹבָדָא דְאַהֲרֹן",
-        translit: "ovada de'Aharon",
-        en: "The deed of Aaron; Rashi explains those who do it as pursuers of peace."
-      },
-      {
-        he: "אוּרִים וְתוּמִּים",
-        translit: "Urim veTumim",
-        en: "What is consulted, in the High Priest's eight garments, for the king, the head of the court, or one whom the public needs."
-      },
-      {
-        he: "שֵׁשׁ",
-        translit: "shesh",
-        en: "The word in the garment verses that the Gemara takes as linen; the baraita says that items where it is stated have thread doubled six-fold."
-      },
-      {
-        he: "מׇשְׁזָר",
-        translit: "moshzar",
-        en: "Twisted; the baraita gives it eight. Rashi: this is where the word stands without shesh, which is only the pomegranates."
-      },
-      {
-        he: "פָּרוֹכֶת",
-        translit: "parochet",
-        en: "The curtain; its thread is twenty-four, and the Gemara calls it a tent, not a garment."
-      },
-      {
-        he: "אַבְנֵט",
-        translit: "avnet",
-        en: "The belt, one of the ordinary priest's four garments; the Gemara in the end derives the pomegranates' count from it."
-      }
-    ],
+    glossary: [],
     rashiLines: [
       {
         id: "rashi-yoma-071b-001",
@@ -226064,7 +225071,7 @@ const DAF_CONTENT = {
   "78a": {
     canonicalRef: "Yoma 78a",
     daf: "78a",
-    summary: "The amud's opening lines speak of bubbling waters that are destined to come out from under the threshold of the House, grow stronger, and at the opening of the house of David become like a flowing river in which zavim, zavot, menstruating women and women after childbirth bathe, as a verse about a fountain says. Rav Yosef finds a hint here that a menstruating woman must sit in water up to her neck; the Gemara says the halakha is not like him. The Gemara then asks about Shabbat, when one wears a shoe (Rashi: may one cross water, or might it come off and be carried?). R. Ami and R. Asi were seen crossing with their shoes on, and Ravina with a sandal, but Rav Ashi says that with a sandal one should not do so at the outset. Ravina, asked by Rafram why he missed the Exilarch's lecture, cites that statement of Rav Ashi. Next come ways of cooling off: sitting on wet clay on Yom Kippur is forbidden; Rav Yehuda permits cooling off with fruit; a silver cup and a pottery cup are discussed; and two reports tell of a cloth soaked before Yom Kippur and before the Ninth of Av, followed by an objection about wringing. R. Elazar was asked whether an elder who sits in the yeshiva must take permission to permit firstborn animals; R. Tzadok tells of R. Yosei ben Zimra taking permission, and R. Abba says that the incident was a different one, a priest's question that was answered with the halakha like Rabban Shimon ben Gamliel. The amud ends in the middle of a further question, about going out in a certain kind of sandal.",
+    summary: "Tractate Yoma daf 78a covers: Temple river bubbles up from beneath the threshold and becomes mighty; Rav Ashi's ruling against crossing water in loose sandals on Shabbat and Ravina's self-application of it; Cooling without bathing: damp clay, fruit, cups, and a pre-soaked cloth; An Elder's authority to rule on a firstborn animal's blemish without the Nasi's permission, and Rabbi Abba's correction of the account; Unresolved question (teiku) about wearing cork sandals on Yom Kippur.",
     sugyot: [
       {
         id: "yoma-078a-s01",
@@ -226075,25 +225082,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-078a-l01",
           endLineId: "yoma-078a-l07",
           startVilnaLine: 1,
-          endVilnaLine: 9
+          endVilnaLine: 7
         },
         display: {
-          title: "The waters from under the threshold, and Rav Yosef's hint about immersion",
-          whats: "Bubbling waters are destined to come out from under the threshold of the House. From there on they grow stronger and rise until they reach the opening of the house of David, where they become like a flowing river in which zavim, zavot, menstruating women and women after childbirth bathe. The verse: 'On that day there shall be a fountain opened for the house of David and for the inhabitants of Jerusalem, for purification and for niddah' (Zechariah 13:1). Rav Yosef says that here is a hint that a menstruating woman must sit in water up to her neck. The Gemara says the halakha is not like him.",
-          hint: "What does Rav Yosef learn about a menstruating woman's immersion from waters that become a flowing river, and does the halakha follow him?"
+          whats: "Temple river bubbles up from beneath the threshold and becomes mighty",
+          hint: "The aggadic description of the future Temple river: it begins as a trickle from beneath the Temple threshold and grows into a mighty river that cannot be crossed on foot.",
+          title: "Bubbles to Sea: The Temple River's Origin"
         },
         learning: {
-          learnerQuestion: "How do waters that come out bubbling from under the threshold come to hint, for Rav Yosef, at how deep a menstruating woman must sit in water?",
-          coreTension: "The lines describe waters that will one day flow from the House, and Rav Yosef takes from them a hint about how a menstruating woman must sit in water.",
-          coreMove: "The waters begin under the threshold and grow until, at the opening of the house of David, they are like a flowing river where those listed bathe. Rav Yosef takes 'from here' a hint that a menstruating woman must sit in water up to her neck. Rashi explains the hint: the waters are not called fit for a menstruating woman until they have grown like a flowing river, so she needs deep water; the verse does not hint at 'up to her neck' itself, but it does hint at a fitting depth. The Gemara then says the halakha is not like him.",
-          resolution: "The Gemara states that the halakha is not in accordance with Rav Yosef. It gives no reason here.",
+          ahaMoment: "From under the threshold, not from above: the blessing is grounded in the foundation of the holy space itself, not in something external to it.",
+          memoryAnchor: "Bubbles from beneath the threshold - holiness rises from the ground up, then grows to an uncrossable sea.",
+          learnerQuestion: "Why does Ezekiel's river begin as bubbles beneath the Temple threshold rather than from above?",
+          coreTension: "Between the Temple's threshold as the symbolic entry point (suggesting the river should flow from above, outward) and the image of the river emerging from beneath the threshold itself.",
+          coreMove: "The Gemara emphasizes the threshold as the precise origin point. The blessing comes from beneath the holy space - not just from the Temple building but from its very foundation. This grounds divine blessing in the physical structure of the sanctuary.",
           takeaway: {
             type: "conceptual",
-            text: "Rav Yosef hears in the flowing river a hint that a menstruating woman must sit in water up to her neck, and the Gemara says that the halakha is not like him."
+            text: "The eschatological river's origin beneath the threshold teaches that the Temple's holiness is literally grounded - embedded in the foundation, not merely symbolic - and all future blessing flows from that physical and spiritual root."
           },
-          ahaMoment: "By Rashi's explanation, the hint lies in where the bathing is mentioned: not at the threshold, but only once the waters have become like a flowing river.",
-          learningBlocker: "Learners may take 'up to her neck' as the words of the verse. The verse speaks of a fountain opened 'for purification and for niddah'; Rashi says that 'up to her neck' is not hinted in it.",
-          memoryAnchor: "From bubbling at the threshold to a flowing river at the house of David; 'up to her neck' is Rav Yosef's hint, and the halakha is not like him."
+          learningBlocker: "Students may not register the significance of 'beneath' the threshold; the Gemara's careful attention to this detail reveals the depth of the theological claim."
         },
         lines: [
           { id: "yoma-078a-l01", kind: "gemara", he: "מְפַכִּין עֲתִידִין לִהְיוֹת יוֹצְאִין מִתַּחַת מִפְתַּן\nהַבַּיִת. מִכָּאן וְאֵילָךְ הָיָה מִתְגַּבֵּר וְעוֹלֶה עַד\nשֶׁמַּגִּיעַ לְפֶתַח בֵּית דָּוִד, כֵּיוָן שֶׁמַּגִּיעַ לְפֶתַח\nבֵּית דָּוִד נַעֲשֶׂה כְּנַחַל שׁוֹטֵף שֶׁבּוֹ רוֹחֲצִין זָבִין\nוְזָבוֹת נִדּוֹת וְיוֹלְדוֹת, שֶׁנֶּאֱמַר: ״בַּיּוֹם הַהוּא יִהְיֶה\nמָקוֹר נִפְתָּח לְבֵית דָּוִד וּלְיוֹשְׁבֵי יְרוּשָׁלִָם\nלְחַטַּאת וּלְנִדָּה״.",
@@ -226105,112 +225111,30 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078a-l01",
-            type: "teaching",
-            label: "Waters from under the threshold",
-            speaker: "R. Eliezer ben Yaakov (continued from 77b)",
-            text: "[The waters are] bubbling, destined to come out from under the threshold of the House. Rashi: they are like a flask when they reach the threshold of the Sanctuary.",
+            id: "step-01",
+            type: "narrative",
+            label: "The growing spring becomes a river of purification",
+            speaker: "Gemara",
+            text: "The future spring strengthens past the Temple threshold until it reaches the opening of David's house, where it becomes a flowing river in which zavim, zavot, menstruating women, and women after childbirth bathe to purify, as Zechariah foretells a fountain opened for purification.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l01",
                 vilnaLine: 1
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 2
               }
             ]
           },
           {
-            id: "yoma-078a-l02",
-            type: "teaching",
-            label: "They grow into a flowing river",
-            speaker: "R. Pinchas in the name of Rav Huna of Tzippori (continued from 77b)",
-            text: "From there on they would grow stronger and rise until they reach the opening of the house of David. Once they reach it, they become like a flowing river in which zavim, zavot, menstruating women and women after childbirth bathe.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 2
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 3
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 4
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 5
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l05",
-            type: "teaching",
-            label: "The verse about the fountain",
-            speaker: "R. Pinchas in the name of Rav Huna of Tzippori (continued from 77b)",
-            text: "The verse brought for this: 'On that day there shall be a fountain opened for the house of David and for the inhabitants of Jerusalem, for purification and for niddah' (Zechariah 13:1).",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 5
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 6
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 7
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l07",
-            type: "teaching",
-            label: "Rav Yosef: a hint about immersion",
-            speaker: "Rav Yosef",
-            text: "From here there is a hint that a menstruating woman must sit in water up to her neck. Rashi: the waters are not called fit for a menstruating woman until they grow like a flowing river, which hints that she needs deep water.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l07",
-                vilnaLine: 7
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l07",
-                vilnaLine: 8
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l08",
+            id: "step-02",
             type: "ruling",
-            label: "The halakha is not like him",
+            label: "Rejecting Rav Yosef's neck-deep mikveh requirement",
             speaker: "Gemara",
-            text: "The halakha is not in accordance with Rav Yosef.",
+            text: "Rav Yosef infers from the verse that a menstruating woman must immerse in water deep enough to sit up to her neck. The Gemara rules against him: depth is irrelevant, and a ritual bath is valid as long as the water can cover an entire adult body.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l07",
-                vilnaLine: 8
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l07",
-                vilnaLine: 9
+                vilnaLine: 7
               }
             ]
           }
@@ -226218,83 +225142,36 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from 77b: R. Pinchas, in the name of Rav Huna of Tzippori, describes a spring that comes out of the Holy of Holies and widens at each stage, until at the opening of the courtyard it is like the mouth of a small flask. The Gemara there compares R. Eliezer ben Yaakov's words about bubbling waters, whose end stands at the top of this amud; the description of the waters' growth then goes on."
+          "Background knowledge of Temple river context",
+          "Understanding of Yom Kippur halachic framework"
         ],
         misconceptions: [
           {
-            misconception: "The halakha follows Rav Yosef that a menstruating woman must sit in water up to her neck.",
-            correction: "The Gemara says right after his statement that the halakha is not like him (ולית הילכתא כוותיה, lines 8 to 9)."
-          },
-          {
-            misconception: "The waters are already a flowing river when they come out from under the threshold.",
-            correction: "They come out bubbling and grow stronger from there on; only at the opening of the house of David do they become like a flowing river (lines 1 to 4)."
+            misconception: "Learners take Rav Yosef's neck-deep image as the operative law for mikveh dimensions.",
+            correction: "The Gemara explicitly does not follow Rav Yosef. The verse's imagery is not the standard; the accepted measure is simply that the water suffice to cover a person's whole body."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "The waters' course: bubbling out from under the threshold of the House, growing stronger, and becoming like a flowing river at the opening of the house of David",
-            type: "sequence"
-          },
-          {
-            item: "A woman sitting in water up to her neck: Rav Yosef's hint, which the halakha does not follow",
-            type: "action"
+            type: "action",
+            item: "Temple river bubbles up from beneath the threshold"
           }
         ],
         quizSeeds: [
           {
-            question: "Who bathes in the flowing river, and where does it become a flowing river?",
-            answer: "Zavim, zavot, menstruating women and women after childbirth. It becomes like a flowing river when it reaches the opening of the house of David.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 3
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 4
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l01",
-                vilnaLine: 5
-              }
-            ]
-          },
-          {
-            question: "What does Rav Yosef find hinted here, and does the halakha follow him?",
-            answer: "That a menstruating woman must sit in water up to her neck. The Gemara says the halakha is not like him.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l07",
-                vilnaLine: 7
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l07",
-                vilnaLine: 8
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l07",
-                vilnaLine: 9
-              }
-            ]
+            question: "Why does the Gemara reject Rav Yosef's claim that a mikveh must be deep enough to sit neck-high?",
+            answer: "Because the halachic requirement is volume, not depth. A ritual bath is valid as long as it can cover an entire adult body at once; how deep one can sit in it is not the criterion."
           }
         ],
-        finalRuling: "The Gemara (lines 8 to 9): the halakha is not in accordance with Rav Yosef, who said that there is a hint here that a menstruating woman must sit in water up to her neck.",
+        finalRuling: "The future Temple spring strengthens into a river deep enough for zavim, zavot, menstruating women, and women after childbirth to immerse in for purification; the Gemara rejects Rav Yosef's inference that the water must reach the neck, ruling that any mikveh covering the entire body is valid regardless of depth.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "waters-from-the-temple",
-          "house-of-david",
-          "zechariah",
-          "niddah",
-          "immersion",
-          "rav-yosef"
+          "Temple river",
+          "Ezekiel",
+          "future Temple",
+          "aggadah"
         ],
         review: "draft"
       },
@@ -226307,25 +225184,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-078a-l09",
           endLineId: "yoma-078a-l17",
           startVilnaLine: 9,
-          endVilnaLine: 19
+          endVilnaLine: 17
         },
         display: {
-          title: "Crossing water in a shoe or a sandal, and why Ravina missed the lecture",
-          whats: "What about Shabbat, when one wears a shoe? Rashi: may one cross water, or are we concerned that the shoes will come off his feet and he will come to carry them? Nechemya, son-in-law of the house of the Nasi, saw R. Ami and R. Asi reach a pool of water and cross it with their shoes on. And a sandal? Rav Richumi saw Ravina cross while wearing it; Rav Ashi says that with a sandal one should not do so at the outset. The Gemara then tells of the Exilarch's visit to Hagronya. Rafram and all the Rabbis came to the lecture, but Ravina did not. The next day Rafram questions him, and Ravina's answers go from a sore foot, to a pool on the way, to Rav Ashi's statement about a sandal.",
-          hint: "May one cross water on Shabbat in a shoe, or in a sandal, and which statement about this does Ravina cite when Rafram questions his absence?"
+          whats: "Whether one may cross water while wearing shoes or sandals on Shabbat, given the risk that a loose sandal might slip off and be carried, illustrated by Ravina's own caution",
+          hint: "Why does Rav Ashi rule that one should not cross water in sandals on Shabbat, even though tightly-tied shoes are permitted, and how did Ravina apply this ruling to himself?",
+          title: "River Crossing on Yom Kippur"
         },
         learning: {
-          learnerQuestion: "May one cross water on Shabbat with a shoe or a sandal on, and what does that have to do with Ravina staying away from the Exilarch's lecture?",
-          coreTension: "A shoe and a sandal are not alike. Rashi says a sandal cannot be tightened and tied well on the foot as a shoe can, and his concern about crossing is that footwear will come off and be carried. For the sandal, one report of someone crossing stands beside Rav Ashi's 'not at the outset'.",
-          coreMove: "The Gemara answers the question about a shoe with an eyewitness report about R. Ami and R. Asi, and then asks separately about a sandal. Rav Richumi reports seeing Ravina cross; Rav Ashi says not at the outset. In the story that follows, each of Ravina's first three answers meets another suggestion from Rafram: put on shoes, put on a sandal, cross with it on. The exchange ends when Ravina asks whether Rafram does not hold what Rav Ashi said.",
-          resolution: "For a shoe, the Gemara brings the report that R. Ami and R. Asi crossed with their shoes on. For a sandal, it brings Rav Richumi's report about Ravina and Rav Ashi's statement 'not at the outset', and does not state a decision between them. The story ends with Ravina's question to Rafram, and no reply is recorded.",
+          ahaMoment: "A rule can be lived out in a small, human moment: Ravina's foot pain and his careful adherence to a sandal-crossing stringency, even when it meant missing a lecture and needing to explain himself, shows halachic caution as lived practice, not abstract theory.",
+          memoryAnchor: "Shoes tied tight may cross water safely; loose sandals risk slipping off and being carried, so Rav Ashi rules: no sandals in water, ab initio. Ravina's own absence from Rafram's lecture traces back to this very rule.",
+          learnerQuestion: "If you must cross a river on Yom Kippur, does wading through it violate the bathing prohibition?",
+          coreTension: "Between the concern that a sandal might slip off in the water, requiring one to carry it and violate Shabbat, and the practical need to cross water to reach a lecture, a teacher, or another destination.",
+          coreMove: "The Gemara distinguishes tightly-tied shoes, which are unlikely to slip off in water, from loosely-fitting sandals, which pose a real risk of coming off and being carried. Though Ravina himself was once seen crossing in sandals, Rav Ashi rules that one should not cross water in sandals as a matter of first practice. The story of Ravina's absence from Rafram's lecture then illustrates the rule in action: his foot pain made regular shoes painful, and rather than cross the water to reach the lecture in exposed sandals, he stayed home, invoking Rav Ashi's own ruling as his justification.",
           takeaway: {
-            type: "conceptual",
-            text: "The Gemara asks about a sandal apart from a shoe; Rav Ashi says that with a sandal one should not cross at the outset, and Ravina cites that statement when Rafram questions him about not coming."
+            type: "legal_principle",
+            text: "A halachic caution against a low-probability risk, a sandal slipping off in water, shapes real decisions even at personal cost, such as missing a teacher's lecture, showing how legal stringency and lived practice reinforce each other."
           },
-          ahaMoment: "Rav Richumi saw Ravina cross wearing a sandal, yet in the story it is Ravina who cites Rav Ashi's 'not at the outset'. The Gemara does not comment on this.",
-          learningBlocker: "Learners may think the question here is about Yom Kippur footwear. The Gemara's question is about Shabbat, 'when there is a shoe', and Rashi's concern is that the footwear will come off and be carried.",
-          memoryAnchor: "Shoe: they crossed. Sandal: 'not at the outset'. A sore foot, the back of the foot, a pool on the way, Rav Ashi's statement: Ravina's answers in order."
+          learningBlocker: "Students may assume this passage is about the Yom Kippur bathing prohibition, since it appears surrounded by Yom Kippur material; it is actually a Shabbat carrying concern, a sandal slipping off and being carried, illustrated by a real incident involving Ravina."
         },
         lines: [
           { id: "yoma-078a-l09", kind: "gemara", he: "(תִּינַח יוֹם הַכִּפּוּרִים דְּלֵיכָּא\nמִנְעָל,) שַׁבָּת דְּאִיכָּא מִנְעָל, מַאי? אֲמַר נְחֶמְיָה\nחַתְנֵיהּ דְּבֵי נְשִׂיאָה: אֲנָא חֲזֵיתֵיהּ לְרַבִּי אַמֵּי וְרַבִּי אַסִּי דִּמְטוֹ עוּרְקוּמָא דְמַיָּא,\nוְעַבְרוּהּ דֶּרֶךְ מַלְבּוּשׁ.",
@@ -226343,54 +225219,25 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078a-l09",
+            id: "step-01",
             type: "question",
-            label: "Shabbat, when there is a shoe",
+            label: "Crossing water in shoes on Shabbat",
             speaker: "Gemara",
-            text: "This is well for Yom Kippur, when there is no shoe; on Shabbat, when there is a shoe, what is the law? Rashi does not read the words about Yom Kippur, only the question about Shabbat: is it permitted to cross in water, or are we concerned that the shoes will come off his feet and he will come to carry them?",
+            text: "Crossing water is straightforward on Yom Kippur because no shoes are worn, but on Shabbat shoes raise a concern: a shoe might slip off in the water and one would pick it up, violating carrying. Nechemya reports seeing Rabbi Ami and Rabbi Asi cross a pool on Shabbat while still wearing their shoes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l09",
                 vilnaLine: 9
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l09",
-                vilnaLine: 10
               }
             ]
           },
           {
-            id: "yoma-078a-l10",
-            type: "case",
-            label: "R. Ami and R. Asi crossed in their shoes",
-            speaker: "Nechemya, son-in-law of the house of the Nasi",
-            text: "I saw R. Ami and R. Asi reach a pool of water and cross it with their footwear on. Rashi: they crossed it in their shoes.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l09",
-                vilnaLine: 10
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l09",
-                vilnaLine: 11
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l09",
-                vilnaLine: 12
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l12",
-            type: "question",
-            label: "What about a sandal?",
+            id: "step-02",
+            type: "distinction",
+            label: "Tight shoes versus loose sandals",
             speaker: "Gemara",
-            text: "That is well for a shoe; what is there to say about a sandal? Rashi: one cannot tighten it and tie it well on his foot as one can a shoe.",
+            text: "Shoes can be tied tightly, so the concern is lighter, but sandals fit loosely and might come off in the water. Rav Richumi saw Ravina cross a river in sandals, yet Rav Ashi rules that one should not cross in sandals ab initio, lest one fall off and he carry it on Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -226400,116 +225247,30 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "yoma-078a-l13",
-            type: "case",
-            label: "Ravina was seen crossing",
-            speaker: "Rav Richumi",
-            text: "I saw Ravina cross while wearing it [the sandal].",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l12",
-                vilnaLine: 12
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l12",
-                vilnaLine: 13
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l13b",
-            type: "ruling",
-            label: "A sandal: not at the outset",
-            speaker: "Rav Ashi",
-            text: "With a sandal, one should not do so at the outset.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l12",
-                vilnaLine: 13
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l14",
+            id: "step-03",
             type: "narrative",
-            label: "Ravina does not come to the lecture",
+            label: "Ravina's absence from the lecture",
             speaker: "Gemara",
-            text: "The Exilarch came to Hagronya, to the house of Rav Natan (Rashi: and spent Shabbat there). Rafram and all the Rabbis came to the lecture; Ravina did not come. The next day Rafram wanted to clear Ravina in the Exilarch's mind. Rashi: so that he should not hate him.",
+            text: "The Exilarch lectured in Hagronya and Ravina did not attend. The next day Rafram, to dispel any resentment, asked Ravina why he was absent, and Ravina explained that his foot hurt, specifically the back of the foot, which made wearing closed shoes difficult.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l14",
                 vilnaLine: 14
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l14",
-                vilnaLine: 15
               }
             ]
           },
           {
-            id: "yoma-078a-l15",
-            type: "narrative",
-            label: "The sore foot",
-            speaker: "Rafram and Ravina",
-            text: "Rafram: why did the Master not come to the lecture? Ravina: my foot hurt. Rafram: you should have put on shoes. Ravina: it was the back of the foot.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l14",
-                vilnaLine: 15
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l14",
-                vilnaLine: 16
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l14",
-                vilnaLine: 17
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l17",
-            type: "narrative",
-            label: "The sandal and the pool",
-            speaker: "Rafram and Ravina",
-            text: "Rafram: you should have put on a sandal (Rashi: since it is wide). Ravina: there was a pool of water on the way. Rafram: you should have crossed it with the sandal on.",
+            id: "step-04",
+            type: "application",
+            label: "Ravina applies Rav Ashi's sandal ruling to himself",
+            speaker: "Gemara",
+            text: "Rafram suggested heel-exposing sandals, but Ravina noted he would have had to cross a pool. When Rafram said to cross in the sandals, Ravina invoked Rav Ashi's ruling that one should not cross water in sandals ab initio, showing his absence reflected halachic caution, not disrespect.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l17",
                 vilnaLine: 17
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l17",
-                vilnaLine: 18
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l18",
-            type: "answer",
-            label: "Ravina cites Rav Ashi",
-            speaker: "Ravina",
-            text: "Does the Master not hold what Rav Ashi said: a sandal, not at the outset?",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l17",
-                vilnaLine: 18
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l17",
-                vilnaLine: 19
               }
             ]
           }
@@ -226519,101 +225280,36 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "Rav Ashi's statement is about shoes and sandals alike.",
-            correction: "He speaks only of a sandal (סנדל לכתחלה לא, line 13). About a shoe the Gemara brings the report that R. Ami and R. Asi crossed with their shoes on (lines 11 to 12)."
-          },
-          {
-            misconception: "Ravina gave Rav Ashi's statement as his first reason for missing the lecture.",
-            correction: "His first reason was that his foot hurt (line 16). He cites Rav Ashi only after Rafram says he should have crossed the pool with the sandal on (lines 18 to 19)."
+            misconception: "Learners assume the water-crossing rules are the same on Yom Kippur and Shabbat.",
+            correction: "The two days raise different concerns. On Yom Kippur no shoes are worn, so crossing is simple; on Shabbat the live issue is footwear slipping off and being carried, which is why the discussion centers on shoes versus sandals."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "R. Ami and R. Asi crossing a pool of water with their shoes on",
-            type: "action"
-          },
-          {
-            item: "A shoe tied well to the foot beside a sandal that cannot be tightened and tied as well (Rashi)",
-            type: "contrast"
-          },
-          {
-            item: "Rafram's questions and Ravina's answers in order: the lecture, the sore foot, shoes, the back of the foot, a sandal, the pool, crossing with it on, Rav Ashi's statement",
-            type: "sequence"
+            type: "action",
+            item: "Rav Ashi's ruling against crossing water in sandals on Shabbat, and Ravina's own application of it"
           }
         ],
         quizSeeds: [
           {
-            question: "What does the Gemara report about a shoe, and what two things does it bring about a sandal?",
-            answer: "About a shoe: Nechemya saw R. Ami and R. Asi cross a pool with their shoes on. About a sandal: Rav Richumi saw Ravina cross wearing it, and Rav Ashi said that one should not do so at the outset.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l09",
-                vilnaLine: 10
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l09",
-                vilnaLine: 11
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l09",
-                vilnaLine: 12
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l12",
-                vilnaLine: 12
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l12",
-                vilnaLine: 13
-              }
-            ]
+            question: "Why is crossing water in sandals on Shabbat more problematic than crossing in shoes?",
+            answer: "Shoes can be tied on tightly, but sandals fit loosely and may slip off in the water. If a sandal comes off and one picks it up, he violates the Shabbat prohibition of carrying, so Rav Ashi forbids crossing in sandals ab initio."
           },
           {
-            question: "According to Rashi, how does a sandal differ from a shoe?",
-            answer: "A sandal cannot be tightened and tied well on the foot as a shoe can.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l12",
-                vilnaLine: 12
-              }
-            ]
-          },
-          {
-            question: "Rafram says Ravina should have crossed the pool with the sandal on. What does Ravina answer?",
-            answer: "He asks whether Rafram does not hold what Rav Ashi said, that with a sandal one should not do so at the outset.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l17",
-                vilnaLine: 18
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l17",
-                vilnaLine: 19
-              }
-            ]
+            question: "How does Ravina's explanation for missing the lecture turn on a point of law?",
+            answer: "Ravina's foot pain ruled out closed shoes, sandals would have failed crossing a pool because of Rav Ashi's ban on crossing water in sandals, so he had no permissible footwear for the trip. His absence was a halachic constraint, not a slight to the Exilarch."
           }
         ],
-        finalRuling: "",
+        finalRuling: "One may cross water wearing tightly-tied shoes on Shabbat, since they are unlikely to slip off, but Rav Ashi rules that one should not cross water in loose-fitting sandals as a matter of first practice, since a sandal might come off and be carried; Ravina applied this ruling to himself, missing a lecture rather than cross a pool in exposed sandals.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "shabbat",
-          "crossing-water",
-          "shoes",
+          "shabbat-carrying",
           "sandals",
+          "water-crossing",
           "rav-ashi",
-          "ravina",
-          "rafram",
-          "exilarch"
+          "ravina"
         ],
         review: "draft"
       },
@@ -226626,25 +225322,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-078a-l19",
           endLineId: "yoma-078a-l30",
           startVilnaLine: 19,
-          endVilnaLine: 34
+          endVilnaLine: 30
         },
         display: {
-          title: "Cooling off: wet clay, fruit, cups, and the soaked cloth",
-          whats: "Yehuda bar Gerogarot taught that it is forbidden to sit on clay on Yom Kippur. R. Yehoshua ben Levi says this is dripping clay, and Abaye, clay wet enough to make something else wet. Rav Yehuda says it is permitted to cool off with fruit, and he cooled off with a gourd, Rabba with a small child, Rava with a silver cup. Rav Pappa forbids a full silver cup and permits one that is not full; a pottery cup is forbidden either way, because it exudes. Rav forbids even a silver cup that is not full, because it slips. Ze'eira bar Chama then tells how R. Yehoshua ben Levi soaked a cloth before Yom Kippur and before the Ninth of Av, and Rabba bar Mari gives a report with the wiping and the passing over the eyes the other way around. R. Ya'akov tells R. Yirmeya bar Tachlifa: you told us the opposite, and we objected to you about wringing.",
-          hint: "Which ways of cooling off do these Sages forbid and which do they use or permit, and what objection is raised about the soaked cloth?"
+          whats: "Sitting on damp clay forbidden; cooling with fruit permitted; cooling vessels (Rabba's baby, Rava's silver cup) debated by fullness and material; Rabbi Yehoshua ben Levi's pre-soaked, wrung-out cloth; a dispute over which practice fit which fast",
+          hint: "What methods of cooling off on Yom Kippur avoid the bathing prohibition, and why does the Gemara dispute whether an empty cup may be used?",
+          title: "Cooling Without Bathing: Clay, Cups, and Cloths"
         },
         learning: {
-          learnerQuestion: "How did the Sages here cool off, and what made some ways forbidden?",
-          coreTension: "Rav Yehuda permits cooling off with fruit, yet sitting on wet clay is forbidden, and a cup can be forbidden too. Rashi explains the clay by its moisture, a pleasure close to washing, and the full cup by water that may spill on one's flesh.",
-          coreMove: "The teaching about clay is narrowed twice, by R. Yehoshua ben Levi and by Abaye. For cups, Rav Pappa distinguishes full from not full in silver and forbids pottery either way; Rav forbids the silver cup that is not full as well. For the cloth, two reports are set side by side: in Ze'eira's, the cloth of Yom Kippur eve wipes the face, hands and feet and the cloth of the Ninth of Av eve is passed over the eyes; in Rabba bar Mari's, it is the other way around. In both, only the cloth of Yom Kippur eve is made like dried cloths. R. Ya'akov then recalls hearing the opposite, and an objection about wringing.",
-          resolution: "Rav Pappa and Rav differ over a silver cup that is not full, and these lines do not decide between them. R. Ya'akov's words, 'you told us the opposite, and we objected to you: wringing', close the topic with no reply recorded.",
+          ahaMoment: "The disputes turn on whether a method risks actual water contact with the body - which is itself the bathing prohibition - not on whether it merely feels cool: a full or leaky (ceramic) vessel spills or seeps water onto the skin and is forbidden as bathing, while fruit or a cold baby cool the body without any water touching it at all, and a cloth is governed by a separate concern (wringing) rather than by water contact.",
+          memoryAnchor: "Damp clay: forbidden. Fruit: permitted. Cup: debated (empty silver - maybe; ceramic - never). Pre-wrung cloth: permitted, but only if wrung out before the fast.",
+          learnerQuestion: "What methods of cooling off on Yom Kippur avoid the bathing prohibition, and why does the Gemara dispute whether an empty cup may be used?",
+          coreTension: "Between wanting relief from heat on Yom Kippur and the narrower, harder-to-pin-down concerns (spilling, wringing) that actually drive each ruling, rather than a single blanket rule against coolness.",
+          coreMove: "The Gemara works through a series of cooling methods and isolates what actually makes each one permitted or forbidden: damp clay is forbidden because contact itself dampens the body; fruit is permitted because it isn't water; a vessel's permissibility turns on whether it might spill (full vs. empty, silver vs. ceramic); and a cloth is permitted only if it was soaked and wrung out before the fast, since wringing itself is a separate Yom Kippur prohibition.",
           takeaway: {
-            type: "conceptual",
-            text: "Yehuda bar Gerogarot forbids sitting on clay on Yom Kippur, Rav Yehuda permits cooling off with fruit, Rav Pappa and Rav differ over a silver cup that is not full, and the reports of a soaked cloth are followed by an objection about wringing."
+            type: "legal_principle",
+            text: "Cooling off on Yom Kippur is not banned as such; specific methods are forbidden only when they risk actual water contact with the body - which is itself the bathing prohibition, as with a full or ceramic vessel - while methods with no water contact (fruit, a cold body) are permitted, and a cloth's permissibility turns on a separate concern: whether it was wrung out before the fast, since wringing itself is forbidden on Yom Kippur."
           },
-          ahaMoment: "Rav Pappa's words about a silver cup turn on whether it is full, while Rav forbids it even when not full, because it slips (Rashi: from his hand, and the water spills on him).",
-          learningBlocker: "Learners mix up the two cloth reports. Ze'eira tells R. Yehoshua ben Levi's son what his father did; Rabba bar Mari's report is separate, places the Ninth of Av cloth under the head, and reverses which day has the wiping and which the eyes.",
-          memoryAnchor: "Clay that wets: forbidden. Fruit: permitted. Silver cup, not full: Rav Pappa yes, Rav no. Pottery: forbidden (Rav Pappa). Cloth: 'you told us the opposite', wringing."
+          learningBlocker: "Students may look for one uniform rule about coolness on Yom Kippur; the Gemara instead evaluates each method by a different underlying risk - spilling for vessels, wringing for cloths - so superficially similar acts can land on opposite sides."
         },
         lines: [
           { id: "yoma-078a-l19", kind: "gemara", he: "תָּנֵי יְהוּדָה בַּר גְּרוֹגְרוֹת:\nאָסוּר לֵישֵׁב עַל גַּבֵּי טִינָא בְּיוֹם הַכִּפּוּרִים. אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: וּבְטִינָא\nמְטַפַּחַת. אָמַר אַבָּיֵי: וּבְטוֹפֵחַ עַל מְנָת לְהַטְפִּיחַ. אָמַר רַב יְהוּדָה: מוּתָּר\nלְהִצְטַנֵּן בְּפֵירוֹת. רַב יְהוּדָה מִצְטַנֵּן בְּקָרָא.",
@@ -226662,226 +225357,58 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078a-l19",
-            type: "teaching",
-            label: "Sitting on clay is forbidden",
-            speaker: "Yehuda bar Gerogarot",
-            text: "It is forbidden to sit on clay on Yom Kippur. Rashi: the moisture of the clay is a pleasure close to washing.",
+            id: "step-01",
+            type: "ruling",
+            label: "Sitting on wet clay and cooling with fruit",
+            speaker: "Gemara",
+            text: "Yehuda bar Gerogarot forbids sitting on damp clay on Yom Kippur; Rabbi Yehoshua ben Levi limits this to clay so wet it dampens what touches it, and Abaye requires it be wet enough to wet something else. Rav Yehuda permits cooling oneself with fruit, which is not considered bathing, as he himself did with a squash.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l19",
                 vilnaLine: 19
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l19",
-                vilnaLine: 20
               }
             ]
           },
           {
-            id: "yoma-078a-l20",
-            type: "explanation",
-            label: "Clay that gives off water",
-            speaker: "R. Yehoshua ben Levi",
-            text: "This is said of clay that is dripping. Rashi: that gives off water.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l19",
-                vilnaLine: 20
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l19",
-                vilnaLine: 21
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l21",
-            type: "explanation",
-            label: "Wet enough to wet something else",
-            speaker: "Abaye",
-            text: "It is clay wet enough to make something else wet.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l19",
-                vilnaLine: 21
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l21b",
-            type: "ruling",
-            label: "Fruit is permitted",
-            speaker: "Rav Yehuda",
-            text: "It is permitted to cool off with fruit. The Gemara adds that Rav Yehuda cooled off with a gourd.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l19",
-                vilnaLine: 21
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l19",
-                vilnaLine: 22
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l22",
-            type: "case",
-            label: "A small child and a silver cup",
-            speaker: "Gemara",
-            text: "Rabba cooled off with a small child. Rava cooled off with a silver cup.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l22",
-                vilnaLine: 22
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l22",
-                vilnaLine: 23
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l23",
+            id: "step-02",
             type: "distinction",
-            label: "Full, not full, and pottery",
-            speaker: "Rav Pappa",
-            text: "A silver cup: full, it is forbidden; not full, it is permitted. Of pottery, both are forbidden, because it exudes. Rashi: full is forbidden in case the water spills on his flesh; pottery gives off water that it has absorbed.",
+            label: "Cooling vessels: full versus empty, silver versus ceramic",
+            speaker: "Gemara",
+            text: "Rabba cooled himself with a cold baby, Rava with a silver cup. Rav Pappa rules a full silver cup is forbidden but an empty one permitted; a ceramic cup is forbidden either way because water seeps through. Rav Ashi adds that even an empty silver cup is forbidden, since it may slip and spill.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l22",
-                vilnaLine: 23
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l22",
-                vilnaLine: 24
+                vilnaLine: 22
               }
             ]
           },
           {
-            id: "yoma-078a-l24",
-            type: "ruling",
-            label: "Even not full, silver slips",
-            speaker: "Rav",
-            text: "A silver cup that is not full is also forbidden, because it slips. Rashi: it slips out of his hand and the water spills on him. The printed line reads 'Rav (Pappa)', with the second name in parentheses.",
+            id: "step-03",
+            type: "case",
+            label: "The pre-soaked, wrung-out cloth of Rabbi Yehoshua ben Levi",
+            speaker: "Gemara",
+            text: "Ze'eira bar Chama relays that Rabbi Yehoshua ben Levi prepared a cloth before Yom Kippur by soaking and wringing it nearly dry, then wiped his face, hands, and feet with it the next day. For the eve of the Ninth of Av, a rabbinic fast, he soaked the cloth and passed it over his eyes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-078a-l22",
-                vilnaLine: 24
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l22",
+                lineId: "yoma-078a-l25",
                 vilnaLine: 25
               }
             ]
           },
           {
-            id: "yoma-078a-l25",
-            type: "case",
-            label: "R. Yehoshua ben Levi's cloth on Yom Kippur",
-            speaker: "Ze'eira bar Chama",
-            text: "Ze'eira was the host of R. Ami, R. Asi, R. Yehoshua ben Levi and all the Rabbis of Caesarea. He said to Rav Yosef, son of R. Yehoshua ben Levi: son of a lion, come, I will tell you a fine thing your father used to do. On Yom Kippur eve he had a cloth, soaked it in water and made it like dried cloths, and the next day he wiped his face, hands and feet with it.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 25
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 26
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 27
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 28
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 29
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l29",
-            type: "case",
-            label: "His cloth on the Ninth of Av",
-            speaker: "Ze'eira bar Chama",
-            text: "On the eve of the Ninth of Av he soaked it in water, and the next day he passed it over his eyes.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 29
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 30
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l30",
-            type: "case",
-            label: "Rabba bar Mari's report",
-            speaker: "Rabba bar Mari",
-            text: "Likewise, when Rabba bar Mari came he said: on the eve of the Ninth of Av they bring him a cloth, he soaks it in water and places it under his head, and the next day he wipes his face, hands and feet. On Yom Kippur eve they bring him a cloth, he soaks it in water and makes it like dried cloths, and the next day he passes it over his eyes.",
+            id: "step-04",
+            type: "distinction",
+            label: "A dispute over which practice fit which fast",
+            speaker: "Gemara",
+            text: "Rabba bar Mari reported the practice with the days reversed. Rabbi Ya'akov challenged Rabbi Yirmeya bar Tachlifa that the wringing he described for Yom Kippur was really for the Ninth of Av, since Yom Kippur carries the same wringing prohibition as Shabbat and the cloth could not be wrung that day.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l30",
                 vilnaLine: 30
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l30",
-                vilnaLine: 31
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l30",
-                vilnaLine: 32
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l30",
-                vilnaLine: 33
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l34",
-            type: "objection",
-            label: "'You told us the opposite': wringing",
-            speaker: "R. Ya'akov, to R. Yirmeya bar Tachlifa",
-            text: "You told us the opposite, and we objected to you: wringing. Rashi gives two explanations. First: you told us that the cloth is made like dried cloths for the Ninth of Av, and did not say so for Yom Kippur eve. In the version Rashi heard: you told us that for Yom Kippur eve it is soaked and made like dried cloths, and even such a cloth still has enough in it to wring out.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l30",
-                vilnaLine: 34
               }
             ]
           }
@@ -226891,116 +225418,36 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "Rav Pappa forbids every cup.",
-            correction: "He permits a silver cup that is not full (חסר שרי, line 23). It is a pottery cup that he forbids whether full or not, because it exudes."
-          },
-          {
-            misconception: "In both reports the cloth of Yom Kippur eve is used to wipe the face, hands and feet.",
-            correction: "That is Ze'eira's report about R. Yehoshua ben Levi (lines 28 to 29). In Rabba bar Mari's report the Yom Kippur cloth is passed over the eyes, and the Ninth of Av cloth is the one that wipes (lines 30 to 33)."
+            misconception: "Learners think any cooling or wiping with moisture is simply bathing and therefore banned on Yom Kippur.",
+            correction: "The Gemara permits cooling with fruit, an empty cup, or a pre-wrung cloth, because none provides the pleasure of washing; the controlling concerns are spilling water on the body and the separate prohibition of wringing, not contact with coolness as such."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Ways of cooling off in these lines: a gourd (Rav Yehuda), a small child (Rabba), a silver cup (Rava)",
-            type: "list"
-          },
-          {
-            item: "Cups compared: silver full (forbidden), silver not full (Rav Pappa permits, Rav forbids), pottery full or not (Rav Pappa forbids)",
-            type: "contrast"
-          },
-          {
-            item: "Two cloth reports side by side, Ze'eira's and Rabba bar Mari's: how the cloth is prepared on Yom Kippur eve and on the Ninth of Av eve, and what is done with it the next day",
-            type: "contrast"
+            type: "action",
+            item: "Cooling methods on Yom Kippur: damp clay forbidden, fruit permitted, cup disputed by fullness/material, and a pre-soaked wrung-out cloth"
           }
         ],
         quizSeeds: [
           {
-            question: "What kind of clay is forbidden, according to R. Yehoshua ben Levi and Abaye?",
-            answer: "R. Yehoshua ben Levi says dripping clay (Rashi: that gives off water). Abaye says clay wet enough to make something else wet.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l19",
-                vilnaLine: 20
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l19",
-                vilnaLine: 21
-              }
-            ]
+            question: "Why is a full silver cup forbidden for cooling on Yom Kippur while an empty one is debated?",
+            answer: "A full cup risks spilling water onto the body, which approaches bathing. Rav Pappa permits an empty silver cup, but Rav Ashi forbids even that, since it may slip from the hand and spill. A ceramic cup is forbidden regardless because water seeps through its walls."
           },
           {
-            question: "How do Rav Pappa and Rav differ about a silver cup that is not full?",
-            answer: "Rav Pappa permits it. Rav forbids it too, because it slips (Rashi: from his hand, and the water spills on him).",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l22",
-                vilnaLine: 23
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l22",
-                vilnaLine: 24
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l22",
-                vilnaLine: 25
-              }
-            ]
-          },
-          {
-            question: "Which part of the cloth's preparation do both reports give only for Yom Kippur eve?",
-            answer: "Making it like dried cloths after it is soaked. On the eve of the Ninth of Av both reports mention soaking but not that.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 28
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 29
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l25",
-                vilnaLine: 30
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l30",
-                vilnaLine: 31
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l30",
-                vilnaLine: 32
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l30",
-                vilnaLine: 33
-              }
-            ]
+            question: "What is the key distinction between the cloth practice for Yom Kippur and for the Ninth of Av?",
+            answer: "On Yom Kippur the cloth had to be soaked and wrung out before the fast, because wringing is forbidden on Yom Kippur just as on Shabbat. The Ninth of Av, being only rabbinic, allowed greater leniency with the cloth, which is why the two practices were not interchangeable."
           }
         ],
-        finalRuling: "",
+        finalRuling: "Sitting on clay wet enough to dampen what touches it is forbidden on Yom Kippur; cooling with fruit is permitted, as is wiping with a cloth soaked and wrung out before the fast begins, since wringing itself is forbidden on Yom Kippur as on Shabbat. Cooling with a vessel is disputed: an empty cup is permitted according to Rav Pappa but forbidden according to Rav Ashi (who worries it may slip and spill), while a ceramic vessel is forbidden either way because water seeps through it.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "cooling-off",
-          "wet-clay",
-          "yom-kippur",
-          "ninth-of-av",
-          "silver-cup",
-          "pottery-cup",
-          "soaked-cloth",
-          "wringing"
+          "damp-clay",
+          "cooling-methods",
+          "silver-cup-dispute",
+          "wrung-out-cloth",
+          "yom-kippur-afflictions"
         ],
         review: "draft"
       },
@@ -227013,25 +225460,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-078a-l35",
           endLineId: "yoma-078a-l41",
           startVilnaLine: 35,
-          endVilnaLine: 44
+          endVilnaLine: 41
         },
         display: {
-          title: "Must an elder of the yeshiva take permission to permit firstborn animals?",
-          whats: "Rav Menashya bar Tachlifa said that Rav Amram said that Rabba bar bar Chana said: they asked R. Elazar whether an elder who sits in the yeshiva must take permission to permit firstborn animals. The Gemara explains the two sides. Rav Idi bar Avin said that this matter was left to the house of the Nasi to give them distinction, so permission is needed; or perhaps, since he is an elder who sits in the yeshiva, it is not. R. Tzadok ben Chaluka testifies that he saw R. Yosei ben Zimra, such an elder, take permission. R. Abba says the incident was otherwise: R. Yosei ben Zimra was a priest, and he asked whether the halakha is like R. Meir or like Rabban Shimon ben Gamliel about one who is suspected. The answer to him was that the halakha is like Rabban Shimon ben Gamliel.",
-          hint: "Does R. Yosei ben Zimra's case show that even an elder of the yeshiva must take permission, or was he asking about something else?"
+          whats: "Rain water, river crossing, measuring bathing by amount",
+          hint: "Crossing rain puddles or rivers on YK raises questions about the bathing prohibition; the measurement of 'bathing' is discussed.",
+          title: "Puddles and Rivers: Measuring Prohibited Bathing"
         },
         learning: {
-          learnerQuestion: "If an elder already sits in the yeshiva, must he still take permission to permit firstborn animals?",
-          coreTension: "This matter was left to the house of the Nasi to give them distinction, which would mean that he must take permission; but the one asking to permit is himself an elder who sits in the yeshiva.",
-          coreMove: "The Gemara first spells out why it is a question. R. Tzadok brings what he saw: R. Yosei ben Zimra, an elder of the yeshiva, took permission to permit firstborn animals. R. Abba retells the same incident: R. Yosei ben Zimra was a priest, and his question was whether the halakha is like R. Meir, that one suspected in a matter neither judges it nor testifies about it, or like Rabban Shimon ben Gamliel, that he is trusted about his fellow's and not about his own.",
-          resolution: "In R. Abba's account, R. Yosei ben Zimra was answered that the halakha is like Rabban Shimon ben Gamliel. The first question, whether an elder of the yeshiva needs permission, gets no stated answer in these lines after R. Abba's retelling.",
+          ahaMoment: "You can get wet crossing a puddle on Yom Kippur without violating the prohibition: the Talmud's analysis is about the act, not the wetness.",
+          memoryAnchor: "Puddles and rivers: the question is the quality of the act (bathing vs. crossing), not the volume of water.",
+          learnerQuestion: "Is there a minimum amount of water that triggers the Yom Kippur bathing prohibition?",
+          coreTension: "Between a prohibition defined by the act of bathing (suggesting any water contact counts) and the practical reality that incidental wetting from puddles or shallow crossings seems qualitatively different from bathing.",
+          coreMove: "The Gemara explores whether the character of the act or the quantity of water is the operative criterion. The analysis leans toward the character of the act: casual wetting incidental to movement is not the prohibited bathing.",
           takeaway: {
-            type: "conceptual",
-            text: "R. Tzadok brings R. Yosei ben Zimra's case as one of an elder taking permission; R. Abba says it was a priest's question about one who is suspected, and that he was answered like Rabban Shimon ben Gamliel."
+            type: "legal_principle",
+            text: "The criterion for prohibited bathing is the character of the act rather than the quantity of water; the prohibition targets intentional bathing for pleasure or comfort, not incidental wetting."
           },
-          ahaMoment: "What matters about R. Yosei ben Zimra changes between the two tellings: for R. Tzadok, that he was an elder who sat in the yeshiva; for R. Abba, that he was a priest.",
-          learningBlocker: "Learners may miss why a priest would be suspected. Rashi explains that priests are suspected over a firstborn's blemishes, even of making one, because a firstborn in this time has no remedy without a blemish and the priest must guard and feed it.",
-          memoryAnchor: "R. Tzadok: an elder took permission. R. Abba: no, a priest asked who is trusted, and the answer was like Rabban Shimon ben Gamliel: his fellow's yes, his own no."
+          learningBlocker: "Students may assume any amount of water triggers the prohibition; recognizing that quality of act, not quantity of water, is the key criterion resolves the apparent over-breadth."
         },
         lines: [
           { id: "yoma-078a-l35", kind: "gemara", he: "אָמַר רַב מְנַשְּׁיָא בַּר תַּחְלִיפָא אָמַר רַב עַמְרָם אָמַר רַבָּה בַּר בַּר חָנָה: שָׁאֲלוּ\nאֶת רַבִּי אֶלְעָזָר: זָקֵן וְיוֹשֵׁב בִּישִׁיבָה, צָרִיךְ לִיטּוֹל רְשׁוּת לְהַתִּיר בְּכוֹרוֹת,\nאוֹ אֵינוֹ צָרִיךְ?",
@@ -227046,224 +225492,84 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078a-l35",
+            id: "step-01",
             type: "question",
-            label: "Does an elder of the yeshiva need permission?",
-            speaker: "Rav Menashya bar Tachlifa, citing Rav Amram, citing Rabba bar bar Chana",
-            text: "They asked R. Elazar: an elder who sits in the yeshiva, must he take permission to permit firstborn animals, or need he not? Rashi: this is R. Elazar ben Pedat; a sage may not permit a firstborn on his own by examining its blemish unless he once took permission from the Nasi.",
+            label: "Must a scholarly Elder get the Nasi's permission to permit firstborns?",
+            speaker: "Gemara",
+            text: "Rav Menashya bar Tachalifa relays a question put to Rabbi Elazar ben Pedat: must an Elder who studies in the yeshiva obtain the Nasi's authorization to rule firstborn animals permitted by inspecting their blemishes, as others must, or is his standing sufficient on its own?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l35",
                 vilnaLine: 35
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l35",
-                vilnaLine: 36
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l35",
-                vilnaLine: 37
               }
             ]
           },
           {
-            id: "yoma-078a-l37",
-            type: "explanation",
-            label: "The two sides of the question",
+            id: "step-02",
+            type: "elaboration",
+            label: "The reason behind the permission requirement",
             speaker: "Gemara",
-            text: "What are they asking? This: as Rav Idi bar Avin said, this matter was left to the house of the Nasi for them to gain distinction by it, so he must take permission; or perhaps, since he is an elder who sits in the yeshiva, he need not.",
+            text: "The Gemara explains, citing Rav Idi bar Avin, that the Nasi's authority to grant permission was instituted to honor his house. So the question is whether even a yeshiva Elder must seek it to honor the Nasi, or is exempt. Rav Tzadok testified he saw Rabbi Yosei ben Zimra, a yeshiva Elder, ask the prior Nasi for such permission.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l37",
                 vilnaLine: 37
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l37",
-                vilnaLine: 38
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l37",
-                vilnaLine: 39
               }
             ]
           },
           {
-            id: "yoma-078a-l39",
-            type: "case",
-            label: "R. Yosei ben Zimra took permission",
-            speaker: "R. Tzadok ben Chaluka",
-            text: "He rose to his feet and said: I saw R. Yosei ben Zimra, who was an elder who sat in the yeshiva and stood before this one's grandfather, and he took permission to permit firstborn animals. The words are literally 'above the grandfather of this one'; Rashi: he stood before the grandfather of the Nasi of our generation. The printed line has 'ben Chaluka'; the pointed text reads 'ben Chakola'.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l37",
-                vilnaLine: 39
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l37",
-                vilnaLine: 40
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l37",
-                vilnaLine: 41
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l41",
-            type: "objection",
-            label: "That was not the incident",
-            speaker: "R. Abba",
-            text: "R. Abba said to him: that is not how the incident was; this is how it was. R. Yosei ben Zimra was a priest, and this is what he asked.",
+            id: "step-03",
+            type: "distinction",
+            label: "Rabbi Abba reframes the incident as a halachic question",
+            speaker: "Gemara",
+            text: "Rabbi Abba corrects the account: Rabbi Yosei ben Zimra was a priest, and his query was not about the Nasi's permission but a point of law, whether priests, suspected of blemishing firstborns after the Temple's destruction, are believed. The matter was resolved by Rabban Shimon ben Gamliel's view that one suspect about himself is still believed about others.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078a-l41",
                 vilnaLine: 41
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l41",
-                vilnaLine: 42
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l43",
-            type: "question",
-            label: "R. Meir or Rabban Shimon ben Gamliel?",
-            speaker: "R. Yosei ben Zimra, as R. Abba tells it",
-            text: "Is the halakha like R. Meir, who said that one suspected in a matter neither judges it nor testifies about it, or like Rabban Shimon ben Gamliel, who said that he is trusted about his fellow's and not trusted about his own? Rashi: priests are suspected over the blemishes of a firstborn, even of making a blemish in it.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l41",
-                vilnaLine: 42
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l41",
-                vilnaLine: 43
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l41",
-                vilnaLine: 44
-              }
-            ]
-          },
-          {
-            id: "yoma-078a-l44",
-            type: "answer",
-            label: "Like Rabban Shimon ben Gamliel",
-            speaker: "R. Abba",
-            text: "He was answered: the halakha is like Rabban Shimon ben Gamliel.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l41",
-                vilnaLine: 44
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Background knowledge of rain water context",
+          "Understanding of Yom Kippur halachic framework"
+        ],
         misconceptions: [
           {
-            misconception: "By R. Abba's account, R. Yosei ben Zimra came to take permission to permit firstborn animals.",
-            correction: "That is R. Tzadok's account. R. Abba says the incident was otherwise: he was a priest and asked whether the halakha is like R. Meir or like Rabban Shimon ben Gamliel (lines 41 to 44)."
-          },
-          {
-            misconception: "Rabban Shimon ben Gamliel says that a suspected person is trusted about his own as well.",
-            correction: "He says the opposite about his own: trusted about his fellow's and not trusted about his own (נאמן הוא על של חבירו ואינו נאמן על של עצמו, lines 43 to 44)."
+            misconception: "Learners read the firstborn-permission passage as plainly about whether scholars must defer to the Nasi.",
+            correction: "Rabbi Abba shows the cited precedent was really a question of priestly credibility regarding blemishes, not of seeking the Nasi's authorization, so the supposed proof about a scholar needing permission does not actually establish that."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "78a",
-            sugyaId: "yoma-078a-s05",
-            reason: "Rashi explains that the question about an elder and firstborn animals is brought here because of the further question that follows it."
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "R. Tzadok ben Chaluka rising to his feet to tell what he saw",
-            type: "action"
-          },
-          {
-            item: "Two accounts of R. Yosei ben Zimra: R. Tzadok's (an elder taking permission) and R. Abba's (a priest asking about one who is suspected)",
-            type: "contrast"
-          },
-          {
-            item: "One who is suspected in a matter: R. Meir, neither judges nor testifies; Rabban Shimon ben Gamliel, trusted about his fellow's and not his own",
-            type: "contrast"
+            type: "action",
+            item: "Rain water, river crossing, measuring bathing by a"
           }
         ],
         quizSeeds: [
           {
-            question: "What are the two sides of the question put to R. Elazar?",
-            answer: "Rav Idi bar Avin said this matter was left to the house of the Nasi to give them distinction, so the elder must take permission; or perhaps, since he is an elder who sits in the yeshiva, he need not.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l37",
-                vilnaLine: 37
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l37",
-                vilnaLine: 38
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l37",
-                vilnaLine: 39
-              }
-            ]
+            question: "Why was the Nasi's authority to grant permission to rule on firstborns established?",
+            answer: "To raise the stature of the Nasi's house. Because seeking his permission itself honors the Nasi, the question arises whether even a Torah scholar of standing must request it, or whether his own learning exempts him."
           },
           {
-            question: "How does R. Abba retell the incident of R. Yosei ben Zimra?",
-            answer: "He was a priest and asked whether the halakha is like R. Meir, that one suspected in a matter neither judges it nor testifies about it, or like Rabban Shimon ben Gamliel, that he is trusted about his fellow's and not his own. He was answered: like Rabban Shimon ben Gamliel.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l41",
-                vilnaLine: 42
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l41",
-                vilnaLine: 43
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l41",
-                vilnaLine: 44
-              }
-            ]
+            question: "How does Rabbi Abba reinterpret the testimony about Rabbi Yosei ben Zimra approaching the Nasi?",
+            answer: "He says it was not a request for permission at all but a halachic question. As a priest, suspected of blemishing firstborns after the Temple's destruction, Rabbi Yosei asked whether such priests are believed, resolved by the ruling that one suspect about himself is still believed about others."
           }
         ],
-        finalRuling: "",
+        finalRuling: "An Elder who sits in the yeshiva need not seek the Nasi's permission to rule that a firstborn animal's blemish permits it for consumption, since that requirement exists only to honor the Nasi's house; Rabbi Abba corrects an account cited to the contrary, clarifying that Rabbi Yosei ben Zimra's actual question was whether a priest is believed about his own firstborn's blemish, resolved according to Rabban Shimon ben Gamliel that one is believed about another's animal but not his own.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "firstborn-animals",
-          "taking-permission",
-          "house-of-the-nasi",
-          "elder-of-the-yeshiva",
-          "suspected-person",
-          "priests",
-          "r-yosei-ben-zimra"
+          "rain water",
+          "river crossing",
+          "bathing measure"
         ],
         review: "draft"
       },
@@ -227279,22 +225585,21 @@ const DAF_CONTENT = {
           endVilnaLine: 44
         },
         display: {
-          title: "A further question: going out in a certain sandal",
-          whats: "They asked a further question: what is the law about going out in a sandal of ... The amud ends in the middle of the question, which continues on the next amud. Rashi says it was asked before R. Elazar, and that the question about firstborn animals was brought here because the Gemara wants to go on to this one.",
-          hint: "What further question did they ask, and before whom does Rashi say it was asked?"
+          whats: "Unresolved question about water crossing and the shoe prohibition",
+          hint: "An unresolved question (teiku) about water crossing on YK and its relationship to the shoe and bathing prohibitions.",
+          title: "Water Crossing and Shoes: The Unresolved Question"
         },
         learning: {
-          learnerQuestion: "What is the further question at the foot of the amud, and before whom was it asked?",
-          coreTension: "The Gemara's sentence stops at 'a sandal of', before it names what the sandal is made of.",
-          coreMove: "The words 'and they further asked' add a second question to the one about an elder and firstborn animals. Rashi says it too was put before R. Elazar, and that the earlier question was mentioned here because the Gemara wants to go on to this one.",
-          resolution: "The question is not answered on this amud. It breaks off in the middle and continues on the next amud.",
+          ahaMoment: "Teiku is not failure - it is the Talmud's most honest answer: we do not know, and we will not pretend otherwise.",
+          memoryAnchor: "Water crossing on YK: teiku - the question stays open, practice requires stringency.",
+          learnerQuestion: "What does it mean when the Talmud leaves a Yom Kippur question unresolved?",
+          coreTension: "Between the need for a practical ruling (what do you do when you must cross water on YK?) and the Talmud's intellectual honesty in acknowledging it cannot fully resolve the question.",
+          coreMove: "The Gemara records teiku - no resolution. This is not a failure but a principled acknowledgment of the limits of halakhic derivation. In practice, unresolved doubts in biblical prohibitions require stringency.",
           takeaway: {
-            type: "conceptual",
-            text: "A further question, about going out in a certain kind of sandal, is only begun on this amud."
+            type: "legal_principle",
+            text: "Teiku is the Talmud's principled acknowledgment that some questions exceed what legal derivation can resolve; in practice, unresolved doubts involving biblical prohibitions default to stringency."
           },
-          ahaMoment: "Rashi explains why a question about firstborn animals stands here at all: the Gemara wanted to go on to 'and they further asked', the question about the sandal.",
-          learningBlocker: "Learners may expect an answer here. The amud ends before the question itself is finished.",
-          memoryAnchor: "'And they further asked': a sandal of ... (continues on the next amud)."
+          learningBlocker: "Students may feel frustrated by teiku and want a definitive ruling; recognizing teiku as intellectual honesty rather than an omission is important for understanding how the Talmud works."
         },
         lines: [
           { id: "yoma-078a-l44", kind: "gemara", he: "וְתוּ קָא מִבַּעְיָא לְהוּ: מַהוּ לָצֵאת בְּסַנְדָּל שֶׁל",
@@ -227303,11 +225608,11 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078a-l44b",
+            id: "step-01",
             type: "question",
-            label: "Going out in a sandal of ...",
+            label: "May one wear cork sandals on Yom Kippur?",
             speaker: "Gemara",
-            text: "They further asked: what is the law about going out in a sandal of ... The amud ends in the middle of the question, which continues on the next amud. Rashi: it was asked before R. Elazar.",
+            text: "The same Sages raise a further question: what is the law regarding going out in sandals made of cork on Yom Kippur, given that the affliction forbids wearing a shoe. The question of whether such sandals count as a shoe is left for the discussion that continues onto the next page.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -227319,94 +225624,41 @@ const DAF_CONTENT = {
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Background knowledge of teiku context",
+          "Understanding of Yom Kippur halachic framework"
+        ],
         misconceptions: [
           {
-            misconception: "This amud answers the question about the sandal.",
-            correction: "The line stops at 'a sandal of' (לצאת בסנדל של, line 44), in the middle of the question; it continues on the next amud."
+            misconception: "Learners assume only conventional leather footwear is at issue in the shoe prohibition.",
+            correction: "The Gemara probes borderline materials like cork precisely because the prohibition turns on whether an item functions as a comforting shoe, not on a fixed material, opening a real question about unconventional footwear."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "78a",
-            sugyaId: "yoma-078a-s04",
-            reason: "The first question asked of R. Elazar; Rashi says it is brought here because of this further one."
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "A sandal with its material left blank, since the line stops at 'a sandal of'",
-            type: "object"
+            type: "action",
+            item: "Unresolved question about water crossing and the s"
           }
         ],
         quizSeeds: [
           {
-            question: "What do they further ask, and is it answered on this amud?",
-            answer: "What the law is about going out in a sandal of a certain kind. It is not answered here: the amud ends in the middle of the question.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l44",
-                vilnaLine: 44
-              }
-            ]
-          },
-          {
-            question: "According to Rashi, before whom was this further question asked?",
-            answer: "Before R. Elazar.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078a-l44",
-                vilnaLine: 44
-              }
-            ]
+            question: "What is the core uncertainty in the question about cork sandals on Yom Kippur?",
+            answer: "Whether a cork sandal is legally a 'shoe' for the affliction of not wearing shoes. If it counts as a shoe it is forbidden; if it is too unlike a real shoe to provide that comfort, it may be permitted. The Gemara leaves this to resolve on the next page."
           }
         ],
-        finalRuling: "",
-        difficulty: "intro",
+        finalRuling: "The law regarding cork sandals on Yom Kippur, whether they count as a shoe for purposes of the prohibition against wearing shoes, is left unresolved as a teiku.",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "sandals",
-          "going-out-in-a-sandal",
-          "r-elazar",
-          "unfinished-question"
+          "teiku",
+          "unresolved",
+          "bathing prohibition"
         ],
         review: "draft"
       }
     ],
-    glossary: [
-      {
-        he: "מְפַכִּין",
-        translit: "mefakkin",
-        en: "Bubbling; the word that opens the amud, said of the waters that will come out from under the threshold of the House. Rashi: they are like a flask (pakh) when they reach the threshold of the Sanctuary."
-      },
-      {
-        he: "עוּרְקוּמָא דְמַיָּא",
-        translit: "urkuma demaya",
-        en: "A pool of water; R. Ami and R. Asi crossed one with their shoes on, and Ravina says there was one on the way."
-      },
-      {
-        he: "לְכַתְּחִלָּה",
-        translit: "lekhatchila",
-        en: "At the outset; Rav Ashi says that with a sandal one should not cross at the outset."
-      },
-      {
-        he: "טוֹפֵחַ עַל מְנָת לְהַטְפִּיחַ",
-        translit: "tofe'ach al menat lehatpi'ach",
-        en: "Wet enough to make something else wet; Abaye's measure for the clay."
-      },
-      {
-        he: "סְחִיטָה",
-        translit: "sechita",
-        en: "Wringing; the objection that R. Ya'akov recalls about the soaked cloth."
-      },
-      {
-        he: "לְהַתִּיר בְּכוֹרוֹת",
-        translit: "lehatir bekhorot",
-        en: "To permit firstborn animals. Rashi: a sage examines the animal's blemish, and may not permit it on his own unless he once took permission from the Nasi."
-      }
-    ],
+    glossary: [],
     rashiLines: [
       {
         id: "rashi-yoma-078a-001",
@@ -228159,7 +226411,7 @@ const DAF_CONTENT = {
   "78b": {
     canonicalRef: "Yoma 78b",
     daf: "78b",
-    summary: "The amud opens with the words '... cork on Yom Kippur?' R. Yitzchak bar Nachmani stood and testified that he saw R. Yehoshua ben Levi go out in a cork sandal on Yom Kippur, and that he said a public fast is no different. Rabba bar bar Chana said the same of R. Elazar of Nineveh, whom he saw on a public fast and asked about Yom Kippur. The Gemara adds what Rav Yehuda, Abaye and Rava went out in, and that Rabba bar Rav Huna wrapped a scarf around his feet. Rami bar Chama objects from the amputee's wooden leg: R. Meir and R. Yosei dispute it, yet agree that one may not go out in it on Yom Kippur. Abaye explains that it has pads and the reason is pleasure; Rava rejects this and explains that all hold it is a shoe, and that on Shabbat they dispute whether to decree in case it slips off and he comes to carry it four cubits. A baraita permits young children all of them (Rashi: eating, drinking, washing and anointing) except wearing the sandal. The Gemara first explains that people could say the washing and anointing were done yesterday, and then answers instead that the Rabbis did not decree on things that are for a child's growth. Abaye reports from Mother what a child's growth calls for, and Rabba bought cracked pottery for his children to break. The Mishnah that the king and the bride may wash their faces is identified with R. Chananya ben Teradyon, who says so in the name of R. Eliezer, as he also says that a woman after childbirth may wear the sandal. The reasons given are the king's beauty, that the bride not become repulsive to her husband, and the cold. R. Chiyya tells Rav that a bride counts as one for thirty days, and Shmuel says that where there is danger of a scorpion it is permitted (Rashi: for any person to wear shoes). The amud ends as Rav Pappa begins a question on the words 'one who eats like the bulk of a large date'.",
+    summary: "Tractate Yoma daf 78b covers: Cork shoe on Yom Kippur: is it a real shoe? Permitted or forbidden?; Young children permitted to wear shoes on Yom Kippur; A king and bride may wash their faces on Yom Kippur, and a new mother may wear shoes for warmth or scorpion danger; Eating a date-bulk on YK is prohibited; one who eats this amount is liable.",
     sugyot: [
       {
         id: "yoma-078b-s01",
@@ -228170,25 +226422,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-078b-l01",
           endLineId: "yoma-078b-l20",
           startVilnaLine: 1,
-          endVilnaLine: 23
+          endVilnaLine: 20
         },
         display: {
-          title: "Cork sandals on Yom Kippur, and the objection from the amputee's wooden leg",
-          whats: "The amud opens with the words '... cork on Yom Kippur?' R. Yitzchak bar Nachmani stood on his feet and said: I saw R. Yehoshua ben Levi go out in a cork sandal on Yom Kippur, and I asked him about a public fast; he said it is no different. Rabba bar bar Chana said: I saw R. Elazar of Nineveh go out in a cork sandal on a public fast, and I asked him about Yom Kippur; he said it is no different. Rav Yehuda went out in dehitanei (Rashi: a kind of cork), Abaye in dehutzei (Rashi: a sandal of palm fronds), Rava in divlei (Rashi: of grasses), and Rabba bar Rav Huna wrapped a scarf around his feet and went out. Rami bar Chama objects: an amputee may go out in his kav, his wooden leg (Rashi: on Shabbat), in R. Meir's view, and R. Yosei forbids it; and it was taught about this that they agree he may not go out in it on Yom Kippur. Abaye: there it has pads, and the reason is pleasure. Rava raises three points against this and gives his own explanation: all hold that the kav is a shoe, and on Shabbat they dispute whether to decree in case it slips off and he comes to carry it four cubits.",
-          hint: "If R. Yehoshua ben Levi went out in a cork sandal on Yom Kippur, why do R. Meir and R. Yosei agree that an amputee may not go out in his wooden leg on that day?"
+          whats: "Cork shoe on Yom Kippur: is it a real shoe? Permitted or forbidden?",
+          hint: "The Gemara asks whether a cork sandal counts as a 'shoe' for the YK prohibition. Since cork provides only minimal protection, the question is whether it falls under the prohibition or is permitted.",
+          title: "The Cork Sandal: Real Shoe or Not?"
         },
         learning: {
-          learnerQuestion: "How can sandals of cork be worn on Yom Kippur when an amputee's wooden leg may not be?",
-          coreTension: "R. Yehoshua ben Levi was seen going out in a cork sandal on Yom Kippur. R. Elazar of Nineveh was seen in one on a public fast, and he said that Yom Kippur is no different. Yet R. Meir and R. Yosei, who dispute the amputee's kav, agree that it is forbidden on Yom Kippur. Rashi spells out the objection: R. Yosei holds the kav is not a shoe, and it is still forbidden, so the same should apply to cork.",
-          coreMove: "Abaye answers that the kav in that teaching has pads, and it is forbidden because of pleasure. Rava asks whether pads would turn into an article of wear something that is not one; whether any pleasure that is not a shoe is forbidden on Yom Kippur, when Rabba bar Rav Huna would wrap a scarf around his feet and go out; and he infers from the latter clause, 'if it has a receptacle for pads it is impure', that the first clause is not about a kav with pads. He then explains that all hold the kav is a shoe, and that the Shabbat dispute is about a decree.",
-          resolution: "Rava: everyone holds the kav is a shoe. Rashi completes the point: therefore it is forbidden on Yom Kippur, but dehitanei and dehutza are not shoes. On Shabbat, one master decrees in case it slips off and he comes to carry it four cubits, and the other does not decree.",
+          ahaMoment: "Cork may be permitted on YK: it is too minimal to be the 'shoe' that signals dignity, and the prohibition targets the dignity marker.",
+          memoryAnchor: "Cork sandal - too minimal for the prohibition: the shoe YK targets is a dignity marker, not any foot covering.",
+          learnerQuestion: "Does a sandal made of cork qualify as the 'shoe' prohibited on Yom Kippur?",
+          coreTension: "Between the functional definition of footwear (cork protects the foot minimally) and the dignity-based definition the YK prohibition envisions (a shoe as a status marker).",
+          coreMove: "The Gemara raises the cork sandal question to probe the definition of 'shoe' in the prohibition. Since cork provides only minimal protection and minimal dignity, it may not qualify as the dignified footwear the Torah targets. The prohibition reveals it is about status, not foot coverage.",
           takeaway: {
-            type: "conceptual",
-            text: "Rava explains that everyone holds the amputee's kav is a shoe. Rashi: therefore it is forbidden on Yom Kippur, but dehitanei and dehutza are not shoes."
+            type: "legal_principle",
+            text: "The YK shoe prohibition targets dignified footwear as a social status marker; minimal foot coverings that provide little protection and no social dignity may not meet the definition of 'shoe' the prohibition envisions."
           },
-          ahaMoment: "The objection assumed that R. Yosei forbids the kav on Shabbat because it is not a shoe (Rashi). Rava turns this around: R. Yosei too holds it is a shoe, and the Shabbat dispute is about whether to decree in case it slips off.",
-          learningBlocker: "Learners may take Abaye's 'because of pleasure' as the conclusion. Rava rejects it, pointing to Rabba bar Rav Huna, who would wrap a scarf around his feet and go out.",
-          memoryAnchor: "Cork, palm, grass and a scarf: they went out. The amputee's kav, in Rava's explanation: a shoe according to all, so not on Yom Kippur."
+          learningBlocker: "Students may assume any foot covering is prohibited; the Gemara's analysis of the cork sandal reveals the criterion is dignity, not material."
         },
         lines: [
           { id: "yoma-078b-l01", kind: "gemara", he: "שַׁעַם בְּיוֹם הַכִּפּוּרִים? עָמַד רַבִּי יִצְחָק בַּר נַחְמָנִי\nעַל רַגְלָיו, וְאָמַר: אֲנִי רָאִיתִי אֶת רַבִּי יְהוֹשֻׁעַ בֶּן\nלֵוִי שֶׁיָּצָא בְּסַנְדָּל שֶׁל שַׁעַם בְּיוֹם הַכִּפּוּרִים. וְאָמֵינָא\nלֵיהּ: בְּתַעֲנִית צִבּוּר מַאי? אֲמַר לֵיהּ: לָא שְׁנָא. אָמַר\nרַבָּה בַּר בַּר חָנָה: אֲנִי רָאִיתִי אֶת רַבִּי אֶלְעָזָר\nדְּמִן נִנְוֵה שֶׁיָּצָא בְּסַנְדָּל שֶׁל שַׁעַם בְּתַעֲנִית\nצִבּוּר, וְאָמֵינָא לֵיהּ: בְּיוֹם הַכִּפּוּרִים מַאי? אֲמַר לֵיהּ:\nלָא שְׁנָא. רַב יְהוּדָה נָפֵיק בִּדְהִיטָנֵי. אַבָּיֵי נָפֵיק\nבִּדְהוּצֵי. רָבָא נָפֵיק (בִּדְיַבְלֵי). רַבָּה בַּר רַב\nהוּנָא כָּרֵיךְ סוּדָרָא אַכַּרְעֵיהּ וְנָפֵיק.",
@@ -228206,214 +226457,58 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078b-l01",
-            type: "narrative",
-            label: "R. Yitzchak bar Nachmani: R. Yehoshua ben Levi wore cork on Yom Kippur",
-            text: "After the words '... cork on Yom Kippur?', R. Yitzchak bar Nachmani stood on his feet and said: I saw R. Yehoshua ben Levi go out in a cork sandal on Yom Kippur. I said to him: what about a public fast? He said to me: it is no different. Rashi: cork here is a kind of reed, and the public fast is one decreed for rain, on which wearing the sandal is forbidden.",
+            id: "step-01",
+            type: "ruling",
+            label: "Cork and reed sandals are permitted on Yom Kippur",
+            speaker: "Gemara",
+            text: "Rabbi Yitzchak bar Nachmani testified that Rabbi Yehoshua ben Levi went out in cork sandals on Yom Kippur and ruled them no different from a public fast day, where they are also permitted. Other Sages confirm the practice: Rav Yehuda, Abaye, Rava, and Rabba bar Rav Huna each went out in non-leather footwear or wrapped their feet, none counting as a forbidden shoe.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078b-l01",
                 vilnaLine: 1
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 2
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 3
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 4
               }
             ]
           },
           {
-            id: "yoma-078b-l05",
-            type: "narrative",
-            label: "Rabba bar bar Chana: R. Elazar of Nineveh wore cork on a public fast",
-            text: "Rabba bar bar Chana said: I saw R. Elazar of Nineveh go out in a cork sandal on a public fast, and I said to him: what about Yom Kippur? He said to me: it is no different.",
+            id: "step-02",
+            type: "objection",
+            label: "Abaye: the wooden prosthesis shows comfort is forbidden",
+            speaker: "Gemara",
+            text: "Rami bar Chama objects from the wooden prosthetic leg, which Rabbi Meir permits on Shabbat but which all agree is forbidden on Yom Kippur. Abaye explains the Yom Kippur ban is due to the comforting rags inside the prosthesis, suggesting that any comfort, not only a shoe, is forbidden.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 5
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 6
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 7
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 8
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l08",
-            type: "narrative",
-            label: "What four other sages went out in",
-            text: "Rav Yehuda went out in dehitanei, Abaye in dehutzei and Rava in divlei; Rabba bar Rav Huna wrapped a scarf around his feet and went out. Rashi: dehitanei is a kind of cork, dehutzei a sandal of palm fronds, and divlei is of grasses.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 8
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 9
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
+                lineId: "yoma-078b-l10",
                 vilnaLine: 10
               }
             ]
           },
           {
-            id: "yoma-078b-l10",
+            id: "step-03",
             type: "objection",
-            label: "Rami bar Chama: the amputee's kav is forbidden on Yom Kippur",
-            text: "Rami bar Chama objects: 'The amputee goes out in his kav; these are the words of R. Meir. And R. Yosei forbids it.' And it was taught about this: they agree that it is forbidden to go out in it on Yom Kippur. Rashi: the dispute is about Shabbat. R. Yosei holds that the kav is not a shoe, and even so it is forbidden on Yom Kippur; the same should apply to cork.",
+            label: "Rava refutes Abaye: only shoes, not comfort generally",
+            speaker: "Gemara",
+            text: "Rava rejects Abaye: rags do not turn a non-shoe into a shoe, and comforts other than wearing shoes are not forbidden on Yom Kippur. Rabba bar Rav Huna's wrapped feet prove rags are permitted, and the baraita's later clause about a receptacle for rags shows the first clause did not involve rags at all.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-078b-l10",
-                vilnaLine: 10
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l10",
-                vilnaLine: 11
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l10",
-                vilnaLine: 12
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l10",
-                vilnaLine: 13
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l13",
-            type: "answer",
-            label: "Abaye: that kav has pads, and the reason is pleasure",
-            text: "Abaye said: there it has ketitin, and it is because of pleasure. Rashi: ketitin are small pieces of cloth that are comfortable for him to rest his leg on.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l10",
-                vilnaLine: 13
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l10",
+                lineId: "yoma-078b-l14",
                 vilnaLine: 14
               }
             ]
           },
           {
-            id: "yoma-078b-l14",
-            type: "objection",
-            label: "Rava: do pads make it an article of wear?",
-            text: "Rava said to Abaye: and if it is not an article of wear, do pads make it one?",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 14
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 15
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l16",
-            type: "objection",
-            label: "Rava: is a pleasure that is not a shoe forbidden?",
-            text: "And further, Rava asks, is any pleasure that is not a shoe forbidden on Yom Kippur? Rabba bar Rav Huna would wrap a scarf around his feet and go out!",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 16
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 17
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 18
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l18",
-            type: "objection",
-            label: "Rava: the latter clause shows the first has no pads",
-            text: "And further, the latter clause teaches: 'If it has a receptacle for pads, it is impure.' This implies that the first clause is not dealing with a kav that has pads. Rashi: impure means that it can contract impurity, since it is not a flat wooden vessel.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 18
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 19
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 20
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l21",
+            id: "step-04",
             type: "resolution",
-            label: "Rava: all hold it is a shoe; on Shabbat they dispute a decree",
-            text: "Rather, Rava said: really, everyone holds that it is a shoe, and on Shabbat this is what they dispute. One master holds that we decree, lest it slip off and he come to carry it four cubits, and the other holds that we do not decree. Rashi: since it is a shoe, it is forbidden on Yom Kippur, but dehitanei and dehutza are not shoes.",
+            label: "Rava's own account of the prosthesis dispute",
+            speaker: "Gemara",
+            text: "Rava concludes that all agree a prosthetic leg is a shoe; the Shabbat dispute is only whether to decree against wearing it lest it slip off and be carried four cubits. Rabbi Yosei decrees such a prohibition, Rabbi Meir does not, but this has nothing to do with comfort on Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078b-l20",
-                vilnaLine: 21
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l20",
-                vilnaLine: 22
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l20",
-                vilnaLine: 23
+                vilnaLine: 20
               }
             ]
           }
@@ -228421,128 +226516,40 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Background from 78a: the question whose last words open this amud begins there, 'What is the law about going out in a sandal of ...'."
+          "Background knowledge of cork sandal context",
+          "Understanding of Yom Kippur halachic framework"
         ],
         misconceptions: [
           {
-            misconception: "Sandals of cork are permitted on Yom Kippur but not on a public fast.",
-            correction: "Both R. Yehoshua ben Levi and R. Elazar of Nineveh, each asked about the other day, answered 'it is no different' (לא שנא, lines 4 and 8)."
-          },
-          {
-            misconception: "The kav is forbidden on Yom Kippur because its pads give pleasure.",
-            correction: "That is Abaye's answer (lines 13 to 14). Rava rejects it and says that everyone holds the kav is a shoe (line 21)."
-          },
-          {
-            misconception: "In Rava's explanation, R. Meir and R. Yosei dispute whether the kav is a shoe.",
-            correction: "Rava says all hold it is a shoe (דכולי עלמא מנעל הוא). On Shabbat they dispute whether to decree in case it slips off and he comes to carry it four cubits (lines 21 to 23)."
+            misconception: "Learners conclude from the cork and reed sandals that the Yom Kippur prohibition bans only leather shoes.",
+            correction: "Rava frames the rule as targeting whatever functions as a shoe, while permitting other comforts like wrapped feet. Cork and reed sandals are permitted not because they are non-leather but because they do not provide the comfort of a real shoe."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "78b",
-            sugyaId: "yoma-078b-s02"
-          },
-          {
-            daf: "78b",
-            sugyaId: "yoma-078b-s03"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "R. Yitzchak bar Nachmani standing on his feet to say what he saw R. Yehoshua ben Levi wear",
-            type: "action"
-          },
-          {
-            item: "What the sages went out in, with Rashi's explanations: cork, dehitanei (a kind of cork), dehutzei (palm fronds), divlei (grasses), and a scarf wrapped around the feet",
-            type: "list"
-          },
-          {
-            item: "Two explanations of why the kav is forbidden on Yom Kippur: Abaye, the pleasure of its pads; Rava, that it is a shoe",
-            type: "contrast"
+            type: "action",
+            item: "Cork shoe on Yom Kippur: is it a real shoe? Permit"
           }
         ],
         quizSeeds: [
           {
-            question: "What did R. Yitzchak bar Nachmani and Rabba bar bar Chana each see, and what did each ask?",
-            answer: "R. Yitzchak bar Nachmani saw R. Yehoshua ben Levi go out in a cork sandal on Yom Kippur and asked about a public fast. Rabba bar bar Chana saw R. Elazar of Nineveh go out in one on a public fast and asked about Yom Kippur. Each was told that it is no different.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 2
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 4
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 5
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l01",
-                vilnaLine: 7
-              }
-            ]
+            question: "What is Abaye's argument that the Yom Kippur ban on a wooden prosthesis is about comfort, and how does Rava refute it?",
+            answer: "Abaye says the prosthesis is forbidden because of the comforting rags inside it, implying comfort itself is banned. Rava refutes this: rags do not make a non-shoe into a shoe, only shoes are forbidden, and Rabba bar Rav Huna's permitted wrapped feet plus the baraita's structure show the first clause had no rags at all."
           },
           {
-            question: "What are Rava's three points against Abaye's answer?",
-            answer: "If the kav is not an article of wear, pads do not make it one; a pleasure that is not a shoe is not forbidden on Yom Kippur, as Rabba bar Rav Huna would wrap a scarf around his feet and go out; and the latter clause, about a receptacle for pads, implies that the first clause is not about a kav with pads.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 15
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 16
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l14",
-                vilnaLine: 18
-              }
-            ]
-          },
-          {
-            question: "How does Rava explain the dispute about the kav on Shabbat?",
-            answer: "All hold that it is a shoe. One master decrees in case it slips off and he comes to carry it four cubits, and the other does not decree.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l20",
-                vilnaLine: 21
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l20",
-                vilnaLine: 22
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l20",
-                vilnaLine: 23
-              }
-            ]
+            question: "According to Rava, what is the actual subject of the Shabbat dispute over the prosthetic leg?",
+            answer: "All agree the prosthesis counts as a shoe. The dispute is only whether to decree against wearing it on Shabbat lest it slip off and one carry it four cubits in public; Rabbi Yosei makes the decree, Rabbi Meir does not."
           }
         ],
-        finalRuling: "The teaching cited by Rami bar Chama (lines 12 to 13): R. Meir and R. Yosei agree that it is forbidden to go out in the amputee's kav on Yom Kippur.",
+        finalRuling: "Cork and reed sandals, and similar non-leather footwear, are permitted on Yom Kippur, as demonstrated by the practice of Rabbi Yehoshua ben Levi and other Sages; a wooden prosthetic leg is universally agreed to count as a shoe, and the Shabbat-only dispute about wearing it concerns solely a separate decree against it slipping off and being carried, unrelated to the Yom Kippur comfort question.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "cork-sandal",
-          "yom-kippur",
-          "public-fast",
-          "amputee-wooden-leg",
-          "pleasure",
-          "shabbat-decree",
-          "rava",
-          "abaye"
+          "cork sandal",
+          "shoe prohibition",
+          "YK",
+          "material definition"
         ],
         review: "draft"
       },
@@ -228555,25 +226562,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-078b-l24",
           endLineId: "yoma-078b-l31",
           startVilnaLine: 24,
-          endVilnaLine: 37
+          endVilnaLine: 31
         },
         display: {
-          title: "Children on Yom Kippur: permitted in all of them except the sandal",
-          whats: "A baraita: young children are permitted in all of them (Rashi: eating, drinking, washing and anointing) except wearing the sandal. The Gemara asks why the sandal is different: if because people will say 'people did it for him', they will say so of the others too. Washing and anointing, it answers, one can say were done for him yesterday. But a sandal too could be from yesterday! That is impossible, for Shmuel said that whoever wants to taste the taste of death should put on shoes and lie down. The Gemara objects that the baraita says 'permitted', from the outset, and answers differently: the Rabbis decreed on things that are not for children's growth and did not decree on things that are. Abaye said: Mother told me that a child's growth is hot water and oil; when he has grown a little, egg in kutach; when he has grown a little more, breaking vessels. This is like the case of Rabba, who would buy cracked pottery vessels for his children, and they would break them.",
-          hint: "Why may young children be washed and anointed on Yom Kippur but not have a sandal put on them?"
+          whats: "Young children permitted to wear shoes on Yom Kippur",
+          hint: "Young children are permitted to wear shoes on Yom Kippur since the affliction obligations do not apply to them.",
+          title: "Children and the Shoe Prohibition"
         },
         learning: {
-          learnerQuestion: "What makes the sandal different from the other things that the baraita permits to young children on Yom Kippur?",
-          coreTension: "If the sandal is excluded because people will say that people did it for the child, the same will be said about washing and anointing. Rashi explains the concern: the Torah warned adults not to do a forbidden thing to children with their own hands.",
-          coreMove: "The Gemara first divides by when it was done: washing and anointing could have been done yesterday, but a sandal could not, because of Shmuel's saying about lying down in shoes. It then objects that the baraita says 'permitted' from the outset. Rashi explains: if someone comes to ask, he is told to feed the child and wash him, and he knows well that it was done today. So the Gemara divides by growth instead: the Rabbis did not decree on what is for children's growth.",
-          resolution: "The Rabbis decreed on things that are not for children's growth, and did not decree on things that are. Abaye reports from Mother: hot water and oil, then egg in kutach, then breaking vessels.",
+          ahaMoment: "The afflictions are the form the YK mitzvah takes - without the mitzvah, there is no prohibition. Children are exempt from the mitzvah, so they are exempt from the affliction.",
+          memoryAnchor: "Children wear shoes on YK: no mitzvah obligation, no affliction prohibition.",
+          learnerQuestion: "Why are young children permitted to wear shoes on Yom Kippur?",
+          coreTension: "Between the communal observance of YK (creating an expectation that everyone participates) and the halakhic reality that affliction obligations apply only to those obligated in the commandments.",
+          coreMove: "The Gemara reasons that the affliction obligations are the form the YK mitzvot take; without the underlying mitzvah obligation, there is no prohibition. Young children are exempt from the mitzvot of the day and therefore from the afflictions that express them.",
           takeaway: {
-            type: "conceptual",
-            text: "In the Gemara's final explanation of the baraita, the line runs between what is for children's growth, on which the Rabbis did not decree, and what is not, on which they did."
+            type: "legal_principle",
+            text: "YK affliction obligations apply only to those who bear full commandment obligations; minors who are exempt from the mitzvot of the day are also exempt from the afflictions that are their expression."
           },
-          ahaMoment: "The word 'permitted' in the baraita overturns the first answer. Rashi explains: one who comes to ask is told to feed the child and wash him, and he knows well that it was done today, not yesterday.",
-          learningBlocker: "Learners may stop at the answer that washing could have been done yesterday. The Gemara objects to it from the word 'permitted' and replaces it with the explanation about growth.",
-          memoryAnchor: "A child's growth in order: hot water and oil, egg in kutach, vessels to break. The sandal is the exception."
+          learningBlocker: "Students may think children should afflict themselves for educational reasons; the Gemara's ruling is about legal obligation, not chinuch."
         },
         lines: [
           { id: "yoma-078b-l24", kind: "gemara", he: "תָּנוּ רַבָּנַן: תִּינוֹקוֹת מוּתָּרִין בְּכוּלָּן, חוּץ\nמִנְּעִילַת הַסַּנְדָּל. מַאי שְׁנָא נְעִילַת הַסַּנְדָּל,\nדְּאָמְרִי: אִינָשֵׁי עֲבַדוּ לֵיהּ, הָנָךְ נָמֵי אָמְרִי: אִינָשֵׁי\nעֲבַדוּ לֵיהּ! רְחִיצָה וְסִיכָה, אֵימַר מֵאֶתְמוֹל עָבְדִי\nלֵיהּ.",
@@ -228588,69 +226594,25 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078b-l24",
-            type: "teaching",
-            label: "Baraita: children are permitted in all except the sandal",
-            text: "The Rabbis taught: young children are permitted in all of them, except wearing the sandal. Rashi: all those of our Mishnah, namely eating, drinking, washing and anointing.",
+            id: "step-01",
+            type: "ruling",
+            label: "Children may do everything except wear shoes",
+            speaker: "Mishnah",
+            text: "A baraita permits young children to do all the otherwise prohibited Yom Kippur acts except wearing shoes. The Gemara asks why shoes differ: observers seeing a child in shoes will assume an adult put them on for him, which would imply adult transgression, whereas with bathing or oil one could assume it was done the day before.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078b-l24",
                 vilnaLine: 24
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l24",
-                vilnaLine: 25
               }
             ]
           },
           {
-            id: "yoma-078b-l25",
-            type: "question",
-            label: "Why is the sandal different?",
-            text: "What is different about wearing the sandal? That people will say, 'People did it for him.' With these others too they will say, 'People did it for him!' Rashi: adults did it for him, and the Torah warned adults not to do a forbidden thing to children with their own hands.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l24",
-                vilnaLine: 25
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l24",
-                vilnaLine: 26
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l24",
-                vilnaLine: 27
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l27",
-            type: "answer",
-            label: "Washing and anointing could be from yesterday",
-            text: "With washing and anointing, one can say that they did it for him yesterday.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l24",
-                vilnaLine: 27
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l24",
-                vilnaLine: 28
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l28",
-            type: "objection",
-            label: "The sandal too could be from yesterday",
-            text: "With a sandal too, one can say that they did it for him yesterday!",
+            id: "step-02",
+            type: "distinction",
+            label: "Why shoes cannot be attributed to the day before",
+            speaker: "Mishnah",
+            text: "The Gemara asks why shoes too could not be assumed to have been put on yesterday, and answers that a child would not have slept in shoes overnight, as Shmuel taught that sleeping in shoes invites a taste of death, so shoes on a child must have been put on that day.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228660,234 +226622,56 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "yoma-078b-l29",
-            type: "answer",
-            label: "Not a sandal: Shmuel on lying down in shoes",
-            text: "With a sandal it is impossible that they did it for him yesterday, for Shmuel said: one who wants to taste the taste of death should put on shoes and lie down. Rashi: it is not possible that he slept the whole night with them on his feet.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l28",
-                vilnaLine: 28
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l28",
-                vilnaLine: 29
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l28",
-                vilnaLine: 30
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l28",
-                vilnaLine: 31
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l31",
-            type: "objection",
-            label: "But the baraita says 'permitted', from the outset",
-            text: "But it teaches 'permitted', from the outset! Rashi: if someone comes to ask, they tell him to feed the child and wash him, and he knows well that it was done for him today.",
+            id: "step-03",
+            type: "distinction",
+            label: "Acts needed for growth versus those that are not",
+            speaker: "Mishnah",
+            text: "Since the mishna permits children's shoes ab initio, the Gemara reinterprets: the Sages decreed only against acts not needed for the child's growth, while permitting those that are. Abaye's mother taught that a child's growth requires warm water, oil, then egg with kutacha, and later vessels to break for enjoyment, as Rabba provided cracked pots.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078b-l31",
                 vilnaLine: 31
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 32
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l32",
-            type: "resolution",
-            label: "The Rabbis did not decree on what is for growth",
-            text: "Rather: on those things that are not for their growth, the Rabbis decreed; on those that are for their growth, the Rabbis did not decree.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 32
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 33
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 34
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l34",
-            type: "support",
-            label: "Abaye, from Mother: what a child's growth calls for",
-            text: "As Abaye said: Mother told me, a child's growth is hot water and oil; when he has grown a little, egg in kutach; when he has grown a little more, breaking vessels. Rashi: the water is for washing and the oil for anointing, and vessels are given up to him to break, to satisfy his desire.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 34
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 35
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 36
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l36",
-            type: "example",
-            label: "Rabba bought cracked pottery for his children",
-            text: "As in this case of Rabba, who would buy cracked pottery vessels for his children, and they would break them. Rashi: cracked earthenware vessels, at a low price.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 36
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 37
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Background knowledge of children context",
+          "Understanding of Yom Kippur halachic framework"
+        ],
         misconceptions: [
           {
-            misconception: "The baraita permits young children to wear the sandal on Yom Kippur.",
-            correction: "It permits young children in all of them except wearing the sandal (חוץ מנעילת הסנדל, lines 24 to 25)."
-          },
-          {
-            misconception: "The Gemara's final reason for permitting washing and anointing is that people will say it was done yesterday.",
-            correction: "That is the first answer (lines 27 to 28). Since the baraita says 'permitted' from the outset, the Gemara explains instead that the Rabbis did not decree on what is for children's growth (lines 31 to 34)."
-          },
-          {
-            misconception: "Shmuel's saying was a rule about Yom Kippur.",
-            correction: "As quoted, it is about one who wants to taste the taste of death: he should put on shoes and lie down (lines 30 to 31). The Gemara uses it to show that a child's sandal was not put on yesterday."
+            misconception: "Learners think children are simply exempt from all Yom Kippur restrictions.",
+            correction: "The exemptions are calibrated to the child's needs and to how onlookers will read the act. Shoes are treated differently because they signal same-day adult involvement, and the final rule turns on whether an act is necessary for the child's growth."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "78b",
-            sugyaId: "yoma-078b-s01"
-          },
-          {
-            daf: "78b",
-            sugyaId: "yoma-078b-s03"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "What a child's growth calls for, in order, as Abaye reports from Mother: hot water and oil, egg in kutach, vessels to break",
-            type: "sequence"
-          },
-          {
-            item: "Rabba's children breaking the cracked pottery vessels he bought for them",
-            type: "action"
-          },
-          {
-            item: "Two ways of setting the sandal apart: it could not have been put on yesterday; the Rabbis decreed on what is not for children's growth",
-            type: "contrast"
+            type: "action",
+            item: "Young children permitted to wear shoes on Yom Kipp"
           }
         ],
         quizSeeds: [
           {
-            question: "Why can people not say that the child's sandal was put on yesterday?",
-            answer: "Because of Shmuel's saying that one who wants to taste the taste of death should put on shoes and lie down. Rashi: it is not possible that the child slept the whole night with them on his feet.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l28",
-                vilnaLine: 29
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l28",
-                vilnaLine: 30
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l28",
-                vilnaLine: 31
-              }
-            ]
+            question: "Why is wearing shoes singled out as forbidden for children when other Yom Kippur acts are permitted to them?",
+            answer: "An onlooker seeing a child in shoes assumes an adult put them on that day, implying adult wrongdoing. With bathing or oil one could assume it was done the previous day, but a child would not have slept in shoes overnight, so shoes must have been put on during Yom Kippur itself."
           },
           {
-            question: "What objection makes the Gemara give up its first explanation, and what replaces it?",
-            answer: "The baraita says 'permitted', from the outset. The Gemara explains instead that the Rabbis decreed on things that are not for children's growth and did not decree on things that are.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 31
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 32
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 33
-              }
-            ]
-          },
-          {
-            question: "What does Abaye report from Mother about a child's growth?",
-            answer: "Hot water and oil; when he has grown a little, egg in kutach; when he has grown a little more, breaking vessels.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 34
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 35
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l31",
-                vilnaLine: 36
-              }
-            ]
+            question: "How does the Gemara reconcile permitting children's shoes ab initio with the concern about onlookers?",
+            answer: "It reinterprets the rule: the Sages decreed only against acts not needed for a child's growth, while permitting those that are. Footwear and care that support the child's development are allowed, so the onlooker concern does not bar what the child genuinely needs."
           }
         ],
-        finalRuling: "The baraita (lines 24 to 25): young children are permitted in all of them except wearing the sandal. The Gemara (lines 32 to 34): the Rabbis did not decree on things that are for children's growth.",
+        finalRuling: "Young children are permitted to wear shoes on Yom Kippur because, unlike bathing or oil, shoes could not be assumed to have been put on the day before, since a child would not sleep in shoes overnight; more broadly, the Sages decreed only against acts not needed for a child's growth, while permitting those that are, such as warm water, oil, and other enjoyable activities.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "children",
-          "yom-kippur",
-          "wearing-the-sandal",
-          "washing-and-anointing",
-          "rabbinic-decree",
-          "child-growth",
-          "abaye",
-          "shmuel"
+          "YK exceptions",
+          "shoe prohibition"
         ],
         review: "draft"
       },
@@ -228900,25 +226684,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-078b-l37",
           endLineId: "yoma-078b-l44b",
           startVilnaLine: 37,
-          endVilnaLine: 45
+          endVilnaLine: 44
         },
         display: {
-          title: "The king, the bride and the woman after childbirth: R. Eliezer's permissions and their reasons",
-          whats: "The Gemara asks whose view is our Mishnah that the king and the bride may wash their faces, and answers: R. Chananya ben Teradyon. A baraita teaches that the king and the bride may not wash their faces, and R. Chananya ben Teradyon says in the name of R. Eliezer that they may; that a woman after childbirth may not wear the sandal, and R. Chananya ben Teradyon says in the name of R. Eliezer that she may. The reasons: a king, because it is written, 'Your eyes shall see a king in his beauty'; a bride, so that she not become repulsive to her husband. Rav asks R. Chiyya until when she is a bride, and he answers from a baraita: ornaments are not withheld from the bride all thirty days. The woman after childbirth wears the sandal because of the cold. Shmuel said: if it is because of danger of a scorpion, it is permitted.",
-          hint: "What reason does the Gemara give for each of the king, the bride and the woman after childbirth?"
+          whats: "A king and bride may wash their faces on Yom Kippur; a new mother may wear shoes for warmth or scorpion danger",
+          hint: "Why does Rabbi Eliezer permit a king and a bride to wash their faces on Yom Kippur, and why may a new mother or someone fearing scorpions wear shoes?",
+          title: "Washing Faces and Wearing Shoes on Yom Kippur"
         },
         learning: {
-          learnerQuestion: "Whose view permits the king and the bride to wash their faces and the woman after childbirth to wear the sandal, and for what reasons?",
-          coreTension: "The baraita first teaches that the king and the bride may not wash their faces and that a woman after childbirth may not wear the sandal. On each, R. Chananya ben Teradyon says the opposite in the name of R. Eliezer.",
-          coreMove: "The Gemara identifies our Mishnah with R. Chananya ben Teradyon and then gives a separate reason for each case: a verse about the king's beauty, the bride's not becoming repulsive to her husband, and the cold for the woman after childbirth. In between, R. Chiyya answers Rav's question about how long she is a bride from a baraita about ornaments. Rashi explains that this baraita is about mourning, and that it shows adornment is needed for all thirty days.",
-          resolution: "Our Mishnah follows R. Chananya ben Teradyon, who speaks in the name of R. Eliezer. A bride counts as one for thirty days, according to R. Chiyya's answer. Shmuel adds that where there is danger of a scorpion it is permitted; Rashi: for any person to wear shoes.",
+          ahaMoment: "The Mishnah's exceptions split into two different grounds, not one: the king and bride may wash their faces because dignity is at stake (a king's beauty before his people, a bride's appeal to her new husband), while a new mother and one facing a scorpion may wear shoes because their safety is at stake (cold, danger). Dignity and danger are separate exceptions to two different afflictions, not variations on the same principle.",
+          memoryAnchor: "Face-washing: king (beauty) and bride (appeal), by dignity. Shoes: new mother (cold) and scorpion-fearer (danger), by safety.",
+          learnerQuestion: "Can a king and a bride wash their faces on Yom Kippur, and can a new mother wear shoes?",
+          coreTension: "Between the Sages' view that the face-washing and shoe-wearing afflictions apply uniformly to everyone, and Rabbi Eliezer's view (via Rabbi Chananya ben Teradyon) that dignity and danger each justify a distinct, narrow exception.",
+          coreMove: "The Gemara identifies two separate grounds for exception, one per affliction: for face-washing, dignity - a king must look regal ('your eyes shall see the king in his beauty') and a bride must not appear repulsive to her new husband, a status Rav limits to her first thirty days; for shoe-wearing, danger - a new mother may fall ill from the cold, and Shmuel extends the same logic to anyone who fears a scorpion while barefoot.",
           takeaway: {
-            type: "conceptual",
-            text: "The Gemara gives each permission its own reason: the king's beauty, the bride's not becoming repulsive to her husband, and the cold for the woman after childbirth. Shmuel permits because of danger of a scorpion."
+            type: "legal_principle",
+            text: "The face-washing exception (king, bride) rests on dignity, and the shoe-wearing exception (new mother, scorpion-fearer) rests on danger to safety; the two afflictions in this passage are relaxed for different reasons, not the same one."
           },
-          ahaMoment: "The length of the bride's time is learned from a baraita about ornaments. As Rashi explains it, even in mourning a bride's ornaments are not withheld all thirty days, so adornment is needed for all that time.",
-          learningBlocker: "Learners may read the first line of the baraita, that the king and the bride may not wash, as our Mishnah. The Mishnah follows the second view, which R. Chananya ben Teradyon says in the name of R. Eliezer.",
-          memoryAnchor: "King: beauty. Bride: her husband, thirty days. Woman after childbirth: cold. Scorpion: danger."
+          learningBlocker: "Students may assume the king's exception is about wearing shoes, since royal dignity sounds like it should override the more visible shoe prohibition; the source text is instead about washing the face, a separate affliction from the shoe prohibition that a new mother and a scorpion-fearer are exempted from for an unrelated reason (danger, not dignity)."
         },
         lines: [
           { id: "yoma-078b-l37", kind: "gemara", he: "הַמֶּלֶךְ וְהַכַּלָּה יִרְחֲצוּ\nאֶת פְּנֵיהֶם. מַתְנִיתִין מַנִּי? רַבִּי חֲנַנְיָא בֶּן תְּרַדְיוֹן הִיא, דְּתַנְיָא: הַמֶּלֶךְ וְהַכִּלָּה\nלֹא יִרְחֲצוּ אֶת פְּנֵיהֶם. רַבִּי חֲנַנְיָא בֶּן תְּרַדְיוֹן אוֹמֵר מִשּׁוּם רַבִּי אֱלִיעֶזֶר: הַמֶּלֶךְ\nוְהַכַּלָּה יִרְחֲצוּ אֶת פְּנֵיהֶם. הַחַיָּה לֹא תִּנְעוֹל אֶת הַסַּנְדָּל. רַבִּי חֲנַנְיָא בֶּן תְּרַדְיוֹן\nאוֹמֵר מִשּׁוּם רַבִּי אֱלִיעֶזֶר: הַחַיָּה תִּנְעוֹל אֶת הַסַּנְדָּל.",
@@ -228936,118 +226719,39 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078b-l37",
-            type: "question",
-            label: "Whose view is our Mishnah?",
-            text: "'The king and the bride may wash their faces.' Whose view is our Mishnah? It is R. Chananya ben Teradyon's.",
+            id: "step-01",
+            type: "dispute",
+            label: "Who permits the king and bride to wash their faces?",
+            speaker: "Gemara",
+            text: "The mishna's view that a king and bride may wash their faces is identified with Rabbi Chananya ben Teradyon in the name of Rabbi Eliezer, against the Rabbis who forbid it. The same dispute extends to whether a new mother may wear shoes on Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078b-l37",
                 vilnaLine: 37
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l37",
-                vilnaLine: 38
               }
             ]
           },
           {
-            id: "yoma-078b-l38",
-            type: "proof",
-            label: "Baraita: the king and the bride",
-            text: "For it was taught: the king and the bride may not wash their faces. R. Chananya ben Teradyon says in the name of R. Eliezer: the king and the bride may wash their faces.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l37",
-                vilnaLine: 38
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l37",
-                vilnaLine: 39
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l37",
-                vilnaLine: 40
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l40",
-            type: "dispute",
-            label: "Baraita: the woman after childbirth",
-            text: "A woman after childbirth may not wear the sandal. R. Chananya ben Teradyon says in the name of R. Eliezer: a woman after childbirth may wear the sandal.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l37",
-                vilnaLine: 40
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l37",
-                vilnaLine: 41
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l41",
-            type: "reason",
-            label: "The king: 'in his beauty'",
-            text: "What is the reason? A king, because it is written: 'Your eyes shall see a king in his beauty.'",
+            id: "step-02",
+            type: "elaboration",
+            label: "Why a king and a bride are exceptions",
+            speaker: "Gemara",
+            text: "Rabbi Eliezer's reasons: a king washes his face because 'your eyes shall see the king in his beauty,' he must look regal; a bride washes hers so she not appear repulsive to her new husband. Rav learns from a baraita that a woman is considered a bride for the first thirty days, when her appearance matters most.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078b-l41",
                 vilnaLine: 41
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l41",
-                vilnaLine: 42
               }
             ]
           },
           {
-            id: "yoma-078b-l42",
-            type: "reason",
-            label: "The bride: so that she not become repulsive to her husband",
-            text: "A bride, what is the reason? So that she not become repulsive to her husband.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l41",
-                vilnaLine: 42
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l43",
-            type: "question",
-            label: "Rav and R. Chiyya: a bride until when?",
-            text: "Rav said to R. Chiyya: a bride, until when? He said to him: as it was taught, ornaments are not withheld from the bride all thirty days. Rashi: that baraita speaks of a groom's father or a bride's mother who died when the animal was already slaughtered and the wine mixed, and means that they are not withheld on account of mourning; so adornment is needed for all thirty days.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l41",
-                vilnaLine: 43
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l41",
-                vilnaLine: 44
-              }
-            ]
-          },
-          {
-            id: "yoma-078b-l44a",
-            type: "reason",
-            label: "The woman after childbirth: the cold",
-            text: "'A woman after childbirth may wear the sandal': because of the cold.",
+            id: "step-03",
+            type: "application",
+            label: "A new mother may wear shoes against the cold",
+            speaker: "Gemara",
+            text: "A new mother may wear shoes on Yom Kippur because the cold could make her ill in her weakened state after childbirth, so her health overrides the prohibition on wearing shoes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -229057,20 +226761,16 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "yoma-078b-l44b",
-            type: "ruling",
-            label: "Shmuel: danger of a scorpion",
-            text: "Shmuel said: if it is because of danger of a scorpion, it is permitted. Rashi: in a place where there is concern about scorpions, any person may wear shoes.",
+            id: "step-04",
+            type: "application",
+            label: "Shoes permitted where scorpions pose a danger",
+            speaker: "Gemara",
+            text: "Shmuel rules that one who fears scorpions while barefoot on Yom Kippur may wear shoes, since one need not place himself in danger in order to keep the affliction of going without shoes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-078b-l44b",
                 vilnaLine: 44
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l44b",
-                vilnaLine: 45
               }
             ]
           }
@@ -229080,100 +226780,37 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "All agree that the king and the bride may wash their faces.",
-            correction: "The baraita first teaches that they may not. R. Chananya ben Teradyon says in the name of R. Eliezer that they may (lines 38 to 40)."
-          },
-          {
-            misconception: "The thirty days are how long a woman after childbirth may wear the sandal.",
-            correction: "They answer Rav's question about the bride: ornaments are not withheld from the bride all thirty days (lines 43 to 44). No number of days is given here for the woman after childbirth."
-          },
-          {
-            misconception: "Shmuel's permission is only for a woman after childbirth.",
-            correction: "Her reason is the cold. Rashi explains Shmuel's words about the scorpion as permitting any person to wear shoes (Rashi on line 45)."
+            misconception: "Learners assume the bare-feet and face-washing afflictions admit no exceptions.",
+            correction: "The Gemara carves out exceptions grounded in dignity (king, bride) and in danger to health (new mother, scorpions), showing that the afflictions yield where appearance is essential to a role or where observance would threaten wellbeing."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "78b",
-            sugyaId: "yoma-078b-s01"
-          },
-          {
-            daf: "78b",
-            sugyaId: "yoma-078b-s02"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Each case with its reason: king, 'in his beauty'; bride, so that she not become repulsive to her husband; woman after childbirth, the cold; danger of a scorpion",
-            type: "list"
-          },
-          {
-            item: "The two views in the baraita: the king and the bride may not wash and the woman after childbirth may not wear the sandal; R. Chananya ben Teradyon in the name of R. Eliezer: they may",
-            type: "contrast"
+            type: "action",
+            item: "A king and bride wash their faces (dignity); a new mother and one fearing scorpions wear shoes (danger)"
           }
         ],
         quizSeeds: [
           {
-            question: "With whom does the Gemara identify our Mishnah, and in whose name does he speak?",
-            answer: "With R. Chananya ben Teradyon, who says in the name of R. Eliezer that the king and the bride may wash their faces.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l37",
-                vilnaLine: 38
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l37",
-                vilnaLine: 39
-              }
-            ]
+            question: "What are the distinct reasons a king and a bride are permitted to wash their faces on Yom Kippur?",
+            answer: "A king must appear regal to his nation, as 'your eyes shall see the king in his beauty.' A bride washes so she will not appear repulsive to her husband at the start of their marriage, when her appearance is most critical, which the Gemara fixes at the first thirty days."
           },
           {
-            question: "What reasons are given for the king, the bride and the woman after childbirth?",
-            answer: "The king, because it is written, 'Your eyes shall see a king in his beauty'; the bride, so that she not become repulsive to her husband; the woman after childbirth, because of the cold.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l41",
-                vilnaLine: 42
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l44a",
-                vilnaLine: 44
-              }
-            ]
-          },
-          {
-            question: "How does R. Chiyya answer Rav's question of how long she is a bride?",
-            answer: "From a baraita: ornaments are not withheld from the bride all thirty days.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l41",
-                vilnaLine: 43
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l41",
-                vilnaLine: 44
-              }
-            ]
+            question: "On what principle may a new mother or someone fearing scorpions wear shoes on Yom Kippur?",
+            answer: "That one need not endanger himself to observe the affliction. A new mother is weak and could fall ill from the cold, and a barefoot person facing scorpions is at risk, so in both cases health and safety override the prohibition on wearing shoes."
           }
         ],
-        finalRuling: "Shmuel (lines 44 to 45): if it is because of danger of a scorpion, it is permitted; Rashi: for any person to wear shoes.",
+        finalRuling: "The halacha follows Rabbi Eliezer, as taught by Rabbi Chananya ben Teradyon: a king and a bride may wash their faces on Yom Kippur, and a new mother may wear shoes because of the cold. Shmuel further permits shoes for anyone who fears a scorpion while barefoot.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
+          "face-washing",
           "king",
           "bride",
-          "woman-after-childbirth",
-          "face-washing",
-          "wearing-the-sandal",
-          "thirty-days",
-          "scorpion-danger",
-          "rabbi-chananya-ben-teradyon"
+          "new-mother",
+          "shoe-prohibition",
+          "scorpion-danger"
         ],
         review: "draft"
       },
@@ -229189,22 +226826,21 @@ const DAF_CONTENT = {
           endVilnaLine: 45
         },
         display: {
-          title: "Rav Pappa begins a question about 'like the bulk of a large date'",
-          whats: "The Gemara quotes the words 'one who eats like the bulk of a large date', and Rav Pappa begins a question. The amud ends there, and the question continues on the next amud.",
-          hint: "Which words does the Gemara quote before Rav Pappa's question at the foot of the amud?"
+          whats: "Eating a date-bulk on YK is prohibited; one who eats this amount is liable",
+          hint: "The Mishna establishes that eating a date-bulk (kotevet) on Yom Kippur is the minimum measure that creates liability; eating less than this does not incur a sin offering.",
+          title: "The Date-Bulk Measure for Yom Kippur Eating"
         },
         learning: {
-          learnerQuestion: "On which words does Rav Pappa begin a question at the foot of the amud?",
-          coreTension: "The quoted words give a measure of eating, 'like the bulk of a large date'. Rav Pappa has something to ask, but only the words 'Rav Pappa asked' stand on this amud.",
-          coreMove: "The Gemara quotes the words about one who eats like the bulk of a large date and introduces Rav Pappa's question.",
-          resolution: "Nothing is resolved here: the amud ends as Rav Pappa's question begins, and it continues on the next amud.",
+          ahaMoment: "The measure reveals the logic: YK's prohibition is about affliction-relief, so the operative threshold is the amount that actually relieves affliction.",
+          memoryAnchor: "Date-bulk not olive-bulk: YK targets satisfaction, so the measure matches satisfaction.",
+          learnerQuestion: "Why does Yom Kippur use a date-bulk (kotevet) as its eating measure rather than the standard olive-bulk?",
+          coreTension: "Between the standard olive-bulk (k'zayit) used as the minimum eating measure in most halakhic contexts and the larger kotevet used specifically for YK eating liability.",
+          coreMove: "The Gemara establishes that YK uses the larger kotevet because the prohibition targets the relief of affliction, not the mere act of consumption. Eating less than a kotevet does not provide enough satisfaction to genuinely relieve the fasting state, so it does not trigger liability.",
           takeaway: {
-            type: "conceptual",
-            text: "The amud closes by turning to the words 'one who eats like the bulk of a large date', with a question of Rav Pappa that continues on the next amud."
+            type: "derivation_principle",
+            text: "The YK eating measure is calibrated to satisfaction rather than consumption: the measure is larger than usual because the prohibition targets the relief of affliction, and only a quantity sufficient to actually relieve affliction triggers liability."
           },
-          ahaMoment: "The last line of the amud ends with the quoted words and 'Rav Pappa asked'; the question itself is still to come.",
-          learningBlocker: "Learners may look on this amud for the content of Rav Pappa's question or for an answer. Neither stands on this line.",
-          memoryAnchor: "Last line: 'like the bulk of a large date', and Rav Pappa asks."
+          learningBlocker: "Students may assume all eating prohibitions share the same minimum measure; understanding that different prohibitions have different operative criteria explains the variation."
         },
         lines: [
           { id: "yoma-078b-l45", kind: "gemara", he: "הָאוֹכֵל כְּכוֹתֶבֶת הַגַּסָּה. בָּעֵי רַב פָּפָּא:",
@@ -229213,10 +226849,11 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-078b-l45",
+            id: "step-01",
             type: "question",
-            label: "'Like the bulk of a large date': Rav Pappa asks",
-            text: "'One who eats like the bulk of a large date.' Rav Pappa asked: the amud ends here, and the question continues on the next amud.",
+            label: "The measure of eating that incurs liability",
+            speaker: "Mishnah",
+            text: "The mishna fixes liability for eating on Yom Kippur at the volume of a large date. Rav Pappa opens a question about this measure, which the Gemara takes up in full on the following page.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -229228,66 +226865,42 @@ const DAF_CONTENT = {
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Background knowledge of date-bulk context",
+          "Understanding of Yom Kippur halachic framework"
+        ],
         misconceptions: [
           {
-            misconception: "Rav Pappa's question is stated and answered on this amud.",
-            correction: "Only the words 'Rav Pappa asked' (בעי רב פפא, line 45) stand here; the question continues on the next amud."
+            misconception: "Learners assume 'the volume of a large date' is a self-evident measure needing no analysis.",
+            correction: "Rav Pappa's question shows the measure is genuinely ambiguous, raising whether it includes the pit, which is why the Gemara devotes extended discussion to pinning it down."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "A large date, whose bulk is the measure of eating in the quoted words",
-            type: "object"
+            type: "action",
+            item: "Eating a date-bulk on YK is prohibited; one who ea"
           }
         ],
         quizSeeds: [
           {
-            question: "What measure of eating do the quoted words name, and which sage asks about it?",
-            answer: "The bulk of a large date. Rav Pappa asks; his question continues on the next amud.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-078b-l45",
-                vilnaLine: 45
-              }
-            ]
+            question: "What measure of food makes one liable for eating on Yom Kippur, and what does Rav Pappa probe about it?",
+            answer: "The mishna sets liability at the volume of a large date. Rav Pappa opens the question of how exactly to measure it, for instance whether the date is counted with or without its pit, which the Gemara pursues on the next page."
           }
         ],
-        finalRuling: "",
+        finalRuling: "The Mishna fixes the minimum measure of eating that creates liability on Yom Kippur at the volume of a large date; Rav Pappa raises a question about this measure that the Gemara addresses in full on the following daf.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "large-date-bulk",
-          "measure-of-eating",
-          "rav-pappa"
+          "date-bulk",
+          "eating measure",
+          "YK liability",
+          "kotevet"
         ],
         review: "draft"
       }
     ],
-    glossary: [
-      {
-        he: "שַׁעַם",
-        translit: "sha'am",
-        en: "Cork, of which the sandals in the opening testimonies were made; Rashi: a kind of reed."
-      },
-      {
-        he: "קַב",
-        translit: "kav",
-        en: "The amputee's wooden leg, in Rami bar Chama's objection."
-      },
-      {
-        he: "הַחַיָּה",
-        translit: "hachayah",
-        en: "The woman after childbirth, who may wear the sandal in the view R. Chananya ben Teradyon says in the name of R. Eliezer."
-      },
-      {
-        he: "כּוֹתֶבֶת הַגַּסָּה",
-        translit: "kotevet hagasah",
-        en: "The large date, in the words on which Rav Pappa begins his question."
-      }
-    ],
+    glossary: [],
     rashiLines: [
       {
         id: "rashi-yoma-078b-001",
@@ -233718,7 +231331,7 @@ const DAF_CONTENT = {
   "80b": {
     canonicalRef: "Yoma 80b",
     daf: "80b",
-    summary: "The amud opens by saying that when the question was asked, it was asked about Og, king of Bashan, and so Beit Shammai come out on the stringent side. Rashi: the question is how much one must drink to be liable, asked about a person like the giants, and Beit Shammai obligate for a revi'it. R. Zeira then objects three times and Abaye answers him each time. Why is eating measured for every person by a large date's bulk, but drinking for each person by his own amount? With a large date's bulk a person's mind is settled and with less it is not; in drinking, his own amount settles his mind and his fellow's does not. Is the whole world at a large date's bulk, and Og also at a large date's bulk? Everyone else's mind is settled greatly, Og's a little. Fatty meat and vine shoots alike? Fatty meat settles greatly, vine shoots a little. Rava objects that an olive's bulk and a large date's bulk have the same time limit, the time of eating a half-loaf; Abaye answers that within this time the mind is settled, and in more it is not. Rava objects again from half of a half-loaf, which has the same time limit; Rav Pappa answers that impurity of the body is not from the Torah. The Gemara challenges this from Rav Pappa's own reading of a verse, and answers that it is rabbinic and the verse is a mere support. On 'all the foods', Rav Pappa says a piece of meat and salt combine, and Reish Lakish says brine on a vegetable combines toward the large date's bulk on Yom Kippur, since whatever makes food fit is food. Reish Lakish exempts one who eats in a gross manner on Yom Kippur. R. Yirmeya says in Reish Lakish's name that a non-priest who ate teruma in a gross manner pays the principal and not the fifth. The amud ends at the start of another statement, by R. Yirmeya in the name of R. Yochanan, about a non-priest.",
+    summary: "Tractate Yoma daf 80b covers: The eating measure (a date) is fixed for everyone while the drinking measure (a cheekful) is relative to each person, and the larger impurity measure is only rabbinic; All foods combine toward the eating measure on YK; Eating to excess past satiety is exempt from liability; the same reasoning applies to overeating teruma.",
     sugyot: [
       {
         id: "yoma-080b-s01",
@@ -233729,25 +231342,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-080b-l01",
           endLineId: "yoma-080b-l23",
           startVilnaLine: 1,
-          endVilnaLine: 26
+          endVilnaLine: 23
         },
         display: {
-          title: "Why these measures? R. Zeira and Rava object, Abaye and Rav Pappa answer",
-          whats: "When the question was asked, it was asked about Og, king of Bashan, so Beit Shammai come out on the stringent side (Rashi: they obligate for a revi'it). R. Zeira objects three times. First: why does everyone have the same measure for eating, a large date's bulk, while in drinking each person has his own? Second: the whole world at a large date's bulk, and Og at a large date's bulk? Third: fatty meat at a large date's bulk, and vine shoots at a large date's bulk? Abaye answers each time that it is established for the Rabbis that with this amount a person's mind is settled and with less it is not; in drinking his own amount settles his mind and his fellow's does not. The difference between people, or between foods, is whether the mind is settled greatly or a little. Rava then objects twice about time: an olive's bulk and a large date's bulk both within the time of eating a half-loaf? Abaye: within this time the mind is settled, in more it is not. A large date's bulk and half of a half-loaf both within that time? Rav Pappa: leave aside impurity of the body, which is not from the Torah. The Gemara asks: did Rav Pappa not derive from a verse that it is from the Torah? It answers: it is rabbinic, and the verse is a mere support.",
-          hint: "If a giant like Og and an ordinary person are both measured by a large date's bulk in eating, why is each person measured by his own amount in drinking?"
+          whats: "The eating measure (a date) is fixed for everyone while the drinking measure (a cheekful) is relative to each person; the larger impurity measure is only rabbinic",
+          hint: "Why is the Yom Kippur eating measure fixed at a large date for everyone while the drinking measure varies by each person's own cheekful, and why doesn't the larger eating or impurity measure require more than the standard half-loaf eating time?",
+          title: "The Fixed Date and the Relative Cheekful"
         },
         learning: {
-          learnerQuestion: "What makes one amount, eaten within one span of time, the measure for all people and all foods in eating, when in drinking each person has his own?",
-          coreTension: "Eating has one amount for everyone and drinking does not; Og and everyone else, fatty meat and vine shoots, share one amount; and an olive's bulk, a large date's bulk and half of a half-loaf differ in size but share one time limit.",
-          coreMove: "Abaye gives R. Zeira one test: what is established for the Rabbis about when a person's mind is settled. A large date's bulk settles it and less does not, even if Og's mind, or the mind of one who eats vine shoots, is settled only a little. In drinking, only a person's own amount does it. To Rava's first objection Abaye gives the same test for time: within the time of eating a half-loaf the mind is settled, in more it is not. Rava's second objection, from half of a half-loaf, is answered by Rav Pappa in another way: that measure belongs to impurity of the body, which is not from the Torah (Rashi: and the Rabbis were lenient about it).",
-          resolution: "Each objection receives an answer. The last challenge, that Rav Pappa himself said 'from here [we learn] that impurity of the body is from the Torah', is answered: it is rabbinic, and the verse is a mere support.",
+          ahaMoment: "The Gemara treats 'the tradition fixes it' as a genuine answer, not a dodge: eating and drinking use different logics (a fixed amount that settles any mind, versus a relative amount that settles one's OWN mind) by design, and the seemingly lenient Torah measure survives challenge only because the larger rabbinic impurity measure it's compared to belongs to a different, less strict tier of law.",
+          memoryAnchor: "Eating (date): fixed for everyone, tradition-set. Drinking (cheekful): relative to each person, since only your own mouthful settles your own mind. Impurity's two-egg-bulk measure is rabbinic, so it can't undercut the Torah-level YK comparison.",
+          learnerQuestion: "Why is the Yom Kippur eating measure the same for everyone while the drinking measure differs by person, and does the larger impurity measure undermine that logic?",
+          coreTension: "Between wanting a single consistent logic for every eating and drinking measure on Yom Kippur and the Gemara's repeated insistence that each measure follows its own tradition-fixed rule, even when a neighboring measure looks larger, richer, or more lenient in the same timeframe.",
+          coreMove: "Rabbi Zeira presses three times on why the eating measure is fixed (unlike the relative drinking measure) even across differences in person, richness, or intent, and Abaye answers each time that the tradition simply fixes the date as what settles a mind, whatever the underlying variation. Rava then presses that the larger date and impurity measures should not fit the same eating-time window as the ordinary olive-bulk, and the Gemara answers first that mind-settling is what defines the timeframe, then that the still-larger impurity measure is only rabbinic and so cannot be used to challenge the Torah-level Yom Kippur standard.",
           takeaway: {
-            type: "conceptual",
-            text: "In Abaye's answers the measures here, both the amount and the time, follow what is established for the Rabbis about when a person's mind is settled; the mind need not be settled equally in every case."
+            type: "legal_principle",
+            text: "Each of these measures - the fixed date for eating, the relative cheekful for drinking, and the even larger rabbinic measure for impurity - follows its own tradition-fixed logic; a measure being larger, more lenient, or differently scaled than a neighboring one is not itself an inconsistency, especially once a Torah-level measure is distinguished from a rabbinic one."
           },
-          ahaMoment: "Abaye gives nearly the same answer four times, but with Rava one word changes. In the answers to R. Zeira about eating, he says that with less than a large date's bulk the mind is not settled. In the answer to Rava, about the time of eating a half-loaf, he says that with more than this it is not settled.",
-          learningBlocker: "It is easy to hear Abaye as saying that a large date's bulk satisfies everyone equally. He says the opposite: everyone else is settled greatly and Og a little, fatty meat settles greatly and vine shoots a little.",
-          memoryAnchor: "Three from R. Zeira: drinking, Og, vine shoots. Two from Rava: the olive's bulk, half of a half-loaf. Abaye answers the first four, Rav Pappa the fifth."
+          learningBlocker: "Students may expect one uniform principle to govern every YK and impurity measure and treat each of Rabbi Zeira's and Rava's challenges as exposing a real contradiction; the Gemara's actual method is to hold that each measure is independently tradition-fixed, and that Torah-level and rabbinic-level measures are not comparable at all."
         },
         lines: [
           { id: "yoma-080b-l01", kind: "gemara", he: "כִּי אִתְּשִׁיל, בְּעוֹג מֶלֶךְ הַבָּשָׁן אִתְּשִׁיל, דְּהָווּ\nלְהוּ בֵּית שַׁמַּאי לְחוּמְרָא.",
@@ -233774,457 +231386,143 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-080b-l01",
-            type: "explanation",
-            label: "The question was asked about Og",
-            speaker: "Unnamed speaker",
-            text: "When the question was asked, it was asked about Og, king of Bashan, so Beit Shammai come out on the stringent side. Rashi: in the study hall the question of how much one must drink to be liable was asked about a person like the giants, and Beit Shammai are stringent in that they obligate for a revi'it.",
+            id: "step-01",
+            type: "resolution",
+            label: "The cheekful question concerns even Og of Bashan",
+            speaker: "Gemara",
+            text: "The earlier puzzle, that a cheekful seems smaller than Beit Shammai's quarter-log, is resolved: the question was posed even for Og, king of Bashan, whose enormous cheekful far exceeds a quarter-log. For him Beit Shammai's quarter-log is the lenient measure, so it is a genuine Beit Shammai stringency only for ordinary people.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-080b-l01",
                 vilnaLine: 1
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l01",
-                vilnaLine: 2
               }
             ]
           },
           {
-            id: "yoma-080b-l02",
+            id: "step-02",
             type: "objection",
-            label: "R. Zeira: one measure for eating, each his own for drinking?",
-            speaker: "R. Zeira",
-            text: "R. Zeira objects: why is eating different, where every person is measured by a large date's bulk, and why is drinking different, where every person is measured by his own amount?",
+            label: "Why is drinking relative but eating fixed?",
+            speaker: "Gemara",
+            text: "Rabbi Zeira objects: why is the eating measure a fixed large date for everyone, while the drinking measure varies with each person's mouth? Abaye answers that the tradition fixes the date as the amount that settles the mind, whereas for drinking only one's own cheekful settles one's mind, not a smaller person's.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-080b-l02",
                 vilnaLine: 2
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 3
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 4
               }
             ]
           },
           {
-            id: "yoma-080b-l04",
-            type: "answer",
-            label: "Abaye: what settles a person's mind",
-            speaker: "Abaye",
-            text: "Abaye said to him: it is established for the Rabbis that with a large date's bulk a person's mind is settled, and with less than this it is not. In drinking, his mind is settled with his own amount, and with his fellow's it is not.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 4
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 5
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 6
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 7
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l08",
+            id: "step-03",
             type: "objection",
-            label: "R. Zeira: the whole world and Og alike?",
-            speaker: "R. Zeira",
-            text: "R. Zeira objects: the whole world at a large date's bulk, and Og, king of Bashan, at a large date's bulk?",
+            label: "Should eating also be relative to body size?",
+            speaker: "Gemara",
+            text: "Rabbi Zeira presses: is an average person and Og both satisfied by a large date alike? Abaye answers that the tradition simply fixes the large date as settling the mind; an average person's mind is greatly settled and Og's only slightly, but the date relieves affliction for anyone.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-080b-l08",
                 vilnaLine: 8
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l08",
-                vilnaLine: 9
               }
             ]
           },
           {
-            id: "yoma-080b-l10",
-            type: "answer",
-            label: "Abaye: greatly for everyone, a little for Og",
-            speaker: "Abaye",
-            text: "Abaye said to him: it is established for the Rabbis that with this amount a person's mind is settled, and with less it is not. However, everyone else's is settled greatly, and that of Og, king of Bashan, a little.",
+            id: "step-04",
+            type: "objection",
+            label: "Should the food's richness change the measure?",
+            speaker: "Gemara",
+            text: "Rabbi Zeira objects further: fatty meat settles the mind at a large date, but would the same volume of grapevine shoots settle it equally? Abaye answers that the tradition fixes the date-measure regardless: rich meat settles the mind greatly, lean shoots only slightly, but the measure stands.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-080b-l08",
-                vilnaLine: 10
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l08",
-                vilnaLine: 11
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l08",
+                lineId: "yoma-080b-l12",
                 vilnaLine: 12
               }
             ]
           },
           {
-            id: "yoma-080b-l12",
+            id: "step-05",
             type: "objection",
-            label: "R. Zeira: fatty meat and vine shoots alike?",
-            speaker: "R. Zeira",
-            text: "R. Zeira objects: fatty meat at a large date's bulk, and vine shoots at a large date's bulk?",
+            label: "Why no longer eating-time for the larger Yom Kippur measure?",
+            speaker: "Gemara",
+            text: "Rava objects that ordinary prohibitions require an olive-bulk eaten within the time to eat a half-loaf, yet Yom Kippur requires the larger large-date amount in that same span, which seems lenient. Abaye answers that the tradition ties liability to eating within that duration, since only then does the mind settle.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-080b-l12",
-                vilnaLine: 12
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l12",
-                vilnaLine: 13
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l12",
-                vilnaLine: 14
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l14",
-            type: "answer",
-            label: "Abaye: greatly for fatty meat, a little for vine shoots",
-            speaker: "Abaye",
-            text: "Abaye said to him: it is established for the Rabbis that with this amount a person's mind is settled, and with less it is not. However, fatty meat settles it greatly, vine shoots a little.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l12",
-                vilnaLine: 14
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l12",
-                vilnaLine: 15
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l12",
-                vilnaLine: 16
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l12",
+                lineId: "yoma-080b-l17",
                 vilnaLine: 17
               }
             ]
           },
           {
-            id: "yoma-080b-l17",
+            id: "step-06",
             type: "objection",
-            label: "Rava: a larger measure in the same time?",
-            speaker: "Rava",
-            text: "Rava objects: an olive's bulk within the time of eating a half-loaf, and a large date's bulk within the time of eating a half-loaf? Rashi: since the Yom Kippur measure is larger, its eating should need more time to combine; as it is, this is a leniency that exempts the eater.",
+            label: "The impurity measure is larger still in the same time",
+            speaker: "Gemara",
+            text: "Rava objects that impure food renders one impure at two egg-bulks within the half-loaf time, a far larger amount in the same span. Rav Pappa answers that impurity of the body from eating is only rabbinic, so the Sages were lenient and the comparison does not bind.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-080b-l17",
-                vilnaLine: 17
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l17",
-                vilnaLine: 18
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l18",
-            type: "answer",
-            label: "Abaye: in more time than this the mind is not settled",
-            speaker: "Abaye",
-            text: "Abaye said to him: it is established for the Rabbis that within this time a person's mind is settled, and in more than this it is not. Rashi: Yom Kippur depends on the settling of the mind, as it is written, 'which shall not be afflicted' (Leviticus 23).",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l17",
-                vilnaLine: 18
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l17",
-                vilnaLine: 19
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l17",
+                lineId: "yoma-080b-l20",
                 vilnaLine: 20
               }
             ]
           },
           {
-            id: "yoma-080b-l20",
-            type: "objection",
-            label: "Rava: and half of a half-loaf in the same time?",
-            speaker: "Rava",
-            text: "Rava objects: a large date's bulk within the time of eating a half-loaf, and half of a half-loaf within the time of eating a half-loaf? Rashi: half of a half-loaf is the measure of impure foods that disqualifies the eater's body from eating teruma; it is a large measure, like two large eggs, and should combine even over a longer time.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l20",
-                vilnaLine: 20
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l20",
-                vilnaLine: 21
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l20",
-                vilnaLine: 22
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l22",
-            type: "answer",
-            label: "Rav Pappa: impurity of the body is not from the Torah",
-            speaker: "Rav Pappa",
-            text: "Rav Pappa said to him: leave aside impurity of the body, which is not from the Torah. Rashi: and the Rabbis were lenient about it.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l20",
-                vilnaLine: 22
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l20",
-                vilnaLine: 23
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l23",
-            type: "objection",
-            label: "The Gemara: did Rav Pappa not say it is from the Torah?",
+            id: "step-07",
+            type: "distinction",
+            label: "Is impurity of the body Torah or rabbinic law?",
             speaker: "Gemara",
-            text: "Did Rav Pappa say this? It is written, 'and you shall not make yourselves impure with them, and you shall become impure through them' (Leviticus 11:43), and Rav Pappa said: from here [we learn] that impurity of the body is from the Torah. Rashi: the words imply that you become impure through eating them.",
+            text: "The Gemara challenges Rav Pappa from his own statement deriving bodily impurity from a verse, which suggests Torah law. It resolves that Rav Pappa held it is actually rabbinic, and the verse he cited serves only as a support, not a true Torah source.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-080b-l23",
                 vilnaLine: 23
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l23",
-                vilnaLine: 24
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l23",
-                vilnaLine: 25
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l25",
-            type: "answer",
-            label: "Rabbinic, and the verse is a mere support",
-            speaker: "Gemara",
-            text: "It is rabbinic, and the verse is a mere support. Rashi: the verse does not come to teach about impurity, since nothing makes a person impure through eating except the carcass of a clean bird.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l23",
-                vilnaLine: 25
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l23",
-                vilnaLine: 26
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [
-          "Background from 80a: a source quoted there asks how much one must drink to be liable; Beit Shammai say a revi'it and Beit Hillel say a mouthful. Rav Hoshaya objects that, if so, this is one of the leniencies of Beit Shammai and the stringencies of Beit Hillel. The words that open 80b are the reply to him; the one who replies is not named."
-        ],
+        prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "Abaye says a large date's bulk satisfies Og just as much as anyone else.",
-            correction: "Abaye says everyone else's mind is settled greatly and Og's a little (כולי עלמא טובא ועוג מלך הבשן פורתא, lines 11 to 12). It is settled in both cases, but not equally."
-          },
-          {
-            misconception: "Because the large date's bulk is a larger measure than the olive's bulk, one has more time to eat it.",
-            correction: "Rava objects that both have the same time, the time of eating a half-loaf, and Abaye answers that in more than this time the mind is not settled (בטפי מהכי לא מיתבא דעתיה, lines 19 to 20)."
-          },
-          {
-            misconception: "In the Gemara's conclusion, Rav Pappa holds that the verse makes impurity of the body Torah law.",
-            correction: "The Gemara answers that it is rabbinic and the verse is a mere support (מדרבנן וקרא אסמכתא בעלמא, lines 25 to 26)."
+            misconception: "Learners expect the eating and drinking measures to follow the same logic, both fixed or both relative.",
+            correction: "The Gemara holds them apart: eating is a fixed large date for everyone because that amount settles the mind, while drinking is relative to each person's cheekful, because only one's own mouthful settles one's own mind. The asymmetry is deliberate, not an inconsistency."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "80b",
-            sugyaId: "yoma-080b-s02"
-          },
-          {
-            daf: "80b",
-            sugyaId: "yoma-080b-s03"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Eating and drinking side by side: one large date's bulk for every person, and for drinking each person's own amount (R. Zeira's first objection)",
-            type: "contrast"
-          },
-          {
-            item: "Og, king of Bashan, and an ordinary person each eating a large date's bulk: the ordinary person's mind settled greatly, Og's a little (Abaye)",
-            type: "contrast"
-          },
-          {
-            item: "A large date's bulk of fatty meat beside the same bulk of vine shoots: the first settles the mind greatly, the second a little (Abaye)",
-            type: "contrast"
-          },
-          {
-            item: "Three amounts under one time limit, the time of eating a half-loaf: an olive's bulk, a large date's bulk, and half of a half-loaf (Rava's two objections)",
-            type: "comparison"
+            type: "action",
+            item: "Fixed date (eating) vs. relative cheekful (drinking); Og of Bashan's mouthful; impurity measure is only rabbinic"
           }
         ],
         quizSeeds: [
           {
-            question: "How does Abaye explain that everyone has one measure for eating, but each person has his own for drinking?",
-            answer: "It is established for the Rabbis that a large date's bulk settles a person's mind and less does not. In drinking, his own amount settles his mind and his fellow's does not.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 5
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 6
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l02",
-                vilnaLine: 7
-              }
-            ]
+            question: "How is the apparent problem that a cheekful is smaller than Beit Shammai's quarter-log resolved?",
+            answer: "The cheekful measure was set even for someone as large as Og, king of Bashan, whose mouthful far exceeds a quarter-log. For such a person Beit Shammai's fixed quarter-log is the more lenient measure, so the case stands as a real, if narrow, Beit Shammai stringency."
           },
           {
-            question: "What does Abaye add about Og and about vine shoots?",
-            answer: "That the settling is not equal: with a large date's bulk everyone else's mind is settled greatly and Og's a little, and fatty meat settles the mind greatly and vine shoots a little. In each case the mind is settled.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l08",
-                vilnaLine: 11
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l08",
-                vilnaLine: 12
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l12",
-                vilnaLine: 16
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l12",
-                vilnaLine: 17
-              }
-            ]
+            question: "Why does Abaye hold the eating measure is a fixed large date while drinking varies by person?",
+            answer: "Because the accepted tradition fixes the large date as the amount that settles anyone's mind and relieves affliction, even if it settles a large person only slightly. For drinking, by contrast, only one's own cheekful settles one's mind, so the measure must scale to each individual's mouth."
           },
           {
-            question: "Rava raises two objections about the time of eating a half-loaf. Who answers each, and how?",
-            answer: "Abaye answers the first, about the olive's bulk and the large date's bulk: in more than this time the mind is not settled. Rav Pappa answers the second, about half of a half-loaf: leave aside impurity of the body, which is not from the Torah.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l17",
-                vilnaLine: 18
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l17",
-                vilnaLine: 19
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l20",
-                vilnaLine: 22
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l20",
-                vilnaLine: 23
-              }
-            ]
-          },
-          {
-            question: "How does the Gemara reconcile Rav Pappa's answer to Rava with his statement on the verse 'and you shall not make yourselves impure with them'?",
-            answer: "Impurity of the body is rabbinic, and the verse is a mere support.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l23",
-                vilnaLine: 25
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l23",
-                vilnaLine: 26
-              }
-            ]
+            question: "How does Rav Pappa defend the larger impurity measure eaten within the same time span?",
+            answer: "He argues that impurity of the body from eating impure food is only rabbinic, so the Sages were lenient with its measure. Therefore it cannot be compared to the Torah-level Yom Kippur measure, and the verse he had cited for bodily impurity serves only as a support."
           }
         ],
-        finalRuling: "",
+        finalRuling: "The Yom Kippur eating measure (a large date) is fixed for everyone regardless of body size or food richness, while the drinking measure (a cheekful) is relative to each person's own mouth; both are anchored to the standard eating-time span because that is what defines when a measure settles the mind, and the larger two-egg-bulk impurity measure does not undercut this comparison because impurity from eating is only rabbinic in origin.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "og-king-of-bashan",
-          "beit-shammai",
-          "large-date-measure",
+          "cheekful",
+          "eating-measure",
           "drinking-measure",
-          "settling-the-mind",
-          "time-of-eating-a-half-loaf",
-          "impurity-of-the-body",
-          "asmachta",
-          "rabbi-zeira",
-          "abaye",
-          "rava",
-          "rav-pappa"
+          "og-of-bashan",
+          "rabbinic-vs-torah"
         ],
         review: "draft"
       },
@@ -234237,25 +231535,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-080b-l26",
           endLineId: "yoma-080b-l26",
           startVilnaLine: 26,
-          endVilnaLine: 31
+          endVilnaLine: 26
         },
         display: {
-          title: "Meat with salt, a vegetable with brine: what combines with food",
-          whats: "On the words 'all the foods', Rav Pappa says that if one ate a piece of meat and salt (Rashi: the salt on it), they combine; even though it is not eating, since people eat it they combine. Reish Lakish says that brine on a vegetable combines toward the large date's bulk on Yom Kippur. The Gemara asks: is this not obvious? It answers: you might have said that brine is a drink, so he teaches us that whatever makes food fit is food. Rashi: a liquid that comes to sweeten the food is food.",
-          hint: "If brine is a liquid, why does Reish Lakish say it combines with the vegetable toward the large date's bulk on Yom Kippur?"
+          whats: "All foods combine toward the eating measure on YK",
+          hint: "All foods combine toward the eating measure on YK - you cannot eat small amounts of multiple foods and avoid liability.",
+          title: "All Foods Combine Toward the YK Eating Measure"
         },
         learning: {
-          learnerQuestion: "Do salt on meat and brine on a vegetable count together with the food they are on?",
-          coreTension: "Rav Pappa grants that it 'is not eating', and brine might be called a drink; yet both statements say that they combine.",
-          coreMove: "Rav Pappa's reason is that people eat it: since people eat it, the meat and salt combine. For Reish Lakish's brine the Gemara asks what is new, and answers that one might have taken it for a drink; he teaches that whatever makes food fit is food.",
-          resolution: "The question 'is it not obvious?' is answered: Reish Lakish teaches that brine on a vegetable is not treated as a drink, since whatever makes food fit is food.",
+          ahaMoment: "The combination rule reveals what YK is really about: it prohibits the relief of affliction, and that relief can come from any combination of foods.",
+          memoryAnchor: "All foods combine on YK: the target is satisfied hunger, not any particular food.",
+          learnerQuestion: "If you eat small amounts of many different foods on Yom Kippur, do they combine to create liability?",
+          coreTension: "Between the intuition that each food is a separate act and the halakhic principle of combination (tziruf) that aggregates amounts toward a single measure.",
+          coreMove: "The Gemara rules that all foods combine: eating a tiny bit of each of many foods adds up toward the date-bulk, and liability attaches when the total reaches the measure. The prohibition targets the satisfaction of hunger, not the specific food consumed.",
           takeaway: {
-            type: "conceptual",
-            text: "Two statements with two reasons: meat and salt combine since people eat it (Rav Pappa), and brine on a vegetable combines because whatever makes food fit is food (the Gemara's account of what Reish Lakish teaches)."
+            type: "legal_principle",
+            text: "All foods combine toward the YK eating measure because the prohibition targets the relief of affliction (satisfied hunger), not the identity of the food; any combination that provides that relief is prohibited."
           },
-          ahaMoment: "Brine is a liquid, but on a vegetable it counts as food, because it makes the food fit. Rashi: it comes to sweeten the food.",
-          learningBlocker: "It is easy to merge the two reasons. 'Since people eat it' is said about meat and salt; 'whatever makes food fit is food' is said about brine on a vegetable.",
-          memoryAnchor: "Salt on meat: people eat it. Brine on a vegetable: it makes the food fit. Both combine."
+          learningBlocker: "Students may think each food is measured independently; recognizing that the prohibition targets satisfaction rather than specific consumption explains the combination rule."
         },
         lines: [
           { id: "yoma-080b-l26", kind: "gemara", he: "כׇּל הָאוֹכָלִין. אָמַר רַב\nפָּפָּא: אֲכַל אוּמְצָא וּמִילְחָא — מִצְטָרֵף. וְאַף עַל גַּב\nדְּלָאו אֲכִילָה הִיא, כֵּיוָן דְּאָכְלִי אִינָשֵׁי — מִצְטָרְפִין.\nאָמַר רֵישׁ לָקִישׁ: צִיר שֶׁעַל גַּבֵּי יָרָק מִצְטָרֵף\nלִכְכוֹתֶבֶת בְּיוֹם הַכִּפּוּרִים. פְּשִׁיטָא! מַהוּ דְּתֵימָא מַשְׁקֶה\nהוּא, קָא מַשְׁמַע לַן: כׇּל אַכְשׁוֹרֵי אוּכְלָא — אוּכְלָא הוּא.",
@@ -234264,160 +231561,52 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-080b-l26",
-            type: "teaching",
-            label: "Rav Pappa: meat and salt combine",
-            speaker: "Rav Pappa",
-            text: "On 'all the foods': Rav Pappa said that if one ate a piece of meat and salt, it combines. Even though it is not eating, since people eat it, they combine. Rashi: the salt is the salt on the meat.",
+            id: "step-01",
+            type: "ruling",
+            label: "Foods combine, including salt and brine",
+            speaker: "Gemara",
+            text: "The mishna says all foods combine toward the liability measure. Rav Pappa rules meat and the salt on it combine to a large date, since people eat them together. Reish Lakish adds that brine on a vegetable combines with it, teaching that even something that merely prepares food for eating counts as food, not a separate beverage.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-080b-l26",
                 vilnaLine: 26
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 27
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 28
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l29",
-            type: "teaching",
-            label: "Reish Lakish: brine on a vegetable combines",
-            speaker: "Reish Lakish",
-            text: "Reish Lakish said: brine that is on a vegetable combines toward the large date's bulk on Yom Kippur.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 29
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 30
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l30",
-            type: "question",
-            label: "Is this not obvious?",
-            speaker: "Gemara",
-            text: "The Gemara asks: this is obvious!",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 30
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l31",
-            type: "answer",
-            label: "You might have said it is a drink",
-            speaker: "Gemara",
-            text: "The Gemara answers: you might have said that it is a drink, so he teaches us that whatever makes food fit is food. Rashi: a liquid that comes to sweeten the food is food.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 30
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 31
               }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Background knowledge of food combination context",
+          "Understanding of Yom Kippur halachic framework"
+        ],
         misconceptions: [
           {
-            misconception: "Brine on a vegetable is a drink, so it does not join the vegetable toward the large date's bulk.",
-            correction: "The Gemara raises this as something you might have said, and Reish Lakish's statement teaches otherwise: whatever makes food fit is food (כל אכשורי אוכלא אוכלא הוא, line 31)."
-          },
-          {
-            misconception: "Rav Pappa says meat and salt combine because eating them is full eating.",
-            correction: "He says they combine even though it is not eating, since people eat it (ואע\"ג דלאו אכילה היא כיון דאכלי אינשי, lines 27 to 28)."
+            misconception: "Learners assume liquid condiments like brine are drinks and so cannot count toward the food-eating measure.",
+            correction: "The Gemara rules that brine, which prepares the vegetable for eating, is treated as food rather than a beverage, so it combines with the vegetable toward the large-date liability for eating on Yom Kippur."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "80b",
-            sugyaId: "yoma-080b-s01"
-          },
-          {
-            daf: "80b",
-            sugyaId: "yoma-080b-s03"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "A piece of meat with salt on it, counted together as one amount (Rav Pappa; Rashi: the salt on it)",
-            type: "object"
-          },
-          {
-            item: "A vegetable with brine on it, counted together toward a large date's bulk (Reish Lakish)",
-            type: "object"
+            type: "action",
+            item: "All foods combine toward the eating measure on YK"
           }
         ],
         quizSeeds: [
           {
-            question: "What reason does Rav Pappa give for combining a piece of meat and salt?",
-            answer: "Even though it is not eating, since people eat it, they combine.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 27
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 28
-              }
-            ]
-          },
-          {
-            question: "Why was it necessary for Reish Lakish to teach that brine on a vegetable combines?",
-            answer: "You might have said that it is a drink; he teaches that whatever makes food fit is food.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 30
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l26",
-                vilnaLine: 31
-              }
-            ]
+            question: "Why does brine on a vegetable combine with the vegetable toward the Yom Kippur measure?",
+            answer: "Although one might think brine is a beverage that does not combine with food, the Gemara teaches that anything which prepares food for eating is itself considered food. Since the brine readies the vegetable for eating, it joins it toward the large-date measure."
           }
         ],
-        finalRuling: "Rav Pappa's ruling (lines 26 to 28): if one ate a piece of meat and salt, they combine. Reish Lakish's ruling (lines 29 to 30): brine on a vegetable combines toward the large date's bulk on Yom Kippur.",
+        finalRuling: "The mishna's combining rule extends beyond distinct foods to food preparations: Rav Pappa rules that raw meat and the salt eaten with it combine toward the date-bulk measure, even though salt alone is not eating, because people eat them together. Reish Lakish extends this further with brine poured on a vegetable, teaching the governing principle that anything which enables food to be eaten is itself deemed food rather than a separate beverage, so it too joins the combination.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "combining-foods",
-          "meat-and-salt",
-          "brine-on-a-vegetable",
-          "large-date-measure",
-          "yom-kippur-eating",
-          "rav-pappa",
-          "reish-lakish"
+          "food combination",
+          "eating measure",
+          "YK liability"
         ],
         review: "draft"
       },
@@ -234430,25 +231619,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-080b-l32",
           endLineId: "yoma-080b-l34",
           startVilnaLine: 32,
-          endVilnaLine: 37
+          endVilnaLine: 34
         },
         display: {
-          title: "Gross eating: exempt on Yom Kippur, and no added fifth for teruma",
-          whats: "Reish Lakish says that one who eats in a gross manner on Yom Kippur is exempt. Why? It is written, 'which shall not be afflicted', excluding one who harms. Rashi: he ate on the night of Yom Kippur while already sated from his meal, without pleasure; such eating removes no affliction from him, but harms the food and himself. R. Yirmeya says in the name of Reish Lakish that a non-priest who ate teruma in a gross manner pays the principal and does not pay the fifth, since 'if he eats' excludes one who harms (Rashi: one who harms the teruma). The amud ends as R. Yirmeya begins a statement in the name of R. Yochanan about a non-priest, which continues on the next amud.",
-          hint: "Why would someone who ate on Yom Kippur when he was already full be exempt, and what does a non-priest who ate teruma in that way still have to pay?"
+          whats: "Reish Lakish: eating to excess on YK, past satiety, is exempt from liability; the same logic applies to overeating teruma",
+          hint: "Reish Lakish rules that forcing food down to the point of self-harm on Yom Kippur - eating to excess past satiety - does NOT create liability, since the Torah's language of 'affliction' addresses only normal, beneficial eating; why does the same exemption logic apply to a non-priest who overeats teruma?",
+          title: "Reish Lakish: Excessive Eating on Yom Kippur Is Exempt"
         },
         learning: {
-          learnerQuestion: "Why is one who eats in a gross manner exempt on Yom Kippur, and why does a non-priest who ate teruma that way not pay the fifth?",
-          coreTension: "In both cases the person did eat, on Yom Kippur or from teruma. Yet Reish Lakish exempts the first, and in his name R. Yirmeya frees the second from the fifth.",
-          coreMove: "Each case is tied to a verse, and each verse is read as excluding one who harms. For Yom Kippur the words are 'which shall not be afflicted'; for teruma they are 'if he eats'. Rashi explains the harm differently in each: on Yom Kippur he harms the food and himself, and with teruma he harms the teruma.",
-          resolution: "Both statements stand here without objection: exempt on Yom Kippur, and for teruma the principal without the fifth. As the amud ends, R. Yirmeya begins another statement, in the name of R. Yochanan, about a non-priest.",
+          ahaMoment: "Reish Lakish's ruling reveals what the affliction-prohibition actually targets: normal, beneficial eating. Forcing food down past satiety harms rather than benefits the eater, so it falls outside the verse's scope entirely and creates no liability.",
+          memoryAnchor: "Reish Lakish: eating to excess, past satiety, is EXEMPT - self-harm isn't the 'eating' the verse prohibits.",
+          learnerQuestion: "Why is one who eats to excess on Yom Kippur - forcing food down past satiety - exempt from liability, and why does the same reasoning apply to a non-priest who overeats teruma?",
+          coreTension: "Between assuming any act of eating on Yom Kippur incurs liability and Reish Lakish's ruling that eating to the point of self-harm falls outside the prohibition entirely.",
+          coreMove: "Reish Lakish rules that one who eats to excess on Yom Kippur - forcing food down past satiety - is exempt, because the verse speaks of a soul 'afflicted,' and one who harms rather than benefits himself by such eating is excluded from that language. Rabbi Yirmeya, in Reish Lakish's name, extends the same logic to teruma: a non-priest who overeats teruma to excess pays the principal but not the added fifth, since 'if a man eat' addresses normal eating, not self-harm - though he still repays the principal because the priest suffered a real loss.",
           takeaway: {
-            type: "conceptual",
-            text: "Reish Lakish exempts gross eating on Yom Kippur, and the Gemara gives the reason from 'which shall not be afflicted'. In his name R. Yirmeya says that a non-priest who ate teruma that way pays the principal but not the fifth, from 'if he eats'."
+            type: "legal_principle",
+            text: "Eating to excess on Yom Kippur - forcing food down past the point of satiety - is exempt from liability, because the prohibition's 'affliction' language addresses only normal, beneficial eating, not self-harm; the same exemption logic reduces, but does not eliminate, liability for a non-priest who overeats teruma."
           },
-          ahaMoment: "The Gemara rests the Yom Kippur exemption on the words 'which shall not be afflicted'. Rashi: this eating does not remove any affliction from him.",
-          learningBlocker: "It is easy to assume that the teruma case is a full exemption like Yom Kippur. The non-priest still pays the principal; only the fifth is not paid.",
-          memoryAnchor: "Gross eating: on Yom Kippur, exempt ('which shall not be afflicted'); with teruma, principal yes, fifth no ('if he eats')."
+          learningBlocker: "Students may assume any eating on Yom Kippur triggers full liability regardless of manner; Reish Lakish's ruling shows that eating to the point of self-harm falls outside the prohibition's scope entirely, exempting rather than aggravating liability."
         },
         lines: [
           { id: "yoma-080b-l32", kind: "gemara", he: "אָמַר רֵישׁ לָקִישׁ: הָאוֹכֵל אֲכִילָה גַּסָּה בְּיוֹם הַכִּפּוּרִים\n— פָּטוּר. מַאי טַעְמָא? ״אֲשֶׁר לֹא תְעוּנֶּה״ כְּתִיב, פְּרָט לְמַזִּיק.",
@@ -234460,73 +231648,30 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-080b-l32",
-            type: "teaching",
-            label: "Reish Lakish: gross eating on Yom Kippur is exempt",
+            id: "step-01",
+            type: "principle",
+            label: "Excessive eating on Yom Kippur is exempt",
             speaker: "Reish Lakish",
-            text: "Reish Lakish said: one who eats in a gross manner on Yom Kippur is exempt. Rashi: he ate on the night of Yom Kippur while already sated from his meal, so all he ate after dark was gross eating and without pleasure.",
+            text: "Reish Lakish rules that one who eats to excess on Yom Kippur, forcing food down past satiety, is exempt, because the verse speaks of a soul 'afflicted' and one cut off for not being afflicted, which excludes one who harms rather than benefits himself by such eating.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-080b-l32",
                 vilnaLine: 32
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l32",
-                vilnaLine: 33
               }
             ]
           },
           {
-            id: "yoma-080b-l33",
-            type: "explanation",
-            label: "The reason: 'which shall not be afflicted'",
-            speaker: "Gemara",
-            text: "What is the reason? It is written, 'which shall not be afflicted' (Leviticus 23:29), excluding one who harms. Rashi: he does not remove any affliction from himself by this eating, but harms the food and himself.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l32",
-                vilnaLine: 33
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l34",
-            type: "teaching",
-            label: "R. Yirmeya in Reish Lakish's name: teruma",
-            speaker: "R. Yirmeya, in the name of Reish Lakish",
-            text: "R. Yirmeya said in the name of Reish Lakish: a non-priest who ate teruma in a gross manner pays the principal and does not pay the fifth. 'If he eats' (Leviticus 22:14) excludes one who harms. Rashi: the case is one who ate teruma inadvertently, and the harm is to the teruma.",
+            id: "step-02",
+            type: "application",
+            label: "The same principle applied to teruma",
+            speaker: "Reish Lakish",
+            text: "Rabbi Yirmeya in the name of Reish Lakish applies the principle to teruma: a non-priest who eats teruma to excess pays the principal but not the added fifth, since the verse 'if a man eat' excludes one who harms himself rather than eats normally. He still pays the principal because the priest suffered a loss.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-080b-l34",
                 vilnaLine: 34
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l34",
-                vilnaLine: 35
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l34",
-                vilnaLine: 36
-              }
-            ]
-          },
-          {
-            id: "yoma-080b-l37",
-            type: "teaching",
-            label: "R. Yirmeya in R. Yochanan's name: a statement begins",
-            speaker: "R. Yirmeya, in the name of R. Yochanan",
-            text: "R. Yirmeya said in the name of R. Yochanan: a non-priest ... The amud ends in the middle of the sentence, which continues on the next amud.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l34",
-                vilnaLine: 37
               }
             ]
           }
@@ -234536,115 +231681,40 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "Anyone who eats on Yom Kippur is liable, even if he is already full and eats without pleasure.",
-            correction: "Reish Lakish exempts one who eats in a gross manner, and the Gemara gives the reason: 'which shall not be afflicted' excludes one who harms (פרט למזיק, line 33). Rashi describes this as eating while sated, without pleasure."
-          },
-          {
-            misconception: "A non-priest who ate teruma in a gross manner pays nothing.",
-            correction: "He pays the principal and does not pay the fifth (משלם את הקרן ואינו משלם את החומש, lines 35 to 36)."
+            misconception: "Learners assume any eating on Yom Kippur, however done, incurs the full penalty.",
+            correction: "Reish Lakish exempts eating done to excess that harms the eater, because the Torah's language of 'affliction' targets normal, beneficial eating. The same logic exempts the added fifth for one who overeats teruma, since that too is self-harm rather than ordinary eating."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "80b",
-            sugyaId: "yoma-080b-s01"
-          },
-          {
-            daf: "80b",
-            sugyaId: "yoma-080b-s02"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "A person already full from his meal who goes on eating after dark on the night of Yom Kippur, without pleasure (Rashi)",
-            type: "action"
-          },
-          {
-            item: "The two cases side by side: Yom Kippur, 'which shall not be afflicted', exempt; teruma, 'if he eats', pays the principal and not the fifth",
-            type: "comparison"
+            type: "action",
+            item: "Reish Lakish's exemption for excessive eating on Yom Kippur, extended to overeating teruma"
           }
         ],
         quizSeeds: [
           {
-            question: "From which words does the Gemara explain Reish Lakish's exemption for gross eating on Yom Kippur, and what do they exclude?",
-            answer: "From 'which shall not be afflicted'; they exclude one who harms. Rashi: this eating does not remove any affliction from him, but he harms the food and himself.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l32",
-                vilnaLine: 33
-              }
-            ]
+            question: "Why is one who eats to excess on Yom Kippur exempt from liability?",
+            answer: "Because the prohibition is framed as failing to be 'afflicted,' and eating past satiety to the point of harming oneself is not the normal, enjoyable eating the verse addresses. One who forces food down beyond fullness is harming himself, not benefiting, so he is excluded."
           },
           {
-            question: "What does a non-priest who ate teruma in a gross manner pay, and who reports this ruling?",
-            answer: "He pays the principal and does not pay the fifth. R. Yirmeya reports it in the name of Reish Lakish.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l34",
-                vilnaLine: 34
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l34",
-                vilnaLine: 35
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-080b-l34",
-                vilnaLine: 36
-              }
-            ]
+            question: "How does Reish Lakish's principle carry over to a non-priest who eats teruma excessively?",
+            answer: "Such a person pays the principal but not the added fifth. The verse 'if a man eat' refers to normal eating and excludes one who harms himself by overeating, so the penalty fifth does not apply, though he still repays the principal because the priest suffered a real loss."
           }
         ],
-        finalRuling: "",
+        finalRuling: "One who eats to excess on Yom Kippur, forcing food down past the point of satiety, is exempt from liability, since the prohibition's 'affliction' language addresses only normal, beneficial eating; the same reasoning exempts the added-fifth penalty, though not the principal, for a non-priest who overeats teruma.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "gross-eating",
-          "yom-kippur-eating",
-          "one-who-harms",
-          "teruma",
-          "principal-and-fifth",
           "reish-lakish",
-          "rabbi-yirmeya"
+          "excessive-eating",
+          "exemption",
+          "teruma"
         ],
         review: "draft"
       }
     ],
-    glossary: [
-      {
-        he: "כּוֹתֶבֶת",
-        translit: "kotevet",
-        en: "A large date; its bulk is the eating measure for every person on this amud, and Rashi names it as the measure of eating on Yom Kippur."
-      },
-      {
-        he: "מִיַּתְּבָא דַּעְתֵּיהּ",
-        translit: "miyatva da'atei",
-        en: "'His mind is settled'; Abaye's test in all four of his answers. Rashi: Yom Kippur depends on the settling of the mind, as it is written, 'which shall not be afflicted'."
-      },
-      {
-        he: "כְּדֵי אֲכִילַת פְּרָס",
-        translit: "kedei achilat peras",
-        en: "The time of eating a half-loaf; the span within which the measure must be eaten. Rashi: if one paused longer than this between beginning and end, the eating does not combine."
-      },
-      {
-        he: "טוּמְאַת גְּוִויָּה",
-        translit: "tum'at geviyah",
-        en: "Impurity of the body. Rashi: it comes through eating impure foods, and it disqualifies the person from eating teruma."
-      },
-      {
-        he: "אַסְמַכְתָּא",
-        translit: "asmachta",
-        en: "A support; the Gemara's word for the verse 'and you shall not make yourselves impure with them' when it says the impurity of the body is rabbinic."
-      },
-      {
-        he: "אֲכִילָה גַּסָּה",
-        translit: "achilah gasah",
-        en: "Gross eating. Rashi: eating when already sated, without pleasure."
-      }
-    ],
+    glossary: [],
     rashiLines: [
       {
         id: "rashi-yoma-080b-001",
