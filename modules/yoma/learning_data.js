@@ -324,8 +324,6 @@ TRACTATE_META.rulingHolds = [
   "yoma-026a-s04",
   "yoma-026b-s01",
   "yoma-026b-s02",
-  "yoma-030a-s01",
-  "yoma-030a-s02",
   "yoma-030b-s01",
   "yoma-031a-s01",
   "yoma-031a-s02",
@@ -75545,7 +75543,7 @@ const DAF_CONTENT = {
   "30a": {
     canonicalRef: "Yoma 30a",
     daf: "30a",
-    summary: "Temple hygiene obligations for priests: brushing drops of urine off legs is a mitzva. Rav Pappa discusses excrement in an unusual location. A baraita on washing hands before a meal. Then the Mishna: anyone who enters the Temple courtyard for service must immerse (tevila) even if already pure. Ben Zoma and Rabbi Yehuda dispute the reason for this requirement: is it a biblical obligation or a rabbinic ordinance to remind worshippers of their purity status?",
+    summary: "The amud opens with the words 'it is a mitzva to rub' (Rashi: to rub away with one's hand the drops of urine on one's legs), which the Gemara says support Rabbi Ami: a man may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rav Pappa forbids reciting Shema with excrement in its place; the Gemara sets the case as excrement visible when he sits and not when he stands, and distinguishes it from the dispute of Rav Huna and Rav Chisda over excrement on one's flesh: in its place the filth is great. A baraita on a meal: one who went out to urinate washes one hand; if he spoke with his fellow and lingered, both hands, and not outside, because of suspicion, but at his place, returning the jug to the guests. Rav Chisda limits this to one who comes in to drink; one who comes in to eat washes outside, since he is known to be fastidious, and Rav Nachman bar Yitzchak says of himself that this holds even when he drinks. The Mishnah: no one enters the courtyard for the service, even if pure, until he immerses; the High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva except this one (Rashi: the first), with a linen sheet spread between him and the people. Asked why this immersion is needed, ben Zoma argues a fortiori from one who moves from sacred to sacred; Rabbi Yehuda calls it a serekh tevila, so that he remembers an old impurity and withdraws. The Gemara asks in what they disagree, and the amud ends with the question.",
     sugyot: [
       {
         id: "yoma-030a-s01",
@@ -75556,25 +75554,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-030a-l01",
           endLineId: "yoma-030a-l18",
           startVilnaLine: 1,
-          endVilnaLine: 18
+          endVilnaLine: 22
         },
         display: {
-          title: "Visible matters: Temple hygiene from urine drops to public hand-washing",
-          whats: "Temple hygiene requirements: brushing urine drops is a mitzva. Rav Pappa's case about excrement. A baraita about washing hands before meals and where to do so publicly.",
-          hint: "Physical purity and hygiene are taken seriously in the Temple context - even minor hygiene matters have halachic dimensions."
+          title: "Drops of urine, Shema with excrement in its place, and washing when coming back to a meal",
+          whats: "The words 'it is a mitzva to rub' (Rashi: with one's hand, the drops of urine on one's legs) support Rabbi Ami: a man may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rav Pappa: with excrement in its place one may not recite Shema. The Gemara finds the case, excrement visible when sitting and not when standing, and sets it apart from excrement on one's flesh, where Rav Huna permits Shema and Rav Chisda forbids: in its place the filth is great. A baraita on a meal: one who went out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands, not outside, because of suspicion, but at his place, and returns the jug to the guests. Rav Chisda: only when he comes in to drink; to eat, he washes outside, as it is known that he is fastidious. Rav Nachman bar Yitzchak: and I, even to drink, they know that I am fastidious.",
+          hint: "If visible excrement obviously bars Shema and excrement that cannot be seen cannot bar it, what case does Rav Pappa mean?"
         },
         learning: {
-          learnerQuestion: "Why do minor hygiene matters like urine drops on a priest's legs, or where to wash hands before a meal, get treated as halachic concerns at all?",
-          coreTension: "Temple purity discourse might seem to concern only major ritual impurity, but the Gemara extends it to minor physical hygiene: it is a mitzva for a priest to brush away urine drops so they cannot be seen, and Rav Pappa works out how this concern applies differently when residue sits on the skin rather than in its natural location.",
-          coreMove: "From there the Gemara pivots to a parallel concern outside the Temple: a baraita on washing hands before a meal, where Rav Chisda rules that the washing should be done where others can see it, so the practice isn't mistaken for an idiosyncratic stringency.",
-          resolution: "The practical rulings stand as stated: a priest brushes away visible urine residue, and a person washes hands before a meal in view of others rather than hidden away.",
+          learnerQuestion: "What case does Rav Pappa mean when he forbids Shema with excrement in its place, and where does one who left a meal to urinate wash his hands when he comes back?",
+          coreTension: "Rav Pappa's ruling seems to have no case: if the excrement is visible the ruling is obvious, and if it is not visible, the Torah was not given to the ministering angels. Once a case is found, the ruling seems no different from excrement on one's flesh, where Rav Huna permits reciting Shema.",
+          coreMove: "The Gemara sets the case as excrement visible when he sits and not visible when he stands, and distinguishes: in its place the filth is great, not in its place it is not great (Rashi: in its place it is warm, has not gone out to the air, and its smell has not dispersed). At the meal, the baraita has the one who lingered wash both hands at his place rather than outside, because of suspicion (Rashi: so that people do not say he did not wash), and Rav Chisda limits this to one who comes in to drink.",
+          resolution: "Rav Pappa's ruling stands for excrement visible when he sits, and it is set apart from excrement on one's flesh. The baraita's rule against washing outside holds for one who comes in to drink; one who comes in to eat washes outside (Rav Chisda), and Rav Nachman bar Yitzchak says that he himself may do so even to drink, since it is known that he is fastidious.",
           takeaway: {
             type: "legal_principle",
-            text: "Dignity in service runs from major ritual purity down to small visible details - what is seen reflects what is expected, whether in the Temple courtyard or at an ordinary meal."
+            text: "Rabbi Ami forbids going out with drops of urine on one's legs because of the rumor it brings on one's children. The meal baraita forbids washing outside because of suspicion that one did not wash, and Rav Chisda says this does not apply to one who comes in to eat, since he is known to be fastidious."
           },
-          ahaMoment: "Temple purity isn't only about ritual impurity (tum'ah) - it includes physical hygiene standards that reflect the dignity of divine service.",
-          learningBlocker: "The sugya does not say whether these hygiene requirements are halachically obligatory in a way that would disqualify service if violated, or whether they are standards of dignity that are socially expected but not legally enforceable.",
-          memoryAnchor: "Temple hygiene rule: visible = not permitted. Brush it, clean it, wash where others see. Dignity in divine service runs from major impurity down to minor hygiene."
+          ahaMoment: "Posture settles Rav Pappa's case: excrement seen when he sits but not when he stands is neither obvious nor impossible, and that is the case in which he forbids Shema.",
+          learningBlocker: "Learners read the meal baraita as a warning against looking overly pious. Its reason is suspicion (מפני חשד): Rashi, so that people do not say he did not wash; and passing the jug to the guests, Rashi says, is only to make known that he washed.",
+          memoryAnchor: "Rub off the drops. Seen sitting, hidden standing: no Shema. Back to drink: wash at your seat. Back to eat: wash outside."
         },
         lines: [
           { id: "yoma-030a-l01", kind: "gemara", he: "מִצְוָה לְשַׁפְשֵׁף. מְסַיַּיע לֵיהּ לְרַבִּי אַמֵּי, דְּאָמַר\nרַבִּי אַמֵּי: אָסוּר לְאָדָם שֶׁיֵּצֵא בְּנִיצוֹצוֹת שֶׁעַל\nגַּבֵּי רַגְלָיו, מִפְּנֵי שֶׁנִּרְאֶה כִּכְרוּת שׇׁפְכָה, וּמוֹצִיא\nלַעַז עַל בָּנָיו שֶׁהֵן מַמְזֵרִים.",
@@ -75596,85 +75594,315 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-030a-l01",
-            type: "ruling",
-            label: "Brushing urine drops: mitzva",
-            text: "It is a mitzva for a priest to brush residual urine drops from his legs so they cannot be seen.",
+            type: "teaching",
+            label: "Rabbi Abba (continued from 29b): it is a mitzva to rub",
+            text: "The amud opens with the end of a sentence: 'it is a mitzva to rub' (מצוה לשפשף). Rashi: to rub away with one's hand the drops of urine that splash onto one's legs.",
             sourceRefs: [
-              "Yoma.30a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 1
+              }
             ]
           },
           {
-            id: "yoma-030a-l03",
-            type: "case",
-            label: "Rav Pappa: excrement location distinction",
-            text: "Rav Pappa discusses a case where excrement is on the flesh (distinct from its natural location) and how the prayer/service prohibition applies differently.",
+            id: "yoma-030a-l02",
+            type: "support",
+            label: "This supports Rabbi Ami",
+            text: "The Gemara: this supports Rabbi Ami, who said: a man may not go out with drops (of urine) on his legs, because he looks like a kerut shofkha, and he brings a rumor on his children that they are mamzerim. Rashi: a severed member's urine trickles rather than flowing in a stream, and such a man cannot father children, so people would say his children are not his.",
             sourceRefs: [
-              "Yoma.30a.2",
-              "Yoma.30a.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 3
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l04",
+            type: "ruling",
+            label: "Rav Pappa: no Shema with excrement in its place",
+            text: "Rav Pappa said: with excrement in its place, it is forbidden to recite Shema. Rashi: in its place means at the opening of the anus.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 5
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l05",
+            type: "question",
+            label: "What is the case? Visible sitting, hidden standing",
+            text: "The Gemara asks what the case is: if the excrement is visible, the ruling is obvious; if it is not visible, the Torah was not given to the ministering angels. It answers: the ruling is needed where it is visible when he sits and not visible when he stands.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 7
+              }
             ]
           },
           {
             id: "yoma-030a-l08",
-            type: "ruling",
-            label: "Hand-washing visibility rule",
-            text: "Rav Chisda: one should wash hands before a meal only where others can see, to avoid the appearance of unusual piety.",
+            type: "objection",
+            label: "How is this different from excrement on his flesh?",
+            text: "The Gemara asks how this differs from excrement on his flesh, as it was stated: excrement on his flesh, or his hands were in the bathroom, Rav Huna said one may recite Shema and Rav Chisda said one may not. Rashi: his hands were put through a hole in a partition, with the bathroom on its other side; Rav Chisda's reason is 'all my bones shall say' (Psalms 35), not the foul smell; so Rav Pappa is difficult from both of them.",
             sourceRefs: [
-              "Yoma.30a.4",
-              "Yoma.30a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 11
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l12",
+            type: "answer",
+            label: "In its place the filth is great",
+            text: "The Gemara answers: in its place the filth is great; not in its place the filth is not great. Rashi: in its place it is warm, has not gone out to the air, and its smell has not dispersed.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l13",
+            type: "teaching",
+            label: "Baraita, a halakha at a meal: one hand or both",
+            text: "The Sages taught, a halakha at a meal: a person who goes out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands and enters. Rashi: the one hand is the one with which he rubbed away the drops; having lingered, he turned his mind from his meal and did not guard his hands, which are busy.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 15
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l16",
+            type: "ruling",
+            label: "Not outside, because of suspicion",
+            text: "When he washes, he should not wash outside and enter, because of suspicion; rather he enters, sits in his place, washes both hands, and returns the jug (tefiach) to the guests. Rashi: suspicion, so that people do not say he did not wash; the jug is passed to the guests and the attendant asks whether anyone needs to wash, only to make known that this one washed.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 18
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l18",
+            type: "qualification",
+            label: "Rav Chisda: only to drink; to eat, he washes outside",
+            text: "Rav Chisda said: we said this only for drinking; but to eat, he washes outside and enters, because it is well known that he is fastidious. Rashi: the baraita's case is one who no longer needs to eat but comes in to drink, as they used to prolong their drinking after the meal, and he must still wash lest he put a piece of bread into his mouth; one who comes in to eat is known to be fastidious and is not suspected.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 20
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l21",
+            type: "statement",
+            label: "Rav Nachman bar Yitzchak: even to drink, for me",
+            text: "Rav Nachman bar Yitzchak said: and I, even to drink, they know that I am fastidious.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 22
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Temple purity standards",
-          "prayer/service prohibitions with bodily functions"
+          "Background from 29b: on the Mishnah's words 'this was the rule in the Temple', the Gemara said the feet are understood, because of drops of urine, but asked what the reason is for the hands; Rabbi Abba answered 'this says that it is a mitzva', and the amud opens with the rest of his sentence, 'to rub'.",
+          "Keriat shema: the recitation of the Shema, the subject of Rav Pappa's ruling and of the dispute of Rav Huna and Rav Chisda."
         ],
         misconceptions: [
           {
-            misconception: "Temple purity rules only concern major ritual impurity.",
-            correction: "Even minor hygiene matters like urine drops on legs have halachic significance in the Temple context."
-          }
-        ],
-        relatedSugyot: [
-          {
-            daf: "29b",
-            sugyaId: "yoma-029b-s01"
+            misconception: "The rule about rubbing off drops of urine is said here of priests in the Temple.",
+            correction: "Rabbi Ami speaks of any man (אסור לאדם): he may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim."
           },
           {
-            daf: "30a",
-            sugyaId: "yoma-030a-s02"
+            misconception: "Rav Pappa forbids Shema whenever there is any excrement in the body.",
+            correction: "The Gemara rejects that reading, since the Torah was not given to the ministering angels; the case is excrement visible when he sits and not visible when he stands."
+          },
+          {
+            misconception: "The baraita tells the diner to wash in view so as not to look more scrupulous than others.",
+            correction: "The reason is suspicion (מפני חשד); Rashi: so that people do not say he did not wash. Passing the jug to the guests makes known that he washed."
+          },
+          {
+            misconception: "Rav Chisda forbids washing outside even for one who comes in to eat.",
+            correction: "The reverse: Rav Chisda limits the baraita to one who comes in to drink; one who comes in to eat washes outside and enters, since it is known that he is fastidious."
           }
         ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Major ritual impurity (requires full purification) vs minor hygiene (brushing, washing) both matter in Temple context",
-            type: "contrast",
-            label: "Hygiene levels in Temple service"
+            item: "Excrement in its place: visible when he sits, not visible when he stands; the case in which Rav Pappa forbids Shema",
+            type: "contrast"
+          },
+          {
+            item: "Coming back to the meal: to drink, he washes at his place and returns the jug to the guests; to eat, he washes outside and enters (Rav Chisda)",
+            type: "contrast"
+          },
+          {
+            item: "Went out to urinate: one hand; spoke with his fellow and lingered: both hands",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What hygiene practice is considered a mitzva for Temple priests regarding their legs?",
-            answer: "Brushing residual drops of urine from the legs so they are not visible - maintaining physical cleanliness as part of Temple service dignity."
+            question: "Why does Rabbi Ami forbid a man to go out with drops of urine on his legs?",
+            answer: "Because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rashi: such a man's urine trickles and he cannot father children, so people would say his children are not his.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 3
+              }
+            ]
           },
           {
-            question: "Why does Rav Chisda say one should wash hands before meals only where others can see?",
-            answer: "To avoid appearing excessively pious - washing in a hidden place might suggest one considers oneself more scrupulous than others."
+            question: "Why can Rav Pappa's ruling be neither about excrement that is plainly visible nor about excrement that cannot be seen, and what case does the Gemara give?",
+            answer: "Visible excrement would make the ruling obvious, and excrement that is not visible cannot forbid Shema, since the Torah was not given to the ministering angels. The case is excrement visible when he sits and not visible when he stands.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 7
+              }
+            ]
+          },
+          {
+            question: "Why may the diner who lingered outside not wash his hands outside, and to whom does Rav Chisda limit this?",
+            answer: "Because of suspicion (Rashi: that people would say he did not wash). Rav Chisda: only to one who comes in to drink; one who comes in to eat washes outside, since it is known that he is fastidious.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 19
+              }
+            ]
           }
         ],
-        finalRuling: "Hygiene standards for Temple priests include brushing urine residue. Hand-washing before meals should be done where visible.",
-        difficulty: "intro",
+        finalRuling: "Rabbi Ami: a man may not go out with drops of urine on his legs. Rav Pappa, in the case the Gemara gives: with excrement in its place, visible when he sits and not when he stands, one may not recite Shema. The baraita, a halakha at a meal: one who went out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands, not outside, because of suspicion, but at his place, and returns the jug to the guests. Rav Chisda: this is only for one who comes in to drink; one who comes in to eat washes outside and enters.",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Temple hygiene",
-          "urine drops",
+          "urine-drops",
+          "kerut-shofkha",
+          "keriat-shema",
           "excrement",
-          "hand washing",
-          "Rav Pappa",
-          "Rav Chisda",
-          "Temple purity",
-          "public appearance"
+          "hand-washing",
+          "meal",
+          "suspicion"
         ],
         review: "reviewed"
       },
@@ -75690,21 +75918,22 @@ const DAF_CONTENT = {
           endVilnaLine: 35
         },
         display: {
-          title: "Already pure, still immerses: Ben Zoma and Rabbi Yehuda on the reminder immersion",
-          whats: "Mishna: any priest entering the Temple courtyard for service must immerse even if already pure. Ben Zoma says this is a biblical requirement; Rabbi Yehuda calls it a rabbinic precaution to reinforce awareness of purity.",
-          hint: "The immersion before Temple service is not about purification (since the priest is already pure) but about preparation and intentionality - the disagreement is whether this is biblical or rabbinic in source."
+          title: "Immersion even for the pure: ben Zoma's a fortiori and Rabbi Yehuda's reminder of old impurity",
+          whats: "Mishnah: no one enters the courtyard for the service, even if pure, until he immerses. The High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva, except this one alone; they spread a linen sheet between him and the people. Gemara: they asked ben Zoma why this immersion is needed. He answered a fortiori: if one who moves from sacred to sacred, from a place punished by karet to a place punished by karet, requires immersion, one who moves from ordinary to sacred, from a place not punished by karet to one that is, surely does. Rabbi Yehuda: it is a serekh tevila, so that he remembers an old impurity he has and withdraws. The Gemara asks in what they disagree, and the amud ends with the question.",
+          hint: "If a person is already pure, why must he immerse before entering the courtyard for the service?"
         },
         learning: {
-          learnerQuestion: "If a priest is already ritually pure, why does the Mishna still require him to immerse before Temple service, and is that requirement biblical or rabbinic?",
-          coreTension: "The Mishna states flatly that no one enters the Temple courtyard for service without immersing, even if already pure - a requirement that cannot be purifying anyone, since the entrant is pure to begin with. Ben Zoma derives the requirement from the verse about the High Priest's Yom Kippur immersion, treating it as biblical and applying broadly to all Temple-service immersions; Rabbi Yehuda holds instead that it is only a rabbinic precaution, a 'reminder immersion' meant to make a priest consciously aware of his purity status before serving.",
-          coreMove: "Having laid out the two positions, the Gemara asks the natural follow-up: what practical halachic difference actually flows from calling the immersion biblical versus rabbinic, since either way every priest currently immerses before service?",
+          learnerQuestion: "Why must even a pure person immerse before entering the courtyard for the service, and how do ben Zoma and Rabbi Yehuda explain it?",
+          coreTension: "The Mishnah requires immersion before entering the courtyard for the service even of one who is pure, so the immersion is not removing an impurity he is known to have. They asked ben Zoma why this immersion is needed.",
+          coreMove: "Ben Zoma argues a fortiori: if moving from sacred to sacred, from one place punished by karet to another, requires immersion (Rashi: the High Priest between his five services on Yom Kippur, which go from outside to inside and back), moving from ordinary to sacred, from a place not punished by karet to one that is, surely does. Rabbi Yehuda gives another reason: it is a serekh tevila, so that he remembers an old impurity he has and withdraws (Rashi: there is no Torah obligation here).",
+          resolution: "Not resolved on this amud: the Gemara asks in what ben Zoma and Rabbi Yehuda disagree, and the amud ends with the question; the discussion continues on the next amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "An immersion can function as ritual preparation and intentionality rather than purification - Ben Zoma and Rabbi Yehuda agree on the practice but disagree on whether it is a biblical mandate or a rabbinic reminder."
+            type: "conceptual",
+            text: "The immersion of one who is pure gets two reasons: ben Zoma's a fortiori from the immersion of one who moves from sacred to sacred, and Rabbi Yehuda's serekh tevila, which brings him to remember an old impurity and withdraw."
           },
-          ahaMoment: "The immersion isn't a purification - it's a consciousness-raising act. Even a pure priest must go through a physical act that says 'I am entering the realm of the sacred.' Ben Zoma finds a biblical basis; R. Yehuda says it's good practice.",
-          learningBlocker: "The Gemara raises the practical-difference question between Ben Zoma's and Rabbi Yehuda's positions but does not answer it within this sugya - the resolution is deferred to the following daf.",
-          memoryAnchor: "Immersion before Temple = not about purity, about intentionality. Like putting on a uniform - you're already qualified, but the ritual act marks the transition."
+          ahaMoment: "On Rabbi Yehuda's reason the immersion works through memory: going down to immerse brings to mind an impurity he had forgotten, and then, Rashi says, he stays out of the courtyard that day until his sun sets after the immersion.",
+          learningBlocker: "Learners take Rabbi Yehuda to mean that the immersion reminds the priest that he is pure. He says the opposite: it is so that he remembers an old impurity he has (טומאה ישנה שבידו) and withdraws.",
+          memoryAnchor: "Ben Zoma: sacred to sacred needs it, so ordinary to sacred surely does. Rabbi Yehuda: immerse, remember, withdraw."
         },
         lines: [
           { id: "yoma-030a-l22", kind: "mishna", he: "מַתְנִי׳\nאֵין אָדָם נִכְנָס לָעֲזָרָה לַעֲבוֹדָה אֲפִילּוּ טָהוֹר\nעַד שֶׁיִּטְבּוֹל. חָמֵשׁ טְבִילוֹת וַעֲשָׂרָה קִדּוּשִׁין\nטוֹבֵל כֹּהֵן גָּדוֹל וּמְקַדֵּשׁ בּוֹ בַּיּוֹם, וְכוּלָּן בַּקֹּדֶשׁ עַל\nבֵּית הַפַּרְוָה, חוּץ מִזּוֹ בִּלְבַד. פֵּרְסוּ סָדִין שֶׁל\nבּוּץ בֵּינוֹ לְבֵין הָעָם (קִידֵּשׁ יָדָיו וְרַגְלָיו).",
@@ -75724,120 +75953,281 @@ const DAF_CONTENT = {
           {
             id: "yoma-030a-l22",
             type: "ruling",
-            label: "Mishna: immerse before Temple service",
-            text: "No one enters the Temple courtyard for service without immersing, even if already pure.",
+            label: "Mishnah: immersion even for one who is pure",
+            text: "No one enters the courtyard for the service, even if pure, until he immerses. Rashi: 'for the service' is not precise, for a person does not enter the courtyard at all until he immerses, and the reason is explained in the Gemara.",
             sourceRefs: [
-              "Yoma.30a.6"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 24
+              }
             ]
           },
           {
             id: "yoma-030a-l24",
-            type: "question",
-            label: "Ben Zoma's derivation",
-            text: "Ben Zoma: how do we know pure people must immerse? He derives it from the High Priest's immersion verse - all Temple immersions share the same character.",
+            type: "ruling",
+            label: "Five immersions and ten sanctifications, all on the Beit HaParva except this one",
+            text: "The High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva, except this one alone. Rashi: the Gemara derives the five; Beit HaParva means the roof of its chamber; the exception is the first immersion, which is not an obligation of Yom Kippur, since it occurs every day, while of the Yom Kippur immersions it is written 'in a sacred place' in the passage of Acharei Mot.",
             sourceRefs: [
-              "Yoma.30a.7"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l26",
+            type: "action",
+            label: "A linen sheet between him and the people",
+            text: "They spread a sheet of linen (butz) between him and the people. The words 'he sanctified his hands and feet' that follow stand in parentheses in the print.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 27
+              }
             ]
           },
           {
             id: "yoma-030a-l28",
-            type: "claim",
-            label: "R. Yehuda: rabbinic reminder immersion",
-            text: "Rabbi Yehuda disagrees: this is not a biblical obligation but a rabbinic precaution - an 'ancillary immersion' to remind priests that they are already pure.",
+            type: "question",
+            label: "They asked ben Zoma: this immersion, why?",
+            text: "Gemara: they asked ben Zoma why this immersion is needed. Rashi: the immersion of every morning; why is it needed for one who is pure?",
             sourceRefs: [
-              "Yoma.30a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 28
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l29",
+            type: "answer",
+            label: "Ben Zoma's a fortiori",
+            text: "Ben Zoma: if one who moves from sacred to sacred, and from a place punished by karet to a place punished by karet, requires immersion, then one who moves from ordinary to sacred, and from a place not punished by karet to a place punished by karet, is it not right that he requires immersion? Rashi: the first is the High Priest in the five services of Yom Kippur, going from outside to inside and from inside to outside; both places are sacred, one who enters either impure is liable to karet, and he immerses between one service and the next, as derived later in the chapter (32a); the second is one who comes from his home to the courtyard.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 33
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l33",
+            type: "dispute",
+            label: "Rabbi Yehuda: a serekh tevila, to recall an old impurity",
+            text: "Rabbi Yehuda says: it is a serekh tevila, so that he will remember an old impurity that he has and withdraw. Rashi: there is no Torah obligation here, only an attachment to the name 'immersion', so that it comes to his mind that immersion is only for the impure; he remembers an impurity he had forgotten and refrains from coming to the courtyard that day until his sun sets after the immersion, and does not serve that day.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l33",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l33",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l33",
+                vilnaLine: 35
+              }
             ]
           },
           {
             id: "yoma-030a-l35",
             type: "question",
-            label: "Practical difference between their views",
-            text: "The Gemara asks: what practical halachic difference follows from whether the immersion is biblical (Ben Zoma) or rabbinic (R. Yehuda)?",
+            label: "In what do they disagree?",
+            text: "The Gemara asks: in what do ben Zoma and Rabbi Yehuda disagree? The amud ends with this question, and the next amud's first word is printed below it as the catchword; the discussion continues on the next amud.",
             sourceRefs: [
-              "Yoma.30a.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l35",
+                vilnaLine: 35
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tevila (immersion)",
-          "mikveh",
-          "Temple entry requirements",
-          "High Priest's Yom Kippur immersions"
+          "Karet: the penalty Rashi here names for one who enters the sacred places while impure.",
+          "On Yom Kippur the High Priest performs the day's services; Rashi here: five services that go from outside to inside and from inside to outside."
         ],
         misconceptions: [
           {
-            misconception: "The immersion before Temple service purifies the priest.",
-            correction: "The priest is already pure; the immersion is about preparation and intentionality, not purification."
+            misconception: "Rabbi Yehuda says the immersion reminds the priest that he is pure.",
+            correction: "He says it is so that he will remember an old impurity that he has and withdraw (כדי שיזכור טומאה ישנה שבידו ויפרוש)."
           },
           {
-            misconception: "This immersion is clearly biblical according to all opinions.",
-            correction: "Ben Zoma and Rabbi Yehuda dispute whether it is biblical or only rabbinic."
+            misconception: "Ben Zoma derives the immersion from a verse about the High Priest.",
+            correction: "Ben Zoma gives an a fortiori argument: if moving from sacred to sacred requires immersion, moving from ordinary to sacred surely does. Rashi identifies the first case as the High Priest between his Yom Kippur services."
+          },
+          {
+            misconception: "All five immersions of the High Priest on that day are on the Beit HaParva.",
+            correction: "The Mishnah excepts 'this one', which Rashi identifies as the first: it is not an obligation of Yom Kippur, since it occurs every day."
           }
         ],
         relatedSugyot: [
           {
             daf: "30b",
             sugyaId: "yoma-030b-s01"
-          },
-          {
-            daf: "31a",
-            sugyaId: "yoma-031a-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Ben Zoma: biblical source in High Priest verse. R. Yehuda: rabbinic reminder to reinforce purity consciousness.",
-            type: "contrast",
-            label: "Biblical vs rabbinic immersion"
+            item: "Ben Zoma's a fortiori: sacred to sacred, karet place to karet place, requires immersion; so ordinary to sacred, non-karet place to karet place, surely does",
+            type: "relationship"
           },
           {
-            item: "Priest (already pure) immerses - dries - dresses in sacred garments - sanctifies hands and feet - enters for service",
-            type: "sequence",
-            label: "Temple entry process"
+            item: "Two reasons for the immersion of one who is pure: ben Zoma's a fortiori and Rabbi Yehuda's serekh tevila to recall an old impurity",
+            type: "contrast"
+          },
+          {
+            item: "The High Priest on that day: five immersions and ten sanctifications on the Beit HaParva, except the first (Rashi); a linen sheet spread between him and the people",
+            type: "place"
           }
         ],
         quizSeeds: [
           {
-            question: "According to Rabbi Yehuda, why does a ritually pure priest need to immerse before Temple service?",
-            answer: "It is a rabbinic precaution - a 'reminder immersion' to ensure the priest is consciously aware of his pure status before entering divine service."
+            question: "What two moves does ben Zoma compare in his a fortiori argument?",
+            answer: "Moving from sacred to sacred, from a place punished by karet to another such place, which requires immersion (Rashi: the High Priest between his Yom Kippur services); and moving from ordinary to sacred, from a place not punished by karet to one that is, which surely does.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 31
+              }
+            ]
           },
           {
-            question: "What is Ben Zoma's position on the pre-service immersion requirement?",
-            answer: "Ben Zoma holds it is biblically mandated, deriving it from the verse about the High Priest's immersion which applies to all Temple service immersions."
+            question: "According to Rabbi Yehuda, what is the immersion of one who is pure for?",
+            answer: "It is a serekh tevila, so that he will remember an old impurity that he has and withdraw. Rashi: there is no Torah obligation here.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l33",
+                vilnaLine: 34
+              }
+            ]
+          },
+          {
+            question: "Which of the High Priest's immersions is not on the Beit HaParva, and why, according to Rashi?",
+            answer: "The first. Rashi: it is not an obligation of Yom Kippur, since it occurs every day; of the Yom Kippur immersions it is written 'in a sacred place'.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 26
+              }
+            ]
           }
         ],
-        finalRuling: "All agree that immersion is required before Temple service even for a pure priest. Ben Zoma says it is biblical; R. Yehuda says it is rabbinic. Practical implications are explored on 30b.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Temple immersion",
-          "tevila",
-          "Ben Zoma",
-          "R. Yehuda",
-          "biblical vs rabbinic",
-          "purity preparation",
-          "Temple entry requirement"
+          "immersion",
+          "temple-courtyard",
+          "high-priest",
+          "beit-haparva",
+          "kal-vachomer",
+          "ben-zoma",
+          "rabbi-yehuda",
+          "old-impurity"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
+        he: "כְּרוּת שׇׁפְכָה",
+        translit: "kerut shofkha",
+        en: "One whose member is severed. Rashi: his urine trickles rather than flowing in a stream, and he cannot father children."
+      },
+      {
+        he: "מַמְזֵרִים",
+        translit: "mamzerim",
+        en: "The rumor Rabbi Ami fears about the children of a man seen with drops of urine on his legs; Rashi: people would say his children are not his."
+      },
+      {
+        he: "זוּהֲמָא",
+        translit: "zuhama",
+        en: "Filth, foulness. In its place it is great, not in its place it is not great; Rashi: in its place it is warm and its smell has not dispersed."
+      },
+      {
+        he: "טָפִיחַ",
+        translit: "tefiach",
+        en: "Rashi, citing the Tosefta of Berachot: a jug from which water is poured over the hands; it is passed to the guests at the meal."
+      },
+      {
+        he: "אֲנִינָא דַּעְתֵּיהּ",
+        translit: "anina da'atei",
+        en: "He is fastidious. Rav Chisda says it is known of one who comes in to eat; Rav Nachman bar Yitzchak says it of himself."
+      },
+      {
         he: "טְבִילָה",
         translit: "tevila",
-        en: "Immersion; ritual immersion in a mikveh, required before Temple service even for a ritually pure person."
+        en: "Immersion. The Mishnah requires it of anyone entering the courtyard for the service, even if pure."
       },
       {
-        he: "בֶּן זוֹמָא",
-        translit: "Ben Zoma",
-        en: "A tanna who holds that the Temple immersion requirement is biblical in origin."
+        he: "בֵּית הַפַּרְוָה",
+        translit: "Beit HaParva",
+        en: "The place of the High Priest's immersions on that day, all but one (Rashi: all but the first); Rashi: on the roof of the chamber of Beit HaParva."
       },
       {
-        he: "קִדּוּשׁ יָדַיִם וְרַגְלַיִם",
-        translit: "kiddush yadayim veraglayim",
-        en: "Sanctification of hands and feet; the priestly washing required before Temple service."
+        he: "סֶרֶךְ טְבִילָה",
+        translit: "serekh tevila",
+        en: "Rabbi Yehuda's term for the immersion of one who is pure. Rashi: no Torah obligation, but attaching to the name 'immersion', so that he remembers an old impurity and refrains from serving."
       }
     ],
     rashiLines: [
