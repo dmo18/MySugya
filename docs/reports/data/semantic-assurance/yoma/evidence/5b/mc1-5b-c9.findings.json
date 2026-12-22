@@ -1,0 +1,368 @@
+{
+ "reviewId": "mc1-5b-c9",
+ "daf": "5b",
+ "pageReading": "Lines 1-2: end of a question begun on 5a: what is written in this passage is understood, but from where is what is not written in it indispensable? 2-3 Rav Nachman bar Yitzchak: petach, petach. 3-4 Rav Mesharshiya: ushmartem et mishmeret Hashem. 4-5 Rav Ashi: ki chen tzuveiti. 5-9 baraita glossing three phrases (Rashi: verses of the eighth day). 9-12 R. Yosei bar Chanina: trousers are not in the passage; ve-zeh hadavar brings in trousers and the tenth of an ephah. 12-15 Gemara: trousers are in the garments passage; the tenth of an ephah comes from zeh, zeh. 15-18 R. Yochanan in the name of R. Shimon ben Yochai: even reading the passage is indispensable. 19-22 Gemara: how did he dress them; the past and the future are both rejected as the point; it is to explain the verses. 23-25 dispute of the sons of R. Chiya and R. Yochanan: Aaron then sons, or at once. 25-28 Abaye: tunic and mitre agreed, belt disputed. 28-31 verses for each view. 31-33 challenge to the at-once view, left open. 34 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב נחמן בר יצחק יליף פתח פתח"
+   },
+   "problem": "The gezerah shavah 'petach' - 'petach' is Rav Nachman bar Yitzchak's, not R. Yochanan's. The page summary, the glossary, the step's own source note and the shown English all name Rav Nachman bar Yitzchak.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "א\"ר יוחנן משום ר\"ש בן יוחאי"
+   },
+   "problem": "The teaching that even the reading of the passage is indispensable is said by R. Yochanan in the name of R. Shimon ben Yochai, not by Rav Nachman bar Yitzchak.",
+   "fix": "R. Yochanan (in the name of R. Shimon ben Yochai)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "להביא המכנסים ועשירית האיפה"
+   },
+   "problem": "R. Yosei bar Chanina includes two items, the trousers and the tenth of the ephah, not three. The same fields then list only two.",
+   "fix": "two items"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "links three passages through a shared word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אתיא זה זה מוזה קרבן אהרן ובניו"
+   },
+   "problem": "A gezerah shavah links two passages through a shared word, as both uses on this amud show and as the glossary entry says.",
+   "fix": "links two passages through a shared word"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב נחמן בר יצחק יליף פתח פתח"
+   },
+   "problem": "Nothing on the amud mentions the Rambam or later practice, and three different sources are listed, so there is no single 'this view'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רב אשי אמר כי כן צויתי עכובא"
+   },
+   "problem": "The lines give three amoraic derivations and no halachic conclusion. The field presents the write-up's own takeaway as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "Rashi locates these phrases in the Mishnahs of the eighth day.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דיום השמיני דכתיב במנחה (ויקרא י)"
+   },
+   "problem": "Rashi locates the phrases in verses (Leviticus 10) about the eighth day, not in Mishnahs.",
+   "fix": "Rashi locates these phrases in the verses of the eighth day."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "כיצד הלבישן כיצד הלבישן מאי דהוה הוה"
+   },
+   "problem": "The opening question is the anonymous Gemara's. Abaye first speaks on line 25.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "also accepts reading it as a question about the future",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "לעתיד לבוא נמי לכשיבואו אהרן ובניו ומשה עמהם"
+   },
+   "problem": "The Gemara rejects the reading about the future too, since Moses will be with them; it does not accept it.",
+   "fix": "also rejects reading it as a question about the future"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "'kachah' is not written as an dispensable condition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כתיב ככה לעיכובא"
+   },
+   "problem": "לעיכובא means indispensability; the English says the opposite.",
+   "fix": "'kachah' is not written to mark indispensability"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "'Ka'asher tzivah Hashem' - and not on my own do I say [this]: rely on the [divine] word and eat it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "לאכול המנחה הוזקק לומר כי כן צויתי"
+   },
+   "problem": "This English belongs to entry 49. The line here says he needed to say 'for so I was commanded'.",
+   "fix": "to eat the meal-offering, he needed to say 'for so I was commanded':"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "to eat the meal-offering, he needed to say 'for so I was commanded':",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "כאשר צוה ה' ולא מאלי אני אומר. היו סומכין"
+   },
+   "problem": "This English belongs to entry 44. The line here explains 'as the Lord commanded, and not on my own do I say it': rely on the divine word and eat it.",
+   "fix": "'Ka'asher tzivah Hashem' - and not on my own do I say [this]: rely on the [divine] word and eat it"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "Everyone disagrees that Aaron [was dressed] and afterward his sons",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "כולי עלמא לא פליגי דאהרן"
+   },
+   "problem": "לא פליגי means that they do not disagree; the English says the opposite.",
+   "fix": "Everyone agrees that Aaron [was dressed] and afterward his sons"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[68].links"
+   ],
+   "severity": "S3",
+   "rule": "P14 (catchword row)",
+   "quote": "'He said' - the printed catchword",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "אמר"
+   },
+   "problem": "The Rashi catchword is shown under l25. By P14 it belongs under the Gemara catchword row, l34. The English already says it is only a catchword, so little can be learned wrongly.",
+   "fix": "Link to yoma-005b-l34.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-005b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss at odds with Rashi",
+   "quote": "In the context of the implementation of the inauguration, three variations of the phrase appear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ולאו ניהו ההוא קרא דענינא דמלואים"
+   },
+   "problem": "The gloss places the three verses in the inauguration passage; Rashi says they are of the eighth day and not of the inauguration passage. The cited verses (Leviticus 10) are right.",
+   "fix": "In the context of the eighth day, following the inauguration, three variations of the phrase appear",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-005b-l25].en"
+   ],
+   "severity": "S3",
+   "rule": "inaccurate gloss",
+   "quote": "subsequently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דכתיב וחגרת אותם"
+   },
+   "problem": "The added word suggests that Exodus 29:9 comes after the Leviticus verses. It is the earlier command passage, and the Hebrew says only 'as it is written'.",
+   "fix": "Omit 'subsequently'."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "granted for a matter written in this section",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "תינח כל מילתא"
+   },
+   "problem": "The word 'granted' (teinach) stands only at the foot of 5a; the summary marks the question as carried over, the other fields do not. The contrast itself is clear from line 1.",
+   "fix": "Mark the opening as continued from 5a.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 260,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Whether requiresUnderstanding id yoma-005a-s02 is the right topic: the packet does not show topic ids of 5a.",
+  "Printed line breaks and Hebrew letters against a scan of the page: not in the packet.",
+  "Verse citations were checked from knowledge of the verses, since no Bible text is in the packet."
+ ]
+}
