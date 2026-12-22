@@ -1,16 +1,16 @@
 {
  "schemaVersion": "1.1",
- "standardVersion": "1.1",
+ "standardVersion": "1.2",
  "module": "yoma",
  "daf": "5b",
- "candidateFingerprint": "efcc0e458159bb7f60869be2410d6f81b5fe7e1d04abafe4112cd4ae6a303b96",
+ "candidateFingerprint": "1da20f75b4b3bc1be71c766757e17ef448f503049511fb85e5d918b438c1bf2b",
  "layerFingerprints": {
   "writeup": "986f2916038201c56d55345031d1d93a64caf4a2b17bf8aebeb2ebe3d3a79997",
-  "rashiEn": "281a12e6d0575184665f53f3d3ac93af9aba2dfa3997d696dc1f220615f23750",
+  "rashiEn": "8e00083925ed08c3aac5d1251c21835979d8be524f15981400bc40b8d3601fba",
   "rashiLink": "26e2be754f29fc8872a70a7614f6799825971220f18bafb1f7d271c7b5c2c783",
   "segmentEn": "b24bb23a6f8f608258c3852329aa14fdfb5eee49c1104274182b116b31ed73d5",
   "layout": "fd1765a3d63887a6db447f59b5ebd87dd507e1edb4c292693dd0014a49bc88b5",
-  "rashiHe": "74b3f3eca35664bf0827a197407f864ba90722b22f677c1e1872179037a053f2"
+  "rashiHe": "46d7a48a451e8dd2a5e4505386a56bf916e6b3dde000a1caf5f55f57608f6611"
  },
  "reviews": [
   {
@@ -204,10 +204,56 @@
    }
   },
   {
-   "reviewId": "mc1-5b-L2",
-   "contextId": "isolated-agent-folder-mc1-5b-L2",
+   "reviewId": "mc1-5b-c9",
+   "contextId": "a99ac9424f14c8c9e",
+   "role": "confirmation",
+   "candidateFingerprint": "1da20f75b4b3bc1be71c766757e17ef448f503049511fb85e5d918b438c1bf2b",
+   "reviewerModel": "opus",
+   "agentId": "a99ac9424f14c8c9e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "70d909f74bf31d19a33765dfced167d8f391ae32a8a201ee8f7bd80eea1f2068",
+    "handback": "2d0cc3ac8b1bced14793420d6c80680236f6333c37fbc9058207857e2d5d351e",
+    "key": "03e4b2996e08902961cedfc3ba8cd9f5ed7ef3fffce7638513b1c0c516e4fff2"
+   }
+  },
+  {
+   "reviewId": "mc1-5b-c10",
+   "contextId": "aa51ccaf7a9de8f8c",
+   "role": "confirmation",
+   "candidateFingerprint": "1da20f75b4b3bc1be71c766757e17ef448f503049511fb85e5d918b438c1bf2b",
+   "reviewerModel": "sonnet",
+   "agentId": "aa51ccaf7a9de8f8c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "69bc5fe1211b014770b4504d9acae939824d4407564fa436f658d785ec9d0ccf",
+    "handback": "5401ea9fb788c6d0646af744646332e11ad555fe1571ac4106da1f9714f3a1dc",
+    "key": "3299a69f206ecf8b1d89651575873b7d1e5de1bc90465f84fdb3d31fdeb29641"
+   }
+  },
+  {
+   "reviewId": "mc1-5b-l3",
+   "contextId": "a33cc899309b67d99",
    "role": "ledger",
-   "candidateFingerprint": "efcc0e458159bb7f60869be2410d6f81b5fe7e1d04abafe4112cd4ae6a303b96",
+   "candidateFingerprint": "1da20f75b4b3bc1be71c766757e17ef448f503049511fb85e5d918b438c1bf2b",
+   "reviewerModel": "sonnet",
+   "agentId": "a33cc899309b67d99",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -215,21 +261,23 @@
    "confirmed": {
     "S1": 0,
     "S2": 0,
-    "S3": 0
+    "S3": 1
    },
    "evidence": {
-    "ledger": "5a4325e19155f9b266aa2f7870eccb35a0b319c94402e891d2192370925de8c1"
+    "ledger": "f0164433ba9b0c4d5d2bfbb96281545205ce909e9afd823f759c06646f48cfef",
+    "handback": "da34d00aba0222f742145aead4a6efa722088a220f59e8c68525fa167b96b7b1"
    },
    "ledgerEntries": 182,
-   "ledgerClaims": 478,
+   "ledgerClaims": 427,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7c394fdad305eceebd182566a422c1c1c32bbc2472c41beec442a908e88cf356",
+ "adjudicationSha256": "29bd9ad868d0ae19d05eff67e1f9f0a107c07ecfebd74a751cff60eca574c37a",
+ "independentRulingsSha256": "581d115a436e2adac40302bcbfb8fe700ec8bdc6b34aabf638d02ed49ffd4e57",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 7
  },
  "leadFindingsBeforeRepair": [
   {
@@ -247,21 +295,23 @@
   }
  ],
  "limitations": [
-  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
-  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
-  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not opened."
  ],
  "notes": [
   "Four versions of the page went to reviewers, the most the stop rule allows: the page as found (mc1-5b-d1, mc1-5b-d2); a first repaired version with the catchword row (mc1-5b-c1, mc1-5b-c2); a second with the page-end wording repaired (mc1-5b-c3, mc1-5b-c4); and the final page, which differs from the third only in five Rashi helper English lines whose verse numbers were cut back to the chapter the print gives (mc1-5b-c5, mc1-5b-c6). Only the last two reviews count as clean reviews of the final page.",
   "The final page adds the printed catchword row (line 34), approved by the owner on 2026-12-13.",
   "The ledger was written by auditor mc1-5b-L2 for the third version. It carries over the entries of an earlier ledger whose field text did not change; that auditor was told to treat them as unverified, re-read each against the Hebrew and corrected eight quotes, and wrote the seven changed entries from scratch. For the final page the ledger was rebuilt by program from a fresh template: every write-up field is identical to the third version, so every entry carried over unchanged, and the program check was run again on the final page.",
   "This record replaces the one withdrawn on 2026-12-16 ahead of a correction to the Rashi Hebrew: Rashi line 56 (vav to mi-vav) and line 62 (vegomer written out as the print has it), corrected to the wording of the Vilna print, which was read on a photograph of the page and on a typeset page and confirmed by an independent reader. The owner approved the correction on a decision card on 2026-12-16. Sefaria keeps the old reading, so the difference is recorded in verification/yoma/rashi_differences.json. No write-up field, link or line range changed. Two new blind reviewers (mc1-5b-c7, mc1-5b-c8) read freshly seeded packets of the corrected page; the packet they read equals the packet the page builds now. All earlier reviews are listed as discovery, since they read an earlier version. 5 versions of this page have gone to reviewers. That is one more than the stop rule's four; the owner approved the fifth round for this page on the same card. No further version of this page may go to reviewers without the owner. The earlier record is kept beside the evidence as a withdrawn copy.",
-  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged."
+  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged.",
+  "The final version corrects the Hebrew of Rashi 62 to the Vilna print (וגמר to וגו', approved by the owner on card cmsg_01S9Qp6SdGLURg9CpaL7vX2KPuVFypi48ZeEUjoDojFyE6; it reverses the change of 2026-12-16) and rewords the helper English of Rashi 37 and 62, two logged S3s. Measured under standard 1.2 with mc1-5b-c9 (opus) and mc1-5b-c10 (sonnet), ledger mc1-5b-l3, independent mc1-5b-i1. The ledger audit of the previous version (mc1-5b-L2, standard 1.1) kept no hand-back and is not listed; it stays in the withdrawn record in git history.",
+  "The Rashi and Gemara Hebrew of this page was compared letter by letter with two scans of the Vilna print on 2026-12-22 (docs/printed-page-check.md)."
  ],
- "roundLimitWaiver": "The owner approved a fifth review round for this page on 2026-12-16, on the decision card 'Correct six Rashi words to match the Vilna print and re-measure five pages?' (option 'Fix all six now'), whose text said that page 5b had used its limit of four rounds and that the yes also allows a fifth there.",
- "withdrawn": {
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KAQe6jUGyUQ5pnfWGBgyieo",
   "date": "2026-12-22",
-  "reason": "The Hebrew of Rashi line 62 is not what the Vilna print has (וגמר for וגו'). The owner approved correcting it on card cmsg_01S9Qp6SdGLURg9CpaL7vX2KPuVFypi48ZeEUjoDojFyE6. The page has been measured again on the corrected text under standard 1.2, and the new record lands with the correction."
+  "reason": "The owner chose 'Yes, allow both' on the card 'Allow one extra review round on pages 5b and 26b?', which said that the approved Hebrew corrections sent 5b past the limit of four review rounds and that this is its sixth. The earlier waiver of 2026-12-16 (option 'Fix all six now') covered the fifth."
  }
 }

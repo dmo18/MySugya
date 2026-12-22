@@ -1,0 +1,328 @@
+{
+ "reviewId": "mc1-77b-c2",
+ "daf": "77b",
+ "pageReading": "L1-6: 'if you afflict' is from relations, 'and if you take' from rivals; two proposals that both mean rivals (the 'and' on L2-3; own rivals and rivals from elsewhere, rejected by word order L5-6). L6-9: Rav Pappa asks Abaye from 'he lay with her and afflicted her'; Abaye: from other relations. L9-13: baraita on bathing and anointing part of the body, with exceptions. L13-16: school of Menashe, RSBG: a woman rinses one hand; Shammai and two hands; Abaye: Shivta. L16-17: baraita on crossing water to greet. L17-20: teacher to student, Rav Yitzchak bar bar Chana, Rav Ashi reverses. L20-22: Rava and fruit guards, Abaye's baraita. L22-26: Rav Yosef and Bei Tarbu, two versions. L26-31: Rami bar Pappa; hand under the hem. L31-35: Rav Yosef objects from Ezekiel 47; Abaye: a river differs. L35-39: no swimming, small or large boat. L39-41: R. Yehuda ben Pazi, Angel of Death. L41-44: R. Pinchas in Rav Huna's name on the spring; R. Eliezer ben Yaakov begins. L45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].quizSeeds[2].answer",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].glossary[0].en",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye then objects to Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "א\"ל רב פפא לאביי"
+   },
+   "problem": "Rav Pappa asks Abaye and Abaye answers; the whole topic has the two sages exchanged.",
+   "fix": "Rav Pappa objects to Abaye, and Abaye answers that there he afflicted her from other relations (change every listed field)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is permitted to bathe part of his body like all of his body",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אסור לרחוץ מקצת גופו"
+   },
+   "problem": "The baraita says bathing part of the body is forbidden like all of it.",
+   "fix": "It is forbidden to bathe part of his body like all of his body."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "איכא דאמרי שרא להו למיתי"
+   },
+   "problem": "There are only two versions about Bei Tarbu: the first and the one introduced by 'some say'.",
+   "fix": "two versions"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "From which three expressions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "כתיב הכא בל תלך בו אני שיט וכתיב התם"
+   },
+   "problem": "R. Yehuda ben Pazi compares two expressions (shayit here, mishut there), as the answer itself lists.",
+   "fix": "From which two expressions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אם תענה מתשמיש ואם תקח מצרות"
+   },
+   "problem": "The topic is verse analysis; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מעין היוצא מבית קדשי הקדשים"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "both halves of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "וצי אדיר לא יעברנו"
+   },
+   "problem": "What Rav Yosef translates is a verse (Isaiah 33:21), not a Mishnah.",
+   "fix": "Rav Yosef's translation covers both halves of the verse."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'And he measured a thousand' - the angel showed Ezekiel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ואם תקח כתיב"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'and if you take is written, and this is the meaning: but say'.",
+   "fix": "'and if you take' is written. And this is the meaning: but say"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and if you take' is written. And this is the meaning: but say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "וימד אלף. המלאך הראה ליחזקאל"
+   },
+   "problem": "The English belongs to another Rashi line; this line is on the measuring of a thousand cubits.",
+   "fix": "'And he measured a thousand' - the angel showed Ezekiel"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'in the future' - the next year they would not come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מילתא אחריתי היא"
+   },
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "it is a separate matter. 'but say both"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "so it is a separate matter. 'but say both'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "לשנה אחרת לא יבואו"
+   },
+   "problem": "The English belongs to another Rashi line.",
+   "fix": "'in the future' - the next year they would not come"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "it is permitted to cross above the waist",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "אסור לעבור למעלה ממתנים"
+   },
+   "problem": "Rashi says it is forbidden to cross above the waist.",
+   "fix": "it is forbidden to cross above the waist"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l06].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "meaning he slept with her in an unnatural way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "עליה שלא כדרכה וקשיא לי"
+   },
+   "problem": "Rashi's explanation is that he did not come to her when she desired him; he reports the 'unnatural way' reading only to reject it as difficult.",
+   "fix": "meaning he withheld relations from her when she desired him (Rashi)"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "added speaker",
+   "quote": "He said to him:",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-077b-l22",
+    "quote": "כדי שלא תהא"
+   },
+   "problem": "The Hebrew names no new speaker before 'so that you not', and its second person does not read as Rav Yosef's own reply.",
+   "fix": "Drop 'He said to him'.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "This prevented the children from eating during all of Yom Kippur.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-077b-l14",
+    "quote": "שלא רצה להאכיל"
+   },
+   "problem": "Neither the Gemara nor Rashi says the children went without food all day.",
+   "fix": "Delete the sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse texts and chapter numbers were checked from memory only, since the packet holds no verse text.",
+  "The printed page beyond the packet was not consulted."
+ ]
+}

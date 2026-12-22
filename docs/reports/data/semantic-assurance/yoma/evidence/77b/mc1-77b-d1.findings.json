@@ -1,0 +1,965 @@
+{
+ "reviewId": "mc1-77b-d1",
+ "daf": "77b",
+ "pageReading": "Lines 1-9: continuing from the foot of 77a (how do we know that refraining from marital relations is called affliction), the Gemara expounds Laban's words to Jacob: 'if you afflict' means withholding relations, 'and if you take' means rival wives. Suggestion that both mean rivals is rejected: 'and if' is written (1-3). Second suggestion, one for his own rivals (Bilhah and Zilpah, Rashi) and one for outside rivals, is rejected from the order of the clauses (3-6). Rav Pappa to Abaye: relations themselves are called affliction (Shechem). Abaye: there he afflicted her from other relations; Rashi explains withholding, and questions the 'unnatural' reading (6-9). Lines 9-13: baraita, washing or oiling part of the body is forbidden like all of it, except dirt, illness, scabs. 13-14: school of Menashe, Rabban Shimon ben Gamliel: a woman rinses one hand and gives bread to a child. 14-16: Shammai would not feed with one hand, they decreed two; Abaye: because of Shivta. 16-17: baraita, one going to greet father, teacher or a greater person crosses up to his neck. 17-20: teacher to student? Ze'iri report, and Rav Ashi's opposite version. 20-22: Rava permits guarding fruit; Abaye brings a baraita. 22-26: Rav Yosef and Bei Tarbu, two versions about the return. 26-31: Rav Yehuda quotes Rav and Shmuel (or Rav Shmuel bar Rav Yehuda cites a taught source): cross without taking the hand out from under the hem. 31-35: Rav Yosef objects from Ezekiel's depths, ankles, knees, waist, then uncrossable; Abaye: a rushing river is different. 35-39: that river cannot be crossed by swimming, small boat or large ship, as Rav Yosef translates. 39-41: Rabbi Yehuda ben Pazi, not even the Angel of Death. 41-45: Rabbi Pinechas in the name of Rav Huna of Tzippori on the widening spring, from antennae to warp, woof and small jug mouth; the Mishnah of Rabbi Eliezer ben Ya'akov begins and is cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אם תענה מתשמיש ואם תקח מצרות"
+   },
+   "problem": "The Gemara reads two clauses as two afflictions: 'if you afflict' and 'and if you take'. The write-up says three, while step 1 itself lists only two and the summary says two.",
+   "fix": "two clauses / two distinct afflictions / two separate concerns"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and direction",
+   "quote": "Jacob's complaint about Laban's treatment of his daughters",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "אם תענה את בנותי"
+   },
+   "problem": "The verse is Laban's warning to Jacob not to afflict Laban's daughters (Rashi: he made him swear). It is not Jacob's complaint, Laban did not afflict them ('Laban afflicted daughters' in the memory anchor), and it is not a household dispute.",
+   "fix": "How does Laban's warning to Jacob, 'if you shall afflict my daughters', show that withholding marital relations is called affliction? Anchor: 'Laban warned Jacob: do not afflict my daughters.'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim the page does not make",
+   "quote": "including fasting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אם תענה מתשמיש"
+   },
+   "problem": "The passage derives only that withholding marital relations is called affliction. It says nothing about fasting or food, and does not prove a broad category that includes fasting.",
+   "fix": "The Gemara uses the verse to show that withholding marital relations is called affliction."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Withholding marital relations, not the taking of rival wives, is the affliction the Torah means when it commands Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "הא תשמיש גופה איקרי ענוי"
+   },
+   "problem": "The topic is a purely analytical derivation about the word 'affliction'. No line states a ruling, so the bottom line must be empty. It also adds 'forced', which is not on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, contradicts Rashi's reading",
+   "quote": "unnatural",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "מביאות אחרות שהיתה מתאוה לו ולא בא עליה"
+   },
+   "problem": "Rashi explains Abaye's answer as withholding: she desired him and he did not come to her. Rashi cites the 'unnatural relations' reading only as something he heard, and rejects it (lines 26 to 31). The write-up gives the rejected reading as Abaye's own words, and adds that such relations are painful and ordinary ones a pleasure, which the page does not say.",
+   "fix": "Abaye answers: there, he afflicted her by withholding other relations from her (Rashi). Another explanation, which Rashi questions, is that he came to her in an unnatural way.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "Speaker, same-screen contradiction (compare P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רב פפא לאביי"
+   },
+   "problem": "The step is Rav Pappa's objection and Abaye's reply, as its own label and text say; the speaker is given as the Gemara.",
+   "fix": "Rav Pappa and Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "washing part of the body for pleasure is still permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אסור לרחוץ מקצת גופו ככל גופו"
+   },
+   "problem": "The baraita forbids washing even part of the body. The sentence says it is permitted.",
+   "fix": "washing part of the body for pleasure is still forbidden"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "תנא דבי מנשה רשב\"ג אומר"
+   },
+   "problem": "This is a baraita taught by the school of Menashe in the name of Rabban Shimon ben Gamliel, not a Mishnah.",
+   "fix": "Rabban Shimon ben Gamliel (baraita of the school of Menashe)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "אמרו עליו על שמאי הזקן"
+   },
+   "problem": "The report about Shammai is introduced by 'they said about him' and its reason is given by Abaye, an amora. Neither is a Mishnah.",
+   "fix": "Gemara, citing a report; Abaye"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "Attribution detail",
+   "quote": "The Gemara explains the underlying hand-washing concern as Shivta",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "אמר אביי משום שיבתא"
+   },
+   "problem": "The explanation is Abaye's by name.",
+   "fix": "Abaye explains the concern as Shivta"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact and reason",
+   "quote": "leaving them unfed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שלא רצה להאכיל בידו אחת וגזרו עליו להאכיל בשתי ידים"
+   },
+   "problem": "The page says only that Shammai did not want to feed with one hand and that they decreed he feed with two. It does not say the children went unfed or hungry, nor that the decree was made out of concern for their wellbeing.",
+   "fix": "Shammai did not want to feed with one hand, and they decreed that he feed with two hands."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading direction",
+   "quote": "Why were the Sages stricter with Shammai than Shammai was with himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "שלא רצה להאכיל בידו אחת"
+   },
+   "problem": "Shammai was the strict one: he would not wash even one hand (Rashi). The Sages overruled that stringency, as the display and summary say. The question turns this around.",
+   "fix": "How did the Sages respond to Shammai's refusal to feed with one hand?",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason (P5)",
+   "quote": "because in these cases the aim is not pleasure but relief",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     13
+    ],
+    "quote": "רוחץ כדרכו ואינו חושש"
+   },
+   "problem": "The baraita gives no reason and no general rule that purpose decides. The write-up puts the pleasure versus need reason in the baraita's mouth and makes the listed cases into a general rule.",
+   "fix": "State the cases only, or mark the reason as an explanation that the baraita does not state.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "עובר עד צוארו במים ואינו חושש"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later rulings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מעין היוצא מבית קדשי הקדשים"
+   },
+   "problem": "Nothing on the page mentions the Rambam, and this is an aggadic passage with no ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason, cases turned into a general rule",
+   "quote": "since the purpose is the mitzva of the visit rather than pleasure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ההולך להקביל פני אביו או פני רבו"
+   },
+   "problem": "The baraita lists cases and gives no reason. The write-up credits it with a mitzva reason and builds a general rule ('only when the purpose is a mitzva or protective duty') that no line states; the bottom line presents that derived rule as the ruling (P3).",
+   "fix": "List the cases as the sources state them, without the mitzva reason or the general rule.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ת\"ר ההולך להקביל"
+   },
+   "problem": "The step is a baraita ('the Sages taught'), as its own text says.",
+   "fix": "Baraita",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "Emphasis",
+   "quote": "Rav Ashi corrects the account",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רב אשי אמר ההוא רב"
+   },
+   "problem": "The page gives two versions of the event and does not declare Rav Ashi's the correct one, nor does it say the question remains unresolved.",
+   "fix": "Rav Ashi gives a different version: the student went to the teacher.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rav Yosef forbids crossing both to and from his lecture",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "רב יוסף שרא להו לבני בי תרבו למיעבר במיא למיתי לפירקא"
+   },
+   "problem": "Rav Yosef permitted crossing to the lecture in both versions, and the return in the second version. The label says he forbade both, against the step's own text.",
+   "fix": "Rav Yosef permits crossing to his lecture; two versions about the return"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 two versions merged, dispute shown as decided",
+   "quote": "Initially he barred the return crossing, but Abaye objected that this would deter future attendance, so the ruling is that they may cross both ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "איכא דאמרי שרא להו למיתי ושרא להו למיזל"
+   },
+   "problem": "These are two versions of the event, not two stages. In the first he barred the return and Abaye objected, with no change of ruling recorded. In the second ('some say') he permitted both from the start and Abaye asked why the return was allowed. The page does not say he changed his mind.",
+   "fix": "In one version he permitted coming but not returning, and Abaye objected that this would cause them to stumble in the future. Some say he permitted both, and explained the return as preventing that."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "Wording",
+   "quote": "he does not lift his hand from the hem of his cloak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שלא יוציא ידו מתחת חפת חלוקו"
+   },
+   "problem": "The rule is not to bring his hand out from under the hem. The second version, in which Rav Shmuel bar Rav Yehuda cites it as a taught source, is left out.",
+   "fix": "provided he does not take his hand out from under the hem of his cloak"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "Speaker, same-screen contradiction (compare P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "מתקיף לה רב יוסף"
+   },
+   "problem": "Steps 6 and 7 are Rav Yosef's objection and step 8 is Abaye's answer (line 35), as their labels or texts say; all are labelled Gemara.",
+   "fix": "Rav Yosef; Rav Yosef; Abaye"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "Speaker label loose",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "רבא שרא לבני עבר ימינא"
+   },
+   "problem": "The Gemara narrates these, but the rulings are those of Rava with Abaye, Rav Yosef with Abaye, and Rav Yehuda citing Rav and Shmuel.",
+   "fix": "Name the sages",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "so the Mishnah does not set a universal depth limit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "וימד אלף נחל אשר לא אוכל לעבור אמר אביי שאני נחל"
+   },
+   "problem": "No Mishnah is involved. The limit is Rav Yosef's proof from the verse in Ezekiel, which Abaye answers.",
+   "fix": "so the verse does not set a universal depth limit"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[2].answer",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "Still water",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "שאני נחל דרדיפי מיא"
+   },
+   "problem": "Abaye says only that a river is different because its water rushes. That still water may be crossed deeper is an inference, and the page's stated depth is up to the neck.",
+   "fix": "Mark it as the inference, with the limit 'up to the neck'.",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "becoming a mighty river that heals the land",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מעין היוצא מבית קדשי הקדשים"
+   },
+   "problem": "Nothing on this amud says the river heals the land, and the Temple threshold is mentioned only on the next amud. The hint is also a statement, not a question.",
+   "fix": "How does the Gemara show that Ezekiel's future river cannot be crossed by swimming or by boat?"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "P5, claim put in the Gemara's mouth",
+   "quote": "The Gemara reads the river's growth (ankle-deep to waist-deep to uncrossable) as a symbol of how holiness radiates from the Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     44
+    ],
+    "quote": "בתחילה דומה לקרני חגבים"
+   },
+   "problem": "The Gemara describes the physical widths of the spring and says who cannot cross it. It never calls the growth a symbol of holiness or blessing spreading outward. The ankle and waist depths also stand in the previous topic's lines.",
+   "fix": "The Gemara shows that the river cannot be crossed by swimming, small boat or large boat, or by the Angel of Death, and describes how the spring widens from the Holy of Holies to the courtyard."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Ezekiel's future river cannot be crossed by swimming or by any boat, small or large",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אף מלאך המות אין לו רשות לעבור בתוכו"
+   },
+   "problem": "The topic is aggadic and has no ruling, so the bottom line must be empty. The final stage it gives, becoming an uncrossable river, also goes beyond the small-jug width where this amud stops.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 misread verse",
+   "quote": "large fishing boat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לא תזיל ביה בספינת ציידין ובורני רבתי לא תגוזינה"
+   },
+   "problem": "Rav Yosef's rendering follows the verse in order: 'no galley with oars' is the fishing boat, and 'tzi adir' is the large ship (burni rabbati). There is no 'large fishing boat', and 'tzi adir' excludes the large ship.",
+   "fix": "a small boat and a large ship"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "Speaker, same-screen contradiction (compare P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "אמר ר' יהודה בן פזי"
+   },
+   "problem": "The statements are those of Rabbi Yehuda ben Pazi and of Rabbi Pinechas in the name of Rav Huna of Tzippori, as the steps' own texts say.",
+   "fix": "Rabbi Yehuda ben Pazi; Rabbi Pinechas in the name of Rav Huna of Tzippori"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "Cut text",
+   "quote": "Future river flowing from the Temple in the End of",
+   "problem": "The item is cut off mid phrase.",
+   "fix": "Future river flowing from the Temple, widening in stages"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge"
+   ],
+   "severity": "S3",
+   "rule": "Generic wording",
+   "quote": "Background knowledge of Temple river context",
+   "problem": "The items are placeholders that tell the learner nothing.",
+   "fix": "Name the background: Ezekiel 47 describes a river flowing from the Temple."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "future redemption",
+   "problem": "Tags are display labels with spaces and capitals, not slugs.",
+   "fix": "temple-river, ezekiel, future-redemption, miraculous-river"
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "made him swear regarding his own rivals, since a person does not speak",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מילתא אחריתי היא"
+   },
+   "problem": "The English belongs to Rashi line 21, not to this line.",
+   "fix": "so it is a separate matter. 'but say both'"
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "so it is a separate matter. 'but say both'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "לאשבועיה אצרות דידיה דלא מישתעי"
+   },
+   "problem": "The English belongs to Rashi line 11, not to this line.",
+   "fix": "made him swear regarding his own rivals, since a person does not speak"
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "and afterward about the lenient one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ולבסוף על הקשה"
+   },
+   "problem": "The Hebrew says the harsh one. The line before has the lenient one first.",
+   "fix": "and afterward about the harsh one"
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "during the days she waited for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בימים שעמדה אצלו"
+   },
+   "problem": "The words mean the days she stayed with him, not that she waited for him.",
+   "fix": "during the days she stayed with him",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1",
+   "quote": "Catchword: 'Gushing' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "עליה שלא כדרכה וקשיא לי"
+   },
+   "problem": "This is a full comment line, not the catchword; its English stands at line 59.",
+   "fix": "to her not in the usual manner. And this is difficult for me: if so"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1",
+   "quote": "to her not in the usual manner. And this is difficult for me: if so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "מפכין"
+   },
+   "problem": "This entry is only the catchword; the English belongs to line 27.",
+   "fix": "Catchword: 'Gushing' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S2",
+   "rule": "P7, mistranslated verb",
+   "quote": "he would not even use one hand to take",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אפי' ידו אחת לא היה נוטל"
+   },
+   "problem": "Here the verb means washing the hand (as in 'hands that were not washed in the morning', line 33): he would not wash even one hand to give bread to his child. The English says he would not use a hand to take bread and loses the washing, which is the point.",
+   "fix": "one hand' - he would not wash even one hand",
+   "doubt": true
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "so that it does not look like a garment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "דאינו נראה כמלבוש"
+   },
+   "problem": "The word gives a reason ('since it does not look like a garment'), not a purpose.",
+   "fix": "his arm, since it does not look like a garment but rather"
+  },
+  {
+   "id": "F42",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[7].links",
+    "rashi[8].links",
+    "rashi[9].links",
+    "rashi[10].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi line under a Gemara line it does not explain",
+   "quote": "yoma-077b-l03",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     11
+    ],
+    "quote": "מי כתיב אם תענה אם תקח דליהוי אם תקח"
+   },
+   "problem": "These lines explain the first suggestion and its rejection ('is it written: if you take? And if you take is written'), which stand in segment l01. The comment on the second suggestion (his own rivals and outside rivals, segment l03) only starts at the end of line 11.",
+   "fix": "Link 7 to 10 to yoma-077b-l01 (and add l01 to 6 and 11).",
+   "doubt": true
+  },
+  {
+   "id": "F43",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l06].en"
+   ],
+   "severity": "S2",
+   "rule": "Gloss contradicts Rashi",
+   "quote": "meaning he slept with her in an unnatural way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "מביאות אחרות שהיתה מתאוה לו ולא בא עליה"
+   },
+   "problem": "Rashi's own reading is that Shechem withheld relations from her. The gloss gives as fact the reading Rashi heard and rejects.",
+   "fix": "There, he afflicted her by withholding other relations.",
+   "doubt": true
+  },
+  {
+   "id": "F44",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l35b].en"
+   ],
+   "severity": "S2",
+   "rule": "Gloss contradicts the Hebrew",
+   "quote": "that the words tzi adir mean fishing boat",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-077b-l35b",
+    "quote": "לָא תֵּזִיל בֵּיהּ בִּסְפִינַת צַיָּידִין וּבוּרְנִי רַבְּתִי לֹא תְּגוּזִינֵּהּ"
+   },
+   "problem": "In Rav Yosef's rendering the fishing boat stands for 'ani shayit' (will not go on it) and the large ship for 'tzi adir' (will not cross it). The English makes 'tzi adir' a fishing boat, although the Gemara cites it to exclude a large ship.",
+   "fix": "'Neither shall a great ship [tzi adir] cross it'; the question is from where this is inferred."
+  },
+  {
+   "id": "F45",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l41].en"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rav Eliezer ben Ya’akov",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-077b-l41",
+    "quote": "רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב"
+   },
+   "problem": "The Hebrew names Rabbi Eliezer ben Ya'akov, a tanna. Rav is a different title.",
+   "fix": "Rabbi Eliezer ben Ya'akov"
+  },
+  {
+   "id": "F46",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss",
+   "quote": "This prevented the children from eating during all of Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "שלא רצה להאכיל בידו אחת"
+   },
+   "problem": "The Hebrew does not say the children did not eat all day, nor give concern for their suffering as the reason for the decree.",
+   "fix": "Omit the gloss.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 243,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether 'mei sachu' means water passable only by boat (shown English of l35b, topic 4 step 1): the Hebrew and Rashi's gloss can mean swimming or sailing, and the page does not settle it.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}
