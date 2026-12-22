@@ -1,0 +1,439 @@
+{
+ "reviewId": "mc1-80b-d2",
+ "daf": "80b",
+ "pageReading": "1-2 the question of the drinking measure was asked even about Og, where Beit Shammai are stringent. 2-8 Rabbi Zeira: why is eating fixed at a date for all but drinking by each; Abaye. 8-12 Rabbi Zeira on Og; Abaye: all others much, Og a little. 12-17 Rabbi Zeira on fatty meat vs vine shoots; Abaye. 17-20 Rava: olive and date both within a half-loaf time; Abaye. 20-23 Rava: half a peras in the same time; Rav Pappa: bodily impurity is not Torah law. 23-26 challenge to Rav Pappa from his own derivation; it is rabbinic, the verse a support. 26-29 Mishnah lemma all foods: Rav Pappa on meat and salt. 29-31 Reish Lakish on brine. 32-33 Reish Lakish: gross eating exempt. 34-36 Rabbi Yirmeya in name of Reish Lakish: teruma, principal not fifth. 37-38 Rabbi Yirmeya in name of Rabbi Yochanan, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; names exchanged",
+   "quote": "Rav Pappa objects: why is the eating measure",
+   "problem": "Rabbi Zeira and Rav Pappa are exchanged throughout: Rabbi Zeira raises the three objections (lines 2, 8, 12-13); Rav Pappa answers Rava (line 22) and is the one whose statement is challenged (lines 23-25).",
+   "fix": "Rabbi Zeira makes the three objections; Rav Pappa answers Rava and is challenged from his own statement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מתקיף לה ר' זירא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "For him Beit Shammai's quarter-log is the lenient measure, so it is a genuine Beit Shammai stringency only for ordinary people",
+   "problem": "For Og the quarter-log is where Beit Shammai are stringent. The text says the opposite (also 'For such a person Beit Shammai's fixed quarter-log is the more lenient measure' in the quiz answer).",
+   "fix": "For a person like Og, Beit Shammai's quarter-log is the stringent measure, since his cheekful is far larger.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בעוג מלך הבשן אתשיל דהוו ליה בית שמאי לחומרא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud named; puzzle stated on 80a",
+   "quote": "a cheekful seems smaller than Beit Shammai's quarter-log",
+   "problem": "The question being resolved is raised on 80a; this amud only gives the answer (Rashi implies it).",
+   "fix": "Present it as background from the previous amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דהוו ליה בית שמאי לחומרא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (communal for individual)",
+   "quote": "the measure must scale to each communal's mouth",
+   "problem": "The drinking measure is individual, his own cheekful, not communal.",
+   "fix": "to each individual's mouth",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בדידיה מיתבא דעתיה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah he had cited for bodily impurity serves only as a support",
+   "problem": "The support is a Torah verse (Leviticus 11:43), not a Mishnah.",
+   "fix": "the verse he had cited serves only as a support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "וקרא אסמכתא בעלמא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "כל האוכלין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived bottom line; claim beyond the page",
+   "quote": "both are anchored to the standard eating-time span because that is what defines when a measure settles the mind",
+   "problem": "The page never ties the drinking measure to the eating-time span, and the whole bottom line is a synthesis no line states, in an analytical discussion.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "כזית בכדי אכילת פרס וכותבת בכדי אכילת פרס"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into general rule",
+   "quote": "Torah-level and rabbinic-level measures are not comparable at all",
+   "problem": "The page only sets aside bodily impurity as rabbinic in answer to one challenge; it states no general rule that Torah and rabbinic measures cannot be compared.",
+   "fix": "the challenge from bodily impurity is set aside because that law is rabbinic",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "הנח לטומאת גוויה דלאו דאורייתא היא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail not on page",
+   "quote": "even across differences in person, richness, or intent",
+   "problem": "No objection on the page concerns intent.",
+   "fix": "across differences in person or food"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker labelled Gemara where sages are named",
+   "quote": "Gemara",
+   "problem": "These steps are spoken by named sages (Rabbi Zeira and Abaye, Rava and Abaye, Rav Pappa, Reish Lakish).",
+   "fix": "Name the sages.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מתקיף לה רבא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.title",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya: eating to excess on YK, past satiety, is exempt from liability",
+   "problem": "The Yom Kippur ruling is Reish Lakish's; Rabbi Yirmeya only reports, in Reish Lakish's name, the teruma ruling (line 34). argumentFlow[1].text reverses it to 'Reish Lakish in the name of Rabbi Yirmeya'.",
+   "fix": "Reish Lakish: eating to excess is exempt; Rabbi Yirmeya in the name of Reish Lakish applies it to teruma.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר ריש לקיש האוכל אכילה גסה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "obligated from liability",
+   "problem": "The page says he is exempt.",
+   "fix": "exempt from liability",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ביוה\"כ פטור"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "The prohibition targets the satisfaction of hunger, not the specific food consumed.",
+   "problem": "The lines on combining give no reason about relieving affliction or satisfied hunger (Rav Pappa's reason is that people eat them together; brine is food because it prepares food).",
+   "fix": "State that all foods combine, with the reasons the page gives.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "כל האוכלין"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "layer",
+   "quote": "The Gemara rules that all foods combine",
+   "problem": "'All foods combine' is the Mishnah's rule and the brine ruling is Reish Lakish's.",
+   "fix": "The Mishnah rules; Reish Lakish rules on brine.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "כל האוכלין"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "contract: hint should be a question",
+   "quote": "All foods combine toward the eating measure on YK - you cannot eat small amounts",
+   "problem": "The hint is a statement, not a question.",
+   "fix": "Phrase as a question."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "how much must one drink to be exempt",
+   "problem": "חייב means liable.",
+   "fix": "how much must one drink to be liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ישתה ויהא חייב"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "is liable if he ate it while sated",
+   "problem": "פטור means exempt.",
+   "fix": "is exempt if he ate it while sated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "פטור אם אכלה"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of two lines exchanged",
+   "quote": "implying that through eating them you become impure",
+   "problem": "The English of entries 34 and 40 is exchanged: 34 should read 'your souls, meaning eating; and you shall not become impure', 40 'by them, implying that through eating them you become impure'.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "נפשותיכם דהיינו אכילה ולא תטמאו"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 dependency reversed",
+   "quote": "made its duration there dependent on the impurity of garments",
+   "problem": "Scripture made the stay needed to render garments impure depend on the measure (time) of eating, not on the impurity of garments.",
+   "fix": "for Scripture made the stay there that renders garments impure dependent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "שהייתו לטמא בגדים כשיעור אכילה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "like two crushed eggs",
+   "problem": "שוחקות in a measure means generous, ample, not crushed eggs.",
+   "fix": "like two generously measured eggs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "כשתי ביצים שוחקות"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Rashi printed links were checked by content only, not against the page image",
+  "Glossary is empty on this page"
+ ]
+}

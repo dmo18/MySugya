@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-61a-c2",
+ "daf": "61a",
+ "pageReading": "L1: end of the incense discussion (not dealing with the incense). L1-6: Ulla, a goat slaughtered before the bull's blood was applied is nothing; objection from the mishna's order of sprinklings; Ulla: applications in the Sanctuary; R. Afes likewise. L7-13: mishna lemma and first baraita on Lev 16:33, R. Yehuda all equated via the sent goat. L13-19: R. Shimon, bull for priests as goats for Israel. L19-25: second baraita, each place its own atonement; spill inside, first view restarts, R. Elazar and R. Shimon resume. L25-32: spill cases for Sanctuary and altar; after altar all agree remainder not indispensable. L32-35: R. Yochanan, one verse: one sin offering not two, one purgation not two. L35-43: Rabbi: R. Yaakov distinguished on logs; challenged by baraita on the metzora's log; emended to 'taught'. L43-45: why head applications are not indispensable. L45: R. Yochanan begins; L46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The line only says the text is not dealing with incense; it states no ruling and no halacha, and the rest of the sentence is Rashi's.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on these lines or in Rashi on them mentions doubt or any stringency rule.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "תרגמא עולא במתנות שבהיכל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "brings three baraitot",
+   "problem": "Only two baraitot are cited (lines 7 and 19); 'from here they said' belongs to the second.",
+   "fix": "brings two baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "ת\"ר וכלה מכפר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].quizSeeds[2].answer",
+    "sugyot[2].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "not three sin offerings",
+   "problem": "The Gemara says not two sin offerings and not two purgations, and Rashi says not two animals; the topic says three throughout.",
+   "fix": "Replace 'three' with 'two' (two sin offerings, two animals, two purgations).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ולא שתי חטאות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is not dispensable",
+   "problem": "The Hebrew says it is not indispensable; 'not dispensable' says the opposite.",
+   "fix": "all agree: it is not indispensable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "דברי הכל לא מעכבי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "both baraitot read it from the Mishnah's word for the holy place",
+   "problem": "The baraitot expound words of the Torah verses (Leviticus 16:33 and 16:20), not a word of the Mishnah.",
+   "fix": "both baraitot read it from the verse's word for the holy place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מקדש הקודש זה לפני ולפנים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah on the log",
+   "problem": "והתניא introduces a baraita, not a Mishnah.",
+   "fix": "Do they not? A baraita on the log: the applications inside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "והתניא נתן מקצת מתנות"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "to me Rabbi Yaakov gave a distinction concerning the log of oil",
+   "problem": "The English belongs to another line; this line speaks of the applications inside and a goat slaughtered before the bull's blood.",
+   "fix": "inside, so that this would be a goat slaughtered before the application of the bull's blood.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שבפנים קאמר דהוה ליה שעיר ששחטו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "inside, so that this would be a goat slaughtered before the application of the bull's blood",
+   "problem": "The English belongs to another line; this line is about Rabbi Yaakov's distinction for the log of oil.",
+   "fix": "to me Rabbi Yaakov gave a distinction concerning the log of oil",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "לי נתן רבי יעקב חילוק"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of Yom Kippur; and he taught me that Rabbi Meir, Rabbi",
+   "problem": "The English belongs to another line; this line is the objection that according to Rabbi Shimon they were surely equated.",
+   "fix": "we object: but according to Rabbi Shimon they surely were equated;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "פרכינן ולר\"ש הא ודאי הושוו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "we object: but according to Rabbi Shimon they surely were equated",
+   "problem": "The English belongs to another line; this line says 'of Yom Kippur, and he taught me: they did not disagree, R. Meir and R.'.",
+   "fix": "of Yom Kippur; and he taught me that Rabbi Meir, Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "ושנה לי לא נחלקו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Then likewise they should not be dispensable",
+   "problem": "דלא מעכבי means they are not indispensable; 'should not be dispensable' says the opposite.",
+   "fix": "Then likewise they should not be indispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "ה\"נ דלא מעכבי"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-061a-l43].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "the owner of the offering must bring another handful",
+   "problem": "Rashi says that when the remainder became lacking the handful is not burned on its account; the gloss speaks of bringing only another handful rather than another meal offering.",
+   "fix": "the owner must bring another meal offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "אין מקטירין את הקומץ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi entry 64 (catchword) has no link and there is no Gemara catchword segment; could not check how or whether it is displayed.",
+  "Cross-references Rashi cites (Shevuot, Menachot) were not looked up."
+ ]
+}

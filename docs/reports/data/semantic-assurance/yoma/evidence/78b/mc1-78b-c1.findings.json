@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-78b-c1",
+ "daf": "78b",
+ "pageReading": "Lines 1-4: the amud opens on the last words of a question from 78a (cork on Yom Kippur?). R. Yitzchak bar Nachmani testifies that he saw R. Yehoshua ben Levi in a cork sandal on Yom Kippur and was told a public fast is no different. Lines 4-8: Rabba bar bar Chana saw R. Elazar of Nineveh in one on a public fast and was told Yom Kippur is no different. Lines 8-10: what Rav Yehuda, Abaye, Rava and Rabba bar Rav Huna (scarf) went out in. Lines 10-13: Rami bar Chama objects from the amputee's kav: R. Meir permits, R. Yosei forbids (Rashi: on Shabbat), and both agree it is forbidden on Yom Kippur. Lines 13-14: Abaye: it has pads, and it is due to pleasure. Lines 14-20: Rava's three objections (pads do not make a garment; pleasure that is no shoe is not forbidden, as Rabba bar Rav Huna's scarf shows; the latter clause about a receptacle for pads). Lines 20-23: Rava: all hold it is a shoe; on Shabbat they dispute a decree lest it slip off and be carried four cubits. Lines 24-25: baraita: children are permitted in all except the sandal. Lines 25-31: why the sandal; washing and anointing could be from yesterday; the sandal could not, from Shmuel's saying on sleeping in shoes. Lines 31-34: but it says permitted from the outset; rather, the Rabbis did not decree on what is for growth. Lines 34-37: Abaye from Mother: hot water and oil, egg in kutach, breaking vessels; Rabba bought cracked pottery for his children. Lines 37-41: the Mishnah on king and bride is R. Chananya ben Teradyon in the name of R. Eliezer, against the first view of the baraita; likewise the woman after childbirth and the sandal. Lines 41-44: reasons: the king's beauty (verse), the bride not repulsive to her husband; Rav asks R. Chiyya until when, answer thirty days from the baraita on ornaments (Rashi: in mourning). Line 44: the woman after childbirth, cold. Lines 44-45: Shmuel permits for danger of a scorpion. Line 45: quote 'one who eats like a large date'; Rav Pappa's question only opens. Line 46: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four points against",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     18
+    ],
+    "quote": "ואי לאו מנא הוא"
+   },
+   "problem": "Rava raises three points, not four: 'if it is not a garment' (lines 14 to 15), 'and further, any pleasure' (lines 16 to 18, the scarf is its proof) and 'and further, the latter clause' (lines 18 to 20). The quiz's own answer and the argument steps also give three.",
+   "fix": "three points against"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "דרבה זבין להו מאני"
+   },
+   "problem": "The page tells only that Rabba bought cracked vessels for his children and they broke them. Nothing says that this became accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "It forbids young children in all of them except wearing the sandal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תינוקות מותרין בכולן"
+   },
+   "problem": "The baraita says children are permitted in all of them except the sandal. The correction says it forbids them, the reverse.",
+   "fix": "It permits young children in all of them except wearing the sandal"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "all those of our baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בכל הני דמתניתין"
+   },
+   "problem": "Rashi says 'all these of our Mishnah': the list (eating, drinking, washing, anointing) is the Mishnah's, not the baraita's.",
+   "fix": "all those of our Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of R. Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     43
+    ],
+    "quote": "אומר משום רבי אליעזר"
+   },
+   "problem": "R. Eliezer and R. Chiyya are exchanged through the whole topic. R. Chananya ben Teradyon speaks in the name of R. Eliezer (lines 39 to 41), and Rav puts his question about the bride to R. Chiyya, who answers it (line 43, ליה רב לר' חייא). The page summary and glossary have it right.",
+   "fix": "In the name of R. Eliezer (and 'R. Eliezer's permissions' in the title); 'Rav asks R. Chiyya', 'R. Chiyya answers', 'R. Chiyya's answer' for the bride's thirty days."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אין מונעין תכשיטין מן הכלה כל שלשים יום"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "Only the opening of Rav Pappa's question is on this line. There is no conclusion and no halacha, and the topic's own resolution says nothing is resolved here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it is permitted to wear a sandal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אסור בנעילת הסנדל"
+   },
+   "problem": "Rashi says wearing the sandal is forbidden on a public fast. The English says permitted.",
+   "fix": "it is forbidden to wear a sandal"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of two lines exchanged",
+   "quote": "feed him and wash him, and this one knows well",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ואפילו הכי שוין שאסור לצאת בו ביום"
+   },
+   "problem": "The English of entries 6 and 26 is exchanged. Entry 6 says that even so they agree it is forbidden to go out in it on the day; entry 26 (האכילהו ורחוץ אותו והאי שפיר) says to feed him and wash him, and this one well.",
+   "fix": "rashi[6]: 'and even so they agree it is forbidden to go out with it on'; rashi[26]: 'feed him and wash him, and this one knows well'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of two lines exchanged",
+   "quote": "this is a baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דמתניתין אכילה ושתיה ורחיצה"
+   },
+   "problem": "The English of entries 16 and 33 is exchanged. Entry 16 says 'of the Mishnah: eating, drinking and washing'; entry 33 is the heading about ornaments, 'this is a baraita' (אין מונעין תכשיטין וכו' ברייתא).",
+   "fix": "rashi[16]: 'of the Mishnah: eating, drinking, washing'; rashi[33]: \"'they do not withhold ornaments, etc.' - this is a baraita\""
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; differs from Rashi and the write-up",
+   "quote": "braided with <b>reeds.</b>",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בדיבלי של עשבים"
+   },
+   "problem": "Rashi explains Rava's sandals as made of grasses, and the write-up says so; the shown English says reeds.",
+   "fix": "sandals made of grasses",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no print in the packet.",
+  "The Rashi citations of Taanit 12b, Yevamot 114a and Ketubot: those texts are not in the packet.",
+  "No argumentFlow step in this packet has a speaker field; speakers were checked in labels and texts."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-78a-c6",
+ "daf": "78a",
+ "pageReading": "Lines 1-7: waters from under the threshold grow into a river at David's house (Zechariah 13:1). 7-9: Rav Yosef's hint, rejected. 9-13: crossing water on Shabbat in shoe (Nechemya on R. Ami, R. Asi) and sandal (Rav Richumi on Ravina; Rav Ashi: not at outset). 14-19: Exilarch in Hagronya, Rafram and Ravina. 19-22: clay on Yom Kippur; Rav Yehuda cools with fruit; Rabba, Rava. 23-25: cups (Rav Pappa, Rav). 25-34: two cloth reports; R. Ya'akov to R. Yirmeya bar Tachlifa on wringing. 35-44: elder and permission for firstborns; R. Tzadok, R. Abba, resolved like Rashbag. 44: question about a sandal of..., cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Ya'akov",
+   "problem": "The ruling that one may cool off with fruit, and cooling off with a gourd, belong to Rav Yehuda (lines 21 to 22), not R. Ya'akov.",
+   "fix": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב יהודה מותר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "problem": "'You told us the opposite' is said by R. Ya'akov to R. Yirmeya bar Tachlifa, not by Rav Yehuda.",
+   "fix": "R. Ya'akov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אמר ליה ר' יעקב לרבי ירמיה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is it forbidden to cross in water",
+   "problem": "Rashi asks whether it is permitted (מי שרי) to cross in water; the English says forbidden, reversing the alternative set against the concern.",
+   "fix": "is it permitted to cross in water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מי שרי לעבור במים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the permission. 'lehitgader' - a term of greatness.",
+   "problem": "This line says that in Sanhedrin (5a) a Sage may not permit; the English shown is that of another line.",
+   "fix": "in Tractate Sanhedrin (5a) that a Sage may not permit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שאין חכם מתיר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "in Tractate Sanhedrin (5a) that a Sage may not permit",
+   "problem": "This line reads 'the permission. lehitgader - a term of greatness'; the English shown is that of line 33.",
+   "fix": "the permission. 'lehitgader' - a term of greatness.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "להתגדר. לשון גדולה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no conclusion that the halakha follows: it brings a report of Ravina crossing and Rav Ashi's statement without deciding, as the topic's own resolution says.",
+   "fix": "Leave the bottom line empty, or: Rav Ashi's ruling is that with a sandal one should not cross at the outset.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "סנדל לכתחלה לא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong count / same-screen contradiction",
+   "quote": "what three things does it bring about a sandal",
+   "problem": "About a sandal these lines bring Rav Richumi's report and Rav Ashi's statement, and the answer itself lists only two.",
+   "fix": "what two things does it bring about a sandal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "רב אשי אמר סנדל לכתחלה לא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on these lines states or sources any general rule about treating doubt stringently; the question is simply resolved like Rabban Shimon ben Gamliel.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ופשט ליה הלכה כרשב\"ג"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states why a question about firstborn animals stands here at all",
+   "problem": "The Gemara gives no such reason; it is Rashi who explains why the question is brought here.",
+   "fix": "Rashi explains why a question about firstborn animals stands here: the Gemara wanted to go on to 'and they further asked'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "והא דנקט לה הכא משום דבעי למימר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-078a-l22].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 names: speaker the Hebrew does not name",
+   "quote": "<b>Rav</b> Ashi <b>said: A silver cup that is not full is also prohibited",
+   "problem": "The Hebrew names Rav (with Pappa in parentheses), not Rav Ashi; the write-up beside it says Rav.",
+   "fix": "Rav said:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "רב (פפא) אמר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Gemara",
+   "problem": "The report that they asked R. Elazar is given by Rav Menashya bar Tachlifa from Rav Amram from Rabba bar bar Chana.",
+   "fix": "Rabba bar bar Chana (as reported)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 718,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Zechariah 13:1 checked only against the wording on the page",
+  "English gloss that David's house is his grave outside Jerusalem"
+ ]
+}

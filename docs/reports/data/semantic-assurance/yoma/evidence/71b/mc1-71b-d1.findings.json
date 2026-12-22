@@ -1,0 +1,1045 @@
+{
+ "reviewId": "mc1-71b-d1",
+ "daf": "71b",
+ "pageReading": "Line 1: end of the Job proof verse (statement of R. Berekhya begun on 71a): the trunk blossoms from the scent of water; Rashi: the water is people of Torah.\nLines 2-11: lemma from the Mishnah, he made a feast for his friends. Baraita: a High Priest left the Temple with everyone following him; when they saw Shemaya and Avtalyon they left him and followed them. The two came to take leave of him; he said, let descendants of the nations come in peace; they answered, let descendants of the nations come in peace who do the deeds of Aaron, and not a descendant of Aaron who does not. Rashi: his words were contempt, and verbal mistreatment.\nLines 11-16: Mishnah: High Priest eight garments, ordinary priest four; consulted through the Urim veTumim in these eight, only for king, head of court, or one the public needs.\nLines 16-19: baraita: shesh six-fold, twined eight, robe twelve, curtain twenty-four, breastplate and ephod twenty-eight.\nLines 19-26: six-fold from five mentions: linen, six-fold, twisted, other garments, indispensable.\nLines 26-31: shesh is linen: R. Yosei b. R. Hanina from bad, growing stalk by stalk; wool splits; flax splits only through beating.\nLines 31-41: Ravina from Ezekiel; Rav Ashi: before Ezekiel who said it? Reply: as with Rav Hisda's rule, a tradition that Ezekiel supported.\nLines 41-51: twined is eight, from the curtain (24 over three types); why not breastplate and ephod (28)? No gold from no gold; on the contrary, garment from garment.\nLines 51-53: rather from the belt, a garment without gold.\nLines 53-56: Rav Mari: make it, this and not another. Rav Ashi: all makings equal, and 28 does not split equally in three.\nLines 56-57: robe twelve, from where? Verse opens and is cut off at the foot of the page (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "Linen also splits - when it is beaten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "באונאת דברים הכתוב מדבר"
+   },
+   "problem": "The line is about verbal mistreatment. The English belongs to line 40 (flax splitting).",
+   "fix": "the verse speaks of verbal mistreatment. If"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "the verse speaks of verbal mistreatment. If",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "כיתנא נמי מפציל"
+   },
+   "problem": "The line says flax also splits, when they beat it. The English belongs to line 8.",
+   "fix": "too. Linen also splits - when it is beaten"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "from where did they derive this, which we learned in the second",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "מעשיו לאביו שבשמים שהוא ערל לב"
+   },
+   "problem": "The line says his deeds are estranged from his Father in Heaven, meaning uncircumcised of heart. The English belongs to line 48.",
+   "fix": "to his Father in Heaven, who is uncircumcised of heart,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "to his Father in Heaven, who is uncircumcised of heart,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "מאין למדו דבר זה ששנינו בפרק"
+   },
+   "problem": "The line asks from where they learned this matter taught in the chapter. The English belongs to line 45.",
+   "fix": "from where did they derive this, which we learned in the second"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "his service is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "עבודתו פסולה"
+   },
+   "problem": "Rashi says the uncircumcised priest's service is invalid; the English says valid.",
+   "fix": "his service is invalid. As there, twenty-four -"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, wording",
+   "quote": "even in the lower hair of a beard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "שאף בשער זקן התחתון מצוי"
+   },
+   "problem": "The Hebrew is hair of the 'lower beard' (body hair), not the lower part of a beard's hair.",
+   "fix": "be surprised, since even in the hair of the lower beard [body hair] this is found",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: the roles in the image are exchanged against Rashi",
+   "quote": "Torah scholars are likened to a tree revived by the scent of water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מריח מים. בני תורה"
+   },
+   "problem": "Rashi glosses the water, not the tree, as the people of Torah. The tree that revives is the family line from which Torah is ceasing (statement begun on 71a), which revives through joining scholars. The write-up makes the scholars the withered tree.",
+   "fix": "The end of the Job verse: the withered trunk blossoms from the scent of water. Rashi explains the water as people of Torah: contact with them revives the tree."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added reason and meaning",
+   "quote": "The scent response describes the scholar's depth of connection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מריח מים יפריח ועשה קציר כמו נטע"
+   },
+   "problem": "The line is only the end of a verse, and Rashi adds two words. Nothing speaks of scholars' sensitivity, internalization or intrinsic relationship to Torah, or of a hint sufficing instead of full study.",
+   "fix": "Drop the internalization reading; keep to the verse and Rashi's gloss that the water is people of Torah."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מריח מים יפריח"
+   },
+   "problem": "Nothing on the page says anything became an accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Torah scholars are compared to trees revived by the scent of water",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מריח מים יפריח ועשה קציר"
+   },
+   "problem": "An aggadic verse ending has no ruling, so the bottom line must be empty; its content also reverses Rashi's image.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואמר רבי ברכיה אם רואה אדם שתורה פוסקת מזרעו"
+   },
+   "problem": "The amud opens inside Rabbi Berekhya's proof verse, with no new speaker formula between.",
+   "fix": "Rabbi Berekhya (continued from 71a)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong sequence of events",
+   "quote": "When Shemaiah and Avtalyon departed, the people followed them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "בכהן גדול אחד שיצא מבית המקדש והוו אזלי כולי עלמא בתריה כיון דחזיונהו לשמעיה ואבטליון שבקוהו לדידיה ואזלי"
+   },
+   "problem": "It was the High Priest who left the Temple, and everyone was following him. When they saw Shemaya and Avtalyon they left him and walked after them. The write-up has the two sages leaving the Temple with the crowd behind them from the start.",
+   "fix": "When the High Priest left the Temple everyone followed him; on seeing Shemaya and Avtalyon, the people left him and walked after them."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added reason and verdict",
+   "quote": "recognizing their greater scholarship and spiritual authority",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "כיון דחזיונהו לשמעיה ואבטליון שבקוהו לדידיה ואזלי"
+   },
+   "problem": "The baraita gives no motive for the crowd and does not judge its choice. The claims that the Gemara presents it as correct, or that it was theologically correct, are not on the page.",
+   "fix": "State only that the people left the High Priest and followed the two sages; mark any motive as the write-up's inference."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: invented event",
+   "quote": "The scholars' departure became a quiet public judgment.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לסוף אתו שמעיה ואבטליון לאיפטורי מיניה דכהן גדול"
+   },
+   "problem": "The two sages came to take leave of the High Priest, and Rashi explains this as asking his permission. Their parting is not a judgment on him; the rebuke is their spoken reply.",
+   "fix": "They came to take leave of him, he insulted them, and they answered him in words."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The incident concludes with a teaching about ona'at devarim.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "שהוניתנו אונאת דברים ואמר מר"
+   },
+   "problem": "Only Rashi brings verbal mistreatment and Lev. 25, to explain 'does not do the deeds of Aaron'. The Gemara's story ends with the sages' retort and has no such teaching or ruling, yet the step's speaker is 'Gemara'.",
+   "fix": "Speaker: Rashi. 'Rashi explains that the High Priest wronged them with words, which Lev. 25:17 forbids.'"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: the central statement of the unit is replaced",
+   "quote": "The HP's remark about their pagan ancestry violated the prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "ייתון בני עממין לשלם דעבדין עובדא דאהרן ולא ייתי בר אהרן לשלם דלא עביד עובדא דאהרן"
+   },
+   "problem": "The step linked to the exchange never gives the sages' reply, which is the point of the story; no step does. The learner is told that the text's move here is a legal ruling.",
+   "fix": "Add a step: Shemaya and Avtalyon answer, 'Let descendants of the nations come in peace who do the deeds of Aaron, and let not a descendant of Aaron come in peace who does not do them.'",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The HP violated ona'at devarim by reminding Shemaiah and Avtalyon of their pagan ancestry.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מעשה בכהן גדול אחד"
+   },
+   "problem": "The topic is a narrative and its lines state no ruling; the content is Rashi's explanation plus the write-up's own verdict on the crowd.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Shemaiah and Avtalyon are his inferiors in official standing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "לשמעיה ואבטליון שבקוהו לדידיה ואזלי"
+   },
+   "problem": "The page says nothing of their official rank below him, and the topic's own background item and the shown English call them leaders of the Sanhedrin.",
+   "fix": "Delete the sentence.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 added motive",
+   "quote": "The HP's jealous remark",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אמר להן ייתון בני עממין לשלם"
+   },
+   "problem": "The Hebrew does not say he was jealous. Rashi calls the remark an expression of contempt.",
+   "fix": "The High Priest's contemptuous remark"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 source not named",
+   "quote": "ona'at devarim forbids reminding a convert",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "באונאת דברים הכתוב מדבר אם היה בן גרים"
+   },
+   "problem": "The content is Rashi's, but no field of the topic names Rashi.",
+   "fix": "Begin with 'According to Rashi'."
+  },
+  {
+   "id": "F21",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "2-9",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ולא ייתי בר אהרן לשלם דלא עביד עובדא דאהרן"
+   },
+   "problem": "The story runs to the first word of line 11. Line 10, half of the retort, lies in no topic's range. The segment does begin inside the range.",
+   "fix": "Lines 2 to 11 (line 11 shared with the Mishnah).",
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 range names lines that are not on the page",
+   "quote": "11-60",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "ועשית את מעיל האפוד כליל"
+   },
+   "problem": "The amud has 57 printed lines; the topic is said to end on line 60.",
+   "fix": "End at line 57 (or 56 before the catchword)."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah credited as baraita)",
+   "quote": "New baraita on priestly vestments: ordinary priests wear four vestments; the HP wears eight.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מתני' כהן גדול משמש בשמונה כלים וההדיוט בארבעה"
+   },
+   "problem": "The four and eight garments are the Mishnah's rule. The baraita that follows is about thread counts.",
+   "fix": "New Mishnah on priestly vestments: ordinary priests wear four, the High Priest eight. A baraita then gives the thread counts."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A garment made with the wrong thread count is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "וחד לעכב"
+   },
+   "problem": "One of the five mentions teaches that the requirement is indispensable, so such a garment is not valid. The sentence also contradicts the topic's coreMove and misconception.",
+   "fix": "A garment made with the wrong thread count is invalid"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong derivation",
+   "quote": "The extra four occurrences teach that all thread types in the vestment, not just linen, are six-ply.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     26
+    ],
+    "quote": "חד לגופיה דכיתנא ניהוו וחד שיהא חוטן כפול ששה וחד שיהיו שזורין וחד לשאר בגדים שלא נאמר בהן שש וחד לעכב"
+   },
+   "problem": "Each mention teaches something different: linen, six-fold thread, twisted together, the other garments where shesh is not said, and indispensability. None extends six-ply to non-linen thread types in the garment.",
+   "fix": "The five mentions teach: it is linen; the thread is six-fold; it is twisted; the same holds for other garments where shesh is not stated; and this is indispensable."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, wrong ruling",
+   "quote": "Priestly vestments require six-ply thread throughout ... All threads in the vestments are six-ply",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "משזר שמונה מעיל שנים עשר פרוכת עשרים וארבעה חושן ואפוד עשרים ושמונה"
+   },
+   "problem": "The baraita gives six only where shesh is stated. Twined pomegranates are eight, the robe twelve, the breastplate and ephod twenty-eight.",
+   "fix": "Where shesh is stated the thread is six-fold; twined is eight, the robe twelve, the curtain twenty-four, the breastplate and ephod twenty-eight."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דברים שנאמר בהן שש חוטן כפול ששה"
+   },
+   "problem": "The Rambam is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].argumentFlow[9].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject and wrong number",
+   "quote": "The breastplate's thread count (twenty-four) is derived from the belt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     51
+    ],
+    "quote": "ונילף מחשן ואפוד מה להלן עשרים ושמונה"
+   },
+   "problem": "The breastplate has twenty-eight strands. What is learned from the belt is the count of the robe's twined pomegranates, and the breastplate is the source the Gemara rejects.",
+   "fix": "The pomegranates' count (twenty-four, eight for each of three types) is derived from the belt, a garment without gold, and not from the breastplate and ephod."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "אלא דנין מאבנט ודנין בגד ודבר שלא נאמר בו"
+   },
+   "problem": "This is the Gemara's revised derivation, with Rashi's arithmetic, not the Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "וחד לשאר בגדים שלא נאמר בהן שש"
+   },
+   "problem": "The extension to other garments is the Gemara's reading of the five mentions. The Mishnah says nothing about shesh.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: two units confused",
+   "quote": "the six-ply refers to all thread types in the garment combined, each type contributing six",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "וחד שיהא חוטן כפול ששה וחד שיהיו שזורין"
+   },
+   "problem": "This mention teaches only that the six strands are twisted together (Rashi: together, all six of them). It does not speak of several types combined, and six from each type would not total six.",
+   "fix": "One mention teaches that the six strands of the thread are twisted together."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[6].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "linen has no branches like trees but only stalks, and the thread comes only from the central stalk",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     37
+    ],
+    "quote": "הפשתן והקנבוס אין להן בדים וענפים כעצים אלא עלין ואין הפשתן בא אלא מן הקנה האמצעי"
+   },
+   "problem": "The branches and the middle stalk are Rashi's words, and Rashi says flax has only leaves, not only stalks. The Gemara's own statement is Rabbi Yosei son of Rabbi Hanina's: bad is what grows from the ground stalk by stalk.",
+   "fix": "Rabbi Yosei son of Rabbi Hanina: 'bad' is a thing that grows from the ground stalk by stalk. Rashi: flax has no branches, only leaves, and comes from the middle stalk."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "this multiplying quality is part of what makes linen thread suitable for the six-ply requirement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "ואימא עמרא עמרא איפצולי מיפצלא כיתנא נמי איפצולי מפציל כיתנא אגב לקותיה מפציל"
+   },
+   "problem": "Splitting is a drawback in this exchange: wool is ruled out as 'bad' because it splits, flax is challenged on the same ground, and the answer is that it splits only through beating. Nothing connects it to six-ply thread.",
+   "fix": "Could bad be wool? Wool splits. But flax splits too? Flax splits only through beating."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and speaker not named",
+   "quote": "may not enter the Sanctuary and his service is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "דאמר רב חסדא דבר זה מתורת משה רבינו לא למדנו מדברי יחזקאל בן בוזי למדנו"
+   },
+   "problem": "The statement is Rav Hisda's, quoted within the reply to Rav Ashi as a parallel, not a ruling of the Gemara here. That the service is invalid is only in Rashi.",
+   "fix": "Speaker: Rav Hisda (cited in reply to Rav Ashi). His rule was learned from Ezekiel's words; Rashi identifies it as the rule that an uncircumcised priest's service is invalid."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[8].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: the point of the citation is missing",
+   "quote": "Ruling: Uncircumcised priest's service is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "אלא גמרא גמירי לה ואתא יחזקאל ואסמכה אקרא הכא נמי גמרא גמירי"
+   },
+   "problem": "The passage answers Rav Ashi's challenge to Ravina's proof from Ezekiel that shesh is linen: it was a received tradition that Ezekiel supported with a verse. No step mentions Ravina, Rav Ashi or the tradition, so the learner takes this as a free-standing ruling.",
+   "fix": "Ravina proves linen from Ezekiel 44:18; Rav Ashi asks who said it before Ezekiel; the answer, as with Rav Hisda's rule, is that it was a tradition Ezekiel supported with a verse.",
+   "doubt": true
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false grammar and wrong derivation",
+   "quote": "The breastplate uses 'ta'asenu' (singular command) while pomegranates use 've'asita' (plural, all types equal)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "תעשנו כתיב תעשנו לזה ולא לאחר"
+   },
+   "problem": "Rav Mari's point is the object suffix: make it, this one and no other. Ve'asita is singular, not plural; Rav Ashi learns from it that all the makings must be equal. No contrast of singular and plural is made.",
+   "fix": "Rav Mari: 'you shall make it' limits twenty-eight to the breastplate. Rav Ashi: 'and you shall make' requires all the makings of the pomegranates to be equal."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "רב מרי אמר תעשנו כתיב תעשנו לזה ולא לאחר רב אשי אמר ועשית"
+   },
+   "problem": "The two derivations are given by named sages, Rav Mari and Rav Ashi, not by the anonymous Gemara.",
+   "fix": "Step 10: Rav Mari and Rav Ashi. Step 11: Rav Ashi."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four equal types cannot divide evenly into twenty-eight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "נעביד תלתא דעשרה עשרה הוו להו תלתין נעביד תרי דתשעה תשעה וחד דעשרה"
+   },
+   "problem": "The pomegranates have three types. The argument is three tens make thirty, and two nines and a ten are unequal. Four does divide evenly into twenty-eight, so the stated reason is false.",
+   "fix": "three equal types cannot make twenty-eight: three tens are thirty, and nine, nine and ten are not equal"
+  },
+  {
+   "id": "F39",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-071b-l16, line 16",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "באלו נשאלין באורים ותומים"
+   },
+   "problem": "The Urim veTumim rule stands on line 14 in the Mishnah segment l11. The link goes to the baraita on thread counts.",
+   "fix": "yoma-071b-l11, line 14"
+  },
+  {
+   "id": "F40",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-071b-l26, line 26",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "חמשה קראי כתיבי"
+   },
+   "problem": "The five mentions are counted on line 23 in segment l19. The link goes to the question how shesh means linen.",
+   "fix": "yoma-071b-l19, line 23"
+  },
+  {
+   "id": "F41",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[4].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-071b-l31, line 31",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "וחד שיהיו שזורין"
+   },
+   "problem": "Twisting is on lines 24 to 25. The link goes to Ravina's proof from Ezekiel.",
+   "fix": "yoma-071b-l19, line 25"
+  },
+  {
+   "id": "F42",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[5].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-071b-l33, line 33",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "וחד לשאר בגדים שלא נאמר"
+   },
+   "problem": "The other garments are on line 25. The link goes to Rav Ashi's question about Ezekiel.",
+   "fix": "yoma-071b-l19, line 25"
+  },
+  {
+   "id": "F43",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[6].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-071b-l41, line 41",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "דבר העולה מן הקרקע בד בד"
+   },
+   "problem": "The definition of bad is on lines 28 to 29. The link goes to the derivation of twined as eight.",
+   "fix": "yoma-071b-l26, line 28"
+  },
+  {
+   "id": "F44",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[8].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-071b-l51, line 51",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "כל בן נכר ערל לב וערל בשר"
+   },
+   "problem": "The uncircumcised priest is on lines 35 to 38. The link goes to the derivation from the belt.",
+   "fix": "yoma-071b-l33, line 35"
+  },
+  {
+   "id": "F45",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[11].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-071b-l56, line 56",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "והיכי נעביד נעביד תלתא דעשרה עשרה"
+   },
+   "problem": "The twenty-eight argument is on lines 53 to 56 in segment l53b. The link goes to the robe's twelve strands.",
+   "fix": "yoma-071b-l53b, line 54"
+  },
+  {
+   "id": "F46",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[7].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 missing link",
+   "quote": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "כיתנא אגב לקותיה מפציל"
+   },
+   "problem": "The step on flax splitting has no source link.",
+   "fix": "yoma-071b-l26, line 30"
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording and omitted detail",
+   "quote": "A priest who consults the Urim ve'Tumim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "ואין נשאלין אלא למלך ולאב ב\"ד ולמי שהציבור צריך בו"
+   },
+   "problem": "The priest is the one consulted, not the one who consults. The Mishnah's limit to the king, the head of the court and one whom the community needs is not mentioned.",
+   "fix": "The priest is consulted through the Urim veTumim only in all eight garments, and only for the king, the head of the court, or one whom the community needs."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Thread-count derivation from 'shesh' (six-ply)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "משזר שמונה מנא לן"
+   },
+   "problem": "The derivation of twined as eight, half of the topic, is not described, nor the opening question about the robe's twelve strands.",
+   "fix": "Mention that twined is derived as eight and that the robe's twelve is taken up at the end of the amud."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].type",
+    "sugyot[2].argumentFlow[7].type",
+    "sugyot[2].argumentFlow[10].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ואימא עמרא עמרא איפצולי"
+   },
+   "problem": "Every step is typed as a ruling, though most are questions, objections and derivations.",
+   "fix": "Use question, challenge, answer and proof types."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 205,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Verse citations and other tractate references were checked from memory only, since no outside source may be opened"
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-71b-c1",
+ "daf": "71b",
+ "pageReading": "Line 1: end of Job 14:9, continuing R. Berekhya's citation from the previous amud; Rashi: people of Torah. Line 2: heading from the Mishnah, 'he would make a festive day for his loved ones'. Lines 2-11: baraita: the crowd leaves a High Priest for Shemaya and Avtalyon (two men); he says 'let the sons of the nations come in peace', they answer by who does the deed of Aaron. Lines 11-16: Mishnah: eight garments and four; Urim veTumim only for king, head of court, one the public needs. Lines 16-19: baraita of thread counts 6, 8, 12, 24, 28. Lines 19-26: six from five mentions, the last making it indispensable. Lines 26-31: shesh is linen, R. Yosei b. R. Chanina from bad; wool and flax splitting. Lines 31-41: Ravina from Ezekiel; Rav Ashi objects; answer: a tradition that Ezekiel supported. Lines 41-46: moshzar eight from the curtain, 24 over three kinds. Lines 46-53: challenge from breastplate and ephod (gold), counter-challenge that the curtain is a tent, conclusion from the belt. Line 53: Rav Mari, ta'asenu. Lines 53-56: Rav Ashi, ve'asita, all makings equal, so not 28. Line 56: source for the robe's twelve, cut off mid verse; line 57 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "and when twisted together they are twenty-four. Ta'asenu",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אהדיוט קאי"
+   },
+   "problem": "The English belongs to Rashi 56 (the belt's strands). This line says that 'and trousers etc.' refers to the ordinary priest, then opens the next comment, 'In these'.",
+   "fix": "and trousers etc. - this refers to the ordinary priest. In these"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "and pants etc. - this refers to the ordinary priest. With these",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "וכששוזרן יחד הוו להו"
+   },
+   "problem": "The English belongs to Rashi 11. This line says that when the belt's kinds are twisted together they are twenty-four, then opens the comment on ta'asenu.",
+   "fix": "and when twisted together they are twenty-four. Ta'asenu"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "Five mentions are written - next to one another, and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בלא שש ואין זאת אלא רמונים"
+   },
+   "problem": "The English belongs to Rashi 23. This line says that the moshzar meant is written without shesh, and that is only the pomegranates.",
+   "fix": "without shesh, and this is only the pomegranates."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "without shesh, and this is only for the pomegranates.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "חמשה קראי כתיבי"
+   },
+   "problem": "The English belongs to Rashi 17. This line comments on 'five mentions are written': they stand next to one another.",
+   "fix": "Five mentions are written - next to one another, and"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed meaning",
+   "quote": "his service is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "עבודתו פסולה"
+   },
+   "problem": "Rashi says the service of an uncircumcised priest is invalid; the English says the opposite.",
+   "fix": "his service is invalid. As there, twenty-four -"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מריח מים יפריח"
+   },
+   "problem": "Nothing in the verse or in Rashi concerns doubt or stringency; the sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מריח מים יפריח"
+   },
+   "problem": "The line is an aggadic verse with Rashi's explanation. It states no ruling, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "walked after the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואזלי בתר שמעיה ואבטליון"
+   },
+   "problem": "The people walked after two men, Shemaya and Avtalyon, not three.",
+   "fix": "walked after the two"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אתו שמעיה ואבטליון"
+   },
+   "problem": "Only two people, Shemaya and Avtalyon, came to take leave and were insulted; the text says three.",
+   "fix": "'When the two come to take leave' and 'since the two came from descendants of Sennacherib'"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three halves of the answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "ולא ייתי בר אהרן"
+   },
+   "problem": "The answer has two halves: the sons of the nations who do Aaron's deed, and the son of Aaron who does not.",
+   "fix": "The two halves of the answer"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "High Priest (in the baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ויום טוב היה עושה לאוהביו"
+   },
+   "problem": "These words are about the High Priest, not spoken by him, and they stand before the baraita opens with 'the Rabbis taught'. They are the Mishnah's words, quoted by the Gemara as a heading.",
+   "fix": "Mishnah (quoted by the Gemara)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yosei b. Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "רבי יוסי ברבי חנינא"
+   },
+   "problem": "The derivation from bad is by R. Yosei son of R. Chanina. No R. Yosei b. Ravina is on the page, and the summary names the right sage.",
+   "fix": "R. Yosei b. R. Chanina"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רבינא אמר מהכא"
+   },
+   "problem": "The derivation from Ezekiel is by Ravina, not R. Chanina.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah's thread counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ת\"ר דברים שנאמר בהן שש"
+   },
+   "problem": "The thread counts are from the baraita the Gemara brings ('the Rabbis taught'), not from the Mishnah.",
+   "fix": "The baraita's thread counts"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that it be dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "וחד לעכב"
+   },
+   "problem": "Le'akev means that the requirement is indispensable. The answer states the opposite.",
+   "fix": "that it be indispensable"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-071b-l53b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "such as the curtain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אלא דנין מאבנט"
+   },
+   "problem": "The unbolded closing gloss points to the curtain as the source, though the Gemara has just moved from the curtain to the belt. It is worded only as an example.",
+   "fix": "such as the belt",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; verse references were checked from memory only, since no outside source was allowed."
+ ]
+}
