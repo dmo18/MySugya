@@ -318,8 +318,6 @@ TRACTATE_META.enCorrections = {
 TRACTATE_META.rulingHolds = [
   "yoma-025a-s01",
   "yoma-025a-s02",
-  "yoma-025b-s01",
-  "yoma-025b-s03",
   "yoma-026a-s01",
   "yoma-026a-s02",
   "yoma-026a-s03",
@@ -63053,7 +63051,7 @@ const DAF_CONTENT = {
   "25b": {
     canonicalRef: "Yoma 25b",
     daf: "25b",
-    summary: "The Gemara debates whether one priest can do both the slaughter and the blood-sprinkling of the tamid, and whether the slaughterer or the sprinkler collects the blood. Multiple proofs from baraitot and mishnayot resolve that the sprinkler is the collector. The page then analyzes Ben Azzai and Rabbi Akiva's dispute about the order for carrying the tamid's limbs to the altar, with Rava explaining that all tannaim agree the head goes up first.",
+    summary: "The amud opens with proofs on whether a lottery is held for each Temple service. R. Yehuda's baraita says there was no lottery for the coal pan: the priest who won the incense told the one with him, 'Win with me in the coal pan.' The Gemara answers that coal pan and incense are one service, and when some read the baraita the other way (other services do need a lottery), it answers that the coal pan had to be stated, since one might think that because it is not common and it enriches it gets a lottery of its own. R. Chiyya's baraita settles it: not every service gets a lottery; twelve of his brother priests are drawn along with the priest who won the tamid. On the Mishnah's second lottery the Gemara asks who receives the blood: the slaughterer (the sprinkler, out of fondness for sprinkling, might not receive all of it) or the sprinkler (a non-priest sometimes slaughters). Ben Katin's twelve spigots for the laver show that the sprinkler receives, since otherwise there would be thirteen; Rav Acha son of Rava adds the wording 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle.' On Ben Azzai's statement in the Mishnah a baraita gives four orders for bringing the limbs up: the way it walks, the way it is skinned (R. Yosei), the way it is cut up (R. Akiva) and the way of its quality (R. Yosei HaGelili). The verse 'every good piece, the thigh and the shoulder' is answered as speaking of a lean animal. Rava says our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat. The leg goes up with the head because the head has many bones, and the head goes first, by all views, from 'his head and his fat, and he shall arrange' (Leviticus 1:12). The amud ends as the Gemara begins to ask what the other mention of the fat comes for; the question continues on the next amud.",
     sugyot: [
       {
         id: "yoma-025b-s01",
@@ -63064,25 +63062,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-025b-l01",
           endLineId: "yoma-025b-l08",
           startVilnaLine: 1,
-          endVilnaLine: 8
+          endVilnaLine: 11
         },
         display: {
-          whats: "Can one priest perform both the slaughter and the blood-sprinkling of the tamid? Multiple baraitot are cited but the question remains open.",
-          title: "Grouped lottery, not merged roles: why the coal-pan precedent cannot settle slaughter and sprinkling",
-          hint: "R. Chiyya's baraita ultimately settles that no separate lottery is held for each individual task."
+          title: "A lottery for each service? R. Yehuda's coal pan and R. Chiyya's twelve priests",
+          whats: "Come and hear: R. Yehuda says there was no lottery for the coal pan; the priest who won the incense said to the one with him, 'Win with me in the coal pan.' The Gemara answers that coal pan and incense are different, because they are one service. Some say the reasoning runs the other way: only coal pan and incense, being one service, go without a separate lottery, but other services require one. That is answered too: the coal pan had to be stated, since one might think that because it is not common and it enriches it should get a lottery of its own. Then R. Chiyya's baraita: a lottery is not held for each and every service; rather, twelve of his brother priests are drawn along with the priest who won the tamid. The Gemara: learn from it.",
+          hint: "If R. Yehuda says the coal pan had no lottery of its own, why does that not settle whether each service needs a lottery, and what does settle it?"
         },
         learning: {
-          learnerQuestion: "Why does a baraita about combining the coal-pan and incense roles fail to settle whether slaughter and blood-sprinkling can also go to the same priest?",
-          coreTension: "Any precedent for combining two Temple tasks under one lottery winner looks like it should generalize to other task pairs, yet the Gemara refuses to extend the coal-and-incense precedent to slaughter and sprinkling.",
-          coreMove: "The Gemara distinguishes physically inseparable acts, the coal-pan and incense must happen as one continuous motion by one person, from sequential but distinct acts like slaughter and blood-sprinkling. R. Chiyya's explicit ruling that no per-task lottery is held then settles the structural question: tasks are grouped together in a single lottery round, but grouping the lottery is not the same as proving one priest performs every task in the group.",
-          resolution: "No separate lottery is held for each individual task; related tasks are grouped together in one lottery round. Whether slaughter and blood-collection specifically fall to the same priest is a separate question, taken up immediately afterward.",
+          learnerQuestion: "Is a separate lottery held for each and every Temple service, or do other priests come along with the one who won?",
+          coreTension: "R. Yehuda's statement that the coal pan had no lottery seems to show that services go without their own lottery, but it can also be read as an exception: coal pan and incense are one service, so other services would still need a lottery.",
+          coreMove: "The Gemara blocks R. Yehuda's baraita as a proof in both directions. Against the first reading: coal pan and incense are one service. Against the 'some say' reading: R. Yehuda had to state the coal pan, since one might think that because it is not common and it enriches it deserves a lottery of its own (Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those who perform it wealthy). The question is then settled from R. Chiyya's baraita, which says outright that a lottery is not held for each service.",
+          resolution: "Settled by R. Chiyya's baraita, with the Gemara's 'learn from it': a lottery is not held for each and every service; twelve of his brother priests are drawn along with the priest who won the tamid.",
           takeaway: {
             type: "legal_principle",
-            text: "A shared lottery round does not by itself prove that the same priest performs every task within it. Physically inseparable tasks must be combined; which priest performs each sequential task is determined by separate criteria."
+            text: "R. Chiyya's baraita: not every service gets its own lottery; the winner of the tamid draws twelve of his brother priests along with him. R. Yehuda's coal-pan baraita proves nothing either way, because coal pan and incense are one service and the coal pan had to be stated."
           },
-          ahaMoment: "The coal-pan and incense are inseparable not just in practice but as a single combined service; that distinction between intrinsically linked services and separable ones, not the lottery's grouping, is what drives the legal analysis.",
-          learningBlocker: "Learners may read 'no per-task lottery' as meaning one priest does everything assigned in that lottery round. The grouping is a procedural fact about how the lottery is conducted; which specific priest performs which task within the group is answered separately, and the Gemara goes on to establish that the blood collector is the sprinkler, not the slaughterer.",
-          memoryAnchor: "Coal-pan and incense are like one glove, you cannot hold the coal without the incense going in, so they must be one role. Slaughter and blood-sprinkling are two separate steps; grouped lottery, not automatically merged roles."
+          ahaMoment: "The same baraita of R. Yehuda is read as a proof for both sides, and the Gemara turns both readings aside; only R. Chiyya's explicit wording decides.",
+          learningBlocker: "Learners take 'one service' to mean one priest does both the coal pan and the incense. In R. Yehuda's words the incense winner tells another priest, 'Win with me in the coal pan', and Rashi says the incense needs two priests; because coal pan and incense are one service (דחדא עבודה היא), one lottery covers both.",
+          memoryAnchor: "Coal pan rides on the incense lottery; twelve priests ride on the tamid winner."
         },
         lines: [
           { id: "yoma-025b-l01", kind: "gemara", he: "תָּא שְׁמַע, רַבִּי יְהוּדָה אוֹמֵר: לֹא הָיָה פַּיִיס\nלַמַּחְתָּה, אֶלָּא כֹּהֵן שֶׁזָּכָה בִּקְטֹרֶת אוֹמֵר לָזֶה\nשֶׁעִמּוֹ ״זְכֵה עִמִּי בַּמַּחְתָּה״.",
@@ -63104,109 +63102,152 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-025b-l01",
-            type: "question",
-            label: "Slaughter + sprinkling: one lottery?",
-            text: "Did the second lottery assign slaughter and blood-sprinkling to the same priest, or separately?",
+            type: "proof",
+            label: "Attempted proof: R. Yehuda, no lottery for the coal pan",
+            text: "Come and hear: R. Yehuda says there was no lottery for the coal pan; rather, the priest who won the incense says to the one with him, 'Win with me in the coal pan.' Rashi: the incense needs two priests, one who brings it into the Sanctuary and burns it and one who scoops coals from the outer altar and puts them on the inner altar; the lottery was held only for the incense, so evidently not for each and every service.",
             sourceRefs: [
-              "Yoma.25b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l01",
+                vilnaLine: 2
+              }
             ]
           },
           {
             id: "yoma-025b-l03",
-            type: "proof",
-            label: "R. Yehuda baraita: coal + incense combined",
-            text: "R. Yehuda: the lottery assigned both coal-pan carrying and incense-burning to the same priest, suggesting tasks can be combined.",
+            type: "rejection",
+            label: "Coal pan and incense are one service",
+            text: "The proof is turned aside: the coal pan and the incense are different, because they are one service.",
             sourceRefs: [
-              "Yoma.25b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l03",
+                vilnaLine: 3
+              }
             ]
           },
           {
             id: "yoma-025b-l04",
-            type: "objection",
-            label: "Coal and incense are inseparable",
-            text: "Rejected: coal-pan and incense must be done together by one person - they are not two tasks but one combined act. The analogy fails.",
+            type: "challenge",
+            label: "Some say: the other services do need a lottery",
+            text: "Some say the inference runs the other way: specifically coal pan and incense, which are one service, go without a separate lottery, but other services require a lottery.",
             sourceRefs: [
-              "Yoma.25b.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l04",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l04",
+                vilnaLine: 5
+              }
             ]
           },
           {
             id: "yoma-025b-l06",
-            type: "claim",
-            label: "Alternative: incense must be new",
-            text: "Others read the baraita as: specifically because incense must always be a new priest, the lottery needed to specify this unique restriction.",
+            type: "answer",
+            label: "The coal pan had to be stated",
+            text: "R. Yehuda needed to state the coal pan: you might have said that since it is not common and it enriches, we should institute a lottery for it by itself; he teaches us otherwise. Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those who are occupied with it wealthy.",
             sourceRefs: [
-              "Yoma.25b.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l06",
+                vilnaLine: 8
+              }
             ]
           },
           {
             id: "yoma-025b-l08",
-            type: "ruling",
-            label: "R. Chiyya: no per-task lottery",
-            text: "R. Chiyya explicitly: no separate lottery is held for each individual service. The second lottery assigned groups of related tasks.",
+            type: "proof",
+            label: "R. Chiyya: not a lottery for each service",
+            text: "Come and hear: R. Chiyya taught: a lottery is not held for each and every service; rather, the priest who won the tamid, twelve of his brother priests are drawn along with him. The Gemara: learn from it.",
             sourceRefs: [
-              "Yoma.25b.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l08",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l08",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l08",
+                vilnaLine: 10
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "second lottery",
-          "tamid service",
-          "ketoret (incense) offering"
+          "Background from 25a: the Gemara asked whether, when the priests hold a lottery, they hold it for one service or for each and every service.",
+          "The incense was burned on coals that a priest brought in a coal pan (Rashi on line 1)."
         ],
         misconceptions: [
           {
-            misconception: "The coal-pan and incense require two separate lottery slots.",
-            correction: "They are a single inseparable act, physically requiring one continuous motion, and are assigned to one priest."
+            misconception: "R. Yehuda means that one priest both carries the coal pan and burns the incense.",
+            correction: "The incense winner says to the one with him, 'Win with me in the coal pan' (lines 2 to 3), and Rashi says the incense needs two priests. Because coal pan and incense are one service, one lottery covers both."
           },
           {
-            misconception: "The incense lottery worked the same as all other task lotteries.",
-            correction: "Incense always went to a new priest (a first-timer rule), making its lottery treatment unique among the grouped tasks."
+            misconception: "The 'some say' reading is the Gemara's conclusion: every service other than the coal pan has its own lottery.",
+            correction: "It is answered at once (the coal pan had to be stated, lest it be given its own lottery because it is not common and it enriches), and R. Chiyya's baraita then says a lottery is not held for each and every service."
           }
         ],
         relatedSugyot: [
           {
-            daf: "26a",
-            sugyaId: "yoma-026a-s02"
-          },
-          {
-            daf: "22b",
-            sugyaId: "yoma-022b-s02"
+            daf: "25b",
+            sugyaId: "yoma-025b-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Visual showing why some task pairs are inherently linked while others are distinct",
-            type: "contrast",
-            label: "Coal + incense (inseparable) vs slaughter + sprinkling (separable)"
+            item: "R. Yehuda's baraita read two ways: no lottery per service (answered: coal pan and incense are one service) and other services need a lottery (answered: the coal pan had to be stated)",
+            type: "contrast"
           },
           {
-            item: "How groups of related tasks were assigned in one lottery round",
-            type: "sequence",
-            label: "Lottery assignment method"
+            item: "R. Chiyya: one priest wins the tamid lottery and twelve of his brother priests are drawn along with him",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "Why can't the coal-pan/incense analogy prove that slaughter and blood-sprinkling can go to one priest?",
-            answer: "Coal-pan and incense are physically inseparable - one person must do both simultaneously. Slaughter and blood-sprinkling are distinct sequential acts."
+            question: "Why might one have thought the coal pan deserves a lottery of its own?",
+            answer: "Because it is not common and it enriches (line 7). Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those occupied with it wealthy. R. Yehuda teaches that it still has no separate lottery."
           },
           {
-            question: "What does R. Chiyya's baraita establish about how the lottery worked?",
-            answer: "No separate lottery is held for each individual service task - tasks were grouped and assigned together."
+            question: "What does R. Chiyya's baraita add that R. Yehuda's does not?",
+            answer: "It states outright that a lottery is not held for each and every service: twelve of his brother priests are drawn along with the priest who won the tamid. The Gemara concludes 'learn from it'."
           }
         ],
-        finalRuling: "R. Chiyya's baraita establishes that no per-task lottery was held; the question of who collected the blood is addressed in the next sugya.",
+        finalRuling: "R. Chiyya's baraita, accepted by the Gemara with 'learn from it' (lines 8 to 11): a lottery is not held for each and every service; rather, twelve of his brother priests are drawn along with the priest who won the tamid.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "lottery assignment",
+          "lottery",
           "coal-pan",
-          "ketoret",
-          "tamid slaughter",
-          "blood sprinkling",
-          "Temple procedure"
+          "incense",
+          "rabbi-yehuda",
+          "rabbi-chiyya",
+          "tamid"
         ],
         review: "reviewed"
       },
@@ -63219,25 +63260,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-025b-l11",
           endLineId: "yoma-025b-l20",
           startVilnaLine: 11,
-          endVilnaLine: 20
+          endVilnaLine: 22
         },
         display: {
-          whats: "Who collects the tamid's blood - the sprinkler or the slaughterer? The Gemara proves it must be the same priest who sprinkles.",
-          title: "Filling the mishna's silence: why the blood collector must also be the sprinkler",
-          hint: "Continuity of blood service from collection through sprinkling matters: one priest should handle the blood throughout."
+          title: "Who receives the tamid's blood: the slaughterer or the sprinkler?",
+          whats: "On the Mishnah's second lottery the Gemara asks who receives the blood (Rashi: the Mishnah counted no priest for it, so one of the listed priests does it). Perhaps the slaughterer, for if the sprinkler received, out of his fondness for sprinkling he would not receive all the blood. Or perhaps the sprinkler, for if the slaughterer received, sometimes a non-priest slaughters. Come and hear: Ben Katin made twelve spigots for the laver so that the twelve priests engaged in the tamid could sanctify their hands and feet at once; if the slaughterer received, there would be thirteen. So the sprinkler receives. Rav Acha son of Rava tells Rav Ashi that we learned it too: 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle.'",
+          hint: "If the sprinkler might not receive all the blood out of fondness for sprinkling, why does the Gemara conclude that the sprinkler is the one who receives it?"
         },
         learning: {
-          learnerQuestion: "If the mishna only names who sprinkles the blood, why does the Gemara insist the very same priest must have collected it too?",
-          coreTension: "The mishna's silence about who collects the blood could just as easily mean the slaughterer, already standing at the animal, collects it; instead the Gemara reads that silence as assuming a stricter single-handler rule.",
-          coreMove: "Multiple independent proofs, the priest count implied by the Tamid mishna, a direct baraita, and Rav Acha son of Rava's additional source, all converge on the same answer: continuity of custody. Blood that changes hands between collection and sprinkling carries the same invalidation risk the Gemara guards against in other blood services, so the mishna's silence is read as presupposing the sprinkler collects, not as leaving the question open.",
-          resolution: "The priest who sprinkles the tamid's blood on the altar is the same priest who collected it after slaughter; continuity of custody from collection through sprinkling is the operative rule.",
+          learnerQuestion: "The Mishnah's second lottery names a slaughterer and a sprinkler but no one who receives the blood; which of them receives it?",
+          coreTension: "Each side has a concern: if the sprinkler receives, his fondness for sprinkling may keep him from receiving all the blood; if the slaughterer receives, the slaughterer is sometimes a non-priest, who cannot receive.",
+          coreMove: "The Gemara decides by counting. Ben Katin made twelve spigots so the twelve priests engaged in the tamid could sanctify their hands and feet at once. If the slaughterer received, there would be thirteen; Rashi explains that the Mishnah counts thirteen services, slaughter needs no washing even by a priest because it is valid by a non-priest, but a slaughterer who also received would have to wash for the receiving. So the sprinkler receives. Rav Acha son of Rava supports it from the wording 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle' (Rashi: in tractate Tamid).",
+          resolution: "The Gemara concludes, 'learn from it': the one who sprinkles receives the blood. Rav Acha son of Rava adds a supporting source, also closed with 'learn from it'.",
           takeaway: {
             type: "legal_principle",
-            text: "Where a source text is silent about a transitional step, the Gemara reads that silence through governing principles already established elsewhere, here continuity of blood-service custody, rather than treating the silence as permission to deviate."
+            text: "The sprinkler receives the tamid's blood: with twelve spigots for twelve priests, a slaughterer who also received would make thirteen."
           },
-          ahaMoment: "Blood that stays in one priest's hands from collection through sprinkling has unbroken chain of custody; the service's integrity, not the mishna's wording alone, is what drives the single-handler reading.",
-          learningBlocker: "Learners may wonder what happens if the slaughterer collects the blood by mistake, whether it could simply be handed to the designated sprinkler. The sugya does not address this contingency; its proofs establish the standard procedure, that the sprinkler collects, not the consequences of a deviation from it.",
-          memoryAnchor: "The blood collector equals the blood sprinkler: one priest, unbroken custody, from neck to altar corner."
+          ahaMoment: "The number of spigots on the laver answers a question about the blood: twelve spigots fit only if the slaughterer, who needs no washing, does not also receive.",
+          learningBlocker: "Rashi counts thirteen services in the Mishnah's tamid lottery, so learners expect thirteen spigots. Rashi: slaughter needs no sanctifying of hands and feet, since it is valid by a non-priest, so twelve suffice as long as the slaughterer does not receive.",
+          memoryAnchor: "Twelve spigots, not thirteen: the sprinkler is the receiver."
         },
         lines: [
           { id: "yoma-025b-l11", kind: "gemara", he: "פַּיִיס הַשֵּׁנִי וְכוּ׳.\nאִיבַּעְיָא לְהוּ: מִי מְקַבֵּל? שׁוֹחֵט מְקַבֵּל, דְּאִי\nאָמְרַתְּ זוֹרֵק מְקַבֵּל — אַגַּב חַבִּיבוּתֵיהּ, לָא מְקַבֵּל\nלֵיהּ לְכוּלֵּיהּ דָּם.",
@@ -63260,99 +63301,169 @@ const DAF_CONTENT = {
           {
             id: "yoma-025b-l11",
             type: "question",
-            label: "Who collects the blood?",
-            text: "The mishna assigns blood-sprinkling to a specific lottery winner but does not specify who collects the blood after slaughter.",
+            label: "Who receives the blood?",
+            text: "On the Mishnah's 'the second lottery, etc.' a question was asked: who receives? Rashi: the blood of the tamid; since the Mishnah did not count a priest for it, one of these does it.",
             sourceRefs: [
-              "Yoma.25b.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l11",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l11",
+                vilnaLine: 12
+              }
             ]
           },
           {
-            id: "yoma-025b-l13",
+            id: "yoma-025b-l12",
             type: "claim",
-            label: "Sprinkler also collects",
-            text: "The sprinkler collects the blood, since continuity from collection to sprinkling prevents the blood from becoming invalid.",
+            label: "Side one: the slaughterer receives",
+            text: "The slaughterer receives, for if you say the sprinkler receives, out of his fondness [for sprinkling] he would not receive all the blood. Rashi: sprinkling is the altar's service, and one must receive all the blood, as the Gemara says later (48a).",
             sourceRefs: [
-              "Yoma.25b.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l11",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l11",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l14",
+            type: "claim",
+            label: "Side two: the sprinkler receives",
+            text: "Or perhaps the sprinkler receives, for if you say the slaughterer receives, sometimes a non-priest slaughters. Rashi: slaughter is valid by a non-priest, but receiving by him is invalid, since from receiving onward the verse (Leviticus 1) requires priests.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l14",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l14",
+                vilnaLine: 15
+              }
             ]
           },
           {
             id: "yoma-025b-l15",
             type: "proof",
-            label: "Proof from Tamid mishna count",
-            text: "If the slaughterer collected the blood, the Tamid mishna's priest count would be wrong - proving the sprinkler is the collector.",
+            label: "Ben Katin's twelve spigots",
+            text: "Come and hear: Ben Katin (Rashi: a High Priest) made twelve spigots for the laver, so that the twelve brother priests engaged in the tamid could sanctify their hands and feet at once.",
             sourceRefs: [
-              "Yoma.25b.8",
-              "Yoma.25b.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l15",
+                vilnaLine: 15
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l15",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l15",
+                vilnaLine: 17
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l18",
+            type: "conclusion",
+            label: "Otherwise there would be thirteen",
+            text: "If the slaughterer received, there would be thirteen. Rashi: the Mishnah counts thirteen services in the tamid lottery, but slaughter needs no sanctifying of hands and feet even by a priest, since it is valid by a non-priest; a slaughterer who received would have to sanctify them for the receiving. So the sprinkler receives. Learn from it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l18",
+                vilnaLine: 19
+              }
             ]
           },
           {
             id: "yoma-025b-l20",
             type: "proof",
-            label: "Rav Acha's additional support",
-            text: "Rav Acha son of Rava adds a further proof from the Tamid mishna's explicit sequence.",
+            label: "Rav Acha son of Rava: we learned it too",
+            text: "Rav Acha son of Rava said to Rav Ashi: we too learned it: 'The slaughterer slaughtered, and the receiver received, and he comes to sprinkle.' Rashi: in tractate Tamid. The Gemara: learn from it.",
             sourceRefs: [
-              "Yoma.25b.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l20",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l20",
+                vilnaLine: 21
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid blood service",
-          "four blood services",
-          "zerikah (sprinkling)"
+          "Receiving (kabbalah) is catching the slaughtered animal's blood in a vessel; sprinkling (zerika) is applying it to the altar.",
+          "The laver (kiyor) is where the priests sanctify their hands and feet (lines 16 to 18)."
         ],
         misconceptions: [
           {
-            misconception: "The slaughterer naturally collects the blood since he is already standing at the animal.",
-            correction: "The Gemara establishes it is the designated sprinkler, not the slaughterer, who must collect the blood."
+            misconception: "The Gemara chooses the sprinkler because handing the blood from one priest to another could make it invalid.",
+            correction: "The page gives no such reason. It decides from Ben Katin's twelve spigots: if the slaughterer received there would be thirteen, so the sprinkler receives; Rav Acha son of Rava adds the wording 'the receiver received, and he comes to sprinkle'."
           },
           {
-            misconception: "Blood collection and sprinkling are separate roles that can go to different priests.",
-            correction: "They must be performed by the same priest, to maintain unbroken continuity of the blood service."
+            misconception: "Thirteen spigots would be needed because thirteen priests serve in the tamid.",
+            correction: "Rashi: the Mishnah counts thirteen services, but the slaughterer needs no sanctifying of hands and feet, since slaughter is valid by a non-priest. Only a slaughterer who also received would bring the count to thirteen."
           }
         ],
         relatedSugyot: [
           {
-            daf: "25a",
-            sugyaId: "yoma-025a-s02"
-          },
-          {
-            daf: "32b",
-            sugyaId: "yoma-032b-s02"
+            daf: "25b",
+            sugyaId: "yoma-025b-s01"
           }
         ],
         visualizableElements: [
           {
-            item: "One priest: collects blood from neck, carries to altar, sprinkles on corners",
-            type: "sequence",
-            label: "Blood service chain"
+            item: "The two sides of the question: slaughterer receives (the sprinkler might not receive all the blood) and sprinkler receives (a non-priest sometimes slaughters)",
+            type: "contrast"
           },
           {
-            item: "Two distinct roles: slaughterer ends his service at the neck; the sprinkler begins at the same moment",
-            type: "relationship",
-            label: "Slaughterer vs blood handler"
+            item: "Ben Katin's laver with twelve spigots for the twelve priests who sanctify hands and feet, the slaughterer standing apart",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "Who collects the blood in the tamid service - the slaughterer or the sprinkler?",
-            answer: "The sprinkler, who collects the blood and then sprinkles it himself to maintain continuity of the blood service."
+            question: "What concern supports each side of 'who receives the blood?'",
+            answer: "Slaughterer receives: otherwise the sprinkler, out of fondness for sprinkling, would not receive all the blood. Sprinkler receives: otherwise, since a non-priest sometimes slaughters, the slaughterer could not receive."
           },
           {
-            question: "What is the practical concern behind having one priest do both blood collection and sprinkling?",
-            answer: "To prevent the blood from becoming invalid through delay or improper transfer between priests."
+            question: "How do Ben Katin's twelve spigots decide the question?",
+            answer: "They served the twelve priests engaged in the tamid. If the slaughterer also received there would be thirteen; Rashi explains that slaughter alone needs no washing, but receiving does. So the sprinkler receives."
           }
         ],
-        finalRuling: "The priest who sprinkles the blood on the altar is the same priest who collected it after slaughter.",
+        finalRuling: "The Gemara's conclusion, 'learn from it' (line 19): the one who sprinkles is the one who receives the blood.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "blood collection",
-          "blood sprinkling",
-          "tamid service",
-          "service continuity",
-          "priest assignment"
+          "tamid",
+          "receiving-blood",
+          "sprinkling-blood",
+          "slaughter-by-non-priest",
+          "ben-katin",
+          "laver"
         ],
         review: "reviewed"
       },
@@ -63365,25 +63476,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-025b-l23",
           endLineId: "yoma-025b-l40",
           startVilnaLine: 23,
-          endVilnaLine: 40
+          endVilnaLine: 43
         },
         display: {
-          whats: "Ben Azzai disputes the mishna's order of carrying tamid limbs; Rabbi Akiva explains they go in cutting order; Rava proves all tannaim agree the head goes first. The right leg always accompanies the head.",
-          title: "A three-way dispute that turns out to be one agreement: Rava on why the head always leads",
-          hint: "The sequence of limbs to the altar reflects both anatomical logic and the principle that the most significant limb (the head) leads."
+          title: "Four orders for bringing up the limbs, Rava on quality, and why the head goes first",
+          whats: "On the Mishnah's 'Ben Azzai said before R. Akiva, etc.' a baraita sets out four orders for bringing the limbs up: the way it walks (head and leg, breast and gerah, two forelegs, two flanks, tail and leg); R. Yosei, the way it is skinned (head and leg, tail and leg, two flanks, two forelegs, breast and gerah); R. Akiva, the way it is cut up (head and leg, two forelegs, breast and gerah, two flanks, tail and leg); R. Yosei HaGelili, the way of its quality (head and leg, breast and gerah, two flanks, tail and leg, two forelegs). The verse 'every good piece, the thigh and the shoulder' is answered: that is a lean animal. Rava: our tanna and R. Yosei both follow the quality of the meat; one follows the limb, the other the fat. The leg goes up with the head because the head has many bones. That the head goes first by all views is learned from 'his head and his fat, and he shall arrange' (Leviticus 1:12). The Gemara then begins to ask what the other mention of the fat is for; the question continues on the next amud.",
+          hint: "All four orders begin with the head and the leg; what does each order follow, and from where does the Gemara learn that the head goes first?"
         },
         learning: {
-          learnerQuestion: "If Ben Azzai, the mishna, and R. Yosei HaGelili each give a different account of the tamid's limb order, are they really disagreeing with each other?",
-          coreTension: "Three named traditions describing the same procedure look like a genuine three-way dispute over Temple practice, the kind that would normally require picking a winner.",
-          coreMove: "Rava reframes the dispute by isolating what all three actually share: the head, accompanied by the right leg as the side of honor, is carried to the altar first in every version. What looked like competing full orderings collapses into one shared starting principle, with real disagreement confined to the lower-stakes question of what follows the head.",
-          resolution: "All tannaim agree the head, together with the right leg, is carried to the altar first. The dispute among them is limited to the sequence of the remaining limbs.",
+          learnerQuestion: "In what order are the tamid's limbs brought up to the altar, and what is each order based on?",
+          coreTension: "The tannaim agree that the head and the leg come first, but disagree on everything after: the way the animal walks, the way it is skinned, the way it is cut up, or the quality of the pieces.",
+          coreMove: "The baraita gives four orders, each tied to a principle (Rashi: walking puts the head side first; skinning runs from the legs toward the head; cutting up follows the order the animal is cut into limbs after skinning; quality puts the choicest first). A verse naming thigh and shoulder as the good pieces is answered as speaking of a lean animal. Rava then says that our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat (Rashi: limb size against fat). The Gemara explains why the leg joins the head and derives from Leviticus 1:12 that the head goes first.",
+          resolution: "The dispute over the order is not decided on this amud. The Gemara states that by all views the head goes first, from 'his head and his fat, and he shall arrange'; its question about the other mention of the fat is cut off at the foot of the amud and continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "A dispute that looks total at first can collapse into agreement on the operative principle once a later authority isolates what the disputants actually share."
+            text: "Four orders for the limbs, each built on a different principle (walking, skinning, cutting up, quality), all opening with the head and the leg. The leg goes with the head because the head has many bones, and the head first is learned from Leviticus 1:12."
           },
-          ahaMoment: "Rava's reconciliation shows that what looks like a fundamental dispute is actually agreement on the core principle, the head always leads, with disagreement only on the details of what follows.",
-          learningBlocker: "Learners may assume the limb order carries the same stakes as the slaughter/sprinkling question, where the Gemara works hard to pin down exactly who must perform which role. This sugya does not state whether deviating from the limb order invalidates the offering or is merely a procedural preference; that question is left open here.",
-          memoryAnchor: "All tannaim: head first, right leg alongside, like a general leading a march. Real dispute only over what follows."
+          ahaMoment: "Rava finds a shared principle where the orders differ: our tanna and R. Yosei both rank by the quality of the meat, but one measures it by the limb and the other by the fat.",
+          learningBlocker: "Two different R. Yoseis appear: R. Yosei (skinning order) and R. Yosei HaGelili (quality order). Rava's words name only 'R. Yosei'; his phrase 'the quality of the meat' (עילויא) matches the quality order (עילויו), and Rashi says that R. Yosei follows the fat.",
+          memoryAnchor: "Walk, skin, cut, quality: four orders, one opening. Head and leg first, the leg because the head is mostly bone."
         },
         lines: [
           { id: "yoma-025b-l23", kind: "gemara", he: "אָמַר בֶּן עַזַּאי לִפְנֵי רַבִּי עֲקִיבָא וְכוּ׳. תָּנוּ רַבָּנַן: כֵּיצַד\nדֶּרֶךְ הִלּוּכוֹ? הָרֹאשׁ וְהָרֶגֶל, הֶחָזֶה וְהַגֵּרָה, וּשְׁתֵּי\nיָדַיִם, וּשְׁתֵּי דְפָנוֹת, הָעוֹקֶץ וְהָרֶגֶל. רַבִּי יוֹסֵי אוֹמֵר:\nדֶּרֶךְ הֶפְשֵׁטוֹ הָיָה קָרֵב. כֵּיצַד דֶּרֶךְ הֶפְשֵׁטוֹ?\nהָרֹאשׁ וְהָרֶגֶל, הָעוֹקֶץ וְהָרֶגֶל, וּשְׁתֵּי דְפָנוֹת,\nוּשְׁתֵּי הַיָּדַיִם, הֶחָזֶה וְהַגֵּרָה.",
@@ -63408,129 +63519,284 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-025b-l23",
-            type: "claim",
-            label: "Ben Azzai's alternate limb order",
-            text: "Ben Azzai, before Rabbi Akiva, transmits a different sequence for carrying the tamid's limbs from Rabbi Yehoshua.",
+            type: "teaching",
+            label: "Baraita: the way it walks",
+            text: "On the Mishnah's 'Ben Azzai said before R. Akiva, etc.' the Sages taught: how is the way it walks? The head and the leg, the breast and the gerah, the two forelegs, the two flanks, the tail and the leg. Rashi: the parts on the head side come first; the leg with the head is the right one, which by all views comes first.",
             sourceRefs: [
-              "Yoma.25b.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 25
+              }
             ]
           },
           {
             id: "yoma-025b-l25",
-            type: "resolution",
-            label: "Rabbi Akiva: cutting order",
-            text: "Rabbi Akiva: the limbs go up in the order they were cut during the skinning, beginning with the head.",
+            type: "dispute",
+            label: "R. Yosei: the way it is skinned",
+            text: "R. Yosei says it was brought up the way it is skinned: the head and the leg, the tail and the leg, the two flanks, the two forelegs, the breast and the gerah. Rashi: skinning runs from the legs toward the head.",
             sourceRefs: [
-              "Yoma.25b.12"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 27
+              }
             ]
           },
           {
             id: "yoma-025b-l28",
-            type: "proof",
-            label: "R. Yosei HaGelili: head is the best piece",
-            text: "R. Yosei HaGelili: 'every good piece' (Leviticus) means the head must go first as the most significant limb.",
+            type: "dispute",
+            label: "R. Akiva: the way it is cut up",
+            text: "R. Akiva says it was brought up the way it is cut up: the head and the leg, the two forelegs, the breast and the gerah, the two flanks, the tail and the leg. Rashi: the order in which it is cut into limbs after the skinning, set out in tractate Tamid; each limb is handed to the priest who won it, and they carry them to the ramp one after another.",
             sourceRefs: [
-              "Yoma.25b.13"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 30
+              }
             ]
           },
           {
-            id: "yoma-025b-l30",
-            type: "resolution",
-            label: "Rava: all agree head goes first",
-            text: "Rava reconciles: all tannaim agree the head goes first; they differ only on what limbs follow.",
+            id: "yoma-025b-l31",
+            type: "dispute",
+            label: "R. Yosei HaGelili: the way of its quality",
+            text: "R. Yosei HaGelili says it was brought up the way of its quality: the head and the leg, the breast and the gerah, the two flanks, the tail and the leg, the two forelegs. Rashi: the choicest pieces come first.",
             sourceRefs: [
-              "Yoma.25b.14"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 33
+              }
             ]
           },
           {
             id: "yoma-025b-l34",
-            type: "premise",
-            label: "Why right leg with the head?",
-            text: "The right side is always more significant - the right leg accompanies the head as a mark of honor.",
+            type: "challenge",
+            label: "'Every good piece, the thigh and the shoulder'",
+            text: "But it is written: 'Every good piece, the thigh and the shoulder' (Ezekiel 24:4). Rashi: so the thigh is better than the shoulder. Answer: that verse speaks of a lean animal. Rashi: in a lean one the thigh is better, because it is sturdy.",
             sourceRefs: [
-              "Yoma.25b.15"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l34",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l34",
+                vilnaLine: 35
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l35",
+            type: "explanation",
+            label: "Rava: both follow the quality of the meat",
+            text: "Rava: both our tanna and R. Yosei go by the quality of the meat; one goes by the limb of the meat and the other by the fat of the meat. Rashi: our tanna is the tanna of the Mishnah, who did not say like any of them; he goes by the size of the limbs and R. Yosei by the fat.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l35",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l35",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l35",
+                vilnaLine: 37
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l38",
+            type: "explanation",
+            label: "Why the leg goes up with the head",
+            text: "What is the reason the leg goes up with the head? Because the head has many bones in it, the leg is brought up with it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l38",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l38",
+                vilnaLine: 39
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l40",
+            type: "derivation",
+            label: "The head first by all views; a question begins",
+            text: "At any rate, by all views the head goes up first; from where do we know it? A baraita: from where that the head and the fat precede all the limbs? The verse says 'his head and his fat, and he shall arrange' (Leviticus 1:12). The Gemara begins to ask what the other mention of the fat is for (Rashi: a different verse, 'the pieces, the head and the fat'); the question is cut off at the foot of the amud and continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l40",
+                vilnaLine: 40
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l40",
+                vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l40",
+                vilnaLine: 42
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l40",
+                vilnaLine: 43
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid service",
-          "limb distribution",
-          "Temple altar ramp"
+          "The parts named: the head, the leg (regel), the two forelegs (yadayim), the breast (chazeh) and the gerah, the two flanks, and the tail (oketz).",
+          "The priests who won the limbs carried them to the altar ramp (Rashi on line 28)."
         ],
         misconceptions: [
           {
-            misconception: "The tannaim fundamentally disagree about which limb goes to the altar first.",
-            correction: "Rava shows they all agree the head goes first; the dispute is confined to the order of the limbs that follow."
+            misconception: "The leg goes up with the head as a mark of honor for the right side.",
+            correction: "The Gemara's reason (lines 38 to 40) is that the head has many bones in it, so the leg is brought up with it."
           },
           {
-            misconception: "The right leg accompanies the head arbitrarily.",
-            correction: "It accompanies the head because the right side always takes precedence as the side of honor in Temple service."
+            misconception: "Rava says all the tannaim agree that the head goes first.",
+            correction: "Rava says our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat. That the head goes first by all views is the Gemara's own statement on line 40, derived from a baraita on Leviticus 1:12."
+          },
+          {
+            misconception: "The verse 'every good piece, the thigh and the shoulder' supports the quality order.",
+            correction: "It is brought as a challenge (Rashi: it shows the thigh is better than the shoulder) and answered: that verse speaks of a lean animal."
           }
         ],
         relatedSugyot: [
           {
-            daf: "25a",
-            sugyaId: "yoma-025a-s02"
-          },
-          {
-            daf: "26b",
-            sugyaId: "yoma-026b-s02"
+            daf: "26a",
+            sugyaId: "yoma-026a-s01"
           }
         ],
         visualizableElements: [
           {
-            item: "Sequence from head+right leg through the remaining limbs to the altar",
-            type: "sequence",
-            label: "Tamid limb carrying order"
+            item: "Four orders side by side: walking, skinning (R. Yosei), cutting up (R. Akiva) and quality (R. Yosei HaGelili), each starting with the head and the leg",
+            type: "table"
           },
           {
-            item: "Three traditions for the order of limbs, with Rava showing they converge on the head-first principle",
-            type: "contrast",
-            label: "Mishna vs Ben Azzai vs R. Akiva"
+            item: "Rava: our tanna ranks by the limb (Rashi: size), R. Yosei by the fat; both follow the quality of the meat",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "How does Rava reconcile the dispute between the mishna and Ben Azzai about the tamid limb order?",
-            answer: "All tannaim agree the head goes to the altar first; they disagree only on the order of the limbs that follow."
+            question: "What does R. Akiva's order follow, and how is it different from R. Yosei's?",
+            answer: "R. Akiva: the way it is cut up (Rashi: the order of cutting into limbs after the skinning): head and leg, two forelegs, breast and gerah, two flanks, tail and leg. R. Yosei: the way it is skinned (Rashi: from the legs toward the head): head and leg, tail and leg, two flanks, two forelegs, breast and gerah."
           },
           {
-            question: "Why does the right leg accompany the head when the limbs are carried to the altar?",
-            answer: "The right side takes precedence in Temple service - the right leg accompanies the most honorable limb (the head)."
+            question: "How does the Gemara answer the verse 'every good piece, the thigh and the shoulder'?",
+            answer: "That verse speaks of a lean animal. Rashi: in a lean one the thigh is better, because it is sturdy."
+          },
+          {
+            question: "Why does the leg go up together with the head?",
+            answer: "Because the head has many bones in it, the leg is brought up with it (lines 38 to 40)."
           }
         ],
-        finalRuling: "The head goes first to the altar accompanied by the right front leg; the subsequent order is a tannaitic dispute.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "tamid limb order",
-          "Ben Azzai",
-          "R. Akiva",
-          "R. Yosei HaGelili",
-          "Rava",
-          "head of sacrifice",
-          "right side honor"
+          "tamid",
+          "order-of-limbs",
+          "rabbi-yosei",
+          "rabbi-akiva",
+          "rabbi-yosei-hagelili",
+          "rava",
+          "head-first"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "שׁוֹחֵט",
-        translit: "shochet",
-        en: "The priest who slaughters the tamid offering."
+        he: "פַּיִיס",
+        translit: "payis",
+        en: "The lottery by which the priests were assigned to the Temple services."
       },
       {
-        he: "זוֹרֵק",
-        translit: "zorek",
-        en: "The priest who sprinkles the blood on the altar."
+        he: "מַחְתָּה",
+        translit: "machta",
+        en: "The coal pan. Rashi: a second priest scoops coals from the outer altar, brings them into the Sanctuary and puts them on the inner altar so the incense can be burned on them."
       },
       {
         he: "מְקַבֵּל",
         translit: "mekabel",
-        en: "The priest who receives (collects) the blood in a vessel after slaughter."
+        en: "The one who receives the blood of the slaughtered animal in a vessel."
+      },
+      {
+        he: "זוֹרֵק",
+        translit: "zorek",
+        en: "The one who sprinkles (tosses) the blood on the altar."
+      },
+      {
+        he: "דַּד",
+        translit: "dad",
+        en: "A spigot of the laver (kiyor); Ben Katin made twelve. Rashi: spouts through which water is poured."
+      },
+      {
+        he: "הֶפְשֵׁט / נִיתּוּחַ / עִילּוּי",
+        translit: "hefshet / nituach / ilui",
+        en: "Skinning, cutting into limbs, and quality: the bases of the orders of R. Yosei, R. Akiva and R. Yosei HaGelili for bringing the limbs up."
+      },
+      {
+        he: "פֶּדֶר",
+        translit: "peder",
+        en: "The fat of the offering, which with the head precedes all the limbs (Leviticus 1:12)."
       }
     ],
     rashiLines: [
