@@ -2483,8 +2483,10 @@ function App() {
   // localStorage syncs
   useEffect(() => { LS.set(TRACTATE_META.id + ":lastDaf", currentDaf); syncUrlDaf(currentDaf); }, [currentDaf]);
   // For "Continue" on the home page: the page opened last, in any tractate.
+  // Saved in the same step that shows the page, so a reader who leaves at once
+  // still finds it there.
   const sugyaCount = content?.sugyot?.length || 0;
-  useEffect(() => {
+  React.useLayoutEffect(() => {
     if (sugyaCount) LS.set("mysugya:last", { module: TRACTATE_META.id, daf: currentDaf, sugya: currentSugyaIdx + 1, of: sugyaCount, at: Date.now() });
   }, [currentDaf, currentSugyaIdx, sugyaCount]);
   useEffect(() => { LS.set("mysugya:tweaks", tweaks); }, [tweaks]);

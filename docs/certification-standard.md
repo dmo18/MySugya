@@ -346,7 +346,10 @@ added here in the same pull request, and applies to all later pages.
 - **Stop rule for a page that does not settle, with automated escalation
   (amended 2026-12-16).** At most four versions of one page go in front of
   reviewers on the normal path: the page as found and three repaired
-  candidates. If the third repaired candidate still has a confirmed S1 or
+  candidates. A version is a text of the page: the same page read again
+  with other lines of a neighbouring amud in the packet is not one more
+  version (Kiddushin 42a, 2026-12-22), though each such review still counts
+  toward the limit of four reviews of one version. If the third repaired candidate still has a confirmed S1 or
   S2, the page is escalated instead of waiting for the owner: one
   independent blind adjudicator, on a different model than every reviewer
   of the page, gets the packet of that version, this standard and the open
