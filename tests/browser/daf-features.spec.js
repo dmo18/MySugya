@@ -5,6 +5,8 @@ import { test, expect } from '@playwright/test';
 // advertises, and reads expected values from the loaded module data rather
 // than hard-coding learning content.
 const DAF = (id) => `/index.html?module=yoma&daf=${id}`;
+// The complete data file, for checks that read the whole tractate at once.
+const DAF_FULL = (id) => DAF(id) + '&data=full';
 
 function collectPageErrors(page) {
   const errors = [];
@@ -45,9 +47,7 @@ test.describe('Daf header', () => {
 
     // The jump picker reflects both states.
     await page.keyboard.press('Control+k');
-    const row = page.locator('.modal-row', { hasText: 'Yoma 3b' });
-    await expect(row.locator('.badge.done')).toBeVisible();
-    await expect(row.locator('.badge.bm')).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Yoma 3b, finished, bookmarked' })).toBeVisible();
     expect(errors).toEqual([]);
   });
 });
@@ -113,6 +113,7 @@ test.describe('Quiz', () => {
   test('each sugya quiz lists its questions and reveals answers on request', async ({ page }) => {
     const errors = collectPageErrors(page);
     await page.goto(DAF('2a'));
+    await expect(page.locator('.sugya').first()).toBeVisible();
     const quiz = await page.evaluate(() => DAF_CONTENT['2a'].sugyot[0].quizSeeds);
     expect(quiz.length).toBeGreaterThan(0);
     const sugya = page.locator('article.sugya').first();
@@ -150,7 +151,7 @@ test.describe('Learning panel extras', () => {
 
   test('a held ruling shows no bottom line; the rest of the panel still shows', async ({ page }) => {
     const errors = collectPageErrors(page);
-    await page.goto(DAF('8b'));
+    await page.goto(DAF_FULL('8b'));
     const held = await page.evaluate(() => {
       const ids = (TRACTATE_META.rulingHolds || []);
       for (const [daf, d] of Object.entries(DAF_CONTENT)) {
@@ -171,6 +172,7 @@ test.describe('Learning panel extras', () => {
   test('shows the bottom line, common mistakes and related sugyot from the record', async ({ page }) => {
     const errors = collectPageErrors(page);
     await page.goto(DAF('8b'));
+    await expect(page.locator('.sugya').first()).toBeVisible();
     const rec = await page.evaluate(() => {
       const s = DAF_CONTENT['8b'].sugyot.find(x => (x.finalRuling || '').trim() && (x.misconceptions || []).length && (x.relatedSugyot || []).length);
       return s && { id: s.id, ruling: s.finalRuling.trim(), mistakes: s.misconceptions, related: s.relatedSugyot.length };
@@ -236,7 +238,7 @@ test.describe('Vilna layout', () => {
       '2a': { 'yoma-002a-l01': 'Mishnah', 'yoma-002a-l04': 'Mishnah' },
     };
     for (const [daf, lines] of Object.entries(expected)) {
-      await page.goto(DAF(daf));
+      await page.goto(DAF_FULL(daf));
       for (const [id, label] of Object.entries(lines)) {
         await expect(page.locator(`.line[data-gemara-line-id="${id}"] .line-tag`).first()).toContainText(label);
       }
@@ -435,7 +437,7 @@ test.describe('Vilna layout', () => {
 
   test('the Vilna page places every printed line without overlap, whatever shape the page takes', async ({ page }) => {
     const errors = collectPageErrors(page);
-    await page.goto(DAF('2a'));
+    await page.goto(DAF_FULL('2a'));
     await expect(page.locator('.line, .vp-row').first()).toBeVisible();
     await page.getByRole('button', { name: 'Vilna page' }).click();
     // 2a: boxed opening word. 3a, 10b: commentary carries on under a short

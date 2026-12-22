@@ -51,11 +51,12 @@ test.describe('Checked status label', () => {
   }
 
   test('a build without the list labels everything', async ({ page }) => {
-    // Serve the data file with the build-time list removed.
-    await page.route('**/modules/yoma/learning_data.js*', async route => {
+    // Serve the index with the build-time list removed.
+    await page.route('**/modules/yoma/index.json*', async route => {
       const response = await route.fetch();
-      const body = (await response.text()).replace(/\nTRACTATE_META\.checkedSugyot = [^\n]*\n/, '\n');
-      await route.fulfill({ response, body });
+      const index = await response.json();
+      delete index.meta.checkedSugyot;
+      await route.fulfill({ response, json: index });
     });
     await open(page, '2a');
     expect(await page.evaluate(() => 'checkedSugyot' in TRACTATE_META)).toBe(false);

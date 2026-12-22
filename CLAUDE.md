@@ -63,6 +63,7 @@ MySugya/
   scripts/
     build.mjs                   Production esbuild pipeline (--module/--out/--search-root aware)
     build-entry.jsx             Build entry ordering
+    split_module_data.mjs       Splits a built module into index.json and one file per daf, and proves nothing changed
     check-deploy-html.mjs       Dist HTML safety check
     sync_version.py             Version sync from VERSION
     module_resolver.py          Canonical module descriptor resolver (Python)
@@ -89,6 +90,8 @@ MySugya/
   shared/
     schema_map.js               Canonical schema contract
     module_resolver.js          Canonical module descriptor resolver (JS)
+    printed_line_kinds.js       Mishnah or Gemara for each printed line, shared by the app and the split
+    daf_picker.jsx              Daf picker and search, used by the home page and the reader
     raw_data_view.jsx           Raw data view (`?view=data`), read only
   githooks/
     pre-commit                  Version sync plus smoke tests
@@ -97,6 +100,7 @@ MySugya/
     unit/rashi-association.test.mjs     Rashi grouping + renderer selection unit tests
     unit/rashi-browser-shards.test.mjs  Shard slicing/merging/artifact validation unit tests
     unit/module-resolver.test.mjs       Module resolver contract unit tests (JS)
+    unit/split-module-data.test.mjs     Proves the per-daf split refuses any changed, missing or extra value
     browser/yoma-smoke.spec.js          Playwright Yoma browser smoke test
     browser/runtime-guards.spec.js      Playwright runtime guard smoke test
     browser/rashi-association.spec.js   Playwright linked-association rendering spec, module-aware
@@ -206,7 +210,9 @@ passes 492/492 at the exact candidate commit, `python3 scripts/measured_cert.py 
 
 `dataScript` paths are allowlisted at build time (`scripts/build.mjs` validates every manifest entry) and at runtime (`isAllowedModuleDataScript` in `app.jsx`). Both enforce the pattern `modules/<id>/learning_data.js` with a lowercase alphanumeric id. A non-conforming path fails the build. A runtime attempt to load a non-conforming path is rejected before any script element is created.
 
-After a module script loads, the app verifies that all four required globals (`TRACTATE_META`, `PERAKIM`, `DAF_INDEX`, `DAF_CONTENT`) are defined and that `TRACTATE_META.id` is present before calling `initEnCache`, `initPerekByN`, or mounting React. Missing or malformed data shows a plain-text error rather than crashing.
+After a module script loads, the app verifies that all four required globals (`TRACTATE_META`, `PERAKIM`, `DAF_INDEX`, `DAF_CONTENT`) are defined and that `TRACTATE_META.id` is present before calling `initEnCache` or mounting React. Missing or malformed data shows a plain-text error rather than crashing.
+
+The built site loads one daf at a time. `scripts/build.mjs` runs `scripts/split_module_data.mjs` on each finished data file (after the checked list, ruling holds and images are in it), which writes `dist/modules/<id>/index.json` (everything about the tractate except the text, plus each daf's line and sugya ids) and `dist/modules/<id>/daf/<daf>.json`, plus `words.json` (each sugya's Hebrew without vowels, downloaded only when a reader searches in Hebrew), reads the parts back and fails the build unless together they equal the complete file. The manifest entry in `dist/` then carries `split: "<hash>"`, which is what makes the reader use them; addresses are built only from ids matching the strict patterns in `modulePartUrl`. A daf file from another version reloads the page once and is never mixed with an old index. The complete `learning_data.js` is still built: it serves the raw data view, the development shell, the fallback when the index fails, and `?data=full`, which a test that reads the whole tractate from `DAF_CONTENT` must use. In the reader `DAF_CONTENT` holds only the pages loaded so far.
 
 If `?module=` is unknown or absent the app renders the landing page. If `?daf=` is not found in `DAF_INDEX` the app falls back to the last-visited daf or the first daf. Both paths are error-free.
 
@@ -297,7 +303,11 @@ Playwright specs run:
 - `tests/browser/runtime-guards.spec.js` - Landing page featured preview load, unknown module fallback to landing, invalid daf fallback to first daf, clipboard rejection caught without crash.
 - `tests/browser/rashi-association.spec.js` - Rashi linked-association rendering (the only renderer): every declared `linkedGemaraLineIds` association renders under exactly its declared targets with exact text, multi-link comments appear under every target, authorized boundary entries render nowhere, and a leftover `?rashiAssoc` value of any kind (including the retired `legacy`) is ignored and still renders linked. Scope defaults to daf 2a; the sharded workflow runs it across all 173 daf.
 - `tests/browser/daf-features.spec.js` - Reader features: daf header (overview, bookmark, mark complete), position-indicator labels, shared sugya links, quiz, bottom line, common mistakes, related sugyot, and the Vilna layout (Mishnah/Gemara labels, justified printed lines in the study view, and the Vilna page view with Rashi on the inner margin, the print wording and the Tosafot column on the outer margin).
+- `tests/browser/reading-layout.spec.js` - The question and one folded line before the text, the sugya image, English beside the Hebrew from 1100px, and the theme.
 - `tests/browser/phone-reading.spec.js` - Reading on a phone: Back steps one daf at a time, the header names the tractate, sugya buttons, the Rashi button and the Show all Rashi switch.
+- `tests/browser/one-daf.spec.js` - The reader loads only the index and the daf files it needs, shows exactly what the complete file shows, and recovers from a failed or mismatched download.
+- `tests/browser/daf-search.spec.js` - The daf picker: grid, tractate buttons, Back and Escape, and search by daf, topic, title or Hebrew word.
+- `tests/browser/home.spec.js` - The home page for new and returning learners, light and dark.
 - `tests/browser/raw-data-view.spec.js` - Raw data view: the footer entry, every stored value of a page shown, search, field lists, phone width.
 - `tests/browser/schema-fields.spec.js` - Every authored schema field is shown with its exact value: level, topics, In short, Before you start, Key move, Resolution, Watch out, Reasoning pattern, Other angles, source line links on argument steps and quiz answers, quiz type and choices, scene type and label. Reads expected values from the loaded data. Scope defaults to a sample of daf; `npm run test:schema-fields:all` runs all 173 daf and must be run after any change to how sugya fields are rendered.
 
@@ -468,6 +478,12 @@ Page geometry: `vilnaPageGeometry` in `app.jsx` places every printed line of the
 ## Checked status label
 
 Every sugya that is not both `CERTIFIED` in the registry and on a page whose assurance record validates as `MEASURED` shows a "Not yet checked" notice in the app (owner decisions 2026-12-10 and 2026-12-11). `scripts/build.mjs` computes the list at build time (`measured_cert.py list-checked`) and appends it to the built data file as `TRACTATE_META.checkedSugyot`. It is never committed, so no review step can leave it stale. A build without the list labels every sugya. Test: `tests/browser/check-status.spec.js`. Never add wording that calls checked content verified or error free.
+
+---
+
+## Sugya images
+
+A picture shows under its sugya's title when `modules/<id>/assets/images/images.json` lists it: `{ "<sugya id>": { "file", "alt", "width", "height", "approved" } }`, with the file beside the list. `scripts/build.mjs` builds only entries with `approved: true` into `TRACTATE_META.sugyaImages`; a malformed entry or a missing file fails the build. The list sits outside the learning files on purpose, so adding a picture never touches certified text. Set `approved` only after the picture was checked against its sugya.
 
 ---
 

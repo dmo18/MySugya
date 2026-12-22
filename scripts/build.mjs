@@ -1,8 +1,9 @@
 import { build } from 'esbuild';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
-import { join, resolve } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
+import { splitModule } from './split_module_data.mjs';
 
 const root = new URL('..', import.meta.url).pathname;
 const require = createRequire(import.meta.url);
@@ -183,6 +184,7 @@ if (searchRootAbs) {
 }
 await mkdir(join(dist, 'shared'), { recursive: true });
 await cp(join(root, 'shared/rashi_association.js'), join(dist, 'shared/rashi_association.js'));
+await cp(join(root, 'shared/printed_line_kinds.js'), join(dist, 'shared/printed_line_kinds.js'));
 // Field descriptions for the raw data view (?view=data), fetched only there.
 await cp(join(root, 'shared/schema_map.js'), join(dist, 'shared/schema_map.js'));
 if (selected.length) {
@@ -191,6 +193,34 @@ if (selected.length) {
   }
 } else {
   await cp(join(root, 'modules'), join(dist, 'modules'), { recursive: true });
+}
+
+// Sugya images. modules/<id>/assets/images/images.json lists, by sugya id,
+// { file, alt, width, height, approved }. Only entries with approved: true are
+// built into the page (TRACTATE_META.sugyaImages), each with a cache key from
+// the picture's own bytes. The list is kept out of the learning files, so
+// adding a picture never touches certified text. A malformed entry or a
+// missing picture fails the build. A module without the list has no images.
+async function sugyaImages(key, dataText) {
+  const dir = join(dist, 'modules', key, 'assets', 'images');
+  let listed;
+  try { listed = JSON.parse(await readFile(join(dir, 'images.json'), 'utf8')); } catch (e) {
+    if (e.code === 'ENOENT') return {};
+    throw new Error(`build.mjs: modules/${key}/assets/images/images.json is not valid JSON: ${e.message}`);
+  }
+  const out = {};
+  for (const [id, img] of Object.entries(listed)) {
+    const bad = why => { throw new Error(`build.mjs: image for ${key} ${id}: ${why}`); };
+    if (!/^[a-z0-9-]+$/.test(id) || !dataText.includes(`"${id}"`)) bad('no such sugya');
+    if (!img || !/^[a-z0-9-]+\.(webp|png|jpg)$/.test(img.file || '')) bad('file must be a plain .webp, .png or .jpg name');
+    if (typeof img.alt !== 'string' || !img.alt.trim()) bad('alt text is missing');
+    if (![img.width, img.height].every(n => Number.isInteger(n) && n > 0)) bad('width and height must be whole numbers');
+    if (img.approved !== true) continue;
+    let bytes;
+    try { bytes = await readFile(join(dir, img.file)); } catch { bad(`${img.file} is missing`); }
+    out[id] = { file: img.file, alt: img.alt, width: img.width, height: img.height, v: contentHash(bytes) };
+  }
+  return out;
 }
 
 // Checked-content list. In dist/ only, append to each module's data file the
@@ -226,7 +256,8 @@ if (selected.length) {
     }
     await writeFile(dataPath,
       dataText.replace(/\s*$/, '\n') +
-      `TRACTATE_META.checkedSugyot = ${JSON.stringify(checked)};  // computed at build time: CERTIFIED in the registry and on a MEASURED page\n`);
+      `TRACTATE_META.checkedSugyot = ${JSON.stringify(checked)};  // computed at build time: CERTIFIED in the registry and on a MEASURED page\n` +
+      `TRACTATE_META.sugyaImages = ${JSON.stringify(await sugyaImages(key, dataText))};  // approved images only, from assets/images/images.json\n`);
   }
 }
 
@@ -260,7 +291,11 @@ function contentHash(text) {
       continue; // module not part of this build (e.g. --module selection)
     }
     const baseLabel = label.replace(/\+[0-9a-f]{10}$/, '');
-    const replacement = `dataScript${sep1}"${dataScript}"${sep2}"${baseLabel}+${contentHash(dataText)}"`;
+    // One file per daf for the reader (scripts/split_module_data.mjs). It runs
+    // here, after the checked list and the images were added, so both forms hold
+    // the same labels; `split` tells the app that the parts exist.
+    const split = await splitModule(join(dist, dirname(dataScript)));
+    const replacement = `dataScript${sep1}"${dataScript}"${sep2}"${baseLabel}+${contentHash(dataText)}", split: "${split}"`;
     out = out.replace(whole, replacement);
     stamped++;
   }
@@ -279,8 +314,9 @@ html = html
   .replace(/\n\s*<script src="https:\/\/unpkg\.com\/react-dom[^\n]+<\/script>/g, '')
   .replace(/\n\s*<script src="https:\/\/unpkg\.com\/@babel[^\n]+<\/script>/g, '')
   .replace(/shared\/rashi_association\.js(?:\?v=[^"]*)?/g, `shared/rashi_association.js?v=${version}`)
+  .replace(/shared\/printed_line_kinds\.js(?:\?v=[^"]*)?/g, `shared/printed_line_kinds.js?v=${version}`)
   .replace(/\n\s*<script type="text\/babel" src="tweaks-panel\.jsx(?:\?v=[^"]+)?"><\/script>/g, '')
-  .replace(/\n\s*<script type="text\/babel" src="shared\/raw_data_view\.jsx(?:\?v=[^"]+)?"><\/script>/g, '')
+  .replace(/\n\s*<script type="text\/babel" src="shared\/(?:raw_data_view|daf_picker)\.jsx(?:\?v=[^"]+)?"><\/script>/g, '')
   .replace(/\n\s*<script type="text\/babel" src="app\.jsx(?:\?v=[^"]+)?"><\/script>/g, `\n  <script src="${bundleName}"></script>`);
 
 await writeFile(join(dist, 'index.html'), html);

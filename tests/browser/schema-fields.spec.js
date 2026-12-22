@@ -342,7 +342,7 @@ test.describe('Schema fields are shown on the rendered page', () => {
     test(`${MODULE_ID} ${daf}: every authored field renders with its exact value`, async ({ page }) => {
       const errors = collectPageErrors(page);
       await page.setViewportSize({ width: 1280, height: 900 });
-      await page.goto(`/index.html?module=${MODULE_ID}&daf=${daf}`);
+      await page.goto(`/index.html?module=${MODULE_ID}&daf=${daf}&data=full`);
       await expect(page.locator('.sugya').first()).toBeVisible();
 
       const result = await auditDaf(page, daf);
@@ -373,7 +373,7 @@ test.describe('Schema fields are shown on the rendered page', () => {
   test('a source link jumps to its Gemara line', async ({ page }) => {
     const errors = collectPageErrors(page);
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.goto(`/index.html?module=${MODULE_ID}&daf=${FIRST}`);
+    await page.goto(`/index.html?module=${MODULE_ID}&daf=${FIRST}&data=full`);
     await expect(page.locator('.sugya').first()).toBeVisible();
     await page.locator('.sugya').first().getByRole('button', { name: /argument/i }).click();
     const link = page.locator('.arg-step .src-ref-link[data-ref-line-id]').first();

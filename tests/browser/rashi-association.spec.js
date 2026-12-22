@@ -106,6 +106,7 @@ for (const daf of plan.daf_list) {
       // (single-link, multi-link, many-to-one, Mishnah, and suffixed-id
       // cases alike).
       await page.goto(`/index.html?module=${MODULE_KEY}&daf=${daf}`);
+      await expect(page.locator('.sugya').first()).toBeVisible();
 
       // Rendering must come from the code, never from stored state.
       await expect(page).not.toHaveURL(/rashiAssoc/);
