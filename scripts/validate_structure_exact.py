@@ -125,8 +125,8 @@ def check(module: str, data: dict) -> list:
     # page-set
     learn = sorted((p.name.split(".")[0] for p in (mod / "assets" / "learning" / module).glob("*.learning.json")),
                    key=lambda d: (int(d[:-1]), d[-1]))
-    store = re.findall(r"^\s*// YOMA (\S+)", (mod / "source_store.js").read_text(encoding="utf-8"), re.M) \
-        if module == "yoma" else order
+    store = re.findall(rf"^\s*// {module.upper()} (\S+)",
+                       (mod / "source_store.js").read_text(encoding="utf-8"), re.M)
     sys.path.insert(0, str(REPO / "scripts"))
     from fetch_sefaria_snapshot import daf_list
     try:

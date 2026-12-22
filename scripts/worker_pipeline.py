@@ -1908,6 +1908,17 @@ def chapter_table_scope_errors(mb, source_store):
     return []
 
 
+ONBOARDING_TYPE = "tractate-onboarding"
+
+
+def module_on_base(mb, module):
+    """True when modules/<module>/ holds any file at the merge-base."""
+    r = sh(["git", "ls-tree", "--name-only", mb, f"modules/{module}/"])
+    if r.returncode != 0:
+        sys.exit(f"ERROR: cannot list modules/{module}/ at {mb}: {r.stderr.strip()}")
+    return bool(r.stdout.strip())
+
+
 def cmd_scope(opts):
     m, spec = load_manifest(opts.manifest)
     base = resolve_base(opts.base)
@@ -1921,6 +1932,9 @@ def cmd_scope(opts):
     for p in changed:
         if not file_allowed(p, spec, m["targets"], m["module"]):
             errors.append(f"{p}: outside the {m['type']} allowed file set")
+    if m["type"] == ONBOARDING_TYPE and module_on_base(mb, m["module"]):
+        errors.append(f"{ONBOARDING_TYPE} is only for a module that does not exist yet, and "
+                      f"modules/{m['module']}/ is already on the base branch; use a content task type")
     if not spec["allowedFiles"] and changed:
         errors.append(f"task type {m['type']} permits no file changes; {len(changed)} file(s) changed")
 
@@ -3334,6 +3348,13 @@ def known_findings_growth(mb, changed):
         if head is None:
             continue  # deleting a whole list is caught by the gate that reads it
         base = sh(["git", "show", f"{mb}:{path}"])
+        # A module that is new in this PR records its Rashi and Tosafot
+        # differences for the first time. They are facts the witness gate
+        # recomputes and compares, not accepted findings. An *_exceptions.json
+        # entry is an accepted finding and still needs the owner.
+        if base.returncode != 0 and path.endswith("_differences.json") \
+                and not module_on_base(mb, path.split("/")[1]):
+            continue
         base_rows = _known_entries(base.stdout) if base.returncode == 0 else set()
         head_rows = _known_entries(head)
         if head_rows is None or base_rows is None:
@@ -3455,7 +3476,7 @@ def cmd_ci_check(opts):
             if off and m["type"] != "docs-tooling":
                 print(f"CI MANIFEST CHECK FAILED: {p} changes daf {off} outside the manifest targets {m.get('targets')}.")
                 sys.exit(1)
-    if workflow_changed and m["type"] != "docs-tooling":
+    if workflow_changed and m["type"] not in ("docs-tooling", ONBOARDING_TYPE):
         print(f"CI MANIFEST CHECK FAILED: workflow files changed but manifest type is {m['type']!r}, not docs-tooling.")
         sys.exit(1)
     # Registry/inventory consistency is part of every manifest-bearing PR.

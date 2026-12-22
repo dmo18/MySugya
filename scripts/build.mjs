@@ -9,7 +9,8 @@ const require = createRequire(import.meta.url);
 const { listModules, resolveModule } = require('../shared/module_resolver.js');
 
 // --module <key>: build only modules/<key> instead of the whole modules/
-// tree. --out <path>: write output to an isolated directory instead of the
+// tree. Repeat it to build a named set (the deploy workflow names every
+// published tractate). --out <path>: write output to an isolated directory instead of the
 // default production dist/. --search-root <path> (or the
 // MYSUGYA_MODULE_SEARCH_ROOT env var, same convention worker_pipeline.py
 // established in Phase 3 Step 3A): resolve --module's descriptor from a
@@ -24,23 +25,25 @@ const { listModules, resolveModule } = require('../shared/module_resolver.js');
 // landing where GitHub Pages deploys from, in addition to the fixture's
 // own planned location outside modules/ entirely.
 function parseArgs(argv) {
-  const args = { module: null, out: null, searchRoot: null };
+  const args = { modules: [], out: null, searchRoot: null };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
-    if (arg === '--module') args.module = argv[++i];
-    else if (arg.startsWith('--module=')) args.module = arg.slice('--module='.length);
+    if (arg === '--module') args.modules.push(argv[++i]);
+    else if (arg.startsWith('--module=')) args.modules.push(arg.slice('--module='.length));
     else if (arg === '--out') args.out = argv[++i];
     else if (arg.startsWith('--out=')) args.out = arg.slice('--out='.length);
     else if (arg === '--search-root') args.searchRoot = argv[++i];
     else if (arg.startsWith('--search-root=')) args.searchRoot = arg.slice('--search-root='.length);
   }
+  if (args.modules.some((key) => !key)) throw new Error('build.mjs: --module needs a module key');
+  args.modules = [...new Set(args.modules)];
   return args;
 }
 
 const cli = parseArgs(process.argv.slice(2));
 const searchRootRaw = cli.searchRoot ?? process.env.MYSUGYA_MODULE_SEARCH_ROOT ?? null;
-if (searchRootRaw && !cli.module) {
-  throw new Error('build.mjs: --search-root is only legal together with --module - there is no "search every module under an alternate root" mode.');
+if (searchRootRaw && cli.modules.length !== 1) {
+  throw new Error('build.mjs: --search-root is only legal together with exactly one --module - there is no "search every module under an alternate root" mode.');
 }
 const searchRootAbs = searchRootRaw ? resolve(process.cwd(), searchRootRaw) : null;
 const defaultDist = join(root, 'dist');
@@ -70,23 +73,23 @@ function validateManifestDataScripts(source) {
 
 validateManifestDataScripts(await readFile(join(root, 'manifest.js'), 'utf8'));
 
-let selectedModule = null;
-let selectedModulePhysicalDir = null;
-let selectedDescriptor = null;
-if (cli.module) {
-  const descriptor = resolveModule(cli.module, root, searchRootAbs ?? undefined);
-  selectedDescriptor = descriptor;
-  selectedModulePhysicalDir = searchRootAbs
-    ? join(searchRootAbs, cli.module)
-    : join(root, 'modules', cli.module);
-  if (descriptor.publishable === false && isDefaultDist) {
-    throw new Error(
-      `build.mjs: module ${JSON.stringify(cli.module)} has publishable=false in its module.json ` +
-      `- refusing to build it into the default production dist/ directory. Pass --out <path> to ` +
-      `build it to an isolated, non-production output directory instead.`
-    );
+const selected = [];
+if (cli.modules.length) {
+  for (const key of cli.modules) {
+    const descriptor = resolveModule(key, root, searchRootAbs ?? undefined);
+    if (descriptor.publishable === false && isDefaultDist) {
+      throw new Error(
+        `build.mjs: module ${JSON.stringify(key)} has publishable=false in its module.json ` +
+        `- refusing to build it into the default production dist/ directory. Pass --out <path> to ` +
+        `build it to an isolated, non-production output directory instead.`
+      );
+    }
+    selected.push({
+      key,
+      descriptor,
+      physicalDir: searchRootAbs ? join(searchRootAbs, key) : join(root, 'modules', key),
+    });
   }
-  selectedModule = cli.module;
 } else {
   const nonPublishable = listModules(root).filter(
     (key) => resolveModule(key, root).publishable === false
@@ -161,7 +164,8 @@ if (searchRootAbs) {
   // on its own resolved (and independently validated) descriptor - not
   // hand-maintained, not written to the real manifest.js, and never
   // reachable unless --search-root is explicitly passed.
-  const learningDataText = await readFile(join(selectedModulePhysicalDir, 'learning_data.js'), 'utf8');
+  const { descriptor: selectedDescriptor, physicalDir } = selected[0];
+  const learningDataText = await readFile(join(physicalDir, 'learning_data.js'), 'utf8');
   const dataVersionMatch = learningDataText.match(/const DATA_VERSION = "([^"]+)"/);
   const isolatedManifest = `const MYSUGYA_MANIFEST = ${JSON.stringify([{
     id: selectedDescriptor.key,
@@ -179,12 +183,10 @@ if (searchRootAbs) {
 }
 await mkdir(join(dist, 'shared'), { recursive: true });
 await cp(join(root, 'shared/rashi_association.js'), join(dist, 'shared/rashi_association.js'));
-if (selectedModule) {
-  await cp(
-    selectedModulePhysicalDir,
-    join(dist, 'modules', selectedModule),
-    { recursive: true }
-  );
+if (selected.length) {
+  for (const { key, physicalDir } of selected) {
+    await cp(physicalDir, join(dist, 'modules', key), { recursive: true });
+  }
 } else {
   await cp(join(root, 'modules'), join(dist, 'modules'), { recursive: true });
 }
@@ -280,5 +282,5 @@ html = html
 
 await writeFile(join(dist, 'index.html'), html);
 const distLabel = isDefaultDist ? 'dist/' : dist;
-const moduleLabel = selectedModule ? ` (module: ${selectedModule})` : '';
+const moduleLabel = selected.length ? ` (module: ${selected.map((m) => m.key).join(', ')})` : '';
 console.log(`Built static site in ${distLabel} with ${bundleName}${moduleLabel}`);

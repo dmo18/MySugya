@@ -23,7 +23,7 @@ and `resolve_module()` never search by default. Both resolvers
 (`scripts/module_resolver.py`, `shared/module_resolver.js`) accept an
 explicit `search_root` override for exactly this case; production call
 sites never pass one. Verified directly: `list_modules()` with no override
-returns only `["yoma"]`, and `resolve_module("demotractate")` with no
+returns only the real modules, and `resolve_module("demotractate")` with no
 override fails `UNKNOWN_MODULE` before touching anything.
 
 ## A logical-vs-physical path note (flagged for Step 6, not resolved here)

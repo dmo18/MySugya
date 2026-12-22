@@ -57,6 +57,26 @@ try:
                                                                    {"at": "2a:L2", "ours": "y", "sefaria": "z"}]}))
         check(diffs in wp.known_findings_growth("mb", [diffs]), "a new recorded commentary difference is growth")
 
+        # A module that is new in the PR (nothing at the merge-base) may record
+        # its commentary differences, but never an accepted exception.
+        (Path(tmp) / "verification/newmod").mkdir(parents=True)
+        nd, ne = "verification/newmod/rashi_differences.json", "verification/newmod/source_exceptions.json"
+        (Path(tmp) / nd).write_text(json.dumps({"differences": [{"at": "2a:L1", "ours": "", "sefaria": "x"}]}))
+        (Path(tmp) / ne).write_text(json.dumps({"exceptions": [{"kind": "en-mismatch", "key": "a", "reason": "r"}]}))
+        on_base = {"newmod": False}
+
+        def sh_new(cmd, **kw):
+            if cmd[1] == "ls-tree":
+                return subprocess.CompletedProcess(cmd, 0, "modules/newmod/x\n" if on_base["newmod"] else "", "")
+            return subprocess.CompletedProcess(cmd, 128, "", "missing")
+        wp.sh = sh_new
+        check(wp.known_findings_growth("mb", [nd]) == {}, "a new module may record its commentary differences")
+        check(ne in wp.known_findings_growth("mb", [ne]), "a new module may not bring an accepted exception")
+        check(not wp.module_on_base("mb", "newmod"), "a module with no files at the merge-base is new")
+        on_base["newmod"] = True
+        check(nd in wp.known_findings_growth("mb", [nd]), "a module already on the base may not start a difference list")
+        check(wp.module_on_base("mb", "newmod"), "a module with files at the merge-base is not new")
+
         store = "modules/yoma/source_store.js"
         (Path(tmp) / "modules/yoma").mkdir(parents=True)
         old = "// YOMA 30a\nconst a = 1;\n// YOMA 30b\nconst b = 2;\n// YOMA 60a\nconst c = 3;\n"
@@ -72,6 +92,15 @@ try:
           "generated data, build scripts, validators, witnesses and renderer need a manifest; docs do not")
 finally:
     wp.sh, wp.REPO = orig_sh, orig_repo
+
+onboarding = wp.load_registry()[wp.ONBOARDING_TYPE]
+check(wp.file_allowed("modules/newmod/learning_data.js", onboarding, [], "newmod")
+      and wp.file_allowed("modules/newmod/assets/learning/newmod/2a.learning.json", onboarding, [], "newmod"),
+      "tractate-onboarding may add the new module's files")
+check(not any(wp.file_allowed(p, onboarding, [], "newmod") for p in
+              ("modules/yoma/source_store.js", "modules/yoma/learning_data.js",
+               "modules/yoma/assets/learning/yoma/2a.learning.json", "modules/yoma/scripts/validate_rashi.py")),
+      "tractate-onboarding may not touch another module")
 
 gen = [sys.executable, str(Path(__file__).resolve().parent / "worker_pipeline.py"), "manifest",
        "--type", "docs-tooling", "--module", "yoma"]

@@ -647,6 +647,24 @@ Install or refresh the Tosafot page-view layer: modules/<module>/assets/tosafot/
   - hand edits to a Tosafot file would be needed
   - any file outside the allowed set would need to change
 
+## tractate-onboarding
+
+Add a tractate module that does not exist on the base branch, with the tooling, CI and docs changes it needs, in one PR: module.json, source store, Rashi, Tosafot and literal layers, learning files, stored Sefaria witnesses and the generated data file. scope check refuses it when modules/<module>/ already exists on the base branch, so it can never be used to edit a module that is live, and no other module's content is in its allowed set. Later changes to the module use the ordinary content task types.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: 1
+- allowed files: docs/*, scripts/*, shared/*, .github/workflows/*, githooks/*, package.json, package-lock.json, VERSION, README.md, CLAUDE.md, SOURCES.md, tests/*, playwright.config.js, .gitignore, .worker-manifest.json, .worker-queue.json, verification/*, app.jsx, tweaks-panel.jsx, index.html, styles.css, manifest.js, modules/<module>/*
+- allowlist policy: restructure-with-env; structure policy: not-applicable
+- required validators: validate:offline:yoma, validate:offline:<module>
+- stop conditions:
+  - any existing gate would be weakened
+  - a source line cannot be placed on its printed line
+  - a known-finding exception would be needed
+
 ## vilna-line-breaks
 
 Owner-approved move of printed-line breaks inside Gemara Hebrew (the line break inside he in source_store.js) so each displayed row ends where the printed Vilna line ends, plus the regenerated learning_data.js. Breaks only: scripts/check_line_break_only.py runs in the scope check and fails the PR if any letter, vowel, mark, punctuation, English text, vilna_line label or line id changes. May cover many pages in one PR because the check proves the change is whitespace only. Each moved break must be confirmed by the cached printed-line list (scripts/vilna_break_audit.py) and by a scan of the printed page; list them in the PR report. A segment whose vilna_line label is wrong is out of scope (a label change renames the line id and belongs to that page's certification path). Requires --authorize ownerApprovedLineBreaks.

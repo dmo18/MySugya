@@ -8,5 +8,16 @@ const MYSUGYA_MANIFEST = [
     totalDaf: 173,
     dataScript: "modules/yoma/learning_data.js",
     dataVersion: "14.32"
+  },
+  {
+    id: "kiddushin",
+    title: "Kiddushin",
+    title_he: "קִידּוּשִׁין",
+    seder: "Nashim",
+    dafRange: { first: "42a", last: "44b" },
+    totalDaf: 6,
+    partial: true,
+    dataScript: "modules/kiddushin/learning_data.js",
+    dataVersion: "1.0"
   }
 ];

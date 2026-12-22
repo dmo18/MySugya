@@ -1,7 +1,14 @@
 {
- "type": "docs-tooling",
- "module": "yoma",
- "targets": [],
+ "type": "tractate-onboarding",
+ "module": "kiddushin",
+ "targets": [
+  "42a",
+  "42b",
+  "43a",
+  "43b",
+  "44a",
+  "44b"
+ ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
@@ -15,10 +22,6 @@
   "docs/*",
   "scripts/*",
   "shared/*",
-  "modules/*/module.json",
-  "modules/<module>/scripts/*.py",
-  "modules/<module>/scripts/allowlists/*",
-  "modules/<module>/MODULE.md",
   ".github/workflows/*",
   "githooks/*",
   "package.json",
@@ -38,19 +41,17 @@
   "index.html",
   "styles.css",
   "manifest.js",
-  "modules/<module>/scripts/*"
+  "modules/<module>/*"
  ],
  "allowedJsonPaths": [],
  "forbiddenFiles": [
-  "modules/yoma/assets/learning/*",
-  "modules/yoma/assets/talmuddev/*",
-  "modules/yoma/assets/daftexts/*",
-  "modules/yoma/source_store.js"
+  "modules/<any module already on the base branch>/*"
  ],
  "allowlistPolicy": "restructure-with-env",
  "structurePolicy": "not-applicable",
  "requiredValidators": [
-  "validate:offline:yoma"
+  "validate:offline:yoma",
+  "validate:offline:<module>"
  ],
  "generationCommands": [],
  "buildTestCommands": [
@@ -61,12 +62,13 @@
  ],
  "escalationTriggers": [
   "any existing gate would be weakened",
-  "workflow permission changes would be needed"
+  "a source line cannot be placed on its printed line",
+  "a known-finding exception would be needed"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
  "migrationKinds": [],
- "purpose": "measured_cert.py: accept a short Hebrew quote when it is the whole cited line (24b Rashi 65 catchword)"
+ "purpose": "Add Kiddushin 42a to 44b"
 }

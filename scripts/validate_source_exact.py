@@ -48,7 +48,7 @@ import unicodedata
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-TITLES = {"yoma": "Yoma"}
+TITLES = {"yoma": "Yoma", "kiddushin": "Kiddushin"}
 
 DUMP_JS = r"""
 const fs = require('fs'), vm = require('vm');
@@ -138,6 +138,12 @@ def full_daf_list(module: str):
     except ImportError:
         return None
     return daf_list(module)
+
+
+def following_amud(daf: str) -> str:
+    """42a -> 42b, 42b -> 43a."""
+    n, side = int(daf[:-1]), daf[-1]
+    return f"{n}b" if side == "a" else f"{n + 1}a"
 
 
 def evidence(finding_key: str, data_by_id: dict, message: str) -> str:
@@ -231,7 +237,12 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
             # Not a segment of this daf: only the page-end catchword may be here.
             # The catchword is the first word(s) of the next amud as PRINTED, so it is
             # checked against the printed line list as well as Sefaria's text.
-            nxt = data["days"][pos + 1]["daf"] if pos + 1 < len(data["days"]) else None
+            # The last page of a partial tractate continues on an amud the module does
+            # not carry; its stored snapshot (if there is one) still shows how it begins.
+            nxt = data["days"][pos + 1]["daf"] if pos + 1 < len(data["days"]) else following_amud(daf)
+            beyond = snap_dir / f"{nxt}.json"
+            if nxt not in snaps and pos + 1 == len(data["days"]) and beyond.exists():
+                snaps[nxt] = json.loads(beyond.read_text(encoding="utf-8"))
             starts = []
             if nxt in snaps and snaps[nxt]["he"]:
                 starts.append(letters(norm_he(snaps[nxt]["he"][0])))

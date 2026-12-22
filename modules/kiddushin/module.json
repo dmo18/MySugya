@@ -1,0 +1,34 @@
+{
+  "key": "kiddushin",
+  "displayNameEn": "Kiddushin",
+  "displayNameHe": "קִידּוּשִׁין",
+  "sefariaTractate": "Kiddushin",
+  "status": "production",
+  "publishable": true,
+  "seder": "Nashim",
+  "dafRange": { "first": "42a", "last": "44b" },
+  "totalDaf": 6,
+  "paths": {
+    "root": "modules/kiddushin",
+    "scriptsRoot": "modules/kiddushin/scripts",
+    "sourceAssetsRoot": "modules/kiddushin/assets",
+    "generatedAssetsRoot": "modules/kiddushin/assets",
+    "sourceStore": "modules/kiddushin/source_store.js",
+    "learningDataDir": "modules/kiddushin/assets/learning/kiddushin",
+    "learningDataFile": "modules/kiddushin/learning_data.js",
+    "coverageFile": "modules/kiddushin/coverage.json",
+    "chapterMetadataLocation": "embedded in learningDataFile (PERAKIM constant)"
+  },
+  "schemaMapRef": "shared/schema_map.js",
+  "capabilities": {
+    "rashi": { "enabled": true, "allowlistsRoot": "modules/kiddushin/scripts/allowlists" },
+    "literalTranslation": { "enabled": true, "assetsDir": "modules/kiddushin/assets/literal_en" },
+    "sourceAcquisition": {
+      "strategy": "remote-fetch",
+      "sourceSystem": "talmud.dev (Vilna layout) + Sefaria API (he/en text)",
+      "fetchScript": "modules/kiddushin/scripts/fetch_talmuddev.py"
+    }
+  },
+  "browserTest": { "defaultTargetDaf": "42a" },
+  "buildRuntime": { "dataScript": "modules/kiddushin/learning_data.js" }
+}

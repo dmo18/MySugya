@@ -2,6 +2,8 @@
 
 MySugya is a universal React Talmud study app. Tractates are loaded as self-contained modules. Yoma is the first module. Its source and Rashi layers have extensive validation history, but its learning enrichment is under full source-first semantic recertification and must not be treated as semantically frozen until the strict semantic gate passes 492/492. The current platform version is in `VERSION`.
 
+The second module is Kiddushin, 42a to 44b only (six pages, 17 sugyot, all shown as "Not yet checked"): see `modules/kiddushin/MODULE.md`. It is a partial tractate (`partial: true` in `manifest.js`); do not add pages without a new owner request. Its gates are `npm run validate:offline:kiddushin` and `npm run test:browser:kiddushin`. The published site is built with `npm run build:site` (both modules); plain `npm run build` builds Yoma only.
+
 Yoma scope: 173 daf, 492 sugyot. The `en_lit:` layer stores literal translation data for Yoma.
 
 For the full, granular, step-by-step process behind schema backfill, perek review, source-text contradiction resolution, `takeaway.type` normalization, Rashi audit prep, validation gates, CI/deploy troubleshooting, and stale-container recovery, see `docs/tractate-build-process.md`. For the concrete record of how Yoma reached its current state, see `docs/yoma-completion-report.md`.
@@ -210,6 +212,8 @@ To add a new masechta:
 2. Add an entry to `manifest.js` with the correct `dataScript` path.
 3. The app shell loads it automatically via `?module=<id>`.
 4. Follow the build pipeline below.
+
+The pull request that adds the module uses the worker task type `tractate-onboarding`. It is legal only while `modules/<id>/` does not exist on the base branch; every later change uses the ordinary task types.
 
 ---
 

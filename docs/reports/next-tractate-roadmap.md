@@ -3,6 +3,10 @@
 **Classification: DEFERRED-ROADMAP. Every non-Yoma tractate is product
 roadmap, not incomplete Yoma work.**
 
+**Selected so far:** on 2026-12-22 the owner selected Kiddushin, 42a to 44b
+only (`modules/kiddushin/MODULE.md`). That selection covers those six pages and
+nothing else: the rest of Kiddushin and every other tractate still need their own.
+
 Yoma is complete in scope (173 daf, 492 sugyot) and actively maintained. The
 absence of Berakhot, Shabbat, Sukkah, or any other tractate is not a defect,
 not a gap in the Yoma campaign, and not a backlog item. Nothing in the

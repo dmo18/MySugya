@@ -1,4 +1,5 @@
 /* global DAF_CONTENT */
+import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 
 // Rendered-site check for the schema fields that used to be authored but
@@ -16,19 +17,17 @@ import { test, expect } from '@playwright/test';
 //   SCHEMA_FIELDS_DAF=all npx playwright test schema-fields   (all daf)
 //   SCHEMA_FIELDS_DAF=2a,45b npx playwright test schema-fields
 const MODULE_ID = process.env.SCHEMA_FIELDS_MODULE || 'yoma';
-const FIRST = 2;
-const LAST_DAF = 88; // Yoma ends at 88a
+// The module's own page range, for example 2a to 88a.
+const { first: FIRST, last: LAST } = JSON.parse(readFileSync(`modules/${MODULE_ID}/module.json`, 'utf8')).dafRange;
 
 function allDaf() {
   const out = [];
-  for (let n = FIRST; n <= LAST_DAF; n += 1) {
-    out.push(`${n}a`);
-    if (n < LAST_DAF) out.push(`${n}b`);
-  }
-  return out;
+  for (let n = parseInt(FIRST, 10); n <= parseInt(LAST, 10); n += 1) out.push(`${n}a`, `${n}b`);
+  return out.slice(out.indexOf(FIRST), out.indexOf(LAST) + 1);
 }
 
-const SAMPLE = ['2a', '3b', '5a', '12b', '20a', '45b', '72b', '88a'];
+// Outside Yoma the default is every page: the other modules are small.
+const SAMPLE = MODULE_ID === 'yoma' ? ['2a', '3b', '5a', '12b', '20a', '45b', '72b', '88a'] : allDaf();
 const scope = (process.env.SCHEMA_FIELDS_DAF || '').trim();
 const DAF_LIST = scope === 'all' ? allDaf() : scope ? scope.split(',').map(s => s.trim()).filter(Boolean) : SAMPLE;
 
@@ -374,7 +373,7 @@ test.describe('Schema fields are shown on the rendered page', () => {
   test('a source link jumps to its Gemara line', async ({ page }) => {
     const errors = collectPageErrors(page);
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.goto(`/index.html?module=${MODULE_ID}&daf=2a`);
+    await page.goto(`/index.html?module=${MODULE_ID}&daf=${FIRST}`);
     await expect(page.locator('.sugya').first()).toBeVisible();
     await page.locator('.sugya').first().getByRole('button', { name: /argument/i }).click();
     const link = page.locator('.arg-step .src-ref-link[data-ref-line-id]').first();
