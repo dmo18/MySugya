@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-43b-d1",
+ "daf": "43b",
+ "pageReading": "Lines 1-5: Rav Nachman's rule, continued from 43a, applies also in monetary law; betrothal, divorce and money are each needed (in betrothal they come to forbid her; in divorce one might have set his eyes on her, but a woman is not fit for two; money can be divided). Lines 6-8: if he holds that a loan before witnesses must be repaid before witnesses, the agents are interested parties, since the borrower would say 'pay me'. Lines 9-11: rather he holds it need not be, and since they can say 'we returned it to the borrower' they can say 'we paid the lender'. Lines 12-14: now that the oath of heset was instituted, the agents swear they gave, the lender swears he did not take, and the borrower pays the lender; Rashi: they are now interested, because saying 'we returned it' would need an oath. Lines 14-19: lemma of the mishna 'a man betroths his daughter'; a mishna: a betrothed na'arah, she and her father receive her get (Rashi: either one); Rabbi Yehuda: two hands do not acquire as one, only her father; one who cannot guard her get cannot be divorced. Lines 19-22: Reish Lakish: the same dispute in betrothal; Rabbi Yochanan: only in divorce, in betrothal all agree her father and not she. Lines 22-26: Rabbi Yosei son of Rabbi Chanina gives Rabbi Yochanan's reason according to the Rabbis: divorce brings her into her father's authority, betrothal removes her from it. Lines 26-28: objection from ma'amar, where she also removes herself, and a source is about to be quoted; catchword 'minor'. The dispute and the objection are open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "make her permitted to them and to the whole world",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לאוסרה עליהם ועל כל העולם"
+   },
+   "problem": "Rashi says they would be forbidding her to themselves and to everyone; the English says the opposite.",
+   "fix": "so why would they make her forbidden to them and to the whole world by a lie? \"For a woman is not"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "it from their hand, so as to be free of the oath;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "למשלח ואין עליהם"
+   },
+   "problem": "This is the English of Rashi line 24, not of this line. The line glosses \"to the borrower\" as the sender and says they do not even have an oath.",
+   "fix": "to the borrower\" - to the one who sent them, and they do not even have"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "to the one who sent them, and they do not even have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מלוה מידם כדי שיפטרו מן השבועה"
+   },
+   "problem": "This is the English of Rashi line 12, not of this line. With the next lines it denies the oath that Rashi says they want to escape.",
+   "fix": "it from their hand, so as to be free of the oath;"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "is to show you how far Rabbi Yehuda goes. \"She and her father\" - either she or her father: she,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לפורעו בעדים אפ\"ה נוגעין בעדותן"
+   },
+   "problem": "This is the English of Rashi line 38. The line says that even so the agents are affected by their testimony.",
+   "fix": "be repaid before witnesses, even so they are affected by their testimony,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "be repaid before witnesses, even so they are affected by their testimony,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "או היא או אביה היא"
+   },
+   "problem": "This is the English of Rashi line 21. The line explains the force of Rabbi Yehuda's view and that \"she and her father\" means either one.",
+   "fix": "is to show you how far Rabbi Yehuda goes. \"She and her father\" - either she or her father: she,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הני נוגעים בעדות נינהו"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "והשתא דתקון רבנן שבועת היסת"
+   },
+   "problem": "The page says only that the Sages instituted the oath and what follows now; it says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: if he sent a debt to the lender through two people.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אם שלח חוב למלוה"
+   },
+   "problem": "The case of a debt sent through two people is Rashi's explanation. The Gemara line says only \"and so in monetary law\". The topic's own display.whats credits Rashi.",
+   "fix": "The same is so in monetary law. Rashi explains: if he sent a debt to the lender through two people."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they come to make her permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "משום דלמיסרה קאתי"
+   },
+   "problem": "The Gemara says they come to make her forbidden, which is why they are not suspected of lying. The step's own source note says forbidden.",
+   "fix": "it is because they come to make her forbidden"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבי יהודה אין שתי ידים זוכות כאחד"
+   },
+   "problem": "The view that two hands do not acquire as one is Rabbi Yehuda's, not Rabbi Yosei's. The page summary names Rabbi Yehuda correctly.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda son of Rabbi Chanina",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-043b-l22",
+    "quote": "רַבִּי יוֹסֵי בְּרַבִּי חֲנִינָא"
+   },
+   "problem": "The sage who explains Rabbi Yochanan's reason is Rabbi Yosei son of Rabbi Chanina.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ורבי יוחנן אמר מחלוקת לגירושין אבל לקידושין"
+   },
+   "problem": "This position is stated by Rabbi Yochanan by name, not by the Gemara. The step's own source note names him.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: An act that returns her to her father's authority and an act that takes her out of it need not follow the same rule.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "כך מחלוקת לקידושין ורבי יוחנן אמר"
+   },
+   "problem": "The page gives no ruling here. The dispute of Reish Lakish and Rabbi Yochanan stays open and an objection has just begun, as the topic's resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "An act that returns her to her father's authority and an act that takes her out of it need not follow the same rule.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "כמחלוקת לגירושין כך מחלוקת לקידושין"
+   },
+   "problem": "The takeaway gives only the reasoning offered for Rabbi Yochanan without naming him, although Reish Lakish applies the same dispute to both acts and nothing is decided.",
+   "fix": "According to the reason given for Rabbi Yochanan, an act that returns her to her father's authority and an act that takes her out of it need not follow the same rule.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "returning to her father's house through divorce",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-043b-l22",
+    "quote": "דְּמַכְנֶסֶת עַצְמָהּ לִרְשׁוּת\nאָבִיהָ"
+   },
+   "problem": "The Hebrew speaks of her father's authority, not his house. She is only betrothed, so a picture of her returning home suggests a move the page does not describe.",
+   "fix": "returning to her father's authority through divorce"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-043b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 source label",
+   "quote": "<b>we learned</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-043b-l26",
+    "quote": "מֵרְשׁוּת אָבִיהָ, וּתְנַן"
+   },
+   "problem": "The Hebrew introduces the source with \"tnan\", the formula used for a mishna. The added word \"baraita\" does not match that formula, and the page itself does not show which it is.",
+   "fix": "we learned: (or note that the source is introduced as a mishna)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 276,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Related topics and required topics on 43a, 44a and 44b: only the neighbouring lines in the packet could be compared, and 44b is not in the packet.",
+  "The full text of the cited passages in Gittin, Shevuot and Yevamot."
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-43b-c1",
+ "daf": "43b",
+ "pageReading": "Lines 1-5: Rav Nachman's rule (43a) that two agents are also the witnesses applies to monetary law; all three cases are needed: in betrothal they come to forbid her, in divorce one might suspect an agent wants her, a woman is not fit for two, but money can be divided. Lines 6-8: the Gemara asks what he holds: if a loan before witnesses needs repayment before witnesses, the agents have a stake. Lines 9-11: the Gemara answers that he holds it need not be, and since they could say 'we returned it to the borrower' they are believed that they paid the lender. Lines 12-14: now that the heset oath exists, the agents swear they gave, the lender swears he did not take, and the borrower pays. Lines 14-19: the Mishnah's words 'a man betroths his daughter', then a mishna: a betrothed na'arah, she and her father receive her get; Rabbi Yehuda: two hands do not acquire as one, only her father; one who cannot guard her get cannot be divorced. Lines 19-22: Reish Lakish: the same dispute applies to betrothal; Rabbi Yochanan: in betrothal all agree her father and not she. Lines 22-26: Rabbi Yosei son of Rabbi Chanina gives Rabbi Yochanan's reason according to the Rabbis: divorce brings her into her father's authority, betrothal takes her out. Lines 26-27: the Gemara objects from ma'amar and starts to cite a source, cut off at the foot. Line 28: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "In betrothal the two come to make her permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "בקידושין משום דלמיסרה קאתי"
+   },
+   "problem": "The Hebrew says they come to make her forbidden (to everyone else, themselves included). The English reverses it and contradicts argumentFlow step-02.",
+   "fix": "In betrothal the two come to make her forbidden."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "They come to make her permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דלמיסרה קאתי"
+   },
+   "problem": "The lemma means 'they come to make her forbidden'; Rashi's next line (לאוסרה) confirms it.",
+   "fix": "\"They come to make her forbidden\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "and Rabbi Yitzchak said: \"and he sends her from his house\" [Deuteronomy 24:1] - one whom he sends away and she does not return; this excludes one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "למלוה הרי נוגעים בעדותם הן"
+   },
+   "problem": "This line finishes the question how the agents are believed: 'to the lender? they are affected by their testimony'. The English shown is that of Rashi line 45.",
+   "fix": "to the lender\"? They are affected by their own testimony:"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "to the lender\"? They are affected by their own testimony:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ושלחה מביתו (שם) מי שמשלחה ואינה חוזרת"
+   },
+   "problem": "This line quotes Rabbi Yitzchak on 'and he sends her from his house', excluding one who returns. The English shown is that of Rashi line 7.",
+   "fix": "and Rabbi Yitzchak said: \"and he sends her from his house\" [Deuteronomy 24:1] - one whom he sends away and she does not return; this excludes one"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "is to show you how far Rabbi Yehuda goes. \"She and her father\" - either she or her father: she,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "אבל מלוה אומר שאין נאמנין לו"
+   },
+   "problem": "The Hebrew says that the lender says they are not trusted by him. The English shown is that of Rashi line 38.",
+   "fix": "but the lender says that they are not trusted by him"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "but the lender says that they are not trusted by him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "להודיעך כחו דר' יהודה: היא ואביה. או היא או אביה היא"
+   },
+   "problem": "The Hebrew says this shows the force of Rabbi Yehuda's view, and explains 'she and her father' as either one. The English shown is that of Rashi line 34.",
+   "fix": "is to show you how far Rabbi Yehuda goes. \"She and her father\" - either she or her father: she,"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "והשתא דתקון רבנן שבועת היסת משתבעי הני עדים"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman (continued from 43a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אלא לעולם קסבר"
+   },
+   "problem": "The words 'rather, he actually holds' are the Gemara's answer to its own question about Rav Nachman's view, speaking of him in the third person. Rav Nachman is not the speaker.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר רבי יהודה אין שתי ידים זוכות כאחד"
+   },
+   "problem": "The one who says that two hands do not acquire as one is Rabbi Yehuda, as the page summary also says.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei son of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ר' יוסי בר' חנינא מאי טעמיה דר' יוחנן"
+   },
+   "problem": "The sage who explains Rabbi Yochanan's reason is Rabbi Yosei son of Rabbi Chanina.",
+   "fix": "Rabbi Yosei son of Rabbi Chanina"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei son of Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "והרי מאמר דמפקעת עצמה מרשות אביה"
+   },
+   "problem": "The objection from ma'amar is raised by the Gemara against the reason Rabbi Yosei son of Rabbi Chanina gave. He does not raise it; the topic's own overview says the Gemara objects.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that, in divorce, her father is also content that she receive it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "אמרינן דאביה נמי ניחא ליה שתקבל"
+   },
+   "problem": "That her father is content is Rashi's explanation. The Gemara says only that she brings herself into her father's authority.",
+   "fix": "Rashi explains that, in divorce, her father is also content that she receive it, since it brings her back into his authority."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: According to the reason given for Rabbi Yochanan, an act that brings her back into her father's authority and an act that takes her out of it need not follow the same rule.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "כמחלוקת לגירושין כך מחלוקת לקידושין ורבי יוחנן אמר"
+   },
+   "problem": "The page states no halacha here. Reish Lakish and Rabbi Yochanan remain in dispute and an objection to the reason has just begun, as learning.resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-043b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of a source label",
+   "quote": "<b>we learned</b> in a <i>baraita</i>:",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-043b-l26",
+    "quote": "מַאֲמָר, דְּמַפְקַעַת עַצְמָהּ מֵרְשׁוּת אָבִיהָ, וּתְנַן:"
+   },
+   "problem": "The Hebrew term is utnan, the usual formula for citing a mishna; the shown English calls the source a baraita. The amud itself does not show which it is.",
+   "fix": "and yet we learned:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 237,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna edition",
+  "Whether the source introduced in line 27 is a mishna or a baraita: it cannot be shown from the packet",
+  "Citations to other tractates (Gittin 64b, Shevuot 44b, Yevamot 113b) were checked from memory only"
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-43b-d2",
+ "daf": "43b",
+ "pageReading": "Lines 1-6: the end of Rav Nachman's statement (from 43a), 'and so in monetary law', and the Gemara's explanation why betrothal, divorce and money each had to be stated (forbid her; he may have set his eyes on her; a woman cannot go to two; two may divide money). Lines 6-14: the Gemara asks what is held about repaying a loan made before witnesses; if witnesses are needed the agents are interested parties; so none are needed and they are believed since they could say they returned it to the borrower; now with the oath of heset the agents swear they gave it, the lender swears he did not take it, and the borrower pays. Lines 14-19: lemma 'a man betroths his daughter'; mishnah taught elsewhere: a betrothed na'arah and her father receive her get, Rabbi Yehuda says only her father; one who cannot guard her get cannot be divorced. Lines 19-22: Reish Lakish: same dispute for betrothal; Rabbi Yochanan: in betrothal all agree it is the father. Lines 22-26: Rabbi Yosei b. Rabbi Chanina explains Rabbi Yochanan per the Rabbis. Lines 26-28: objection from ma'amar, citing a mishnah, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "In betrothal the two come to make her permitted.",
+   "problem": "The agents come to make her forbidden, not permitted. This also contradicts step-02.",
+   "fix": "In betrothal the two come to make her forbidden.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "משום דלמיסרה קאתי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "They come to make her permitted",
+   "problem": "The lemma means they come to make her forbidden.",
+   "fix": "\"They come to make her forbidden\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דלמיסרה קאתי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "why would they make her permitted to them and to the whole world by a lie",
+   "problem": "Rashi says to forbid her to themselves and to everyone, not to permit her.",
+   "fix": "so why would they forbid her to themselves and to the whole world by a lie?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "לאוסרה עליהם ועל כל העולם"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: the English of two Rashi lines is exchanged",
+   "quote": "whom he sends away and she returns ... be repaid before witnesses",
+   "problem": "Entry 5 shows the English of entry 46 (sending away and returning, Yevamot 113b), and entry 46 shows the English of entry 5 (repaying before witnesses).",
+   "fix": "Swap the two: entry 5 is 'be repaid before witnesses - and [the borrower] is not believed when he says'; entry 46 is 'whom he sends away and she returns; in tractate Yevamot, chapter Cheresh (113b). So is'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לפורעו בעדים. ואין נאמן לומר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "והשתא דתקון רבנן שבועת היסת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hands do not acquire as one",
+   "problem": "Rabbi Yehuda speaks of two hands.",
+   "fix": "two hands do not acquire as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "אין שתי ידים זוכות כאחד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates the three acts by their direction",
+   "problem": "Rabbi Yosei son of Rabbi Chanina distinguishes two acts only, divorce and betrothal.",
+   "fix": "separates the two acts by their direction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "קידושין דמפקעת"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice; the dispute is left open here.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "אביה ולא היא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah, cited by the Gemara",
+   "problem": "The statement that the dispute about divorce is also a dispute about betrothal is Reish Lakish's, not the Mishnah's.",
+   "fix": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר ר\"ל כמחלוקת לגירושין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling; Reish Lakish and Rabbi Yochanan remain in dispute and an objection has only begun.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "מחלוקת לגירושין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-043b-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "we learned</b> in a <i>baraita</i>",
+   "problem": "The Hebrew formula ותנן introduces a Mishnah, not a baraita.",
+   "fix": "and yet we learned in a mishna:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "מרשות אביה ותנן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis: the superseded stage stated without qualification",
+   "quote": "because they could say this, they are believed",
+   "problem": "The anchor gives only the earlier stage; after the oath of heset the agents are not believed as witnesses and must swear.",
+   "fix": "Add: before the Sages instituted the oath of heset.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "והשתא דתקון רבנן שבועת היסת"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer: the plain gloss of the mishna's words is Rashi's",
+   "quote": "The Gemara states: either she or her father.",
+   "problem": "The gloss of 'she and her father' as 'either she or her father' is Rashi's wording; the Gemara says it only inside Rabbi Yosei son of Rabbi Chanina's explanation of the Rabbis.",
+   "fix": "Rashi explains: either she or her father.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "או היא או אביה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Related topics on 44a and 44b and the Rambam: not in the packet.",
+  "The printed reference Shevuot 44b in Rashi and the cross references to Gittin 64b and Yevamot 113b were not looked up.",
+  "The segment English phrase 'since the time of Rav Nahman' (l12) cannot be checked from the page."
+ ]
+}
