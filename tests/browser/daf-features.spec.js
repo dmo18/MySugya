@@ -1,4 +1,4 @@
-/* global DAF_CONTENT, TRACTATE_META */
+/* global DAF_CONTENT, DAF_INDEX, TRACTATE_META */
 import { test, expect } from '@playwright/test';
 
 // Feature checks for the daf reader: each test covers one feature the app
