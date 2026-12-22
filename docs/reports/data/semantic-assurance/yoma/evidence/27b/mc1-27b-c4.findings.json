@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-27b-c4",
+ "daf": "27b",
+ "pageReading": "Line 1 closes the 27a answer (on the wood, fire, altar): you must say it is the lamb. Lines 1-4: R. Asi in R. Yochanan's name, a non-priest who arranged the woodpile is liable; he dismantles and rearranges, corrected to non-priest dismantles, priest rearranges. Lines 4-6: R. Zeira, no service valid at night is invalid by a non-priest. Lines 6-11: limbs and fats are end of daytime service, ash removal is start (hand sanctification), so difficulty stands. Lines 11-13: restated as two logs, a daytime service. Lines 13-16: Rava, then it needs a lottery; baraita gives it to the winner of ash removal. Lines 16-23: which services need lottery (limbs and fats, ashes because of incident, slaughter as first service). Lines 23-28: Mar Zutra or Rav Ashi from the mishna; answered by remedy. Lines 28-29: other version of R. Zeira, a service followed by another service; continues on 28a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].argumentFlow[14].text",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].misconceptions[3].misconception",
+    "sugyot[1].misconceptions[3].correction",
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "שני גזירי עצים"
+   },
+   "problem": "The Hebrew says two logs throughout; the topic says three logs (and in coreMove 'three apparent counter-cases' where there are only two: limbs and fats, removal of the ashes).",
+   "fix": "two logs; 'two apparent counter-cases'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "no service that is invalid at night is barred to a non-priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "עבודה שכשירה בלילה ופסולה בזר"
+   },
+   "problem": "R. Zeira's premise is about a service that is valid at night; the hint says invalid, reversing it.",
+   "fix": "If no service that is valid at night is barred to a non-priest, ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "for which the Mishnah requires a new arrangement of wood every morning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הזקיקך הכתוב בו למערכת עצים"
+   },
+   "problem": "Rashi says the verse obligated the new arrangement, not a Mishnah.",
+   "fix": "for which the verse requires a new arrangement of wood every morning"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   },
+   "problem": "Nothing on the line or in Rashi speaks of doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   },
+   "problem": "The page and its Rashi never mention the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Line 1 identifies the lamb.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   },
+   "problem": "The topic is analytical and no line states a halachic ruling; the field asserts one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: On this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "כי איתמר הכי איתמר"
+   },
+   "problem": "The page states no halachic decision; the field presents an analytical summary of the discussion as the halacha, though the topic continues onto the next amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged English)",
+   "quote": "for which a non-priest is liable. Does this mean that a daytime",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "וערך עליה העולה ואמר מר העולה עולה ראשונה"
+   },
+   "problem": "The English belongs to another line (exchanged with entry 25).",
+   "fix": "and shall arrange the burnt-offering upon it'; and the master said: 'the burnt-offering' - the first burnt-offering; but the other offerings"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged English)",
+   "quote": "and shall arrange the burnt-offering upon it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "וזר חייב עליה למימרא דעבודת"
+   },
+   "problem": "The English belongs to entry 4.",
+   "fix": "for which a non-priest is liable. Does this mean that a daytime"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged English)",
+   "quote": "the non-priest himself. But what of the limbs and fats",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "לדבר בצרכי עולה והוצרך לומר"
+   },
+   "problem": "The English belongs to another line (exchanged with entry 15).",
+   "fix": "to speak of the needs of the burnt-offering, and it needed to say"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged English)",
+   "quote": "to speak of the needs of the burnt-offering, and it needed to say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "הזר בעצמו והרי אברים ופדרים"
+   },
+   "problem": "The English belongs to entry 10.",
+   "fix": "the non-priest himself. But what of the limbs and fats"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "at night yet valid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "בלילה שפסולה בזר"
+   },
+   "problem": "The Hebrew says invalid by a non-priest; the English says valid.",
+   "fix": "at night yet invalid by a non-priest. And it is a daytime service"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rashi's and the page's wording against other printed editions",
+  "Leviticus verse text was checked from memory only"
+ ]
+}
