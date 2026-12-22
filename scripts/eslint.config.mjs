@@ -36,6 +36,7 @@ export default [
       "tweaks-panel.jsx",
       "manifest.js",
       "shared/**/*.js",
+      "shared/**/*.jsx",
       "scripts/**/*.mjs",
       "scripts/**/*.js",
       "scripts/**/*.jsx",
@@ -68,5 +69,9 @@ export default [
     // their definitions (no-redeclare).
     files: ["app.jsx"],
     languageOptions: { globals: appGlobals },
+  },
+  {
+    files: ["shared/raw_data_view.jsx"],
+    languageOptions: { sourceType: "script", globals: { LEARNING_SCHEMA_MAP: "readonly" } },
   },
 ];

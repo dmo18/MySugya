@@ -1908,6 +1908,37 @@ def chapter_table_scope_errors(mb, source_store):
     return []
 
 
+DAF_TOPIC_TYPE = "daf-topic-lines"
+# These types carry their own proof over the whole source store file (masked
+# comparison), so the per-daf target guard in ci-check does not apply to them.
+WHOLE_STORE_PROOF_TYPES = ("chapter-table-correction", DAF_TOPIC_TYPE)
+
+
+def mask_daf_topics(text):
+    """Return source-store text with every study page's topic line in
+    DAF_INDEX masked. Text outside the DAF_INDEX block is never masked."""
+    start = text.find("const DAF_INDEX = [")
+    end = text.find("\n];", start)
+    if start < 0 or end < 0:
+        return text
+    block = re.sub(r'(\{ id: "[0-9]+[ab]",\s+perek: [0-9]+, status: "rich", topic: ")(?:[^"\\\n]|\\.)*(" \},)',
+                   r"\1<TOPIC>\2", text[start:end])
+    return text[:start] + block + text[end:]
+
+
+def daf_topic_scope_errors(mb, source_store):
+    """A daf-topic-lines PR may change only the topic lines in DAF_INDEX."""
+    if not source_store:
+        return [f"{DAF_TOPIC_TYPE}: module has no sourceStore path"]
+    base = sh(["git", "show", f"{mb}:{source_store}"])
+    if base.returncode != 0:
+        return [f"{DAF_TOPIC_TYPE}: cannot read {source_store} at the merge-base"]
+    if mask_daf_topics(base.stdout) != mask_daf_topics((REPO / source_store).read_text(encoding="utf-8")):
+        return [f"{source_store}: something other than a daf topic line changed "
+                f"(a {DAF_TOPIC_TYPE} PR may change only `topic:` in DAF_INDEX)"]
+    return []
+
+
 ONBOARDING_TYPE = "tractate-onboarding"
 
 
@@ -1974,6 +2005,11 @@ def cmd_scope(opts):
                 errors.append("check_print_correction failed:\n" + (r.stdout + r.stderr)[-2500:])
         if m["type"] == "chapter-table-correction":
             errors.extend(chapter_table_scope_errors(mb, paths.get("sourceStore")))
+        if m["type"] == DAF_TOPIC_TYPE:
+            errors.extend(daf_topic_scope_errors(mb, paths.get("sourceStore")))
+            r = sh([sys.executable, "scripts/validate_daf_topics.py", "--module", m["module"]])
+            if r.returncode != 0:
+                errors.append("validate_daf_topics failed:\n" + (r.stdout + r.stderr)[-1500:])
         if m["type"] == "generated-refresh":
             src_changed = [p for p in changed if p.startswith(paths["sourceAssetsRoot"] + "/")]
             if src_changed:
@@ -3487,7 +3523,7 @@ def cmd_ci_check(opts):
     for p in changed:
         if p.endswith("source_store.js"):
             off = [d for d in changed_source_store_daf(mb, p) if d not in (m.get("targets") or [])]
-            if off and m["type"] != "docs-tooling":
+            if off and m["type"] != "docs-tooling" and m["type"] not in WHOLE_STORE_PROOF_TYPES:
                 print(f"CI MANIFEST CHECK FAILED: {p} changes daf {off} outside the manifest targets {m.get('targets')}.")
                 sys.exit(1)
     if workflow_changed and m["type"] not in ("docs-tooling", ONBOARDING_TYPE):

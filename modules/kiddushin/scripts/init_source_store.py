@@ -78,9 +78,23 @@ def place(daf, texts, printed):
     return [(s["vl"], s["he"]) for s in segs]
 
 
+def live_topic_lines():
+    """Topic lines already in the store. They change only by a
+    daf-topic-lines PR and are held to their blind check by
+    scripts/validate_daf_topics.py, so a rebuild keeps them; the lines in
+    TOPICS are used only when the store does not exist yet."""
+    if not OUT.exists():
+        return {}
+    sys.path.insert(0, str(REPO / "scripts"))
+    from validate_daf_topics import daf_topics
+    return daf_topics(OUT.read_text(encoding="utf-8"))
+
+
 def main():
     index, body = [], []
+    live = live_topic_lines()
     for daf, (topic, counts) in TOPICS.items():
+        topic = live.get(daf, topic)
         snap = json.loads((SNAP / f"{daf}.json").read_text(encoding="utf-8"))
         printed = json.loads((ROOT / "assets" / "talmuddev" / f"{daf}.json").read_text(encoding="utf-8"))["lines"]
         if sum(counts) != len(snap["he"]):

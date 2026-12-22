@@ -41,6 +41,10 @@ met - it is no longer gated on any remaining Phase 3 work.
 
 - [ ] Sefaria refs and talmud.dev cache fetched for every daf
 - [ ] source_store.js populated verbatim (he/en untouched)
+- [ ] daf topic lines in `DAF_INDEX` written and blind-checked against the
+      printed Hebrew, and recorded in `verification/<id>/daf_topics.json`
+      (`docs/daf-topic-lines.md`; `npm run validate:daf-topics` fails for every
+      published module without the record)
 - [ ] raw Rashi line counts recorded per daf (they become gate baselines)
 - [ ] every printed Gemara and Rashi line compared with scans of the Vilna
       page, and confirmed errors fixed, before any page is measured

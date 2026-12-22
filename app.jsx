@@ -3845,7 +3845,10 @@ function LandingPage() {
       <footer className="landing-footer">
         <div className="landing-footer-inner">
           <span className="footer-dedication" lang="he" translate="no" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
-          <span className="lf-version">v{PLATFORM_VERSION}</span>
+          {/* The unmarked way into the raw data view (shared/raw_data_view.jsx).
+              It looks like plain text and is skipped by the keyboard on purpose. */}
+          <button type="button" className="lf-version" tabIndex={-1}
+            onClick={() => window.location.assign("?view=data")}>v{PLATFORM_VERSION}</button>
         </div>
       </footer>
 
@@ -3881,6 +3884,13 @@ function LandingPage() {
     p.style.cssText = "padding:2rem;font-family:sans-serif;color:#c00";
     p.textContent = msg;
     root.replaceChildren(p);
+  }
+
+  if (qp.get("view") === "data") {
+    window.MySugyaRawData.mount({
+      modules: MYSUGYA_MANIFEST, moduleId, load: loadModuleData, read: readModuleGlobals, onError: showRootError,
+    });
+    return;
   }
 
   if (!moduleId) {

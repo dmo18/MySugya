@@ -2491,6 +2491,59 @@
       "optionalAuthorizations": [
         "ownerApprovedKnownFindings"
       ]
+    },
+    "daf-topic-lines": {
+      "description": "Correct the one-line topic of study pages in DAF_INDEX (modules/<module>/source_store.js), the line the app shows in the page list, in search and on the continue card, plus the regenerated learning_data.js and the record of the check in verification/<module>/daf_topics.json. Project-authored navigation text, not Gemara text; it is in no semantic or source fingerprint, so no certificate moves. The scope check proves that nothing else in source_store.js changed (with every topic line masked the file must be byte-identical to the base) and runs scripts/validate_daf_topics.py, which requires every line to equal the one a blind checker rated OK against the printed Hebrew. May cover the whole tractate in one PR.",
+      "workerRole": "bounded-implementation-worker",
+      "escalationRole": "project-lead",
+      "lifecycle": "pr",
+      "requiresTarget": false,
+      "paused": false,
+      "allowedFiles": [
+        "modules/<module>/source_store.js",
+        "modules/<module>/learning_data.js",
+        "modules/<module>/coverage.json",
+        "VERSION",
+        "docs/rashi-audit-backlog.md",
+        "package.json",
+        "package-lock.json",
+        ".worker-manifest.json",
+        "verification/<module>/daf_topics.json",
+        "docs/reports/daf-topic-lines-*.md",
+        "docs/reports/data/daf-topic-lines-*/*"
+      ],
+      "allowedJsonPaths": [],
+      "forbiddenFiles": [
+        ".github/workflows/*",
+        "scripts/*",
+        "modules/yoma/scripts/*.py",
+        "githooks/*",
+        "modules/yoma/assets/learning/*",
+        "modules/yoma/assets/talmuddev/*",
+        "modules/yoma/assets/daftexts/*",
+        "modules/yoma/scripts/allowlists/*",
+        "modules/yoma/assets/literal_en/*"
+      ],
+      "allowlistPolicy": "forbidden",
+      "structurePolicy": "forbidden",
+      "mechanicalTier": false,
+      "requiredValidators": [
+        "validate:daf-topics",
+        "validate:offline:yoma"
+      ],
+      "generationCommands": [
+        "cd modules/yoma && python3 scripts/build_learning_data.py",
+        "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+      ],
+      "buildTestCommands": [
+        "npm run build",
+        "npm test"
+      ],
+      "escalationTriggers": [
+        "a checker rates a line WRONG or MINOR and the correction was not checked again by a different blind checker",
+        "any character other than a daf topic line would need to change in source_store.js",
+        "any file outside the allowed set would need to change"
+      ]
     }
   }
 }
