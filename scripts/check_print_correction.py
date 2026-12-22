@@ -19,6 +19,14 @@ equal it:
                                   only on a listed Rashi line
   - assurance records             only the listed pages, each MEASURED
 
+A corrected Gemara word changes the source of its topic, and the certification
+ratchet then wants that topic certified in the same pull request. A page that
+was never certified is therefore named in the list's `certifiedHere` and
+brings its whole certification along: its write-up (summary, glossary, topics)
+may change, but only as a page that is MEASURED here, and its certificates are
+the only ones that may change. Its Hebrew and its Rashi rows stay under the
+rules above.
+
 Every listed correction must be made. Any other file is left to the task
 type's file list. That learning_data.js was built from these files is proved
 by check:generated:<module>.
@@ -40,8 +48,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LAYERS = ("rashi", "lines")
 FOLLOW_FIELDS = ("en", "linkedGemaraLineIds")
+WRITE_UP = ("summary", "glossary", "sugyot")
 INVENTORY = "docs/reports/data/rashi-translation-quality-inventory.json"
 ASSURANCE = "docs/reports/data/semantic-assurance"
+
+
+def registry_path(module: str) -> str:
+    return f"docs/reports/data/{module}-semantic-certifications.json"
 
 
 def list_path(module: str) -> str:
@@ -67,6 +80,10 @@ def list_problems(doc) -> list:
         if not (f.get("daf") in pages and isinstance(f.get("line"), int) and f.get("field") in FOLLOW_FIELDS
                 and "before" in f and "after" in f and f.get("reason")):
             out.append(f"bad follow-up edit {f}")
+    gemara = {c.get("daf") for c in doc.get("corrections") or [] if c.get("layer") == "lines"}
+    for daf in doc.get("certifiedHere") or []:
+        if daf not in gemara:
+            out.append(f"certifiedHere: {daf} has no corrected Gemara word, so its certification lands on its own")
     return out
 
 
@@ -134,6 +151,7 @@ def check(module: str, changed: list, base, head, doc: dict, measured) -> list:
     root = f"modules/{module}/assets"
     pages = sorted({c["daf"] for c in doc["corrections"]})
     must = set()
+    certified = doc.get("certifiedHere") or []
 
     def compare(path, want):
         must.add(path)
@@ -156,6 +174,12 @@ def check(module: str, changed: list, base, head, doc: dict, measured) -> list:
             lj = f"{root}/learning/{module}/{daf}.learning.json"
             page = json.loads(base(lj))
             page["rashiTranslations"] = expected_rows(page["rashiTranslations"], daf, doc, he_required=False)
+            if daf in certified:
+                # The write-up is held to the MEASURED record below.
+                now = json.loads(head(lj) or "{}")
+                if [s.get("id") for s in now.get("sugyot") or []] != [s.get("id") for s in page.get("sugyot") or []]:
+                    errors.append(f"{lj}: the topics of the page may not be added, removed or reordered here")
+                page.update({k: now[k] for k in WRITE_UP if k in now})
             compare(lj, page)
         except (ValueError, IndexError, TypeError, KeyError) as ex:
             errors.append(f"{daf}: the approved change does not fit the base branch ({ex})")
@@ -183,7 +207,17 @@ def check(module: str, changed: list, base, head, doc: dict, measured) -> list:
             if not allowed & set(re.findall(r"\d+[ab]:L\d+", r)):
                 errors.append(f"{dp}: difference outside the approved lines: {r[:160]}")
 
-    remeasured = doc.get("measuredAgain") or []
+    rp = registry_path(module)
+    if rp in changed:
+        old, new = json.loads(base(rp) or "{}"), json.loads(head(rp) or "{}")
+        if {k: v for k, v in old.items() if k != "records"} != {k: v for k, v in new.items() if k != "records"}:
+            errors.append(f"{rp}: only certificates may change")
+        a, b = old.get("records") or {}, new.get("records") or {}
+        for sid in sorted(set(a) | set(b)):
+            if a.get(sid) != b.get(sid) and any((r or {}).get("daf") not in certified for r in (a.get(sid) or b.get(sid), b.get(sid) or a.get(sid))):
+                errors.append(f"{rp}: certificate of {sid}, which is not on a page certified here")
+
+    remeasured = [*(doc.get("measuredAgain") or []), *certified]
     for p in changed:
         if not p.startswith(ASSURANCE + "/"):
             continue

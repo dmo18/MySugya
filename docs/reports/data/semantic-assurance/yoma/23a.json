@@ -3,14 +3,14 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "23a",
- "candidateFingerprint": "a7157726bc4d21889798a0548c9db5976653c391007f7403c1f89f7659add636",
+ "candidateFingerprint": "eda43980a9d81642f52f5880b829f64c7172dde1867b092280485cd5fe256e43",
  "layerFingerprints": {
   "writeup": "f1d5235f90046e2465aa91a8008b1fa9ad7402856f70027343a6736c7e59d434",
-  "rashiEn": "65e61bfc04d9234e35235b9538eb35020f1bc3f6efb54db069d1081eec29b40f",
-  "rashiLink": "2ba41aab4e52ab415894c48e04e00797f53cb5768ba91acdb136c2a128253ba1",
+  "rashiEn": "01e3b7f8cddc2d4efc68f227a141f3ebff6972558b37ffe68d3d32bec68f9352",
+  "rashiLink": "9d46e04443f4667d8813ee160684530cede6d191129f00194fda9ef22a12150e",
   "segmentEn": "f5d070bb8436819627c48962574ffcfc3af427776ae5a655b458086c3260885e",
   "layout": "7f280af8118174f4edbffdb6cc3cb622397277ef73574cea2e471e7c0f7a3b09",
-  "rashiHe": "4cde46457a62589eac517bdfd2f408d34887633de90d291e9a56c349b51baace"
+  "rashiHe": "86ab0131c9a9e913b49ba9a1a9acff6a1666fe21675308d6d880fcec49b30f9b"
  },
  "reviews": [
   {
@@ -189,83 +189,16 @@
     "handback": "c05d77d02c0e65644f5507b32dd3dc15a958360814c9d7b1e15dc43aa6c491c4"
    },
    "ledgerEntries": 181,
-   "ledgerClaims": 465
-  },
-  {
-   "reviewId": "mc1-23a-c5",
-   "contextId": "a89a6549b5e7765a8",
-   "role": "confirmation",
-   "candidateFingerprint": "a7157726bc4d21889798a0548c9db5976653c391007f7403c1f89f7659add636",
-   "reviewerModel": "opus",
-   "agentId": "a89a6549b5e7765a8",
-   "seeds": {
-    "planted": 10,
-    "caught": 10
-   },
-   "confirmed": {
-    "S1": 0,
-    "S2": 0,
-    "S3": 1
-   },
-   "evidence": {
-    "findings": "098a1fc27af7cae84a70c13238bbd4e71b0da8aac473556c8e04328ca86d1cc8",
-    "handback": "f05af13ca23bb9ce41a93a301f23ae5fd3e1e8d44e870b7f7433dcca40dd920b",
-    "key": "57087ca6a9a0e3d41d7ad9786db878cef690c313087de2c46e29361238e7368c"
-   }
-  },
-  {
-   "reviewId": "mc1-23a-c6",
-   "contextId": "a3ca9ba741b1ef6a3",
-   "role": "confirmation",
-   "candidateFingerprint": "a7157726bc4d21889798a0548c9db5976653c391007f7403c1f89f7659add636",
-   "reviewerModel": "sonnet",
-   "agentId": "a3ca9ba741b1ef6a3",
-   "seeds": {
-    "planted": 10,
-    "caught": 10
-   },
-   "confirmed": {
-    "S1": 0,
-    "S2": 0,
-    "S3": 0
-   },
-   "evidence": {
-    "findings": "9d7db8f4989168b7cafa26207eabad0a713d66e547d5c359466d1405b4eaa5af",
-    "handback": "c4f68f13c29c6fa88758b4e89da38b7b542a430d489f8925ff6f25c7b89671b7",
-    "key": "75d6ea3024b8213ee97944d5d195a80b16621417b8e95f92b6a68f1919e2f00f"
-   }
-  },
-  {
-   "reviewId": "mc1-23a-l3",
-   "contextId": "a904965e16cccd7f1",
-   "role": "ledger",
-   "candidateFingerprint": "a7157726bc4d21889798a0548c9db5976653c391007f7403c1f89f7659add636",
-   "reviewerModel": "sonnet",
-   "agentId": "a904965e16cccd7f1",
-   "seeds": {
-    "planted": 0,
-    "caught": 0
-   },
-   "confirmed": {
-    "S1": 0,
-    "S2": 0,
-    "S3": 0
-   },
-   "evidence": {
-    "ledger": "021862d9978a04c919158d8afa20dc645916dcee0eed7ba8ee045b11fa9a73ff",
-    "handback": "c2729a008528337d30bd3c4fe78a6390b26d20da09d0a54673acfb54f13b863b"
-   },
-   "ledgerEntries": 181,
-   "ledgerClaims": 426,
+   "ledgerClaims": 465,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "998aaaa10331456e221d7918fa144d262dd1379fb606a4dfa2b5d02c7dc80a3b",
- "independentRulingsSha256": "aa717f97f49142d1deefbb13808bffb48624bc660c322e6bdb3b89d8b8d8bd5a",
+ "adjudicationSha256": "9ee42e8fd2b714a60580c822966821b7648730e413a33e32065ad151e5adf11a",
+ "independentRulingsSha256": "f5fdb6e73f34c23d8747e2fd2d7ed73cc8aa18e9ddceae904993a6a253b4b544",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
  "ownerLayerFlags": [
   "segments[yoma-023a-l15].en: 'In order to uphold the honor of the Torah' is Steinsaltz's own Hebrew ('mishum kevod haTorah'). It is the standard rationale for the scholar's right to keep resentment (the passage opens with 'any scholar who does not avenge ... is no scholar'; cf. the rule that a rav may not fully forgo the Torah's honor). The ... Ruled minor after five outside sources; left as is.",
@@ -273,6 +206,7 @@
   "segments[yoma-023a-l39].en and l49: the gloss 'of the Sanctuary' for the steps of the portico; Rashi places them on the Temple Mount. Confirmed S3, ownerLayer true, by mc1-23a-i2."
  ],
  "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
   "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
@@ -281,8 +215,6 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
-  "Version 3 corrects Rashi helper English lines 5 and 6 after the Rashi grammar sweep (S2 on line 5, confirmed by the sweep's independent adjudicator); measured again with reviews mc1-23a-c3 (opus) and mc1-23a-c4 (sonnet), ledger mc1-23a-l2 and independent mc1-23a-i2.",
-  "Version 4 corrects the Hebrew of Rashi 44 to the Vilna print (לה to להו, approved by the owner on card cmsg_01S9Qp6SdGLURg9CpaL7vX2KPuVFypi48ZeEUjoDojFyE6), its helper English ('they are enumerated'), and adds the link of Rashi 1 to l07, a logged S3 (mc1-23a-c4 F16). Measured again with mc1-23a-c5 (opus) and mc1-23a-c6 (sonnet), ledger mc1-23a-l3, independent mc1-23a-i3.",
-  "The Rashi and Gemara Hebrew of this page was compared letter by letter with two scans of the Vilna print on 2026-12-22 (docs/printed-page-check.md)."
+  "Version 3 corrects Rashi helper English lines 5 and 6 after the Rashi grammar sweep (S2 on line 5, confirmed by the sweep's independent adjudicator); measured again with reviews mc1-23a-c3 (opus) and mc1-23a-c4 (sonnet), ledger mc1-23a-l2 and independent mc1-23a-i2."
  ]
 }

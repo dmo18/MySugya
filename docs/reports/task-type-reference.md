@@ -376,7 +376,7 @@ Replace a documented filler/placeholder block (e.g. 77a-88a) with genuine helper
 
 ## print-correction
 
-Owner-approved correction of Hebrew words that differ from the scanned Vilna page (docs/printed-page-check.md): Rashi or the page-view Gemara in assets/talmuddev, the matching daftexts line, the `he` copy in the learning file and the Rashi inventory, and the listed helper English or links that follow. May cover many pages in one PR, because scripts/check_print_correction.py builds the expected files from the base branch and the approved list verification/<module>/print_corrections.json and fails on any other difference. The list lands first, in its own docs-tooling PR, and may not change in the PR that uses it. Measured pages it touches are named in the list, measured again and carried in the same PR. Requires --authorize ownerApprovedPrintCorrection.
+Owner-approved correction of Hebrew words that differ from the scanned Vilna page (docs/printed-page-check.md): Rashi or the page-view Gemara in assets/talmuddev, the matching daftexts line, the `he` copy in the learning file and the Rashi inventory, and the listed helper English or links that follow. May cover many pages in one PR, because scripts/check_print_correction.py builds the expected files from the base branch and the approved list verification/<module>/print_corrections.json and fails on any other difference. The list lands first, in its own docs-tooling PR, and may not change in the PR that uses it. Measured pages it touches are named in the list, measured again and carried in the same PR. A never-certified page whose Gemara word changes is named in the list's certifiedHere and brings its full certification in the same PR. Requires --authorize ownerApprovedPrintCorrection.
 
 - worker role: bounded-implementation-worker
 - escalation role: project-lead
@@ -385,8 +385,8 @@ Owner-approved correction of Hebrew words that differ from the scanned Vilna pag
 - mechanical tier: no
 - max batch: 1
 - REQUIRED authorization: ownerApprovedPrintCorrection (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/assets/talmuddev/<daf>.json, modules/<module>/assets/daftexts/<daf>.txt, modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/print-correction-*.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/semantic-assurance/<module>/*, verification/<module>/rashi_differences.json, verification/<module>/rashi_lemma_exceptions.json, .worker-manifest.json
-- mutable JSON paths: rashi[*], lines[*], rashiTranslations[*].he, rashiTranslations[*].en, rashiTranslations[*].linkedGemaraLineIds
+- allowed files: modules/<module>/assets/talmuddev/<daf>.json, modules/<module>/assets/daftexts/<daf>.txt, modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/print-correction-*.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/semantic-assurance/<module>/*, docs/reports/data/<module>-semantic-certifications.json, verification/<module>/rashi_differences.json, verification/<module>/rashi_lemma_exceptions.json, .worker-manifest.json
+- mutable JSON paths: rashi[*], lines[*], rashiTranslations[*].he, rashiTranslations[*].en, rashiTranslations[*].linkedGemaraLineIds, summary (certifiedHere pages), glossary[*] (certifiedHere pages), sugyot[*] (certifiedHere pages)
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: check:print-correction, validate:daftext:yoma, validate:offline:yoma
 - stop conditions:

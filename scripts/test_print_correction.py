@@ -103,6 +103,44 @@ for state in ("STALE", "INVALID", "missing"):
 ok(run(dict(good(), **{f"{cp.ASSURANCE}/demo/3a.json": "{}"})), "an assurance record of another page is refused")
 ok(run(dict(good(), **{f"{cp.ASSURANCE}/demo/evidence/3a/x.json": "{}"})), "evidence of another page is refused")
 
+# A page certified here brings its write-up and certificates, and nothing else.
+REG = cp.registry_path("demo")
+CDOC = dict(DOC, measuredAgain=[], certifiedHere=["2a"])
+CPAGE = dict(PAGE, sugyot=[{"id": "demo-2a-s01", "title": "t"}])
+CBASE = dict(BASE, **{LIST: j(CDOC), LJ: j(CPAGE), REG: j({"module": "demo", "records": {"demo-3a-s01": {"daf": "3a", "state": "x"}}})})
+
+
+def cgood():
+    head = dict(good(), **{LIST: j(CDOC), REG: j({"module": "demo", "records": {
+        "demo-3a-s01": {"daf": "3a", "state": "x"}, "demo-2a-s01": {"daf": "2a", "state": "CERTIFIED"}}})})
+    page = json.loads(head[LJ])
+    page.update(summary="new", sugyot=[{"id": "demo-2a-s01", "title": "new"}])
+    head[LJ] = j(page)
+    return head
+
+
+def cedit(path, fn, state="MEASURED"):
+    head = cgood()
+    x = json.loads(head[path])
+    fn(x)
+    head[path] = j(x)
+    return run(head, base=CBASE, state=state)
+
+
+same = lambda x: None  # noqa: E731
+ok(cedit(LJ, same) == [], f"a page certified here may bring its write-up and certificates {cedit(LJ, same)}")
+ok(cedit(LJ, same, state="missing"), "a page certified here that is not MEASURED is refused")
+ok(cedit(LJ, lambda x: x["rashiTranslations"][0].__setitem__("en", "two")), "its helper English stays under the list")
+ok(cedit(LJ, lambda x: x.__setitem__("review", "y")), "a field outside the write-up is refused")
+ok(cedit(LJ, lambda x: x["sugyot"].append({"id": "demo-2a-s02"})), "an added topic is refused")
+ok(cedit(TD, lambda x: x["lines"].__setitem__(1, "שורה שנית")), "its other Hebrew stays unchanged")
+ok(cedit(REG, lambda x: x["records"]["demo-3a-s01"].__setitem__("state", "CERTIFIED")), "a certificate of another page is refused")
+ok(cedit(REG, lambda x: x["records"].pop("demo-3a-s01")), "a removed certificate of another page is refused")
+ok(cedit(REG, lambda x: x["records"].__setitem__("demo-3a-s01", {"daf": "2a"})), "a certificate moved to the page certified here is refused")
+ok(cedit(REG, lambda x: x.__setitem__("policy", {})), "a registry policy change is refused")
+ok(run(dict(good(), **{REG: j({"records": {"demo-2a-s01": {"daf": "2a"}}})})), "a certificate without certifiedHere is refused")
+ok(cp.list_problems(dict(CDOC, certifiedHere=["9a"])), "certifiedHere without a corrected Gemara word is refused")
+
 try:
     cp.replace_word("טהורים עהורים עהורים", "עהורים", "טהורים")
     ok(False, "a word that occurs twice on its line is refused")
