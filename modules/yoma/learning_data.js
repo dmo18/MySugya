@@ -324,10 +324,6 @@ TRACTATE_META.rulingHolds = [
   "yoma-026a-s04",
   "yoma-026b-s01",
   "yoma-026b-s02",
-  "yoma-028b-s01",
-  "yoma-028b-s02",
-  "yoma-028b-s03",
-  "yoma-028b-s04",
   "yoma-029a-s01",
   "yoma-029a-s02",
   "yoma-029b-s01",
@@ -70908,7 +70904,7 @@ const DAF_CONTENT = {
   "28b": {
     canonicalRef: "Yoma 28b",
     daf: "28b",
-    summary: "A dispute about the exact Hebrew formula priests used when announcing dawn. An extended discussion about the time of the afternoon prayer (mincha) includes traditions about the Patriarchs: Abraham observed mincha at the blackening of walls; Rav Yosef and Rava debate whether pre-Sinai conduct can establish law. Abraham is said to have observed the entire Torah, including the eruv tavshilin. The page also addresses the confusion incident: a cloudy day was mistaken for dawn, causing premature slaughter of the tamid.",
+    summary: "A baraita gives five versions of the words said at first light: R. Yishmael 'barak barkai', R. Akiva 'alah barkai' (Rashi: it shone more than a flash), Nachuma ben Apakshiyon 'even barkai in Hebron', Matya ben Shmuel, the one appointed over the lotteries, 'the face of the whole east is lit up as far as Hebron', and R. Yehuda ben Beteira, who adds 'and all the people went out, each to his work'. The Gemara asks that by then it is already well light, and answers that he means going out to hire workers. Rav Safra says Abraham's prayer is from when the walls blacken. Rav Yosef asks whether we should learn from Abraham; Rava answers that a tanna did, from 'Abraham rose early in the morning', and then says Rav Yosef's real difficulty is the mishna that on an erev Pesach that falls on erev Shabbat the tamid is slaughtered at six and a half hours. The Gemara answers three ways: the Temple walls are not precisely aligned, Abraham had great astronomy in his heart, or Abraham was an elder who sat in yeshiva; R. Chama b. R. Chanina says yeshiva never left our fathers, and verses are given for Egypt, the desert, Abraham, Isaac, Jacob and Eliezer, with R. Elazar's two readings about Eliezer. Rav says Abraham kept the whole Torah; Rav Shimi bar Chiya proposes only the seven mitzvot, and Rav answers from 'My commandments and My teachings'; Rav, or Rav Ashi, says he kept even eruv tavshilin, since 'My teachings' means the Written and the Oral Torah. On Matya ben Shmuel's 'and he says yes', the Gemara asks who says yes and gives two arrangements of the one on the roof and the one on the ground, without choosing. Asked whether moonlight and sunlight can be confused, given Rebbi's baraita that the moon's column rises like a staff while the sun's spreads, the school of R. Yishmael answers that it was a cloudy day. Rav Pappa infers that a cloudy day is entirely sun, with two practical results (spreading hides, and Rava's rule that a woman may not knead in the sun or with sun-heated water), and Rav Nachman's sayings on the sun's haze and glare close the amud, whose text runs on to the next amud.",
     sugyot: [
       {
         id: "yoma-028b-s01",
@@ -70919,24 +70915,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-028b-l01",
           endLineId: "yoma-028b-l07",
           startVilnaLine: 1,
-          endVilnaLine: 7
+          endVilnaLine: 8
         },
         display: {
-          title: "Two dawn formulas, one threshold: the Gemara weighs which wording the Mishna intends",
-          whats: "A dispute about the exact Hebrew formula priests used to announce that dawn had broken - 'Is the entire sky illuminated?' vs 'Has the morning star risen?'",
-          hint: "The formula mattered practically: the wrong dawn call could trigger a premature tamid slaughter."
+          title: "Five versions of the dawn saying, and R. Yehuda ben Beteira's workers",
+          whats: "A baraita gives five versions of what is said at first light. R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai' (Rashi: it shone more than a flash). Nachuma ben Apakshiyon: 'even barkai in Hebron'. Matya ben Shmuel, the one appointed over the lotteries: 'the face of the whole east is lit up as far as Hebron'. R. Yehuda ben Beteira: 'the face of the whole east is lit up as far as Hebron, and all the people went out, each to his work'. The Gemara objects that if people have gone out to work it is already very light, and answers that it means going out to hire workers (Rashi: the employer, who rises especially early to find workers).",
+          hint: "If all the people have already gone out to work, has it not grown far too light for R. Yehuda ben Beteira's saying to mark first light?"
         },
         learning: {
-          learnerQuestion: "Why does the Gemara care about the exact wording of the dawn announcement - does it really matter whether the formula asks about the morning star or about the illuminated sky?",
-          coreTension: "A baraita preserves two different formulas for the same dawn announcement, asking either about the appearance of the morning star or about the illumination of the entire eastern sky, and the Gemara needs to work out which formula the Mishna actually intends, since the wording is not ceremonial language but the trigger for permitting the tamid's slaughter.",
-          coreMove: "The Gemara examines the Mishna's own language about the eastern sky to see which version of the baraita's formula it presupposes, weighing the implications of the morning-star wording against the illuminated-sky wording.",
+          learnerQuestion: "What words did each tanna of the baraita give for the saying at first light, and how can R. Yehuda ben Beteira add that the people had gone out to work?",
+          coreTension: "R. Yehuda ben Beteira's version adds 'and all the people went out, each to his work', but by the time people go out to work it is already very light (נגה ליה טובא).",
+          coreMove: "The baraita lists five versions in turn: R. Yishmael 'barak barkai'; R. Akiva 'alah barkai', which Rashi explains as shining more than a flash; Nachuma ben Apakshiyon 'even barkai in Hebron'; Matya ben Shmuel, the one appointed over the lotteries, 'the face of the whole east is lit up as far as Hebron'; R. Yehuda ben Beteira the same words with 'and all the people went out, each to his work'. The Gemara asks that if so it is already very light, and answers: 'to hire workers' is what we mean. Rashi: 'they went out each to his work' does not refer to the workers but to the employer, who rises especially early to find workers to hire.",
           takeaway: {
             type: "conceptual",
-            text: "A textual variant in a Temple formula is not pedantry - because the formula functioned as the legal trigger for the tamid's slaughter, even a small wording difference carried direct halachic stakes."
+            text: "R. Yehuda ben Beteira's 'all the people went out, each to his work' is read as going out to hire workers (Rashi: the employer, who rises especially early), so his words still describe first light."
           },
-          ahaMoment: "The exact wording mattered because the dawn formula was not ceremonial language - it was the legal trigger for permitting the tamid's slaughter, so even a word's difference carried real practical stakes.",
-          learningBlocker: "The baraita's two formulas are never fully reconciled within the sugya - the Gemara analyzes which wording the Mishna implies but does not issue a final ruling on which formula was actually used in the Temple.",
-          memoryAnchor: "Two formulas, one threshold: 'has the star risen' or 'is the sky lit' - both aim at the same legal moment, confirmed dawn."
+          ahaMoment: "On Rashi's reading 'each to his work' speaks of the employers, not the workers: the ones who go out early are those looking for workers to hire.",
+          learningBlocker: "Learners expect the Gemara to decide which of the five versions is right. On these lines it decides nothing about that; its only question is how R. Yehuda ben Beteira's addition fits first light.",
+          memoryAnchor: "Flashed, rose, even in Hebron, the whole east to Hebron, and the people went out: to hire workers."
         },
         lines: [
           { id: "yoma-028b-l01", kind: "gemara", he: "גְּמָ׳ תַּנְיָא, רַבִּי יִשְׁמָעֵאל אוֹמֵר: ״בָּרַק בַּרְקַאי״. רַבִּי עֲקִיבָא\nאוֹמֵר: ״עָלָה בַּרְקַאי״. נְחוּמָא בֶּן אַפְקַשְׁיוֹן אוֹמֵר:\n״אַף בַּרְקַאי בְּחֶבְרוֹן״. מַתְיָא בֶּן שְׁמוּאֵל (אוֹמֵר):\nהַמְמוּנֶּה עַל הַפְּיָיסוֹת אוֹמֵר: ״הֵאִיר פְּנֵי כׇּל\nהַמִּזְרָח עַד שֶׁבְּחֶבְרוֹן״. רַבִּי יְהוּדָה בֶּן בְּתֵירָא\nאוֹמֵר: ״הֵאִיר פְּנֵי כׇּל הַמִּזְרָח עַד בְּחֶבְרוֹן, וְיָצְאוּ\nכׇּל הָעָם אִישׁ אִישׁ לִמְלַאכְתּוֹ״.",
@@ -70949,68 +70945,111 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-028b-l01",
-            type: "question",
-            label: "Dawn formula dispute",
-            text: "A baraita records a dispute about whether the dawn announcement asked about the morning star or the illumination of the eastern sky.",
+            type: "dispute",
+            label: "A baraita: five versions of the dawn saying",
+            text: "R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai' (Rashi: it shone more than a flash). Nachuma ben Apakshiyon: 'even barkai in Hebron'. Matya ben Shmuel, the one appointed over the lotteries (the print brackets the first 'says'): 'the face of the whole east is lit up as far as Hebron'. R. Yehuda ben Beteira: 'the face of the whole east is lit up as far as Hebron, and all the people went out, each to his work'.",
             sourceRefs: [
-              "Yoma.28b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 5
+              }
             ]
           },
           {
-            id: "yoma-028b-l04",
-            type: "proof",
-            label: "Inference from the mishna's formula",
-            text: "The Gemara analyzes which formula is correct based on the subsequent mishna's language about the eastern sky.",
+            id: "yoma-028b-l07",
+            type: "question",
+            label: "If so, it is already very light: to hire workers",
+            text: "The Gemara asks of R. Yehuda ben Beteira's addition: if so, it has grown very light. It answers: 'to hire workers' is what we mean. Rashi: the words refer not to the workers but to the employer, who rises especially early to find workers to hire.",
             sourceRefs: [
-              "Yoma.28b.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l07",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l07",
+                vilnaLine: 8
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid morning timing",
-          "dawn (shachar)",
-          "Hebron visibility"
+          "Background from the mishna at the foot of 28a: the appointee told them to go out and see whether the time for slaughtering had come; if it had, the one who saw said 'barkai'; Matya ben Shmuel says 'the face of the whole east is lit up as far as Hebron', and he says 'yes'. The mishna explains why this was needed: once the light of the moon rose, they thought the east was lit, slaughtered the tamid and took it out to the place of burning."
         ],
         misconceptions: [
           {
-            misconception: "The dawn announcement was purely ceremonial.",
-            correction: "It had direct halachic significance for when the tamid service could begin."
+            misconception: "The baraita gives two competing formulas for the dawn saying.",
+            correction: "It gives five versions, from R. Yishmael, R. Akiva, Nachuma ben Apakshiyon, Matya ben Shmuel and R. Yehuda ben Beteira."
+          },
+          {
+            misconception: "In R. Yehuda ben Beteira's version, 'all the people went out to work' means the workers themselves had already started work.",
+            correction: "The Gemara answers that it means going out to hire workers; Rashi says it refers to the employer, who rises especially early to find workers to hire."
           }
         ],
         relatedSugyot: [
           {
             daf: "28b",
             sugyaId: "yoma-028b-s03"
-          },
-          {
-            daf: "28b",
-            sugyaId: "yoma-028b-s04"
           }
         ],
         visualizableElements: [
           {
-            item: "Formula A: morning star over Hebron. Formula B: entire eastern sky illuminated.",
-            type: "contrast",
-            label: "Two dawn formulas"
+            item: "Five versions in the baraita, each with its tanna: barak barkai (R. Yishmael); alah barkai (R. Akiva); even barkai in Hebron (Nachuma ben Apakshiyon); the whole east lit up as far as Hebron (Matya ben Shmuel); the same, and the people went out to work (R. Yehuda ben Beteira)",
+            type: "list"
           }
         ],
         quizSeeds: [
           {
-            question: "What were the two competing formulas for the dawn announcement in the Temple?",
-            answer: "One asked whether the morning star (Hagever) had appeared over Hebron; the other asked whether the entire eastern sky was illuminated."
+            question: "Which tanna in the baraita adds 'and all the people went out, each to his work', and how does the Gemara answer the objection that by then it is already very light?",
+            answer: "R. Yehuda ben Beteira. The Gemara answers that it means going out to hire workers; Rashi: the employer, who rises especially early to find workers.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l07",
+                vilnaLine: 8
+              }
+            ]
+          },
+          {
+            question: "How does Rashi explain R. Akiva's 'alah barkai'?",
+            answer: "It shone more than a flash (האיר יותר מברק).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 2
+              }
+            ]
           }
         ],
-        finalRuling: "The exact formula remains a dispute; the practical threshold is confirmed dawn before the tamid may be slaughtered.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "dawn announcement",
-          "Temple timing",
-          "morning star",
-          "eastern sky",
-          "tamid start time"
+          "dawn",
+          "barkai",
+          "hebron",
+          "matya-ben-shmuel",
+          "hiring-workers"
         ],
         review: "reviewed"
       },
@@ -71023,25 +71062,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-028b-l08",
           endLineId: "yoma-028b-l36",
           startVilnaLine: 8,
-          endVilnaLine: 36
+          endVilnaLine: 37
         },
         display: {
-          title: "Real but not a source: Abraham's mincha and the limits of pre-Sinai precedent",
-          whats: "Rav Safra says the afternoon prayer time derives from Abraham observing when walls begin to darken. Rav Yosef challenges: can we derive law from pre-Sinai Patriarchal practice? Rava clarifies. The Gemara then affirms that Abraham observed the entire Torah including eruv tavshilin.",
-          hint: "Abraham's observance of all Torah commandments before they were given is derived from 'because Abraham obeyed My voice and kept My charge, commandments, statutes and laws' (Genesis 26:5)."
+          title: "Abraham's prayer when the walls blacken: learning from Abraham, the tamid at six and a half, and Abraham's Torah",
+          whats: "Rav Safra: Abraham's prayer is from when the walls blacken. Rav Yosef: shall we arise and learn from Abraham? Rava: a tanna learned from Abraham, that the zealous come early to circumcision, from 'Abraham rose early in the morning'. Rather, Rava says, Rav Yosef's difficulty is the mishna that on an erev Pesach falling on erev Shabbat the tamid is slaughtered at six and a half hours: why not from when the walls blacken? The Gemara answers three ways: the Temple walls are not precisely aligned, Abraham had great astronomy in his heart, or Abraham was an elder who sat in yeshiva, and R. Chama b. R. Chanina's teaching that yeshiva never left our fathers follows with its verses. Rav says Abraham kept the whole Torah, against Rav Shimi bar Chiya's 'seven mitzvot'; Rav, or Rav Ashi, says he kept even eruv tavshilin.",
+          hint: "If Abraham's prayer began when the walls blackened, why does the mishna have the tamid slaughtered only at six and a half hours on an erev Pesach that falls on erev Shabbat?"
         },
         learning: {
-          learnerQuestion: "If Abraham really did pray mincha when the walls began to blacken, why can't his practice simply be cited as the halachic source for when the afternoon prayer begins?",
-          coreTension: "Rav Safra wants to fix the time of mincha by pointing to how Abraham himself prayed it, but Rav Yosef objects that Abraham's conduct predates the Torah's revelation at Sinai, so even if Abraham really did pray at that time, his personal practice cannot simply be imported as binding halachic precedent.",
-          coreMove: "Rava clarifies the actual shape of Rav Yosef's objection: it was never a denial that Abraham observed mincha as described, only a methodological point that pre-Sinai conduct cannot serve as a halachic source the way post-Sinai law can. The Gemara then goes further, citing Rav's teaching that Abraham in fact observed the entire Torah voluntarily, deriving from the stacked language of Genesis 26:5, 'kept My charge, commandments, statutes, and laws,' that he kept every category of mitzvah, down to the rabbinic enactment of eruv tavshilin.",
-          resolution: "Rav Yosef's objection turns out to be methodological rather than factual: Abraham's mincha practice and his observance of the whole Torah are accepted as historically real, but pre-Sinai conduct cannot by itself function as a binding halachic source - it instead testifies to the Torah's eternal character, which Abraham apprehended and kept voluntarily before it was formally given.",
+          learnerQuestion: "Rav Safra says Abraham prayed from when the walls blacken; what is Rav Yosef's difficulty with that, and how does the Gemara answer it?",
+          coreTension: "The mishna has the tamid slaughtered at six and a half hours on an erev Pesach that falls on erev Shabbat, when Rashi says it had to be hastened as much as possible; if the walls already blacken at the start of the seventh hour (Rashi), why not slaughter it then?",
+          coreMove: "Rav Yosef asks whether we should learn from Abraham (Rashi: you come to teach us to be as zealous as Abraham?). Rava first answers that a tanna did learn from Abraham: the whole eighth day is fit for circumcision, but the zealous come early to mitzvot, as it says 'Abraham rose early in the morning and saddled'. Rava then restates the difficulty from the erev Pesach mishna. The Gemara asks what the difficulty is and answers three ways: the Temple walls blacken only at six and a half because they are not precisely aligned (Rashi: the wall was broad below and narrowed going up); Abraham is different, since great astronomy was in his heart; or Abraham was an elder sitting in yeshiva, as R. Chama b. R. Chanina said that yeshiva never left our fathers, with verses for Egypt, the desert, Abraham, Isaac, Jacob and Eliezer, and R. Elazar's readings that Eliezer ruled over and drew from his master's Torah. Rav adds that Abraham kept the whole Torah, from 'because Abraham listened to My voice'; and Rav, or Rav Ashi, that he kept even eruv tavshilin, from 'My teachings' as the Written and the Oral Torah.",
+          resolution: "Rava does not let the objection stand as a question about learning from Abraham, since a tanna learned from him; he recasts it as the timing of the tamid. The Gemara answers that difficulty three ways, the first introduced with 'perhaps' and the other two with 'or else', without choosing among them.",
           takeaway: {
-            type: "legal_principle",
-            text: "A historical fact, that Abraham really did this, and a halachic source, that this fact can ground a binding ruling, are two different things - pre-Sinai practice can be true and instructive without being citable as halachic precedent."
+            type: "conceptual",
+            text: "Rava points out that a tanna learned from Abraham's rising early that the zealous come early to circumcision. The tamid at six and a half hours is squared with Abraham's prayer when the walls blacken in three ways: the Temple walls, Abraham's astronomy, or Abraham as an elder in yeshiva."
           },
-          ahaMoment: "Abraham's Torah observance is not framed as miraculous prophecy but as the natural conduct of someone whose moral and spiritual perception aligned with divine will even before that will was formally legislated, and yet that very alignment still cannot substitute for a post-Sinai textual source.",
-          learningBlocker: "The sugya does not explain why the Torah needed formal revelation at Sinai at all if Abraham could already perceive and keep its entirety voluntarily - what exactly changed at Sinai beyond turning voluntary observance into binding law is left unaddressed.",
-          memoryAnchor: "Abraham kept the whole Torah by intuition, including the later rabbinic eruv tavshilin - but intuition, however accurate, is not the same as a halachic source."
+          ahaMoment: "After Rava's first answer the question is no longer whether one may learn from Abraham but why the tamid waits until six and a half; the Gemara answers by pointing either to the Temple walls or to what was special about Abraham.",
+          learningBlocker: "Learners take Rav Yosef's question as the conclusion that Abraham's conduct is no source. Rava shows that a tanna learned from Abraham and recasts the difficulty as the timing of the tamid, which the Gemara then answers.",
+          memoryAnchor: "Walls blacken, Abraham prays; the zealous come early; the tamid waits for six and a half: walls not quite aligned, star wisdom, or the elder in yeshiva."
         },
         lines: [
           { id: "yoma-028b-l08", kind: "gemara", he: "אָמַר רַב\nסָפְרָא: צְלוֹתֵיהּ דְּאַבְרָהָם, מִכִּי מַשְׁחֲרִי\nכּוּתְלֵי.",
@@ -71072,120 +71111,320 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-028b-l08",
-            type: "claim",
-            label: "Rav Safra: mincha time from Abraham",
-            text: "Rav Safra: the afternoon prayer time begins when walls begin to blacken with shade - derived from Abraham's practice.",
+            type: "teaching",
+            label: "Rav Safra: Abraham's prayer from when the walls blacken",
+            text: "Rav Safra: Abraham's prayer is from when the walls blacken. Rashi: his 'erev' prayer; at the start of the seventh hour the sun stands overhead, the top edge of the wall shades its face, and from then the shadows of evening lean.",
             sourceRefs: [
-              "Yoma.28b.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l08",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l08",
+                vilnaLine: 9
+              }
             ]
           },
           {
-            id: "yoma-028b-l12",
+            id: "yoma-028b-l10",
             type: "objection",
-            label: "Rav Yosef: pre-Sinai practice is not a legal source",
-            text: "Rav Yosef: Abraham lived before the Torah was given - his practice cannot establish halachic rulings.",
+            label: "Rav Yosef: shall we learn from Abraham?",
+            text: "Rav Yosef: shall we arise and learn from Abraham? Rashi: you come to teach us to be as zealous as Abraham?",
             sourceRefs: [
-              "Yoma.28b.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 10
+              }
             ]
           },
           {
-            id: "yoma-028b-l14",
-            type: "resolution",
-            label: "Rava: Yosef's point is methodological, not factual",
-            text: "Rava clarifies: Rav Yosef didn't deny that Abraham prayed mincha, only that deriving halacha from his pre-Sinai conduct is invalid methodology.",
+            id: "yoma-028b-l11",
+            type: "refutation",
+            label: "Rava: a tanna learned from Abraham",
+            text: "Rava: the tanna learned from Abraham, and we do not? A baraita reads 'and on the eighth day the flesh of his foreskin shall be circumcised' as teaching that the whole day is fit for circumcision, but the zealous come early to mitzvot, as it says 'And Abraham rose early in the morning and saddled'.",
             sourceRefs: [
-              "Yoma.28b.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 15
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l16",
+            type: "objection",
+            label: "Rava: Rav Yosef's real difficulty, the tamid at six and a half",
+            text: "Rather, Rava says, this is Rav Yosef's difficulty: a mishna teaches that when erev Pesach falls on erev Shabbat it is slaughtered at six and a half and offered at seven and a half; let it be slaughtered from when the walls blacken. Rashi: the afternoon tamid had to be hastened as much as possible, since the Pesach offerings were slaughtered after it and had to be roasted while it was still day; the walls blacken from the start of the seventh hour.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l16",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l16",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l16",
+                vilnaLine: 19
+              }
             ]
           },
           {
             id: "yoma-028b-l19",
-            type: "claim",
-            label: "Egypt had Torah academies",
-            text: "Even in Egypt, Jewish elders maintained Torah learning - supported by 'Go and gather the elders of Israel' (Exodus 3).",
+            type: "answer",
+            label: "First answer: the Temple walls are not precisely aligned",
+            text: "The Gemara: what is the difficulty? Perhaps the walls of the Temple blacken only at six and a half because they are not precisely aligned. Rashi: they were not exactly upright; the wall was broad below and narrowed going up, so its top edge did not shade its face until the sun moved west.",
             sourceRefs: [
-              "Yoma.28b.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 20
+              }
             ]
           },
           {
-            id: "yoma-028b-l24",
-            type: "proof",
-            label: "Rav: Abraham kept entire Torah",
-            text: "Rav: Abraham observed the entire Torah, as derived from Genesis 26:5 - 'because Abraham obeyed My voice, kept My charge, commandments, statutes and laws.'",
+            id: "yoma-028b-l21",
+            type: "answer",
+            label: "Second answer: Abraham's great astronomy",
+            text: "Or else: Abraham is different, since great astronomy was in his heart. Rashi: expertise in the paths of the constellations and the beginnings of the hours, citing Bava Batra 16b.",
             sourceRefs: [
-              "Yoma.28b.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 22
+              }
             ]
           },
           {
-            id: "yoma-028b-l28",
-            type: "proof",
-            label: "Abraham even kept eruv tavshilin",
-            text: "The multiple terms ('charge, commandments, statutes, laws') in the verse teach that Abraham observed even rabbinic enactments like eruv tavshilin.",
+            id: "yoma-028b-l23",
+            type: "answer",
+            label: "Third answer: Abraham was an elder sitting in yeshiva",
+            text: "Or else: because he was an elder who sat in yeshiva. As R. Chama b. R. Chanina said: from the days of our fathers, yeshiva never left them.",
             sourceRefs: [
-              "Yoma.28b.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 24
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l25",
+            type: "proof",
+            label: "Verses: Egypt, the desert, Abraham, Isaac, Jacob",
+            text: "In Egypt there was a yeshiva with them: 'Go and gather the elders of Israel'. In the desert: 'Gather to Me seventy men of the elders of Israel'. Abraham: 'And Abraham was old, come in days'. Isaac: 'And it was when Isaac was old'. Jacob: 'And the eyes of Israel were heavy with age'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l25",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l25",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l25",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l25",
+                vilnaLine: 31
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l32",
+            type: "proof",
+            label: "Eliezer, and R. Elazar's two readings",
+            text: "Eliezer, Abraham's servant, was an elder who sat in yeshiva: 'Abraham said to his servant, the elder of his house, who ruled over all that he had'. R. Elazar: he ruled over his master's Torah. 'He is Dammesek Eliezer': R. Elazar: he draws and gives drink from his master's Torah to others (Rashi: Dammesek read as an acronym of these words).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l32",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l32",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l32",
+                vilnaLine: 34
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l34",
+            type: "teaching",
+            label: "Rav: Abraham kept the whole Torah; Rav Shimi bar Chiya's challenge",
+            text: "Rav: Abraham our father kept the whole Torah, as it says 'because Abraham listened to My voice etc.'. Rav Shimi bar Chiya to Rav: say the seven mitzvot (Rashi: those commanded to all the descendants of Noah)! There is also circumcision. Then say the seven mitzvot and circumcision! Rav answered him: if so, why do I need 'My commandments and My teachings'?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l34",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l34",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l34",
+                vilnaLine: 36
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l36",
+            type: "teaching",
+            label: "Rav, or Rav Ashi: even eruv tavshilin",
+            text: "Rav (the name is bracketed in the print), and some say Rav Ashi: Abraham our father kept even eruv tavshilin, as it says 'My teachings' (plural): one the Written Torah and one the Oral Torah. Rashi: eruv tavshilin is not a law given to Moses at Sinai but an enactment the Sages were yet to institute.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l36",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l36",
+                vilnaLine: 37
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "mincha time",
-          "eruv tavshilin",
-          "Genesis 26:5"
+          "Rashi's explanation of 'from when the walls blacken': at the start of the seventh hour the sun stands overhead and the wall begins to darken, the time from which the shadows of evening lean.",
+          "The term 'erev' in Rashi here: the time after the sun begins to decline, called 'bein ha'arbayim' when the afternoon tamid is offered."
         ],
         misconceptions: [
           {
-            misconception: "Abraham's Torah observance is merely legendary.",
-            correction: "The Gemara derives it from the specific stacked Hebrew vocabulary in Genesis 26:5 - 'charge, commandments, statutes, and laws.'"
+            misconception: "The sugya concludes that Abraham's conduct cannot serve as a source for law.",
+            correction: "Rava answers that a tanna did learn from Abraham (the zealous come early to circumcision, from 'Abraham rose early in the morning'), and recasts Rav Yosef's difficulty as the tamid's time, which the Gemara answers three ways."
           },
           {
-            misconception: "The Torah was entirely unknown before Sinai.",
-            correction: "The sugya describes Abraham voluntarily observing the entire Torah, including a later rabbinic enactment, through his own spiritual perception before Sinai."
+            misconception: "Eruv tavshilin is derived from the list of terms 'My charge, My commandments, My statutes'.",
+            correction: "Rav, or Rav Ashi, derives it from the plural 'My teachings' (תורותי): one Written Torah and one Oral Torah."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "28b",
-            sugyaId: "yoma-028b-s01"
-          },
-          {
-            daf: "28b",
-            sugyaId: "yoma-028b-s04"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Pre-Sinai: Abraham voluntarily keeps all Torah categories",
-            type: "timeline",
-            label: "Abraham's Torah observance timeline"
+            item: "A wall at midday: the sun overhead, the top edge of the wall shading its face (Rashi); the Temple wall broad below and narrowing upward, so the shade comes later",
+            type: "diagram"
           },
           {
-            item: "'Kept My charge (mishmarti), commandments (mitzvotai), statutes (chukotai), and laws (torotai)' - each term mapping to a Torah category",
-            type: "text",
-            label: "Genesis 26:5 proof-text"
+            item: "Three answers to the tamid at six and a half: the Temple walls are not aligned; Abraham's astronomy; Abraham an elder in yeshiva",
+            type: "list"
+          },
+          {
+            item: "Yeshiva never left our fathers: Egypt, the desert, Abraham, Isaac, Jacob, Eliezer, each with its verse",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What biblical verse does Rav use to prove that Abraham observed the entire Torah?",
-            answer: "Genesis 26:5: 'because Abraham obeyed My voice and kept My charge, My commandments, My statutes, and My laws' - the multiple terms correspond to different categories of Torah observance."
+            question: "How does Rava first answer Rav Yosef's 'shall we arise and learn from Abraham?'",
+            answer: "A tanna learned from Abraham: the whole eighth day is fit for circumcision, but the zealous come early to mitzvot, as it says 'Abraham rose early in the morning and saddled'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 15
+              }
+            ]
           },
           {
-            question: "What was Rav Yosef's objection to deriving the mincha time from Abraham?",
-            answer: "Abraham lived before the Torah was given at Sinai - his personal practice cannot serve as a halachic source, even if he did observe these things."
+            question: "What three answers does the Gemara give to the difficulty from the tamid slaughtered at six and a half hours?",
+            answer: "The Temple walls are not precisely aligned, so they blacken only at six and a half; Abraham is different, since great astronomy was in his heart; or Abraham was an elder who sat in yeshiva.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            question: "From which word does Rav, or Rav Ashi, learn that Abraham kept even eruv tavshilin?",
+            answer: "From 'My teachings' (תורותי): one the Written Torah and one the Oral Torah.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l36",
+                vilnaLine: 37
+              }
+            ]
           }
         ],
-        finalRuling: "Abraham observed the entire Torah voluntarily. His practice cannot be used as a direct halachic source (post-Sinai standards apply), but it demonstrates the Torah's eternal character.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "mincha prayer time",
-          "Abraham",
-          "pre-Sinai Torah",
-          "eruv tavshilin",
-          "Rav Yosef",
-          "Rava",
-          "Patriarchs and Torah",
-          "walls blackening"
+          "abraham",
+          "prayer-time",
+          "walls-blacken",
+          "zealous-come-early",
+          "tamid-erev-pesach",
+          "yeshiva",
+          "eruv-tavshilin"
         ],
         review: "reviewed"
       },
@@ -71198,25 +71437,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-028b-l37",
           endLineId: "yoma-028b-l41",
           startVilnaLine: 37,
-          endVilnaLine: 41
+          endVilnaLine: 42
         },
         display: {
-          title: "Ask from the ground, confirm from above: who actually stood where for the dawn question",
-          whats: "Matya ben Shmuel's mishna question: 'Is the entire eastern sky illuminated as far as Hebron?' The Gemara asks who posed this question - someone on the ground or someone elevated.",
-          hint: "The questioner's position mattered: someone on the ground couldn't see as far as someone elevated, affecting the reliability of the dawn announcement."
+          title: "Who says 'yes'? The one on the roof and the one on the ground",
+          whats: "On the quoted words 'Matya ben Shmuel says etc., and he says yes', the Gemara asks who says 'yes'. If the one standing on the roof, he would dream and interpret himself (Rashi: he asks and he answers). If the one standing on the ground, how would he know? Two answers, both left open: the one on the roof said 'the whole east is lit up', the one on the ground asked 'as far as Hebron?', and the one on the roof said 'yes'; or the one on the ground asked 'is the whole east lit up?', the one on the roof said 'as far as Hebron' and the one on the ground said 'yes' (Rashi: this is what I am asking).",
+          hint: "If the one on the roof both asks and answers, and the one on the ground cannot see, who can say 'yes' in Matya ben Shmuel's version?"
         },
         learning: {
-          learnerQuestion: "Why does it matter whether the person who announced 'has the entire eastern sky lit up' was standing on the ground or in an elevated position?",
-          coreTension: "The Mishna simply records the question-and-answer formula Matya ben Shmuel used to confirm dawn, but the Gemara notices that the reliability of that confirmation depends on where the observer was standing - someone on the ground cannot see as far toward the horizon as someone elevated, so the formula's wording alone does not settle who could actually verify it.",
-          coreMove: "The Gemara works out two possible arrangements: either the person on the ground poses the question while an elevated observer who can see farther answers it, or the reverse. Settling on the version where the ground-level person asks and the elevated person confirms preserves the formula's reliability, since only the elevated vantage point can genuinely see as far as Hebron.",
-          resolution: "The Gemara settles on the arrangement where the person on the ground asks the question and the elevated observer answers, since only the elevated vantage point can reliably confirm illumination as far as Hebron.",
+          learnerQuestion: "In Matya ben Shmuel's version, who is it that says 'yes'?",
+          coreTension: "The one on the roof cannot both ask and answer ('he dreams and he interprets'), and the one on the ground has no way to know ('from where does he know?').",
+          coreMove: "The Gemara divides the words between the two. Either the one on the roof said 'the whole east is lit up', the one on the ground asked 'as far as Hebron?' (Rashi: a question), and the one on the roof said 'yes'; or the one on the ground asked 'is the whole east lit up?' (Rashi: phrased as a question), the one on the roof said 'as far as Hebron' (Rashi: it has lit up as far as Hebron), and the one on the ground said 'yes' (Rashi: this is what I am asking).",
+          resolution: "Both arrangements are given with 'if you wish, say'; the Gemara does not choose between them.",
           takeaway: {
             type: "conceptual",
-            text: "A ritual question-and-answer formula is only as reliable as the physical vantage point of whoever is answering it - the Gemara reads the Mishna's wording in light of who could plausibly see what."
+            text: "Matya ben Shmuel's saying is read as a two-person exchange: either the one on the roof answers 'yes' to the question of the one on the ground, or the one on the ground says 'yes' to confirm what he was asking."
           },
-          ahaMoment: "The same words 'has it lit up' carry different evidentiary weight depending on who is speaking them - the Gemara is reconstructing who stood where to make the formula meaningful, not debating its wording.",
-          learningBlocker: "The sugya does not explain why a single fixed elevated lookout point was not used for both asking and answering - it accepts a split arrangement, one on the ground and one elevated, without addressing why that division was necessary in the first place.",
-          memoryAnchor: "Ask from the ground, confirm from above: the elevated observer is the one who can actually see as far as Hebron."
+          ahaMoment: "In the second arrangement 'yes' comes from the one on the ground, who cannot see: on Rashi's reading he only confirms that 'as far as Hebron' is what he was asking.",
+          learningBlocker: "Learners assume the Gemara settles on one arrangement. It offers two, each introduced by 'if you wish, say'.",
+          memoryAnchor: "Roof states, ground asks 'Hebron?', roof says yes; or ground asks, roof says 'to Hebron', ground says yes, that is what I meant."
         },
         lines: [
           { id: "yoma-028b-l37", kind: "gemara", he: "מַתְיָא\nבֶּן שְׁמוּאֵל אוֹמֵר וְכוּ׳ וְהוּא אוֹמֵר הֵן. מַאן אָמַר ״הֵן״? אִילֵּימָא הָךְ דְּקָאֵי אַאִיגָּרָא — הוּא חָלֵים וְהוּא מְפַשַּׁר?! אֶלָּא\nהָךְ דְּקָאֵי אַאַרְעָא, מְנָא יָדַע?",
@@ -71232,86 +71471,136 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-028b-l37",
-            type: "ruling",
-            label: "Mishna: Matya ben Shmuel's dawn question",
-            text: "The mishna records Matya ben Shmuel asking 'Is the entire eastern sky illuminated as far as Hebron?' as the official dawn announcement.",
+            type: "question",
+            label: "Who says 'yes'?",
+            text: "The Gemara quotes 'Matya ben Shmuel says etc., and he says yes' and asks who says 'yes'. If the one standing on the roof, does he dream and also interpret (Rashi: he asks and he answers)? Rather the one standing on the ground: from where does he know?",
             sourceRefs: [
-              "Yoma.28b.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 39
+              }
             ]
           },
           {
-            id: "yoma-028b-l40",
-            type: "question",
-            label: "Who asks - ground or elevated?",
-            text: "The Gemara asks: was the questioner standing on the ground (looking up) or elevated (seeing the horizon better)?",
+            id: "yoma-028b-l39",
+            type: "answer",
+            label: "If you wish: the one on the roof says yes",
+            text: "If you wish, say it is the one on the ground, and if you wish, the one on the roof. The one on the roof: he said 'the face of the whole east is lit up', the one on the ground said to him 'as far as Hebron?' (Rashi: it is a question), and he said 'yes'.",
             sourceRefs: [
-              "Yoma.28b.12"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l39",
+                vilnaLine: 39
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l39",
+                vilnaLine: 40
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l39",
+                vilnaLine: 41
+              }
             ]
           },
           {
             id: "yoma-028b-l41",
-            type: "resolution",
-            label: "Two positions: question and answer",
-            text: "Perhaps: the person on the ground asks; the person elevated confirms by seeing the horizon more clearly.",
+            type: "answer",
+            label: "If you wish: the one on the ground says yes",
+            text: "Or the one on the ground: he said 'the face of the whole east is lit up' (Rashi: as a question), the other said to him 'as far as Hebron' (Rashi: it has lit up as far as Hebron), and he said 'yes' (Rashi: this is what I am asking). Rashi adds from the Jerusalem Talmud that Hebron is mentioned to recall the merit of the Patriarchs.",
             sourceRefs: [
-              "Yoma.28b.13"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l41",
+                vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l41",
+                vilnaLine: 42
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [
-          "dawn (shachar)",
-          "tamid timing"
-        ],
+        prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "The dawn announcement was informal.",
-            correction: "It was a formal declaration tied to a specific Mishnaic formula and a designated questioner/observer arrangement."
+            misconception: "The Gemara asks who posed the question.",
+            correction: "It asks who said 'yes' (מאן אמר הן)."
+          },
+          {
+            misconception: "The Gemara settles on one arrangement of the speakers.",
+            correction: "It gives two, each with 'if you wish, say'; in one the one on the roof says yes, in the other the one on the ground does."
           }
         ],
         relatedSugyot: [
           {
             daf: "28b",
             sugyaId: "yoma-028b-s01"
-          },
-          {
-            daf: "28b",
-            sugyaId: "yoma-028b-s04"
           }
         ],
         visualizableElements: [
           {
-            item: "The lookout point from which the eastern horizon toward Hebron was visible",
-            type: "place",
-            label: "Temple elevated position"
-          },
-          {
-            item: "Official asks - elevated observer confirms - service begins",
-            type: "sequence",
-            label: "Dawn announcement procedure"
+            item: "Two arrangements of the exchange between the one on the roof and the one on the ground: roof states, ground asks 'as far as Hebron?', roof says yes; ground asks, roof says 'as far as Hebron', ground says yes",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What specific question did Matya ben Shmuel ask as the official dawn announcement?",
-            answer: "'Is the entire eastern sky illuminated as far as Hebron?' - the standard formula to confirm dawn had broken."
+            question: "Why can the one on the roof not be the one who both asks and says 'yes', and why is the one on the ground a problem?",
+            answer: "The one on the roof would 'dream and interpret' (Rashi: he asks and he answers); the one on the ground could not know ('from where does he know?').",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 39
+              }
+            ]
           },
           {
-            question: "Why does the Gemara care whether the dawn announcer stood on the ground or elevated?",
-            answer: "Someone elevated could see the horizon more clearly and confirm dawn earlier - the position affected the reliability and timing of the announcement."
+            question: "In the second arrangement, who says 'yes', and what does it mean on Rashi's reading?",
+            answer: "The one on the ground; Rashi: 'yes, this is what I am asking', after the one on the roof said it has lit up as far as Hebron.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l41",
+                vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l41",
+                vilnaLine: 42
+              }
+            ]
           }
         ],
-        finalRuling: "The dawn announcement was made from a position that could observe the eastern horizon toward Hebron.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "Matya ben Shmuel",
-          "dawn announcement",
-          "Temple morning",
-          "eastern sky",
-          "Hebron",
-          "timing"
+          "matya-ben-shmuel",
+          "dawn",
+          "hebron",
+          "roof-and-ground"
         ],
         review: "reviewed"
       },
@@ -71324,24 +71613,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-028b-l42",
           endLineId: "yoma-028b-l45",
           startVilnaLine: 42,
-          endVilnaLine: 45
+          endVilnaLine: 46
         },
         display: {
-          title: "From moonlit mistake to permanent protocol: the confusion incident behind the dawn check",
-          whats: "The mishna explains why the dawn check was necessary: once, priests slaughtered the tamid before dawn when moonlight over Hebron was mistaken for daylight. Rav Nachman adds that cloudy-day sun is more harmful than direct sunlight.",
-          hint: "This confusion incident explains why the formalized dawn announcement procedure was instituted - without it, moonlight could be mistaken for dawn."
+          title: "Can moonlight pass for sunrise? A cloudy day, Rav Pappa and Rav Nachman",
+          whats: "On the quoted words 'and why did they need this etc.', the Gemara asks whether the two are confused (Rashi: the rising column of the sun with that of the moon), since Rebbi taught that the moon's column rises like a staff while the sun's spreads to here and to there. The school of R. Yishmael: it was a cloudy day, and it spread to here and to there. Rav Pappa infers that a cloudy day is entirely sun; the practical result is spreading hides, or Rava's teaching that a woman may not knead in the sun or with sun-heated water. Rav Nachman: the sun's haze (Rashi: the heat of a cloudy day) is harsher than the sun, with the sign of a jar of vinegar; the sun's glare is harsher than the sun, with the sign of a drip. The text runs on to the next amud.",
+          hint: "If the moon's column rises like a staff and the sun's spreads to both sides, how could one be taken for the other?"
         },
         learning: {
-          learnerQuestion: "What actually went wrong the time priests slaughtered the tamid too early, and what does that error teach about why the formalized dawn-check procedure exists?",
-          coreTension: "The dawn-check announcement could look like an arbitrary formality, but the Mishna explains it arose from a real failure: priests once mistook the bright moonlight over Hebron for the light of dawn and slaughtered the tamid prematurely, an error serious enough that the animal had to be sent out to pasture rather than offered.",
-          coreMove: "Having established that the dawn check exists because of a real historical mistake, the Gemara asks a related practical question: what difference does a cloudy day make compared to genuine darkness, since clouds could also create ambiguous light conditions? Rav Nachman answers that diffuse sunlight breaking through clouds is in some respects more visually harmful than direct sunlight, distinguishing the physical character of cloudy-day light from both full darkness and ordinary daylight.",
+          learnerQuestion: "How could the light of the moon be taken for sunrise, when Rebbi says their columns look different?",
+          coreTension: "Rebbi's baraita says the moon's column rises like a staff while the sun's spreads to here and to there, so the two should not be confused (ומי מיחלף).",
+          coreMove: "The school of R. Yishmael answers that it was a cloudy day, when it too spread to here and to there (Rashi: the column is seen only where the clouds part, in many places). Rav Pappa infers that a cloudy day is entirely sun (Rashi: the sun breaks through every gap, even into a shaded place). The Gemara asks what difference this makes and gives two: spreading hides (Rashi: to dry them), or Rava's teaching that a woman may not knead in the sun or with sun-heated water (Rashi: on Passover). Rav Nachman then says the sun's haze is harsher than the sun (sign: a jar of vinegar; Rashi: a small hole in a sealed jar lets out a strong smell) and the sun's glare is harsher than the sun (sign: a drip; Rashi: a drip on a person is harsher than immersing the whole body).",
+          resolution: "The question is answered by the school of R. Yishmael: it was a cloudy day, when it too spreads to here and to there. Rav Pappa's inference and its practical results follow, and Rav Nachman's sayings run to the foot of the amud, where the text continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "A ritual safeguard is best understood through the failure that produced it - the elaborate dawn-confirmation formula exists because ambiguous light once led to a real, costly mistake, not because the Sages wanted ceremony for its own sake."
+            text: "Rebbi tells the moon's column from the sun's by shape, a staff against a spread, but the school of R. Yishmael says that on a cloudy day it too spread to here and to there; from this Rav Pappa learns that a cloudy day is entirely sun, which matters for spreading hides and for Rava's rule on kneading."
           },
-          ahaMoment: "The formalized dawn-check protocol is a direct institutional response to a documented error, not an arbitrary stringency - moonlight over Hebron really was once mistaken for sunrise.",
-          learningBlocker: "The sugya does not say what ultimately happened to the prematurely slaughtered animal beyond being sent to pasture, nor whether a replacement tamid was brought that day at the correct time - the practical resolution of that specific incident is left unaddressed.",
-          memoryAnchor: "One mistaken moonlit dawn = one ruined tamid = a permanent verification procedure. Cloudy-day light is its own distinct category, not equivalent to either night or clear day."
+          ahaMoment: "The cloudy day that answers how the two lights could be confused is the same fact from which Rav Pappa learns that a cloudy day is entirely sun: the light comes through many gaps.",
+          learningBlocker: "Learners read Rav Pappa as saying a cloudy day is like darkness. He says the opposite: a cloudy day is entirely sun (יומא דעיבא כוליה שמשא).",
+          memoryAnchor: "Staff for the moon, spread for the sun, clouds make the moon spread; cloudy day, all sun: hides and kneading. Vinegar jar, drip."
         },
         lines: [
           { id: "yoma-028b-l42", kind: "gemara", he: "וְלָמָּה הוּצְרְכוּ לְכָךְ וְכוּ׳. וּמִי מִיחַלַּף? וְהָתַנְיָא, רַבִּי אוֹמֵר: אֵינוֹ דּוֹמֶה תִּימּוּר שֶׁל לְבָנָה לְתִימּוּר שֶׁל\nחַמָּה. תִּימּוּר שֶׁל לְבָנָה מִתַּמֵּר וְעוֹלֶה כְּמַקֵּל, תִּימּוּר שֶׁל חַמָּה מַפְצִיעַ לְכָאן וּלְכָאן. תָּנָא דְּבֵי רַבִּי יִשְׁמָעֵאל:\nיוֹם הַמְעוּנָּן הָיָה, וּמַפְצִיעַ לְכָאן וּלְכָאן. אָמַר רַב פָּפָּא, שְׁמַע מִינַּהּ: יוֹמָא דְעֵיבָא כּוּלֵּיהּ שִׁמְשָׁא.",
@@ -71357,106 +71647,214 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-028b-l42",
-            type: "premise",
-            label: "The confusion incident",
-            text: "The mishna explains: once, priests mistook the bright moonlight over Hebron for dawn and prematurely slaughtered the tamid. The animal had to be sent to pasture.",
+            type: "objection",
+            label: "Are they confused? Rebbi's baraita",
+            text: "On 'and why did they need this', the Gemara asks: are they confused (Rashi: the rising column of the sun with that of the moon)? Rebbi taught: the column of the moon is not like the column of the sun; the moon's rises like a staff, the sun's spreads to here and to there.",
             sourceRefs: [
-              "Yoma.28b.14"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 42
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 43
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l43",
+            type: "answer",
+            label: "The school of R. Yishmael: it was a cloudy day",
+            text: "The school of R. Yishmael taught: it was a cloudy day, and it spread to here and to there. Rashi: the sky is bound in clouds and the column is seen only where they part, in many places between cloud and cloud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 43
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 44
+              }
             ]
           },
           {
             id: "yoma-028b-l44",
-            type: "question",
-            label: "Practical significance of cloudy day",
-            text: "The Gemara asks: what is the practical difference between a cloudy day and complete darkness?",
+            type: "inference",
+            label: "Rav Pappa: a cloudy day is entirely sun",
+            text: "Rav Pappa: learn from this that a cloudy day is entirely sun. Rashi: even in a shaded place, since the sun spreads over the clouds and breaks through every gap.",
             sourceRefs: [
-              "Yoma.28b.15"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 44
+              }
             ]
           },
           {
             id: "yoma-028b-l45",
-            type: "claim",
-            label: "Rav Nachman: cloudy sun is more harmful",
-            text: "Rav Nachman: the diffuse sunlight on a cloudy day is actually more harmful (to eyesight) than direct sunlight.",
+            type: "application",
+            label: "What difference: hides, and Rava on kneading",
+            text: "What practical difference does it make? Spreading hides (Rashi: to dry them). Or as Rava expounded: a woman may not knead in the sun or with water heated by the sun (Rashi: on Passover).",
             sourceRefs: [
-              "Yoma.28b.16"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l44",
+                vilnaLine: 44
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l44",
+                vilnaLine: 45
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l46",
+            type: "teaching",
+            label: "Rav Nachman: haze and glare harsher than the sun",
+            text: "Rav Nachman: the sun's haze is harsher than the sun, and your sign is a jar of vinegar (Rashi: the heat of a cloudy day; a small hole in a sealed jar lets out a very strong smell). The sun's glare is harsher than the sun, and your sign is a drip (Rashi: sunlight forcing through a small gap in the clouds dazzles one who looks at it; a drip on a person is harsher than immersing the whole body). The amud ends here, and the catchword shows the text continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l45",
+                vilnaLine: 45
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l45",
+                vilnaLine: 46
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid timing requirement",
-          "dawn (shachar)"
+          "The word timur on this amud: the rising column of light; Rebbi describes the moon's as rising like a staff and the sun's as spreading to both sides."
         ],
         misconceptions: [
           {
-            misconception: "The dawn announcement was a purely precautionary formality.",
-            correction: "It was established in direct response to an actual error of premature tamid slaughter caused by mistaking moonlight for dawn."
+            misconception: "Rav Pappa says a cloudy day counts like darkness.",
+            correction: "He says a cloudy day is entirely sun (יומא דעיבא כוליה שמשא); Rashi: the sun breaks through every gap, even into shade."
+          },
+          {
+            misconception: "The answer 'it was a cloudy day' comes from R. Yishmael himself.",
+            correction: "It is taught by the school of R. Yishmael (תנא דבי רבי ישמעאל)."
+          },
+          {
+            misconception: "Rav Nachman's 'haze of the sun' is about harm to the eyes.",
+            correction: "Rashi explains the haze as the heat of a cloudy day; the eyes come in only with the second saying, the glare (shavrirei), which dazzles one who looks toward the gap."
           }
         ],
         relatedSugyot: [
           {
             daf: "28b",
             sugyaId: "yoma-028b-s01"
-          },
-          {
-            daf: "29a",
-            sugyaId: "yoma-029a-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Bright moonlight over Hebron mistaken for dawn - premature tamid slaughter - animal sent to pasture",
-            type: "narrative",
-            label: "The confusion incident"
+            item: "Moon's column rising like a staff beside the sun's column spreading to both sides; under clouds, light breaking through many gaps",
+            type: "contrast"
           },
           {
-            item: "Three types of morning light and their effects on dawn perception",
-            type: "contrast",
-            label: "Moonlight vs dawn light vs cloudy-day light"
+            item: "Rav Nachman's two sayings with their signs: haze and a sealed jar of vinegar; glare and a drip",
+            type: "list"
           }
         ],
         quizSeeds: [
           {
-            question: "What incident led to the formalization of the dawn announcement in the Temple?",
-            answer: "Once, priests mistook the bright moonlight over Hebron for dawn and prematurely slaughtered the daily offering - the formalized dawn-check procedure was instituted to prevent recurrence."
+            question: "How does Rebbi distinguish the column of the moon from that of the sun, and how does the school of R. Yishmael explain the confusion?",
+            answer: "The moon's rises like a staff, the sun's spreads to here and to there; it was a cloudy day, when it too spread to here and to there.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 43
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 44
+              }
+            ]
           },
           {
-            question: "What does Rav Nachman say about the light on a cloudy day compared to direct sunlight?",
-            answer: "Rav Nachman says the diffuse light on a cloudy day is actually more harmful than direct sunlight."
+            question: "What two practical results does the Gemara give for Rav Pappa's 'a cloudy day is entirely sun'?",
+            answer: "Spreading hides (Rashi: to dry them), and Rava's teaching that a woman may not knead in the sun or with water heated by the sun.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l44",
+                vilnaLine: 44
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l44",
+                vilnaLine: 45
+              }
+            ]
+          },
+          {
+            question: "What sign does Rav Nachman give for 'the sun's glare is harsher than the sun'?",
+            answer: "A drip (דילפא); Rashi: a drip falling on a person is harsher than entering the water with the whole body.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l45",
+                vilnaLine: 46
+              }
+            ]
           }
         ],
-        finalRuling: "The dawn announcement formula was instituted after a real confusion incident. A cloudy day resembles a fully dark night for timing purposes.",
-        difficulty: "intro",
+        finalRuling: "",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "confusion incident",
           "moonlight",
-          "premature slaughter",
-          "dawn check",
-          "cloudy day",
-          "Rav Nachman",
-          "tamid timing"
+          "cloudy-day",
+          "rav-pappa",
+          "spreading-hides",
+          "kneading",
+          "rav-nachman"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "מִנְחָה",
-        translit: "mincha",
-        en: "The afternoon prayer and the afternoon grain-offering; Abraham observed mincha when walls began to darken at midday."
+        he: "בַּרְקַאי",
+        translit: "barkai",
+        en: "The word in the dawn sayings of the baraita on line 1: 'barak barkai' (R. Yishmael), 'alah barkai' (R. Akiva; Rashi: it shone more than a flash), 'even barkai in Hebron' (Nachuma ben Apakshiyon)."
       },
       {
-        he: "עֵרוּב תַּבְשִׁילִין",
-        translit: "eruv tavshilin",
-        en: "A symbolic food preparation combining dishes to permit cooking on a holiday that falls before Shabbat."
+        he: "אִיצְטַגְנִינוּת",
+        translit: "itztagninut",
+        en: "Astronomy. The Gemara says great astronomy was in Abraham's heart; Rashi: expertise in the paths of the constellations and the beginnings of the hours."
       },
       {
-        he: "מֶגֶן",
-        translit: "magen",
-        en: "Shield; title of the first blessing of the Amida, which praises God for the merits of the Patriarchs."
+        he: "עֵירוּבֵי תַבְשִׁילִין",
+        translit: "eruvei tavshilin",
+        en: "Rav, or Rav Ashi, says Abraham kept even this. Rashi: it is not a law given to Moses at Sinai but an enactment of the Sages that they were yet to institute."
+      },
+      {
+        he: "תִּימּוּר",
+        translit: "timur",
+        en: "The rising column of light. Rebbi: the moon's column rises like a staff; the sun's spreads to here and to there."
+      },
+      {
+        he: "זוּהֲמָא דְשִׁימְשָׁא",
+        translit: "zuhama deshimsha",
+        en: "Rav Nachman: it is harsher than the sun. Rashi: the heat of a cloudy day."
+      },
+      {
+        he: "שַׁבְרִירֵי דְשִׁימְשָׁא",
+        translit: "shavrirei deshimsha",
+        en: "Rav Nachman's second saying: it is harsher than the sun. Rashi: the Aramaic rendering of 'blindness', sunlight forcing through a small gap in the clouds that dazzles one who looks toward it."
       }
     ],
     rashiLines: [
