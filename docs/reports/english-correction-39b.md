@@ -1,0 +1,19 @@
+# English correction, Yoma 39b
+
+Owner-approved correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## yoma-039b-l43
+
+- Why: The sentence explains the one who says the drawing is NOT indispensable. Since the drawing is not a service, Rabbi Nehemya's rule does not reach it. The added ending says the reverse and contradicts the bold words just before it. A 'not' was dropped.
+- Sefaria: The Gemara explains the dispute: <b>In accordance with</b> the opinion of <b>Rabbi Yehuda, who said</b> that <b>matters that are performed in</b> the <b>white garments outside</b> of the Holy of Holies <b>are not indispensable, everyone agrees that</b> the drawing of the lots <b>is not indispensable,</b> since it is held outside the Holy of Holies. <b>When they disagree, it is in accordance with</b> the opinion of <b>Rabbi Neḥemya.</b> He holds that all matters performed in the white garments, even those performed outside the Holy of Holies, are indispensable. <b>The one who said</b> the drawing of the lots <b>is indispensable</b> holds <b>in accordance with</b> the straightforward application of the principle of <b>Rabbi Neḥemya. And the one who said</b> the drawing of the lots <b>is not indispensable</b> claims that <b>this</b> principle <b>applies</b> only with regard <b>to</b> matters that are classified as a Temple <b>service.</b> The <b>drawing of the lots is not</b> a Temple <b>service,</b> therefore it is indispensable, even according to Rabbi Neḥemya’s principle.
+- Corrected: The Gemara explains the dispute: <b>In accordance with</b> the opinion of <b>Rabbi Yehuda, who said</b> that <b>matters that are performed in</b> the <b>white garments outside</b> of the Holy of Holies <b>are not indispensable, everyone agrees that</b> the drawing of the lots <b>is not indispensable,</b> since it is held outside the Holy of Holies. <b>When they disagree, it is in accordance with</b> the opinion of <b>Rabbi Neḥemya.</b> He holds that all matters performed in the white garments, even those performed outside the Holy of Holies, are indispensable. <b>The one who said</b> the drawing of the lots <b>is indispensable</b> holds <b>in accordance with</b> the straightforward application of the principle of <b>Rabbi Neḥemya. And the one who said</b> the drawing of the lots <b>is not indispensable</b> claims that <b>this</b> principle <b>applies</b> only with regard <b>to</b> matters that are classified as a Temple <b>service.</b> The <b>drawing of the lots is not</b> a Temple <b>service,</b> therefore it is not indispensable, even according to Rabbi Neḥemya’s principle.
+- Outside sources (6, compared in docs/reports/sefaria-english-outside-check-31a-40b-2026-12-22.md; two blind outside checkers on different models confirmed the error):
+  - Rashi: https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.39b
+  - Steinsaltz Hebrew: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Yoma.39b.15
+  - Soncino English: https://www.halakhah.com/pdf/moed/Yoma.pdf
+  - Goldschmidt German (1929): https://www.sefaria.org/api/v3/texts/Yoma.39b.15?version=german
+  - Kollel Iyun Hadaf outline: https://www.dafyomi.co.il/yoma/points/yo-ps-039.htm
+  - Hebrew Wikisource: https://he.wikisource.org/wiki/יומא_לט_ב
+- Approval: Owner (D) approved correcting Sefaria English lines confirmed by 2 blind outside checks, decision card 2026-12-09 15:03 UTC; on 2026-12-17 D asked for five outside sources on flagged lines and handed the decision to Claude (message cmsg_01S9Qp6SdGLURg9CpaL7vX2K6DF78k8g2WnFJw6Pdtzeuv); the coordinator's brief for 31a to 40b (2026-12-22) asks for the same check. Two blind outside checkers (opus, sonnet) confirmed it.
+
+This page has no measured assurance record yet; its measurement, which read this corrected English, is recorded in a separate pull request.
