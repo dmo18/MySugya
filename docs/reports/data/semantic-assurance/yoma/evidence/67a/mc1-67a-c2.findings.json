@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-67a-c2",
+ "daf": "67a",
+ "pageReading": "Mishnah continued (1-12): 90 ris, 7.5 per mil (1); food and water at each booth, escort booth to booth except the last who watches from afar (1-5); strip divided rock/horns, goat pushed back, in pieces before halfway (5-9); sits under last booth till dark; garments impure from leaving Jerusalem's wall, R. Shimon from the push (9-12). Gemara: baraita R. Meir 10/12, R. Yehuda 9/10, R. Yosei 5/10, all by eiruv (12-16); R. Yosei quotes son Elazar, even 2 booths (16-18); the last-escort line follows R. Meir (18-21); food never needed, bread in basket (21-24); why not all on rock or between horns (24-28); baraita: outside Ulam, inside, then rock and horns (29-35); R. Nachum bar Pappa in name of R. Elazar HaKappar, inside, whitened when goat reached wilderness, Isa 1:18 (35-40); limbs: benefit? Rav and Shmuel, one permits one forbids; the permitting view's source opens, cut off (40-44).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[2].question",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "R. Elazar in the name of R. Nachum bar Pappa HaKappar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר ר' נחום בר פפא משום רבי אלעזר הקפר"
+   },
+   "problem": "The Hebrew says R. Nachum bar Pappa in the name of R. Elazar HaKappar. These fields reverse the transmission and give 'HaKappar' to R. Nachum bar Pappa; the summary and shown English contradict them.",
+   "fix": "R. Nachum bar Pappa in the name of R. Elazar HaKappar (label, quiz and glossary: R. Elazar HaKappar's report)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "מעולם לא הוצרך אדם לכך"
+   },
+   "problem": "Nothing on the page says anything became accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "זמנין דגמיש ליה לרישיה ולאו אדעתיה"
+   },
+   "problem": "Nothing on the page says this became accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rashi cites the Mishnah, 'And he who sends the goat shall wash his garments'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "דכתיב והמשלח את השעיר יכבס בגדיו"
+   },
+   "problem": "Rashi cites a verse (Leviticus 16), not the Mishnah.",
+   "fix": "Rashi cites the verse, 'And he who sends the goat shall wash his garments' (Leviticus 16)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The Gemara then begins to give the written source of the one who forbids",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "מאן דאמר מותרין"
+   },
+   "problem": "The amud ends introducing the source of the one who permits, not the one who forbids.",
+   "fix": "the written source of the one who permits"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara names the three who disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רב ושמואל חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "Only two disagree (Rav and Shmuel) and there are two answers, not three.",
+   "fix": "the two who disagree; one of the two said; with two opposite answers"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "חד אמר מותרין וחד אמר אסורין"
+   },
+   "problem": "The dispute is undecided on this amud, so there is no halachic bottom line; the field claims one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to stand alone in the wilderness once it grows dark.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "בבבא מציעא עלתה לראשי צוקין ונפלה"
+   },
+   "problem": "The English belongs to another line (Rashi 36), not this one.",
+   "fix": "in Bava Metzia: 'it went up to the tops of cliffs and fell.' 'Seven and a half ris to each"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in tractate Bava Metzia: 'it rose to the tops of cliffs and fell.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לעמוד יחידי במדבר משתחשך"
+   },
+   "problem": "The English belongs to another line (Rashi 2), not this one.",
+   "fix": "to stand alone in the wilderness once it grows dark."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'Since the mitzva is with the goat' - to push it backward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "דהאזינו בספרי מצינו שם מידת חלוקת"
+   },
+   "problem": "The English belongs to another line (Rashi 59).",
+   "fix": "of Ha'azinu in the Sifri, we find there the measure of the division of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of Ha'azinu, in the Sifri, we find there the measure for the division of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "כיון דמצוה בשעיר. לדחפו לאחוריו"
+   },
+   "problem": "The English belongs to another line (Rashi 16).",
+   "fix": "'Since the mitzva is with the goat' - to push it backward, as it is written, 'to a land that is cut off,'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for this person they forbidden [more],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "לזה התירו"
+   },
+   "problem": "התירו means they permitted; the English says forbade, the opposite (and is ungrammatical).",
+   "fix": "from the place he exited to with permission; for this one they permitted it,"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[6].sourceRefs",
+    "sugyot[0].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 source link",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "כמאן כר' מאיר"
+   },
+   "problem": "The answer 'like R. Meir' stands on line 21, but the links give only lines 18 and 19 (quiz: line 18).",
+   "fix": "Add vilnaLine 21 (segment yoma-067a-l18)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Verse wording and chapter numbers checked from memory and the page only, no outside text",
+  "Rashi's Kalir/Ezekiel arithmetic not checked beyond the Hebrew on the page"
+ ]
+}

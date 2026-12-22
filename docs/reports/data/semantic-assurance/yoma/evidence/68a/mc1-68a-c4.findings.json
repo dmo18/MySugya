@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-68a-c4",
+ "daf": "68a",
+ "pageReading": "Lines 1-2 finish Rabbi's baraita from 67b: as there, cut up and not flayed, so too here. Lines 3-10: Gemara asks the source there; baraita: taken out whole (3-4), not burned whole but cut up by head and legs (4-7), not flayed from 'its innards and its dung' (7-9); Gemara asks how, Rav Pappa: flesh in hide as dung in innards (9-10). Lines 10-16: from when garments become impure; baraita: three camps there, one here? rather once out of one camp garments become impure. Lines 16-25: Gemara asks the source there; baraita: the community bull's 'outside the camp' adds a second camp, the ash's a third. Lines 25-31: what Rabbi Shimon does with it; Rabbi Eliezer's comparison: three camps from here to there, east from there to here. Lines 31-32: where do the Rabbis burn them; baraita opens 'Where are they burned?' and is cut off; line 32 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "as is derived further on; and here you say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "ומעולה גמר שנאמרו בה ראש וכרעים בהקטרתה"
+   },
+   "problem": "The English is that of another line (כדיליף לקמן וכאן אתה אומר). This line says it is learned from the burnt offering, where head and legs are stated at its burning.",
+   "fix": "And he derives it from the burnt offering, of which 'head and legs' are stated regarding its burning, as it says: 'and they shall arrange"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "And he derives it from the burnt offering, of which 'head and legs' are stated regarding its burning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "כדיליף לקמן וכאן אתה אומר"
+   },
+   "problem": "The English is that of another line. This line says 'as is derived further on; and here you say'.",
+   "fix": "as is derived further on; and here you say 'to"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "here, regarding the burned bulls, it is outside three camps, so too the slaughter of the red heifer is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "לדרשא ודרשינן לפר זה פר יום"
+   },
+   "problem": "The English is that of another line. This line says the words are for exposition, and 'to the bull' is read as the Yom Kippur bull.",
+   "fix": "is for exposition, and we interpret 'to the bull' as referring to the Yom"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "is for exposition, and we interpret 'to the bull' as referring to the Yom",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "בפרים הנשרפין חוץ לג' מחנות אף שחיטת פרה אדומה"
+   },
+   "problem": "The English is that of another line. This line says: 'here', regarding the burned bulls, outside three camps, so too the slaughter of the red heifer.",
+   "fix": "here, regarding the burned bulls, it is outside three camps, so too the slaughter of the red heifer is"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they render garments pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מטמאין בגדים וגבי פר יום הכפורים"
+   },
+   "problem": "The Hebrew says they render garments impure, not pure.",
+   "fix": "they render garments impure. And regarding the Yom Kippur bull,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "garments become pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כיון שיצא חוץ למחנה אחת מטמאים"
+   },
+   "problem": "The baraita says that once it leaves one camp the garments become impure.",
+   "fix": "That once it has left one camp, garments become impure."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "מאי תלמודא אמר רב פפא"
+   },
+   "problem": "The question 'What is the derivation?' is the Gemara's, not the baraita's; the step's own text says 'The Gemara asks'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer (in a baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "תנו רבנן יוציא אל מחוץ למחנה ושרפו להלן אתה נותן להם שלש"
+   },
+   "problem": "The objection is part of the anonymous baraita of the Sages (תנו רבנן); Rabbi Eliezer is not named until line 26, in a different baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "second Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "והתם מנא לן דתניא והוציא את"
+   },
+   "problem": "The derivation of the second and third camp is from a baraita (דתניא), not a Mishnah.",
+   "fix": "How does the second baraita reach a second and a third camp?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "ורבנן היכא שריף להו כדתניא היכן נשרפין"
+   },
+   "problem": "The page states no halachic ruling; it reports two uses of the words and ends on an open question cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מיבעי ליה לכדתניא ר\"א אומר"
+   },
+   "problem": "Nothing on the page or its Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 280,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Citations to Zevachim 39a, Menachot 27a and Torat Kohanim were not checked beyond what Rashi on this page says.",
+  "The bracketed word in Rashi 59 (western wall) was not checked against another edition."
+ ]
+}

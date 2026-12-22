@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-73b-c2",
+ "daf": "73b",
+ "pageReading": "Lines 1-7: end of the question of order (73a sentence continues): David, having asked out of order, re-asks (1 Sam 23:12); if two are required two are answered (1 Sam 30:8). Lines 7-9: a prophet's decree can be reversed, the Urim VeTummim's cannot; why the names. Lines 10-13: Gibeah objection and answer. Lines 13-16: Rabbi Yochanan protrude, Reish Lakish join; missing tzadi (Rav Shmuel bar Yitzchak) and tet (Rav Acha bar Yaakov). Lines 16-19: objection from a baraita on the Holy Spirit (Zadok, Evyatar), answered that he assisted. Lines 19-22: only for a king; Rabbi Abbahu's verse: king, anointed for war, Sanhedrin. Line 23 hadran. Lines 24-28: Mishnah of the afflictions, dispute on king, bride, new mother, measures. Lines 28-38: why 'forbidden': half-measure (Rabbi Ila or Yirmeyah); Rabbi Yochanan Torah, Reish Lakish rabbinic; challenge from the oath-offering Mishnah; Rav, Shmuel, Rabbi Yochanan: inclusive oath; Reish Lakish: specified half-measure per the Rabbis, or unspecified, cut off. Line 39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the Urim VeTummim had said only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אורים ותומים לא פירשו להם"
+   },
+   "problem": "The statement that the Urim VeTummim said only 'go up against him' is Rashi's explanation; the Gemara says no such thing.",
+   "fix": "Rashi says the Urim VeTummim had said only 'go up against him,' not 'go up and succeed.'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "to be handsome, as it is stated (Isaiah 33), 'your eyes shall see the king",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "צריך לה כגון והצל תציל מהיכן באה"
+   },
+   "problem": "This line shows the English of the line about a king's beauty (entry 36).",
+   "fix": "it is needed, such as for 'and you shall surely rescue,' from where does it come?"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "it is needed, such as for 'and you shall surely rescue,' from where does it come?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "להיות נאה שנאמר"
+   },
+   "problem": "This line shows the English of the line about the missing tzadi (entry 12).",
+   "fix": "to be handsome, as it is stated (Isaiah 33), 'your eyes shall see the king"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "Lakish it is at least forbidden rabbinically, 'one should not be liable to an oath-offering for it'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "שהרי שאל צדוק"
+   },
+   "problem": "This line shows the English of the oath-offering line (entry 51).",
+   "fix": "'For Tzadok asked' - when David was fleeing"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "'For Tzadok asked' - when David was fleeing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "לקיש אסור מיהא מדרבנן"
+   },
+   "problem": "This line shows the English of the line about Tzadok (entry 13).",
+   "fix": "Lakish it is at least forbidden rabbinically, 'one should not be liable to an oath-offering for it' - one who swore not to eat a half-measure of a forbidden thing and ate it should not be liable for it to an offering"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it becomes permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "נאסר עליו"
+   },
+   "problem": "The Hebrew says it became forbidden to him; the English says permitted.",
+   "fix": "it becomes forbidden to him."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "אמר רבי אבהו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains the first three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הוא זה מלך"
+   },
+   "problem": "Rashi explains only two phrases, 'he' and 'all the children of Israel with him'; he says nothing on 'all the congregation'.",
+   "fix": "Rashi explains the first two"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that one who swears to fulfill a commandment and does not fulfill it is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "נשבע לקיים את המצוה ולא קיים פטור"
+   },
+   "problem": "This rule is cited by Rashi from Shevuot 27a; the Gemara on this page does not state it.",
+   "fix": "Rashi cites the rule that one who swears to fulfill a commandment and does not fulfill it is exempt."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "should be obligated, since one who swears to fulfill a commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "לא ניחייב עליה קרבן"
+   },
+   "problem": "Rashi says he should not be liable to the offering; the text says he should be obligated.",
+   "fix": "should not be liable to an offering, since one who swears to fulfill a commandment and does not fulfill it is exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "ate carcasses is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "חייב ורבי שמעון פוטר והוינן בה אמאי חייב"
+   },
+   "problem": "The Gemara asks why he is liable, and Rav, Shmuel and Rabbi Yochanan explain the liability, not an exemption.",
+   "fix": "ate carcasses is liable, though he is already under oath from Sinai?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "אי הכי לא ניחייב עליה קרבן שבועה"
+   },
+   "problem": "The page states no halachic ruling; the topic includes an undecided Rabbi Yochanan and Reish Lakish dispute and a discussion cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse texts and chapter numbers checked from memory only, no outside lookup",
+  "Rambam's ruling not checked, not on the page"
+ ]
+}

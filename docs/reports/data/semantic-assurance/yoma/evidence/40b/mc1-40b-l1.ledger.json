@@ -1,0 +1,3668 @@
+{
+ "module": "yoma",
+ "daf": "40b",
+ "candidateFingerprint": "abc227ad7bf08c01b172c47a111ef5eb0aa0f2ebe7bf71a84ea7d5076f94a038",
+ "topics": [
+  {
+   "sugyaId": "yoma-040b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 30
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "40a",
+    "startVilnaLine": 9,
+    "endVilnaLine": 32,
+    "justification": "The topic starts at line 1 with the quotation 'shall be stood', and the background item summarizes the 40a discussion on the drawing and placing that leads into it."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read all titles, flow texts and quizzes against lines 1 to 30; no old error found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Yehuda, Shimon, Akiva and Rava attributions in flow, learning and quiz fields; all match."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker names across summary, whats, flow and misconceptions; consistent."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked memory anchor, takeaway, aha moment and visual items against the resolution; consistent."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution, summary and finalRuling leave the dispute and third text open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked summary and last two flow steps against 41a opening lines; no conclusion about Rabbi Yehuda or a refutation appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim quoted to Gemara, Rashi or background lines; only a title wording point (S3) noted."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read all four quiz pairs against lines 1 to 5, 11 to 16, 22 to 25 and 27 to 30."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, which fits a page with nothing decided."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary matches the order of lines 1 to 30."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields; they match Rava's two rereadings and the open third text."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read three misconceptions and corrections against lines 2 to 4, 15 to 16 and 22 to 25."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot holds only ids with no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the three visual items against lines 2 to 9, 19 to 25 and 27 to 30."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Compared flow and quiz source lines with the Vilna lines they cite."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that claims rest on lines 1 to 30 and Rashi shown there, except the labelled 40a background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The drawing of the lots. Rashi: when the lot comes up from the urn it is known which goat is for the Name and which is for Azazel.",
+     "claims": [
+      {
+       "claim": "the drawing of the lots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "Rashi: lot comes up from the urn",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מתוך קלפי ויודע איזו לשם"
+       }
+      },
+      {
+       "claim": "it is known which is for Azazel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואיזו לעזאזל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "הַגְרָלָה",
+     "claims": [
+      {
+       "claim": "term for drawing the lots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "hagrala",
+     "claims": [
+      {
+       "claim": "hagrala renders the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The placing of the lot on the goat.",
+     "claims": [
+      {
+       "claim": "placing the lot on the goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "יניחנו עליו"
+       }
+      },
+      {
+       "claim": "the term placing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "הַנָּחָה",
+     "claims": [
+      {
+       "claim": "term for placing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "hanacha",
+     "claims": [
+      {
+       "claim": "hanacha renders the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Is indispensable; here contrasted with something that is only a mitzva.",
+     "claims": [
+      {
+       "claim": "means indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא לאו לעכב ושמע מינה"
+       }
+      },
+      {
+       "claim": "contrasted with a mitzva only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למאי אילימא למצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מְעַכְּבָא",
+     "claims": [
+      {
+       "claim": "term for indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "me'akva",
+     "claims": [
+      {
+       "claim": "me'akva renders the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the verse 'shall be stood alive before the Lord to atone over it' and asks until when the goat must stand alive. Rabbi Yehuda says: until the application of its fellow's blood; Rabbi Shimon says: until the verbal confession. A baraita traces the dispute to the word 'to atone': Rabbi Yehuda reads it as atonement by blood, Rabbi Shimon as atonement by words. The Gemara then brings three texts with 'come and hear', on the drawing of the lots, the placing of the lot, and the naming of the goat. First, Rabbi Akiva's students ask whether a lot that came up in the left hand may return to the right, and he tells them not to give the heretics (in the print and in Rashi: the Sadducees) a place to dominate. The Gemara infers that otherwise it would be moved, which is difficult if the drawing is indispensable; Rava explains that they asked about moving the lot together with its goat. Second, from 'came up' it is learned that once the lot came up nothing more is needed; the Gemara infers that the drawing is indispensable and the placing is not, and Rava reads the text as saying only that the lot need not stay on the goat until the slaughter. Third, 'and he shall make it a sin-offering': the lot makes it a sin-offering and the naming does not, against an a fortiori argument that naming should also consecrate. The amud ends without drawing a conclusion from this third text, and the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "opens with the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יעמד חי לפני ה' לכפר עליו"
+       }
+      },
+      {
+       "claim": "asks until when",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עד מתי יהיה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: blood of its fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עד שעת מתן דמו של חבירו"
+       }
+      },
+      {
+       "claim": "Rabbi Shimon: confession",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וידוי דברים"
+       }
+      },
+      {
+       "claim": "baraita traces to 'to atone'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "במאי קא מיפלגי כדתניא"
+       }
+      },
+      {
+       "claim": "Yehuda: atonement by blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכפרת דמים הכתוב מדבר"
+       }
+      },
+      {
+       "claim": "Shimon: atonement by words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      },
+      {
+       "claim": "first come and hear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ת\"ש שאלו תלמידיו את רבי"
+       }
+      },
+      {
+       "claim": "second come and hear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ת\"ש אילו"
+       }
+      },
+      {
+       "claim": "third come and hear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ש ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "students ask about left-hand lot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "עלה בשמאל מהו שיחזור לימין"
+       }
+      },
+      {
+       "claim": "do not give a place to dominate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אל תתנו מקום לצדוקים לרדות"
+       }
+      },
+      {
+       "claim": "print reads Sadducees, Rashi too",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אל תתנו מקום לצדוקים"
+       }
+      },
+      {
+       "claim": "otherwise it would be moved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכי מהדרינן ליה"
+       }
+      },
+      {
+       "claim": "difficult if drawing indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "Rava: lot with its goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מהו שיחזירו לו ולשעירו לימין"
+       }
+      },
+      {
+       "claim": "once came up nothing more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ת\"ל עלה כיון שעלה שוב אינו"
+       }
+      },
+      {
+       "claim": "inference: drawing yes placing no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      },
+      {
+       "claim": "Rava: until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      },
+      {
+       "claim": "lot makes it sin-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הגורל עושהו חטאת"
+       }
+      },
+      {
+       "claim": "naming does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואין השם עושהו"
+       }
+      },
+      {
+       "claim": "a fortiori for naming",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שיכול והלא דין הוא"
+       }
+      },
+      {
+       "claim": "third text ends with no conclusion; page ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "עושה חטאת ואין השם עושה חטאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l01].label",
+     "class": "SEMANTIC",
+     "value": "Until when must the goat stand alive? Rabbi Yehuda and Rabbi Shimon",
+     "claims": [
+      {
+       "claim": "until when alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עד מתי יהיה"
+       }
+      },
+      {
+       "claim": "Yehuda and Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רבי שמעון אומר עד שעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l01].text",
+     "class": "SEMANTIC",
+     "value": "'Shall be stood alive before the Lord to atone over it': until when must it stand alive? Until the time of the application of its fellow's blood, the words of Rabbi Yehuda. Rabbi Shimon says: until the time of the verbal confession. Rashi: 'alive' teaches that if it dies another must be brought. In the first view, from the application of the blood onward, even though he has not yet confessed, no other is needed if it dies, so the confession is not indispensable.",
+     "claims": [
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יעמד חי לפני ה' לכפר עליו"
+       }
+      },
+      {
+       "claim": "until when",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עד מתי יהיה"
+       }
+      },
+      {
+       "claim": "until blood of fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עד שעת מתן דמו של חבירו"
+       }
+      },
+      {
+       "claim": "words of R Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דברי רבי יהודה"
+       }
+      },
+      {
+       "claim": "Shimon: confession",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וידוי דברים"
+       }
+      },
+      {
+       "claim": "Rashi: if dies bring another",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ללמדנו שאם מת אתה צריך להביא אחר"
+       }
+      },
+      {
+       "claim": "from blood onward",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אבל משעת מתן דמים ואילך"
+       }
+      },
+      {
+       "claim": "even if not confessed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אע\"פ שעדיין לא התודה"
+       }
+      },
+      {
+       "claim": "no other needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אם מת אין צריך"
+       }
+      },
+      {
+       "claim": "confession not indispensable",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אלמא וידוי לא מיעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l01].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 to 4 set Rabbi Yehuda against Rabbi Shimon, which is a dispute."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l04].label",
+     "class": "SEMANTIC",
+     "value": "What they disagree about: Rabbi Yehuda reads atonement by blood",
+     "claims": [
+      {
+       "claim": "what they disagree on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "במאי קא מיפלגי כדתניא"
+       }
+      },
+      {
+       "claim": "Yehuda: blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכפרת דמים הכתוב מדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l04].text",
+     "class": "SEMANTIC",
+     "value": "On what do they disagree? As it was taught in a baraita: 'to atone', the verse speaks of atonement by blood, and so it says, 'and when he has finished atoning for the Sanctuary'. As there it is atonement by blood, so here it is atonement by blood; the words of Rabbi Yehuda.",
+     "claims": [
+      {
+       "claim": "on what, baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "במאי קא מיפלגי כדתניא"
+       }
+      },
+      {
+       "claim": "to atone is by blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכפרת דמים הכתוב מדבר"
+       }
+      },
+      {
+       "claim": "so it says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וכן הוא אומר"
+       }
+      },
+      {
+       "claim": "finished atoning verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וכלה מכפר את הקדש"
+       }
+      },
+      {
+       "claim": "as there so here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אף כאן בכפרת דמים"
+       }
+      },
+      {
+       "claim": "words of R Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דברי רבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l04].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita explains the source of the disagreement through the words to atone."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l07].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Shimon reads atonement by words",
+     "claims": [
+      {
+       "claim": "Shimon: words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l07].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Shimon says: 'to atone over it', the verse speaks of atonement by words. Rashi: this is the confession.",
+     "claims": [
+      {
+       "claim": "Shimon: to atone over it by words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      },
+      {
+       "claim": "Rashi: the atonement upon it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "המוטלת עליו הכתוב מדבר והוא"
+       }
+      },
+      {
+       "claim": "it is the confession",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הוידוי: עלה בשמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l07].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 8 and 9 give Rabbi Shimon's reading of the same words, explaining his side."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l09].label",
+     "class": "SEMANTIC",
+     "value": "Come and hear: Rabbi Akiva's students on a lot in the left hand",
+     "claims": [
+      {
+       "claim": "come and hear students",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ת\"ש שאלו תלמידיו את רבי"
+       }
+      },
+      {
+       "claim": "left hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "עלה בשמאל מהו שיחזור לימין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l09].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: his students asked Rabbi Akiva, if it came up in the left hand (Rashi: the lot for the Name), may it return to the right? He said to them: do not give the heretics a place to dominate. The print and Rashi read 'Sadducees'; Rashi: these are students who dispute the Torah, and they will say, 'they do everything according to their own will'.",
+     "claims": [
+      {
+       "claim": "students asked Akiva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ת\"ש שאלו תלמידיו את רבי"
+       }
+      },
+      {
+       "claim": "left hand may it return",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "עלה בשמאל מהו שיחזור לימין"
+       }
+      },
+      {
+       "claim": "Rashi: lot for the Name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "עלה בשמאל. גורל שם"
+       }
+      },
+      {
+       "claim": "his reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אל תתנו מקום לצדוקים לרדות"
+       }
+      },
+      {
+       "claim": "print and Rashi read Sadducees",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אל תתנו מקום לצדוקים"
+       }
+      },
+      {
+       "claim": "students disputing Torah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "החולקים על התורה"
+       }
+      },
+      {
+       "claim": "they will say by their will",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לפי רצונם הם עושים הכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l09].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 9 opens with ta shema and brings Rabbi Akiva's reply as evidence."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l11].label",
+     "class": "SEMANTIC",
+     "value": "But if the drawing is indispensable, how could it be moved?",
+     "claims": [
+      {
+       "claim": "drawing indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "how move it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "וכיון דקבעתיה שמאל היכי מהדרינן ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l11].text",
+     "class": "SEMANTIC",
+     "value": "The reason is not to give the heretics a place to dominate; otherwise we would return it. But you said the drawing is indispensable, and since the left has fixed it, how could we return it? Rashi on 'we would return it': the one for Azazel to the Name.",
+     "claims": [
+      {
+       "claim": "the reason is the heretics",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אל תתנו מקום לצדוקים לרדות"
+       }
+      },
+      {
+       "claim": "otherwise return it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכי מהדרינן ליה"
+       }
+      },
+      {
+       "claim": "you said indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "left fixed it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "וכיון דקבעתיה שמאל היכי מהדרינן ליה"
+       }
+      },
+      {
+       "claim": "Rashi: Azazel to the Name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "הכי מהדרינן. של עזאזל לשם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l11].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 13 and 14 object with vehaamart that the inference contradicts the drawing being indispensable."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l15].label",
+     "class": "SEMANTIC",
+     "value": "Rava: they asked about the lot together with its goat",
+     "claims": [
+      {
+       "claim": "Rava: lot with goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מהו שיחזירו לו ולשעירו לימין"
+       }
+      },
+      {
+       "claim": "Rava speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר רבא הכי קאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l15].text",
+     "class": "SEMANTIC",
+     "value": "Rava said: this is what they are saying. The lot came up in the left hand; may it and its goat be returned to the right? He said to them: do not give the heretics a place to dominate.",
+     "claims": [
+      {
+       "claim": "Rava: this is what they say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר רבא הכי קאמרי"
+       }
+      },
+      {
+       "claim": "came up left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "עלה הגורל בשמאל"
+       }
+      },
+      {
+       "claim": "it and its goat to the right",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מהו שיחזירו לו ולשעירו לימין"
+       }
+      },
+      {
+       "claim": "reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אמר להם אל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l15].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava resolves the objection by rephrasing the students' question."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l17].label",
+     "class": "SEMANTIC",
+     "value": "Come and hear: once it 'came up', nothing more is needed",
+     "claims": [
+      {
+       "claim": "come and hear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ת\"ש אילו"
+       }
+      },
+      {
+       "claim": "once came up nothing more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ת\"ל עלה כיון שעלה שוב אינו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l17].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: had it said 'the goat which upon it', I would have said that he should place it upon it. The verse says 'came up': once it came up, nothing more is needed.",
+     "claims": [
+      {
+       "claim": "had it said which upon it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נאמר את השעיר אשר עליו הייתי אומר"
+       }
+      },
+      {
+       "claim": "I would say place it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "יניחנו עליו"
+       }
+      },
+      {
+       "claim": "verse says came up, nothing more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ת\"ל עלה כיון שעלה שוב אינו"
+       }
+      },
+      {
+       "claim": "needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "צריך למאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l17].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 17 opens with ta shema and quotes a teaching as evidence."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l20].label",
+     "class": "SEMANTIC",
+     "value": "The inference: the drawing is indispensable, the placing is not",
+     "claims": [
+      {
+       "claim": "drawing yes placing no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l20].text",
+     "class": "SEMANTIC",
+     "value": "For what is it not needed? If you say for the mitzva, it would follow that placing is not even a mitzva. Rather, is it not that the placing is not needed in the sense of being indispensable? And conclude from it: the drawing is indispensable, the placing is not indispensable.",
+     "claims": [
+      {
+       "claim": "for what not needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למאי אילימא למצוה"
+       }
+      },
+      {
+       "claim": "would follow placing not a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מצוה נמי לא"
+       }
+      },
+      {
+       "claim": "rather to be indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא לאו לעכב ושמע מינה"
+       }
+      },
+      {
+       "claim": "conclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l20].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara draws the conclusion about drawing and placing from the wording of the teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l22].label",
+     "class": "SEMANTIC",
+     "value": "Rava: it need not stay on the goat until the slaughter",
+     "claims": [
+      {
+       "claim": "Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אמר רבא"
+       }
+      },
+      {
+       "claim": "not until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l22].text",
+     "class": "SEMANTIC",
+     "value": "Rava said: this is what it is saying. Had it said 'which upon it', I would have said that he should place it upon it until the time of slaughter. The verse says 'which came up': once it came up, nothing more is needed. Rashi: once it came up from the urn and it is known which is for the Name and which is for Azazel, it no longer needs to be resting on it, even for the mitzva; but in the raising and placing there is at any rate a mitzva.",
+     "claims": [
+      {
+       "claim": "Rava: this is what it says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הכי קאמר אילו נאמר אשר עליו"
+       }
+      },
+      {
+       "claim": "until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      },
+      {
+       "claim": "which came up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ת\"ל אשר עלה"
+       }
+      },
+      {
+       "claim": "nothing more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כיון שעלה שוב אינו צריך"
+       }
+      },
+      {
+       "claim": "Rashi: came up from urn",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מתוך קלפי ויודע איזו לשם"
+       }
+      },
+      {
+       "claim": "Azazel known",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואיזו לעזאזל"
+       }
+      },
+      {
+       "claim": "need not rest on it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שוב אינו צריך להיות"
+       }
+      },
+      {
+       "claim": "even for mitzva",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מונח עליו ואפילו למצוה"
+       }
+      },
+      {
+       "claim": "raising and placing is a mitzva",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "והנחה מצוה (היא) מיהא איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l22].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava answers the proof by giving another reading of the teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l25].label",
+     "class": "SEMANTIC",
+     "value": "Come and hear: the lot makes it a sin-offering, the naming does not",
+     "claims": [
+      {
+       "claim": "come and hear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ש ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "lot makes it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הגורל עושהו חטאת"
+       }
+      },
+      {
+       "claim": "naming does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואין השם עושהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l25].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: 'and he shall make it a sin-offering', the lot makes it a sin-offering and the naming does not make it a sin-offering. Rashi: naming means that he called it by name without a lot.",
+     "claims": [
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ש ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "lot makes it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הגורל עושהו חטאת"
+       }
+      },
+      {
+       "claim": "naming does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואין השם עושהו"
+       }
+      },
+      {
+       "claim": "Rashi: named without lot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אם קרא לו שם בלא גורל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l25].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 25 opens with ta shema and offers the verse's teaching as evidence."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l27].label",
+     "class": "SEMANTIC",
+     "value": "The a fortiori argument the verse is needed against",
+     "claims": [
+      {
+       "claim": "a fortiori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שיכול והלא דין הוא"
+       }
+      },
+      {
+       "claim": "verse needed against it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ת\"ל ועשהו חטאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l27].text",
+     "class": "SEMANTIC",
+     "value": "For one might have thought: is it not an a fortiori argument? If where the lot did not consecrate the naming did, then where the lot did consecrate, should the naming not consecrate? Rashi: the first case is other offerings that need specifying, such as the bird pairs of zavim, zavot and women after childbirth, where one is a sin-offering and one a burnt-offering.",
+     "claims": [
+      {
+       "claim": "might have thought a fortiori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שיכול והלא דין הוא"
+       }
+      },
+      {
+       "claim": "where lot did not consecrate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ומה במקום שלא קידש"
+       }
+      },
+      {
+       "claim": "naming did",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הגורל קידש השם"
+       }
+      },
+      {
+       "claim": "where lot did",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מקום שקידש הגורל אינו"
+       }
+      },
+      {
+       "claim": "should naming not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "דין שיקדש השם"
+       }
+      },
+      {
+       "claim": "Rashi: offerings needing specifying",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הצריכין פירוש כגון קיני"
+       }
+      },
+      {
+       "claim": "bird pairs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "זבין וזבות ויולדות שאחד מהן חטאת"
+       }
+      },
+      {
+       "claim": "one burnt-offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ואחד מהן עולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l27].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The a fortiori argument on lines 27 to 29 is the contrary reasoning the verse must rule out."
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l29].label",
+     "class": "SEMANTIC",
+     "value": "The verse: the lot, and not the naming",
+     "claims": [
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ת\"ל ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "lot not naming",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "עושה חטאת ואין השם עושה חטאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l29].text",
+     "class": "SEMANTIC",
+     "value": "The verse says 'and he shall make it a sin-offering': the lot makes a sin-offering and the naming does not make a sin-offering. The amud ends here, and the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "verse says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ת\"ל ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "lot makes, naming not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "עושה חטאת ואין השם עושה חטאת"
+       }
+      },
+      {
+       "claim": "amud ends at this statement with no conclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ואין השם עושה חטאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040b-l29].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29 and 30 derive from the verse that the lot and not the naming makes the sin-offering."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three texts with inferences, two rereadings and an a fortiori argument make the page intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When a text says that once the lot 'came up' nothing more is needed, what exactly is no longer needed?",
+     "claims": [
+      {
+       "claim": "once came up nothing more needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ת\"ל עלה כיון שעלה שוב אינו"
+       }
+      },
+      {
+       "claim": "what is no longer needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למאי אילימא למצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Until when the goat stands alive, and what the lot does: drawing, placing and naming",
+     "claims": [
+      {
+       "claim": "until when it stands alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עד מתי יהיה"
+       }
+      },
+      {
+       "claim": "drawing and placing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      },
+      {
+       "claim": "naming",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואין השם עושהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: The title says 'what the lot does: drawing, placing and naming', but naming is not something the lot does; the page contrasts the naming with the lot.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "The title is compressed; the topic itself contrasts naming with the lot."
+     }
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Until when must the goat stand alive? Rabbi Yehuda: until the application of its fellow's blood. Rabbi Shimon: until the verbal confession. A baraita explains that they differ on 'to atone': atonement by blood or atonement by words. The Gemara then brings three texts. (1) Rabbi Akiva's students ask about a lot that came up in the left hand; the inference from his reply is difficult if the drawing is indispensable, and Rava explains the question. (2) 'Came up' teaches that once the lot came up nothing more is needed; the Gemara infers that the drawing is indispensable and the placing is not, and Rava reads the text differently. (3) 'And he shall make it a sin-offering' teaches that the lot makes it a sin-offering and the naming does not.",
+     "claims": [
+      {
+       "claim": "until when",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עד מתי יהיה"
+       }
+      },
+      {
+       "claim": "Yehuda's time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עד שעת מתן דמו של חבירו"
+       }
+      },
+      {
+       "claim": "Shimon's time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וידוי דברים"
+       }
+      },
+      {
+       "claim": "differ on to atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "במאי קא מיפלגי כדתניא"
+       }
+      },
+      {
+       "claim": "by blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכפרת דמים הכתוב מדבר"
+       }
+      },
+      {
+       "claim": "by words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      },
+      {
+       "claim": "students ask about left hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "עלה בשמאל מהו שיחזור לימין"
+       }
+      },
+      {
+       "claim": "inference difficult if indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "Rava explains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מהו שיחזירו לו ולשעירו לימין"
+       }
+      },
+      {
+       "claim": "came up: nothing more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ת\"ל עלה כיון שעלה שוב אינו"
+       }
+      },
+      {
+       "claim": "inference drawing not placing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      },
+      {
+       "claim": "Rava reads differently",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      },
+      {
+       "claim": "lot makes sin-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הגורל עושהו חטאת"
+       }
+      },
+      {
+       "claim": "naming does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואין השם עושהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The drawing of the lots. Rashi: when the lot comes up from the urn it is known which goat is for the Name and which is for Azazel.",
+     "claims": [
+      {
+       "claim": "the drawing of the lots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "Rashi: lot comes up from the urn",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מתוך קלפי ויודע איזו לשם"
+       }
+      },
+      {
+       "claim": "it is known which is for Azazel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואיזו לעזאזל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "הַגְרָלָה",
+     "claims": [
+      {
+       "claim": "term for drawing the lots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "hagrala",
+     "claims": [
+      {
+       "claim": "hagrala renders the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The placing of the lot on the goat.",
+     "claims": [
+      {
+       "claim": "placing the lot on the goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "יניחנו עליו"
+       }
+      },
+      {
+       "claim": "the term placing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "הַנָּחָה",
+     "claims": [
+      {
+       "claim": "term for placing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "hanacha",
+     "claims": [
+      {
+       "claim": "hanacha renders the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Is indispensable; here contrasted with something that is only a mitzva.",
+     "claims": [
+      {
+       "claim": "means indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אלא לאו לעכב ושמע מינה"
+       }
+      },
+      {
+       "claim": "contrasted with a mitzva only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למאי אילימא למצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מְעַכְּבָא",
+     "claims": [
+      {
+       "claim": "term for indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "me'akva",
+     "claims": [
+      {
+       "claim": "me'akva renders the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Verbal confession; for Rabbi Shimon, the time until which the goat must stand alive.",
+     "claims": [
+      {
+       "claim": "verbal confession",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וידוי דברים"
+       }
+      },
+      {
+       "claim": "Rabbi Shimon's end point for standing alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רבי שמעון אומר עד שעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "וִידּוּי דְּבָרִים",
+     "claims": [
+      {
+       "claim": "term verbal confession",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וידוי דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "viduy devarim",
+     "claims": [
+      {
+       "claim": "viduy devarim renders it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וידוי דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The words 'once it came up, nothing more is needed' are read in two ways: the Gemara takes them to mean that placing the lot is not indispensable, while Rava takes them to mean that the lot need not stay on the goat until the slaughter.",
+     "claims": [
+      {
+       "claim": "words once came up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ת\"ל עלה כיון שעלה שוב אינו"
+       }
+      },
+      {
+       "claim": "Gemara: placing not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      },
+      {
+       "claim": "Rava: not until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      },
+      {
+       "claim": "Rava: nothing more needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כיון שעלה שוב אינו צריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "A baraita explains the dispute through the word 'to atone': Rabbi Yehuda compares 'and when he has finished atoning for the Sanctuary', which is atonement by blood, and Rabbi Shimon reads 'to atone over it' as atonement by words. The Gemara then tests the drawing of the lots against texts. Rava gives his own reading of the first two: the students asked about moving the lot together with its goat, and 'nothing more is needed' means that the lot need not stay on the goat until the slaughter. The third text teaches from 'and he shall make it a sin-offering' that the lot, and not the naming, makes the goat a sin-offering.",
+     "claims": [
+      {
+       "claim": "baraita explains via to atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "במאי קא מיפלגי כדתניא"
+       }
+      },
+      {
+       "claim": "Yehuda compares kila mikaper",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וכלה מכפר את הקדש"
+       }
+      },
+      {
+       "claim": "that is blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אף כאן בכפרת דמים"
+       }
+      },
+      {
+       "claim": "Shimon: by words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      },
+      {
+       "claim": "Gemara tests drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ת\"ש שאלו תלמידיו את רבי"
+       }
+      },
+      {
+       "claim": "Rava: lot with goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מהו שיחזירו לו ולשעירו לימין"
+       }
+      },
+      {
+       "claim": "need not stay until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      },
+      {
+       "claim": "third text: lot makes it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ת\"ל ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "not the naming",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "עושה חטאת ואין השם עושה חטאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The verse says the goat stands alive 'to atone', and the two Sages differ on which atonement that is. On the lots, the Gemara objects that if the drawing is indispensable and the left hand has fixed the goat, there should be no way to move it to the right.",
+     "claims": [
+      {
+       "claim": "stands alive to atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יעמד חי לפני ה' לכפר עליו"
+       }
+      },
+      {
+       "claim": "two Sages differ on atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      },
+      {
+       "claim": "if indispensable and left fixed, no move",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "וכיון דקבעתיה שמאל היכי מהדרינן ליה"
+       }
+      },
+      {
+       "claim": "drawing indispensable premise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Until when must the goat stand alive, and is the drawing of the lots indispensable?",
+     "claims": [
+      {
+       "claim": "until when alive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עד מתי יהיה"
+       }
+      },
+      {
+       "claim": "is drawing indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is easy to take 'conclude from it: the drawing is indispensable, the placing is not indispensable' as the last word. Rava answers right away with a different reading of the same text.",
+     "claims": [
+      {
+       "claim": "the inference quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      },
+      {
+       "claim": "Rava answers right after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אמר רבא"
+       }
+      },
+      {
+       "claim": "different reading of same text",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הכי קאמר אילו נאמר אשר עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "'To atone': Rabbi Yehuda, blood; Rabbi Shimon, words. Rava twice: they asked about the lot with its goat; the lot need not stay on the goat until the slaughter. Last text: the lot makes a sin-offering, the name does not.",
+     "claims": [
+      {
+       "claim": "Yehuda blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכפרת דמים הכתוב מדבר"
+       }
+      },
+      {
+       "claim": "Shimon words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      },
+      {
+       "claim": "Rava: lot with goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מהו שיחזירו לו ולשעירו לימין"
+       }
+      },
+      {
+       "claim": "need not stay until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      },
+      {
+       "claim": "lot makes sin-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הגורל עושהו חטאת"
+       }
+      },
+      {
+       "claim": "name does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואין השם עושהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Nothing is decided on this amud. The dispute of Rabbi Yehuda and Rabbi Shimon is explained but not ruled on. Rava gives another reading of each of the first two texts. The third text is quoted, and no conclusion is drawn from it on this amud.",
+     "claims": [
+      {
+       "claim": "Yehuda and Shimon explained, not ruled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      },
+      {
+       "claim": "Rava rereads first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר רבא הכי קאמרי"
+       }
+      },
+      {
+       "claim": "Rava rereads second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הכי קאמר אילו נאמר אשר עליו"
+       }
+      },
+      {
+       "claim": "third quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ש ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "no conclusion drawn, page ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "עושה חטאת ואין השם עושה חטאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda and Rabbi Shimon both start from 'to atone' and differ on whether it means blood or words. In the texts on the lots, the amud speaks separately of drawing the lot, placing it on the goat, and calling the goat by name.",
+     "claims": [
+      {
+       "claim": "both start from to atone, blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכפרת דמים הכתוב מדבר"
+       }
+      },
+      {
+       "claim": "or words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      },
+      {
+       "claim": "drawing and placing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      },
+      {
+       "claim": "calling by name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואין השם עושהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states conceptual distinctions and claims no ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "That is Rabbi Shimon's view. Rabbi Yehuda says until the application of its fellow's blood, and the amud does not decide between them.",
+     "claims": [
+      {
+       "claim": "Shimon's view is confession",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רבי שמעון אומר עד שעת"
+       }
+      },
+      {
+       "claim": "Yehuda: blood of fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עד שעת מתן דמו של חבירו"
+       }
+      },
+      {
+       "claim": "not decided; baraita gives both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Everyone on this amud agrees that the goat must stay alive until the confession.",
+     "claims": [
+      {
+       "claim": "confession is one view only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עד שעת מתן דמו של חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rava answers it: the text means that once the lot came up it need not stay on the goat until the time of slaughter.",
+     "claims": [
+      {
+       "claim": "Rava answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הכי קאמר אילו נאמר אשר עליו"
+       }
+      },
+      {
+       "claim": "not until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      },
+      {
+       "claim": "once came up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כיון שעלה שוב אינו צריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara's inference that the drawing is indispensable and the placing is not goes unanswered.",
+     "claims": [
+      {
+       "claim": "the inference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "Rava says they asked about returning the lot and its goat together to the right.",
+     "claims": [
+      {
+       "claim": "lot and goat to the right",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מהו שיחזירו לו ולשעירו לימין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "As Rava explains it, Rabbi Akiva's students asked about moving only the lot to the right hand.",
+     "claims": [
+      {
+       "claim": "Rava on the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר רבא הכי קאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 40a: the Gemara discusses whether the drawing of the lots and the placing of the lots are indispensable. Its closing lines give two answers: one follows Rabbi Shimon, who says the drawing is not indispensable; the other follows Rabbi Yehuda, for whom the order is not indispensable but the drawing is. It then says 'and they follow their own reasoning, as it was taught' and begins the quotation, 'shall be stood', with which 40b opens.",
+     "claims": [
+      {
+       "claim": "40a discusses drawing indispensable",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הגרלה מעכבא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "and placing",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דקאמריתו היינו הנחה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "answer one: Rabbi Shimon, not indispensable",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "רבי שמעון היא דאמר הגרלה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "drawing not indispensable",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "לא מעכבא ואיבעית אימא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "answer two: Yehuda, order not but drawing is",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "היא ונהי דבסדרא לא מעכבא הגרלה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "follow their own reasoning",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ואזדו לטעמייהו דתניא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the word shall be stood",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "יעמד"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda: until the application of its fellow's blood, because 'to atone' speaks of atonement by blood. Rabbi Shimon: until the verbal confession, because 'to atone over it' speaks of atonement by words.",
+     "claims": [
+      {
+       "claim": "Yehuda time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עד שעת מתן דמו של חבירו"
+       }
+      },
+      {
+       "claim": "by blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכפרת דמים הכתוב מדבר"
+       }
+      },
+      {
+       "claim": "Shimon time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וידוי דברים"
+       }
+      },
+      {
+       "claim": "by words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Until when must the goat stand alive according to Rabbi Yehuda and according to Rabbi Shimon, and how does each read 'to atone'?",
+     "claims": [
+      {
+       "claim": "until when",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עד מתי יהיה"
+       }
+      },
+      {
+       "claim": "both Sages on to atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The reply implies that without the concern about the heretics it would be moved to the right; but if the drawing is indispensable and the left has fixed it, how could it be moved? Rava: they asked whether the lot and its goat may be returned to the right together.",
+     "claims": [
+      {
+       "claim": "otherwise moved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכי מהדרינן ליה"
+       }
+      },
+      {
+       "claim": "indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והא אמרת הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "left fixed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "וכיון דקבעתיה שמאל היכי מהדרינן ליה"
+       }
+      },
+      {
+       "claim": "Rava: lot and goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מהו שיחזירו לו ולשעירו לימין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why is the inference from Rabbi Akiva's reply difficult, and how does Rava explain the students' question?",
+     "claims": [
+      {
+       "claim": "inference from reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אל תתנו מקום לצדוקים לרדות"
+       }
+      },
+      {
+       "claim": "Rava explains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר רבא הכי קאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "The thought that the lot must be placed on the goat until the time of slaughter; once it came up, nothing more is needed.",
+     "claims": [
+      {
+       "claim": "not until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      },
+      {
+       "claim": "nothing more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כיון שעלה שוב אינו צריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What does Rava say the verse's 'came up' comes to exclude?",
+     "claims": [
+      {
+       "claim": "Rava on came up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ת\"ל אשר עלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "If naming consecrates where the lot does not, naming should surely consecrate where the lot does. The verse teaches that the lot makes the goat a sin-offering and the naming does not.",
+     "claims": [
+      {
+       "claim": "naming consecrates without lot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הגורל קידש השם"
+       }
+      },
+      {
+       "claim": "should with lot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "דין שיקדש השם"
+       }
+      },
+      {
+       "claim": "lot makes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ת\"ל ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "naming does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "עושה חטאת ואין השם עושה חטאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "What a fortiori argument does the verse 'and he shall make it a sin-offering' answer?",
+     "claims": [
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ת\"ל ועשהו חטאת"
+       }
+      },
+      {
+       "claim": "a fortiori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "שיכול והלא דין הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two end points for how long the goat must stand alive: the application of its fellow's blood (Rabbi Yehuda, atonement by blood) and the verbal confession (Rabbi Shimon, atonement by words)",
+     "claims": [
+      {
+       "claim": "Yehuda end point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עד שעת מתן דמו של חבירו"
+       }
+      },
+      {
+       "claim": "blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכפרת דמים הכתוב מדבר"
+       }
+      },
+      {
+       "claim": "Shimon end point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וידוי דברים"
+       }
+      },
+      {
+       "claim": "words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכפר עליו בכפרת דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two opposed end points from lines 2 to 4 form a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two readings of 'once it came up, nothing more is needed': the placing is not indispensable (the Gemara's inference), or the lot need not stay on the goat until the slaughter (Rava)",
+     "claims": [
+      {
+       "claim": "once came up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ת\"ל עלה כיון שעלה שוב אינו"
+       }
+      },
+      {
+       "claim": "placing not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הגרלה מעכבא הנחה לא מעכבא"
+       }
+      },
+      {
+       "claim": "Rava: until slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "יניחנו עליו עד שעת שחיטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara's and Rava's readings on lines 19 to 25 are set against each other."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "The a fortiori argument: where the lot does not consecrate, naming does (Rashi: such as bird pairs); where the lot does consecrate, should naming not do so? Answer from the verse: the lot makes the sin-offering, the naming does not",
+     "claims": [
+      {
+       "claim": "where lot does not, naming does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הגורל קידש השם"
+       }
+      },
+      {
+       "claim": "Rashi: bird pairs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הצריכין פירוש כגון קיני"
+       }
+      },
+      {
+       "claim": "where lot does, should naming",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "דין שיקדש השם"
+       }
+      },
+      {
+       "claim": "lot makes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הגורל עושהו חטאת"
+       }
+      },
+      {
+       "claim": "naming does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואין השם עושהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 27 to 29 compare a case without a lot to a case with a lot."
+    }
+   ]
+  }
+ ]
+}

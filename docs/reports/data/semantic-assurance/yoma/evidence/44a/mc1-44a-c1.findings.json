@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-44a-c1",
+ "daf": "44a",
+ "pageReading": "Lines 1-10: continuation of the anonymous baraita begun on 43b on 'no man shall be in the Tent of Meeting': not the courtyard; desert Tent, Shiloh and the Temple ('in the Sanctuary'); incense time, blood time ('when he goes in to atone'), until his exit ('until he comes out'); order of atonements: himself, household, priests, all Israel. Lines 10-16: the Gemara asks how incense is implied; Rava, R. Yitzchak bar Avdimi and R. Elazar: the atonement equal for all is the incense (Rashi: bull for him and priests, goat for Israel). Lines 16-21: incense atones, R. Chananya from Numbers 17; school of R. Yishmael: for slander, secret for secret. Lines 21-25: mishna, people withdraw from between Entrance Hall and altar during incense; R. Elazar: only for Sanctuary incense, for innermost incense from the Sanctuary only. Lines 25-34: Rav Adda bar Ahava, or anonymous, objects from R. Yosei: also during blood of the anointed priest's bull, communal error bull and idol worship goats; the one advantage of the Sanctuary is withdrawal also not during incense. Lines 34-36: is this not innermost incense? No, Sanctuary incense. Lines 37-41: if so there is another advantage, withdrawal from the Sanctuary for both burnings. Lines 41-43: that is what is taught, requoting R. Yosei; cut off at line 43, with catchword on 44. Nothing is ruled.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ומבין האולם ולמזבח אין פורשין"
+   },
+   "problem": "Nothing on the amud speaks of later practice; it ends in mid discussion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that 'not during the burning' now means not during the Sanctuary's own burning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שלא בשעת הקטרה דהיכל קאמר"
+   },
+   "problem": "The Gemara only quotes the teaching again (lines 41 to 43). This explanation of 'not during the burning' is Rashi's (entries 56 to 59).",
+   "fix": "Rashi explains that 'not during the burning' now means not during the Sanctuary's own burning, but during the burning in the innermost chamber."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The discussion of R. Elazar depends on telling three apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "לא שנו אלא בשעת הקטרה דהיכל אבל בשעת הקטרה דלפני לפנים"
+   },
+   "problem": "R. Elazar distinguishes two burnings, Sanctuary and innermost chamber, and the sentence itself lists only two.",
+   "fix": "The discussion of R. Elazar depends on telling two apart"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Elazar's three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "לא שנו אלא בשעת הקטרה דהיכל אבל בשעת הקטרה דלפני לפנים"
+   },
+   "problem": "R. Elazar gives two cases, and only two are listed after the colon.",
+   "fix": "R. Elazar's two cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "School of R. Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אין לי אלא בשעת הקטרה בשעת מתן דמים מנין"
+   },
+   "problem": "These lines continue the anonymous baraita opened by 'the Rabbis taught' on 43b. The school of R. Yishmael speaks only at lines 18 to 21, on slander.",
+   "fix": "Baraita (continued from 43b)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yosei, as cited in the objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר רבא וכן א\"ר יצחק בר אבדימי וכן א\"ר אלעזר"
+   },
+   "problem": "The answer from the verse is given by Rava, R. Yitzchak bar Avdimi and R. Elazar. R. Yosei first appears at line 26 on another matter.",
+   "fix": "Rava, R. Yitzchak bar Avdimi and R. Elazar"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-three cubits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מכל אויר כ\"ב אמות"
+   },
+   "problem": "Rashi says twenty-two cubits; the page glossary also says twenty-two, so the screen contradicts itself.",
+   "fix": "twenty-two cubits"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "R. Elazar disagrees that people withdraw from that space during the burning in the Sanctuary.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "א\"ר אלעזר לא שנו אלא בשעת הקטרה דהיכל"
+   },
+   "problem": "R. Elazar says the mishna's withdrawal from that space was taught exactly about the Sanctuary's burning. He agrees, and that is why the reply removes the contradiction.",
+   "fix": "R. Elazar agrees that people withdraw from that space during the burning in the Sanctuary."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "הא קתני אלא שבהיכל"
+   },
+   "problem": "No line states a halachic ruling, and the resolution field says the discussion of R. Elazar's limit is unfinished on this amud. The bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "or of the innermost sanctuary; whereas from between the Entrance Hall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ושעיר לחטאת כדכתיב בפרשת שלח"
+   },
+   "problem": "The Hebrew speaks of a goat as a sin offering in the portion Shelach; the English belongs to entry 50.",
+   "fix": "and a goat as a sin offering, as it is written in the portion Shelach"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "and a goat as a sin offering, as it is written in the portion Shelach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "בין לפני ולפנים ומבין האולם"
+   },
+   "problem": "The Hebrew speaks of the innermost sanctuary and the Entrance Hall; the English belongs to entry 21.",
+   "fix": "or of the innermost sanctuary; whereas from between the Entrance Hall"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "there is a distinction, since from the Sanctuary they separate, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "הא מה מעלה יש כו'"
+   },
+   "problem": "The Hebrew is the folio reference and the heading 'So what distinction is there'; the English belongs to entry 55 and turns a question into a statement.",
+   "fix": "(47a). 'So what distinction is there,' etc. -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "(47a). 'So what distinction is there,' etc. -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "יש מעלה דאילו מהיכל פרשי"
+   },
+   "problem": "The Hebrew states that there is a distinction, since they separate from the Sanctuary; the English belongs to entry 25.",
+   "fix": "there is a distinction, since from the Sanctuary they separate, etc."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "of the Sanctuary? For even regarding the time of the burning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לבין אולם ולמזבח: בין בשעת"
+   },
+   "problem": "The Hebrew ends the phrase 'between the Sanctuary and the Entrance Hall and altar' and opens the next heading; the English belongs to entry 54.",
+   "fix": "and the Entrance Hall and the Altar. 'Whether during"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "and the Entrance Hall and the Altar. 'Whether during",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דהיכל דהא אפילו בשעת הקטרה"
+   },
+   "problem": "The Hebrew says 'of the Sanctuary, for even during the burning'; the English belongs to entry 28.",
+   "fix": "of the Sanctuary? For even regarding the time of the burning"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-044a-l03].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 narrow gloss",
+   "quote": "bull’s",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "בשעת מתן דמים מנין"
+   },
+   "problem": "The Hebrew says only 'the giving of the blood' (plural, unspecified). The gloss names only the bull, though Rashi entries 3 and 4 speak of the bloods of both the bull and the goat.",
+   "fix": "during the presentations of the blood",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 105,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The rest of the baraita on 43b beyond the context lines, and the end of the reply on 44b.",
+  "The outside works Rashi cites (Sifra, Sifrei, Zevachim).",
+  "writeupFieldsChecked is an approximate count; every field was read."
+ ]
+}

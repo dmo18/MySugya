@@ -1,0 +1,763 @@
+{
+ "reviewId": "mc1-49a-d2",
+ "daf": "49a",
+ "pageReading": "Lines 1-3: a baraita (zar, onen, drunk, blemished, sitting, left hand: receiving, carrying, sprinkling are invalid); teyuvta, against Rav Sheshet on left-hand carrying from 48b. 3-10: but Rav Sheshet himself raised it: he had asked Rav Hisda via the amora about carrying by a non-priest, Hisda said valid and cited II Chron 35:11; Sheshet objected from the baraita; answer: after he heard it he objected. 10-12: Hisda's verse means they stood as benches. 12-15: Rav Pappa: another scooped into his hands; teiku. 15-16: R. Yehoshua b. Levi: scooped and died, may another enter with it; R. Hanina: see the question of the early ones. 17-34: is RYBL older? cress on Shabbat, white mule; rather, their question is like that of the early ones. 34-40: R. Hanina's own statements (with a bull not its blood; incense before slaughter void) make it moot; rather, according to the asker's view. 41-45: Rav Pappa and Rav Huna b. R. Yehoshua, opposite dependencies on whether he scoops twice. 46-48: that dilemma; proof from 'this was its measure' rejected; another ta shema begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].finalRuling",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Hisda originally did not know the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "ומותיב רב ששת"
+   },
+   "problem": "It is Rav Sheshet who heard the baraita later and used it to object to Rav Hisda; Rav Hisda ruled that carrying by a non-priest is valid and never reverses, cites or raises this baraita.",
+   "fix": "Rav Sheshet did not yet know the baraita when he ruled on carrying with the left hand; after hearing it he used it to object to Rav Hisda, who had ruled a non-priest's carrying valid from a verse."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "cited a baraita as support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ומקרא מסייעני וישחטו"
+   },
+   "problem": "Nobody on the page cites a baraita as support for a ruling and then reverses with that same baraita; Rav Hisda cites a verse, and the baraita is brought against the other view.",
+   "fix": "Rav Hisda supported his ruling from a verse; Rav Sheshet, after learning the baraita, used it to object."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "on incense pigul",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הולכה בזר מהו"
+   },
+   "problem": "The topic concerns blood service (carrying by a non-priest or with the left hand); incense pigul is nowhere on the page.",
+   "fix": "Replace with the carrying of the blood by a non-priest or with the left hand."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject",
+   "quote": "self-contradiction about non-priest blood service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "וכן שמאל פסול תיובתא"
+   },
+   "problem": "Rav Sheshet's difficulty here is that the baraita he himself used refutes his ruling about carrying with the left hand (from 48b); he never ruled that non-priest service is valid. That was Rav Hisda.",
+   "fix": "The baraita conclusively refutes Rav Sheshet on carrying with the left hand; he had not known it when he ruled, and later used it against Rav Hisda."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "but Rav Hisda ruled it valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "וכן שמאל פסול תיובתא"
+   },
+   "problem": "The first objection is a conclusive refutation of the ruling that carrying with the left hand is valid (Rav Sheshet's), not an objection to Rav Hisda; the refutation itself is not reported.",
+   "fix": "A baraita disqualifying left-handed (and non-priest) service conclusively refutes Rav Sheshet's ruling."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "debates whether kabbalat hakometz is an independent service act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "חפן חבירו ונתן"
+   },
+   "problem": "Rav Pappa's question is whether it counts if another priest scooped and put the incense into the High Priest's hands; no question of an independent service act or of a kometz is raised.",
+   "fix": "Rav Pappa asks whether another priest may scoop and place the incense into the High Priest's hands; it stands unresolved."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].prerequisiteKnowledge"
+   ],
+   "severity": "S1",
+   "rule": "S1 false (whole topic)",
+   "quote": "independent required service act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "מלא חפניו בעינן"
+   },
+   "problem": "The whole topic asks a question the page does not ask. The page asks whether 'his handfuls' suffices when another scooped into his hands, or 'he shall take and bring' is required; teiku. Nothing about kometz, a right hand, or preparation versus service.",
+   "fix": "Rav Pappa: if another scooped and placed the incense into his hands, is 'his full hands' enough, or must he himself take and bring? Teiku."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "The dilemma is Rav Pappa's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F9",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049a-l03",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "The step links to line 5 (Rav Sheshet's question about a non-priest); Rav Pappa's dilemma begins on line 12.",
+   "fix": "lineId yoma-049a-l12, vilnaLine 12"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ליכא תיקו"
+   },
+   "problem": "The page leaves the question standing and says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "is disputed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ליכא תיקו"
+   },
+   "problem": "No dispute is recorded; it is Rav Pappa's unresolved dilemma (teiku), about another priest placing incense in the High Priest's hands. A finalRuling should be empty.",
+   "fix": "Unresolved (teiku); empty finalRuling."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "בתר דשמעה הדר אותבה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049a-l01",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "והא רב ששת הוא דאותבה"
+   },
+   "problem": "The question stands on line 3 (segment l03), the link gives line 2 of the baraita.",
+   "fix": "lineId yoma-049a-l03, vilnaLine 3"
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049a-l03",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "בתר דשמעה הדר"
+   },
+   "problem": "The resolution stands on line 10; the link gives line 3.",
+   "fix": "lineId yoma-049a-l10, vilnaLine 10"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "P5 inference put in a named sage's mouth; undecided shown as decided",
+   "quote": "R. Chanina rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "ולמאי דסבירא ליה"
+   },
+   "problem": "R. Chanina never answers this dilemma; the Gemara only infers from his other statements, then explains that he praised the question according to its asker's view, and the page goes on to treat it as open (Rav Pappa, Rav Huna).",
+   "fix": "By R. Chanina's other statements the replacement would need a new bull and a new scooping; the question stands according to R. Yehoshua ben Levi's view and is taken up further."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an open discussion",
+   "quote": "replacement HP requires a new bull and new scooping",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "חופן חוזר וחופן או לא"
+   },
+   "problem": "The discussion is conditional and unfinished at the foot of the amud; finalRuling gives one side as the ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "service is tied to the specific person who began it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "קודם שחיטת הפר לא עשה"
+   },
+   "problem": "The page gives no person-specific principle; the reasons are 'with a bull and not its blood' and that incense scooped before the slaughter is void.",
+   "fix": "State only: a new bull must be slaughtered, and incense scooped before that slaughter is void (R. Chanina's view)."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "והאמר רבי חנינא בפר"
+   },
+   "problem": "'With a bull and not its blood' is R. Chanina's statement, cited by the Gemara.",
+   "fix": "R. Chanina (cited by the Gemara)"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehoshua ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מדקא מיבעיא ליה"
+   },
+   "problem": "The inference about what R. Yehoshua ben Levi holds is the Gemara's explanation of R. Chanina's remark (in Rashi, R. Chanina's meaning); R. Yehoshua ben Levi says none of it.",
+   "fix": "Gemara (explaining R. Chanina)"
+  },
+  {
+   "id": "F20",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049a-l03",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעי רבי יהושע"
+   },
+   "problem": "The dilemma is on lines 15-16; the link gives line 6.",
+   "fix": "lineId yoma-049a-l15, vilnaLine 15"
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049a-l03",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "והאמר רבי חנינא בפר"
+   },
+   "problem": "The statement is on line 35; the link gives line 7.",
+   "fix": "lineId yoma-049a-l34, vilnaLine 35"
+  },
+  {
+   "id": "F22",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049a-l08",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ואמר רבי חנינא קטורת"
+   },
+   "problem": "The statement is on lines 36-37; the link gives line 8.",
+   "fix": "lineId yoma-049a-l36, vilnaLine 36"
+  },
+  {
+   "id": "F23",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049a-l08",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מדקא מיבעיא ליה"
+   },
+   "problem": "The inference is on lines 38-39; the link gives line 9.",
+   "fix": "lineId yoma-049a-l38, vilnaLine 38"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail left out",
+   "quote": "A new bull is required",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "מאי הוי עלה"
+   },
+   "problem": "The steps omit R. Chanina's remark, the age discussion, Rav Pappa's and Rav Huna's treatment and the chofen vechozer vechofen dilemma.",
+   "fix": "Add these steps."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "is the original scooping still invalid?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "חפן ומת"
+   },
+   "problem": "The question is whether the scooping is valid; 'still invalid' presupposes the answer.",
+   "fix": "may the replacement use the original scooping?"
+  },
+  {
+   "id": "F26",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 segment tail",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "קרא קאמר דעבוד"
+   },
+   "problem": "The range ends at line 10, but the topic's last segment runs through lines 11-12.",
+   "fix": "endVilnaLine 12"
+  },
+  {
+   "id": "F27",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 segment tail",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "לתוך חפניו מהו"
+   },
+   "problem": "The range is line 12 only, but the dilemma runs to תיקו on line 15.",
+   "fix": "endVilnaLine 15"
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "On the contrary: if one scoops and goes back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "כאשר על גבי איצטבא"
+   },
+   "problem": "The English belongs to another line (entry 63); this line says the blood rests on their hands as on a bench.",
+   "fix": "the blood on their own hands as if on a bench."
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the blood on their own hands as if on a bench",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "אין חבירו נכנס"
+   },
+   "problem": "The English belongs to entry 14; this line is about scooping twice.",
+   "fix": "'On the contrary: if one scoops and scoops again' - then his fellow does not enter with his scooping, since the fellow's handful cannot fail to differ from the first's."
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is it genuinely uncertain to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "קרשו\"ן"
+   },
+   "problem": "The English belongs to entry 36; this line says 'the early ones: cress - cresson; to grind'.",
+   "fix": "the early ones. 'Cress' - cresson in the vernacular. 'To grind"
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'Cress' - cresson, in the vernacular",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "מי מספקא ליה"
+   },
+   "problem": "The English belongs to entry 24; this line asks whether it is doubtful to him that another may enter with his scooping.",
+   "fix": "is it doubtful to him whether another may enter with his scooping"
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Chanina forbidden me",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "לי התיר חנינא"
+   },
+   "problem": "התיר means permitted, not forbade.",
+   "fix": "he would have said 'Chanina permitted me,' meaning, 'to me"
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "to this mishna, to Rav Chisda's reciter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "להא מתני' לאמוריה"
+   },
+   "problem": "The teaching is what Rav Sheshet raised as the objection, addressed to Rav Hisda's reciter; 'to this mishna' reads as if it were the target.",
+   "fix": "this teaching, to Rav Hisda's reciter",
+   "doubt": true
+  },
+  {
+   "id": "F34",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049a-l03].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "sprinkled with their hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ויזרקו הכהנים מידם"
+   },
+   "problem": "מידם is 'from their hand' (Rashi: from the slaughterers), as the gloss itself then says.",
+   "fix": "sprinkled from their hand"
+  },
+  {
+   "id": "F35",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049a-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "from the coal pan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אי חופן חוזר"
+   },
+   "problem": "The incense is not scooped from the coal pan, which holds the coals; the Hebrew does not say this.",
+   "fix": "from the incense vessel",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether the shown English at l46 reads the inference from the mishna correctly (no need to scoop again versus scoops again): no Rashi on the page decides it.",
+  "Segment layout and Hebrew against a printed scan.",
+  "Next amud content of the baraita cut off after כיצד."
+ ]
+}

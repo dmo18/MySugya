@@ -1,0 +1,377 @@
+{
+ "reviewId": "mc1-84b-c1",
+ "daf": "84b",
+ "pageReading": "Lines 1-9: \"Come and hear\", a baraita of Rabba bar Shmuel with three cases (pregnant woman who smelled food, bite of a mad dog, pain in the mouth), said by R. Elazar b. R. Yosei in the name of R. Matya b. Charash; the Rabbis say \"in this and not in another\". The Gemara rejects the pregnant woman as obvious and concludes it is the medicine. Lines 9-14: Rav Ashi infers the same from the Mishnah's separate wording. Lines 14-19: why add \"any doubt of danger to life\"? Rav Yehuda in the name of Rav: even a doubt about another Shabbat; case of eight days beginning on Shabbat. Lines 19-24: supporting baraita: heat water at once; done by the great ones of Israel, not by gentiles or Samaritans; not on the word of women or Samaritans, but they combine with another opinion. Lines 24-32: baraita: one saves life on Shabbat without court permission: sea, pit, door, fire. Lines 32-35: the Gemara explains why pit, door and fire are needed. Lines 35-41: Rav Yosef, Rav Yehuda, Shmuel: the majority is not followed in saving life; the Gemara sets aside nine Jews, half and half, and the fixed case, and settles on separation to another courtyard. Lines 41-43: contradiction from R. Asi in the name of R. Yochanan; all separated versus some separated. Lines 43-45: challenge to Shmuel from the Mishnah of the abandoned child with Rav's limit (to sustain, not for lineage); left open. Line 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר מתני' נמי דיקא"
+   },
+   "problem": "Rav Ashi only infers from the Mishnah that the Rabbis do not dispute the medicine. No general rule about doubts is stated or derived here, and the page itself treats a doubt of danger to life leniently (lines 37 to 38).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts this because it would be obvious",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אילימא אעוברה פשיטא"
+   },
+   "problem": "The Gemara raises the pregnant woman and rejects her as the referent because it would be obvious. \"Accepts\" reverses the move.",
+   "fix": "The Gemara rejects this because it would be obvious: is there anyone who says no about a pregnant woman?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Baraita: four cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "והחושש בפיו מטילין לו סם"
+   },
+   "problem": "The baraita has three cases: the pregnant woman who smelled food, one bitten by a mad dog, and one with pain in his mouth. The step text itself lists only three.",
+   "fix": "Baraita: three cases"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah's two closing rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     23
+    ],
+    "quote": "ואין עושין דברים הללו"
+   },
+   "problem": "The rules about who does the acts and on whose word belong to the baraita introduced by \"it was also taught so\" (line 19), not to the Mishnah. The argument steps and the bottom line on the same screen credit the baraita.",
+   "fix": "The baraita's two closing rules are easy to merge."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names exchanged",
+   "quote": "R. Yochanan in the name of R. Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "והאמר ר' אסי א\"ר יוחנן"
+   },
+   "problem": "The Hebrew says R. Asi said that R. Yochanan said. The topic reverses the reporter and the author, and then treats the statement as R. Asi's own throughout. The page summary and the bottom line name R. Yochanan.",
+   "fix": "R. Asi in the name of R. Yochanan; elsewhere in the topic, \"R. Yochanan\" where it now has \"R. Asi\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel (reported by Rav Yosef in the name of Rav Yehuda)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הא נמי פשיטא דהוה ליה קבוע"
+   },
+   "problem": "The anonymous Gemara proposes nine gentiles and one Jew and objects that this too is obvious. Shmuel does not speak here; his statement ended on line 36.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לא קשיא הא דפרוש"
+   },
+   "problem": "No line states that the halacha follows this. It is the Gemara's analytic reconciliation, and the topic ends with an unanswered challenge to Shmuel, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "place we say that whatever separates is assumed to come from the majority,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "וכי עוברה שהריחה ר' מתיא קתני לה"
+   },
+   "problem": "The English does not translate this line, which says it is obvious for the pregnant woman and asks whether R. Matya is the one who teaches her case. It is the English of entry 56.",
+   "fix": "it refers to the pregnant woman - that is obvious. And is it Rabbi Matya who teaches the case of a pregnant woman who smelled? An unattributed teaching"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "it refers to the pregnant woman - that is obvious.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דוכתא אמרינן כל דפריש מרובא"
+   },
+   "problem": "The line says that everywhere we say whatever separates is from the majority. The English shown belongs to entry 3.",
+   "fix": "place we say that whatever separates is assumed to come from the majority,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "a Samaritan says it is necessary, they combine to make",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ספק שאם לא יעשו לו היום שמא"
+   },
+   "problem": "The line speaks of the doubt that if they do not treat him today perhaps he will die. The English shown belongs to entry 18.",
+   "fix": "there is only a doubt that if they do not act for him today, then perhaps"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "there is only a doubt that if they do not act for him today, then perhaps",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "כותי אומרים צריך מצטרפין למהוי"
+   },
+   "problem": "The line says a Samaritan says it is needed and they combine to make half and half. The English shown belongs to entry 9.",
+   "fix": "a Samaritan says it is necessary, they combine to make"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "that a kohen would be forbidden to marry her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שיהא כהן מותר בה לא"
+   },
+   "problem": "Rashi says \"that a kohen be permitted to her, no\": the majority does not give her the lineage that would permit her. \"Forbidden ... no\" reverses it.",
+   "fix": "that a kohen would be permitted to marry her - no,"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084b-l29].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 mistranslation, write-up and shown English disagree (P10)",
+   "quote": "although he leaves the coals,",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-084b-l29",
+    "quote": "דְּקָא מְמַכֵּיךְ מַכּוֹכֵי"
+   },
+   "problem": "The verb is to lower or flatten the coals, and Rashi 35 to 36 says he lowers and spreads them to roast on in the evening. \"Leaves the coals\" turns a beneficial act into doing nothing. The write-up has \"flattens\".",
+   "fix": "although he flattens the coals,"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084b-l39].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts the Hebrew",
+   "quote": "one individual did not remain with the group in their courtyard but",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "הא דפרוש כולהו"
+   },
+   "problem": "The added gloss makes Shmuel's case one individual who left the group. The Gemara's own answer (lines 42 to 43) and Rashi 58 (all of them were moving when they separated) make it the case where all of them separated; when only some leave one does not clear.",
+   "fix": "a case where they separated and went to another courtyard, and a building collapses on one of them",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084b-l41].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "the principle of being in a fixed location still applies",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "ואע\"ג דניידי (ליה) לא אזלינן בתר רובא"
+   },
+   "problem": "Rashi says one clears although they are mobile, because a Jew was established in that courtyard. The gloss instead gives the fixed-location rule as the reason, though the Gemara moved to this case because the fixed case was already obvious (line 39).",
+   "fix": "Consequently, since a Jew is known to be in that courtyard, one does not follow the majority even though they moved.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of a gloss",
+   "quote": "one with pain in his throat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "החושש בפיו מטילין לו סם"
+   },
+   "problem": "The Mishnah as quoted on this page speaks of pain in the mouth, not the throat.",
+   "fix": "one with pain in his mouth",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084b-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "<b>No,</b> it is <b>necessary</b>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אימא לא צריכא"
+   },
+   "problem": "The word \"no\" belongs to what one might have said (\"say no\"), and \"it is needed\" is the Gemara's reply. The English attaches \"No\" to the reply and credits it to the baraita. The sense survives.",
+   "fix": "one might say no. Therefore it is necessary to tell us that case, too."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Gemara gives a reason for teaching each of the four cases.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "וצריכא דאי אשמועינן ים"
+   },
+   "problem": "The Gemara explains why the pit is needed after the sea, the door after the pit, and why the fire is taught. It gives no separate reason for teaching the sea.",
+   "fix": "The Gemara explains what the pit, the door and the fire each add.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 286,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi 52 to 53, 62 and 63: the cited passages in Sanhedrin, Ketubot and Kiddushin are not in the packet, so only the translation was checked.",
+  "Hebrew letters were not compared with a printed Vilna."
+ ]
+}

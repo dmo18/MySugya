@@ -1,0 +1,5 @@
+Ruled all 25 findings in /tmp/adj/mc1-51b-i2/rulings.json; ledgerDefects was empty, so ledgerRulings is {}.
+The one confirmation is mc1-51b-c1 F13 (S3, ownerLayer true): the unbolded Sefaria gloss "as the space was too narrow" is loose beside Rashi on line 31.
+The other 24 are rejected because each describes only a planted change that the clean packet-v2.json text does not have; no S1 or S2 was confirmed.
+These rulings rest only on the brief, the standard, to-rule.json and packet-v2.json; build.py in the same folder wrote rulings.json.
+mc1-51b-i2: CONFIRMED=1 REJECTED=24 SPILLOVER=0 LEDGER S1=0 S2=0 S3=0 NONE=0

@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-75a-c2",
+ "daf": "75a",
+ "pageReading": "Lines 1-3: R. Ami and R. Asi (named at foot of 74b): one whose eye is on his cup sees all forbidden relations, or the whole world, as level ground. 3-5: R. Ami and R. Asi on 'care in a man's heart': out of mind or tell others. 5-9: R. Ami and R. Asi on the serpent's dust. 9-17: baraita, R. Yosei on God's curses (serpent, Canaan, woman, ground). 17-25: Rav and Shmuel on the fish: fish or forbidden relations, with objections from 'we ate', 'for nothing', locked garden/sealed spring, weeping for families; not decided. 25-27: R. Ami and R. Asi on cucumbers and melons. 27-30: gad: R. Asi (round, white like pearl), baraita (flax seed; others: tale; another: tells paternity), white whitens sins. 30-35: baraita, R. Yosei: manna like a prophet; slave and husband/wife cases. 35-38: verses reconciled by righteous, average, wicked. 38-40: perfumes (R. Yehuda in Rav's name or R. Chama b. R. Chanina) and pot spices (R. Chama). 40-42: stones and pearls (R. Shmuel b. Nachmani, R. Yonatan); nesi'im are clouds. 42-44: leshad as breast (R. Abbahu) or demon (some say). 44-45: in the name of R. Yehoshua b. Korcha, meat asked improperly; continues next amud. Line 46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Ami and Shmuel",
+   "problem": "The serpent dispute (line 6) and the cucumbers and melons dispute (line 25) are between R. Ami and R. Asi, not Shmuel.",
+   "fix": "R. Ami and R. Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ר' אמי ורבי אסי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and R. Asi",
+   "problem": "The dispute over 'the fish' is between Rav and Shmuel, not R. Asi.",
+   "fix": "Rav and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "רב ושמואל חד אמר דגים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].misconceptions[2].misconception",
+    "sugyot[2].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "problem": "The statement 'round like coriander, white like a pearl' is R. Asi's, not Shmuel's.",
+   "fix": "R. Asi (R. Asi's word; R. Asi says)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "אמר ר' אסי עגול כגידא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page is aggadic and the dispute is left undecided; no halachic ruling is stated anywhere.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "חד אמר דגים וחד אמר עריות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'we ate' said of permitted relations",
+   "problem": "The refined expression is used by the side that says forbidden relations, so 'we ate' is said of forbidden relations.",
+   "fix": "'we ate' said of forbidden relations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "ולמאן דאמר עריות הא כתיב נאכל לישנא מעליא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "Nothing on the page speaks of any practice or later generations.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כל הנותן עינו בכוסו כל העולם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the same word of the Mishnah",
+   "problem": "The word is from a verse (Proverbs 12:25), not from a Mishnah.",
+   "fix": "the same word of the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דאגה בלב איש ישחנה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The teaching about seasoning for the pot is said by R. Chama, not the anonymous Gemara.",
+   "fix": "R. Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "א\"ר חמא מלמד שירד להם"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The page gives two readings of 'leshad' (a breast, and some say a demon), not three.",
+   "fix": "two ways / two explanations / two readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "א\"ד לשד ממש מה שד זה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "like one who wipes out a bowl",
+   "problem": "This line's English belongs to line 9; it does not translate this line at all.",
+   "fix": "'His eye is on his cup' - one who loves drunkenness. 'The whole world appears level to him' - other people's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "עינו בכוסו. אוהב שכרות"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "one who loves drunkenness",
+   "problem": "This line's English belongs to line 1; this line says 'like one who wipes the bowl' and 'As the Master said'.",
+   "fix": "21), like one who wipes out a bowl. 'As the Master",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "כמי שמקנח את הקערה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "money looks forbidden to him",
+   "problem": "Rashi says other people's money seems permitted to him, the opposite of forbidden.",
+   "fix": "money seems permitted to him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אחרים דומה לו היתר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that were permitted to them in the wilderness",
+   "problem": "Rashi says the relations were forbidden to them in the wilderness.",
+   "fix": "that were forbidden to them in the wilderness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דנאסרו להם במדבר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15/P16",
+   "quote": "continued from 74b",
+   "problem": "The second opinion begins on this amud (line 2), so it is not a continued statement; only the names come from 74b.",
+   "fix": "The other of R. Ami and R. Asi"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Another baraita (no new speaker is named)",
+   "problem": "No new baraita opener stands before 'white, that it whitens'; it reads as continuing the baraita of the previous step, while the label suggests a further one.",
+   "fix": "The same baraita (no new speaker is named)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 364,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Verse numbers and verse wording were checked from memory only; no outside text was opened."
+ ]
+}

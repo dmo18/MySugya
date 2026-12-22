@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-54a-c1",
+ "daf": "54a",
+ "pageReading": "Lines 1-3: continuing from 53b, 'all her splendor' is read as 'her chamber', and R. Shimon ben Yochai, asked his view, says the Ark was hidden in its place, from 'the staves were long'. 3-9: Rabba asks Ulla how this is shown; 'they were there to this day'. Is 'to this day' always forever? The Jebusite verse says it too. 9-16: they were exiled: R. Yehuda, 52 years no one passed through Judah (behema = 52); R. Yosei, seven years of sulfur and salt, explained by R. Yochanan from covenant/covenant. 16-17: Ulla: 'there' makes it forever. 17-21: objection from the sons of Simeon, who dwelt 'there to this day' though Sennacherib had mixed up the lands: refuted. 21-25: Rav Nachman: the Sages say it was hidden in the woodshed chamber; Rav Nachman bar Yitzchak supports this from the priest and the floor tile. 25-27: R. Chelbo: he was busy with his axe; school of R. Yishmael: two blemished priests, the axe fell, fire consumed him. 27-32: Rav Yehuda: staves seen and not seen; a baraita rules out not moving and rules out tearing the curtain; they bulged like breasts. 32-35: Rav Ketina: pilgrims were shown the intertwined cherubs. 35-36: Rav Chisda objects from Numbers 4:20 with Rav Yehuda in Rav's name. 36-38: Rav Nachman: bride parable. 38-40: Rav Chana bar Rav Ketina objects from the priest; answer: divorced, back to the first love. 40-42: which Temple? First, with the curtain of the gates. 42-44: R. Zeira in Rav's name: 13 curtains (7+2+2+2). 44-47: Rav Acha bar Yaakov: Second Temple, cherubs of form, from I Kings 6. 47: 'kema'ar ish veloyot'; Rabba bar Rav Sheila begins to explain. 48: catchword. Left open: which hiding place, which Temple, and the last explanation.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah about the Jebusites in Jerusalem uses the same words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "והכתיב ואת היבוסי יושב"
+   },
+   "problem": "The Jebusite text is a verse (Judges 1:21), introduced by 'but it is written'. It is not a Mishnah, and every other field of the topic calls it a verse.",
+   "fix": "but the verse about the Jebusites in Jerusalem uses the same words"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ועתודותיהם שושתי תיובתא"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam or a later ruling. The view under discussion ends in a refutation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The page tests a proof from a single phrase",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "וחכמים אומרים ארון בלשכת דיר העצים היה גנוז"
+   },
+   "problem": "The amud states no halacha here. The topic's own resolution says it states no ruling between the two views of the hiding place, and the discussion is analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The staves pressed into the curtain without tearing through it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "רב אחא בר יעקב אמר לעולם במקדש שני"
+   },
+   "problem": "The topic is narrative and interpretive and states no halacha. It leaves two undecided answers about which Temple is meant.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ומאי פרוכת פרוכת דבבי"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the two readings of Rav Ketina's words are not a practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Zeira objects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מתיב רב חסדא ולא יבואו לראות"
+   },
+   "problem": "The objection from 'they shall not come to see' is raised by Rav Chisda, not R. Zeira. The page summary names Rav Chisda correctly.",
+   "fix": "Rav Chisda objects (label: Rav Chisda: 'they shall not come to see')"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].label",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "דאמר רבי זירא אמר רב שלשה עשר פרוכות"
+   },
+   "problem": "The thirteen curtains are reported in Rav's name by R. Zeira, not by Rav Chisda.",
+   "fix": "R. Zeira in Rav's name (text: For R. Zeira said in the name of Rav)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The baraita accepts this from 'and they were not seen outside'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "יכול יהו מקרעין בפרוכת ויוצאין ת\"ל ולא יראו החוצה"
+   },
+   "problem": "The baraita raises the tearing of the curtain only as a possible thought and uses the verse to rule it out. It rejects it.",
+   "fix": "The baraita rejects this from 'and they were not seen outside'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "like a male embracing a female. 'Intertwined' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "שהיו דוחקין ובולטין בפרוכת ונראין"
+   },
+   "problem": "The English does not translate this line, which speaks of the staves pressing and bulging in the curtain. It is the English of Rashi line 28.",
+   "fix": "that they pressed against and bulged out through the curtain and appeared"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that they pressed against and bulged out through the curtain and appeared",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "כזכר החובק את הנקבה"
+   },
+   "problem": "The English does not translate this line, which is about the cherubs embracing and opens the comment on me'orim. It is the English of Rashi line 21.",
+   "fix": "like a male embracing a female. 'Intertwined' -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "seven for the seven gates of the courtyard, two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "בשכינה נתגרשה קאמרת"
+   },
+   "problem": "The English does not translate this line, which ends the comment on the Divine Presence and opens the one on the divorce. It is the English of Rashi line 54.",
+   "fix": "with the Divine Presence. 'You mean when she was divorced' - this"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with the Divine Presence. 'You mean when she was divorced' - this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "שבעה לשבעה שערי העזרה שתים"
+   },
+   "problem": "The English does not translate this line, which counts the curtains of the courtyard gates. It is the English of Rashi line 43.",
+   "fix": "seven for the seven gates of the courtyard, two"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite of the Hebrew",
+   "quote": "they are permitted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אסורות ולא יבאו לראות"
+   },
+   "problem": "The printed word is 'asurot', forbidden. The English says permitted.",
+   "fix": "they are forbidden.' 'And they shall not come to see' - the Levites"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-054a-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi",
+   "quote": "Since there was no Ark, it follows that there were no cherubs on it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "בכרובים שעשה שלמה אצל הארון מזה ומזה"
+   },
+   "problem": "The unbolded gloss explains the question as about cherubs on the Ark. Rashi says the question supposes the cherubs Solomon made beside the Ark, on either side, as the write-up reports.",
+   "fix": "Gloss by Rashi: the cherubs that Solomon made beside the Ark were not in the Second Temple.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 41,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse references and Rashi's citations of Megillah, Middot, Uktzin and Beitza were checked from knowledge only, since no outside text was opened.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

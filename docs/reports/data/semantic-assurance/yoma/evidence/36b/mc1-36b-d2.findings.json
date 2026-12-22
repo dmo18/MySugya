@@ -1,0 +1,1306 @@
+{
+ "reviewId": "mc1-36b-d2",
+ "daf": "36b",
+ "pageReading": "Lines 1-3: end of R. Yirmeya's answer (from 36a) that R. Akiva and R. Yosei HaGelili disagree about the carcass prohibition: R. Akiva holds it a full prohibition, R. Yosei HaGelili not. Lines 3-6: Abaye: all agree on the carcass; the dispute is whether 'you shall leave' speaks from the outset (R. Akiva) or now, after violation (R. Yosei HaGelili). Lines 6-16: baraita on how one confesses: R. Meir says iniquities, rebellions, sins (scapegoat verse, Moses); the Sages define iniquities as intentional, rebellions as defiance, sins as unwitting. Lines 17-24: after intentional ones why return to unwitting? Rather sins, iniquities, rebellions, proofs from David, Solomon, Daniel. Lines 24-28: Moses' order asks that intentional sins of penitents be treated as unwitting. Lines 28-31: Rabba bar Shmuel in Rav's name: halakha like the Sages; needed because Moses' verse supports R. Meir. Lines 31-34: one who led before Rabba followed R. Meir and held so from the Torah of Moses. Lines 34-43: baraita: the bull's 'and he shall atone' is atonement by words, by verbal analogy with the scapegoat, and alternatively because the bull is not yet slaughtered. Lines 43-45: the alternative answers a possible derivation from the inner goat, which atones by blood. Line 46: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "R. Yehuda vs Rabbis on bull location is tied to nevelah liability in Temple precincts",
+   "problem": "The page's first unit is not about R. Yehuda, a bull's location or the Temple precincts; it is about whether a carcass prohibition is a full prohibition (R. Akiva and R. Yosei HaGelili).",
+   "fix": "Rabbi Akiva and Rabbi Yosei HaGelili (continuing from 36a): whether the prohibition of a carcass (R. Yirmeya's answer) or of gleanings, forgotten sheaves and pe'a (Abaye) is a full prohibition or one transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בלאו דנבילה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Anna HaShem, chatati, aviti, pashati, with the congregation responding Baruch Shem when the Divine Name is spoken",
+   "problem": "Neither Anna HaShem, the Divine Name nor any congregational response is on this page; the second unit is R. Meir and the Sages on the order of the confession terms.",
+   "fix": "R. Meir and the Sages dispute the order of the confession; the halakha follows the Sages: sins, then iniquities, then rebellions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "כך היה מתודה חטאתי ועויתי ופשעתי לפניך"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "verbal confession is the mechanism of atonement on Yom Kippur",
+   "problem": "The baraita says only that 'and he shall atone' said of the bull means atonement by words; it does not make words the mechanism of Yom Kippur atonement generally.",
+   "fix": "the 'and he shall atone' said of the bull refers to verbal confession.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "בכפרת דברים הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "spoken aloud only by the KG on Yom Kippur in the Temple",
+   "problem": "The explicit Name appears nowhere on this page, nor any rule about who says it.",
+   "fix": "Remove the entry or gloss a term that stands on the page.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "חטאתי ועויתי ופשעתי לפניך אני וביתי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 overgeneralized",
+   "quote": "the Yom Kippur confession speech is itself the atoning act",
+   "problem": "The page speaks of the bull's 'and he shall atone' specifically.",
+   "fix": "Atonement through words: here, the confession over the bull.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "בכפרת דברים הכתוב מדבר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Why Does the Bull's Location Matter? Nevelah",
+   "problem": "Nothing about a bull's location is on these lines.",
+   "fix": "When is a prohibition transformed into a positive mitzva?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בלאו דנבילה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, wrong disputants",
+   "quote": "Do R. Yehuda and the Rabbis dispute about nevelah",
+   "problem": "The disputants are R. Akiva and R. Yosei HaGelili, not R. Yehuda and the Rabbis, and no bull becoming a carcass is discussed.",
+   "fix": "Rabbi Akiva and Rabbi Yosei HaGelili (continuing from 36a): whether the prohibition of a carcass (R. Yirmeya's answer) or of gleanings, forgotten sheaves and pe'a (Abaye) is a full prohibition or one transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ר\"ע סבר לאו מעליא הוא ורבי יוסי הגלילי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "No rule about doubt, confession location or sacred spaces is on these lines; the whole sentence pair is invented.",
+   "fix": "Rabbi Akiva and Rabbi Yosei HaGelili (continuing from 36a): whether the prohibition of a carcass (R. Yirmeya's answer) or of gleanings, forgotten sheaves and pe'a (Abaye) is a full prohibition or one transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לאו מעליא הוא אביי אמר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Where the bull stands = where it might die",
+   "problem": "The carcass here is the prohibition of eating it (Deuteronomy 14:21), not a bull dying where it stands.",
+   "fix": "Carcass: 'give it to the stranger'; harvest: 'you shall leave them'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בלאו דנבילה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "where the bull stands for confession",
+   "problem": "No dispute about where the bull stands is on the page.",
+   "fix": "Rabbi Akiva and Rabbi Yosei HaGelili (continuing from 36a): whether the prohibition of a carcass (R. Yirmeya's answer) or of gleanings, forgotten sheaves and pe'a (Abaye) is a full prohibition or one transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ר\"ע סבר לאו מעליא הוא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Gemara ties the location dispute to nevelah liability",
+   "problem": "The Gemara's move is Abaye's: the dispute is whether 'you shall leave' speaks from the outset or after the violation.",
+   "fix": "Rabbi Akiva and Rabbi Yosei HaGelili (continuing from 36a): whether the prohibition of a carcass (R. Yirmeya's answer) or of gleanings, forgotten sheaves and pe'a (Abaye) is a full prohibition or one transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "תעזוב מעיקרא משמע"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "nevelah liability differs by zone within the Temple precincts",
+   "problem": "No zones of liability are on the page.",
+   "fix": "Rabbi Akiva and Rabbi Yosei HaGelili (continuing from 36a): whether the prohibition of a carcass (R. Yirmeya's answer) or of gleanings, forgotten sheaves and pe'a (Abaye) is a full prohibition or one transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "תעזוב מעיקרא משמע"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page reports no later practice and no ruling on this dispute.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "תעזוב מעיקרא משמע"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "sacred-zone liability for an animal that dies unslaughtered",
+   "problem": "The dispute is over the type of prohibition, not liability by zone for a dying animal.",
+   "fix": "Rabbi Akiva and Rabbi Yosei HaGelili (continuing from 36a): whether the prohibition of a carcass (R. Yirmeya's answer) or of gleanings, forgotten sheaves and pe'a (Abaye) is a full prohibition or one transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בלאו דנבילה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "R. Yehuda vs Rabbis a dispute",
+   "problem": "Line 1 states R. Yirmeya's answer that R. Akiva and R. Yosei HaGelili disagree about the carcass prohibition.",
+   "fix": "R. Yirmeya's answer: they disagree about the prohibition of a carcass.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ר\"ע סבר לאו"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "nevelah prohibition in the Temple",
+   "problem": "The segment gives the two positions (full prohibition or not); the Temple precincts are not mentioned.",
+   "fix": "R. Akiva: a full prohibition; R. Yosei HaGelili: not a full prohibition.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "מעליא הוא ורבי יוסי הגלילי סבר לאו לאו"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "bull's location",
+   "problem": "This step is Abaye's alternative: all agree the carcass prohibition is full; they disagree about 'you shall leave'.",
+   "fix": "Abaye: all agree about the carcass; the dispute is over 'you shall leave'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דכ\"ע לאו דנבילה לאו"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The dispute is confirmed as concerning nevelah",
+   "problem": "The segment gives Abaye's account of 'you shall leave' (from the outset or now); it confirms nothing about a carcass.",
+   "fix": "R. Akiva: 'leave' applies from the outset; R. Yosei HaGelili: it applies now, after the violation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "יוסי הגלילי סבר השתא משמע"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose tag",
+   "quote": "Temple law",
+   "problem": "The topic is not about Temple law.",
+   "fix": "lav-hanitak-laaseh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בלאו דנבילה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The dispute is tied to nevelah rules: if the bull died before slaughter in the wrong zone, it affects liability.",
+   "problem": "The correction states an invented rule about a bull dying in a zone.",
+   "fix": "Rabbi Akiva and Rabbi Yosei HaGelili (continuing from 36a): whether the prohibition of a carcass (R. Yirmeya's answer) or of gleanings, forgotten sheaves and pe'a (Abaye) is a full prohibition or one transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בלאו דנבילה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "nevelah liability in different Temple zones",
+   "problem": "Invented contrast and wrong disputants.",
+   "fix": "R. Akiva vs R. Yosei HaGelili: full prohibition or prohibition transformed into a positive mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בלאו דנבילה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Nevelah liability in sacred Temple precincts.",
+   "problem": "Question and answer rest on a dispute that is not on the page.",
+   "fix": "Ask what R. Akiva and R. Yosei HaGelili disagree about according to Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "תעזוב מעיקרא משמע"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P3",
+   "quote": "The location dispute is fundamentally about nevelah liability in different Temple zones.",
+   "problem": "No ruling is stated and there is no location dispute; the field should be empty.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לאו מעליא הוא אביי אמר"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Temple zones of sanctity",
+   "problem": "Tells the learner this unit depends on Temple zones, which it never mentions.",
+   "fix": "lav hanitak la'aseh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בלאו דנבילה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "",
+   "problem": "The range ends at line 4, but Abaye's statement runs through the first words of line 6 (segment l04 starts on line 4).",
+   "fix": "startVilnaLine 1, endVilnaLine 6"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page states Rav's ruling and one incident before Rabba, not later generations' practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הלכה כדברי חכמים"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four categories of sin in a specific order, repeated twice - first admitting, then requesting atonement",
+   "problem": "The page names three terms and describes no second recital as a plea for atonement.",
+   "fix": "three categories of sin; the halakha is sins, iniquities, rebellions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "חטאתי ועויתי ופשעתי"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four sin-types, said twice",
+   "problem": "Three types, and nothing about saying them twice.",
+   "fix": "Chatati, aviti, pashati: unwitting, intentional, rebellious.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "חטאתי ועויתי ופשעתי"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The baraita gives the precise text: 'Anna HaShem, chatati, aviti, pashati'",
+   "problem": "The baraita opens with R. Meir's order (aviti, pashati, chatati) against the Sages; it has no Anna HaShem, no four categories, no priesthood and no repeated plea.",
+   "fix": "R. Meir: iniquities, rebellions, sins; the Sages: sins, iniquities, rebellions, with verse proofs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "מתודה עויתי פשעתי וחטאתי"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a fixed formula naming four distinct categories of wrongdoing, recited twice",
+   "problem": "Three categories, one recital described.",
+   "fix": "The halakha follows the Sages' order: sins, iniquities, rebellions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "חטאתי ועויתי ופשעתי"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a specific four-part formula",
+   "problem": "The formula on the page has three terms.",
+   "fix": "a specific order of three terms",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "חטאתי ועויתי ופשעתי"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Baraita gives the confession text: Anna HaShem, chatati aviti pashati lefanecha...",
+   "problem": "This segment gives R. Meir's order aviti, pashati, chatati and the Sages' definitions; no Anna HaShem.",
+   "fix": "Baraita: R. Meir's order is iniquities, rebellions, sins; the Sages define the terms.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "מתודה עויתי פשעתי וחטאתי"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "I and my household and the sons",
+   "problem": "The segment defines rebellions and unwitting sins and objects to R. Meir's order; it says nothing about household or sons of Aaron.",
+   "fix": "Rebellions and sins are defined; why confess unwitting sins after intentional ones?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ומאחר שהתודה על הזדונות ועל המרדים"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Please, HaShem, atone (kapper na)",
+   "problem": "The segment gives the Sages' formula, proofs from David, Solomon and Daniel, and explains Moses' verse; there is no kapper na.",
+   "fix": "Rather: sins, iniquities, rebellions; proofs; Moses asked that intentional sins be treated as unwitting.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "כך היה מתודה חטאתי ועויתי ופשעתי"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "they respond with the Baruch Shem",
+   "problem": "This segment is Rabba bar Shmuel citing Rav that the halakha follows the Sages, and why that needed saying.",
+   "fix": "Rav: the halakha follows the Sages, despite Moses' verse supporting R. Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רבה בר שמואל אמר רב הלכה כדברי"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The explicit Name (Shem HaMeforash) was spoken; the congregation prostrated in response.",
+   "problem": "This segment is the incident of the one who led before Rabba following R. Meir; no Name or prostration.",
+   "fix": "One who led the prayers before Rabba followed R. Meir and defended this from the Torah of Moses.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ההוא דנחית קמיה דרבה ועבד כר\"מ"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose tag",
+   "quote": "Shem HaMeforash",
+   "problem": "The Name is not discussed.",
+   "fix": "confession-order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לפניך אני וביתי"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The fixed formula names four distinct categories",
+   "problem": "Three categories, and no repetition in a plea for atonement is on the page.",
+   "fix": "The formula names three: sins, iniquities, rebellions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "חטאתי ועויתי ופשעתי"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "kapper na + congregation responds Baruch Shem",
+   "problem": "Neither a plea formula nor a congregational response is on the page.",
+   "fix": "Three terms in two orders: R. Meir and the Sages.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "חטאתי ועויתי ופשעתי לפניך אני וביתי"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the four sin categories",
+   "problem": "There are three, and the answer itself lists three.",
+   "fix": "What are the three sin categories, and in what order do the Sages say them?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "חטאתי ועויתי ופשעתי"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "I, my household, and the sons of Aaron' using the explicit Divine Name.",
+   "problem": "The page's ruling is Rav's, that the halakha follows the Sages on the order; the sons of Aaron and the explicit Name are not on the page.",
+   "fix": "Rav: the halakha follows the Sages: sins, then iniquities, then rebellions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הלכה כדברי חכמים"
+   }
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "S3 extraneous",
+   "quote": "Baruch Shem",
+   "problem": "Not on the page.",
+   "fix": "Remove.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לפניך אני וביתי"
+   }
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The baraita expounds a verse about the High Priest's service; no later practice is stated.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בכפרת דברים הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the means of atonement for intentional sins",
+   "problem": "The unit never says which sins the words atone for (and the hint is not a question).",
+   "fix": "Is the bull's 'and he shall atone' by words or by blood?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בכפרת דברים הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the blood atones for impurity, the words atone for sins",
+   "problem": "The page gives no division of blood for impurity and words for sins.",
+   "fix": "The bull's 'and he shall atone' is words: it is said before the slaughter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "משעיר הנעשה בפנים שכפרתו בדמים"
+   }
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the atoning mechanism for deliberate sins, distinct from the blood's atonement for ritual impurity",
+   "problem": "Neither deliberate sins nor impurity is mentioned in this unit; the reasoning given is the verbal analogy and the order of the verse.",
+   "fix": "The baraita proves it by verbal analogy with the scapegoat and because the bull is not yet slaughtered.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בכפרת דברים הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Yom Kippur atonement operates on three distinct tracks",
+   "problem": "The page states no tracks (and the sentence names only two), nor that blood addresses impurity and confession deliberate sin.",
+   "fix": "The bull's 'and he shall atone' refers to atonement by words.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בכפרת דברים הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah about Yom Kippur",
+   "problem": "This is a baraita expounding a Torah verse (Leviticus 16), not a Mishnah.",
+   "fix": "The Sages taught: what does the verse's 'and he shall atone' mean, words or blood?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ת\"ר וכפר בכפרת דברים"
+   }
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The blood of the bull atones for ritual impurity; the verbal confession atones for deliberate sins.",
+   "problem": "This step is the baraita's second proof: the verse says 'and he shall atone' while the bull is not yet slaughtered.",
+   "fix": "Second proof: 'and atone' is said before the bull is slaughtered, so it is by words.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "ואם נפשך לומר הרי הוא אומר והקריב"
+   }
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Both dimensions - sacrificial and verbal - are required for full Yom Kippur atonement.",
+   "problem": "The Gemara here explains why the second proof was needed: one might derive from the inner goat, whose atonement is by blood. It states no such requirement.",
+   "fix": "Why the second proof? Lest one derive from the inner goat, atoning by blood; the bull is not yet slaughtered.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "וכי תימא נילף משעיר"
+   }
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "for deliberate sins, distinct from and necessary alongside the blood's atonement for impurity",
+   "problem": "Deliberate sins, impurity and necessity alongside blood are not on the page.",
+   "fix": "The baraita reads the bull's 'and he shall atone' as verbal confession.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בכפרת דברים הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "essential alongside the sacrifice",
+   "problem": "The baraita is an exposition, not a ruling, and says nothing about being essential alongside the sacrifice.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בכפרת דברים הכתוב מדבר"
+   }
+  },
+  {
+   "id": "F53",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that this 'and he shall atone' comes from the atonement written regarding the inner goat",
+   "problem": "The English belongs to line 60; this line says 'you shall give it and he shall eat it (Deuteronomy 14); but necessarily this is not transformed into a positive mitzva, since'.",
+   "fix": "'you shall give it, and he shall eat it' (Deuteronomy 14); but necessarily this is not transformed into a positive mitzva, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "תתננה ואכלה (דברים יד) ומיהו על כרחך אין זה ניתק לעשה דהא"
+   }
+  },
+  {
+   "id": "F54",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "you shall give it, and he shall eat it' (Deuteronomy 14)",
+   "problem": "The English belongs to line 2; this line says 'let us derive: this \"and he shall atone\" from the atonement written of the inner goat, where it is written'.",
+   "fix": "let us derive: this 'and he shall atone' from the atonement written of the inner goat, where it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "נילף. האי וכפר מכפרה דכתיבא בשעיר הפנימי דכתיב"
+   }
+  },
+  {
+   "id": "F55",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "impossible except after one has already transgressed",
+   "problem": "The Hebrew says giving it to the stranger is impossible after one has transgressed by eating; 'except after' reverses it.",
+   "fix": "giving it to the stranger is impossible after he has transgressed the prohibition of eating, and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "נתינתה לגר אי אפשר לאחר שעבר על לא תעשה של אכילה ועל"
+   }
+  },
+  {
+   "id": "F56",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "Rabbi Akiva holds it is not",
+   "problem": "Here לאו is the noun 'the prohibition' (continued 'is a full one'), not 'not'; with line 6 the English says the opposite of R. Akiva's view.",
+   "fix": "and you shall not eat it.' Rabbi Akiva holds: the prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ולא תאכלוה: רבי עקיבא סבר לאו"
+   }
+  },
+  {
+   "id": "F57",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and therefore he is not lashed for it. And Rabbi Akiva holds",
+   "problem": "The English belongs to line 27; this line quotes Leviticus 19.",
+   "fix": "(Leviticus 19) 'and the gleaning of your harvest you shall not gather'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "(ויקרא יט) ולקט קצירך לא תלקט"
+   }
+  },
+  {
+   "id": "F58",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'and the gleanings of your harvest you shall not gather",
+   "problem": "The English belongs to line 9; this line says 'and therefore he is not lashed for it. And Rabbi Akiva holds'.",
+   "fix": "and therefore he is not lashed for it. And Rabbi Akiva holds:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "ולפיכך אין לוקין עליו: ור\"ע סבר."
+   }
+  },
+  {
+   "id": "F59",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong subject",
+   "quote": "which does carry a burnt-offering",
+   "problem": "ובאה עליו עולה is said of the carcass prohibition (not lashed, and a burnt-offering comes for it), not of the muzzling prohibition.",
+   "fix": "and a burnt-offering comes for it (for the carcass prohibition); and the prohibition of gleanings, forgotten sheaves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דלא דמי ללאו דחסימה ובאה עליו עולה"
+   }
+  },
+  {
+   "id": "F60",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "like an unwitting sin-offering",
+   "problem": "כחטאת שוגג means like an unwitting sin, not a sin-offering.",
+   "fix": "like an unwitting sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "נושא עון ופשע כחטאת שוגג: דקא"
+   }
+  },
+  {
+   "id": "F61",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the bull of the sin-offering that is his, and he shall atone for himself",
+   "problem": "The English belongs to line 54; this line says 'and he shall atone: what is said of his bull, and he shall atone for himself'.",
+   "fix": "'And he shall atone': what is said of his bull, 'and he shall atone for himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "וכפר. מה שאמור בפרו וכפר בעדו"
+   }
+  },
+  {
+   "id": "F62",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And he shall atone - what is stated regarding his own bull",
+   "problem": "The English belongs to line 45; this line says 'the bull of the sin-offering that is his, and he shall atone for himself'.",
+   "fix": "the bull of the sin-offering that is his, and he shall atone for himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "פר החטאת אשר לו וכפר בעדו"
+   }
+  },
+  {
+   "id": "F63",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-036b-l18].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words not in the Hebrew",
+   "quote": "We have sinned, and we have done wrong, we have done evil",
+   "problem": "For Solomon the page prints 'we have sinned (and we have done evil and we have rebelled)'; the English adds 'done wrong' and drops 'rebelled', following the verse in Kings instead.",
+   "fix": "We have sinned (and we have done evil and we have rebelled)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "חטאנו (והרשענו ומרדנו)"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F64",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "",
+   "problem": "The range ends at line 31, but the incident before Rabba (segment l31) runs to the start of line 34.",
+   "fix": "startVilnaLine 6, endVilnaLine 34"
+  },
+  {
+   "id": "F65",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "",
+   "problem": "The range ends at line 43, but the last segment runs to line 45.",
+   "fix": "startVilnaLine 34, endVilnaLine 45"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "relatedSugyot targets on 36a, 36b and 37a: their content is not in the packet",
+  "whether the parenthesized words in the Solomon and Daniel quotations are meant to be deleted"
+ ]
+}

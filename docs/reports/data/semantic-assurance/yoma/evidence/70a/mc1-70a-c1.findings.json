@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-70a-c1",
+ "daf": "70a",
+ "pageReading": "Line 1: end of the teaching begun on 69b: one may not skip from the end of the book to its beginning (Rashi: backward). 2-3: the Mishnah's 'he rolls the scroll'; why all this? So as not to cast aspersions on the scroll. 3-7: 'And on the tenth' of Numbers is by heart; why not roll? Rav Huna son of Rav Yehoshua in the name of Rav Sheshet: a scroll is not rolled in public, honor of the congregation. 7-10: bring another? Rav Huna bar Yehuda: flaw of the first; Reish Lakish: unnecessary blessing. 10-16: objection from Rabbi Yitzchak Nappacha's three scrolls; answer: three men with three scrolls, no flaw, one man with two, flaw. 16-21: eight blessings listed in a baraita, three of them 'by themselves' (Temple, priests, Israel). 22-24: second baraita, the wording of the rest of the prayer, then each person reads from his own scroll to show its appearance. 24-26: 'not because he is not permitted' is obvious? One might apply Reish Lakish's 'one does not pass over the mitzvot'; the mitzvah is 'in the multitude of people'; the Mishnah teaches otherwise. 27-37: Mishnah: linen, gold with offerings (Rabbi Eliezer: two rams and seven lambs; Rabbi Akiva: with the morning tamid, and bull and outer goat with the afternoon tamid), white for the spoon and pan, gold for incense and lamps, own clothes, escort, festive day. 37-43: three questions: Rabbi Akiva's bull, Rabbi Eliezer's bull, sin-offering portions for both. 43-44: Rava: only Rabbi Eliezer of the school of Shmuel or Rabbi Akiva of the Tosefta. 44-46: school of Shmuel: rams and portions, then bull, lambs and goat with the afternoon tamid. 46-47: Tosefta: bull and lambs with the morning tamid from 'besides the morning burnt-offering', then the day's service. 48: catchword; the quotation is unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which The Gemara states as backward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מסוף הספר לתחילתו. למפרע"
+   },
+   "problem": "'Backward' (lemafrea) is Rashi's gloss, not the Gemara's word. The Gemara line gives only the condition, and the topic's other fields credit Rashi.",
+   "fix": "which Rashi explains as backward"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וכל כך למה כדי שלא להוציא לעז על ספר תורה"
+   },
+   "problem": "The lines give a reason for the High Priest's statement; no halachic ruling is stated and nothing says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].finalRuling",
+    "sugyot[2].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehoshua ... Rav Huna son of Rav Huna bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     9
+    ],
+    "quote": "אמר רב הונא בריה דרב יהושע אמר רב ששת לפי שאין גוללין ספר תורה בציבור מפני כבוד ציבור ונייתי אחרינא ונקרי רב הונא בר יהודה אמר משום פגמו של ראשון"
+   },
+   "problem": "The two sages are exchanged through the topic. The one reporting Rav Sheshet is Rav Huna son of Rav Yehoshua; the one who says 'because of the flaw of the first' is Rav Huna bar Yehuda. The summary and page glossary name the latter correctly.",
+   "fix": "'Rav Huna son of Rav Yehoshua' for Rav Sheshet's reporter, and 'Rav Huna bar Yehuda' for the flaw of the first, in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "זה אלי ואנוהו התנאה לפניו במצות"
+   },
+   "problem": "Neither the baraita nor Rashi speaks of doubts or stringency. Rashi cites the verse for beautifying oneself before God with commandments.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "they count as four of the eight ... Which four subjects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ועל המקדש בפני עצמו ועל הכהנים בפני עצמן ועל ישראל בפני עצמן"
+   },
+   "problem": "Only three blessings are listed 'by itself / by themselves': the Temple, the priests and Israel. The quiz answer itself lists three.",
+   "fix": "'they count as three of the eight'; 'Which three subjects'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "not because he is not forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לא מפני שאינו רשאי"
+   },
+   "problem": "'Eino rashai' means he is not permitted. 'Not forbidden' reverses the Mishnah's words and contradicts the other fields of the topic.",
+   "fix": "Why does the Mishnah need to say 'not because he is not permitted'?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "פשיטא מהו דתימא כדריש לקיש"
+   },
+   "problem": "The lines explain why the Mishnah's words are needed. No halachic ruling is stated, and part of the text is Rashi's explanation presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who there explained his words well. In Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "כשרואין אותו קורא פרשה שלישית על פה יהו סבורים שספר"
+   },
+   "problem": "The English does not translate this line; it is the text of Rashi line 42.",
+   "fix": "scroll - when they see him read the third portion by heart, they will think the scroll"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "scroll - when they see him read the third portion by heart, they will think the scroll",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "שפירש שם את דבריו יפה בדרבי"
+   },
+   "problem": "The English does not translate this line; it is the text of Rashi line 3.",
+   "fix": "who there explained his words well. In Rabbi"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "besides the sin-offering of atonement' - we learn from this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "כתיקנה. כמו שאנו אומרין אותן"
+   },
+   "problem": "The English does not translate this line; it is the text of Rashi line 53.",
+   "fix": "In its established form - just as we say them"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "In its established form - just as we say them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "מלבד חטאת הכפורים למדנו"
+   },
+   "problem": "The English does not translate this line; it is the text of Rashi line 9.",
+   "fix": "besides the sin-offering of atonement' - we learn from this"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "when does he perform it? And the same applies also",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "ואנוהו התנאה לפניו במצות לולב"
+   },
+   "problem": "The English does not translate this line; it is the text of Rashi line 33.",
+   "fix": "and I will glorify Him' - beautify yourself before Him with commandments: a beautiful lulav,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and I will glorify Him' - beautify yourself before Him with commandments: a beautiful lulav,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אימת עביד ליה והוא הדין נמי"
+   },
+   "problem": "The English does not translate this line; it is the text of Rashi line 17.",
+   "fix": "when does he perform it? And the same applies also"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-070a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Those offerings were not sacrificed at this point; <b>rather,</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-070a-l28",
+    "quote": "עִם תָּמִיד שֶׁל שַׁחַר הָיוּ קְרֵבִין"
+   },
+   "problem": "The bold 'rather' has no Hebrew word behind it, and the gloss 'those offerings' can be read as including the two rams, while the English beside the Gemara's question (l37) takes Rabbi Akiva's words as the seven lambs.",
+   "fix": "The seven lambs were not sacrificed at this point; rather, (not bold) they were sacrificed with the daily morning offering",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-070a-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the fact that doing do will cause",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-070a-l07",
+    "quote": "מִשּׁוּם בְּרָכָה שֶׁאֵינָהּ צְרִיכָה"
+   },
+   "problem": "Typing error in the shown English: 'doing do' for 'doing so'.",
+   "fix": "the fact that doing so will cause"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Content of the next amud beyond the few context lines.",
+  "Hebrew letters against a printed Vilna page.",
+  "argumentFlow speakers: no step on this page has a speaker field, so speakers were checked in the text and labels.",
+  "Verses were checked from memory; no outside text was opened."
+ ]
+}

@@ -1,0 +1,956 @@
+{
+ "reviewId": "mc1-83b-d2",
+ "daf": "83b",
+ "pageReading": "Lines 1-3: the Gemara asks why Rabba's 'where chullin is possible we fix it' is needed; answer: even on Shabbat, and even for imperforate-pot produce that is only rabbinic tevel. Line 4: one holds tevel more severe, one teruma. 5-15: is this a tannaitic dispute (snake bite baraita, Rabbi vs R. Elazar b. R. Shimon); even Rabbi agrees for grain. 15-21: baraita, bulmos fed honey and sweets, Jonathan only an allusion. 21-24: Abaye, only after food. 24-27: remedies of Shmuel, Rav Huna b. R. Yehoshua, Rav Pappa; R. Yochanan and the fig tree. 27-29: R. Yehuda and R. Yosei with bulmos. 29-37: R. Meir, the innkeeper Kidor, purses, dream, denial, lentils, wife killed; first and last waters. 38-40: Bala. 40-43: five signs of a mad dog; Rav witches, Shmuel evil spirit; 'there is between them' breaks off with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong people and event",
+   "quote": "R. Meir and R. Yehuda's incident with a student who had bulmos",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אחזיה בולמוס לר'"
+   },
+   "problem": "No student appears. The bulmos story is about R. Yehuda and R. Yosei; R. Meir's story is about an innkeeper's name.",
+   "fix": "R. Yehuda and R. Yosei each seized with bulmos on the road; R. Meir and the innkeeper Kidor."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא צריכא בשבת"
+   },
+   "problem": "The questions 'obviously' and the answers on these lines are the anonymous Gemara analyzing Rabba's statement, not Rabba speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation of the case",
+   "quote": "if it is possible to satisfy the person with bulmos using non-forbidden food, that should be tried first before resorting to non-kosher",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "בעציץ שאינו נקוב"
+   },
+   "problem": "The page is about tithing the produce (making it permitted), even on Shabbat, not about substituting other food for non-kosher food.",
+   "fix": "If the untithed produce can be made fit by tithing it, one tithes it first, even on Shabbat."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: invented case",
+   "quote": "non-kosher",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אפשר בחולין פשיטא"
+   },
+   "problem": "These fields recast the passage as choosing available kosher food over non-kosher, or a faster option; the lines discuss only tithing untithed produce on Shabbat.",
+   "fix": "Rewrite around tithing produce (including imperforate-pot produce) on Shabbat before feeding it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אפשר בחולין פשיטא"
+   },
+   "problem": "Nothing on the page states or derives any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument; P3",
+   "quote": "is not obvious, since normal Shabbat tithing is only a lesser rabbinic prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "פשיטא טלטול מדרבנן"
+   },
+   "problem": "The Gemara says that because the Shabbat prohibition is only rabbinic the ruling IS obvious; that is the objection, not the reason it needs stating.",
+   "fix": "Empty finalRuling, or: it would seem obvious since the Shabbat ban is rabbinic; the need is for imperforate-pot produce."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "There are two views (one holds untithed produce more severe, one holds teruma more severe).",
+   "fix": "The two views"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "P16 previous amud content; beyond the page",
+   "quote": "Ben Teima holds untithed produce is more severe, so one tithes it even though separating teruma is forbidden on Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "Ben Teima is named only on 83a, and his view is that one feeds teruma rather than tevel; this line says nothing about tithing on Shabbat.",
+   "fix": "One sage holds untithed produce is the more severe; the other holds teruma is."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "summary",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented dispute",
+   "quote": "Two sages' approaches to",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "The only dispute is whether untithed produce or teruma is the more severe prohibition, not two approaches to treating bulmos.",
+   "fix": "Whether untithed produce or teruma is more severe, and remedies for bulmos"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented dispute",
+   "quote": "one prefers to start with permitted foods; the other goes straight to the most effective remedy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ומר סבר תרומה חמורה"
+   },
+   "problem": "No such dispute is on the page; both views concern which prohibition is more severe.",
+   "fix": "One holds untithed produce is more severe, the other that teruma is."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented dispute",
+   "quote": "is the emergency response logic governed by 'minimize halakhic violations' (start with permitted) or by 'maximize immediate effect'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "The page has no minimize-versus-maximize dispute; the same invention runs through the title and all the learning fields of this topic.",
+   "fix": "The dispute is whether untithed produce or teruma is the more severe prohibition."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented dispute and number",
+   "quote": "reflects three frameworks for halakhic emergencies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ומר סבר תרומה חמורה"
+   },
+   "problem": "There are two views about severity, not three frameworks (and the sentence itself lists only two).",
+   "fix": "Two views on which prohibition is more severe."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: invented framing",
+   "quote": "Priority Order in Bulmos",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "The title and learning fields frame the Tannaim as disputing the order of foods or minimize versus maximize; the page disputes only severity.",
+   "fix": "Rewrite around which is more severe."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "should emergency response minimize violation or maximize effect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "Invented values dispute; same in memoryAnchor, learnerQuestion, coreTension and learningBlocker.",
+   "fix": "The dispute is which prohibition is more severe."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "minimize-violation first vs. maximize-effect first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "Invented frameworks.",
+   "fix": "Untithed produce versus teruma: which is more severe."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "The Tannaim are not disputing whether permitted or forbidden food is offered first.",
+   "fix": "They dispute whether untithed produce or teruma is more severe."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts Rashi",
+   "quote": "lest they be confused with grain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דלא מיחלף בטבל"
+   },
+   "problem": "Rashi says vegetable tithe is rabbinic and is NOT confused with Torah-level tevel; the write-up says vegetable tithe was decreed to avoid confusion with grain.",
+   "fix": "Vegetable tithe is only rabbinic, and vegetables are not mistaken for Torah-level untithed produce; grain could be."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts Rashi",
+   "quote": "were decreed only to avoid confusion with grain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דלא מיחלף בטבל"
+   },
+   "problem": "Rashi says vegetable tithe is not confused with Torah-level tevel; the decree-to-avoid-confusion reason is not on the page.",
+   "fix": "Delete the reason, or: since vegetables are not confused with Torah-level tevel."
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "This requirement was decreed lest one come to confuse vegetables with produce that is untithed by Torah law.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דלא מיחלף בטבל"
+   },
+   "problem": "Rashi gives the opposite point: vegetable tithe is rabbinic and is not confused with Torah-level tevel.",
+   "fix": "Vegetables are not confused with produce untithed by Torah law.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l04].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss beyond the page",
+   "quote": "and therefore one must tithe the fruit although it is prohibited to separate <i>teruma</i> on Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מר סבר טבל חמור"
+   },
+   "problem": "The line states only which is more severe. Ben Teima's consequence is that one feeds teruma rather than tevel; where tithing is possible no one disputes.",
+   "fix": "and therefore one feeds him teruma rather than untithed produce.",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר אביי ל\"ש"
+   },
+   "problem": "The statement that honey restores sight only after eating is Abaye's, not Rabbi Yosei's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר אביי ל\"ש"
+   },
+   "problem": "The step's words are Abaye's statement.",
+   "fix": "Abaye",
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Abaye called it robbery. Later, when Abaye was seized in the city and townsfolk brought him sweets, Rabbi Yehuda joked that he robbed one shepherd while Abaye robbed the whole city",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "א\"ל ר' יוסי קפחת את הרועה"
+   },
+   "problem": "It was Rabbi Yosei, not Abaye, who rebuked R. Yehuda and was later seized in the city.",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; S2 beyond the page",
+   "quote": "shown to fit either view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "נימא ר' אלעזר בר' שמעון היא ולא רבי"
+   },
+   "problem": "The page shows Rabba can fit Rabbi as well as R. Elazar, not ben Teima and the first tanna; this is a derived summary, not a ruling stated in the lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed fact",
+   "quote": "the three rabbis entrusted him with their purses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ר\"מ לא אשלים ליה כיסיה"
+   },
+   "problem": "Only R. Yehuda and R. Yosei entrusted their purses; R. Meir did not.",
+   "fix": "R. Yehuda and R. Yosei entrusted their purses to him; R. Meir did not."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "warning dream",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אתחזי ליה בחלמיה"
+   },
+   "problem": "The dream came to the innkeeper and concerned R. Meir's purse at the grave; it was no warning to the colleagues, and dismissing it cost them nothing.",
+   "fix": "The innkeeper had a dream about the hidden purse; the others told him such dreams have no substance."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added lesson",
+   "quote": "both press the same point: small signs of danger, ignored, escalate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "היינו (דתנן) מים"
+   },
+   "problem": "The Gemara only compares the outcome to the washing teaching; it draws no lesson about ignored warning signs (same lesson in takeaway and finalRuling).",
+   "fix": "The Gemara connects the story to the teaching about first and last washing waters."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added detail",
+   "quote": "wine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "משכוהו ועיילוהו לחנותא"
+   },
+   "problem": "The Hebrew says they drew him into a shop and saw lentils on his mustache; no wine or loosened tongue is on the page or in Rashi.",
+   "fix": "They brought him into a shop and saw lentils on his mustache."
+  },
+  {
+   "id": "F29",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l36].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss beyond the page",
+   "quote": "and gave him wine to drink. After he drank the wine,",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "משכוהו ועיילוהו לחנותא"
+   },
+   "problem": "No wine is mentioned in the Hebrew or in Rashi.",
+   "fix": "Delete the wine gloss.",
+   "doubt": true
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 narrative has no bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אימר דאמרי אנא חששא"
+   },
+   "problem": "The topic is an aggadic story; no halachic ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "an innkeeper served pork to those who skipped the pre-meal washing and kosher meat to those who washed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "פונדק ישראל היה מוכר"
+   },
+   "problem": "The innkeeper story is Rashi's explanation; the cited teaching on the page says only that first waters caused pork to be fed and last waters killed.",
+   "fix": "Say the teaching states that first waters led to pork being fed and last waters to a killing; Rashi supplies the innkeeper story."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "prerequisite must match the page",
+   "quote": "entrusting valuables to a fellow traveler before Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ר\"מ לא אשלים ליה כיסיה"
+   },
+   "problem": "The purses were entrusted to the innkeeper, not to a fellow traveler.",
+   "fix": "entrusting valuables to one's host before Shabbat"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling",
+   "quote": "the healing measures that might violate YK are performed immediately",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "חמשה דברים נאמרו בכלב"
+   },
+   "problem": "The topic's lines give only the signs of a mad dog and why it goes mad; no healing measure or Yom Kippur override is stated (the Mishnah on 83a even forbids the liver-lobe remedy in the first view).",
+   "fix": "A baraita lists five signs of a mad dog; Rav and Shmuel dispute its cause."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "summary",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "danger overrides YK",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "חמשה דברים נאמרו בכלב"
+   },
+   "problem": "Nothing on these lines discusses Yom Kippur or an override; same framing in the title and learning fields.",
+   "fix": "The signs of a mad dog and the cause of its madness"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling",
+   "quote": "The Gemara rules that a rabid dog bite constitutes immediate life-threatening danger, and all healing measures are performed without delay.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "רב אמר נשים כשפניות"
+   },
+   "problem": "The Gemara makes no such ruling here; same claim in ahaMoment, memoryAnchor and takeaway.",
+   "fix": "The Gemara lists the signs and records Rav and Shmuel on the cause."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "רב אמר נשים כשפניות"
+   },
+   "problem": "A Rambam ruling is not on the page.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "bears directly on the halachot of how it may be killed and how its bite is treated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "איכא בינייהו"
+   },
+   "problem": "These lines do not say what the signs or the cause decide; how to kill it appears only on the next amud.",
+   "fix": "The signs identify a mad dog."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 unresolved and analytical",
+   "quote": "A baraita identifies a mad dog by five signs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "finalRuling must be empty: the passage is descriptive and breaks off unresolved.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the homeowner, whether it was pleasant or unpleasant.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "בשבת מקמי אכילת"
+   },
+   "problem": "This English belongs to another line (entry 34).",
+   "fix": "on Shabbat, rather than eating the tevel of a pot"
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "on Shabbat, rather than letting him eat tevel of an unperforated pot,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בעל הבית אם"
+   },
+   "problem": "This English belongs to another line (entry 9).",
+   "fix": "the homeowner, whether it is pleasant or ugly:"
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "permitted things to Jews and feeding them,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לדביתהו. בעליך אמר"
+   },
+   "problem": "This English belongs to entry 46.",
+   "fix": "to his wife: your husband said that you should give us"
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to his wife' - your husband said that you should give us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "לישראל דברים המותרים"
+   },
+   "problem": "This English belongs to entry 42.",
+   "fix": "to Jews permitted things and feeding them,"
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "even Rebbi disagrees,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אפי' רבי מודה"
+   },
+   "problem": "מודה means concedes, the opposite of disagrees.",
+   "fix": "even Rebbi concedes,"
+  },
+  {
+   "id": "F44",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[25].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 link secondary detail",
+   "quote": "",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "כתיב: הכי"
+   },
+   "problem": "The line opens with the end of the comment on the l15 verse but is shown only under l19.",
+   "fix": "Also link yoma-083b-l15."
+  },
+  {
+   "id": "F45",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[36].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 link secondary detail",
+   "quote": "",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "והפקידו אצלו"
+   },
+   "problem": "The line ends with the first word of the lemma דבי שמשי (l33) but is shown only under l29.",
+   "fix": "Also link yoma-083b-l33."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S3",
+   "rule": "S3 same-screen layer mismatch",
+   "quote": "pork-and-handwashing Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "היינו (דתנן) מים"
+   },
+   "problem": "The argument step and coreMove call the same source a baraita.",
+   "fix": "Use one name for the source.",
+   "doubt": true
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "חמשה דברים נאמרו בכלב"
+   },
+   "problem": "These fields frame the passage as a Yom Kippur treatment question; the lines give only signs and cause of a mad dog.",
+   "fix": "The signs of a mad dog and why it goes mad."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Vilna line accuracy beyond the packet; printed page image not available",
+  "Outside sources such as Rambam"
+ ]
+}

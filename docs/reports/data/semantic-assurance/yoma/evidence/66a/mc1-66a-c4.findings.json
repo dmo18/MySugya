@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-66a-c4",
+ "daf": "66a",
+ "pageReading": "Read lines 1-48. Line 1 ends the Sages' statement from 65b (intercalated month goes to the seller). Lines 1-3: the reason works for the goat, not the bull; suggestion: decree for bull due to goat; objection: should it die for a decree? Lines 3-6: also, Reish Lakish says a sin-offering past its year is seen as in a cemetery and grazes. Lines 6-12: rather Rava: decree because of mishap; (learned) no consecrating, valuating, devoting today; animal uprooted, others rot, money and metal to the Dead Sea. Lines 13-17: which mishap; offering, for an animal fit to offer. Lines 17-24: tannaim dispute mishap (two baraitot on Pesach lamb); deflected to Rabbi vs Rabbis; 'and likewise the money' proves it. Lines 24-43: Mishnah: confession over the scapegoat, response to the Name, handing over, all fit but priests fixed practice, R. Yosei on Arsela, ramp due to Babylonians. Lines 43-46: Gemara: priests not mentioned; R. Yirmeya: not R. Yehuda; Abaye: even R. Yehuda. Lines 47-48: baraita on ish (non-priest), iti, breaks off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "דאמר ריש לקיש חטאת שעברה שנתה רואין אותה"
+   },
+   "problem": "Rava and Reish Lakish are exchanged through topic 1: the cemetery and grazing teaching is Reish Lakish's (lines 4-6), and the decree because of a mishap is Rava's (line 7, אמר רבא גזירה משום תקלה).",
+   "fix": "Give the grazing / cemetery statement to Reish Lakish and the decree because of a mishap to Rava."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בתקלה פליגי שמע מינה"
+   },
+   "problem": "The page only concludes that tannaim disagree about a mishap; it states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ותקלה עצמה תנאי היא"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the Gemara says concern for a mishap is a tannaitic dispute.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "one Mishnah follows Rabbi and the other the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ותניא אידך לא יקרב"
+   },
+   "problem": "The two sources are baraitot (תניא חדא, ותניא אידך), not Mishnayot.",
+   "fix": "one baraita follows Rabbi and the other the Rabbis"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "והכהנים והעם העומדים בעזרה"
+   },
+   "problem": "The response to the Explicit Name is the Mishnah's own narrative; Rabbi Yirmeya speaks only in the Gemara.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "אביי אמר אפילו תימא רבי יהודה"
+   },
+   "problem": "The counter that it can even be Rabbi Yehuda is Abaye's, not the Mishnah's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אטו כהנים לאו בכלל עמך ישראל נינהו"
+   },
+   "problem": "Nothing on the page concerns doubts or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "a mishap' - the Gemara will explain below what this mishap is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ואם נתעברה נתעברה למוכר"
+   },
+   "problem": "Line 1 is about the intercalated year and the house not becoming final; the English shown belongs to line 11.",
+   "fix": "'And if it was intercalated, it was intercalated for the seller' - and [the house] does not become finally [the buyer's] until that same day"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "'And if it was intercalated, it was intercalated for the seller'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "תקלה. לקמן מפרש מאי תקלה"
+   },
+   "problem": "Line 11 says the Gemara explains below what the mishap is; the English belongs to line 1.",
+   "fix": "'A mishap' - the Gemara will explain below what this mishap is."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and say to him, 'Take quickly and go, and do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ופלוגתא היא במסכת ערכין"
+   },
+   "problem": "Line 16 refers to the dispute in Arachin 28b; the English belongs to line 52.",
+   "fix": "and this is a matter of dispute in tractate Arachin (28b)."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and this is a matter of dispute in tractate Arachin (28b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "ואומרים לו טול מהר וצא ואל"
+   },
+   "problem": "Line 52 says they would say to it 'take quickly and go'; the English belongs to line 16.",
+   "fix": "and say to him, 'Take quickly and go, and do not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "to one who is pure or was on a distant journey",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "לטמא ושהיה בדרך רחוקה"
+   },
+   "problem": "לטמא means to one who was impure, not pure.",
+   "fix": "to one who was impure or was on a distant journey"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-066a-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording / source label",
+   "quote": "As it was taught in a <i>baraita</i>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דתנן אין מקדישין"
+   },
+   "problem": "The Vilna line prints (דתנן), in parentheses, and Rashi's lemma is דתנן, while the English labels the source a baraita; the pointed segment has neither word.",
+   "fix": "As we learned",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Cross-references to Arachin 28b and daf 41b, and verse numbers, were not verified against outside texts (only the packet was used)."
+ ]
+}

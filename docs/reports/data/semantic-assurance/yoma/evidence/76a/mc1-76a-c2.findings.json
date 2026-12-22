@@ -1,0 +1,318 @@
+{
+ "reviewId": "mc1-76a-c2",
+ "daf": "76a",
+ "pageReading": "Lines 1-5: the 'ish' of the lechem abirim verse is Joshua, for whom manna fell equal to all Israel; 'ish' from 'ish', not from 'vehaish' of Moses. Lines 5-16: students ask R. Shimon ben Yochai why manna did not fall once a year; parable of the king's son; Israel directed their hearts to heaven. Lines 16-17: two more reasons (eaten hot; burden of the road). Lines 18-23: R. Tarfon, R. Yishmael and elders study the manna; R. Elazar HaModa'i says it was sixty cubits; R. Tarfon objects. Lines 24-31: he expounds the Flood's fifteen cubits, above water already level with the mountains. Lines 31-37: good measure is greater; doors against windows, eight windows, sixty cubits. Lines 37-40: baraita of Isi ben Yehuda; Abaye on David's cup of 221 log. Lines 40-41: objection (forty days/one hour, world/Israel), answered: opening from opening. Lines 41-43: five afflictions, Rav Chisda's five verses. Lines 43-45: six in the Mishnah; drinking is in eating (Reish Lakish, tirosh). Lines 45-48: anigron challenge; Rav Acha bar Yaakov's sheikhar; anigron again, answered by intoxication; then dried fig of Keilah, baraita cut off at the foot (line 49 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "R. Tarfon sat with R. Yishmael and the elders and objected to R. Elazar HaModa'i; Abaye is not there.",
+   "fix": "R. Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     22
+    ],
+    "quote": "רבי טרפון ורבי ישמעאל וזקנים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Tarfon",
+   "problem": "The teaching about David's cup holding 221 log is Abaye's, not R. Tarfon's.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "אמר אביי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "what in the Mishnahs gives him that number?",
+   "problem": "R. Elazar HaModa'i derives the number from verses; no Mishnah is involved.",
+   "fix": "what in the verses gives him that number?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "מקרא אני דורש"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "R. Elazar HaModa'i accepts this",
+   "problem": "R. Elazar HaModa'i rejects the idea that the fifteen cubits were measured from each place; he does not accept it.",
+   "fix": "R. Elazar HaModa'i rejects this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "וכי מיא שורי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "Only two further reasons follow the parable (eaten hot, burden of the road), not three.",
+   "fix": "two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דבר אחר מפני משאוי הדרך"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "in the middle of a Mishnah",
+   "problem": "The amud breaks off inside a baraita, not a Mishnah.",
+   "fix": "in the middle of a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "דתניא אכל דבילה קעילית"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice; the proof is still being challenged when the amud ends.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ודילמא דבילה קעילית"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling here and the discussion is cut off unresolved.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ודילמא דבילה קעילית"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "kindness for thousands,' while regarding a punishing measure it",
+   "problem": "Rashi line 1 carries the English of line 18.",
+   "fix": "'This is Joshua' - who ascended with Moses up to the mountain's boundary, as it is stated (Exodus 24),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שעלה עם משה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "'This is Joshua' - who ascended with Moses",
+   "problem": "Rashi line 18 carries the English of line 1.",
+   "fix": "kindness for thousands,' while regarding a punishing measure it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "חסד לאלפים"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "windows. 'And on the tenth' - from the Book of Numbers,",
+   "problem": "Rashi line 22 carries the English of line 37.",
+   "fix": "of punishment it says, 'and the windows of heaven.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "פורענות הוא אומר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "of punishment it says, and the windows of heaven'",
+   "problem": "Rashi line 37 carries the English of line 22.",
+   "fix": "windows. 'And on the tenth' - from the Book of Numbers,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "דחומש הפקודים"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "[brought about] by way of eating. 'Ke'ilit' - the name of a place.",
+   "problem": "Rashi line 29 carries the English of line 46.",
+   "fix": "brought down manna to sixty cubits, since you said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "הורידו מן ששים אמות"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "brought down manna to sixty cubits, since you said",
+   "problem": "Rashi line 46 carries the English of line 29.",
+   "fix": "[brought about] by way of eating. 'Ke'ilit' - the name of a place.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "דרך אכילה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-076a-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "On the same day",
+   "problem": "The bold quotation includes 'On the same day', which the Gemara text does not quote.",
+   "fix": "Unbold 'On the same day'."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers were checked from memory, not against a Bible text.",
+  "Page layout against a printed scan."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-80a-c4",
+ "daf": "80a",
+ "pageReading": "Lines 1-3 (Rabbi, continued from 79b): all measures are an olive's bulk except impurity of foods, where the verse changed wording and the Sages changed the measure; Yom Kippur proves it. 3-7: the YK change is 'lo te'uneh' and a date; from impurity alone one would call it the way of the verse. 7-10: egg's bulk, R. Abbahu citing R. Elazar, food from food, a hen's egg. 10-14: kid, ben pekua, bar yokhani egg (tafasta), small bird egg (unanswered). 14-17: R. Abbahu's own reading, food eaten at once. 17-28: R. Elazar on writing the measure of chelev; small olive rejected by baraita, large olive; increase of offerings. 28-36: R. Yochanan, measures of punishments from Sinai; baraita; others: Yaavetz's court; re-established after being forgotten. 36-40: Rav Yehuda citing Shmuel, not an actual cheekful. 40-46: baraita (Beit Shammai, Beit Hillel, R. Yehuda citing R. Eliezer, R. Yehuda ben Beteira); tight cheekful. 46-47: Rav Hoshaya's objection; reply begins and continues on 80b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two names exchanged)",
+   "quote": "Rav Yehuda cites R. Yehuda ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב יהודה אמר שמואל"
+   },
+   "problem": "Shmuel and R. Yehuda ben Beteira are exchanged through the topic: the 'not an actual cheekful' explanation is Shmuel's (cited by Rav Yehuda), and 'enough for a swallow' in the baraita is R. Yehuda ben Beteira's (lines 42 to 43).",
+   "fix": "Rav Yehuda cites Shmuel for 'not an actual cheekful'; in the baraita R. Yehuda ben Beteira says 'enough for a swallow'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מתקיף לה רב הושעיא"
+   },
+   "problem": "The page states no halachic ruling; Rav Hoshaya's objection is still open where the amud ends.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of an argument",
+   "quote": "Rav Hoshaya objects that Beit Hillel would be the lenient side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+   },
+   "problem": "Rav Hoshaya says the case would be a leniency of Beit Shammai and a stringency of Beit Hillel, so Beit Shammai, not Beit Hillel, would be the lenient side.",
+   "fix": "Rav Hoshaya objects that Beit Hillel would be the stringent side and Beit Shammai the lenient side."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[14].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "והכתיב אלה המצות שאין נביא רשאי"
+   },
+   "problem": "The objection from 'These are the commandments' and its answer are the anonymous Gemara's, not R. Yochanan's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רבי אבהו דידיה אמר"
+   },
+   "problem": "The page gives two readings of the verse (R. Abbahu citing R. Elazar, and R. Abbahu's own); the quiz answer itself lists only two.",
+   "fix": "two readings"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "תפסת מרובה לא תפסת"
+   },
+   "problem": "Nothing on the page states or derives a general rule that doubts are treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's words credited to the Gemara",
+   "quote": "The Gemara states: one could think 'which may be eaten' is the ordinary way to write, like 'which may be drunk' about a drink",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "הוה אמינא אורחא דקרא הוא"
+   },
+   "problem": "The Gemara says only 'it is the way of the verse'; the comparison with 'which may be drunk' is Rashi's (entries 15 to 16).",
+   "fix": "Rashi: one could think 'which may be eaten' is the ordinary way to write, like 'which may be drunk'."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English (two lines exchanged)",
+   "quote": "meaning: and if a court comes and institutes a new halacha,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "שם שינוי הכתוב דאורחיה הוא"
+   },
+   "problem": "The helper English of Rashi 14 and Rashi 46 are exchanged, so each shows the translation of the other line.",
+   "fix": "Rashi 14: 'change of the text there, for it is the ordinary way'. Rashi 46: 'meaning: and if a court comes and institutes a new halacha,'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who eats permitted fat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "האוכל חלב"
+   },
+   "problem": "Chelev is forbidden fat, not permitted fat.",
+   "fix": "'one who eats forbidden fat'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "I am exempt in a sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "אל יכתוב מחוייבני חטאת"
+   },
+   "problem": "מחוייבני means 'I am obligated', the opposite of exempt.",
+   "fix": "should not write 'I am obligated in a sin-offering', but should write"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers in the shown English were checked from memory, not from an outside copy",
+  "Printed layout against a scan"
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-45a-c1",
+ "daf": "45a",
+ "pageReading": "1-3: continues the names of the golds from 44b: resembles paz; shachut spun like thread; sagur closes the shops; parvayim like bulls' blood. 3-5: Rav Ashi: five, each with gold and good gold. 5-7: baraita supports parvayim: every day greenish, today red. 7-9: Mishnah lines on peras and fine incense; 9-11: baraita: extra word fine brings finest of the fine. 11-13: Mishnah, priests ascend on the east of the ramp, since all turns are to the right, to the east. 13-15: Mishnah, today in the middle; Gemara: honor of the High Priest. 15-18: Mishnah on laver, and so on; Gemara: same reason. 18: Mishnah, four arrangements every day. 19-22 Rabbi Yehuda two and three; 22-25 Rabbi Yosei three and four; 25-30 Rabbi Meir four and five. 30-34 verses for the two agreed arrangements. 34-36 Rabbi Yosei's verse for upkeep of the fire. 36-39 Rabbi Yehuda uses it for kindling the alita at the top of the altar; baraita with both views. 39-44 Rabbi Yosei learns the alita as Rabbi Shimon does; Rabbi Yehuda there: fit priest and kelei sharet. 44-45 Rabbi Yehuda: otherwise one might think of a bellows from the ground. 45-46 Rabbi Meir learns limbs and fats from 'and fire'; the Rabbis do not expound the vav. 47-48 the Rabbis return them to the large arrangement; baraita begins and is cut off. 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Ashi says there are six golds, and each one has 'gold' and 'good gold'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רב אשי אמר חמשה הן"
+   },
+   "problem": "Rav Ashi says there are five golds, not six. The page summary says five, so the screen also contradicts itself.",
+   "fix": "Replace \"six\" with \"five\" in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "אלא להביא דקה מן הדקה"
+   },
+   "problem": "Nothing on the page speaks of later generations or accepted practice; the baraita only derives the finest of the fine for today.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah (quoted by the Gemara)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תנו רבנן דקה מה ת\"ל והלא כבר נאמר"
+   },
+   "problem": "The question is part of the baraita opened by \"the Sages taught\", not of the Mishnah.",
+   "fix": "Baraita (the Sages taught)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited; P3",
+   "quote": "The baraita's rule, quoted on lines 8 to 9",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "בכל יום היתה דקה והיום דקה מן הדקה"
+   },
+   "problem": "The words on lines 8 to 9 are the Mishnah line the Gemara quotes; the baraita begins only afterwards with \"the Sages taught\".",
+   "fix": "The Mishnah's rule, quoted on lines 8 to 9: every day the incense was fine, and today it is the finest of the fine."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah (quoted by the Gemara)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מאי טעמא משום כבודו של כהן גדול"
+   },
+   "problem": "\"What is the reason? Because of the honor of the High Priest\" is the Gemara's own question and answer, after the Mishnah quotation closes with \"and so on\".",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מאי טעמא משום כבודו של כהן גדול"
+   },
+   "problem": "The lines give a reason for a Mishnah line. They state no halachic decision, and a reason is not a ruling.",
+   "fix": "Leave empty, or give only the Mishnah's quoted rule: every day a [High] Priest sanctifies his hands and his feet from the laver."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].argumentFlow[1].speaker",
+    "sugyot[5].argumentFlow[1].label",
+    "sugyot[5].argumentFlow[3].speaker",
+    "sugyot[5].argumentFlow[3].label",
+    "sugyot[5].argumentFlow[6].speaker",
+    "sugyot[5].argumentFlow[6].text",
+    "sugyot[5].argumentFlow[6].label",
+    "sugyot[5].argumentFlow[7].text",
+    "sugyot[5].argumentFlow[8].speaker",
+    "sugyot[5].argumentFlow[8].text",
+    "sugyot[5].argumentFlow[8].label",
+    "sugyot[5].argumentFlow[9].speaker",
+    "sugyot[5].argumentFlow[9].text",
+    "sugyot[5].argumentFlow[9].label",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].visualizableElements[0].item",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].visualizableElements[2].item",
+    "sugyot[5].quizSeeds[0].answer",
+    "sugyot[5].quizSeeds[1].question",
+    "sugyot[5].quizSeeds[1].answer",
+    "sugyot[5].quizSeeds[2].question",
+    "sugyot[5].quizSeeds[3].question",
+    "sugyot[5].glossary[0].en",
+    "sugyot[5].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir: two every day and three today",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     26
+    ],
+    "quote": "ואחת שמוסיפין בו ביום דברי רבי יהודה"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Meir are exchanged throughout this topic. Two and three is Rabbi Yehuda (lines 19 to 22), who also uses the verse for kindling the chips and gives the bellows answer (lines 36 to 38, 42, 44 to 45). Four and five, and the limbs and fats from \"and fire\", is Rabbi Meir (lines 25 to 30, 45 to 46). The memoryAnchor and the page summary have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names Rabbi Meir and Rabbi Yehuda in every listed field."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "from where does he derive it' - that it be at the top of the altar,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שדומה לפז. מצהיב כמרגלית"
+   },
+   "problem": "The English belongs to Rashi line 21 (the kindling of the alita), not to this line on the golds.",
+   "fix": "'That resembles paz' - it gleams golden like a gem. 'That is spun like a thread' - since it is soft."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "at the top of the altar' - and the other verse comes for maintaining",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "או ניתנו ולא הספיקו להתעכל"
+   },
+   "problem": "The English belongs to Rashi line 33. This line says that the limbs were placed but did not have time to be consumed.",
+   "fix": "or were placed but did not finish burning."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "'That resembles paz' - it gleams golden like a gem. 'That is spun like a thread' - since it is soft.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "מנא ליה. שתהא בראשו של מזבח"
+   },
+   "problem": "The English belongs to Rashi line 1 (the golds). This line asks from where he derives that it be at the top of the altar.",
+   "fix": "from where does he derive it' - that it be at the top of the altar,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "or were placed but did not finish burning.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "על ראש המזבח. ואידך קרא לקיום"
+   },
+   "problem": "The English belongs to Rashi line 17. This line ends \"at the top of the altar\" and begins the point about the other verse.",
+   "fix": "at the top of the altar' - and the other verse comes for maintaining"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "we would not hear from it that it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "לא שמעינן דפסולה"
+   },
+   "problem": "The Hebrew says pesulah, invalid. The English reverses it.",
+   "fix": "must be at the top of the altar, we would not hear from it that it is invalid"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 325,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: only the packet was available.",
+  "Verse citations were checked from memory, with no Bible text in the packet."
+ ]
+}

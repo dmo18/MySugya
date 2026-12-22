@@ -1,0 +1,348 @@
+{
+ "reviewId": "mc1-70b-c3",
+ "daf": "70b",
+ "pageReading": "Lines 1-4 finish an order begun before this amud: outer goat (Num 29:11), his ram and the people's ram, sin-offering portions, afternoon tamid. Lines 4-6: R. Eliezer's reason, order of writing, Leviticus then Numbers. Lines 7-9: R. Akiva's reason, 'besides the morning burnt-offering', so musafin go with the morning tamid. Lines 9-12: R. Eliezer uses 'besides the sin-offering of atonement' for the shared atonement of the two goats. Lines 12-16: R. Yehuda (one lamb morning, six afternoon) and R. Elazar b. R. Shimon (six and one), both in R. Akiva's name. Lines 16-19: Gemara, two verses, so some here and some there. Lines 19-24: they differ over weakness or negligence. Lines 24-28: all count one ram, like Rabbi in a baraita; R. Elazar b. R. Shimon counts two. Lines 29-32: the Gemara explains 'one' and 'the choice of your vows'; both verses needed. No decision. Lines 32-34: baraita on Lev 16:23, he comes to take out the ladle and fire-pan. Line 35 is the catchword; the sentence is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The services stand in three books, Leviticus and Numbers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "דתורת כהנים והדר עביד דחומש הפקודים"
+   },
+   "problem": "The Gemara names two books, Leviticus and then Numbers. 'Three books' is false and the sentence itself lists only two.",
+   "fix": "The services stand in two books, Leviticus and Numbers."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the outer goat comes before the three rams",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "קודם לאילו ואיל העם"
+   },
+   "problem": "Rashi says the outer goat comes before his ram and the people's ram, which are two rams, not three.",
+   "fix": "the outer goat comes before the two rams"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "These lines do not decide between the three views.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "ורבי עקיבא כדקתני טעמא"
+   },
+   "problem": "This topic sets out two views, R. Eliezer's and R. Akiva's. There is no third view in its lines.",
+   "fix": "These lines do not decide between the two views."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "does three jobs on these lines",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ההוא מיבעי ליה על מה שזה מכפר"
+   },
+   "problem": "The phrase has two uses on these lines: the verse for the outer goat's place, and R. Eliezer's teaching about atonement. The text itself lists only two.",
+   "fix": "does two jobs on these lines"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: R. Eliezer takes the order from the order of writing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דרבי אליעזר עביד כדכתיב"
+   },
+   "problem": "The Gemara only gives the reasons of two disputing views and rules like neither. The field declares a halacha, contradicts the topic's own resolution, and should be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / wrong layer",
+   "quote": "the expositions of the Mishnahs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ומדרשי המקראות"
+   },
+   "problem": "Rashi speaks of the expositions of the verses (mikra'ot), not of Mishnahs.",
+   "fix": "both the order of Scripture and the expositions of the verses"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "there is one individual ram",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "חד איל הוא דציבור"
+   },
+   "problem": "Rashi says it is one ram of the community (the people's ram). 'Individual' is the opposite category.",
+   "fix": "there is one communal ram"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Rabbi; R. Elazar son of R. Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מאי טעמא דרבי דכתיב אחד"
+   },
+   "problem": "The baraita ends on line 28. Lines 29 and 30 are the Gemara asking for and supplying the reason of each view, in Aramaic; neither the baraita nor the two sages speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "למה הוא בא להוציא את הכף ואת המחתה"
+   },
+   "problem": "Nothing in these lines concerns doubt or stringency. The baraita only says why Aaron comes in.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "למה הוא בא להוציא את הכף ואת המחתה"
+   },
+   "problem": "The page says nothing about later practice; the baraita explains a verse about the High Priest's entry.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English does not translate this printed line",
+   "quote": "of Scripture and the expositions of the verses. 'According to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "היא כדתניא לקמן שכל הפרשה נאמרה על הסדר"
+   },
+   "problem": "The English belongs to Rashi line 41. This line says 'as is taught further on, that the entire passage was stated in order'.",
+   "fix": "as is taught further on, that the entire passage was stated in order, etc. 'He performs it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English does not translate this printed line",
+   "quote": "as is taught further on, that the entire passage was stated in order, etc. 'He performs it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הכתוב ומדרשי המקראות"
+   },
+   "problem": "The English belongs to Rashi line 4. This line completes 'the order of Scripture and the expositions of the verses' and opens the next heading.",
+   "fix": "of Scripture and the expositions of the verses. 'According to"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English does not translate this printed line",
+   "quote": "the ram written in the Book of Numbers at all.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "חטאת בתר עבודת היום והדר הוצאת"
+   },
+   "problem": "The English belongs to Rashi line 45. This line says the sin-offering's portions come after the day's service, and then the removal.",
+   "fix": "the sin-offering come after the day's service, and then the removal of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English does not translate this printed line",
+   "quote": "the sin-offering come after the day's service, and then the removal of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "באיל הכתוב בחומש הפקודים כלל"
+   },
+   "problem": "The English belongs to Rashi line 7. This line says 'the ram written in the Book of Numbers at all'.",
+   "fix": "the ram written in the Book of Numbers at all."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English does not translate this printed line",
+   "quote": "everyone, at any rate' - both according to Rabbi Eliezer and according to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בשלמא מלבד עולת הבקר לאו ביום"
+   },
+   "problem": "The English belongs to Rashi line 42. This line says 'besides the morning burnt-offering' is not written of the Day of Atonement.",
+   "fix": "Granted, 'besides the morning burnt-offering' is not written regarding the Day"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English does not translate this printed line",
+   "quote": "Granted, 'besides the morning burnt-offering' is not written regarding the day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "עלמא מיהא בין לר אליעזר בין"
+   },
+   "problem": "The English belongs to Rashi line 13. This line explains 'everyone' as both R. Eliezer and R. Akiva.",
+   "fix": "everyone, at any rate' - both according to Rabbi Eliezer and according to"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-070b-l16].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss, possibly against Rashi",
+   "quote": "is referring to the additional offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "וצריך לקיים זו וזו"
+   },
+   "problem": "The unbolded gloss identifies 'the burnt-offering of the people' in Leviticus 16:24 with the additional offerings. Rashi's account is that Leviticus comes first, so the additional offerings wait until after its service, and he treats the people's ram as the Leviticus ram, not the one in Numbers.",
+   "fix": "Say that the Leviticus services come first, which places additional offerings after them.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 78,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Verse wording and numbers, and the Shevuot reference, were checked from memory only, since no outside source may be opened."
+ ]
+}

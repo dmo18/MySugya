@@ -1,0 +1,354 @@
+{
+ "reviewId": "mc1-60a-c1",
+ "daf": "60a",
+ "pageReading": "Lines 1-3: the reply to the objection cut at the foot of 59b: the lifting of the ash and the priestly garments are two verses that come as one, and such verses do not teach. 3-6: this suits the Rabbis (the garments need storing away) but not R. Dosa (fit for an ordinary priest). 6-9: so the pair is the ash and the heifer whose neck is broken. 9-11: for the one who says two such verses do teach, two exclusions are written, 'and he shall put it' and 'whose neck was broken'. 11-13: the three verses about blood exclude it from notar, misuse and impurity. 13-16: piggul needs no verse, by the mishna that only what has something permitting it is subject to piggul; blood is itself the permitter. 17-25 Mishnah: acts are in order; out of order he has done nothing; goat's blood before bull's is sprinkled again after it; if blood spilled before the inner placings were finished he starts them again with other blood, and so in the Sanctuary and on the golden altar, each being its own atonement; R. Elazar and R. Shimon: he resumes where he stopped. 25-30 baraita: the rule of order; R. Yehuda limits it to white garments inside (Rashi: Holy of Holies), and concedes slaughter and scooping. 30-33: R. Nechemya: white garments inside and outside, not golden garments outside. 33-35: R. Yochanan: both expound one verse, Leviticus 16:34. How each reads it is left for the next amud. 36: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שני כתובין הבאין כאחד"
+   },
+   "problem": "The Hebrew says two verses that come as one, and two exclusions (line 10, תרי מיעוטי). These fields say three, and one speaks of three pairs where the Gemara gives two. The topic's title, step labels and glossary say two, so the screen also contradicts itself. The three verses about blood are correctly three.",
+   "fix": "Write 'two' for the verses that come as one, for the exclusions and for the pairs: 'two verses that come as one', 'two such verses', 'two exclusions', 'The two pairs of verses'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "אלא למ\"ד מלמדין מאי איכא למימר תרי מיעוטי"
+   },
+   "problem": "The page states no halachic ruling here. The topic is purely analytical, and the field turns the Gemara's explanation into a decided halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "ate blood of offerings while his body was pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אם אכל דם קדשים בטומאת הגוף"
+   },
+   "problem": "Rashi speaks of eating blood of offerings while the body is impure. The text says pure, the opposite.",
+   "fix": "or ate blood of offerings while his body was impure"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "but for the slaughter and the scooping he disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "אבל בשחיטה ובחפינה מודה הוא דצורך פנים כפנים דמי"
+   },
+   "problem": "Rashi says R. Yehuda concedes that the order is indispensable for the slaughter and the scooping. 'Disagrees' reverses this.",
+   "fix": "but for the slaughter and the scooping he concedes, since what is needed for the inside is like the inside"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1, wrong source named",
+   "quote": "R. Yochanan names the Mishnah both expounded",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ושניהם מקרא אחד דרשו והיתה זאת לכם"
+   },
+   "problem": "R. Yochanan says both expounded one verse (Leviticus 16:34), not a Mishnah.",
+   "fix": "R. Yochanan names the verse both expounded"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "כפרה בפני עצמן לפיכך כפרה שנגמרה נגמרה"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page speaks of later practice. The dispute over spilled blood is also left undecided here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is permitted to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "שכל זמן שלא נזרק אסור באכילה"
+   },
+   "problem": "Rashi says that until the blood is thrown the meat is forbidden to eat. The English says permitted.",
+   "fix": "since as long as the blood has not been tossed it is forbidden to eat,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the taking out of the ladle and the fire-pan; they do not hold it back so as to disqualify it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "והקטיר החלב לריח ניחוח חייבין"
+   },
+   "problem": "The English belongs to Rashi line 50, not to this line.",
+   "fix": "'and he shall burn the fat as a pleasing aroma' - one is liable"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and he shall burn the fat as a pleasing aroma",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "הוצאת כף ומחתה אין מעכבין עליו לפסול"
+   },
+   "problem": "The English belongs to Rashi line 25, not to this line.",
+   "fix": "the taking out of the ladle and the fire-pan; they do not hold it back so as to disqualify it. 'Once a year' -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of the remainder [of the blood], and all the placings of the curtain and of the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "שנגמרה נגמרה ממקום שפסק"
+   },
+   "problem": "The English belongs to Rashi line 46, not to this line.",
+   "fix": "that was completed is completed. 'From the place where he stopped' -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that was completed is completed. 'From the place where he stopped' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "שירים וכל מתנות הפרוכת ומזבח"
+   },
+   "problem": "The English belongs to Rashi line 41, not to this line.",
+   "fix": "of the remainder [of the blood], and all the placings of the curtain and of the altar"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-060a-l25].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, added gloss contradicts Rashi",
+   "quote": "<b>inside</b> the Sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     47
+    ],
+    "quote": "לפני ולפנים בבגדי לבן מבחוץ"
+   },
+   "problem": "Rashi explains R. Yehuda's 'inside' as the Holy of Holies and counts the placings on the curtain and golden altar, which are in the Sanctuary, as 'outside'. The gloss 'inside the Sanctuary' puts those placings on the wrong side of R. Yehuda's line and disagrees with the write-up.",
+   "fix": "<b>inside</b> the Holy of Holies",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "wording, order of names",
+   "quote": "R. Shimon and R. Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "רבי אלעזר ור\"ש אומרים"
+   },
+   "problem": "The Mishnah names R. Elazar first and then R. Shimon, as do the page summary and the shown English. Both hold the same view, so only the order is wrong.",
+   "fix": "R. Elazar and R. Shimon",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-060a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words not in the Hebrew",
+   "quote": "<b>but according to the one who says that two verses that come as one</b> do <b>teach</b>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אלא למ\"ד מלמדין"
+   },
+   "problem": "The bold marks 'that two verses that come as one' as translated words, but the Hebrew has only 'the one who says they teach'. The sense is right.",
+   "fix": "<b>but according to the one who says</b> that two verses that come as one do <b>teach</b>"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-060a-l30].en"
+   ],
+   "severity": "S3",
+   "rule": "loose gloss",
+   "quote": "<b>whether inside or outside</b> the Sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מבפנים לפני ולפנים"
+   },
+   "problem": "Same gloss as in the previous segment. By Rashi, 'inside' here is the Holy of Holies. R. Nechemya includes both sides, so his view is not changed.",
+   "fix": "whether inside the Holy of Holies or outside it",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-060a-l25].layout"
+   ],
+   "severity": "S3",
+   "rule": "punctuation",
+   "quote": "תָּנוּ: רַבָּנַן",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "ת\"ר כל מעשה"
+   },
+   "problem": "The colon in the pointed text stands after תנו and splits the formula תנו רבנן; it belongs after רבנן.",
+   "fix": "תָּנוּ רַבָּנַן: כׇּל מַעֲשֵׂה"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 294,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna or another edition: only the packet was read.",
+  "Verse numbers and verse wording were checked from memory, since no Bible text is in the packet."
+ ]
+}

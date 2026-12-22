@@ -1,0 +1,361 @@
+{
+ "reviewId": "mc1-58a-c1",
+ "daf": "58a",
+ "pageReading": "Lines 1-6: R. Yonatan (continuing the baraita from the foot of 57b) says each blood is used by itself. R. Yoshiya objects from 'once'. R. Yonatan answers from 'of the blood of the bull and of the blood of the goat'; 'once' means one and not two from each blood. Lines 6-10: another baraita reads the same verse as mixing the bloods, from 'once'; the Gemara says this unattributed baraita follows R. Yoshiya. No decision is stated.\nLines 10-20: on the Mishnah's 'he put the full into the empty', Rami bar Chama asks Rav Chisda about a basin within a basin at the receiving of blood: does a kind interpose before its own kind? Rav Chisda cites the Mishnah as meaning a full basin set in an empty one. No, it was poured. But pouring was already taught in the first clause; the second is to mix very well. Come and hear: standing on a vessel or a fellow's foot is invalid; a foot is different, since he cannot nullify it. The first version stays unanswered. Lines 20-24: some say he asked if this is a manner of service; the school of R. Yishmael: two vessels and one service.\nLines 24-30: Rami bar Chama asks Rav Chisda about bast in the basin, a different kind: it is porous so does not interpose, or no difference? Answer from Parah: he pours off until he reaches the sponge. Water is different, being thin (Rashi: blood is thick). Some say he resolved it: blood valid (Rashi: thin), a handful invalid. Line 31 is the catchword of the next Mishnah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רמי בר חמא מרב חסדא"
+   },
+   "problem": "Rami bar Chama asks Rav Chisda, and Rav Chisda is the one who answers 'you have learned it'. Rabbi Yishmael is not the person asked; only his school is quoted later (line 22).",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "school of Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דתנא דבי רבי ישמעאל"
+   },
+   "problem": "The teaching on 'all the vessels of service' is from the school of Rabbi Yishmael, not of Rav Chisda. The teaching Rashi cites on the floor (Rashi 9 to 10) is also from the school of Rabbi Yishmael.",
+   "fix": "school of Rabbi Yishmael"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the unattributed Mishnah, which follows Rabbi Yoshiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     10
+    ],
+    "quote": "תניא אידך"
+   },
+   "problem": "The unattributed text that follows Rabbi Yoshiya is another baraita, not a Mishnah.",
+   "fix": "the unattributed baraita, which follows Rabbi Yoshiya"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "because the Mishnah says 'once'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תלמוד לומר אחת"
+   },
+   "problem": "'Once' is a word of the verse; the baraita says 'the verse states'. No Mishnah says it here.",
+   "fix": "because the verse says 'once'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "הושיב מזרק מלא לתוך מזרק ריקן"
+   },
+   "problem": "Nothing on these lines states or derives a rule that doubts are treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "איכא דאמרי הכי בעי מיניה"
+   },
+   "problem": "The lines report two versions of a question and state no halachic ruling; the field presents the takeaway as the halacha, while the first version is left unanswered.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three reports of the answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "איכא דאמרי הכי פשט ליה"
+   },
+   "problem": "There are two reports: the sponge proof, and the 'some say' answer. The sentence itself lists only two.",
+   "fix": "There are two reports of the answer"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in the three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "איכא דאמרי הכי פשט ליה"
+   },
+   "problem": "There are two versions, and the sentence itself lists two.",
+   "fix": "in the two versions"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "בדם כשר בקומץ פסול"
+   },
+   "problem": "The answer separates two cases, blood and a handful.",
+   "fix": "separates two cases"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לא חייץ או דילמא"
+   },
+   "problem": "The question has two sides: it does not interpose, or there is no difference. The quiz answer gives two.",
+   "fix": "What are the two sides"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so the water absorbed in a sponge is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "מים שבספוג פסולין"
+   },
+   "problem": "Rashi says the water in the sponge is invalid, because the water must touch the vessel.",
+   "fix": "so the water absorbed in a sponge is invalid"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "The water in the sponge is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "מים שבספוג פסולין"
+   },
+   "problem": "The Hebrew says the water in the sponge is invalid (פסולין).",
+   "fix": "the vessel. The water in the sponge is invalid, because 'living [water] into"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "in the vernacular, and just as we say in Mo'ed Katan (11b):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אינו אוחז במזרק שהדם בו"
+   },
+   "problem": "This English does not translate Rashi line 3; it belongs to Rashi line 37. The two lines' English is exchanged.",
+   "fix": "is not holding the basin that the blood is actually in. 'Does this not mean he set a full basin inside"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "is not holding the basin that the blood is actually in. 'Does this not mean he set a full basin inside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "וכדאמרינן במועד קטן"
+   },
+   "problem": "This English does not translate Rashi line 37; it belongs to Rashi line 3. The two lines' English is exchanged.",
+   "fix": "in the vernacular, and just as we say in Mo'ed Katan (11b):"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "'he pours off and finishes in his usual way.' This shows that a sponge does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "רצפה לא יהא דבר חוצץ"
+   },
+   "problem": "This English does not translate Rashi line 13; it belongs to Rashi line 38. The two lines' English is exchanged.",
+   "fix": "with the floor nothing may interpose between him and"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "with the floor nothing may interpose between him and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "זולף וגומר כדרכו אלמא ספוג לא"
+   },
+   "problem": "This English does not translate Rashi line 38; it belongs to Rashi line 13. The two lines' English is exchanged.",
+   "fix": "'he pours off and finishes in his usual way.' This shows that a sponge does not"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-058a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P10 (possibly S2)",
+   "quote": "<b>He sprinkles</b> from the water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "זולף וגומר את כל המים אשר בשוקת"
+   },
+   "problem": "Rashi explains זולף as drawing off and emptying the trough's water into a flask, not sprinkling. The write-up's 'pours off gradually' is right, and the shown English differs from it.",
+   "fix": "He pours off the water and continues until he reaches the sponge",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 442,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "No argumentFlow step on this page has a speaker field, so speakers were checked in labels and texts only.",
+  "The shown English of yoma-058a-l29 says the handful consists of dough. The page does not say what it consists of, so this could not be judged from the packet.",
+  "Rashi 36: the old French gloss and the phrase before it were checked only for general sense.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

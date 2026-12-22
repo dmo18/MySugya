@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-66b-c3",
+ "daf": "66b",
+ "pageReading": "Lines 1-2: end of the baraita begun on 66a (designated; even on Shabbat; even in impurity; man qualifies a non-priest). 2-3: non-priest obvious? atonement is written. 3-7: even on Shabbat, Rav Sheshet: a sick goat is carried; not like Rabbi Natan (living carries itself)? even R. Natan: sick differs. 8-9: Rafram. 10-12: even impurity, Rav Sheshet: impure sender enters the courtyard. 12-20: R. Eliezer evades three questions; the Sages rule. 20-27: further questions. 27-29: reason. 29-33: wise woman. 33-37: Rav and Levi, unattributed accounts. 37-41: Rav Yehuda on Levi, Ravina, objection, answer (speaker unnamed). 41-44: Rabba bar bar Chana; baraita R. Yehuda and R. Yosei. 44-45: take and go. 45-46: Mishnah, notables, first booth, ten booths, cut off; 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan says that if the goat was sick, he carries it on his shoulder",
+   "problem": "Rav Sheshet and Rabbi Natan are exchanged throughout topic 1. Rav Sheshet gives both cases (sick goat, impure sender); Rabbi Natan is the one who says a living being carries itself.",
+   "fix": "Attribute both rulings to Rav Sheshet and 'a living being carries itself' to Rabbi Natan in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמר רב ששת לומר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ואין עירוב והוצאה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "the forms of worship were equally permitted",
+   "problem": "Rashi says the forms of worship were equally forbidden, the opposite.",
+   "fix": "the forms of worship were equally forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "עבודותיו שוות לאיסור"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Rabbi Yehuda and Rabbi Yosei",
+   "problem": "The first statement (and the reason from hatred) is Rabba bar bar Chana's, not the baraita's.",
+   "fix": "Rabba bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר רבה בר בר חנה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The unit is a narrative identification of who the people were; the page states no ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "לא בבליים היו אלא אלכסנדריים היו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita",
+   "problem": "The words are the opening of the Mishnah, not a baraita.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "מתני' מיקירי ירושלים היו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "their question with anything he had not heard from his own teacher.",
+   "problem": "This English does not translate the line, which says 'iti' means it is sent in its time and season, even on Shabbat and in impurity.",
+   "fix": "in its time and its season it shall be sent away, and it shall not pass, even on Shabbat and in impurity; and below",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בעתו ובמועדו ישתלח"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in its time and its season it shall be sent away",
+   "problem": "This English belongs to another line; the Hebrew says he had not heard from his teacher what they asked.",
+   "fix": "their question with anything he had not heard from his own teacher.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "מה שלא שמע מפי רבו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Catchword: 'Ninety'",
+   "problem": "The line is a comment on 'but about so-and-so' (perhaps about Absalom), not the catchword.",
+   "fix": "'But regarding so-and-so' - perhaps about Absalom",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "שמא על אבשלום"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "perhaps about Absalom",
+   "problem": "The line is only the catchword 'Ninety'.",
+   "fix": "Catchword: 'Ninety'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "תשעים"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "for which one is exempt to death",
+   "problem": "The Hebrew says one is liable to death for these services, not exempt.",
+   "fix": "for which one is liable to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "שחייבין עליהן לע\"ז מיתה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Mishnah gives three facts",
+   "problem": "Only two facts follow (the escort to the first booth, ten booths to the cliff).",
+   "fix": "The Mishnah gives two facts"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].quizSeeds[0].sourceRefs[0].vilnaLine",
+    "sugyot[1].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "19",
+   "problem": "The Sages' words that he goes down and kills it stand on line 20; the refs stop at line 19 (inside the right segment).",
+   "fix": "Cite line 20."
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].quizSeeds[1].sourceRefs[0].vilnaLine",
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "43",
+   "problem": "Rabbi Yosei's reply stands on line 44, not 43 (same segment).",
+   "fix": "Cite line 44."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-066b-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "Unnamed speaker in shown English",
+   "quote": "Ravina answered them",
+   "problem": "The Hebrew names no speaker for the reply.",
+   "fix": "The reply: ",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed Vilna letters against an external edition",
+  "Rambam ruling (not on page)",
+  "Verse citations checked from memory, not from a verse text in the packet"
+ ]
+}

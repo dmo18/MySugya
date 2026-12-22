@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-74a-c1",
+ "daf": "74a",
+ "pageReading": "Lines 1-2: end of Reish Lakish's statement from 73b, 'and according to Rabbi Akiva, who said a person prohibits himself with any amount'. Lines 2-3: suggestion that since there is a permission by Torah law the oath offering takes effect. Lines 4-5: objection from the oath of testimony, which applies only to those fit to testify; whom does it exclude? Line 6: Rav Pappa, a king. Lines 6-7: Rav Acha bar Yaakov, a dice player. Lines 7-9: he is fit by Torah law and only the Rabbis disqualified him, yet no oath takes effect on him. Lines 10-11: testimony differs, 'if he does not tell', and he is not one who can tell at all. Lines 11-15: does a text that teaches karet never teach 'forbidden'? A baraita says 'forbidden' of all and karet only of eating, drinking and labor. Lines 15-18: first answer, 'forbidden' is said of a half-measure, a full measure has karet, and only for those three. Lines 19-22: second answer, 'forbidden' is about the rest, as Rabba and Rav Yosef taught in the other books of the school of Rav: bathing, anointing, shoes and marital relations from shabbaton, rest. Lines 22-27: the half-measure dispute itself; Rabbi Yochanan forbids by Torah law since it is fit to combine, Reish Lakish permits by Torah law since the Torah said eating and there is none. Lines 27-31: Rabbi Yochanan objects from a baraita that includes a koy and a half-measure in the warning from 'all fat'; reply: rabbinic, and the verse is a mere support. Lines 31-34: support for the reply, a koy is a doubt and no verse is needed for a doubt; rejected, 'they hold', and the sentence is cut off. Line 35 is the catchword. The dispute is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "permits himself any amount",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אוסר עצמו בכל שהוא"
+   },
+   "problem": "Rashi says that one who swears 'I will not eat' without specifying prohibits himself with any amount. The sentence says the opposite and contradicts the line before it.",
+   "fix": "prohibits himself with any amount"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the Sages obligated him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ר' עקיבא מחייב וחכמים פוטרים"
+   },
+   "problem": "Rashi says Rabbi Akiva holds him liable and the Sages exempt him. The step makes both sides obligate him.",
+   "fix": "the Sages exempt him"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רב פפא אמר למעוטי מלך"
+   },
+   "problem": "'To exclude a king' is said by Rav Pappa, as the step's own label says. Rav Acha bar Yaakov says the dice player.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "והאי לאו בר הגדה הוא כלל"
+   },
+   "problem": "Nothing on the page speaks of later practice; the Gemara only distinguishes testimony by its verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     19
+    ],
+    "quote": "ואב\"א כי קתני אסור אשארא"
+   },
+   "problem": "The Gemara gives two answers: 'this is what it says' (line 15) and 'if you wish, say' (line 19). These fields say three, against the title, the summary and their own lists of two.",
+   "fix": "two (two answers; two possible references)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "with the Mishnah as a mere support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "מדרבנן וקרא אסמכתא בעלמא"
+   },
+   "problem": "The mere support is the verse ('all fat'), not a Mishnah.",
+   "fix": "with the verse as a mere support"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ריש לקיש אמר מותר מן התורה"
+   },
+   "problem": "The page states no halachic conclusion. The dispute is left undecided and the amud ends mid sentence, as learning.resolution says, so this field must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and a half-measure, which carries no punishment, from where do we know it carries a warning? 'The verse teaches,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אוכל סתם אוסר עצמו בכל שהוא"
+   },
+   "problem": "This is the English of Rashi line 53. Line 2 speaks of one who swears without specifying and binds himself to any amount.",
+   "fix": "eat' without specifying binds himself to any amount at all, for so we learned: one who swears, 'I will not eat,' and then eats"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "eat' without specifying binds himself to any amount at all, for so we learned: one who swears, 'I will not eat,' and then eats",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "וחצי שיעור שאינו בעונש מניין שהוא באזהרה"
+   },
+   "problem": "This is the English of Rashi line 2. Line 53 asks from where we know that a half-measure, which carries no punishment, carries a warning.",
+   "fix": "and a half-measure, which carries no punishment, from where do we know it carries a warning? 'The verse teaches,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "teach \"permitted\"'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "תני אסור"
+   },
+   "problem": "The Hebrew word is 'forbidden', not 'permitted'.",
+   "fix": "teach \"forbidden\"'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it teaches 'permitted.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דליכא כרת תנא אסור"
+   },
+   "problem": "Rashi says the mishna teaches 'forbidden' because of bathing and anointing, which have no karet. The English says the opposite.",
+   "fix": "it teaches 'forbidden.'"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-074a-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "verse citation",
+   "quote": "(Leviticus 16:31)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "שבתון הוא לכם ועניתם"
+   },
+   "problem": "Rashi quotes the verse with the masculine 'hu', the wording of Leviticus 23:32; Leviticus 16:31 has 'hi'. Both verses contain shabbaton about affliction, so the meaning is unchanged.",
+   "fix": "(Leviticus 23:32), or cite both verses",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 455,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Rashi's references to other tractates (Shevuot, Makkot, Sanhedrin, Bava Kamma): those texts are not in the packet."
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-46a-c6",
+ "daf": "46a",
+ "pageReading": "L1: end of the argument that both wordings are needed (from this side and that side one might say no). L1-5: R. Elazar for bar Kappara: R. Meir said leftover olah limbs get their own arrangement, even on Shabbat. L5-9: challenge from 'four arrangements every day'; R. Avin: only for disqualified limbs, and only if fire took hold; another version: valid and disqualified alike need that. L10-15: challenge from 'today five'; Rav Acha bar Yaakov: needed for a midweek Yom Kippur. L15-16: Rava objects from 'every day'; difficult. L16-17: Rav Huna disagrees: beginning overrides, end does not. L18-22: Rav Chisda: overrides Shabbat not impurity; Rava: the reverse. L22-26: Abaye objects to both from 'in its season'. L26-27: reply begins, cut off; L28 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (reversed term)",
+   "quote": "Rav Huna's view agrees with this",
+   "problem": "The Gemara says Rav Huna disagrees (peliga), not agrees; the step's own label and Rashi summary say the opposite.",
+   "fix": "Rav Huna's view disagrees with this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ופליגא דרב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "And Rav Huna's view agrees",
+   "problem": "Rashi's lemma means Rav Huna disagrees.",
+   "fix": "And Rav Huna's view disagrees - with bar Kappara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "ופליגא דרב הונא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "an arrangement on Yom Kippur. Every day",
+   "problem": "The English belongs to another line; this line says the Gemara further challenges him on 'even on Shabbat', a separate difficulty.",
+   "fix": "to challenge him further on 'even on Shabbat,' as a separate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "פריך ליה תו אפילו בשבת פירכא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "to challenge him further on 'even on Shabbat,' as a separate",
+   "problem": "The English belongs to another line; this line reads 'an arrangement on Yom Kippur. Every day: there were four'.",
+   "fix": "an arrangement on Yom Kippur. Every day - 'there were four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "מערכה ביוה\"כ: בכל יום"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "'its beginning' means the burning of the fats",
+   "problem": "The English belongs to another line; this line says 'arrangements' is what we learned, and even Shabbat is implied.",
+   "fix": "arrangements' is what we learned, and even Shabbat is implied.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "מערכות תנן ואפילו שבת במשמע"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "arrangements' is what we learned, and even Shabbat is implied",
+   "problem": "The English belongs to another line; this line gives the other version: the beginning is the burning of the fats, the end is...",
+   "fix": "version: 'its beginning' means the burning of the fats, and 'its end' means",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "אחרינא תחילתו הקטר חלבים סופו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The step is the Gemara returning to Rav Huna's statement; Rava does not speak here.",
+   "fix": "Gemara, citing Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "גופא אמר רב הונא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "problem": "The two views on this step are Rav Chisda's and Rava's; Rav Acha bar Yaakov does not speak.",
+   "fix": "Rav Chisda and Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "רב חסדא אמר דוחה את השבת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three views of the end of the daily offering",
+   "problem": "There are two views (Rav Chisda, Rava) about two things (Shabbat, impurity), not three; the correction also says 'one of the three'.",
+   "fix": "'the two views' and 'overrides one of the two'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ואינו דוחה את השבת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations",
+   "problem": "Rashi gives two explanations (the first and another version), and the text itself describes only two.",
+   "fix": "Rashi gives two explanations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לישנא אחרינא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "Nothing on the page speaks of later practice; the discussion is cut off mid-reply.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לדידי לא קשיא סופו כתחילתו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved discussion",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling and the dispute is unresolved at the foot of the amud.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לדידי לא קשיא סופו כתחילתו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l19].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 names; S1 wrong speaker",
+   "quote": "And Rabba said:",
+   "problem": "The Hebrew names Rava, not Rabba.",
+   "fix": "And Rava said:",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046a-l19",
+    "quote": "(וְרָבָא) אָמַר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l22].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 names; S1 wrong speaker",
+   "quote": "Abaye said to</b> Rabba",
+   "problem": "The Hebrew says Abaye spoke to Rava, not Rabba.",
+   "fix": "Abaye said to Rava",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046a-l22",
+    "quote": "אַבָּיֵי\n(לְרָבָא)"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l26].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 names; S1 wrong speaker",
+   "quote": "Rabba <b>said to him",
+   "problem": "The one replying to Abaye is Rava (the name on lines 21 and 23); Rabba is a different sage.",
+   "fix": "Rava said to him",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046a-l26",
+    "quote": "אֲמַר לֵיהּ"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Sefaria English gloss details that rest on outside sources (for example the slaughter and sprinkling gloss beyond Rashi)",
+  "relatedSugyot target on 45b, which is not in the packet"
+ ]
+}

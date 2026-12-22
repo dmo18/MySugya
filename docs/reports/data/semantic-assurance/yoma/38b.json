@@ -1,0 +1,158 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "yoma",
+ "daf": "38b",
+ "candidateFingerprint": "a1c99a433c8ef4067ae9ee31ccb48cd96b7143cbc9e892887d8870c903205a2c",
+ "layerFingerprints": {
+  "writeup": "e4fd45b0ce46db80c256776d08ceca12b48b0a23e5755be8538b621ee4bd6b63",
+  "rashiEn": "c8741af90559a5a731fcdeba445cc1e0f969b34417911ff51fb4fc78f62ae732",
+  "rashiLink": "5da9240538500d9f7f82de49f94b76246de4072e7a85391f21614be849400d4c",
+  "segmentEn": "2e27834ae482056ba75b0a2bf7b3dd34e7874c0168c899e10e2a4d1283f6b088",
+  "layout": "397f179f98e679b4dc770a75e19e6eb24e2f52f9e20a54e0c008f3dff655e740",
+  "rashiHe": "b39528662b0a108150a0cf7de3900f937e6a065a4ab844fcc7c28aef99804747"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-38b-d1",
+   "contextId": "a6f967c4acda3984d",
+   "role": "discovery",
+   "candidateFingerprint": "0bdc58233c2ee94ad5570b08f8149337897d70f4229c47e779d59b4e15cd2937",
+   "reviewerModel": "opus",
+   "agentId": "a6f967c4acda3984d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 20,
+    "S2": 14,
+    "S3": 6
+   },
+   "evidence": {
+    "findings": "a63b5889bac0d247c5bbed3c3068c9a65d5abd1a009fa627d5328b09432eead1",
+    "handback": "4633a46dc42fd591337ec57828a85df48431a01ebf0e861386597bb5a31d4145",
+    "key": "dfa1381aeb6649b27c23e60acbe6ee3e54ffb9720f733284b6c98c452b1b7146"
+   }
+  },
+  {
+   "reviewId": "mc1-38b-d2",
+   "contextId": "a429faeebaf1795eb",
+   "role": "discovery",
+   "candidateFingerprint": "0bdc58233c2ee94ad5570b08f8149337897d70f4229c47e779d59b4e15cd2937",
+   "reviewerModel": "sonnet",
+   "agentId": "a429faeebaf1795eb",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 18,
+    "S2": 13,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "0b6893115faeebd0bff6109d3e39cb0c8cbb73f2b9ae2603d4cbdc5a69bc1e4b",
+    "handback": "82661aa9e0704955ea106424ea9a9cb76c356039a8e741f6cf55d534b994c6a8",
+    "key": "9df4b5a482e966e19ac3b4057a72922dde9a7e6ea36160bf2a2ce1096e7e254c"
+   }
+  },
+  {
+   "reviewId": "mc1-38b-c1",
+   "contextId": "aab9f676ef61bd94b",
+   "role": "confirmation",
+   "candidateFingerprint": "a1c99a433c8ef4067ae9ee31ccb48cd96b7143cbc9e892887d8870c903205a2c",
+   "reviewerModel": "opus",
+   "agentId": "aab9f676ef61bd94b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F16"
+    ]
+   },
+   "evidence": {
+    "findings": "d902a302f012ef5f6b365199b5bd08328a1cd764bcb2ceadcf44c6c60ac661bf",
+    "handback": "93cb85c77064fcd09dad345d79568cd6a5f55167ea1447b6e4a397f443c8cd58",
+    "key": "61cbd0c54e33e1fbd365876d95f0c90d2798d0070d4cb87858e18d2330d305a9"
+   }
+  },
+  {
+   "reviewId": "mc1-38b-c2",
+   "contextId": "abebbf1a5fa9b93ed",
+   "role": "confirmation",
+   "candidateFingerprint": "a1c99a433c8ef4067ae9ee31ccb48cd96b7143cbc9e892887d8870c903205a2c",
+   "reviewerModel": "sonnet",
+   "agentId": "abebbf1a5fa9b93ed",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "05adb50dca5844e5cfb4e5cf7c1dabecd0bae453b3d6ee8a097e5bb7b758de4f",
+    "handback": "d40f2346f6cf5aff3bdbc88b4a28a56f41fca049077e65b48b2adc777994b60a",
+    "key": "85565fb4c4a2dcaa9128f0e49381219fe78967043718c6ed42bac53ff3618e18"
+   }
+  },
+  {
+   "reviewId": "mc1-38b-l1",
+   "contextId": "afbb47ce5a622ca1c",
+   "role": "ledger",
+   "candidateFingerprint": "a1c99a433c8ef4067ae9ee31ccb48cd96b7143cbc9e892887d8870c903205a2c",
+   "reviewerModel": "sonnet",
+   "agentId": "afbb47ce5a622ca1c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "49f442ac65d1e3f1bad19bf51b55325cc66b75bc7bf90e1dd76dc0991224382c",
+    "handback": "a5bb9226e9d75f6512836cb044a7d07069a5896fd9ba3c39dfa88098974cefef"
+   },
+   "ledgerEntries": 268,
+   "ledgerClaims": 494,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "b8d4715d5bc46578898a1a3b0a3c825b6f431e853a976d3424c84f62a43fe34a",
+ "independentRulingsSha256": "d3a02b3a778b6be9209d7e1a88e47720835030acf591f9c7b013f71f07e9db67",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 3
+ },
+ "ownerFlaggedFindings": [
+  "mc1-38b-c1 F16"
+ ],
+ "ownerLayerFlags": [
+  "mc1-38b-c1 F16: The English makes God the one who scorns. In Rashi the person who comes to join the scoffers is the one who scoffs, and he is not held back. yoma-038b-l49: checked against outside sources on 2026-12-22 and ruled minor, text left as is. 'Comes to impurify' is awkward for a person who comes to be impure, and Rashi explains the opening as the way into impurity. But the free will gloss is Steinsaltz's reading, and it agrees with Rashi's main point that Heaven does not hold him back."
+ ],
+ "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The Rashi helper English of this page was corrected in a batch pull request for 31a to 40b (docs/reports/rashi-step6-batch-measured-31a-40b-report.md); every review of a repaired version read that English and those links.",
+  "The shown Sefaria English of 31a to 40b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-31a-40b-2026-12-22.md).",
+  "The rewritten page had a second full read against the Hebrew by another author before the final reviews; that read is not counted as a review."
+ ]
+}

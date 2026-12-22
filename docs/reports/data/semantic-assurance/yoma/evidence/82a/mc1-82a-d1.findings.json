@@ -1,0 +1,911 @@
+{
+ "reviewId": "mc1-82a-d1",
+ "daf": "82a",
+ "pageReading": "Lines 1-3 Mishnah: children are not afflicted on Yom Kippur but are trained before a year and before two years, to be used to mitzvot. 3-5 Gemara: if two years before, is one year needed? Rav Chisda: one is a sick (weak) child, one a healthy child. 6-8 Rav Huna: 8 and 9 train for hours, 10 and 11 complete rabbinically, 12 by Torah law, a girl. 8-11 Rav Nachman: 9 and 10 hours, 11 and 12 rabbinic, 13 Torah, a boy. 11-13 Rabbi Yochanan: no rabbinic completion; 10 and 11 hours, 12 Torah. 13-19 the Mishnah is tested: it fits Rav Huna and Rav Nachman (before 'their words', the rabbinic completion); Rabbi Yochanan explains 'a year or two' as close to maturity. 19-21 Rabba bar Shmuel's baraita fits Rabbi Yochanan and is hard for the other two; the answer is that training there means completion. 22-24 objection from a baraita that training is delaying a meal by an hour; Rava bar Ulla: there are two trainings. 24-26 Mishnah: a pregnant woman who smelled is fed until she recovers; a sick person is fed by experts, or by his own word. 26-30 baraita: reed in gravy, gravy, fat; nothing stands before saving life except idolatry, forbidden relations and bloodshed. 30-33 idolatry: Rabbi Eliezer from 'all your soul' and 'all your might'. 33-37 Rabbi, from Deuteronomy 22:26: from the betrothed woman to the murderer, he may be stopped at the cost of his life; from the murderer to the betrothed woman, be killed and do not transgress. 38 catchword; the source for the murderer himself is left for the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "we are not exempt to withhold food from them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אין חייבין למנוע מהן מאכל"
+   },
+   "problem": "Rashi says we are not obligated to withhold food; the English says not exempt, the opposite.",
+   "fix": "we are not obligated to withhold food from them"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "eat, both are endangered. 'according to experts' - if two doctors say it is dangerous if he does not eat. Gemara: 'kush' - a spindle; they insert a kush into the gravy of that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "היא שנה הסמוכה לפרקו ושנת"
+   },
+   "problem": "The English belongs to Rashi entry 55, not to this line.",
+   "fix": "is the year close to his maturity, and the twelfth year"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "is the year close to his maturity, and the twelfth year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "אוכלת שניהן מסוכנין"
+   },
+   "problem": "The English belongs to Rashi entry 7. This line is about the danger to mother and fetus, the experts and the spindle.",
+   "fix": "eat, both are endangered. 'according to experts' - if two doctors say he is in danger if he does not eat. Gemara: 'kush' - a spindle; they insert a kush into the gravy of that"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "of their words: two years for a healthy child before the Torah-law completion, one for a sick child. Mishnah: 'a pregnant woman who smelled' - the fetus smells the smell of a cooked dish and craves it, and if she does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "משלימין מדרבנן בן"
+   },
+   "problem": "The English belongs to Rashi entry 54, not to this line.",
+   "fix": "who entered twelve, we complete rabbinically; 'a twelve-year-old'"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "who entered twelve, we complete rabbinically; 'a twelve-year-old'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "העובר מריח ריח תבשיל"
+   },
+   "problem": "The English belongs to Rashi entry 24. This line ends the completion comment and explains that the fetus smells the dish.",
+   "fix": "of their words: two years for a healthy child before the Torah-law completion, one for a sick child. Mishnah: 'a pregnant woman who smelled' - the fetus smells the smell of a cooked dish and craves it, and if she does not"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong actor, P7",
+   "quote": "she should be killed rather than transgress",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "או תיהרג יהרג ואל יעבור אבל היא אינה מצווה"
+   },
+   "problem": "The man who is told to violate the betrothed woman must be killed rather than transgress. Rashi goes on to say that she is not commanded to give up her life.",
+   "fix": "he should be killed rather than transgress"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en",
+    "rashi[48].en",
+    "rashi[49].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "lest you say the Mishnah teaches one uniform",
+   "problem": "Rashi rejects two separate explanations: that the whole Mishnah is one case (Rav Huna and Rav Nachman), and that the first clause is a sick child and the last a healthy one (Rav Chisda). The English runs the two together.",
+   "fix": "such that you could say the Mishnah teaches one case, as we established according to Rav Huna and Rav Nachman; and to set the first clause for a sick child and the last for a healthy one, as Rav Chisda did, is also not possible",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman answers they describe different children ... Rav Chisda shifts each stage a year later for boys",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     8
+    ],
+    "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+   },
+   "problem": "Two sages are exchanged through the topic. Rav Chisda gives the sick versus healthy answer (line 5); Rav Nachman gives the later age schedule for boys (lines 8 to 11) and holds a rabbinic completion with Rav Huna.",
+   "fix": "Exchange the names in every listed field: Rav Chisda for the feeble or healthy answer, Rav Nachman for the age schedule and the rabbinic completion."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "רב חסדא לא קשיא"
+   },
+   "problem": "The step is the Gemara's question and Rav Chisda's answer, not the Mishnah.",
+   "fix": "Gemara and Rav Chisda"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     11
+    ],
+    "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+   },
+   "problem": "The age schedules are statements of the amoraim Rav Huna, Rav Nachman and Rabbi Yochanan, not of the Mishnah.",
+   "fix": "Rav Huna, Rav Nachman and Rabbi Yochanan"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2, contradicts Rashi",
+   "quote": "a healthy child trains at eight to nine, completes the fast rabbinically at ten to eleven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "תשע. לחולה שעברה שנת תשע"
+   },
+   "problem": "Rashi splits each pair: eight is for a healthy child and nine for a sick one, ten for a healthy girl and eleven for a sick one. The Gemara itself does not say healthy. The text also omits that Rav Huna speaks of a girl (line 8).",
+   "fix": "Rav Huna, speaking of a girl: at eight and nine (Rashi: healthy at eight, sick at nine) she trains for hours, at ten and eleven completes rabbinically, and at twelve by Torah law."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "Minors are never made to fast a full day; the obligation is only to train them with partial fasts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "משלימין מדרבנן"
+   },
+   "problem": "Rav Huna and Rav Nachman say minors complete the whole fast by rabbinic law in the last two years before maturity. Only Rabbi Yochanan denies it. It also contradicts the topic's own step 3 and the next topic.",
+   "fix": "The Mishnah says children are not made to fast but are trained. Rav Huna and Rav Nachman add a rabbinic duty to complete the fast in the years just before maturity; Rabbi Yochanan denies that duty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, contradicts Rashi",
+   "quote": "a feeble child is trained one year before maturity, a healthy child two years before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "דמתני' קתני שלש לבריא ושתים לחולה"
+   },
+   "problem": "Rashi reads the Mishnah's 'before a year' and 'before two years' as two years for a sick child and three for a healthy one (Rashi 7 to 13 and 49). One and two years is Rabbi Yochanan's re-reading, not the case in Rav Chisda's answer.",
+   "fix": "'before a year' is for a feeble child and 'before two years' for a healthy one (Rashi: two and three years before maturity)",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "is itself a mitzvah obligation on parents; the Mishna's graduated fasting rule is a model for how the Torah transitions minors into full observance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בשביל שיהיו רגילין במצות"
+   },
+   "problem": "The page never says on whom the training falls and does not call it a mitzvah of parents or a model for the Torah in general. It gives only the reason that they be accustomed to mitzvot.",
+   "fix": "Children are not made to fast on Yom Kippur, but are trained before maturity so that they will be accustomed to mitzvot."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].finalRuling",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "increasing portions of the day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+   },
+   "problem": "The Mishnah does not speak of increasing portions. The Gemara and Rashi speak of training for hours; no growing sequence is stated. The hint also gives only 'the year before' and drops the two years.",
+   "fix": "they are trained to fast for some hours a year or two before maturity",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "resolves the apparent contradiction",
+   "problem": "The Gemara's question is redundancy (if two years before, is one year needed?), not a contradiction.",
+   "fix": "explains why both are stated",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, contradicts Rashi",
+   "quote": "a feeble child completes the fast the year before maturity, a healthy child two years before, by rabbinic law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "כולה בחולה וה\"ק מחנכין אותו לשעות שתי שנים לפני השלמת דבריהם"
+   },
+   "problem": "In this answer Rashi explains the whole Mishnah of a sick child trained for hours, one or two years before the rabbinic completion ('before a year of their words'). The write-up makes the Mishnah's phrase itself the years of completing the fast and splits it by feeble and healthy. That meaning is given only later, for the baraita (line 21).",
+   "fix": "For Rav Huna and Rav Nachman it fits: the child is trained for hours one or two years before the rabbinic duty to complete the fast begins.",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says a feeble child trains one year and a healthy child two years before maturity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אבל מחנכין אותן לפני שנה ולפני שתים"
+   },
+   "problem": "The Mishnah says nothing about feeble or healthy children. That split is the amoraim's and Rashi's.",
+   "fix": "The Mishnah says children are trained a year or two before maturity"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "the single year before maturity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "שנה סמוך לפרק' בחולה ושתים לבריא"
+   },
+   "problem": "Rabbi Yochanan reads 'a year or two close to maturity': one year for a sick child and two years for a healthy one. Calling it a single year, and denying two years, misstates the healthy child's training and contradicts the topic's own core move.",
+   "fix": "He reads it as the year or two adjoining maturity: one year of training for a feeble child, two for a healthy one."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer of a clarification",
+   "quote": "Rabba bar Shmuel's baraita says one trains a feeble child one year and a healthy child two years before maturity",
+   "problem": "The baraita says only 'a year or two close to maturity'. The feeble and healthy split is Rashi's explanation for Rabbi Yochanan (Rashi 51).",
+   "fix": "The baraita says one trains them a year or two close to maturity (Rashi: one for a sick child, two for a healthy one)",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker credited",
+   "quote": "they resolve it by distinguishing two senses of training",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+   },
+   "problem": "Rav Huna and Rav Nachman's side answers only that training here means completion. The Gemara then objects from another baraita, and Rava bar Ulla makes the distinction between two kinds of training.",
+   "fix": "they answer that 'training' there means completion; when the Gemara objects from a baraita, Rava bar Ulla answers that there are two kinds of training"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's 'one year or two years before maturity' is reconciled across three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     17
+    ],
+    "quote": "תנן התינוקות אין מענין אותן"
+   },
+   "problem": "The phrase tested against the three views is the Mishnah's (tenan), as every other field of the topic says. The baraita comes afterwards as a separate challenge.",
+   "fix": "The Mishnah's 'one year or two years before maturity'"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "for Rabbi Yochanan it marks how much earlier training begins; and 'training' itself denotes two distinct practices",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "קשיא אמר לך רבי יוחנן מאי שנה או שתים"
+   },
+   "problem": "The topic is analytical and leaves the dispute between Rabbi Yochanan and Rav Huna and Rav Nachman open. No ruling is stated on its lines, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "is what lets the Mishnah's 'one year or two years' support three different halachic readings",
+   "problem": "The two kinds of training answer the challenge from Rabba bar Shmuel's baraita, not the reading of the Mishnah.",
+   "fix": "is what lets Rav Huna and Rav Nachman explain Rabba bar Shmuel's baraita",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "proof",
+   "problem": "The step is a difficulty and its answer, not a proof.",
+   "fix": "challenge"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "מתני' עוברה שהריחה מאכילין אותה עד שתשיב נפשה"
+   },
+   "problem": "These lines are the Mishnah, as the step's own label says.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "גמ' ת\"ר עוברה שהריחה בשר קודש"
+   },
+   "problem": "The graduated feeding is a baraita (tanu rabbanan) in the Gemara, as the step's own text says.",
+   "fix": "baraita"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "דתניא ר\"א אומר אם נאמר בכל נפשך"
+   },
+   "problem": "The Gemara asks for the source and cites Rabbi Eliezer in a baraita. None of this is Mishnah.",
+   "fix": "Gemara, citing Rabbi Eliezer in a baraita; and Rabbi Eliezer (baraita)"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "עוברה שהריחה מאכילין אותה"
+   },
+   "problem": "The page says nothing of the Rambam or later rulings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason and rule",
+   "quote": "we do not wait for a crisis to become obvious before acting to preserve life ... early signs of distress are sufficient",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "ואם אינה אוכלת שניהן מסוכנין"
+   },
+   "problem": "The Mishnah states no principle of early action or lowered danger threshold. Rashi explains that both mother and fetus are in danger if she does not eat, and the baraita moves step by step from a dipped reed to gravy to fat.",
+   "fix": "The Mishnah feeds her until she recovers; Rashi explains that otherwise she and the fetus are both in danger. The baraita starts with the smallest measure and goes further only if it does not settle her."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "detail",
+   "quote": "the forbidden food itself",
+   "problem": "The baraita's last stage is the fat itself (shuman atzmo).",
+   "fix": "the fat itself"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "Either way, one forfeits life rather than commit idolatry.",
+   "problem": "For the person who values property more, the verse demands what he values more, his property. 'Either way, life' blurs the two halves.",
+   "fix": "Either way, one gives up what is dearest to him rather than commit idolatry.",
+   "doubt": true
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ה\"ז בא ללמד ונמצא למד"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Direction three, the real teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+   },
+   "problem": "The comparison has two directions only; there is no third.",
+   "fix": "Direction two"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "to establish an unstated one (a person must let himself be killed rather than commit murder) ... the comparison teaches something new about murder itself (die rather than kill)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+   },
+   "problem": "'Be killed and do not transgress' is the known law of the murderer, carried over to the betrothed woman. What the verse teaches about murder is that a murderer may be stopped at the cost of his life. The write-up makes dying rather than murdering the verse's new lesson.",
+   "fix": "From the betrothed woman we learn that a would-be murderer may be killed to save his victim; from the murderer we learn that one must die rather than violate a betrothed woman."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "just as forbidden relations require submitting to death rather than transgressing, so does murder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה"
+   },
+   "problem": "The Hebrew runs the other way: just as a murderer must be killed rather than transgress, so with the betrothed woman. The field also calls saving a victim by killing the attacker the 'already-known law of murder', but that is the law known from the betrothed woman (line 36).",
+   "fix": "just as one must be killed rather than murder, so one must be killed rather than violate a betrothed woman"
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "From murder we learn the betrothed woman may be saved by killing her attacker; from the betrothed woman we learn the murderer must let himself be killed rather than transgress.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+   },
+   "problem": "Both directions are reversed, against the Hebrew and against the topic's own step 2.",
+   "fix": "From the betrothed woman we learn that a murder victim may be saved by killing the pursuer; from the murderer we learn that one must be killed rather than violate a betrothed woman."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The verse equating rape with murder establishes that murder, like the gravest prohibitions, is one a person must die rather than commit.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה"
+   },
+   "problem": "The baraita takes the murderer's law as given and teaches the betrothed woman's from it. The verse does not establish it for murder.",
+   "fix": "Ask instead why one must die rather than violate a betrothed woman: because the verse compares her case to a murderer, who must be killed rather than transgress."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Gemara reads the comparison",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "דתניא רבי אומר כי כאשר יקום"
+   },
+   "problem": "The two-way teaching is part of Rabbi's own statement in the baraita, not the Gemara's reading.",
+   "fix": "Rabbi (Yehuda HaNasi), in a baraita",
+   "doubt": true
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Children in danger of death: we violate YK to save them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "תנן התינוקות אין מענין"
+   },
+   "problem": "No line of the page speaks of children in danger of death. The second unit tests the Mishnah's 'a year or two' against Rav Huna, Rav Nachman and Rabbi Yochanan.",
+   "fix": "The Gemara tests the Mishnah's 'one year or two years' against the views of Rav Huna, Rav Nachman and Rabbi Yochanan"
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "Pikuach nefesh (saving life) overrides all of Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+   },
+   "problem": "The page's statement is that nothing stands before saving a life except idolatry, forbidden relations and bloodshed, and its closing units derive those exceptions. The summary leaves the exceptions out and puts a different claim in their place.",
+   "fix": "Saving a life overrides every prohibition except idolatry, forbidden relations and bloodshed; the sources for these exceptions",
+   "doubt": true
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "field form",
+   "quote": "The Mishna",
+   "problem": "The hint should be a question; these are statements.",
+   "fix": "Reword as questions."
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "stub text",
+   "quote": "Background knowledge of",
+   "problem": "Generic placeholder that tells the learner nothing.",
+   "fix": "State the actual background or remove it."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "cut-off text",
+   "quote": "Mishna: pregnant woman smells food - feed her unti",
+   "problem": "The items are cut off in the middle of a word or sentence.",
+   "fix": "Complete the wording."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[2].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "smelling food",
+   "problem": "Tags are display labels, not hyphenated slugs as in the other topics.",
+   "fix": "children, yom-kippur-fast, and so on"
+  },
+  {
+   "id": "F46",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-082a-l06].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss contradicts Rashi",
+   "quote": "a healthy child of eight years and nine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "תשע. לחולה שעברה שנת תשע"
+   },
+   "problem": "The added words 'a healthy child' cover both ages, but Rashi says eight is for a healthy child and nine for a sick one.",
+   "fix": "One trains a child of eight years and nine years (healthy at eight, feeble at nine)"
+  },
+  {
+   "id": "F47",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-082a-l13].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss contradicts Rashi",
+   "quote": "A feeble child is obligated to complete the fast on Yom Kippur in the year before reaching maturity by rabbinic law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "כולה בחולה וה\"ק מחנכין אותו לשעות שתי שנים לפני השלמת דבריהם"
+   },
+   "problem": "The gloss (credited to the Vilna Gaon) explains the Mishnah as completing the fast. Rashi explains it as training a sick child for hours before the rabbinic completion.",
+   "fix": "One trains them for hours one or two years before the time when they must complete the fast by rabbinic law",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 196,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Whether the Vilna Gaon says what the shown English of lines 13 to 17 credits to him: not on the page.",
+  "The Hebrew letters against a printed Vilna."
+ ]
+}

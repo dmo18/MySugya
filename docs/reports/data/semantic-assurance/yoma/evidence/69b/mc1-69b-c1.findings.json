@@ -1,0 +1,346 @@
+{
+ "reviewId": "mc1-69b-c1",
+ "daf": "69b",
+ "pageReading": "1-4: continuing the objection from 69a, only Davidic kings sit in the courtyard (David sat before the Lord); answer: as Rav Chisda said elsewhere, this was in the women's courtyard. 4-8: source of Rav Chisda: baraita, where do they read? In the courtyard; R. Eliezer ben Yaakov: on the Temple Mount (Neh. 8:3); Rav Chisda: women's courtyard. 8-12: 'the great God': Rav Yosef citing Rav, by the Explicit Name; Rav Giddel, 'Blessed is the Lord ... from world to world'. 12-15: Abaye asks Rav Dimi, perhaps the Explicit Name? Not said in the gevulin. But Ezra, and Rav Giddel said he did? A ruling for that hour. 16-19: the cry, by Rav or R. Yochanan: woe, this destroyed the Temple; we want neither it nor its reward. 19-21: a note 'Truth'; Rav Chanina: God's seal is truth. 21-28: three-day fast, the inclination for idolatry comes out as a fiery lion cub, a hair slips, its cry carries 400 parasangs, it is put in a lead pot. 28-33: they ask for the inclination for sin, are warned the world would end, hold it three days, no fresh egg is found, halves are not given, they blind it and let it go. 33-35: version of the West: Rav Giddel, Explicit Name; Rav Mattana, 'great, mighty and awesome'. 35-42: R. Yehoshua ben Levi: Great Assembly restored the crown; Moses said all, Jeremiah omitted awesome, Daniel omitted mighty, they answered both. 42-43: how could Jeremiah and Daniel uproot Moses' enactment? R. Elazar: God is truthful, so they did not lie about Him. 43-49: 'After the death' and 'But on the tenth' against 'one does not skip in the Torah'. First answer (translator pauses or not) is refuted by the anonymous Gemara from the same teaching. Abaye 47: one topic or two. Baraita 48-49 supports: Torah one topic, Prophets two, both within the translator's time; not from prophet to prophet, but within the Twelve yes. The sentence is cut off; 50 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Eliezer ben Yaakov said to Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר ליה אביי לרב דימי"
+   },
+   "problem": "The one who asks Rav Dimi about the Explicit Name is Abaye, not R. Eliezer ben Yaakov.",
+   "fix": "Abaye said to Rav Dimi (and Abaye in the speaker, the label and display.whats)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye says: on the Temple Mount",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ראב\"י אומר בהר הבית"
+   },
+   "problem": "The view 'on the Temple Mount' in the baraita is that of R. Eliezer ben Yaakov, not Abaye.",
+   "fix": "R. Eliezer ben Yaakov says: on the Temple Mount (also in display.whats)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three inclinations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "נבעי רחמי איצרא דעבירה"
+   },
+   "problem": "The page has two inclinations (idolatry and sin), and each field lists only two. The same wrong number stands on the verses (two: the blessing and the cry), the readings of 'great' (two in each version) and the questions of Jeremiah and Daniel (two).",
+   "fix": "Replace 'three' with 'two' in all the listed places: two verses, two inclinations, two readings, two questions."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הכא נמי בעזרת נשים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "והתניא מדלגין בתורה בענין אחד"
+   },
+   "problem": "The page brings a baraita in support of Abaye; it nowhere declares that the halacha follows it.",
+   "fix": "Drop the opening clause: 'According to the baraita, one skips in the Torah within one topic ...'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "והא עלה קתני מדלגין בנביא"
+   },
+   "problem": "The refutation of the first answer is the anonymous Gemara's. Abaye first speaks on line 47, where he offers a new answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "translating the Mishnah just read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "המתרגם פסוק שקרא הקורא"
+   },
+   "problem": "Rashi says the translator translates the verse the reader read, not a Mishnah.",
+   "fix": "while the translator is still translating the verse just read (Rashi)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 reversed term",
+   "quote": "Learners may think Abaye forbids any skip within one topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "לא קשיא כאן בענין אחד"
+   },
+   "problem": "Abaye permits a skip within one topic. The correction that follows (the skip must also be short) answers only the mistake that he permits any such skip, so 'forbids' reverses the point and suggests the baraita loosens his rule.",
+   "fix": "Learners may think Abaye permits any skip within one topic."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "and shouting in it just as they pleased",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כל חוץ לעזרה קרי גבולין"
+   },
+   "problem": "The helper English of entries 4 and 26 is exchanged. Entry 4 explains gevulin, 'woe, woe' and the plea about the inclination; entry 26 is 'and shouting in it as they please; he did not say'.",
+   "fix": "Exchange the English of rashi[4] and rashi[26]."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "is adjacent to 'Acharei Mot,' so he can roll the scroll",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מן המעים ואפילו אותן שעיברה"
+   },
+   "problem": "The helper English of entries 18 and 49 is exchanged. Entry 18 speaks of the eggs in the innards; entry 49 of the passage being near Acharei Mot.",
+   "fix": "Exchange the English of rashi[18] and rashi[49]."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "easy to focus",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "תורה עד מקום הדילוג יפסיק"
+   },
+   "problem": "The helper English of entries 45 and 59 is exchanged. Entry 45 speaks of rolling to the place of the skip; entry 59 is 'easy to focus' and the note on 'it was taught'.",
+   "fix": "Exchange the English of rashi[45] and rashi[59]."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l29].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 shown English against Rashi; P10",
+   "quote": "They gouged out its eyes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "סימו את עיניו"
+   },
+   "problem": "The Hebrew is כחלינהו, and Rashi explains that they blinded its eyes by means of kohl, not that they gouged them out. The write-up ('blinded its eyes') follows Rashi, so the screen disagrees with itself.",
+   "fix": "They blinded its eyes with kohl",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "day-old egg",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ביצה הנולדה בו ביום"
+   },
+   "problem": "Rashi explains an egg laid that same day; 'day-old' can be heard as an egg one day old.",
+   "fix": "an egg laid that day"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; P10",
+   "quote": "moving from one line to another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "וכשאדם יוצא משיטה לשיטה אחרת"
+   },
+   "problem": "The Rashi helper English gives 'from one topic to another' for the same words, and Rashi is explaining the move between two topics. 'Line' without 'of thought' reads as a printed line.",
+   "fix": "moving from one subject to another",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l45].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 inconsistent label",
+   "quote": "The baraita implies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "והא עלה קתני מדלגין בנביא"
+   },
+   "problem": "The gloss first calls the source the continuation of a mishna and then calls the same source a baraita.",
+   "fix": "The mishna implies"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "the listeners will be unaware that sections were skipped",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56,
+     57
+    ],
+    "quote": "לפי שדברי תורה היא אזהרות ועונשין"
+   },
+   "problem": "The added reason is not on the page. Rashi's reason is that moving between subjects keeps the Torah's words from entering the listeners' hearts.",
+   "fix": "Drop the added reason or give Rashi's.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 465,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan",
+  "Verse citations were checked from memory, with no outside text open",
+  "Wording of the Megilla sources that the shown English names, which is not on this page"
+ ]
+}

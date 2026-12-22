@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-55a-c3",
+ "daf": "55a",
+ "pageReading": "Line 1: כמנגדנא ends Rav Yehuda's description from 54b. Lines 1-4: a baraita (תנא): he does not sprinkle on the kapporet but against its thickness; upward sprinkling with the hand tilted down, downward with the hand tilted up. Lines 4-9: Rav Acha bar Yaakov in R. Zeira's name: the goat's 'below' is superfluous (learned from the bull's), so it juxtaposes 'on' to 'before', and 'on' is not actually on. Lines 9-12: on the contrary, the bull's 'above' is superfluous and makes 'before' actually on. Lines 12-19: rejected: the bull's 'above' is needed for the school of R. Eliezer ben Yaakov (face means east), while in the reverse reading the goat's 'below' has no use. Lines 19-28: baraita: goat above one, goat below unknown; bull's below (seven) against goat's own above (one); 'as he did' gives seven. Lines 28-37: the bull's above, goat's above (one) against bull's own below (seven); 'as he did' gives one. Lines 37-41: Mishnah lemma, then baraita: R. Meir one and two to one and seven, R. Yehuda two and one to seven and one; no dispute, each as in his place. Lines 41-45: all agree the first is counted with each; R. Elazar: so that he not err; R. Yochanan: from the extra 'he shall sprinkle'; they differ where he did not count and did not err. Lines 45-48: Mishnah lemma on the golden stand; R. Yehuda: no collection boxes for obligatory bird-offerings because of mixtures; Rav Yosef: obligatory with voluntary; Abaye: make two and write on them; 'R. Yehuda' opens a sentence cut off here. Line 49: catchword לית.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It accepts this: the bull's 'above' is needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "האי מאי אי אמרת בשלמא"
+   },
+   "problem": "The Gemara rejects the reverse juxtaposition (what is this?), it does not accept it. The summary, coreMove, resolution and steps 5 and 6 all say it is rejected.",
+   "fix": "It rejects this: the bull's 'above' is needed for a teaching of the school of R. Eliezer ben Yaakov ..."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לאקושי על ללפני"
+   },
+   "problem": "Only two phrases are juxtaposed ('on' and 'before'), there are two hand positions (down for upward, up for downward) and two juxtapositions (the derivation and its reverse), not three of each.",
+   "fix": "'If the two phrases are juxtaposed'; 'The two hand positions'; 'The two juxtapositions'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah 'as he did with the blood of the bull' decides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "תלמוד לומר ועשה את דמו כאשר עשה לדם הפר"
+   },
+   "problem": "'As he did with the blood of the bull' is a verse quoted by the baraita (talmud lomar), not a Mishnah.",
+   "fix": "the verse 'as he did with the blood of the bull' decides: seven"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שיהיו כל עשיותיו שוות"
+   },
+   "problem": "Nothing on the page speaks of later practice; the baraita only derives the numbers from the verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "שלא יטעה בהזאות"
+   },
+   "problem": "The page gives two reasons for counting the first sprinkling each time. It states no rule about doubts and calls nothing its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "רבי יהודה אומר לא היו שופרות לקיני חובה"
+   },
+   "problem": "The two names are exchanged through the whole topic. R. Yehuda is the one who says there were no boxes for obligatory bird-offerings (line 46); Abaye is the one who asks Rav Yosef why not make two and write on them (line 48, אמר ליה אביי); and the cut-off sentence opens with R. Yehuda's name. The page summary has it right.",
+   "fix": "Put R. Yehuda for Abaye and Abaye for R. Yehuda in every listed field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ונעביד תרי ונכתוב עלייהו"
+   },
+   "problem": "The page states no halacha here, and the topic's own resolution says the discussion is left open and cut off on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "'the kapporet and before the kapporet' - for it is unnecessary,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "הימנה וכולן נופלות לארץ"
+   },
+   "problem": "The English of entries 6 and 13 is exchanged: entry 6 says 'than it, and all of them fall to the ground. From where are these', and entry 13 (הכפורת ולפני הכפורת דלא צריך) says 'the kapporet and before the kapporet, for it is unnecessary'.",
+   "fix": "Exchange the two: 6 = 'than it, and all of them fall to the ground. 'From where are these'; 13 = ''the kapporet and before the kapporet' - for it is unnecessary,'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "so too 'before' means actual contact, such that the blood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לא פירש בו כמה הזאות"
+   },
+   "problem": "The English of entries 15 and 38 is exchanged: entry 15 says the verse did not specify how many sprinklings and we derive it, and entry 38 (אף לפני על ממש שיהו דמים) says 'so too before means actually on it, that the blood'. As shown, entry 15 states the rejected reading in the middle of R. Zeira's derivation.",
+   "fix": "Exchange the two: 15 = 'the verse did not specify how many sprinklings, and we derive it'; 38 = 'so too 'before' means actual contact, such that the blood'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says the opposite",
+   "quote": "indicating that it is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "חוקה לעיכובא"
+   },
+   "problem": "לעיכובא means the count is indispensable (its omission invalidates). The English says the opposite, and contradicts sugyot[2].argumentFlow[4].text.",
+   "fix": "indicating that it is indispensable."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l08].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts the Hebrew and Rashi",
+   "quote": "the High Priest simply turns his hand upward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לענין שיהא מצדד ידו למטה"
+   },
+   "problem": "The gloss explains the 'upon' (upward) sprinkling as turning the hand upward. The baraita (line 3) and Rashi here say that for the upward sprinkling he tilts his hand downward.",
+   "fix": "and the High Priest simply turns his hand downward",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l12].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "to juxtapose</b> it to “upward” stated with regard to the goat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "לאקושי לפני דפר לעל דפר"
+   },
+   "problem": "Rashi says the bull's 'on' comes to juxtapose the bull's 'before' to the bull's own 'on', not to the goat's 'upward'. The first half of the segment has the same fault: it makes the goat's 'downward' be juxtaposed to the bull's 'upward', while Rashi (26 to 27) says to the goat's own 'above', and (41 to 42) reads 'the bull's above' as the start of the next clause.",
+   "fix": "'if you say that upward with regard to the bull is mentioned to juxtapose [the bull's \"before\" to its \"upon\"]'; and in the first half 'to juxtapose [the goat's \"upon\" to its \"before\"], upward stated with regard to the bull is needed for that which ...'",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi",
+   "quote": "as it states: “And sprinkle.”",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דאותו חדא משמע"
+   },
+   "problem": "The gloss rests the number one on the verb 'and sprinkle'; Rashi rests it on the word 'it' (אותו), which implies one.",
+   "fix": "as it states: \"And sprinkle it,\" and \"it\" implies one",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi",
+   "quote": "who occasionally strikes lower down",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שמתחיל מן הכתפים ומכה והולך למטה"
+   },
+   "problem": "Rashi describes strokes that start at the shoulders and go steadily downward, not strokes that occasionally land lower.",
+   "fix": "starting from the shoulders and striking progressively downward",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 594,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The reference 'mishna, Shekalim 6:6' in the English of yoma-055a-l45b: its source is not on the page.",
+  "The Hebrew letters and line breaks against a printed Vilna.",
+  "writeupFieldsChecked counts every leaf value in the packet's write-up, including ids and link numbers."
+ ]
+}

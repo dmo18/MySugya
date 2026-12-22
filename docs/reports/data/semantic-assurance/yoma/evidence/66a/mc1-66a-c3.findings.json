@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-66a-c3",
+ "daf": "66a",
+ "pageReading": "Lines 1-3: end of the Sages' statement begun on 65b (an intercalated year is intercalated for the seller); the reason under discussion suits the goat, not the bull; perhaps a decree, bull because of goat. Lines 3-6: objections: should it die for a decree, and a sin-offering whose year passed grazes (Reish Lakish, as if in a cemetery). Lines 6-12: Rava: decree because of a mishap, with the teaching that one may not consecrate, valuate or devote now; if he did, the animal is uprooted (locked in to die), produce, garments and vessels rot, benefit of money and metal goes to the Dead Sea. Lines 13-17: which mishap; offering; grazing animals are unfit so he is not preoccupied, this one is fit so he is. Lines 17-24: concern for a mishap is disputed by tannaim: two baraitot on a Pesach not offered on either date; deflected to Rabbi and the Rabbis on the year; 'and likewise the money' restores the mishap dispute. Lines 24-43: Mishnah: hands on the scapegoat, confession, verse, response to the Explicit Name, handing over; all are fit but the High Priests fixed that no Israelite leads it; Rabbi Yosei on Arsela; ramp because of the Babylonians. Lines 43-47: the confession omits the children of Aaron; Rabbi Yirmeya: not Rabbi Yehuda; Abaye: even Rabbi Yehuda, priests are in 'Your people Israel'. Line 47: baraita: 'a man' makes a non-priest fit, 'iti' is cut off. Line 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to be offered themselves, only their proceeds. 'He is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "אליה אבל לא מחטאות המתות היא"
+   },
+   "problem": "The Hebrew says '[come near] it; but it is not among the sin-offerings that must die'. The English shown belongs to Rashi 21.",
+   "fix": "but it is not among the sin-offerings that must die,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "but it is not among the sin-offerings that must die,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ליקרב הני עצמן אלא דמיהן"
+   },
+   "problem": "The Hebrew says the grazing animals are not themselves to be offered, only their proceeds, then opens the lemma 'he is not preoccupied'. The English shown belongs to Rashi 8.",
+   "fix": "to be offered themselves, only their proceeds. 'He is not"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "where they had stationed it opposite the House of its Dispatch,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "עברה שנתו ואע\"פ שהופרש לאחר"
+   },
+   "problem": "The Hebrew speaks of the Paschal lamb's year not having passed even though it was set aside after the eighth day. The English shown belongs to Rashi 41.",
+   "fix": "to have passed, even though it was set aside after"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to have passed, even though it was set aside after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "שהעמידו שם כנגד בית שילוחו"
+   },
+   "problem": "The Hebrew speaks of where the scapegoat was stationed, opposite the place it is sent out. The English shown belongs to Rashi 31.",
+   "fix": "where they had stationed it opposite the House of its Dispatch,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "to one who is pure or was on a distant journey",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ימכר לטמא ושהיה בדרך רחוקה"
+   },
+   "problem": "לטמא means to one who is impure; it is the impure person who brings the second Pesach. The English says the opposite.",
+   "fix": "to one who is impure or was on a distant journey. 'This is Rabbi's view' -"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "דתניא חדא פסח שלא קרב בראשון יקרב בשני בשני יקרב לשנה הבאה ותניא אידך לא יקרב"
+   },
+   "problem": "Only two baraitot on the Paschal lamb are cited (one, and another). The page summary and this topic's coreMove also say two, so the screen contradicts itself.",
+   "fix": "two baraitot"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "והנך דלאו בני הקרבה נינהו לא טריד בהו הך דבת הקרבה היא טריד בה"
+   },
+   "problem": "The Gemara separates two cases: animals not fit for offering, and this one, which is fit. The sentence itself lists only two.",
+   "fix": "separates two cases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Sages (continued from 65b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לעולם תקלה דהקרבה והנך דלאו בני הקרבה נינהו"
+   },
+   "problem": "This is the Gemara's own answer to its question about which mishap. The Sages of 65b spoke only about counting the year.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "one Mishnah follows Rabbi and the other the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     23
+    ],
+    "quote": "דתניא חדא פסח"
+   },
+   "problem": "The two sources are baraitot (דתניא, ותניא אידך), not Mishnahs.",
+   "fix": "one baraita follows Rabbi and the other the Rabbis"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "with the Mishnah 'For on this day'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ככתוב בתורת משה עבדך לאמר כי ביום הזה יכפר עליכם"
+   },
+   "problem": "'For on this day' is a Torah verse (Leviticus 16:30), introduced as written in the Torah of Moses, not a Mishnah.",
+   "fix": "with the verse 'For on this day'"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     40
+    ],
+    "quote": "הכל כשרין להוליכו אלא שעשו הכהנים גדולים קבע"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency. The sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "אביי אמר אפילו תימא רבי יהודה"
+   },
+   "problem": "The page states no halachic decision, and the field also presents the undecided dispute of Rabbi Yirmeya and Abaye as a ruling. The topic's resolution says the amud does not decide between them.",
+   "fix": "Leave empty, or give only the Mishnah's rule as the Mishnah's: all are fit to lead the goat."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "ת\"ר איש להכשיר את הזר"
+   },
+   "problem": "The derivation is a baraita introduced by 'the Sages taught'. Abaye's words end before it.",
+   "fix": "Baraita (the Sages taught)"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The Gemara is asking why a goat and a bull should be left to die.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "התינח שעיר פר מאי איכא למימר גזירה פר אטו שעיר ומשום גזירה ימות"
+   },
+   "problem": "The question itself is asked on the previous amud. This amud shows only that a reason for their dying is under discussion, so the sentence mostly places the text.",
+   "fix": "The Gemara is testing a reason why a goat and a bull should die.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 329,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna: only the packet's text was available.",
+  "Rashi's cross-references (Arachin 28b, Yoma 41b) against those pages: they are not in the packet.",
+  "Whether the plucked hair is the goat's or the man's: the Hebrew pronouns do not settle it."
+ ]
+}

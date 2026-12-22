@@ -1,0 +1,1608 @@
+{
+ "reviewId": "mc1-52a-d1",
+ "daf": "52a",
+ "pageReading": "Lines 1-2: the end of a sentence from 51b (not proper to enter directly); Rabbi Yosei replies that Israel is beloved, the verse did not require an agent. Lines 2-3: for Rabbi Yehuda too, let him go between the menorah and the wall; answer: his garments would be blackened. Lines 4-5: Rabbi Natan: the Sages did not decide whether the one-cubit partition is like inside or outside. Lines 5-13: Ravina objects: if the reason is that the verses give 60, 40 and 20 cubits and we do not know to which the cubit belongs, (13-15) perhaps it belongs to neither, since only open space is counted and not walls; (15-20) proof: the mishna of 100 cubits, which counts walls, counts the partition by itself. Lines 20-21: rather, the doubt is its sanctity. Lines 21-24: this is what Rabbi Yochanan said: Yosef of Hutzal raised a dilemma on I Kings 6:19. Lines 24-26: two readings; Rashi: either the devir (partition) is only a divider and the space inside it was prepared for the Ark, or the devir's own place is of the inside. Lines 26-28: objection: could he be in doubt? Isi ben Yehuda taught that five verses in the Torah are undecided. The amud ends there; line 29 is the catchword. No ruling is given. Nothing on the amud concerns facing the kapporet, sprinkling, or curtains.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Yosef of Hutzal raises the question of entering from the right",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "בעי יוסף איש הוצל ודביר בתוך הבית מפנימה הכין לתתן שם"
+   },
+   "problem": "Yosef of Hutzal asks how to read I Kings 6:19 about the devir, not about entering from the right.",
+   "fix": "Yosef of Hutzal asks how to punctuate I Kings 6:19: was the place of the partition outside the inner sanctity, or part of it?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "The Gemara rules that direct entry facing the kapporet is most respectful",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוסי אמר לך חביבין ישראל שלא הצריכן הכתוב לשליח"
+   },
+   "problem": "The Gemara rules nothing here. Lines 1 to 3 only give Rabbi Yosei's reason for allowing direct entry (Israel is beloved) and Rabbi Yehuda's reason against the route by the wall (soot). The kapporet is not mentioned.",
+   "fix": "Rabbi Yosei answers that Israel is beloved, so direct entry is fine; Rabbi Yehuda avoids the wall route because the menorah's soot would blacken the garments."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong statement given to a named sage",
+   "quote": "R. Natan adds that in the Second Temple, two curtains one cubit apart allowed the HP to walk between them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמה טרקסין לא הכריעו בו חכמים אי כלפנים אי כלחוץ"
+   },
+   "problem": "Rabbi Natan says the Sages did not decide whether the one-cubit partition is like the inside or the outside. He says nothing about curtains.",
+   "fix": "Rabbi Natan says the Sages did not decide whether the one-cubit partition (amah traksin) has the status of inside or outside."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 main content missing, so the page is misdescribed",
+   "quote": "The Gemara discusses how the HP approaches the Holy of Holies.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     14
+    ],
+    "quote": "מתקיף לה רבינא"
+   },
+   "problem": "The summary leaves out most of the amud: Ravina's objection (lines 5 to 20), the conclusion that the doubt is about sanctity, and the opening of Isi ben Yehuda's baraita.",
+   "fix": "Add Ravina's objection from the measurements, the conclusion that the doubt is about sanctity, and the objection from Isi ben Yehuda's baraita of five undecided verses.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "למיעל להדיא"
+   },
+   "problem": "Nothing on the page speaks of accepted practice or later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Does the HP enter the Holy of Holies directly or by walking along the south wall?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "The page's question is the route through the Sanctuary and then the status of the one-cubit partition. The wall route is raised only as a question on Rabbi Yehuda and rejected because of soot; most of the topic (lines 4 to 20) is about amah traksin.",
+   "fix": "Why each view chose its route through the Sanctuary, and whether the one-cubit partition was holy like the inside or the outside.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed or invented reason",
+   "quote": "entering directly facing inward is more respectful than walking along the wall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "The wall route is rejected because it blackens the garments, not because it is less respectful. No line calls direct entry more respectful; the view answered on line 1 holds the opposite.",
+   "fix": "Why did the Sages leave undecided whether the one-cubit partition is like the inside or the outside?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content for a named sage",
+   "quote": "Yosef of Hutzal's dilemma about whether the HP enters from the right is also explored",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "בעי יוסף איש הוצל ודביר בתוך הבית מפנימה הכין לתתן שם"
+   },
+   "problem": "His dilemma is about the reading of I Kings 6:19, and it stands on lines 21 to 26, outside this topic's range.",
+   "fix": "Delete; Yosef of Hutzal belongs to the second topic."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 title does not describe the topic",
+   "quote": "High Priest Entry Direction into the Holy of Holies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמה טרקסין לא הכריעו בו חכמים אי כלפנים אי כלחוץ"
+   },
+   "problem": "Only lines 1 to 3 touch the route, and that is the route through the Sanctuary. Lines 4 to 20 are about the status of the one-cubit partition.",
+   "fix": "The Route Through the Sanctuary and the Doubt About the One-Cubit Partition",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "The most respectful entry into the holiest space is the most direct one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוסי אמר לך חביבין ישראל שלא הצריכן הכתוב לשליח"
+   },
+   "problem": "The page never says this. Rabbi Yosei allows direct entry because Israel is beloved, in answer to a view that direct entry is not proper.",
+   "fix": "The doubt was never where the partition stood but what holiness its cubit had."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "HP enters Holy of Holies directly (most respectful)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוסי אמר לך חביבין ישראל שלא הצריכן הכתוב לשליח"
+   },
+   "problem": "No such ruling or reason is on the page.",
+   "fix": "One cubit, undecided: like the inside or like the outside."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "walks between three curtains one cubit apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמה טרקסין"
+   },
+   "problem": "No curtains are mentioned on this amud, and the previous amud has two curtains, not three.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "is only the sprinkling act itself halachically significant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמה טרקסין לא הכריעו בו חכמים אי כלפנים אי כלחוץ"
+   },
+   "problem": "Sprinkling and the direction faced are not discussed anywhere on this amud.",
+   "fix": "If the Temple's measurements are written in the verse, why was the status of the one-cubit partition in doubt?"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "entering directly facing forward, or entering along the south wall and then turning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "The page has no paths of facing forward against turning and no sprinkling. The routes are in the Sanctuary, and the wall route is excluded by soot.",
+   "fix": "The verses give 40 and 20 cubits; is the one-cubit partition part of either, or are walls simply not counted, so that the doubt is only about its sanctity?"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling",
+   "quote": "The Talmud rules that the HP must enter walking directly forward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אלא קדושתיה אי כלפנים אי כלחוץ"
+   },
+   "problem": "The Talmud gives no such ruling and no reason about turning one's back. The topic's move is Ravina's: the doubt cannot be about measurements, so it is about sanctity.",
+   "fix": "Ravina shows that the verses count only the open space and not walls, so the doubt must be about the partition's sanctity."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling",
+   "quote": "approaching sideways from the south wall and then turning is considered disrespectful and is prohibited",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "The page has no such prohibition; the route by the wall is avoided because of soot on the garments.",
+   "fix": "The Sages left undecided whether the one-cubit partition is holy like the inside or like the outside."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later authority not on the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמה טרקסין לא הכריעו בו חכמים אי כלפנים אי כלחוץ"
+   },
+   "problem": "The Rambam is not cited on the page or in Rashi, and the matter here is left undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.type"
+   ],
+   "severity": "S2",
+   "rule": "P4 type claims a ruling the page does not reach",
+   "quote": "legal_principle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "לא הכריעו בו חכמים"
+   },
+   "problem": "The topic ends with an undecided status, not a legal principle.",
+   "fix": "Use a type that fits an unresolved or analytical topic.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Learners focus on the sprinkling as the main act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמה טרקסין לא הכריעו בו חכמים אי כלפנים אי כלחוץ"
+   },
+   "problem": "The page does not discuss sprinkling or the position for it.",
+   "fix": "Learners may think the doubt is about where the partition stood, when it is about its sanctity."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Yosef of Hutzal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוסי אמר לך חביבין ישראל שלא הצריכן הכתוב לשליח"
+   },
+   "problem": "Lines 1 to 2 hold Rabbi Yosei's reply. Yosef of Hutzal appears only on line 22.",
+   "fix": "Rabbi Yosei"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Does the HP enter the Holy of",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוסי אמר לך חביבין ישראל שלא הצריכן הכתוב לשליח"
+   },
+   "problem": "No one asks about entering from the right. The cited line says Israel is beloved and needs no agent.",
+   "fix": "Rabbi Yosei answers: Israel is beloved, for the verse did not require them to use an agent, so direct entry is fine."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose step type",
+   "quote": "question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ורבי יוסי אמר לך"
+   },
+   "problem": "The step's line is an answer, not a question.",
+   "fix": "answer"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "The cited line is the Gemara's question on Rabbi Yehuda and its answer. Rabbi Natan first speaks on line 4, on another subject.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling and reason",
+   "quote": "Direct entry (facing inward) is more respectful",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "The line asks why Rabbi Yehuda does not send him between the menorah and the wall, and answers that his garments would be blackened. There is no ruling about respect.",
+   "fix": "The Gemara asks: for Rabbi Yehuda too, let him enter between the menorah and the wall. Answer: his garments would be blackened."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].type"
+   ],
+   "severity": "S2",
+   "rule": "P4 type claims a ruling",
+   "quote": "ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "נמי ניעול בין מנורה לכותל"
+   },
+   "problem": "The cited line is a question and answer; nothing is ruled.",
+   "fix": "question"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number and content not on the page",
+   "quote": "In the Second Temple: three curtains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמה טרקסין"
+   },
+   "problem": "Curtains are not mentioned on this amud. The previous amud's Mishnah has two curtains, not three.",
+   "fix": "Rabbi Natan: the Sages did not decide whether the one-cubit partition is like the inside or like the outside."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ר נתן אמה טרקסין"
+   },
+   "problem": "The third move of the topic, on the one-cubit partition, is Rabbi Natan's. The Gemara says nothing about curtains on the cited line, and the page summary credits this same statement to R. Natan.",
+   "fix": "Rabbi Natan (with his actual statement, line 4)",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-052a-l02",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "The step about the one-cubit space and curtains points to the line about soot on the garments, which does not support it.",
+   "fix": "Point to yoma-052a-l04, line 4, with the corrected text."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 main argument missing",
+   "quote": "Yosef of Hutzal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ודילמא לא מהני עשרין ולא מהני ארבעין וחללא קא חשיב כותלים לא קא חשיב"
+   },
+   "problem": "The steps skip the whole argument of lines 4 to 20: Rabbi Natan's statement, Ravina's objection from the verses, his proof from the mishna of 100 cubits, and the conclusion about sanctity.",
+   "fix": "Add steps for Rabbi Natan (4), Ravina's objection (5 to 13), his resolution (13 to 16), the mishna proof (16 to 20) and the conclusion (20 to 21).",
+   "doubt": true
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented requirement",
+   "quote": "The Talmud requires direct entry walking face-forward toward the kapporet from the very beginning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "No such requirement is on the page.",
+   "fix": "Replace with a correction about the partition: the doubt is about its sanctity, not its measurements."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "turning one's back during it is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוסי אמר לך חביבין ישראל שלא הצריכן הכתוב לשליח"
+   },
+   "problem": "The page says nothing about turning one's back, and the sentence contradicts the topic's own core move, which calls it disrespect.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The High Priest approached along the south wall and then turned toward the kapporet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ור' יהודה נמי ניעול בין מנורה לכותל משחרי מאניה"
+   },
+   "problem": "The misconception concerns a subject (turning to the kapporet) that is not on this amud.",
+   "fix": "The Sages did not know where the one-cubit partition stood.",
+   "doubt": true
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "He enters directly (facing inward), which is more respectful",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ורבי יוסי אמר לך חביבין ישראל שלא הצריכן הכתוב לשליח"
+   },
+   "problem": "This reason is not on the page; Rabbi Yosei's reason is that Israel is beloved.",
+   "fix": "Rabbi Yosei: directly, because Israel is beloved and needs no agent."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the Second Temple three curtains were one cubit apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמה טרקסין"
+   },
+   "problem": "No curtains are on this amud, and the Mishnah on the previous amud has two.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 question the page does not answer",
+   "quote": "How does the HP enter the Holy of Holies and why?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמה טרקסין לא הכריעו בו חכמים אי כלפנים אי כלחוץ"
+   },
+   "problem": "The page does not settle how the High Priest enters; it gives reasons for competing views and then turns to the partition.",
+   "fix": "According to Ravina's analysis, what was the Sages' doubt about the one-cubit partition?",
+   "doubt": true
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 and S1 invented ruling",
+   "quote": "The HP enters the Holy of Holies directly (most respectful)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לא הכריעו בו חכמים אי כלפנים אי כלחוץ"
+   },
+   "problem": "No ruling is stated in these lines. The route is a dispute and the partition is expressly undecided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he walked between three curtains one cubit apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמה טרקסין"
+   },
+   "problem": "No curtains on this amud; the previous amud has two.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three curtains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמה טרקסין"
+   },
+   "problem": "The page has a one-cubit partition and no curtains; three is also contradicted by the two of the previous amud.",
+   "fix": "one-cubit partition (amah traksin)"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 element not on the page",
+   "quote": "parochet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמה טרקסין"
+   },
+   "problem": "No parochet is mentioned on this amud.",
+   "fix": "Replace with the 40-cubit Sanctuary and the 20-cubit Holy of Holies."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose tags",
+   "quote": "two curtains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמה טרקסין"
+   },
+   "problem": "Tags name curtains, kavod and Yosef of Hutzal, none of which is in this topic's lines, and omit amah traksin and Ravina. They are also not lowercase slugs.",
+   "fix": "amah-traksin, rabbi-natan, ravina, temple-measurements"
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge"
+   ],
+   "severity": "S3",
+   "rule": "S3 thin background",
+   "quote": "kavod principles",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמה טרקסין"
+   },
+   "problem": "The background needed (the dispute over the route on 51b and what amah traksin is) is missing.",
+   "fix": "State the previous amud's route dispute and explain amah traksin."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 not the topic, invented ruling",
+   "quote": "The HP enters the Holy of Holies directly facing the kapporet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "בעי יוסף איש הוצל ודביר בתוך הבית מפנימה הכין לתתן שם"
+   },
+   "problem": "Lines 21 to 28 are about how to read I Kings 6:19. Nothing is said about facing the kapporet.",
+   "fix": "Yosef of Hutzal's dilemma: how is the verse about the devir to be read?"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented confirmation",
+   "quote": "The Gemara confirms: the HP enters facing directly toward the kapporet (Ark cover) without turning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "The Gemara confirms nothing of the kind; it sets out two readings of a verse and then objects that there are only five undecided verses.",
+   "fix": "Does the verse mean the space inside the partition was prepared for the Ark, or that the partition's own place was inside?"
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 not the topic",
+   "quote": "Facing the Kapporet Directly - Maximum Reverence Requires Directness",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "בעי יוסף איש הוצל ודביר בתוך הבית מפנימה הכין לתתן שם"
+   },
+   "problem": "The title describes a subject absent from the topic's lines.",
+   "fix": "Yosef of Hutzal's Dilemma: Reading the Verse About the Devir"
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "Approaching the divine presence: directly, facing it, without turning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "The lines concern the punctuation of a verse, not body posture.",
+   "fix": "Where one pauses in the verse decides whether the partition's place was holy like the inside."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "No practice, and no later generations, are mentioned.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "HP faces the kapporet directly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "בעי יוסף איש הוצל ודביר בתוך הבית מפנימה הכין לתתן שם"
+   },
+   "problem": "Not in these lines.",
+   "fix": "Yosef of Hutzal: pause after 'within' or not?"
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "does the exact direction he faces during the sprinkling motion matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "Sprinkling and direction are not discussed.",
+   "fix": "How can a pause in the verse change the status of the partition?"
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "demand that the HP orient his entire body and gaze directly at the kapporet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "The tension on the page is between two readings of I Kings 6:19.",
+   "fix": "Either the partition stands in the House and the Ark's place is inside it, or the partition's own place is inside."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented teaching",
+   "quote": "The Talmud teaches that the HP must face the kapporet directly during the sprinkling act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "ומי מספקא ליה והתניא איסי בן יהודה אומר חמש מקראות בתורה אין להן הכרע"
+   },
+   "problem": "The Talmud's move is to set out the two readings and to object from Isi ben Yehuda's list of five undecided verses.",
+   "fix": "The Gemara sets out two readings, then asks how Yosef could be in doubt when Isi ben Yehuda taught that there are five undecided verses."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling",
+   "quote": "The High Priest must face the kapporet directly during blood sprinkling in the Holy of Holies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "No such rule is on the page.",
+   "fix": "The status of the partition's place depends on how I Kings 6:19 is read; the amud ends mid-objection."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.type"
+   ],
+   "severity": "S2",
+   "rule": "P4 type claims a ruling",
+   "quote": "legal_principle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "איבעיא להו"
+   },
+   "problem": "The topic is an open dilemma cut off at the page end.",
+   "fix": "Use a type that fits an open question.",
+   "doubt": true
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the exact bodily orientation is itself ritually significant",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "Bodily orientation is not discussed.",
+   "fix": "Learners may miss that both readings use the same words and differ only in where the pause falls."
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "והיינו דאמר רבי יוחנן בעי יוסף איש הוצל"
+   },
+   "problem": "The topic opens with Rabbi Yochanan reporting Yosef of Hutzal's dilemma.",
+   "fix": "Rabbi Yochanan, reporting Yosef of Hutzal"
+  },
+  {
+   "id": "F55",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling",
+   "quote": "The HP enters facing the kapporet directly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "בעי יוסף איש הוצל ודביר בתוך הבית מפנימה הכין לתתן שם"
+   },
+   "problem": "Nothing in the topic or on the cited line 8 says this.",
+   "fix": "Rabbi Yochanan: Yosef of Hutzal raised a dilemma about 'And a devir in the midst of the House within he prepared, to set there the Ark'."
+  },
+  {
+   "id": "F56",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].type"
+   ],
+   "severity": "S2",
+   "rule": "P4 type claims a ruling",
+   "quote": "ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "בעי יוסף איש הוצל"
+   },
+   "problem": "The step's place in the topic is a dilemma, not a ruling.",
+   "fix": "question"
+  },
+  {
+   "id": "F57",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line, outside the topic",
+   "quote": "yoma-052a-l05",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "רחבו ושלשים אמה קומתו וכתיב וארבעים"
+   },
+   "problem": "The link goes to line 8, a verse of measurements in the first topic, outside this topic's range of 21 to 26 and unrelated to the step.",
+   "fix": "yoma-052a-l21, line 21"
+  },
+  {
+   "id": "F58",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented principle given to the Gemara",
+   "quote": "Facing forward when approaching a sacred object",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "The Gemara states no such principle.",
+   "fix": "The Gemara explains the two readings, then objects from Isi ben Yehuda's baraita."
+  },
+  {
+   "id": "F59",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker credited with words not on the page",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "באמה היה הבית הוא ההיכל לפני"
+   },
+   "problem": "The cited line is a verse quoted by Ravina; the Gemara says nothing of the kind there or in the topic.",
+   "fix": "Gemara, with the actual step of lines 24 to 26",
+   "doubt": true
+  },
+  {
+   "id": "F60",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line, outside the topic",
+   "quote": "yoma-052a-l05",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "באמה היה הבית הוא ההיכל לפני"
+   },
+   "problem": "The link goes to line 9 in the first topic, a verse about the Sanctuary's length.",
+   "fix": "yoma-052a-l24, line 24"
+  },
+  {
+   "id": "F61",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 main argument missing",
+   "quote": "The HP enters facing the kapporet directly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "והתניא איסי בן יהודה אומר חמש מקראות בתורה אין להן הכרע"
+   },
+   "problem": "The steps leave out the dilemma, both readings and the objection from Isi ben Yehuda.",
+   "fix": "Add steps for lines 21 to 24, 24 to 26, and 26 to 28.",
+   "doubt": true
+  },
+  {
+   "id": "F62",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented requirement",
+   "quote": "The HP must orient himself directly facing the kapporet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "No such requirement is on the page.",
+   "fix": "Replace with a correction about the two readings of the verse."
+  },
+  {
+   "id": "F63",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The HP can approach the kapporet from any direction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "The subject is not on this amud.",
+   "fix": "The verse plainly says the partition was outside the inner sanctity.",
+   "doubt": true
+  },
+  {
+   "id": "F64",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "Direct facing is the most respectful approach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היכי קאמר קרא ודביר בתוך הבית מפנימה הכין לתתן שם או דילמא הכי קאמר"
+   },
+   "problem": "No line supports this answer.",
+   "fix": "Whether the partition's own place had the sanctity of the inside."
+  },
+  {
+   "id": "F65",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 assumes what the page does not say",
+   "quote": "Why does the HP face the kapporet directly when entering?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "בעי יוסף איש הוצל ודביר בתוך הבית מפנימה הכין לתתן שם"
+   },
+   "problem": "The question presumes a fact absent from the page.",
+   "fix": "What depends on how Yosef of Hutzal's verse is read?"
+  },
+  {
+   "id": "F66",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 and S1 invented ruling",
+   "quote": "The HP enters the Holy of Holies directly facing the kapporet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "איבעיא להו היכי קאמר קרא"
+   },
+   "problem": "The topic is an open dilemma cut off mid-objection; no ruling is stated.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F67",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose tags",
+   "quote": "kapporet approach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "יוסף איש הוצל"
+   },
+   "problem": "None of the tags fits the topic's lines.",
+   "fix": "yosef-of-hutzal, devir, isi-ben-yehuda, undecided-verses"
+  },
+  {
+   "id": "F68",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements"
+   ],
+   "severity": "S3",
+   "rule": "S3 elements not on the page",
+   "quote": "cheruvim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "הבית מפנימה הכין לתתן שם את ארון"
+   },
+   "problem": "Kapporet, cheruvim and approach direction are not mentioned.",
+   "fix": "devir partition, inner space, Ark"
+  },
+  {
+   "id": "F69",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 tail of a segment",
+   "quote": "26",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מספקא ליה והתניא איסי בן יהודה אומר חמש מקראות בתורה אין להן הכרע"
+   },
+   "problem": "The range ends at 26 while the topic's last segment runs through line 28.",
+   "fix": "21 to 28",
+   "doubt": true
+  },
+  {
+   "id": "F70",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "the partition. 'he counts it for itself' - referring to the place of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אל הבית הזה"
+   },
+   "problem": "This is the English of Rashi line 17.",
+   "fix": "toward this house' (I Kings 8) - therefore"
+  },
+  {
+   "id": "F71",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "toward this house' (I Kings 8) - therefore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "קחשיב לדידיה"
+   },
+   "problem": "This is the English of Rashi line 5.",
+   "fix": "the partition. 'he counts it for itself' - referring to the place of"
+  },
+  {
+   "id": "F72",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "the archway of the entrance, the thickness of the wall that rises",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "המחיצה לבד מן הששים"
+   },
+   "problem": "This is the English of Rashi line 21.",
+   "fix": "the partition separately from the sixty cubits. 'the wall of"
+  },
+  {
+   "id": "F73",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "the partition separately from the sixty cubits. 'the wall of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "כיפת הפתח עובי החומה שעולה"
+   },
+   "problem": "This is the English of Rashi line 18.",
+   "fix": "the archway of the entrance, the thickness of the wall that rises"
+  },
+  {
+   "id": "F74",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "to place there the Ark - so this shows that the sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "שאחורי בית הכפרת"
+   },
+   "problem": "This is the English of Rashi line 30.",
+   "fix": "that is behind the House of Atonement. 'how does"
+  },
+  {
+   "id": "F75",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "that is behind the House of Atonement. 'how does",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "לתת שם את הארון אלמא דביר"
+   },
+   "problem": "This is the English of Rashi line 25.",
+   "fix": "to place there the Ark - so this shows that the devir [the partition]"
+  },
+  {
+   "id": "F76",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "via the side entrance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "פירותיהן דרך טרקסמון כדי לחייבם"
+   },
+   "problem": "Traksmon is the regular front entry of the house: bringing produce in that way is what makes it liable for tithes, and Rashi uses it as proof of a term for coming inside. A side entrance gives the opposite sense.",
+   "fix": "their produce by way of the traksmon [the main entrance], in order to obligate them"
+  },
+  {
+   "id": "F77",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[32].en",
+    "rashi[33].en",
+    "rashi[25].en"
+   ],
+   "severity": "S2",
+   "rule": "P7, S2 misleading term",
+   "quote": "the sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "דמקום הדביר גופיה"
+   },
+   "problem": "Rashi has just defined devir as the partition (line 15), and his point is whether the partition's own place is holy like the inside. 'Sanctuary' is this page's word for the Heichal, so a learner would think Rashi is asking about the outer hall. (The phrase shown at line 25 belongs to line 30.)",
+   "fix": "Use 'devir [the partition]' in each line.",
+   "doubt": true
+  },
+  {
+   "id": "F78",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 two comments run together",
+   "quote": "it is the partition before the devir - the space of the House",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "היא המחיצה לפני הדביר חלל בית"
+   },
+   "problem": "'Before the devir' is a new phrase being explained (the space of the Holy of Holies), not part of the definition of devir. As written, the devir is defined as a partition before itself.",
+   "fix": "it is the partition. 'before the devir' - the space of the House",
+   "doubt": true
+  },
+  {
+   "id": "F79",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct clarifying words without brackets",
+   "quote": "on their behalf",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ליכנס לפומבי"
+   },
+   "problem": "'On their behalf' is not in the Hebrew line.",
+   "fix": "their agent is beloved, to enter publicly."
+  },
+  {
+   "id": "F80",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the hanging edge opposite him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דרך הפריפה שכנגדו"
+   },
+   "problem": "The word means the fastened-back fold or opening of the curtain, through which he sees in; 'hanging edge' does not convey an opening.",
+   "fix": "through the fastened-back opening [of the curtain] opposite him",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 84,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page or manuscripts",
+  "Rashi's citations of the Jerusalem Talmud and Berachot 35b were judged from memory and from the wording on the page, not looked up",
+  "Verse references in the shown English were checked from memory only"
+ ]
+}

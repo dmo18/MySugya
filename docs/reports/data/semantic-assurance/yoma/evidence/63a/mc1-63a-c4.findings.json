@@ -1,0 +1,323 @@
+{
+ "reviewId": "mc1-63a-c4",
+ "daf": "63a",
+ "pageReading": "Lines 1-3: end of Ravina's statement begun on 62b: one who slaughtered them outside before the Heichal doors opened is exempt; lacking the opening is like lacking an action. 3-7: Gemara asks whether Rav Chisda accepts hoil, since he says a Pesach slaughtered outside in the rest of the year is exempt if for its own sake, liable if not; unspecified counts as for its own sake; why not say hoil. 8-9: answer: there uprooting is needed, here not. 9-10: Rabbah bar Shimi taught both in Rabbah's name, same difficulty and answer. 10-17: Rav Dimi (R. Yirmeya, R. Yochanan): exempt either way; Rav Dimi asked R. Yirmeya about not for its own sake; uprooting outside is not uprooting. 17-20: Ravin, same chain: liable either way. 20-30: Gemara objects from a mishnah on lacking time (sin and guilt offerings exempt, burnt and peace liable) with R. Chilkiya bar Tovi limiting it to for its own sake; answer: there uprooting is needed, a Pesach in the rest of the year is a peace offering. 30-33: Rav Ashi teaches liable, R. Yirmeya of Difti exempt (needs uprooting, outside uprooting is none), against R. Chilkiya. 33-35: the Master: after lots liable for God's goat, exempt for Azazel's. 35-38: baraita quotes Lev 17:3-4, continuing on 63b. 39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "whether Rav Chisda rejects the reasoning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "ומי אית ליה לרב חסדא הואיל"
+   },
+   "problem": "The Gemara asks whether Rav Chisda accepts (has) the reasoning, not whether Rav Chisda rejects it.",
+   "fix": "whether Rav Chisda accepts the reasoning 'since it is fit' (hoil)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable/exempt)",
+   "quote": "as making one exempt for an offering that is not fit inside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "לחייב על קרבן שאינו ראוי"
+   },
+   "problem": "Rashi explains hoil as making one liable, not exempt.",
+   "fix": "Rashi explains 'since it is fit' as making one liable for an offering that is not fit inside for its own purpose"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong direction",
+   "quote": "'For its own sake, he is obligated'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "לשמו פטור"
+   },
+   "problem": "The line says exempt (patur), the English says obligated.",
+   "fix": "'For its own sake, he is exempt'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "the designation; but outside, its original designation always remains upon it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "ואע\"פ שלקחו לשם"
+   },
+   "problem": "This English belongs to another line (entry 25); this line says it requires uprooting, and even though he took it for the sake of.",
+   "fix": "require uprooting'. And even though he took it for the sake of"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "require uprooting' - even though he took it for the sake of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "אבל בחוץ לעולם שמו עליו"
+   },
+   "problem": "This English belongs to entry 11; this line says: the name; but outside, its name always remains on it.",
+   "fix": "the name; but outside, its name always remains upon it."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "a nazirite along with them. And the metzora, too, we did not learn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לא הכשירו אלא בפנים ובעקירת"
+   },
+   "problem": "This English belongs to entry 46; this line says Scripture validated it only inside and with uprooting.",
+   "fix": "it validated it only inside and with an uprooting of"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "it validated it only when slaughtered inside and with an uprooting of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "נזיר בהדייהו ואף מצורע לא שנינו"
+   },
+   "problem": "This English belongs to entry 24; this line says: a nazirite along with them, and a metzora too we did not learn.",
+   "fix": "a nazirite along with them. And the metzora, too, we did not learn"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[2].question",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reports of R. Yochanan ... the three versions both stand ... the three people named Yirmeya ... Which three points ... three different sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כי אתא רבין אמר רבי ירמיה אמר רבי יוחנן"
+   },
+   "problem": "The number is two throughout: two reports (Rav Dimi, Ravin), two final versions, two men named Yirmeya, two points (needs uprooting; uprooting outside is not uprooting).",
+   "fix": "Replace 'three' with 'two' (title: 'two reports'; resolution: 'both versions stand')."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chilkiya bar Tovi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "ואפי' לשמו והתנן"
+   },
+   "problem": "The objection 'even for its own sake? But we learned' is the anonymous Gemara's; Rav Chilkiya bar Tovi only speaks from line 25.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "who, The Gemara states, says that uprooting done outside is called uprooting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "דאמר עקירת חוץ שמה עקירה"
+   },
+   "problem": "The Gemara only says the view disagrees with Rav Chilkiya; that Rav Chilkiya holds uprooting outside is uprooting is Rashi's statement.",
+   "fix": "who, Rashi states, says that uprooting done outside is called uprooting"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "איש איש מבית ישראל"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency; the verses are about slaughtering outside.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר מר משהגריל עליהן חייב"
+   },
+   "problem": "The lines quote the Master's statement and state no halachic conclusion; the topic is also marked not resolved on this amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud named outside background",
+   "quote": "peace offerings, named at the end of 62b",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שחטן בחוץ קודם שנפתחו"
+   },
+   "problem": "The identity of 'them' is shown only on 62b and is stated outside a background item.",
+   "fix": "Say 'them' and leave the identification to the background item.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-063a-l03a].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss versus Rashi",
+   "quote": "Since a particular situation could come to be in the future, it is viewed as though it existed already in the present?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משום הואיל וראוי לשם קרבן אחר"
+   },
+   "problem": "Rashi explains hoil here as liability because the animal is fit for another offering, not as treating a future situation as present.",
+   "fix": "Since it is fit for another offering, is one liable?",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "for the purpose of another offering?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "לשם קרבן אחר"
+   },
+   "problem": "The question mark has no basis; the line completes the statement of the previous line.",
+   "fix": "for the sake of another offering."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 431,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Printed letters against a Vilna scan",
+  "Verse wording against an external Chumash text (checked from memory only for Lev 17:3-4)"
+ ]
+}

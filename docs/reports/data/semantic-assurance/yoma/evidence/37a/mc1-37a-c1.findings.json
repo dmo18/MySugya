@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-37a-c1",
+ "daf": "37a",
+ "pageReading": "1-5: the source for 'please' in the confession is Horeb, and for the Name the broken-necked heifer, both by the shared word 'atonement'. 5-9: Abaye: Horeb cannot learn from the heifer (what was, was), but the heifer should learn 'please' from Horeb; if you say it does, the priests' formula in the mishnah has no 'please'; difficult, left open. 9-15: 'and they answer after him': baraita, Rabbi from Deut 32:3 (Moses speaking), Chananya nephew of R. Yehoshua from Prov 10:7 (the prophet speaking). 16-28: Mishnah: east of the courtyard, north of the altar, Deputy right, head of the father's house left; two goats, kalpi, two eshkeroa lots that ben Gamla made of gold; ben Katin's twelve spouts and mukhni; Munbaz's gold handles; Helene's lamp and sotah tablet; Nicanor's doors. 28-31: the altar is not in the north, so the Mishnah is R. Eliezer ben Yaakov; objection from the first clause (R. Elazar b. R. Shimon); all is R. Eliezer ben Yaakov, teach 'in between the vestibule and the altar'. 31-37: Rav Yehuda: one who walks to his teacher's right is a boor; objections from the Mishnah and from the baraita of three on the road and the angels; Rav Shmuel bar Pappa before Rav Adda: so that his teacher is covered by him; objection from a baraita (alongside a boor, behind arrogant); he turns to the side. 37-46: baraita: lots of any material; one for the Lord and one for Azazel, not two on each in either way; 'lots' teaches that they be alike; 'any material' is needed because of the gold head-plate; 'lot, lot' includes olive, walnut, eshkeroa. 47-51: twelve spouts for twelve priests; morning upper, evening lower; mukhni is a wheel (Abaye); why did Munbaz not make the vessels themselves of gold? Open at the foot of the amud. 52: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It raises that possibility and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "וכי תימא ה\"נ והתנן"
+   },
+   "problem": "The Gemara raises the possibility that the heifer does have \"please\" only to refute it from the priests' words, which lack it, and ends \"difficult\". It does not accept it; the correction contradicts its own next sentence.",
+   "fix": "It raises that possibility and rejects it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "מני ראב\"י היא"
+   },
+   "problem": "Nothing on the page speaks of later practice; the Gemara only infers where the altar stands and ascribes the Mishnah to R. Eliezer ben Yaakov.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "כולה ראב\"י היא"
+   },
+   "problem": "The topic is an analysis of whose view the Mishnah follows. No line states a halachic ruling or says that the halacha follows R. Eliezer ben Yaakov.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi, not the Gemara)",
+   "quote": "The Gemara states it as berosh (cypress).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "של אשכרוע. ברוש"
+   },
+   "problem": "The identification with berosh is Rashi's comment. The Gemara on this page never explains eshkeroa this way.",
+   "fix": "Boxwood, the first material of the two lots; Rashi explains it as berosh (cypress)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רב יהודה המהלך לימין רבו הרי זה בור"
+   },
+   "problem": "The statement that one who walks to the right of his teacher is a boor is Rav Yehuda's, not Rav Shmuel bar Pappa's. The page summary and the shown English also name Rav Yehuda.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "תרגומא רב שמואל בר פפא קמיה דרב אדא"
+   },
+   "problem": "The explanation given before Rav Adda (\"so that his teacher is covered by him\") is Rav Shmuel bar Pappa's, not Rav Yehuda's. The two sages are exchanged through the whole topic.",
+   "fix": "Rav Shmuel bar Pappa"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "That is the thought the baraita accepts.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "יכול אף זה כן ת\"ל גורל גורל ריבה"
+   },
+   "problem": "The baraita raises the thought that the lot must be gold and rejects it from the verse, which includes other materials.",
+   "fix": "That is the thought the baraita rejects."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara quotes four things that were made.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "מונבז המלך עשה כל ידות הכלים"
+   },
+   "problem": "On these lines the Gemara quotes three things: the twelve spouts (47), the mukhni (50) and Munbaz's handles (51). The field itself goes on to list only a first, second and third.",
+   "fix": "The Gemara quotes three things that were made."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "Three walking together on the road - they should not walk one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ומנין שבאנא. יהא וידוי זה"
+   },
+   "problem": "The helper English does not translate this Hebrew line; it is the translation of Rashi line 61. The two lines' English has been exchanged.",
+   "fix": "And from where do we derive that with 'please' - this confession should be. Atonement is stated at Horeb - in the incident of the calf"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "And from where do we derive that with 'please' - this confession should be. Atonement is stated at Horeb - in the incident of the calf",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שהיו מהלכין בדרך"
+   },
+   "problem": "The helper English does not translate this Hebrew line; it is the translation of Rashi line 1. The two lines' English has been exchanged.",
+   "fix": "Three walking together on the road - they should not walk one"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "opposite the east side of the altar is not considered north. The urn -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אבל לא לקרבן כל כך לצד ההיכל"
+   },
+   "problem": "The helper English does not translate this Hebrew line; it is the translation of Rashi line 25. The two lines' English has been exchanged.",
+   "fix": "but not to bring them so close toward the Sanctuary"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "but not to bring them so close toward the Sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "צפון כנגד מזרחו של מזבח"
+   },
+   "problem": "The helper English does not translate this Hebrew line; it is the translation of Rashi line 17. The two lines' English has been exchanged.",
+   "fix": "opposite the east side of the altar is not considered north. The urn -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "on it - so that he would not need to bring a Torah scroll to copy",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ליפסל מים קדושים"
+   },
+   "problem": "The helper English does not translate this Hebrew line; it is the translation of Rashi line 38. The two lines' English has been exchanged.",
+   "fix": "of sanctified water for it to become disqualified. Chandelier -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate this line",
+   "quote": "of sanctified water for it to become disqualified. Chandelier -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ולא יצטרך להביא תורה לכתוב"
+   },
+   "problem": "The helper English does not translate this Hebrew line; it is the translation of Rashi line 34. The two lines' English has been exchanged.",
+   "fix": "on it - so that he would not need to bring a Torah scroll to copy"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 379,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the related topics on 35b, 36a, 36b, 37b and 38a (relatedSugyot ids) fit: their content is not in the packet.",
+  "The Hebrew text itself against a printed Vilna."
+ ]
+}

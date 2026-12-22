@@ -1,0 +1,369 @@
+{
+ "reviewId": "mc1-75b-c4",
+ "daf": "75b",
+ "pageReading": "L1-8: tanna's teaching (begun 75a) that bread asked properly was given properly; eat meat at night; objection from Abaye, answered 'like day'; Rav Acha bar Yaakov on mealtimes. L8-11: meat between teeth vs a month: middling vs wicked. L11-19: Reish Lakish rereads vayishtechu; tanna for R. Yehoshua ben Korcha rereads shatoach; Rabbi objects, baraita on slaughter, layers. L19-21: bread/oil/honey (R. Yosei b. R. Chanina); shlav/slav (R. Chanina). L21-26: Rav Chanan bar Rava's four kinds; the slav in the oven; Rav Yehuda, Rav Chisda, Rava and the child's verse. L26-28: two dews; mechuspas (Reish Lakish, R. Yochanan, Rav Nachman bar Yitzchak). L28-31: baraita, R. Akiva vs R. Yishmael. L31-36: the spade; R. Elazar ben Perata; three parasangs. L36-39: people's complaint; R. Yishmael eivarim and overseas goods. L39: davar acher begins, continues on 76a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chanan bar Rava",
+   "problem": "The reread of vayishtechu as vayishchatu is Reish Lakish's, not Rav Chanan bar Rava's.",
+   "fix": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אמר ריש לקיש אל תקרי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chanan bar Rava",
+   "problem": "The speaker of this step is Reish Lakish.",
+   "fix": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אמר ריש לקיש אל תקרי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "problem": "The four kinds of slav are listed by Rav Chanan bar Rava, not Reish Lakish.",
+   "fix": "Rav Chanan bar Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "א\"ר חנן בר רבא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "became exempt to slaughter",
+   "problem": "The Hebrew says they became liable to slaughter, the opposite of exempt.",
+   "fix": "became liable to slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שנתחייבו שונאיהן של ישראל שחיטה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "An aggadic reconciliation of verses states no halachic ruling, so the bottom line must be empty.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בינונים לאלתר מתו רשעים מצטערין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three dews",
+   "problem": "There are two layers of dew, above and below, not three.",
+   "fix": "two dews",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "טל מלמעלה וטל מלמטה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different words",
+   "problem": "The text names two words tied to the 248 limbs, mechuspas and abirim (read eivarim), not three.",
+   "fix": "two different words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רבי יוחנן אמר דבר שנבלע"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; number conflicts with another field",
+   "quote": "explained in three ways",
+   "problem": "The same topic elsewhere counts two explanations of the spade (R. Yishmael and R. Elazar ben Perata); three counts the two wordings of R. Yishmael separately.",
+   "fix": "explained in two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אף דברים שתגרי אומות העולם"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "telling what the people said",
+   "problem": "The explanation that it dissolves on the palm is Reish Lakish's, not something the people said.",
+   "fix": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר ר\"ל דבר שנימוח"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah",
+   "problem": "R. Yishmael's reply is part of the baraita opened by tanu rabbanan, not a Mishnah.",
+   "fix": "R. Yishmael, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תנו רבנן לחם"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about any practice accepted in later generations.",
+   "fix": "(delete the sentence)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "דבר אחר לחם אבירים אכל איש"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "to which side the clouds are moving",
+   "problem": "This line is about roasting their skewers in the oven and swelling; the English belongs to line 42.",
+   "fix": "to roast their skewers in the oven. 'And it swelled'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לצלות שפודיהם בתנור"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "to roast their skewers in the oven",
+   "problem": "This line is about which side the clouds go; the English belongs to line 22.",
+   "fix": "to which side the clouds are moving. 'But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לאיזה צד עננים הולכים"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "among his barrels, for they were provided for him from Heaven",
+   "problem": "This line says it swelled and thickened from its fat; the English belongs to line 26.",
+   "fix": "from its abundance of fat it swelled and became thick.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "מרוב שומנו הוא נתפח"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "from its abundance of fat it swelled and became thick",
+   "problem": "This line says it was among his barrels, provided from Heaven, and Rav Chisda was Rava's father-in-law; the English belongs to line 23.",
+   "fix": "among his barrels, for they were provided for him from Heaven. 'Rav Chisda' - Rava's father-in-law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בין חביותיו שהיו ממציאין"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "printed at the foot of the page to show how the next amud begins",
+   "problem": "This line is Rashi's comment 'behind them, for they know they will not go back'; the English is the catchword note of line 46.",
+   "fix": "behind them' - for they know they will not go back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "לאחוריהם. דיודעים הם"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "for they know they will not go back",
+   "problem": "Line 46 is only the catchword 'zeh'; the English belongs to line 43.",
+   "fix": "Catchword: 'This'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "זה"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-075b-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "in a straight row",
+   "problem": "The Hebrew and Rashi speak of layers on the ground; a straight row is an added gloss.",
+   "fix": "remove 'in a straight row'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "משטיחין משטיחין"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse citations were checked from memory; no Tanakh text is in the packet."
+ ]
+}

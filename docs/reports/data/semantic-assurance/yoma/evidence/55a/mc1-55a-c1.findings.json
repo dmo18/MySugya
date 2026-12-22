@@ -1,0 +1,377 @@
+{
+ "reviewId": "mc1-55a-c1",
+ "daf": "55a",
+ "pageReading": "Lines 1-4: the end of Rav Yehuda's gesture, 'like one who lashes', then a baraita: he does not sprinkle on the kapporet but against its thickness; for the upward sprinkling the hand is tilted down, for the downward ones up. 4-9: source, Rav Acha bar Yaakov in the name of R. Zeira: the goat's 'below' is superfluous (learned from the bull), so it juxtaposes 'on' to 'before': not actually on. 9-12: the reverse: the bull's 'above' is superfluous and makes 'before' actually on. 12-19: rejected: the bull's 'above' is needed for the school of R. Eliezer ben Yaakov (panim means east), but in the reverse reading the goat's 'below' has no use. 19-28: baraita: goat above one; goat below unknown; from the bull's below (7) or the goat's above (1); 'as he did' decides seven. 28-37: likewise the bull's above: one. 37-41: Mishnah lemma, then R. Meir 'one and seven' and R. Yehuda 'seven and one', no dispute, each by his place. 41-45: all agree the first is counted with each; R. Elazar: so as not to err; R. Yochanan: from 'yazeh'; they differ where he did not count and did not err. 45-49: Mishnah lemma on the golden stand; R. Yehuda: no collection boxes for obligatory bird-offerings because of mixtures; Rav Yosef: obligatory with voluntary; Abaye: make two and label them; the next sentence opens with R. Yehuda and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Eliezer ben Yaakov in the name of R. Zeira",
+   "problem": "The two sages are exchanged through the whole topic. The derivation in R. Zeira's name is said by Rav Acha bar Yaakov, and the teaching about 'face' and the east is from the school of R. Eliezer ben Yaakov. The page summary and page glossary have it right, so the screen also contradicts itself.",
+   "fix": "Rav Acha bar Yaakov in the name of R. Zeira (derivation); the school of R. Eliezer ben Yaakov (the 'face' teaching), in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב אחא בר יעקב אמר רבי זירא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three phrases ... The three hand positions ... The three juxtapositions",
+   "problem": "There are two phrases ('on' and 'before'), two hand positions (down for the upward sprinkling, up for the downward) and two juxtapositions (the derivation and its reverse). Each field itself lists only two.",
+   "fix": "'the two phrases', 'The two hand positions', 'The two juxtapositions'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מזה למעלה מצדד ידו למטה וכשהוא מזה למטה מצדד ידו למעלה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on this amud or in its Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מה לפני דלאו על אף על דלאו על"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing of later practice. The Gemara only names the case in which the two reasons differ and stops there.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "איכא בינייהו דלא מנה ולא טעה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halacha here. The topic's own resolution says it is left open on this amud, and the field itself says the answer is not given, so finalRuling must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ונעביד תרי ונכתוב עלייהו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and it would be valid",
+   "problem": "Rashi says the offering would be disqualified (ותיפסל), because a sin-offering and a burnt-offering have different procedures. The text says the opposite.",
+   "fix": "and it would be invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "ותיפסל שהחובה אחת לחטאת"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "and it become valid",
+   "problem": "ותיפסל means that it becomes disqualified. The English says the opposite.",
+   "fix": "and it become invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "או משל נדבה חובה ותיפסל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "above-sprinkling, and to teach that 'on the kapporet' means like 'before ... for the goat, since it is written regarding it, 'and he shall sprinkle it on'",
+   "problem": "The English of entries 12 and 27 is exchanged. Entry 12 says 'of the goat, as it is written of it, and he shall sprinkle it on'; entry 27 says '(above) of the goat, and to say that on the kapporet is like before'.",
+   "fix": "rashi[12]: for the goat, since it is written regarding it, 'and he shall sprinkle it on'. rashi[27]: above-sprinkling, and to teach that 'on the kapporet' means like 'before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "דשעיר דכתיב ביה והזה אותו על"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "two'; and in R. Yehuda's locale they state the specific ... means only that he tilts his hand downward.",
+   "problem": "The English of entries 31 and 49 is exchanged. Entry 31 speaks of tilting the hand downward; entry 49 speaks of the counting custom in R. Yehuda's place.",
+   "fix": "rashi[31]: means only that he tilts his hand downward. rashi[49]: two'; and in R. Yehuda's locale they state the specific",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "לענין שיהא מצדד ידו למטה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l08].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts the Hebrew and Rashi",
+   "quote": "the High Priest simply turns his hand upward",
+   "problem": "The gloss explains 'upon', the upward sprinkling. For that sprinkling the baraita (line 3) and Rashi here say he tilts his hand downward. It also contradicts the English shown for line 1.",
+   "fix": "and the High Priest simply turns his hand downward in order to sprinkle upward.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אלא לענין שיהא מצדד ידו למטה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Rashi, P10",
+   "quote": "to “upon the Ark cover,” stated with regard to the goat; just as “upon” stated by the goat",
+   "problem": "Rashi says the bull's 'before' is juxtaposed to the bull's own 'on', because the free term comes to teach. The glosses instead give the goat's 'upon', and then speak of the blood of the goat. The write-up, following Rashi, says the bull's own 'on', so the screen disagrees with itself.",
+   "fix": "to 'upon the Ark cover,' also stated with regard to the bull; just as 'upon' means actually upon ... i.e., the blood should touch the thickness of the Ark cover.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לפני דפר לעל דפר שהמופנה בא ללמד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l12].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Rashi",
+   "quote": "to juxtapose it to upward stated with regard to the bull ... to juxtapose it to “upward” stated with regard to the goat",
+   "problem": "By Rashi the goat's 'below' is juxtaposed to the goat's own 'above', and in the reverse reading the bull's 'before' to the bull's own 'on'. The English crosses the two animals in both halves. In the Hebrew 'above of the bull' opens the next clause (it is needed for the school's teaching).",
+   "fix": "Granted, if you say that downward with regard to the goat comes to juxtapose, then upward with regard to the bull is needed for that which the school taught ... However, if you say that upward with regard to the bull comes to juxtapose, for what purpose does downward with regard to the goat come?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "למטה דשעיר לאקושי ליה מעלה דשעיר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail",
+   "quote": "as it states: “And sprinkle.”",
+   "problem": "Rashi learns the number one from the word 'it' (אותו), not from 'and sprinkle'.",
+   "fix": "as it states: 'And sprinkle it', in the singular.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דאותו חדא משמע"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l23].en",
+    "segments[yoma-055a-l25].en",
+    "segments[yoma-055a-l31].en",
+    "segments[yoma-055a-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer of an added speaker label",
+   "quote": "The Gemara raises a difficulty",
+   "problem": "The added labels credit the Gemara with steps inside the baraita that opens at line 19 with 'the Sages taught'. The write-up credits the baraita.",
+   "fix": "The baraita raises a difficulty / continues.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "תנו רבנן והזה אותו על הכפורת"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l41b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "he might mistakenly think that his calculation includes the first sprinkling",
+   "problem": "Rashi gives another reason: repeating the first gives him an interval to set his mind on the count.",
+   "fix": "Gloss by Rashi: repeating it gives him time to concentrate on the count.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "שיהא לו שהות בנתיים לתת לבו למנין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l45a].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss weaker than Rashi",
+   "quote": "the High Priest acted incorrectly, as it is a mitzva to count the first one",
+   "problem": "Rashi on R. Yochanan says 'statute' is written of it, making it indispensable, which is stronger than 'a mitzva'.",
+   "fix": "according to R. Yochanan the count is indispensable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "וכתיבא חוקה לעיכובא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 title style, P8",
+   "quote": "R. Acha bar Yaakov",
+   "problem": "The Hebrew names him Rav Acha bar Yaakov. The write-up writes 'Rav' out for Rav Yehuda and Rav Yosef, so 'R.' here reads as Rabbi.",
+   "fix": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "רב אחא בר יעקב"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 333,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Mishnah reference (Shekalim 6:6) added in the shown English of yoma-055a-l45b: the packet does not hold that text.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

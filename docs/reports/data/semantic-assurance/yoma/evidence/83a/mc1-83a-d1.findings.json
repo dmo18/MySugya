@@ -1,0 +1,1269 @@
+{
+ "reviewId": "mc1-83a-d1",
+ "daf": "83a",
+ "pageReading": "Lines 1-2: the end of a story from 82b; the verse 'the wicked are estranged from the womb' and its outcome, Shabbetai the hoarder of produce. Lines 2-8: the Mishnah's rule of feeding a sick person by experts; R. Yannai: patient says he needs, doctor says not, hear the patient (the heart knows); obvious, but one might think the doctor is surer; doctor says he needs, patient says not, hear the doctor, for confusion has seized the patient. Lines 8-13: objection from the Mishnah (experts, not himself, and not one expert); answer: the patient says he does not need, and another expert agrees with him. Lines 13-18: obvious, doubtful danger is lenient; answer: two others agree with the patient, and although two are like a hundred is only for testimony and assessment follows opinions, that is for money, while here life is in doubt. Lines 18-21: from the latter clause the first clause is where he says he needs; answer: the Mishnah is incomplete; if he says he needs and only one expert says not, he is fed on his own word. Lines 21-23: Mar bar Rav Ashi: even against a hundred. Lines 23-26: Mishnah again, read as: when he says he needs, the experts count as none. Lines 26-32: Mishnah: bulmos, mad dog (R. Matya ben Charash permits), throat medicine on Shabbat (R. Matya), collapse. Lines 32-33: baraita: recovery is known when he tells good from bad; Abaye: by taste. Lines 33-39: baraita: lightest first; carcass before tevel, Sabbatical produce before tevel; tevel or teruma is a dispute of tannaim (first tanna tevel, Ben Teima teruma). Rabba: where chullin suffices all agree to prepare it and feed him; they dispute where it does not suffice; one holds tevel graver since teruma is fit for a priest, the other teruma graver since tevel can be fixed. Line 40: catchword; the discussion continues on 83b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].topicTags[1]",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "זורו רשעים מרחם נפק מינה שבתאי אצר"
+   },
+   "problem": "R. Yochanan says nothing on this amud. The words are a verse called out over a woman's unborn child, from whom Shabbetai the hoarder came. The context lines show that the statement belongs to R. Hanina's case; R. Yochanan is only the child born in the other case.",
+   "fix": "Remove R. Yochanan everywhere. Label the step 'Rabbi Hanina (continued from 82b)' and title the topic 'The verse applied to Shabbetai the hoarder'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].finalRuling",
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule, added doctrine",
+   "quote": "innate evil inclination",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "נפק מינה שבתאי אצר"
+   },
+   "problem": "The page has only a verse applied to one child who became a hoarder. It says nothing about the yetzer hara, inborn evil in all people, free choice, or the purpose of Yom Kippur atonement. The topic's own misconception correction says the opposite (not a general doctrine), so the screen contradicts itself.",
+   "fix": "Rewrite the fields around the verse and its outcome: Shabbetai the hoarder of produce."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong source layer",
+   "quote": "reads the Mishnah as describing the yetzer hara as innate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "זורו רשעים מרחם נעשו זרים ונתנכרו לאביהם שבשמים"
+   },
+   "problem": "The words are a verse (Psalms 58:4), not a Mishnah, and Rashi explains them as becoming estranged from their Father in heaven, not as a yetzer hara doctrine.",
+   "fix": "The verse 'the wicked are estranged from the womb' is applied to this child, and Shabbetai the hoarder came from her."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "נפק מינה שבתאי אצר"
+   },
+   "problem": "The topic is a narrative with no ruling at all; a halachic bottom line is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "P16",
+   "quote": "matching her failure to be settled by the Yom Kippur reminder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "זורו רשעים מרחם"
+   },
+   "problem": "The craving woman and the whispered Yom Kippur reminder stand only on 82b. A quiz answer on this amud rests on content of the previous amud.",
+   "fix": "That the child, who became Shabbetai the hoarder of produce, was estranged already from the womb."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3: added detail",
+   "quote": "famine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "להפקיע שערים"
+   },
+   "problem": "Neither the Gemara nor Rashi mentions famine years or the poor. Rashi says only that he hoarded to push prices up. The detail comes from the shown English's gloss.",
+   "fix": "He hoarded produce to push up prices.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling / direction",
+   "quote": "Expert medical assessment is privileged over patient self-report",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "חולה אומר צריך ורופא אומר אינו צריך שומעין לחולה"
+   },
+   "problem": "As a general rule this is false: when the patient says he needs food and the doctor says not, one listens to the patient. The doctor prevails only when the patient denies the need. It also contradicts the topic's own steps and misconception.",
+   "fix": "If the patient says he needs food, one listens to him over the doctor; if the doctor says he needs it and the patient says not, one listens to the doctor."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false case",
+   "quote": "when the patient says he needs to eat and the doctor agrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "חולה אומר צריך ורופא אומר אינו צריך"
+   },
+   "problem": "The case is that the doctor disagrees and says he does not need to eat.",
+   "fix": "when the patient says he needs to eat and the doctor says he does not"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "the physician's eyes see danger the patient may not perceive or report",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "תונבא הוא דנקיט"
+   },
+   "problem": "The page's reason for following the doctor is that confusion has seized the patient, not that medical expertise is objective evidence.",
+   "fix": "One follows the doctor because the illness has confused the patient."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אמר ר' ינאי חולה אומר צריך"
+   },
+   "problem": "The ruling is Rabbi Yannai's, as the step's own text says, but the speaker field says Gemara.",
+   "fix": "Rabbi Yannai"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "נמי אמר ר' ינאי דשומעין לרופא"
+   },
+   "problem": "The reverse case is the second half of Rabbi Yannai's ruling; Rashi says so expressly.",
+   "fix": "Rabbi Yannai"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "he feels his own pain that the doctor cannot measure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "פשיטא מהו דתימא רופא קים ליה טפי"
+   },
+   "problem": "The Gemara's question (obvious!) and its answer (one might have thought the doctor is more certain) are left out.",
+   "fix": "Add a step for the question and the answer."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "and we err toward saving life",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "תונבא הוא דנקיט"
+   },
+   "problem": "The page gives one reason here, the patient's confusion. The leniency reason is added.",
+   "fix": "Drop the last clause."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so three are needed to outweigh him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "תרי אחריני בהדיה דאמרי לא צריך ואע\"ג דאמר רב ספרא תרי כמאה ומאה כתרי"
+   },
+   "problem": "The number is two throughout: two experts who say feed, two others who say not, and Rav Safra's 'two are like a hundred'. The text says three.",
+   "fix": "Replace three with two: two experts are needed; two say feed against two plus the patient; 'two are like a hundred'; two witnesses."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "experts oppose one who says the patient needs food",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "לא צריכא דאיכא תרי אחריני בהדיה דאמרי לא צריך"
+   },
+   "problem": "The case is reversed. Two experts say he needs food, and two others, with the patient, say he does not. No single voice in favour of feeding is opposed by several experts.",
+   "fix": "the ruling is needed where two other experts join the patient in saying he does not need food, against the two who say he does"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong case",
+   "quote": "Two against one in life-and-death assessment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "לא צריכא דאיכא תרי אחריני בהדיה"
+   },
+   "problem": "The segment linked rejects the two against one case as obvious and moves to two against two others plus the patient.",
+   "fix": "Two against two, plus the patient"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "monetary and evidentiary matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "תרי כמאה ומאה כתרי ה\"מ לענין עדות"
+   },
+   "problem": "In testimony the majority does not count: two are like a hundred. The Gemara says opinions are followed only in assessment, and limits that to monetary assessment.",
+   "fix": "Following the majority of opinions applies to monetary assessment; in testimony two are like a hundred; in danger to life one is lenient."
+  },
+  {
+   "id": "F18",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[4].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment and line",
+   "quote": "yoma-083a-l18",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "וה\"מ לענין אומדנא דממונא אבל הכא ספק נפשות הוא"
+   },
+   "problem": "The step on monetary assessment against danger to life links to l18, the next objection from the Mishnah's latter clause. Its words are in segment l17.",
+   "fix": "lineId yoma-083a-l17, vilnaLine 17"
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment",
+   "quote": "yoma-083a-l17",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ואע\"ג דאמר רב ספרא תרי כמאה"
+   },
+   "problem": "The step states the two against two case, Rav Safra's rule and the testimony distinction, all in segment l13 (lines 13 to 17). It links to l17, which is about monetary assessment.",
+   "fix": "lineId yoma-083a-l13, vilnaLine 16"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "where any reasonable view that feeds is followed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "בתר דעות אזלינן"
+   },
+   "problem": "The page speaks of two experts who say feed; it never says any single reasonable view is enough. It also says that assessment as such does follow the opinions, which the step hides.",
+   "fix": "Assessment normally follows the majority of opinions, but that is for money; in danger to life the two who say feed are followed."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "מר בר רב אשי אמר כל"
+   },
+   "problem": "The speaker is Mar bar Rav Ashi, as the step's text and label say.",
+   "fix": "Mar bar Rav Ashi"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 false case",
+   "quote": "physician agrees: the patient wins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "איכא מאה דאמרי לא צריך לדידיה שמעינן"
+   },
+   "problem": "The patient prevails over doctors who disagree. If the physician agrees there is nothing to win.",
+   "fix": "Patient says he needs food, physicians disagree: the patient is heard."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "כל היכא דאמר צריך אני"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added theory, over-general rule",
+   "quote": "self-knowledge of bodily need is privileged over external observation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רופא אומר צריך וחולה אומר אינו צריך שומעין לרופא"
+   },
+   "problem": "The page has no theory of subjective and objective questions. Patient and doctor answer the same question, and when the patient denies the need he is not followed. The patient is preferred only when he says he needs food.",
+   "fix": "When the patient says he needs food, he is heard even against experts; when he says he does not, experts who say he does are followed."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "distinguishes three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "דאמר לא צריך אני אבל אמר צריך אני"
+   },
+   "problem": "Only one case is then listed, and the Gemara's own division is between a patient who says he does not need food and one who says he does.",
+   "fix": "distinguishes two cases",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[6].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out, loose source link",
+   "quote": "the Gemara answers the Mishnah is elliptical",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "חסורי מיחסרא והכי"
+   },
+   "problem": "The 'incomplete' answer is in segment l18, not l23, and its content is omitted: the patient who says he needs food is fed on his own word when only one expert, not two, says no. Mar bar Rav Ashi and the l23 reading go beyond that. The label's 'three clauses' also has no basis; there are two.",
+   "fix": "Give l18 its own step (only one expert opposes) and keep l23 for the reading 'no experts at all', meaning their expertise counts for nothing.",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "The sugya concludes that a patient",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מר בר רב אשי אמר כל היכא דאמר צריך אני"
+   },
+   "problem": "The hundred experts ruling is Mar bar Rav Ashi's, and the earlier answer limited it to one opposing expert. The bottom line does not name him.",
+   "fix": "Mar bar Rav Ashi rules that a patient who says he needs to eat is fed even against a hundred experts.",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "regardless of the count of opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דאיכא תרי אחריני בהדיה"
+   },
+   "problem": "The page's case is two experts who say feed against two others plus the patient; it does not state a rule for every count.",
+   "fix": "even though two others and the patient say he does not need it",
+   "doubt": true
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye ben Charash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ור' מתיא בן חרש מתיר ועוד אמר ר' מתיא בן חרש"
+   },
+   "problem": "The sage of the Mishnah is Rabbi Matya ben Charash. Abaye is an amora who speaks only in the Gemara on line 33.",
+   "fix": "Rabbi Matya ben Charash"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Matya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אמר אביי ובטעמא"
+   },
+   "problem": "The remark about taste is Abaye's, not Rabbi Matya's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "גמ' ת\"ר מניין היו יודעין שהאירו עיניו"
+   },
+   "problem": "These lines are the Gemara: a baraita ('the Sages taught') and Abaye's comment. The Mishnah has ended.",
+   "fix": "Gemara, citing a baraita, and Abaye"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "even in the dark",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אמר אביי ובטעמא"
+   },
+   "problem": "Darkness is mentioned neither in the Gemara nor in Rashi; it is Me'iri's example in the shown English. Abaye also explains the baraita's sign (by taste); he does not give a second sign.",
+   "fix": "Abaye explains: this means telling good from bad by taste."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "the case too urgent for careful food selection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מי שאחזו בולמוס מאכילין אותו הקל הקל"
+   },
+   "problem": "The page says the opposite about bulmos: one selects, giving the least severe prohibition first, and Rashi adds that forbidden food is used only when there is not enough permitted food. The Mishnah says only that even impure foods may be fed; it says nothing about haste or skipping selection.",
+   "fix": "One seized by bulmos may be fed even impure foods until his eyes recover."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "consciousness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "האוחז מחמת רעבון עיניו כהות והוא מסוכן למות"
+   },
+   "problem": "Rashi describes an illness from hunger in which the eyes dim and the person is in danger of dying. Loss of consciousness or reason is not on the page.",
+   "fix": "an illness from hunger that dims the eyes and endangers life"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 and S2 general rule beyond the lines",
+   "quote": "overrides Shabbat and other prohibitions alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "וכל ספק נפשות דוחה את השבת"
+   },
+   "problem": "The Mishnah's stated rule is that uncertain danger overrides Shabbat. 'Other prohibitions alike' is the write-up's own extension, and the bulmos ruling is not given as a case of doubt.",
+   "fix": "The Mishnah rules that any uncertain danger to life overrides Shabbat."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the Rabbis deem it useless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אינה רפואה גמורה"
+   },
+   "problem": "Rashi says it is not a complete cure, enough to permit the prohibition, though doctors practise it. That is weaker than useless.",
+   "fix": "the first view holds it is not a proven cure that would permit the prohibition",
+   "doubt": true
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "non-kosher overrides YK",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מאכילין אותו אפי' דברים טמאים"
+   },
+   "problem": "Non-kosher food does not override Yom Kippur; danger to life does. The display fields also ignore the dog bite, throat and rockslide rulings.",
+   "fix": "danger to life permits feeding him even impure foods"
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[3].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 label",
+   "quote": "Mishnah: bulmos, mad dog, throat pain, rockslide",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מי שאחזו בולמוס"
+   },
+   "problem": "The step covers only bulmos and the dog bite; the rest have their own steps. The last label says 'by sight' although the sign given is taste.",
+   "fix": "Mishnah: bulmos and the mad dog's bite"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.hint",
+    "sugyot[4].display.title",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "sometimes it is more readily available or quickly effective",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "מאכילין אותו הקל הקל טבל ונבילה מאכילין אותו נבילה"
+   },
+   "problem": "The Sages say nothing about availability or speed. Their rule is the lightest prohibition first: carcass before untithed produce because it is less severe, not non-kosher before kosher.",
+   "fix": "When forbidden food must be fed, the least severe prohibition is given first."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "the Sages prefer non-kosher in bulmos",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "אם אין לנו דברים מותרים כדי צרכו"
+   },
+   "problem": "Rashi says forbidden food comes in only when there is not enough permitted food. Preferring non-kosher when kosher is equally at hand, and the reason about appearances, are invented.",
+   "fix": "When permitted food is not enough, one feeds the least severe prohibition first."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the Sages' ruling explicitly rejects this in bulmos cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מי שאחזו בולמוס מאכילין אותו הקל הקל"
+   },
+   "problem": "Least violation first is exactly what the Sages rule for bulmos.",
+   "fix": "The danger does not cancel the order of severity: the lightest prohibition comes first."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[4].display.whats",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Sages' ruling about bulmos: what to feed and why non-kosher is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מאכילין אותו הקל הקל"
+   },
+   "problem": "The heading promises a reason why non-kosher food is permitted. The lines give no such reason; they give the order in which prohibitions are fed.",
+   "fix": "Bulmos: feeding the least severe prohibition first"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ת\"ר מי שאחזו בולמוס מאכילין אותו"
+   },
+   "problem": "The step is a baraita ('the Sages taught'), not the Gemara's own statement.",
+   "fix": "Baraita (the Sages taught)"
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רבה היכא דאפשר בחולין"
+   },
+   "problem": "The account of where they disagree continues Rabba's statement; no new speaker stands between. Neither label nor text names him.",
+   "fix": "Rabba",
+   "doubt": true
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].quizSeeds[1].answer",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "tithing is impossible",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "מוטב שיפרישו תרומתו ויאכילוהו כל אחד לעצמו"
+   },
+   "problem": "Separation is possible in the disputed case. Rashi: the non-sacred remainder alone would not be enough unless he eats it all, so they dispute whether to feed the untithed produce as it is or to separate the teruma and feed each by itself.",
+   "fix": "They disagree only where the permitted remainder would not be enough for him."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "even on Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "היכא דאפשר בחולין דכולי עלמא לא פליגי דמתקנינן ליה"
+   },
+   "problem": "Rabba's words here do not mention Shabbat. That comes only on the next amud.",
+   "fix": "Remove 'even on Shabbat'."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3 added reason",
+   "quote": "only lashes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שהטבל במיתה בידי שמים והשביעית בעשה"
+   },
+   "problem": "Rashi gives penalties for untithed produce and Sabbatical produce only. Lashes for a carcass comes from the shown English's gloss.",
+   "fix": "since untithed produce carries death by Heaven, which is more severe",
+   "doubt": true
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "Between untithed produce and teruma the tannaim dispute which to feed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "טבל ושביעית שביעית"
+   },
+   "problem": "Left out: Sabbatical produce before untithed produce; Ben Teima's name and which side holds what; and the second Sage's reason that untithed produce can be made fit.",
+   "fix": "Add these details."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[1].display.hint",
+    "sugyot[3].display.hint",
+    "sugyot[4].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 field form",
+   "quote": "An ill person on Yom Kippur may be fed based on expert",
+   "problem": "The hints are statements, not questions.",
+   "fix": "Rewrite each hint as a question."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].prerequisiteKnowledge[1]",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].prerequisiteKnowledge[1]",
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].prerequisiteKnowledge[1]",
+    "sugyot[3].prerequisiteKnowledge[0]",
+    "sugyot[3].prerequisiteKnowledge[1]",
+    "sugyot[4].prerequisiteKnowledge[0]",
+    "sugyot[4].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "S3 generic text",
+   "quote": "Understanding of Yom Kippur halachic framework",
+   "problem": "Stock background items that teach nothing specific.",
+   "fix": "State the actual background needed, or leave empty."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 cut text",
+   "quote": "If an ill person needs to eat: feed on expert opin",
+   "problem": "The items are headings cut off mid word.",
+   "fix": "Name a concrete thing to picture."
+  },
+  {
+   "id": "F52",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "after the time of bi'ur",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "במה דברים אמורים דמאכילין אותו"
+   },
+   "problem": "The English belongs to Rashi line 53 (Sabbatical produce). This line explains 'in what case is this said'.",
+   "fix": "'In what case is this said' - that we feed him"
+  },
+  {
+   "id": "F53",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "'In what case is this said' - that we feed him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אותו שביעית לאחר זמן הביעור שהטבל במיתה בידי שמים"
+   },
+   "problem": "The English belongs to Rashi line 22. This line is about Sabbatical produce after bi'ur and having enough chullin.",
+   "fix": "him shevi'it' - after the time of bi'ur, since tevel carries death by heaven's hand, while shevi'it carries only a positive commandment. 'where it is possible with chullin' - that there is enough chullin in this tevel to feed him"
+  },
+  {
+   "id": "F54",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "in danger of dying, and when his appearance returns, it is known",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "בקיאין הא איכא בקיאין לא הכי"
+   },
+   "problem": "The English belongs to Rashi line 45.",
+   "fix": "experts, but if there are experts, no. This is"
+  },
+  {
+   "id": "F55",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "experts, but if there are experts, no. This is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "מסוכן למות וכשמראיתו חוזרת בידוע"
+   },
+   "problem": "The English belongs to Rashi line 38.",
+   "fix": "in danger of dying, and when his sight returns, it is known"
+  },
+  {
+   "id": "F56",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "when his appearance returns",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "וכשמראיתו חוזרת בידוע"
+   },
+   "problem": "Apart from the exchange: the Hebrew, after 'his eyes are dim', means his sight returning, not his appearance.",
+   "fix": "when his sight returns",
+   "doubt": true
+  },
+  {
+   "id": "F57",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "Charash forbids it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "חרש מתיר קסבר רפואה גמורה היא"
+   },
+   "problem": "The Hebrew says he permits it, because he holds it is a complete cure.",
+   "fix": "Charash permits it"
+  },
+  {
+   "id": "F58",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "listen to him; rather, we do not say that where",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "צייתינן ליה הא לא אמרי' דהיכא"
+   },
+   "problem": "'This we do not say' rejects what stands before it (that we do not listen to him). Joined to what follows, the English makes Rashi say we do not hold that he is heard even against a hundred, the opposite of Mar bar Rav Ashi.",
+   "fix": "listen to him - this we do not say; for wherever"
+  },
+  {
+   "id": "F59",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[21].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "that the first clause says he needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "דרישא דאמר צריך"
+   },
+   "problem": "It is the sick person who says he needs food, not the clause. 'The Mishnah teaches' is then followed by 'in the Mishnah' on the next line.",
+   "fix": "that the first clause is where he says he needs. And even so it teaches"
+  },
+  {
+   "id": "F60",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083a-l37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 gloss contradicts Rashi",
+   "quote": "because there is no way to separate tithes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "מוטב שיפרישו תרומתו ויאכילוהו כל אחד לעצמו"
+   },
+   "problem": "Rashi explains that separation is possible in this case, and Ben Teima requires it. What is missing is enough non-sacred food once the teruma is removed.",
+   "fix": "because what remains after separation would not be enough for him"
+  },
+  {
+   "id": "F61",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083a-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "the Rabbis deem it ineffective",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אינה רפואה גמורה להתיר לו איסור"
+   },
+   "problem": "Rashi: not a complete cure that would permit the prohibition, though doctors practise it.",
+   "fix": "the Rabbis hold it is not a proven cure",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 256,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed line 31 reads a different word for 'gentile' than the pointed segment l30; whether the text difference is right cannot be decided from the packet.",
+  "The Hebrew letters were not compared with a printed Vilna.",
+  "Penalty for eating a carcass (lashes) cannot be shown from the page."
+ ]
+}

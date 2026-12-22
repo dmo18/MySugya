@@ -1,0 +1,7111 @@
+{
+ "module": "yoma",
+ "daf": "82a",
+ "candidateFingerprint": "6b3e4f708149f49ed38bad808cc9b049138b11d0fe92a548a96d5752360a1b4e",
+ "topics": [
+  {
+   "sugyaId": "yoma-082a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 13
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked ages, sick and healthy pairs, meal hours and the direction of both transfers against the lines."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Chisda, Rav Huna, Rav Nachman, Rabbi Yochanan, Rabba bar Shmuel, Rava bar Ulla, Rabbi Eliezer and Rabbi where named in this topic."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the names across step text, summary fields, quiz and visual items; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution and takeaway with the step texts and quiz answers."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and bottom line for a decision the lines do not make."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked against the first lines of 82b, including the reasoning about bloodshed; none appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Traced each authored claim to a line of this amud or to a Rashi entry shown here."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer of the topic against its lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the bottom line field; where filled it restates the Mishnah only, otherwise there is none."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the title, hint and overview, and the page summary, against the lines."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read the key move, tension, question, blocker, anchor and resolution fields."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked that each correction states what the lines or Rashi say."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The related link holds only a daf and topic id, with no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked each visual item's ages, steps or arrows against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Compared each step and quiz source line with the printed Vilna line holding those words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that step claims and source links stay within the topic's line range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Training. In the Mishnah children are trained before they are obligated, so that they will be accustomed to mitzvot; Rava bar Ulla says there were two trainings.",
+     "claims": [
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "so that they will be accustomed to mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בשביל שיהיו רגילין במצות"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla says there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "חִינּוּךְ",
+     "claims": [
+      {
+       "claim": "the word training",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומי קרי לחינוך השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "chinuch",
+     "claims": [
+      {
+       "claim": "the word training",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומי קרי לחינוך השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "For hours: how the younger children in the age lists are trained, as against completing the fast.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at eight and nine trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "completing is a separate stage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "משלימין מדרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "לְשָׁעוֹת",
+     "claims": [
+      {
+       "claim": "the term for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחנכין אותו לשעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "lesha'ot",
+     "claims": [
+      {
+       "claim": "the term for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מחנכין אותו לשעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Completion of the fast. Rav Huna and Rav Nachman give ages for it by rabbinic law and by Torah law; Rabbi Yochanan says there is none by rabbinic law.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הַשְׁלָמָה",
+     "claims": [
+      {
+       "claim": "the term completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "hashlama",
+     "claims": [
+      {
+       "claim": "the term completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Close to their maturity: how Rabbi Yochanan explains the Mishnah's 'year or two', and the wording of Rabba bar Shmuel's teaching.",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "Rabba bar Shmuel taught: trained a year or two close to maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ת\"ש דתני רבה בר שמואל תינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן שנה או שתים סמוך לפירקן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "סָמוּךְ לְפִירְקָן",
+     "claims": [
+      {
+       "claim": "the term close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "סמוך לפירקן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "samuch lefirkan",
+     "claims": [
+      {
+       "claim": "the term close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "סמוך לפירקן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Experts, by whose word a sick person is fed (Rashi speaks of two doctors who say he is in danger if he does not eat).",
+     "claims": [
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "Rashi: two doctors say he is in danger if he does not eat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "אם יאמרו שני רופאים שהוא מסוכן אם אינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "בְּקִיאִין",
+     "claims": [
+      {
+       "claim": "the term experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ע\"פ בקיאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "beki'in",
+     "claims": [
+      {
+       "claim": "the term experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ע\"פ בקיאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Rashi: a spindle. It is inserted into the gravy and placed on the pregnant woman's mouth.",
+     "claims": [
+      {
+       "claim": "Rashi: kush is a spindle",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "כוש. פלך"
+       }
+      },
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "כּוּשׁ",
+     "claims": [
+      {
+       "claim": "the term spindle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "לה כוש ברוטב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "kush",
+     "claims": [
+      {
+       "claim": "the term spindle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "לה כוש ברוטב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "Saving a life. The baraita says nothing stands before it except idolatry, forbidden relations and bloodshed.",
+     "claims": [
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "פִּקּוּחַ נֶפֶשׁ",
+     "claims": [
+      {
+       "claim": "the term saving a life",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "פקוח נפש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "pikuach nefesh",
+     "claims": [
+      {
+       "claim": "the term saving a life",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "פקוח נפש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].en",
+     "class": "SEMANTIC",
+     "value": "A betrothed girl, whose case the verse compares to a man who rises against his fellow and murders him.",
+     "claims": [
+      {
+       "claim": "Rashi: the verse is written of the betrothed girl",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "כי כאשר יקום. בנערה המאורסה כתיב"
+       }
+      },
+      {
+       "claim": "baraita: Rabbi quotes the verse of a man rising against his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דתניא רבי אומר כי כאשר יקום איש על רעהו ורצחו נפש כן הדבר הזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].he",
+     "class": "SEMANTIC",
+     "value": "נַעֲרָה הַמְאוֹרָסָה",
+     "claims": [
+      {
+       "claim": "the term betrothed girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לנערה המאורסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].translit",
+     "class": "SEMANTIC",
+     "value": "na'ara hame'orasa",
+     "claims": [
+      {
+       "claim": "the term betrothed girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לנערה המאורסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[8].en",
+     "class": "SEMANTIC",
+     "value": "Let him be killed and not transgress: said in the baraita of the murderer, and from him of the betrothed girl's case.",
+     "claims": [
+      {
+       "claim": "as the murderer: be killed and not transgress, so the betrothed girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[8].he",
+     "class": "SEMANTIC",
+     "value": "יֵהָרֵג וְאַל יַעֲבוֹר",
+     "claims": [
+      {
+       "claim": "the term be killed and not transgress",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[8].translit",
+     "class": "SEMANTIC",
+     "value": "yehareg ve'al ya'avor",
+     "claims": [
+      {
+       "claim": "the term be killed and not transgress",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: children are not afflicted on Yom Kippur, but they are trained before a year and before two years, so that they will be accustomed to mitzvot. The Gemara asks why 'before a year' is needed once 'before two' is said, and Rav Chisda answers that one is about a sick child and the other about a healthy one. Rav Huna, Rav Nachman and Rabbi Yochanan give ages: Rav Huna (of a girl) and Rav Nachman (of a boy) have a stage of completing the fast by rabbinic law, and Rabbi Yochanan says there is no rabbinic completion. The Mishnah's words are a difficulty for Rabbi Yochanan, who explains them as a year or two close to maturity. A teaching of Rabba bar Shmuel is a difficulty for Rav Huna and Rav Nachman, and the answer is that its 'training' means completion; when a baraita describes training as a meal moved an hour later, Rava bar Ulla says there were two trainings. The next Mishnah: a pregnant woman who smelled food is fed until she recovers, and a sick person is fed by the word of experts, or by his own word if no experts are there. A baraita gives the steps for a pregnant woman who smelled consecrated meat or pig meat, since nothing stands before saving a life except idolatry, forbidden relations and bloodshed. For idolatry the Gemara cites Rabbi Eliezer on 'with all your soul' and 'with all your might'; for forbidden relations and bloodshed it cites Rabbi on the verse that compares the betrothed girl's case to a murder.",
+     "claims": [
+      {
+       "claim": "children are not afflicted on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "התינוקות אין מענין אותן ביוה\"כ"
+       }
+      },
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "so that they will be accustomed to mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בשביל שיהיו רגילין במצות"
+       }
+      },
+      {
+       "claim": "the Gemara asks why before a year is needed once before two is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השתא בפני שתים מחנכין להו בפני שנה מבעיא"
+       }
+      },
+      {
+       "claim": "Rav Chisda: one is about a sick child and one about a healthy child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+       }
+      },
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      },
+      {
+       "claim": "for Rabbi Yochanan it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא לרבי יוחנן קשיא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "works for Rabbi Yochanan, difficult for Rav Huna and Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      },
+      {
+       "claim": "the Rabbis could say: the training taught there is completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      },
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      },
+      {
+       "claim": "a pregnant woman who smelled is fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עוברה שהריחה מאכילין אותה עד שתשיב נפשה"
+       }
+      },
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "with no experts, by his own word until he says enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ואם אין שם בקיאין מאכילין אותו על פי עצמו עד שיאמר די"
+       }
+      },
+      {
+       "claim": "she smelled consecrated meat or pig meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עוברה שהריחה בשר קודש או בשר חזיר"
+       }
+      },
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer in a baraita: why both soul and might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דתניא ר\"א אומר אם נאמר בכל נפשך למה נאמר בכל מאדך ואם נאמר בכל מאדך למה נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "from where are forbidden relations and bloodshed known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "גילוי עריות ושפיכת דמים מנא לן"
+       }
+      },
+      {
+       "claim": "baraita: Rabbi quotes the verse of a man rising against his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דתניא רבי אומר כי כאשר יקום איש על רעהו ורצחו נפש כן הדבר הזה"
+       }
+      },
+      {
+       "claim": "Rashi: the verse is written of the betrothed girl",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "כי כאשר יקום. בנערה המאורסה כתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l01].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: not afflicted, but trained",
+     "claims": [
+      {
+       "claim": "children are not afflicted on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "התינוקות אין מענין אותן ביוה\"כ"
+       }
+      },
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l01].text",
+     "class": "SEMANTIC",
+     "value": "Children are not afflicted on Yom Kippur (Rashi: one is not obligated to withhold food from them), but they are trained before a year and before two years, so that they will be accustomed to mitzvot.",
+     "claims": [
+      {
+       "claim": "children are not afflicted on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "התינוקות אין מענין אותן ביוה\"כ"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated to withhold food",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אין חייבין למנוע מהן מאכל"
+       }
+      },
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "so that they will be accustomed to mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בשביל שיהיו רגילין במצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l01].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 to 3 are the Mishnah laying down how children are treated on Yom Kippur, which is a ruling."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l03].label",
+     "class": "SEMANTIC",
+     "value": "If before two years, need 'before a year' be said?",
+     "claims": [
+      {
+       "claim": "the Gemara asks why before a year is needed once before two is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השתא בפני שתים מחנכין להו בפני שנה מבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l03].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: now that they are trained before two years, need it be said that they are trained before a year? Rashi: 'before two' means three years before maturity, and 'before a year' means two.",
+     "claims": [
+      {
+       "claim": "the Gemara asks why before a year is needed once before two is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השתא בפני שתים מחנכין להו בפני שנה מבעיא"
+       }
+      },
+      {
+       "claim": "Rashi: before two means three years, before a year means two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שתים דהיינו ג' שנים אמרת מחנכין לפני שנה דהיינו שתים מיבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l03].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 to 4 ask with מבעיא why the first phrase is needed, so the step is a question."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l05].label",
+     "class": "SEMANTIC",
+     "value": "Rav Chisda: a sick child and a healthy child",
+     "claims": [
+      {
+       "claim": "Rav Chisda: one is about a sick child and one about a healthy child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l05].text",
+     "class": "SEMANTIC",
+     "value": "Rav Chisda: it is not difficult; this one is about a sick child and that one is about a healthy child. Rashi: 'sick' means thin and weak in strength.",
+     "claims": [
+      {
+       "claim": "Rav Chisda: one is about a sick child and one about a healthy child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+       }
+      },
+      {
+       "claim": "Rashi: sick means thin and weak",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בחולה. כחוש ותשוש כח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l05].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 5 opens with לא קשיא and resolves the question, so it is an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l06].label",
+     "class": "SEMANTIC",
+     "value": "Rav Huna: the ages for a girl",
+     "claims": [
+      {
+       "claim": "Rav Huna: at eight and nine trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l06].text",
+     "class": "SEMANTIC",
+     "value": "Rav Huna: at eight and nine one trains the child for hours; at ten and eleven they complete by rabbinic law; at twelve they complete by Torah law, for a girl. Rashi: of the first pair, eight is for a healthy child and nine for a sick one; of the second pair, ten is for a healthy girl and eleven for a sick one; in completing by Torah law the healthy and the sick are equal.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at eight and nine trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rashi: eight is for a healthy child",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "בן שמונה. לבריא שעברה שמנה"
+       }
+      },
+      {
+       "claim": "Rashi: nine is for a sick child",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לחולה שעברה שנת תשע"
+       }
+      },
+      {
+       "claim": "Rashi: ten is for a healthy girl, eleven for a sick one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "לבריאה שעברה עשר ונכנסה לאחד עשר ובן אחת עשרה לתינוקת חולה"
+       }
+      },
+      {
+       "claim": "Rashi: healthy and sick are equal in Torah completion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בתינוקת הבריאה והחולה שוות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l06].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 6 to 8 are Rav Huna's stated position on the ages, a claim."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l08].label",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman: the ages for a boy",
+     "claims": [
+      {
+       "claim": "Rav Nachman: at nine and ten trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ורב נחמן אמר בן ט' בן י' מחנכין אותן לשעות"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l08].text",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman: at nine and ten one trains them for hours; at eleven and twelve they complete by rabbinic law; at thirteen they complete by Torah law, for a boy. Rashi: Rav Nachman does not disagree with Rav Huna; one explained the case of a girl and the other the case of a boy.",
+     "claims": [
+      {
+       "claim": "Rav Nachman: at nine and ten trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ורב נחמן אמר בן ט' בן י' מחנכין אותן לשעות"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rashi: Rav Nachman does not disagree with Rav Huna",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא פליג רב נחמן אדרב הונא"
+       }
+      },
+      {
+       "claim": "Rashi: one explained the girl's case and one the boy's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מר פירש מילי דתינוקת ומר פירש מילי דתינוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l08].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 8 to 11 are Rav Nachman's stated position on the ages, a claim."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l11].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan: no rabbinic completion",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l11].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan: there is no completion by rabbinic law. At ten and eleven one trains the child for hours; at twelve they complete by Torah law.",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at ten and eleven trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בן י' בן י\"א מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at twelve they complete by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l11].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 11 to 13 are Rabbi Yochanan's stated position that there is no rabbinic completion, a claim."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three parallel age lists with sick and healthy distinctions make lines 1 to 13 intermediate in load."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If children are already trained before two years, why does the Mishnah also need to say 'before a year'?",
+     "claims": [
+      {
+       "claim": "the Gemara asks why before a year is needed once before two is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השתא בפני שתים מחנכין להו בפני שנה מבעיא"
+       }
+      },
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Training children for the Yom Kippur fast: the Mishnah and three lists of ages",
+     "claims": [
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "Rav Huna: at eight and nine trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at nine and ten trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ורב נחמן אמר בן ט' בן י' מחנכין אותן לשעות"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at ten and eleven trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בן י' בן י\"א מחנכין אותו לשעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: children are not afflicted on Yom Kippur, but they are trained before a year and before two years, so that they will be accustomed to mitzvot. The Gemara asks: if they are trained before two years, need 'before a year' be said? Rav Chisda: one is about a sick child, the other about a healthy one (Rashi: 'sick' here means thin and weak). Then come three lists. Rav Huna, of a girl: eight and nine, trained for hours; ten and eleven, completing by rabbinic law; twelve, completing by Torah law. Rav Nachman, of a boy: nine and ten, trained for hours; eleven and twelve, completing by rabbinic law; thirteen, completing by Torah law. Rabbi Yochanan: there is no rabbinic completion; ten and eleven, trained for hours; twelve, completing by Torah law.",
+     "claims": [
+      {
+       "claim": "children are not afflicted on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "התינוקות אין מענין אותן ביוה\"כ"
+       }
+      },
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "so that they will be accustomed to mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בשביל שיהיו רגילין במצות"
+       }
+      },
+      {
+       "claim": "the Gemara asks why before a year is needed once before two is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השתא בפני שתים מחנכין להו בפני שנה מבעיא"
+       }
+      },
+      {
+       "claim": "Rav Chisda: one is about a sick child and one about a healthy child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+       }
+      },
+      {
+       "claim": "Rashi: sick means thin and weak",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בחולה. כחוש ותשוש כח"
+       }
+      },
+      {
+       "claim": "Rav Huna: at eight and nine trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at nine and ten trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ורב נחמן אמר בן ט' בן י' מחנכין אותן לשעות"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at ten and eleven trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בן י' בן י\"א מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at twelve they complete by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's rule (lines 1 to 3): children are not afflicted on Yom Kippur, but they are trained before a year and before two years, so that they will be accustomed to mitzvot.",
+     "claims": [
+      {
+       "claim": "children are not afflicted on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "התינוקות אין מענין אותן ביוה\"כ"
+       }
+      },
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "so that they will be accustomed to mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בשביל שיהיו רגילין במצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rav Huna's ages and Rav Nachman's ages look like a dispute, but Rav Huna's list ends 'for a girl' and Rav Nachman's ends 'for a boy'. Rashi says they do not disagree.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rashi: Rav Nachman does not disagree with Rav Huna",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא פליג רב נחמן אדרב הונא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Chisda gives each phrase its own child: 'before a year' and 'before two years' speak of a sick child and a healthy one. Rashi counts 'before a year' as two years before maturity and 'before two years' as three. The three lists then set out ages: training for hours, completing by rabbinic law (Rav Huna and Rav Nachman only) and completing by Torah law.",
+     "claims": [
+      {
+       "claim": "Rav Chisda: one is about a sick child and one about a healthy child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+       }
+      },
+      {
+       "claim": "Rashi: before two means three years, before a year means two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שתים דהיינו ג' שנים אמרת מחנכין לפני שנה דהיינו שתים מיבעיא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at ten and eleven trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בן י' בן י\"א מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rav Huna and Rav Nachman have rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      },
+      {
+       "claim": "completion by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says both 'before a year' and 'before two years', though the second seems to make the first unnecessary. In the lists of ages, Rav Huna and Rav Nachman have a stage of completing the fast by rabbinic law, and Rabbi Yochanan says there is no such stage.",
+     "claims": [
+      {
+       "claim": "the Gemara asks why before a year is needed once before two is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השתא בפני שתים מחנכין להו בפני שנה מבעיא"
+       }
+      },
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When are children trained for the Yom Kippur fast, and is there a stage when they complete it by rabbinic law?",
+     "claims": [
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take 'training' in these lists as fasting the whole day. The lists say 'trained for hours' and use a different word, 'complete', for the full fast.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at eight and nine trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Rav Huna, a girl: 8 and 9 hours, 10 and 11 rabbinic, 12 Torah. Rav Nachman, a boy: 9 and 10, 11 and 12, 13. Rabbi Yochanan: 10 and 11 hours, 12 Torah, nothing rabbinic between.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at eight and nine trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at nine and ten trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ורב נחמן אמר בן ט' בן י' מחנכין אותן לשעות"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at ten and eleven trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בן י' בן י\"א מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at twelve they complete by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara's question on the Mishnah's wording is answered by Rav Chisda. On Rav Huna and Rav Nachman, Rashi says they do not disagree: one explained the case of a girl and the other the case of a boy. Rabbi Yochanan differs from them by saying there is no rabbinic completion.",
+     "claims": [
+      {
+       "claim": "Rav Chisda: one is about a sick child and one about a healthy child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+       }
+      },
+      {
+       "claim": "Rashi: Rav Nachman does not disagree with Rav Huna",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא פליג רב נחמן אדרב הונא"
+       }
+      },
+      {
+       "claim": "Rashi: one explained the girl's case and one the boy's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מר פירש מילי דתינוקת ומר פירש מילי דתינוק"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah does not have children afflicted on Yom Kippur but has them trained beforehand, so that they will be accustomed to mitzvot. Rav Huna and Rav Nachman place a stage of completing the fast by rabbinic law between training for hours and completing by Torah law; Rabbi Yochanan has no such stage.",
+     "claims": [
+      {
+       "claim": "children are not afflicted on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "התינוקות אין מענין אותן ביוה\"כ"
+       }
+      },
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "so that they will be accustomed to mitzvot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בשביל שיהיו רגילין במצות"
+       }
+      },
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway contrasts stages of training and completion as ideas, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Huna and Rav Nachman both list ages (ten and eleven for a girl, eleven and twelve for a boy) at which children complete the fast by rabbinic law. Rabbi Yochanan says there is no rabbinic completion.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Everyone in this passage agrees that children before the age of Torah obligation fast only for some hours.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Huna's twelve is said of a girl and Rav Nachman's thirteen of a boy. Rashi says they do not disagree.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rashi: Rav Nachman does not disagree with Rav Huna",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא פליג רב נחמן אדרב הונא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Huna and Rav Nachman disagree about the age at which the Torah obligation begins.",
+     "claims": [
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rashi: Rav Nachman does not disagree with Rav Huna",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "לא פליג רב נחמן אדרב הונא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "One phrase is about a sick child and the other about a healthy child. Rashi explains 'sick' as thin and weak in strength.",
+     "claims": [
+      {
+       "claim": "Rav Chisda: one is about a sick child and one about a healthy child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+       }
+      },
+      {
+       "claim": "Rashi: sick means thin and weak",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בחולה. כחוש ותשוש כח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Mishnah say both 'before a year' and 'before two years', according to Rav Chisda?",
+     "claims": [
+      {
+       "claim": "but are trained before a year and before two years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכין אותן לפני שנה ולפני שנתיים"
+       }
+      },
+      {
+       "claim": "Rav Chisda: one is about a sick child and one about a healthy child",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רב חסדא לא קשיא הא בחולה הא בבריא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Completing the fast by rabbinic law. In his list ten and eleven are trained for hours, and at twelve they complete by Torah law.",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at ten and eleven trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בן י' בן י\"א מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at twelve they complete by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Which stage found in the lists of Rav Huna and Rav Nachman does Rabbi Yochanan say does not exist?",
+     "claims": [
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Table of ages. Rav Huna (a girl): 8 and 9 trained for hours, 10 and 11 complete by rabbinic law, 12 completes by Torah law. Rav Nachman (a boy): 9 and 10 trained for hours, 11 and 12 complete by rabbinic law, 13 completes by Torah law. Rabbi Yochanan: 10 and 11 trained for hours, 12 completes by Torah law, no rabbinic completion",
+     "claims": [
+      {
+       "claim": "Rav Huna: at eight and nine trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הונא בן ח' ובן ט' מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rav Huna: at ten and eleven they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בן י' ובן י\"א משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Huna: at twelve they complete by Torah law, of a girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא בתינוקת"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at nine and ten trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ורב נחמן אמר בן ט' בן י' מחנכין אותן לשעות"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at eleven and twelve they complete by rabbinic law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "בן י\"א בן י\"ב משלימין מדרבנן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: at thirteen they complete by Torah law, of a boy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "בן י\"ג משלימין מדאורייתא בתינוק"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: there is no rabbinic completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at ten and eleven trained for hours",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בן י' בן י\"א מחנכין אותו לשעות"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: at twelve they complete by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "בן י\"ב משלימין מדאורייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "table",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three authorities by ages and stages on lines 6 to 13 lay out naturally as a table."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-082a-s02",
+   "lineRange": {
+    "startVilnaLine": 13,
+    "endVilnaLine": 24
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked ages, sick and healthy pairs, meal hours and the direction of both transfers against the lines."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Chisda, Rav Huna, Rav Nachman, Rabbi Yochanan, Rabba bar Shmuel, Rava bar Ulla, Rabbi Eliezer and Rabbi where named in this topic."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the names across step text, summary fields, quiz and visual items; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution and takeaway with the step texts and quiz answers."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and bottom line for a decision the lines do not make."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked against the first lines of 82b, including the reasoning about bloodshed; none appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Traced each authored claim to a line of this amud or to a Rashi entry shown here."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer of the topic against its lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the bottom line field; where filled it restates the Mishnah only, otherwise there is none."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the title, hint and overview, and the page summary, against the lines."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read the key move, tension, question, blocker, anchor and resolution fields."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked that each correction states what the lines or Rashi say."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The related link holds only a daf and topic id, with no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked each visual item's ages, steps or arrows against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Compared each step and quiz source line with the printed Vilna line holding those words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that step claims and source links stay within the topic's line range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-082a-l13].label",
+     "class": "SEMANTIC",
+     "value": "The Mishnah suits Rav Huna and Rav Nachman",
+     "claims": [
+      {
+       "claim": "granted for Rav Huna and Rav Nachman, counted of their words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "בשלמא לרב הונא ורב נחמן לפני שנה ולפני שתים לפני שנה לדבריהן ולפני שתים לדבריהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l13].text",
+     "class": "SEMANTIC",
+     "value": "We learned in the Mishnah that children are not afflicted on Yom Kippur but are trained before a year and before two. Granted for Rav Huna and Rav Nachman: before a year and before two, of their words. Rashi: since they hold there is completion by rabbinic law, the whole Mishnah can be set on a sick child, trained for hours two years before completing by rabbinic law, which is three years before completing by Torah law.",
+     "claims": [
+      {
+       "claim": "the Mishnah quoted: not afflicted but trained before a year and before two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "תנן התינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן לפני שנה ולפני שתים"
+       }
+      },
+      {
+       "claim": "granted for Rav Huna and Rav Nachman, counted of their words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "בשלמא לרב הונא ורב נחמן לפני שנה ולפני שתים לפני שנה לדבריהן ולפני שתים לדבריהן"
+       }
+      },
+      {
+       "claim": "Rashi: they hold there is rabbinic completion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דאמרי איכא השלמה מדרבנן"
+       }
+      },
+      {
+       "claim": "Rashi: the whole Mishnah can be set on a sick child",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מצי לתרוצ' למתני' כולה בחולה"
+       }
+      },
+      {
+       "claim": "Rashi: two years before rabbinic completion, three before Torah completion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שתי שנים לפני השלמת דבריהם שהם שלש לפני השלמת דד\"ת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l13].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 13 to 17 assert that the Mishnah works for Rav Huna and Rav Nachman, a claim."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l17].label",
+     "class": "SEMANTIC",
+     "value": "But for Rabbi Yochanan it is difficult",
+     "claims": [
+      {
+       "claim": "for Rabbi Yochanan it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא לרבי יוחנן קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l17].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara: but for Rabbi Yochanan it is difficult. Rashi: with no rabbinic completion he cannot explain the Mishnah as was done for Rav Huna and Rav Nachman, and Rav Chisda's explanation does not fit either, since the Mishnah teaches three years for a healthy child and two for a sick one, while Rabbi Yochanan says two for a healthy child and one for a sick one.",
+     "claims": [
+      {
+       "claim": "for Rabbi Yochanan it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא לרבי יוחנן קשיא"
+       }
+      },
+      {
+       "claim": "Rashi: with no rabbinic completion he cannot set the Mishnah at all",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         46
+        ],
+        "quote": "לדידיה לא מיתוקמא מתניתין כלל דהא אמרינן השלמה מדרבנן ליכא"
+       }
+      },
+      {
+       "claim": "Rashi: Rav Chisda's explanation does not fit since the Mishnah gives three and two, Yochanan two and one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "דמתני' קתני שלש לבריא ושתים לחולה ור' יוחנן אמר שתים לבריא ואחת לחולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l17].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 17 to 18 raise קשיא against Rabbi Yochanan, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l18].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan: close to their maturity",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l18].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan could say to you: what is 'a year or two'? Close to their maturity. Rashi: a year close to maturity for a sick child, and two for a healthy one.",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "Rashi: a year close to maturity for a sick child, two for a healthy one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "מחנכין אותה שנה סמוך לפרק' בחולה ושתים לבריא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l18].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 18 to 19 reply with אמר לך, answering the difficulty."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l19].label",
+     "class": "SEMANTIC",
+     "value": "Rabba bar Shmuel's teaching against Rav Huna and Rav Nachman",
+     "claims": [
+      {
+       "claim": "Rabba bar Shmuel taught: trained a year or two close to maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ת\"ש דתני רבה בר שמואל תינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "label: Rabba bar Shmuel's teaching is turned against Rav Huna and Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l19].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear what Rabba bar Shmuel taught: children are not afflicted on Yom Kippur, but they are trained a year or two close to their maturity. For Rabbi Yochanan this works well, but for Rav Huna and Rav Nachman it is difficult. Rashi: for them even the shortest training for hours is three years, and this teaching gives two years as the most.",
+     "claims": [
+      {
+       "claim": "Rabba bar Shmuel taught: trained a year or two close to maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ת\"ש דתני רבה בר שמואל תינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "step: the teaching suits Rabbi Yochanan and troubles the other two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      },
+      {
+       "claim": "Rashi: for them the shortest training for hours is three years",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ופחות שבחינוכין לשעות לדידהו ג' שנים הוי"
+       }
+      },
+      {
+       "claim": "Rashi: the baraita gives two years as the most",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "וברייתא קתני גדול שבחינוכין שתי שנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l19].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 19 to 21 bring a teaching with ת\"ש that is difficult for two views, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l21].label",
+     "class": "SEMANTIC",
+     "value": "The training taught there is completion",
+     "claims": [
+      {
+       "claim": "label: the training in that teaching means completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l21].text",
+     "class": "SEMANTIC",
+     "value": "The Rabbis could say to you: what is the training that is taught there? Completion. Rashi: completion by rabbinic law, two years for a healthy child and one for a sick one before completion by Torah law.",
+     "claims": [
+      {
+       "claim": "step: the Rabbis' possible reply reads training as completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      },
+      {
+       "claim": "Rashi: rabbinic completion, two years healthy and one sick before Torah completion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "דדבריהם שתים לבריא לפני השלמה דאורייתא אחת לחולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l21].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 21 replies with אמרי לך רבנן, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l22].label",
+     "class": "SEMANTIC",
+     "value": "Is training called completion?",
+     "claims": [
+      {
+       "claim": "is training called completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומי קרי לחינוך השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l22].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: is training called completion? But it is taught in a baraita: what is training? If he was used to eating at the second hour, he is fed at the third; if at the third, he is fed at the fourth.",
+     "claims": [
+      {
+       "claim": "is training called completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומי קרי לחינוך השלמה"
+       }
+      },
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "at the third, fed at the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בשלש מאכילין אותו בארבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l22].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 22 to 23 challenge the reply with ומי קרי and a baraita, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l23].label",
+     "class": "SEMANTIC",
+     "value": "Rava bar Ulla: two trainings",
+     "claims": [
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l23].text",
+     "class": "SEMANTIC",
+     "value": "Rava bar Ulla: there were two trainings. So the baraita's later meal does not stop 'training' in Rabba bar Shmuel's teaching from meaning completion.",
+     "claims": [
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      },
+      {
+       "claim": "the two trainings leave the completion reading standing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l23].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 23 to 24 resolve the challenge with two trainings, an answer."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 13 to 24 run two difficulties, two replies and a challenge, which is intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a baraita describes training as a meal moved one hour later, how can 'training' in another teaching mean completing the fast?",
+     "claims": [
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "hint: another teaching's training is said to mean completing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "'A year or two': testing the three views, and two kinds of training",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "title: the three views are each tested",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara quotes the Mishnah: children are trained before a year and before two. This suits Rav Huna and Rav Nachman, for whom the years are counted before 'their words' (Rashi: before completion by rabbinic law), but it is a difficulty for Rabbi Yochanan. He could say: what is 'a year or two'? Close to their maturity. Then a teaching of Rabba bar Shmuel, 'a year or two close to their maturity', suits Rabbi Yochanan and is a difficulty for Rav Huna and Rav Nachman. The answer: the 'training' taught there is completion. But is training called completion? A baraita describes training as feeding a child at the third hour if he was used to eating at the second. Rava bar Ulla: there were two trainings.",
+     "claims": [
+      {
+       "claim": "the Mishnah quoted: not afflicted but trained before a year and before two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "תנן התינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן לפני שנה ולפני שתים"
+       }
+      },
+      {
+       "claim": "granted for Rav Huna and Rav Nachman, counted of their words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "בשלמא לרב הונא ורב נחמן לפני שנה ולפני שתים לפני שנה לדבריהן ולפני שתים לדבריהן"
+       }
+      },
+      {
+       "claim": "Rashi: before their words is before rabbinic completion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "לפני השלמת דבריהם"
+       }
+      },
+      {
+       "claim": "for Rabbi Yochanan it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא לרבי יוחנן קשיא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "Rabba bar Shmuel taught: trained a year or two close to maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ת\"ש דתני רבה בר שמואל תינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "overview: the new teaching is hard for Rav Huna and Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      },
+      {
+       "claim": "the Rabbis could say: the training taught there is completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      },
+      {
+       "claim": "is training called completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומי קרי לחינוך השלמה"
+       }
+      },
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The difficulty changes sides. The Mishnah's wording is hard for Rabbi Yochanan, and Rabba bar Shmuel's wording, which adds 'close to their maturity', is hard for Rav Huna and Rav Nachman.",
+     "claims": [
+      {
+       "claim": "for Rabbi Yochanan it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא לרבי יוחנן קשיא"
+       }
+      },
+      {
+       "claim": "Rabba bar Shmuel taught: trained a year or two close to maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ת\"ש דתני רבה בר שמואל תינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "aha: the second difficulty lands on the other side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "For Rav Huna and Rav Nachman the Mishnah's years are counted before 'their words'. Rashi: the whole Mishnah can be set on a sick child, trained for hours two years before completing by rabbinic law, which is three years before completing by Torah law. Rabbi Yochanan explains the Mishnah's phrase as 'close to their maturity' (Rashi: one year for a sick child and two for a healthy one). Against Rabba bar Shmuel's teaching the Rabbis could say that its 'training' is completion (Rashi: completion by rabbinic law). A baraita that describes training as a later meal challenges this, and Rava bar Ulla answers that there were two trainings.",
+     "claims": [
+      {
+       "claim": "granted for Rav Huna and Rav Nachman, counted of their words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "בשלמא לרב הונא ורב נחמן לפני שנה ולפני שתים לפני שנה לדבריהן ולפני שתים לדבריהן"
+       }
+      },
+      {
+       "claim": "Rashi: the whole Mishnah can be set on a sick child",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מצי לתרוצ' למתני' כולה בחולה"
+       }
+      },
+      {
+       "claim": "Rashi: two years before rabbinic completion, three before Torah completion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שתי שנים לפני השלמת דבריהם שהם שלש לפני השלמת דד\"ת"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "Rashi: a year close to maturity for a sick child, two for a healthy one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "מחנכין אותה שנה סמוך לפרק' בחולה ושתים לבריא"
+       }
+      },
+      {
+       "claim": "key move: against the baraita's teaching the Rabbis read completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      },
+      {
+       "claim": "Rashi: rabbinic completion, two years healthy and one sick before Torah completion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "דדבריהם שתים לבריא לפני השלמה דאורייתא אחת לחולה"
+       }
+      },
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's 'before a year and before two' is a difficulty for Rabbi Yochanan, while Rabba bar Shmuel's 'a year or two close to their maturity' is a difficulty for Rav Huna and Rav Nachman. Each side has to explain a text whose wording suits the other.",
+     "claims": [
+      {
+       "claim": "for Rabbi Yochanan it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא לרבי יוחנן קשיא"
+       }
+      },
+      {
+       "claim": "Rabba bar Shmuel taught: trained a year or two close to maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ת\"ש דתני רבה בר שמואל תינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "tension: the second wording troubles Rav Huna and Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How do Rav Huna, Rav Nachman and Rabbi Yochanan each explain 'a year or two', and can the word 'training' mean completing the fast?",
+     "claims": [
+      {
+       "claim": "granted for Rav Huna and Rav Nachman, counted of their words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "בשלמא לרב הונא ורב נחמן לפני שנה ולפני שתים לפני שנה לדבריהן ולפני שתים לדבריהן"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "is training called completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומי קרי לחינוך השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the lines have Rabbi Yochanan explain 'a year or two', but Rav Huna and Rav Nachman explain the Mishnah's 'before a year and before two' and the word 'training' in Rabba bar Shmuel's teaching, not 'a year or two' itself.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed with the auditor. Minor: the law, the speaker and the source stay right for the reader; logged."
+     }
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think Rava bar Ulla is choosing between the views on children's fasting. He answers one objection, whether training can be called completion, by saying there were two trainings.",
+     "claims": [
+      {
+       "claim": "is training called completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומי קרי לחינוך השלמה"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Mishnah: hard for Rabbi Yochanan, so 'close to maturity'. Rabba bar Shmuel: hard for Rav Huna and Rav Nachman, so 'training is completion'. Rava bar Ulla: two trainings.",
+     "claims": [
+      {
+       "claim": "for Rabbi Yochanan it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא לרבי יוחנן קשיא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "anchor: Rabba bar Shmuel is the problem for two of the sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      },
+      {
+       "claim": "anchor: their way out is that training is completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Each difficulty receives an answer: Rabbi Yochanan's is that the Mishnah means close to maturity, and the one for Rav Huna and Rav Nachman is that 'training' there means completion, supported by Rava bar Ulla's 'two trainings'. The lines do not decide between the views.",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "resolution: the second difficulty is answered with completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      },
+      {
+       "claim": "the answer is put as what each side could say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אמר לך רבי יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Huna and Rav Nachman's side can read Rabba bar Shmuel's 'training' as completing the fast even though a baraita describes training as a meal moved one hour later, because Rava bar Ulla says there were two trainings.",
+     "claims": [
+      {
+       "claim": "takeaway: their side can take training as completing the fast",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      },
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway is about what the word training can mean, a conceptual point."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita describes training as feeding him an hour later than he is used to, but Rava bar Ulla says there were two trainings, and in the answer for Rav Huna and Rav Nachman the word means completing the fast.",
+     "claims": [
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      },
+      {
+       "claim": "correction: in their answer the word means full completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Training a child for the fast always means only a delayed meal.",
+     "claims": [
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "Rava bar Ulla: there were two trainings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says it works well for Rabbi Yochanan. It is a difficulty for Rav Huna and Rav Nachman.",
+     "claims": [
+      {
+       "claim": "correction: it works for Rabbi Yochanan and troubles the others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rabba bar Shmuel's teaching is brought to refute Rabbi Yochanan.",
+     "claims": [
+      {
+       "claim": "Rabba bar Shmuel taught: trained a year or two close to maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ת\"ש דתני רבה בר שמואל תינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "the mistaken idea that it refutes Rabbi Yochanan is answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "As close to their maturity. Rashi: one year close to maturity for a sick child and two for a healthy one.",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "Rashi: a year close to maturity for a sick child, two for a healthy one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "מחנכין אותה שנה סמוך לפרק' בחולה ושתים לבריא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does Rabbi Yochanan explain the Mishnah's 'a year or two'?",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The view of Rav Huna and Rav Nachman. The answer is that the 'training' taught there means completion.",
+     "claims": [
+      {
+       "claim": "quiz answer: the view that struggles is Rav Huna and Rav Nachman's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      },
+      {
+       "claim": "quiz answer: the reply is that training means completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Which view finds Rabba bar Shmuel's teaching difficult, and what is the answer?",
+     "claims": [
+      {
+       "claim": "quiz question: one view finds the teaching difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      },
+      {
+       "claim": "quiz question: an answer is offered for that view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "At the third hour; and one used to the third hour is fed at the fourth.",
+     "claims": [
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "at the third, fed at the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בשלש מאכילין אותו בארבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "In the baraita, when is a child fed who was used to eating at the second hour?",
+     "claims": [
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two texts and two difficulties: the Mishnah ('before a year and before two') suits Rav Huna and Rav Nachman and is difficult for Rabbi Yochanan, who answers 'close to their maturity'; Rabba bar Shmuel's teaching ('a year or two close to their maturity') suits Rabbi Yochanan and is difficult for Rav Huna and Rav Nachman, for whom the answer is 'training means completion'",
+     "claims": [
+      {
+       "claim": "the Mishnah quoted: not afflicted but trained before a year and before two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "תנן התינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן לפני שנה ולפני שתים"
+       }
+      },
+      {
+       "claim": "granted for Rav Huna and Rav Nachman, counted of their words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "בשלמא לרב הונא ורב נחמן לפני שנה ולפני שתים לפני שנה לדבריהן ולפני שתים לדבריהן"
+       }
+      },
+      {
+       "claim": "for Rabbi Yochanan it is difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא לרבי יוחנן קשיא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: a year or two means close to their maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר לך רבי יוחנן מאי שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "Rabba bar Shmuel taught: trained a year or two close to maturity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ת\"ש דתני רבה בר שמואל תינוקות אין מענין אותן ביוה\"כ אבל מחנכין אותן שנה או שתים סמוך לפירקן"
+       }
+      },
+      {
+       "claim": "chart: the second text is hard for two sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לר' יוחנן ניחא אלא לרב הונא ולרב נחמן קשיא"
+       }
+      },
+      {
+       "claim": "chart: their answer is training means completion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמרי לך רבנן מאי חינוך נמי דקתני השלמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two texts each hard for one side on lines 13 to 21 make a comparison."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The baraita's training by the clock: a child used to eating at the second hour is fed at the third, and one used to the third hour is fed at the fourth",
+     "claims": [
+      {
+       "claim": "baraita: one used to eat at the second hour is fed at the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "והא תניא אי זה חינוך היה רגיל לאכול בשתי שעות מאכילין אותו לשלש"
+       }
+      },
+      {
+       "claim": "at the third, fed at the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בשלש מאכילין אותו בארבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "timeline",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita on lines 22 to 23 orders feeding by hours of the day, so a timeline fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-082a-s03",
+   "lineRange": {
+    "startVilnaLine": 24,
+    "endVilnaLine": 33
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked ages, sick and healthy pairs, meal hours and the direction of both transfers against the lines."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Chisda, Rav Huna, Rav Nachman, Rabbi Yochanan, Rabba bar Shmuel, Rava bar Ulla, Rabbi Eliezer and Rabbi where named in this topic."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the names across step text, summary fields, quiz and visual items; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution and takeaway with the step texts and quiz answers."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and bottom line for a decision the lines do not make."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked against the first lines of 82b, including the reasoning about bloodshed; none appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Traced each authored claim to a line of this amud or to a Rashi entry shown here."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer of the topic against its lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the bottom line field; where filled it restates the Mishnah only, otherwise there is none."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the title, hint and overview, and the page summary, against the lines."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read the key move, tension, question, blocker, anchor and resolution fields."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked that each correction states what the lines or Rashi say."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The related link holds only a daf and topic id, with no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked each visual item's ages, steps or arrows against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Compared each step and quiz source line with the printed Vilna line holding those words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that step claims and source links stay within the topic's line range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-082a-l24].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: the pregnant woman who smelled food",
+     "claims": [
+      {
+       "claim": "a pregnant woman who smelled is fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עוברה שהריחה מאכילין אותה עד שתשיב נפשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l24].text",
+     "class": "SEMANTIC",
+     "value": "A pregnant woman who smelled food is fed until she recovers. Rashi: the fetus smells the cooked dish and craves it, and if she does not eat, both are in danger.",
+     "claims": [
+      {
+       "claim": "a pregnant woman who smelled is fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עוברה שהריחה מאכילין אותה עד שתשיב נפשה"
+       }
+      },
+      {
+       "claim": "Rashi: the fetus smells and craves; if she does not eat both are in danger",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         55
+        ],
+        "quote": "העובר מריח ריח תבשיל והוא מתאוה לו ואם אינה אוכלת שניהן מסוכנין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l24].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 24 is the Mishnah deciding that she is fed, which is a ruling."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l25].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: the sick person",
+     "claims": [
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l25].text",
+     "class": "SEMANTIC",
+     "value": "A sick person is fed by the word of experts, and if there are no experts there, he is fed by his own word, until he says 'enough'. Rashi on 'experts': if two doctors say he is in danger if he does not eat.",
+     "claims": [
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "with no experts, by his own word until he says enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ואם אין שם בקיאין מאכילין אותו על פי עצמו עד שיאמר די"
+       }
+      },
+      {
+       "claim": "Rashi: two doctors say he is in danger if he does not eat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "אם יאמרו שני רופאים שהוא מסוכן אם אינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l25].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 25 to 26 are the Mishnah deciding by whose word a sick person is fed, a ruling."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l26].label",
+     "class": "SEMANTIC",
+     "value": "A baraita: spindle, gravy, fat",
+     "claims": [
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      },
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l26].text",
+     "class": "SEMANTIC",
+     "value": "The Sages taught: if a pregnant woman smelled consecrated meat or pig meat, a spindle is inserted into the gravy and placed on her mouth (Rashi: and she sucks it). If her mind is settled, good; if not, she is fed the gravy itself. If her mind is settled, good; if not, she is fed the fat itself.",
+     "claims": [
+      {
+       "claim": "she smelled consecrated meat or pig meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עוברה שהריחה בשר קודש או בשר חזיר"
+       }
+      },
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      },
+      {
+       "claim": "Rashi: she sucks it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         56
+        ],
+        "quote": "תוחבין לה כוש ברוטב של אותו בשר ומוצצתו"
+       }
+      },
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l26].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 26 to 29 treat a specific situation and its graded handling, a case."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l29].label",
+     "class": "SEMANTIC",
+     "value": "Nothing stands before saving a life, except three",
+     "claims": [
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l29].text",
+     "class": "SEMANTIC",
+     "value": "The baraita's reason: there is nothing that stands before saving a life, except idolatry, forbidden relations and bloodshed.",
+     "claims": [
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l29].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29 to 30 state a general principle with three exceptions, a claim."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l30].label",
+     "class": "SEMANTIC",
+     "value": "Idolatry: from where?",
+     "claims": [
+      {
+       "claim": "from where is it known of idolatry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ע\"ז מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l30].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks from where this is known of idolatry.",
+     "claims": [
+      {
+       "claim": "from where is it known of idolatry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ע\"ז מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l30].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 30 asks מנלן for the source about idolatry, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l30b].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Eliezer: why both phrases?",
+     "claims": [
+      {
+       "claim": "Rabbi Eliezer in a baraita: why both soul and might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דתניא ר\"א אומר אם נאמר בכל נפשך למה נאמר בכל מאדך ואם נאמר בכל מאדך למה נאמר בכל נפשך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l30b].text",
+     "class": "SEMANTIC",
+     "value": "As taught in a baraita, Rabbi Eliezer says: if 'with all your soul' is said, why is 'with all your might' said? And if 'with all your might' is said, why is 'with all your soul' said? Rashi: let the dearer of them be said, and all the more so the one less dear.",
+     "claims": [
+      {
+       "claim": "Rabbi Eliezer in a baraita: why both soul and might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דתניא ר\"א אומר אם נאמר בכל נפשך למה נאמר בכל מאדך ואם נאמר בכל מאדך למה נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "Rashi: let the dearer be said and all the more the less dear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "יאמר החביב שבהן וכ\"ש שאינו חביב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l30b].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 30 to 31 read two verse phrases for redundancy, a derivation."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l31].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Eliezer: two kinds of people",
+     "claims": [
+      {
+       "claim": "for one whose body is dearer than his money, with all your soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אם יש לך אדם שגופו חביב עליו מממונו לכך נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "for one whose money is dearer than his body, with all your might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואם יש לך אדם שממונו חביב עליו מגופו לכך נאמר ובכל מאדך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l31].text",
+     "class": "SEMANTIC",
+     "value": "If there is a person whose body is dearer to him than his money, for this 'with all your soul' is said; and if there is a person whose money is dearer to him than his body, for this 'and with all your might' is said.",
+     "claims": [
+      {
+       "claim": "for one whose body is dearer than his money, with all your soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אם יש לך אדם שגופו חביב עליו מממונו לכך נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "for one whose money is dearer than his body, with all your might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואם יש לך אדם שממונו חביב עליו מגופו לכך נאמר ובכל מאדך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l31].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31 to 33 resolve why both phrases are written, an answer."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A Mishnah, a graded baraita and one verse reading on lines 24 to 33 are intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If nothing stands before saving a life except three things, what is the source that idolatry is one of them?",
+     "claims": [
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      },
+      {
+       "claim": "from where is it known of idolatry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ע\"ז מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Feeding the pregnant woman and the sick, and the exception of idolatry",
+     "claims": [
+      {
+       "claim": "a pregnant woman who smelled is fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עוברה שהריחה מאכילין אותה עד שתשיב נפשה"
+       }
+      },
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "from where is it known of idolatry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ע\"ז מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: a pregnant woman who smelled food is fed until she recovers. A sick person is fed by the word of experts, and if there are no experts there, by his own word, until he says 'enough'. A baraita speaks of a pregnant woman who smelled consecrated meat or pig meat: a spindle is dipped in the gravy and placed on her mouth; if her mind is not settled, she is fed the gravy itself; if it is still not settled, she is fed the fat itself. The reason given: nothing stands before saving a life except idolatry, forbidden relations and bloodshed. The Gemara asks from where this is known of idolatry, and cites Rabbi Eliezer in a baraita on 'with all your soul' and 'with all your might'.",
+     "claims": [
+      {
+       "claim": "a pregnant woman who smelled is fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עוברה שהריחה מאכילין אותה עד שתשיב נפשה"
+       }
+      },
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "with no experts, by his own word until he says enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ואם אין שם בקיאין מאכילין אותו על פי עצמו עד שיאמר די"
+       }
+      },
+      {
+       "claim": "she smelled consecrated meat or pig meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עוברה שהריחה בשר קודש או בשר חזיר"
+       }
+      },
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      },
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      },
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      },
+      {
+       "claim": "from where is it known of idolatry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ע\"ז מנלן"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer in a baraita: why both soul and might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דתניא ר\"א אומר אם נאמר בכל נפשך למה נאמר בכל מאדך ואם נאמר בכל מאדך למה נאמר בכל נפשך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's rule (lines 24 to 26): a pregnant woman who smelled food is fed until she recovers; a sick person is fed by the word of experts, and if there are no experts there, by his own word, until he says 'enough'.",
+     "claims": [
+      {
+       "claim": "a pregnant woman who smelled is fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עוברה שהריחה מאכילין אותה עד שתשיב נפשה"
+       }
+      },
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "with no experts, by his own word until he says enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ואם אין שם בקיאין מאכילין אותו על פי עצמו עד שיאמר די"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rabbi Eliezer explains the two phrases by two kinds of people: one whose body is dearer to him than his money, and one whose money is dearer to him than his body. Each phrase speaks to what that person holds dear.",
+     "claims": [
+      {
+       "claim": "for one whose body is dearer than his money, with all your soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אם יש לך אדם שגופו חביב עליו מממונו לכך נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "for one whose money is dearer than his body, with all your might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואם יש לך אדם שממונו חביב עליו מגופו לכך נאמר ובכל מאדך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The baraita goes step by step, and each further step is taken only if her mind is not settled: a dipped spindle on her mouth, then the gravy itself, then the fat itself. It gives as its reason that nothing stands before saving a life except idolatry, forbidden relations and bloodshed. For idolatry the Gemara cites Rabbi Eliezer, who asks why the verse needs both 'with all your soul' and 'with all your might': the first is said for a person whose body is dearer to him than his money, the second for a person whose money is dearer to him than his body.",
+     "claims": [
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      },
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      },
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer in a baraita: why both soul and might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דתניא ר\"א אומר אם נאמר בכל נפשך למה נאמר בכל מאדך ואם נאמר בכל מאדך למה נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "for one whose body is dearer than his money, with all your soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אם יש לך אדם שגופו חביב עליו מממונו לכך נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "for one whose money is dearer than his body, with all your might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואם יש לך אדם שממונו חביב עליו מגופו לכך נאמר ובכל מאדך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The food the baraita's pregnant woman smelled is consecrated meat or pig meat, yet she is fed, because nothing stands before saving a life; and still the same sentence names three things that do.",
+     "claims": [
+      {
+       "claim": "she smelled consecrated meat or pig meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עוברה שהריחה בשר קודש או בשר חזיר"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      },
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How are a pregnant woman who smelled food and a sick person fed, and from where is it known that idolatry is an exception to saving a life?",
+     "claims": [
+      {
+       "claim": "a pregnant woman who smelled is fed until she recovers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עוברה שהריחה מאכילין אותה עד שתשיב נפשה"
+       }
+      },
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "from where is it known of idolatry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ע\"ז מנלן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think the pregnant woman in the baraita is given the meat's fat at once. The baraita begins with a dipped spindle on her mouth and goes on to the gravy and then the fat only if her mind is not settled.",
+     "claims": [
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      },
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Spindle, gravy, fat: a further step only if she is not settled. Soul for one who loves his body more, might for one who loves his money more.",
+     "claims": [
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      },
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      },
+      {
+       "claim": "for one whose body is dearer than his money, with all your soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אם יש לך אדם שגופו חביב עליו מממונו לכך נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "for one whose money is dearer than his body, with all your might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואם יש לך אדם שממונו חביב עליו מגופו לכך נאמר ובכל מאדך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The source asked for about idolatry is given from Rabbi Eliezer's teaching in a baraita.",
+     "claims": [
+      {
+       "claim": "from where is it known of idolatry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ע\"ז מנלן"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer in a baraita: why both soul and might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דתניא ר\"א אומר אם נאמר בכל נפשך למה נאמר בכל מאדך ואם נאמר בכל מאדך למה נאמר בכל נפשך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The baraita feeds the pregnant woman even the forbidden meat's gravy and fat when lesser steps do not settle her, because nothing stands before saving a life except idolatry, forbidden relations and bloodshed; for idolatry the Gemara cites Rabbi Eliezer on 'with all your soul' and 'with all your might'.",
+     "claims": [
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      },
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer in a baraita: why both soul and might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דתניא ר\"א אומר אם נאמר בכל נפשך למה נאמר בכל מאדך ואם נאמר בכל מאדך למה נאמר בכל נפשך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states the principle of saving a life and its limit, which is conceptual."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita names three exceptions: idolatry, forbidden relations and bloodshed.",
+     "claims": [
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Nothing at all stands before saving a life.",
+     "claims": [
+      {
+       "claim": "nothing stands before saving a life except idolatry, forbidden relations and bloodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שאין לך דבר שעומד בפני פקוח נפש חוץ מע\"ז וגילוי עריות ושפיכות דמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says that if there are no experts there, he is fed by his own word, until he says 'enough'.",
+     "claims": [
+      {
+       "claim": "with no experts, by his own word until he says enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ואם אין שם בקיאין מאכילין אותו על פי עצמו עד שיאמר די"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "A sick person may be fed only if experts are present.",
+     "claims": [
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "with no experts, by his own word until he says enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ואם אין שם בקיאין מאכילין אותו על פי עצמו עד שיאמר די"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "A spindle is dipped in the gravy and placed on her mouth. If her mind is not settled she is fed the gravy itself, and if it is still not settled, the fat itself.",
+     "claims": [
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      },
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In the baraita, what is done first for a pregnant woman who smelled consecrated meat or pig meat, and what follows if her mind is not settled?",
+     "claims": [
+      {
+       "claim": "she smelled consecrated meat or pig meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עוברה שהריחה בשר קודש או בשר חזיר"
+       }
+      },
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "For a person whose money is dearer to him than his body. 'With all your soul' is said for one whose body is dearer to him than his money.",
+     "claims": [
+      {
+       "claim": "for one whose body is dearer than his money, with all your soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אם יש לך אדם שגופו חביב עליו מממונו לכך נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "for one whose money is dearer than his body, with all your might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואם יש לך אדם שממונו חביב עליו מגופו לכך נאמר ובכל מאדך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rabbi Eliezer, for whom is 'with all your might' said?",
+     "claims": [
+      {
+       "claim": "for one whose money is dearer than his body, with all your might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואם יש לך אדם שממונו חביב עליו מגופו לכך נאמר ובכל מאדך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "By the word of experts; if there are no experts there, by his own word, until he says 'enough'.",
+     "claims": [
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      },
+      {
+       "claim": "with no experts, by his own word until he says enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ואם אין שם בקיאין מאכילין אותו על פי עצמו עד שיאמר די"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "By whose word is a sick person fed, according to the Mishnah?",
+     "claims": [
+      {
+       "claim": "a sick person is fed by the word of experts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חולה מאכילין אותו ע\"פ בקיאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The baraita's steps for the pregnant woman: a spindle dipped in the gravy and placed on her mouth; if she is not settled, the gravy itself; if she is still not settled, the fat itself",
+     "claims": [
+      {
+       "claim": "a spindle is put in the gravy and placed on her mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "תוחבין לה כוש ברוטב ומניחין לה על פיה"
+       }
+      },
+      {
+       "claim": "if not settled she is fed the gravy itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אם נתיישבה דעתה מוטב ואם לאו מאכילין אותה רוטב עצמה"
+       }
+      },
+      {
+       "claim": "if still not settled, the fat itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ואם לאו מאכילין אותה שומן עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 27 to 29 give ordered steps of spindle, gravy and fat, a sequence."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Rabbi Eliezer's two phrases: 'with all your soul' for one whose body is dearer to him than his money; 'with all your might' for one whose money is dearer to him than his body",
+     "claims": [
+      {
+       "claim": "for one whose body is dearer than his money, with all your soul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אם יש לך אדם שגופו חביב עליו מממונו לכך נאמר בכל נפשך"
+       }
+      },
+      {
+       "claim": "for one whose money is dearer than his body, with all your might",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואם יש לך אדם שממונו חביב עליו מגופו לכך נאמר ובכל מאדך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31 to 33 set two kinds of people side by side, a comparison."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-082a-s04",
+   "lineRange": {
+    "startVilnaLine": 33,
+    "endVilnaLine": 37
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked ages, sick and healthy pairs, meal hours and the direction of both transfers against the lines."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Chisda, Rav Huna, Rav Nachman, Rabbi Yochanan, Rabba bar Shmuel, Rava bar Ulla, Rabbi Eliezer and Rabbi where named in this topic."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the names across step text, summary fields, quiz and visual items; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution and takeaway with the step texts and quiz answers."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and bottom line for a decision the lines do not make."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked against the first lines of 82b, including the reasoning about bloodshed; none appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Traced each authored claim to a line of this amud or to a Rashi entry shown here."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer of the topic against its lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the bottom line field; where filled it restates the Mishnah only, otherwise there is none."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the title, hint and overview, and the page summary, against the lines."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read the key move, tension, question, blocker, anchor and resolution fields."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked that each correction states what the lines or Rashi say."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The related link holds only a daf and topic id, with no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked each visual item's ages, steps or arrows against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Compared each step and quiz source line with the printed Vilna line holding those words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that step claims and source links stay within the topic's line range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-082a-l33].label",
+     "class": "SEMANTIC",
+     "value": "Forbidden relations and bloodshed: from where?",
+     "claims": [
+      {
+       "claim": "from where are forbidden relations and bloodshed known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "גילוי עריות ושפיכת דמים מנא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l33].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: forbidden relations and bloodshed, from where do we know?",
+     "claims": [
+      {
+       "claim": "from where are forbidden relations and bloodshed known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "גילוי עריות ושפיכת דמים מנא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l33].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 33 to 34 ask מנא לן for the source, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l34].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi quotes the verse",
+     "claims": [
+      {
+       "claim": "baraita: Rabbi quotes the verse of a man rising against his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דתניא רבי אומר כי כאשר יקום איש על רעהו ורצחו נפש כן הדבר הזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l34].text",
+     "class": "SEMANTIC",
+     "value": "As taught in a baraita, Rabbi says: 'for as when a man rises against his fellow and murders him, so is this matter'. Rashi: this is written of the betrothed girl.",
+     "claims": [
+      {
+       "claim": "baraita: Rabbi quotes the verse of a man rising against his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דתניא רבי אומר כי כאשר יקום איש על רעהו ורצחו נפש כן הדבר הזה"
+       }
+      },
+      {
+       "claim": "Rashi: the verse is written of the betrothed girl",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "כי כאשר יקום. בנערה המאורסה כתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l34].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 34 to 35 open a teaching from a verse in Deuteronomy, a derivation."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l35].label",
+     "class": "SEMANTIC",
+     "value": "What have we learned from a murderer?",
+     "claims": [
+      {
+       "claim": "what have we learned from a murderer for a betrothed girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וכי מה ענין למדנו מרוצח לנערה המאורסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l35].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi asks: what have we learned from a murderer for a betrothed girl? Rashi puts the comparison this way: like the law of the murderer, so is the law of this matter.",
+     "claims": [
+      {
+       "claim": "what have we learned from a murderer for a betrothed girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וכי מה ענין למדנו מרוצח לנערה המאורסה"
+       }
+      },
+      {
+       "claim": "Rashi: like the law of the murderer so is this matter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "כמשפט הרוצח כן משפט הדבר הזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l35].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 35 asks with וכי מה ענין what the murderer teaches, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l35b].label",
+     "class": "SEMANTIC",
+     "value": "It came to teach and is found to learn",
+     "claims": [
+      {
+       "claim": "rather it came to teach and is found to learn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אלא ה\"ז בא ללמד ונמצא למד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l35b].text",
+     "class": "SEMANTIC",
+     "value": "Rather, this one came to teach and is found to learn.",
+     "claims": [
+      {
+       "claim": "rather it came to teach and is found to learn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אלא ה\"ז בא ללמד ונמצא למד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l35b].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 35 to 36 reply with אלא to that question, an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l36].label",
+     "class": "SEMANTIC",
+     "value": "From the betrothed girl to the murderer",
+     "claims": [
+      {
+       "claim": "label: the transfer runs from the girl to the murderer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l36].text",
+     "class": "SEMANTIC",
+     "value": "As the betrothed girl may be saved at the cost of his life, so too with a murderer. Rashi: the rescuer is permitted to save her at the cost of the attacker's life, killing him before he has come upon her, as it is written 'there is none to save her', which implies that if there is one to save her, he saves her by every means of saving.",
+     "claims": [
+      {
+       "claim": "step: saving at the cost of his life carries over to the murderer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "Rashi: the rescuer may kill the violator before he comes upon her",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         58
+        ],
+        "quote": "ניתן רשות. למציל להצילה מבעילת זו בנפשו של בועל זה להורגו עד שלא בא עליה"
+       }
+      },
+      {
+       "claim": "Rashi: there is no savior implies a savior saves by any means",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "הא יש מושיע יושיענה בכל צידי תשועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l36].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36 to 37 transfer a law from the betrothed girl to the murderer, a derivation."
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l37].label",
+     "class": "SEMANTIC",
+     "value": "From the murderer to the betrothed girl",
+     "claims": [
+      {
+       "claim": "label: the transfer runs from the murderer to the girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l37].text",
+     "class": "SEMANTIC",
+     "value": "As with a murderer, let him be killed and not transgress, so too with the betrothed girl, let him be killed and not transgress. Rashi: the case is a man told to violate his fellow's betrothed or be killed; she herself is not commanded to give up her life, since she does nothing.",
+     "claims": [
+      {
+       "claim": "step: the duty to die rather than transgress carries to her case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      },
+      {
+       "claim": "Rashi: the case of a man told to violate or be killed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         60
+        ],
+        "quote": "אם יאמרו בעול ארוסת חבירך או תיהרג יהרג ואל יעבור"
+       }
+      },
+      {
+       "claim": "Rashi: she is not commanded to give up her life since she does nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "אבל היא אינה מצווה למסור את נפשה דהיא אינה עושה כלום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-082a-l37].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 37 transfers a law from the murderer to the betrothed girl, a derivation."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A two way comparison read from one verse on lines 33 to 37 is intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When the verse compares the betrothed girl's case to a murder, which law passes from the girl to the murderer, and which from the murderer to the girl?",
+     "claims": [
+      {
+       "claim": "what have we learned from a murderer for a betrothed girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וכי מה ענין למדנו מרוצח לנערה המאורסה"
+       }
+      },
+      {
+       "claim": "hint: one law passes from the girl to the murderer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "hint: another law passes from the murderer to the girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The murderer and the betrothed girl: one verse that teaches both ways",
+     "claims": [
+      {
+       "claim": "rather it came to teach and is found to learn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אלא ה\"ז בא ללמד ונמצא למד"
+       }
+      },
+      {
+       "claim": "title: the verse teaches from girl to murderer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "title: and also from murderer to girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks from where the law of forbidden relations and bloodshed is known, and cites a baraita. Rabbi quotes 'for as when a man rises against his fellow and murders him, so is this matter' (Rashi: written of the betrothed girl) and asks what we have learned from a murderer for a betrothed girl. Rather, the murderer came to teach and is found to learn. As the betrothed girl may be saved at the cost of the attacker's life, so too with the murderer; and as with a murderer one is to be killed and not transgress, so too with the betrothed girl.",
+     "claims": [
+      {
+       "claim": "from where are forbidden relations and bloodshed known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "גילוי עריות ושפיכת דמים מנא לן"
+       }
+      },
+      {
+       "claim": "baraita: Rabbi quotes the verse of a man rising against his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דתניא רבי אומר כי כאשר יקום איש על רעהו ורצחו נפש כן הדבר הזה"
+       }
+      },
+      {
+       "claim": "Rashi: the verse is written of the betrothed girl",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "כי כאשר יקום. בנערה המאורסה כתיב"
+       }
+      },
+      {
+       "claim": "what have we learned from a murderer for a betrothed girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וכי מה ענין למדנו מרוצח לנערה המאורסה"
+       }
+      },
+      {
+       "claim": "rather it came to teach and is found to learn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אלא ה\"ז בא ללמד ונמצא למד"
+       }
+      },
+      {
+       "claim": "overview: the murderer may be stopped at the cost of his life",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "overview: the girl's case takes be killed and not transgress",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The murderer is mentioned in order to teach, and is found to be learning as well: the law of saving at the cost of the attacker's life comes to his case from the betrothed girl.",
+     "claims": [
+      {
+       "claim": "rather it came to teach and is found to learn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אלא ה\"ז בא ללמד ונמצא למד"
+       }
+      },
+      {
+       "claim": "aha: the saving law reaches the murderer's case from the girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rabbi answers that the murderer came to teach and is found to learn, so a law passes each way. From the betrothed girl to the murderer: she may be saved at the cost of the attacker's life, and so too with a murderer. From the murderer to the betrothed girl: with a murderer, let him be killed and not transgress, and so too with the betrothed girl.",
+     "claims": [
+      {
+       "claim": "rather it came to teach and is found to learn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אלא ה\"ז בא ללמד ונמצא למד"
+       }
+      },
+      {
+       "claim": "key move, first direction: saving at the attacker's expense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "key move, second direction: not transgressing even on pain of death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The verse brings the murderer into the case of the betrothed girl, and Rabbi asks what we have learned from a murderer for a betrothed girl.",
+     "claims": [
+      {
+       "claim": "baraita: Rabbi quotes the verse of a man rising against his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דתניא רבי אומר כי כאשר יקום איש על רעהו ורצחו נפש כן הדבר הזה"
+       }
+      },
+      {
+       "claim": "what have we learned from a murderer for a betrothed girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וכי מה ענין למדנו מרוצח לנערה המאורסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What source does the Gemara give for forbidden relations and bloodshed, and what does each side of the verse's comparison learn from the other?",
+     "claims": [
+      {
+       "claim": "from where are forbidden relations and bloodshed known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "גילוי עריות ושפיכת דמים מנא לן"
+       }
+      },
+      {
+       "claim": "baraita: Rabbi quotes the verse of a man rising against his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דתניא רבי אומר כי כאשר יקום איש על רעהו ורצחו נפש כן הדבר הזה"
+       }
+      },
+      {
+       "claim": "rather it came to teach and is found to learn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אלא ה\"ז בא ללמד ונמצא למד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is easy to reverse the two laws. 'Let him be killed and not transgress' starts with the murderer and is carried to the betrothed girl; saving at the cost of the attacker's life starts with the betrothed girl and is carried to the murderer.",
+     "claims": [
+      {
+       "claim": "blocker: saving at the attacker's cost starts with the girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "blocker: be killed and not transgress starts with the murderer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Girl to murderer: save at the cost of the attacker's life. Murderer to girl: be killed and do not transgress.",
+     "claims": [
+      {
+       "claim": "anchor: girl to murderer is rescue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "anchor: murderer to girl is martyrdom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rabbi's teaching gives the source for the betrothed girl's case: 'let him be killed and not transgress' is learned for her case from the murderer. For the murderer himself that law is the starting point here, not what the comparison teaches.",
+     "claims": [
+      {
+       "claim": "baraita: Rabbi quotes the verse of a man rising against his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דתניא רבי אומר כי כאשר יקום איש על רעהו ורצחו נפש כן הדבר הזה"
+       }
+      },
+      {
+       "claim": "resolution: her case learns martyrdom from the murderer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In Rabbi's reading the comparison works in both directions: that one may be saved at the cost of the attacker's life passes from the betrothed girl to the murderer, and 'let him be killed and not transgress' passes from the murderer to the betrothed girl.",
+     "claims": [
+      {
+       "claim": "rather it came to teach and is found to learn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אלא ה\"ז בא ללמד ונמצא למד"
+       }
+      },
+      {
+       "claim": "takeaway: rescue passes girl to murderer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "takeaway: be killed passes murderer to girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 35 to 37 show a verse comparison teaching in both directions, a derivation principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It is the other way. Rabbi says 'as with a murderer, let him be killed and not transgress, so too with the betrothed girl'. What the murderer's case learns from the girl's is that one may save at the cost of the attacker's life.",
+     "claims": [
+      {
+       "claim": "correction: the baraita states be killed from the murderer outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      },
+      {
+       "claim": "correction: the murderer's case learns rescue from the girl's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The verse teaches that one must be killed rather than murder, and it learns this from the betrothed girl.",
+     "claims": [
+      {
+       "claim": "the reversed reading of which side teaches martyrdom is answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rashi explains that it is about a man told to violate his fellow's betrothed or be killed; she is not commanded to give up her life, since she does nothing.",
+     "claims": [
+      {
+       "claim": "Rashi: the case of a man told to violate or be killed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         60
+        ],
+        "quote": "אם יאמרו בעול ארוסת חבירך או תיהרג יהרג ואל יעבור"
+       }
+      },
+      {
+       "claim": "Rashi: she is not commanded to give up her life since she does nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "אבל היא אינה מצווה למסור את נפשה דהיא אינה עושה כלום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "'Let him be killed and not transgress' means the betrothed girl herself must give up her life.",
+     "claims": [
+      {
+       "claim": "the idea that she herself must die starts from this wording",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      },
+      {
+       "claim": "Rashi: she is not commanded to give up her life since she does nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "אבל היא אינה מצווה למסור את נפשה דהיא אינה עושה כלום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "'Let him be killed and not transgress'. Rashi: a man told to violate his fellow's betrothed or be killed is to be killed rather than transgress.",
+     "claims": [
+      {
+       "claim": "quiz answer: the law carried to her is be killed and not transgress",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      },
+      {
+       "claim": "Rashi: the case of a man told to violate or be killed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         60
+        ],
+        "quote": "אם יאמרו בעול ארוסת חבירך או תיהרג יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Which law does Rabbi carry from the murderer to the betrothed girl's case?",
+     "claims": [
+      {
+       "claim": "quiz question: a law goes from murderer to girl",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "As she may be saved at the cost of the attacker's life, so too with a murderer.",
+     "claims": [
+      {
+       "claim": "quiz answer: rescue applies to the murderer as to her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Which law does Rabbi carry from the betrothed girl to the murderer?",
+     "claims": [
+      {
+       "claim": "quiz question: a law goes from girl to murderer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two arrows between two cases. From the betrothed girl to the murderer: saving at the cost of the attacker's life. From the murderer to the betrothed girl: let him be killed and not transgress",
+     "claims": [
+      {
+       "claim": "diagram arrow one: rescue at the attacker's cost",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "מה נערה המאורסה ניתן להצילה בנפשו אף רוצח"
+       }
+      },
+      {
+       "claim": "diagram arrow two: be killed and not transgress",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה רוצח יהרג ואל יעבור אף נערה המאורסה יהרג ואל יעבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two cases exchanging laws on lines 36 to 37 suit a diagram with two arrows."
+    }
+   ]
+  }
+ ]
+}

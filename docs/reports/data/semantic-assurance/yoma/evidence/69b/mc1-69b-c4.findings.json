@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-69b-c4",
+ "daf": "69b",
+ "pageReading": "L1-4: (continuing 69a's objection) no sitting in the courtyard except Davidic kings; per Rav Chisda, women's courtyard. L4-8: where Rav Chisda said it: baraita on where they read (courtyard; R. Eliezer b. Yaakov: Temple Mount), Rav Chisda: women's courtyard. L8-16: 'great God': Rav Yosef in Rav's name, Explicit Name; Rav Giddel, 'Blessed...from world to world'; Abaye to Rav Dimi: Name not said outside; Ezra was a ruling for the hour. L16-28: cry; Rav or R. Yochanan; note 'Truth' (R. Chanina: God's seal); three days' fast; idolatry inclination sealed in lead. L28-33: sin inclination, held three days, blinded, released. L33-43: western version Rav Giddel/Rav Mattana; R. Yehoshua b. Levi on the Great Assembly; R. Elazar: God is truthful. L43-49: two readings vs no skipping in Torah; translator answer refuted; Abaye: one topic vs two; baraita; no skipping between prophets but within the Twelve; L50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].glossary[0].en",
+    "sugyot[2].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one topic or three",
+   "problem": "The Gemara, baraita and Rashi distinguish one topic from TWO topics (שני ענינין), and only two passages are read (אחרי מות and אך בעשור). The topic says three topics and three passages or readings throughout, contradicting the page summary and the shown English.",
+   "fix": "Replace 'three topics' with 'two topics' and 'three passages/readings' with 'two passages/readings' in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כאן בשני ענינין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "The contradiction is raised anonymously by the Gemara (ורמינהי). Abaye speaks only on line 47 with his resolution.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ורמינהי מדלגין בנביא ואין מדלגין בתורה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "as in the Mishnah of the ephah and the lead stone",
+   "problem": "The prophet's proof is a verse (שנאמר, Zechariah 5:8), not a Mishnah.",
+   "fix": "as it is stated, 'And he said: This is the wickedness, and he cast it into the ephah and cast the lead stone upon its mouth.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שנאמר ויאמר זאת הרשעה וישלך אותה אל תוך"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[14].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rashi: He disagrees with the truth",
+   "problem": "Rashi says God agrees with (upholds) the truth; the write-up says He disagrees with it.",
+   "fix": "Rashi: He agrees with the truth and hates falsehood.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "אמתי. מסכים על האמת ושונא את"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "This is an aggadic teaching; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "למה נקרא שמן אנשי כנסת הגדולה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the page concerns doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אין ישיבה בעזרה אלא למלכי בית דוד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the page concerns doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "גבורת גבורתו שכובש את יצרו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "into the bosom of their children after them, the great God,",
+   "problem": "The English shown for Rashi 6 belongs to Rashi 29 and does not translate this line.",
+   "fix": "that we should subdue it and receive reward for doing so. 'A note'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "שנכוף אותו ונקבל שכר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "that we should subdue it and receive reward for doing so. 'A note'",
+   "problem": "The English shown for Rashi 29 belongs to Rashi 6 and does not translate this line.",
+   "fix": "into the bosom of their children after them, the great God,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "אל חיק בניהם אחריהם"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "are warnings, punishments, and commandments, and they must",
+   "problem": "The English shown for Rashi 8 belongs to Rashi 56 and does not translate this line.",
+   "fix": "with you. 'The prophet told them' - Zechariah son of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "אמר להו נביא. זכריה בן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "with you. 'The prophet told them' - Zechariah son of",
+   "problem": "The English shown for Rashi 56 belongs to Rashi 8 and does not translate this line.",
+   "fix": "are warnings, punishments, and commandments, and they must",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "היא אזהרות ועונשין ומצות"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "that is distant from this one, since before he rolls the Torah",
+   "problem": "The English shown for Rashi 21 belongs to Rashi 44 and does not translate this line.",
+   "fix": "with his own wife, but not with another woman. 'They blinded it' - they blinded",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "לאשתו ולא לאחרת"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "with his own wife, but not with another woman. 'They blinded it' - they blinded",
+   "problem": "The English shown for Rashi 44 belongs to Rashi 21 and does not translate this line.",
+   "fix": "that is distant from this one, since before he rolls the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "הרחוקה מזה שקודם שגולל"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "awesomeGod",
+   "problem": "Missing space between words.",
+   "fix": "awesome God"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The shown English of l04 glosses the baraita's reading as the mitzva of assembly (Hakhel); this page does not say which reading it is, so it was not judged.",
+  "Sefaria verse references were checked from memory, without an outside Bible text.",
+  "Letters of the Hebrew against a printed Vilna; visual layout."
+ ]
+}

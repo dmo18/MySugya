@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-66a-c2",
+ "daf": "66a",
+ "pageReading": "L1: end of the Sages' baraita from 65b (intercalated year is for the seller). L1-3: the Gemara says the year-passed reason suits the goat, not the bull; decree bull due to goat. L3-7: objection (die because of a decree? and a year-passed sin offering grazes, Reish Lakish). L7-13: Rava, decree due to mishap, teaching on consecrating today, uprooting. L13-17: anonymous question which mishap and the answer (mishap of offering an animal fit for offering). L17-24: mishap is a tannaitic dispute (two baraitot on Pesach lamb; deflected to Rabbi vs Rabbis; refuted by 'and likewise the money'). L24-43: Mishnah, confession over scapegoat, response to the Name, handing over, fitness versus High Priests' practice, Rabbi Yosei and Arsela, ramp for the Babylonians. L43-47: Gemara, children of Aaron omitted; Rabbi Yirmeya: not Rabbi Yehuda; Abaye: can be. L47-48: baraita on 'a man' and 'iti', cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara first accepts a decree about the bull because of the goat",
+   "hebrew": {
+    "src": "g",
+    "lines": 3,
+    "quote": "ומשום גזירה ימות"
+   },
+   "problem": "The Gemara proposes the decree and then objects to it (should it die because of a decree?) and replaces it with Rava's reason; it does not accept it.",
+   "fix": "The Gemara first suggests a decree about the bull because of the goat, then objects to it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 24,
+    "quote": "בתקלה פליגי שמע מינה"
+   },
+   "problem": "Neither the Gemara nor Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": 13,
+    "quote": "תקלה דמאי"
+   },
+   "problem": "The question which mishap, and its objection, are asked anonymously by the Gemara about Rava's answer, not by Rava.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": 24,
+    "quote": "בתקלה פליגי שמע מינה"
+   },
+   "problem": "The page states no halachic ruling; the discussion is analytical and ends with a tannaitic dispute.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "הכל כשרין להוליכו"
+   },
+   "problem": "The page does not say the halacha follows any conclusion, and the field folds in an undecided dispute between Rabbi Yirmeya and Abaye.",
+   "fix": "Leave finalRuling empty, or give only the Mishnah's rule that all are fit to lead the goat, named as the Mishnah's."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "asking for atonement with the Mishnah 'For on this day'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ככתוב בתורת משה"
+   },
+   "problem": "'For on this day' is a verse from the Torah, not a Mishnah.",
+   "fix": "asking for atonement with the verse 'For on this day'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": 47,
+    "quote": "ת\"ר איש להכשיר את הזר"
+   },
+   "problem": "The derivation is a baraita introduced by 'the Sages taught', not a statement of Rabbi Yirmeya.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "'the goat' - now the Tanna returns to his subject",
+   "hebrew": {
+    "src": "r",
+    "lines": 28,
+    "quote": "בפסח שני ימכר"
+   },
+   "problem": "The line says: concerned. 'It shall be offered on the second' - on Pesach Sheni it shall be sold. The English belongs to another line.",
+   "fix": "concerned. 'It shall be offered on the second' - on Pesach Sheni, it shall be sold"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "concerned. 'It shall be offered on the second' - on Pesach Sheni, it shall be sold",
+   "hebrew": {
+    "src": "r",
+    "lines": 36,
+    "quote": "השתא הדר תנא למילתיה"
+   },
+   "problem": "The line says: 'goat'. Now the Tanna returns to his subject. The English belongs to another line.",
+   "fix": "'the goat' - now the Tanna returns to his subject"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to one who is pure or was on a distant journey",
+   "hebrew": {
+    "src": "r",
+    "lines": 29,
+    "quote": "לטמא ושהיה בדרך רחוקה"
+   },
+   "problem": "Rashi says impure, not pure.",
+   "fix": "to one who was impure or was on a distant journey"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "by way of that ramp, outside the courtyard and outside",
+   "hebrew": {
+    "src": "r",
+    "lines": 42,
+    "quote": "כדאמרן בפ' טרף בקלפי"
+   },
+   "problem": "The line is a cross reference to chapter Teref BeKalfi (41b); the English belongs to another line.",
+   "fix": "as we said in the chapter Teref BeKalfi (above, daf 41b)."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "as we said in the chapter Teref BeKalfi (above, daf 41b).",
+   "hebrew": {
+    "src": "r",
+    "lines": 49,
+    "quote": "דרך אותו הכבש חוץ לעזרה"
+   },
+   "problem": "The line says he goes by way of that ramp outside the courtyard and outside; the English belongs to another line.",
+   "fix": "by way of that ramp, outside the courtyard and outside"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi cross reference to Arachin 28b and the verse references were not checked against texts outside the packet.",
+  "Vilna page layout was not checked visually."
+ ]
+}

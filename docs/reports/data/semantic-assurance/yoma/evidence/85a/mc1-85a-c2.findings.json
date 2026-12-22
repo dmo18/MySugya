@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-85a-c2",
+ "daf": "85a",
+ "pageReading": "L1-3: Shmuel's 'to clear the pile off him' is placed on the first clause (most gentiles: gentile); for saving a life it is not so. L3-12: purpose of each clause: most gentiles, to feed him nevelot (Rav Pappa); most Israelites, to return his lost object; half and half, damages (Reish Lakish), where his ox gored ours: he gives half and for the rest says bring proof. L12-18: Gemara on the Mishnah's doubts: needless to say when doubtful whether there, even doubtful alive or dead; needless to say an Israelite, even doubtful gentile or Israelite. L18-19: found alive is needed even for brief life. L19-27: found dead, leave him, needed per R. Yehuda ben Lakish (corpse from a fire), whose reason does not apply here. L27-31: baraita: check to the nose, some say heart; upper dead, do not presume lower dead. L31-39: compared to formation dispute (head; Abba Shaul navel); even Abba Shaul agrees life is in the nose. L40-43: Rav Pappa: dispute is from below upward; from above, up to the nose suffices. L43-46: R. Yishmael, R. Akiva, R. Elazar ben Azarya on the road, Levi HaSadar and R. Yishmael son of R. Elazar ben Azarya behind: source for saving a life on Shabbat. L46-49: R. Yishmael, a fortiori from the thief. L49-50: R. Akiva from the altar verse; Rabba bar bar Chana in R. Yochanan's name begins 'only to put to death', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].argumentFlow[0].text",
+    "sugyot[5].argumentFlow[3].label",
+    "sugyot[5].argumentFlow[3].text",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name/speaker (P8)",
+   "quote": "R. Yishmael, R. Akiva and R. Yochanan were walking on the road",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "רבי אלעזר בן עזריה מהלכין אחריהן"
+   },
+   "problem": "R. Elazar ben Azarya and R. Yochanan are exchanged throughout the topic: the third sage walking (and the father of R. Yishmael walking behind) is R. Elazar ben Azarya, and line 50 has Rabba bar bar Chana speak in the name of R. Yochanan, not R. Elazar ben Azarya.",
+   "fix": "R. Elazar ben Azarya walks with them (and R. Yishmael son of R. Elazar ben Azarya behind); Rabba bar bar Chana speaks in the name of R. Yochanan."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable for exempt)",
+   "quote": "an Israelite's ox that gored a gentile's is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "שור של ישראל שנגח של כותי פטור"
+   },
+   "problem": "Rashi says such an ox is exempt.",
+   "fix": "an Israelite's ox that gored a gentile's is exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "אלא אפילו ספק כותי ספק ישראל"
+   },
+   "problem": "The page states no general rule that every doubt is treated stringently and does not present these lines as its source; they concern clearing rubble to save a life.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita: if he is dead, they leave him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואם מת יניחוהו"
+   },
+   "problem": "This is the Mishnah's line, quoted as a lemma like the preceding 'found alive' line, not a baraita; the baraita begins only at 'דתניא'.",
+   "fix": "The Mishnah: if he is dead, they leave him"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר רב פפא מחלוקת ממטה למעלה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אפי' אבא שאול מודי דעיקר חיותא באפיה"
+   },
+   "problem": "These lines state no halachic ruling; the field presents the Gemara's analysis as the halacha, and the nose/heart dispute is not ruled on.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "proceeding toward his head - for that master said, at the heart there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "כיון דאמר מפקחין עליו כל שכן"
+   },
+   "problem": "The English is that of a different Rashi line (entry 40).",
+   "fix": "since he said we clear the rubble for him, all the more so that it is a mitzvah to sustain him; so for what halachic purpose is he"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "since he said we clear the rubble for him, all the more so that it is a mitzvah to sustain him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "והולך כלפי ראשו דמר אמר בלבו יש"
+   },
+   "problem": "The English is that of a different Rashi line (entry 4).",
+   "fix": "proceeding toward his head - for that master said, at the heart there is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the truth. 'until his nose' - and if there is no life",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "ראיה. דישראל הוא ונשקול וכל זמן"
+   },
+   "problem": "The English is that of a different Rashi line (entry 33).",
+   "fix": "'proof' - that he is an Israelite, and take it. And as long as"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "'proof' - that he is an Israelite, and take it. And as long as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "האמת: עד חוטמו. ואם אין חיות"
+   },
+   "problem": "The English is that of a different Rashi line (entry 18).",
+   "fix": "the truth. 'until his nose' - and if there is no life"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (forbidden for permitted)",
+   "quote": "the householder was forbidden to spill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "שהותר לבעל בית לשפוך"
+   },
+   "problem": "Rashi says the householder was permitted (הותר), not forbidden.",
+   "fix": "that the householder was permitted to spill"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 664,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Text against a printed Vilna beyond the packet; no outside editions consulted."
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "reviewId": "mc1-46a-c5",
+ "daf": "46a",
+ "pageReading": "Lines 1-2: end of the 45b argument: 'but from this side and that side, say no', so both wordings are needed. 2-5: R. Elazar in bar Kappara's name: R. Meir would say leftover burnt-offering limbs get a separate arrangement, even on Shabbat. 5-7: Gemara asks what is new, since four arrangements every day were already taught; R. Avin: needed for disqualified limbs. 7-8: Gemara: only if the fire took hold. 8-10: others say valid and disqualified alike need this. 10-11: Gemara asks about 'even on Shabbat', since 'today five' was taught. 11-15: Rav Acha bar Yaakov: one might limit it to Yom Kippur after Shabbat. 15-16: Rava objects from 'every day'; left difficult. 16-17: this disagrees with Rav Huna: beginning overrides, end does not. 18-22: his statement itself; Rav Chisda: overrides Shabbat, not impurity; (Rava): impurity, not Shabbat. 22-26: Abaye objects to both from 'in its season'. 26-27: reply: neither is difficult; for me, its end is like its beginning; cut off. 28: catchword 'impurity'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and offered on Shabbat. Its end does not override - the daily-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "איברי עולה שניתותרו"
+   },
+   "problem": "The English belongs to Rashi line 22, not to this line. This line quotes R. Meir's statement on leftover limbs and begins rejecting the reading 'a weekday burnt-offering'.",
+   "fix": "'Rabbi Meir would say: the limbs of a burnt-offering that were left over,' etc. And we do not read"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'Rabbi Meir would say: the limbs of a burnt-offering that were left over,' etc. And we do not read",
+   "hebrew": {
+    "src": "r",
+    "lines": 22,
+    "quote": "סופו אינו דוחה"
+   },
+   "problem": "The English belongs to Rashi line 2. This line ends the comment on the Shabbat offering and opens the comment on 'its end does not override'.",
+   "fix": "and offered on Shabbat. Its end does not override - the daily-offering"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the bread of the altar. We have learned: today there are five -",
+   "hebrew": {
+    "src": "r",
+    "lines": 8,
+    "quote": "היו שם ד' מערכות וחדא מינייהו"
+   },
+   "problem": "The English belongs to Rashi line 12. This line says there were four arrangements and one of them was (for leftover limbs).",
+   "fix": "there were four arrangements there, and one of them was"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "there were four arrangements there, and one of them was",
+   "hebrew": {
+    "src": "r",
+    "lines": 12,
+    "quote": "לחמו של מזבח"
+   },
+   "problem": "The English belongs to Rashi line 8. This line says 'the bread of the altar' and opens the comment on 'today five'.",
+   "fix": "the bread of the altar. We have learned: today there are five -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction, P7",
+   "quote": "And Rav Huna's view agrees - with bar Kappara",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "ופליגא דרב הונא"
+   },
+   "problem": "The Hebrew says Rav Huna's view disagrees with bar Kappara; the English says the opposite.",
+   "fix": "And Rav Huna's view disagrees - with bar Kappara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ודוקא שמשלה בהן האור"
+   },
+   "problem": "No sage is named for this qualification; it is the Gemara's own. Abaye speaks only from line 22.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "Another version: invalid and disqualified alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אחד כשירין ואחד פסולין"
+   },
+   "problem": "The second version covers valid and disqualified limbs. The label replaces valid by invalid and contradicts its own step text.",
+   "fix": "Another version: valid and disqualified alike"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואפילו בשבת תנינא והיום חמש"
+   },
+   "problem": "The question is the Gemara's, with no speaker named. Rav Huna first appears on lines 16 to 17 and disagrees with the report.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "לישנא אחרינא תחילתו הקטר חלבים"
+   },
+   "problem": "Rashi gives two explanations, the first and 'another version', and prefers the first. The step itself lists only two.",
+   "fix": "Rashi gives two explanations."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Each says that it overrides one of the three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "דוחה את השבת ואינו דוחה את הטומאה"
+   },
+   "problem": "Only two things are under discussion, Shabbat and impurity.",
+   "fix": "Each says that it overrides one of the two."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Learners may mix up the three views of the end of the daily offering.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "רב חסדא אמר דוחה את השבת"
+   },
+   "problem": "The page gives two views of what the end overrides, Rav Chisda's and Rava's, and the field lists only those two.",
+   "fix": "Learners may mix up the two views of the end of the daily offering."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "לא לדידי קשיא ולא לרב חסדא קשיא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The discussion is still open when the amud ends.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Bar Kappara reports that R. Meir has a separate arrangement made for leftover limbs even on Shabbat.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "לא לדידי קשיא ולא לרב חסדא קשיא"
+   },
+   "problem": "The page states no halachic decision, and the field presents an open dispute as settled halacha while saying it is still being discussed. learning.resolution says the reply is cut off, so P3 requires this field to be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "And Rabba said",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046a-l19",
+    "quote": "(וְרָבָא) אָמַר"
+   },
+   "problem": "The Hebrew shown names Rava (in parentheses); the English names Rabba in bold. The write-up follows the Hebrew and its glossary notes the difference. The parentheses mark a doubtful reading, so which name is right cannot be settled from the page.",
+   "fix": "And Rava said (owner layer)",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Abaye said to</b> Rabba",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046a-l22",
+    "quote": "אֲמַר לֵיהּ אַבָּיֵי\n(לְרָבָא)"
+   },
+   "problem": "The Hebrew shown has Abaye speaking to Rava (in parentheses); the English has Rabba. Same doubtful reading as in segment l19.",
+   "fix": "Abaye said to Rava (owner layer)",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, follows from the name in l22",
+   "quote": "Rabba <b>said to him",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046a-l26",
+    "quote": "אֲמַר לֵיהּ"
+   },
+   "problem": "The added, unbolded name of the replier is Rabba, while the Hebrew of the preceding exchange has Rava in parentheses.",
+   "fix": "Rava said to him (owner layer)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 117,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Whether the original reading in lines 21 and 23 is Rava or Rabba: the page prints the name in parentheses and other editions were not consulted.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

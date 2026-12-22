@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-60a-c2",
+ "daf": "60a",
+ "pageReading": "Lines 1-3: reply that the ash lifting and priestly garments are two verses that come as one and do not teach. Lines 3-6: fits the Rabbis, not R. Dosa. Lines 6-9: so the ash lifting and the broken-necked heifer. Lines 9-11: for the one who says they teach, two exclusions. Lines 11-13: three verses on blood exclude notar, me'ila, impurity. Lines 13-16: piggul needs no verse (mishna; blood is the permitter). Lines 17-25: Mishnah on order of Yom Kippur acts and spilled blood; R. Elazar and R. Shimon resume where stopped. Lines 25-33: baraita; R. Yehuda limits order to white garments inside, R. Nechemya to white garments inside and outside. Lines 33-35: R. Yochanan, both expound one verse; unexplained here. Line 36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שני כתובין הבאין"
+   },
+   "problem": "The principle concerns two verses that come as one, two exclusions are written, and there are two pairs. The write-up says three verses, three exclusions and three pairs.",
+   "fix": "two verses that come as one; two such verses; two exclusions; two pairs"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הניחא למ\"ד אין מלמדין אלא"
+   },
+   "problem": "The topic states no halachic ruling; it is analytical, giving alternative answers according to different opinions. A bottom line claiming the halacha follows it was supplied.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "makes one exempt on what has something that permits it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "מתירין בין לאדם בין למזבח חייבין עליו"
+   },
+   "problem": "The mishna says one is liable for piggul on what has something that permits it, not exempt.",
+   "fix": "the mishna makes one liable on what has something that permits it, and blood is itself what permits"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later authority)",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ודם עצמו מתיר הוא"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is obligated from karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "והזיד באחת מאלו פטור מכרת"
+   },
+   "problem": "Rashi says he is exempt from karet, not obligated.",
+   "fix": "he is exempt from karet"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah repeats the rule of order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ת\"ר כל מעשה"
+   },
+   "problem": "The repetition of the rule is a baraita introduced by תנו רבנן, not a Mishnah.",
+   "fix": "A baraita repeats the rule of order."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ושניהם מקרא אחד דרשו"
+   },
+   "problem": "Nothing on the page concerns doubt or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and afterward 'and you shall eat the meat'; or [that others] permit [them] for the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ראוין הן לכהן הדיוט"
+   },
+   "problem": "This English does not translate the line, which reads: 'and he shall leave them there' (Leviticus 16); 'they are fit for a common priest', and we hold that the priestly garments.",
+   "fix": "'And he shall leave them there' (Leviticus 16). 'They are fit for a common priest' - and we hold that the priestly garments"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "'and he shall leave them there' (Leviticus 16). 'They are fit for a common priest'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "והדר והבשר תאכל או מתירין למזבח"
+   },
+   "problem": "This English belongs to another line; the Hebrew reads: and afterward 'and you shall eat the meat'; or they permit for the altar.",
+   "fix": "and afterward 'and you shall eat the meat'; or [that others] permit [them] for the altar,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "in all of them he is exempt for only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "בכולן אינו חייב אלא"
+   },
+   "problem": "The Hebrew says he is liable for only one, not exempt.",
+   "fix": "which carries karet, in all of them he is liable for only"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to make it dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "כי כתיב חוקה לעיכובא"
+   },
+   "problem": "לעיכובא means to make it indispensable, the opposite of dispensable.",
+   "fix": "this shows that when 'statute' is written to make it indispensable, it is written regarding 'once a year.'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Verse wording and chapter numbers checked from memory of the verses, not from a text in the packet",
+  "The explanation of the verse by R. Yehuda and R. Nechemya is on 60b"
+ ]
+}

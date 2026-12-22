@@ -1,0 +1,354 @@
+{
+ "reviewId": "mc1-83b-c4",
+ "daf": "83b",
+ "pageReading": "Lines 1-3: 'possible with chullin' is obvious; needed for Shabbat; obvious too (moving, rabbinic); case is an imperforate pot, rabbinic. Line 4: one holds tevel more severe, one teruma. 5-9: is it a tannaitic dispute? baraita of the snakebite: Rabbi no tithe, R. Elazar b. R. Shimon tithe. 9-15: say it is R. Elazar and not Rabbi; no, Rabbi only for vegetables, grain even he agrees lest he eat from a perforated pot. 15-21: baraita, bulmos is fed honey and sweets; verse of Jonathan as allusion only, since bulmos did not seize him. 21-24: Abaye, only after eating; verse of the Egyptian. 24-27: Rav Nachman/Shmuel fat tail with honey, Rav Huna b. R. Yehoshua fine flour, Rav Pappa barley flour; R. Yochanan and the fig tree. 27-29: R. Yehuda and R. Yosei, shepherd and town. 29-40: R. Meir, Kidor, purses, dream, denial, lentils, wife killed, first and final waters, Bala. 40-42: mad dog, five signs and 'some say', Rav sorceresses, Shmuel evil spirit; the difference begins and is cut off; 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda: only after eating",
+   "problem": "The limit that the honey is only for after eating is said by Abaye, not R. Yehuda. The error runs through the topic.",
+   "fix": "Abaye: only after eating (in every listed field).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר אביי ל\"ש אלא לאחר אכילה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].label",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[3].question",
+    "sugyot[1].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye and R. Yosei were walking on the road",
+   "problem": "The travellers in the bulmos story are R. Yehuda and R. Yosei, not Abaye. R. Yehuda is seized, takes the shepherd's bread and gives the retort.",
+   "fix": "Replace Abaye with R. Yehuda in this story.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר' יהודה ור' יוסי הוו קא אזלי באורחא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah: for one bitten by a snake",
+   "problem": "The page introduces this source as a baraita (detanya), not a Mishnah.",
+   "fix": "A baraita: for one bitten by a snake...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "לימא תנאי היא דתניא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "With grain, even Rabbi disagrees",
+   "problem": "The Gemara says that about grain even Rabbi agrees (that it must be tithed).",
+   "fix": "With grain, even Rabbi agrees that it must be tithed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אפי' רבי מודה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one forbidden to eat from it will come to eat from a perforated pot",
+   "problem": "The concern is that if he is permitted (without tithing) an imperforate pot he will come to eat from a perforated one, not if it is forbidden.",
+   "fix": "the Gemara worries that one permitted to eat from it untithed will come to eat from a perforated pot.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "דאי שרית ליה בעציץ שאינו נקוב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "הכא במאי עסקינן בעציץ שאינו נקוב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic's lines state no ruling; the Gemara only explains in what case the rule was needed.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "הכא במאי עסקינן בעציץ שאינו נקוב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what the difference between the three is",
+   "problem": "The difference asked about is between the two views, Rav's and Shmuel's.",
+   "fix": "what the difference between the two is.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "when it is permitted to separate teruma and tithe",
+   "problem": "Rashi says it is Shabbat, when it is forbidden to separate teruma and tithe.",
+   "fix": "it is Shabbat, when it is forbidden to separate teruma and tithe, they should separate it and not feed him tevel.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שאסור להפריש תרומה ומעשר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the lentils would not have been visible. 'and its ears droop'",
+   "problem": "This English belongs to another line. The line says: on Shabbat; 'and they tear open a chicken for him', to place it.",
+   "fix": "on Shabbat. 'and they tear open a chicken for him' - to place it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "בשבת: וקורעין לו תרנגולת"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "on Shabbat. 'and they tear open a chicken for him' - to place it",
+   "problem": "This English belongs to another line. The line completes 'the lentils would not have been seen', then begins 'and its ears droop'.",
+   "fix": "the lentils would not have been visible. 'and its ears droop' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "היו עדשים נראין: ואזניו סרוחות"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "lentils. 'the first waters fed [people] the meat",
+   "problem": "This English belongs to another line. The line says: substance, since when a person is at rest he ponders.",
+   "fix": "substance' - since when a person is at rest, he ponders",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ממשא. מתוך שאדם במנוחה מהרהר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "substance' - since when a person is at rest, he ponders",
+   "problem": "This English belongs to another line. The line says: lentils; 'the first waters fed (people) the meat of'.",
+   "fix": "lentils. 'the first waters fed [people] the meat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "עדשים: מים ראשונים האכילו בשר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 added gloss, lowered for doubt",
+   "quote": "and therefore one must tithe the fruit although it is prohibited to separate",
+   "problem": "Line 4 states only which is more severe. The added conclusion about tithing on Shabbat for ben Teima is not on the page.",
+   "fix": "Drop the added clause.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "he was merely very hungry",
+   "problem": "The Gemara says only that bulmos had not seized him; nothing says he was merely very hungry.",
+   "fix": "Drop the added words."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 added speaker, lowered for doubt",
+   "quote": "The innkeeper’s father <b>appeared</b>",
+   "problem": "The Hebrew says only that the host was shown in his dream; it names no one who appeared.",
+   "fix": "It was shown to the innkeeper in a dream.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added detail",
+   "quote": "and gave him wine to drink",
+   "problem": "The Hebrew mentions no wine; they brought him into a shop and saw lentils on his mustache.",
+   "fix": "Drop the wine, or mark it as explanation.",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-083b-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer of a quoted teaching",
+   "quote": "as we learned</b> in a <i>baraita</i>",
+   "problem": "The printed formula, in parentheses, is ditnan, the formula for a Mishnah, not a baraita.",
+   "fix": "This is as was taught.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-083b-l15].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 punctuation",
+   "quote": "",
+   "problem": "The pointed text puts a colon inside the opening, after the word mi: 'tanu rabbanan mi: she'achazo'. The printed line has none there.",
+   "fix": "Move the colon to follow 'tanu rabbanan'."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether the Rambam or any later authority rules this way (outside the page).",
+  "Verse wording and references were checked from memory only; no other source was opened."
+ ]
+}

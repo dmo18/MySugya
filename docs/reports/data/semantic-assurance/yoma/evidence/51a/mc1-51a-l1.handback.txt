@@ -1,0 +1,5 @@
+Filled all 131 ledger entries with 260 quoted claims, both dafEndState values COMPLETE, the stale-content sweep clean, and a 50b continuity declaration on s01 for its background items.
+One defect, S3, on yoma-051a-s02 argumentFlow[yoma-051a-l09].text: capitalised "tanna of Temurah" reads as the tractate, while Rashi 23 points to the substitution teaching.
+Checker result: FAIL only on that recorded defect (printed twice), with no quote or coverage problems left; no leadRuling written. Ledger: /tmp/rv/mc1-51a-l1/ledger.json
+Owner layer, not in the ledger: Sefaria English of yoma-051a-l14 says "the second Pesah is a communal offering", which appears to reverse the sense of lines 13-15.
+mc1-51a-l1: entries=131 claims=260 defects S1=0 S2=0 S3=1

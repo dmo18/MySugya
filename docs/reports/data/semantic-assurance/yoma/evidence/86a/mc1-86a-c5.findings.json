@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-86a-c5",
+ "daf": "86a",
+ "pageReading": "Lines 1 to 12: the amud opens with the end of a source (except for \"You shall not take\"); the reply is that this means it and all like it (Rashi: a full prohibition). Come and hear R. Yehuda (2 to 4): from it down repentance atones, from it up repentance suspends and Yom Kippur atones; same reply. Come and hear the source on Horeb (5 to 8): God does not clear His name but clears others liable for prohibitions. Answer (8 to 12): a dispute of tannaim; a baraita puts a full prohibition with karet and court death. Undecided.\nLines 12 to 17: source for repentance at Horeb: R. Elazar, He clears those who repent and not those who do not. Lines 17 to 31: R. Matya ben Charash asks R. Elazar ben Azarya in Rome of four divisions; he says three, with repentance in each: positive mitzva, forgiven at once; prohibition, Yom Kippur atones; karet and court death, suffering cleanses; desecration of the Name, all suspend and death cleanses.\nLines 31 to 47: cases of desecration: Rav (meat unpaid), limited by Abaye; Ravina on Mata Mechasya; Abaye and two partners; R. Yochanan (four cubits); Yitzchak of the school of R. Yannai; Rav Nachman bar Yitzchak; Abaye cites the baraita on loving God, with two contrasted learned people.\nLines 47 to 53: R. Chama bar Chanina, repentance brings healing, and he resolves verses by love and fear; Rav Yehuda resolves verses by love or fear against suffering; R. Levi, it reaches the Throne of Glory. Line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim, not on the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנאי היא"
+   },
+   "problem": "The page says only that tannaim dispute the matter. Nothing on it speaks of later practice, and the topic's own resolution says the dispute is not decided here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (verse given as Mishnah)",
+   "quote": "the Mishnah says 'He will not clear'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ת\"ל לא ינקה"
+   },
+   "problem": "The Hebrew introduces a verse with \"talmud lomar\"; \"He will not clear\" is Scripture, not a Mishnah.",
+   "fix": "the verse says 'He will not clear'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "He does clear the others exempt for prohibitions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אבל מנקה שאר חייבי לאוין"
+   },
+   "problem": "The Hebrew says those liable for prohibitions, the opposite of exempt.",
+   "fix": "He does clear the others liable for prohibitions"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "מתרי שותפי"
+   },
+   "problem": "Abaye took meat from two partners, not three.",
+   "fix": "two partners"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita's three learned people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אבל מי שקורא ושונה ומשמש ת\"ח"
+   },
+   "problem": "The baraita contrasts two learned people, one with gentle dealings and one without.",
+   "fix": "The baraita's two learned people"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 misreports Rashi",
+   "quote": "'repeat' is baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ושונה. משנה"
+   },
+   "problem": "Rashi explains \"repeats\" as Mishnah, not baraita.",
+   "fix": "'repeat' is Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Levi (bar) Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "א\"ר חמא (בר) חנינא גדולה תשובה"
+   },
+   "problem": "The two sages are exchanged through the topic. R. Chama (bar) Chanina says repentance brings healing and raises the first pair of verses; R. Levi says it reaches the Throne of Glory (lines 52 to 53). The summary and the English shown name them correctly.",
+   "fix": "R. Chama (bar) Chanina for healing and the first pair of verses; R. Levi for the Throne of Glory."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "גדולה תשובה שמביאה רפאות לעולם"
+   },
+   "problem": "These are aggadic sayings and harmonised verses. The page states no halachic ruling, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "This ('not') is the catchword anticipating 86b's continuation.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לכולן: שובו בנים. ומיד ארפא"
+   },
+   "problem": "The line is not a catchword. It ends the comment on repentance and opens the comment on \"return, children\". Its English stands at entry 68.",
+   "fix": "for all of them. 'return, children' - and immediately 'I will heal'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "the stringent mechanism applies to the lenient sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ומסתברא הקל לקלה"
+   },
+   "problem": "Rashi says the lighter goes with the lighter sin; the English says the stringent goes with the lenient, the opposite.",
+   "fix": "that requires suffering; and it stands to reason that the lenient applies to the lenient sin"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "repentance, it is accounted for you as though",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "היא יישוב טעמי המשניות מה טעמן"
+   },
+   "problem": "The line explains serving Torah scholars as working out the reasons of the Mishnayot. The English belongs to entry 53.",
+   "fix": "which is the reconciling of the reasons behind the Mishnayot, what their reasons are"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "which is the reconciling of the reasons behind the Mishnayot, what their reasons are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "תשובה מעלה עליכם כאילו"
+   },
+   "problem": "The line says that when you repent it is accounted for you as though. The English belongs to entry 41.",
+   "fix": "repentance, it is accounted for you as though"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "for all of them. 'return, children' - and immediately 'I will heal'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "לא"
+   },
+   "problem": "The entry is only the catchword of the next amud. The English belongs to entry 11.",
+   "fix": "'not' (the catchword of the next amud)"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, correct clarifying word without brackets",
+   "quote": "the penitent is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מכאן ואילך כבעל מום שנתרפא"
+   },
+   "problem": "A correct clarifying subject that the line does not contain is added without square brackets.",
+   "fix": "that from here onward [he is] like one with a blemish who was healed,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 529,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna or manuscripts (packet only)",
+  "Verse references in the shown English were checked from knowledge of the verses, not a Bible text, as no other source was allowed"
+ ]
+}

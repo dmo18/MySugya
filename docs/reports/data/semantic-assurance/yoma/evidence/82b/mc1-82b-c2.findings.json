@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-82b-c2",
+ "daf": "82b",
+ "pageReading": "Lines 1-5: the Gemara asks the source for the murderer himself (that he be killed rather than transgress) and answers sevara: a man came before Rava, his village lord had said kill so-and-so or I kill you; Rava: be killed and do not kill; why is your blood redder, perhaps that man's is redder. Lines 6-9: a pregnant woman smelled food; before Rabbi; he said go whisper to her that it is Yom Kippur; accepted; he read Jeremiah 1:5; Rabbi Yochanan came from her. Lines 9-10: another before Rabbi Chanina; whisper; not accepted; he read about him, cut off. Line 11: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P1/P7",
+   "quote": "Catchword: 'zoru' - printed at the foot of the page to show how the next amud begins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ורוצח גופיה מנלן"
+   },
+   "problem": "The English of Rashi lines 1 and 15 is exchanged: line 1 shows the catchword note and the catchword line 15 shows the translation of line 1.",
+   "fix": "Swap the two English values."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "dearer to Him than the blood of your fellow Israelite?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "למשרי מילתא משום וחי בהם"
+   },
+   "problem": "The English of Rashi lines 3 and 9 is exchanged.",
+   "fix": "Swap the two English values."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "'That pregnant woman who smelled' - who smelled [food],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "שחביבה נפשן של ישראל"
+   },
+   "problem": "The English of Rashi lines 4 and 10 is exchanged.",
+   "fix": "Swap the two English values."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ההיא עוברה דארחא אתו לקמיה דרבי חנינא"
+   },
+   "problem": "The fields speak of three pregnant women, three stories and three outcomes; the page has two (before Rabbi and before Rabbi Chanina).",
+   "fix": "two pregnant women / two stories / the two outcomes"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מאי חזית דדמא דידך"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ולא אילחישא קרי עליה"
+   },
+   "problem": "Nothing on this amud mentions the Rambam, and the narrative states no view to rule by.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דילמא דמא דההוא גברא"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 narrative topic must have an empty bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ההיא עוברה דארחא אתו לקמיה דרבי חנינא"
+   },
+   "problem": "These are two stories; no ruling is stated, yet the field declares that the halacha follows.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states why it does not: there the commandment is nullified and the person lives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "תבטל המצוה ויחיה זה אבל עכשיו"
+   },
+   "problem": "The explanation about the commandment being nullified is Rashi's; the Gemara says only that it is reasoning and asks whose blood is redder.",
+   "fix": "Rashi explains why it does not: ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states the accepted whisper through the child: she accepted the whisper in that the fetus ceased its craving.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "הלחישה שפסק העובר מתאותו"
+   },
+   "problem": "That the fetus ceased its craving is Rashi's explanation; the Gemara says only that the whisper was accepted.",
+   "fix": "Rashi explains the accepted whisper through the child: ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 15,
+  "segmentsChecked": 3
+ },
+ "notChecked": [
+  "Rambam and later practice claims were not checked against outside works; they are not on the page."
+ ]
+}

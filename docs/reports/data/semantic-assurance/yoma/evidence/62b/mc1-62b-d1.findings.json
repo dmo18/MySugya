@@ -1,0 +1,818 @@
+{
+ "reviewId": "mc1-62b-d1",
+ "daf": "62b",
+ "pageReading": "Lines 1-4: a baraita on 'he shall take two goats': the plural already means two, so 'two' teaches that they should be alike; 'goat, goat' includes unmatched ones as valid. 5-7: the Gemara asks why they would otherwise be invalid; 'two' is written three times. 7-9: now the three teach appearance, height and value. 9-18: the same baraita for the leper's two lambs; 'shall be' would have made matching indispensable, and now applies to the rest of the leper's procedure. 18-26: the same for the leper's birds. 26-31: if so, should the daily lambs also need to match? 31-35: no, 'two for the day' is needed for 'opposite the day', since the daily obligation is stated elsewhere. 35-37: the morning offering is slaughtered at the northwest corner, the afternoon one at the northeast, each at the second ring. 37-38: Shabbat additional lambs certainly should match. 38-40: a baraita: the two goats slaughtered outside before the lottery, liable for both; after it, liable for God's and exempt for Azazel's. 40-41: fit for what before the lottery? Rav Chisda: fit for the goat offered outside. 41-43: objection: for the inner goat they lack the lottery, and for the outer one they lack the day's service. 43: Rav Chisda holds that there is no lack of time within the same day. 43-46: Ravina: now that Rav Chisda said that lacking the lottery is like lacking an act, then as to Shmuel's law (via Rav Yehuda) that peace-offerings slaughtered before the Sanctuary doors open are invalid... Line 47 is the catchword; the sentence is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "יקח שני שעירי עזים מיעוט שעירי שנים"
+   },
+   "problem": "The verse and the whole page speak of two goats, not three. The number is wrong throughout topic 1.",
+   "fix": "'He shall take two goats' / 'the two Yom Kippur goats' everywhere"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "שני שעירי יום הכיפורים ששחטן בחוץ"
+   },
+   "problem": "The Rambam is not on the page; no later ruling is stated by the Gemara or Rashi here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 general rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "עד שלא הגריל עליהן חייב על שניהם משהגריל עליהן חייב על של שם"
+   },
+   "problem": "Nothing on the page derives or mentions a rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the service is valid for that goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The answer says slaughtering the Azazel goat violates its designation and then calls the service valid for it. This contradicts itself and the topic's other fields (invalid); the page itself speaks only of liability, and says he is exempt for that goat.",
+   "fix": "He is exempt for the Azazel goat; say nothing about a valid service."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 opposite",
+   "quote": "from where do we derive that it is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "עיכובא מנלן"
+   },
+   "problem": "עיכובא means indispensable; the English says the opposite.",
+   "fix": "'From where do we derive that it is indispensable'"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 text of another line",
+   "quote": "for the additional offerings, and a time that is fit to occur later within that same day is not considered a lack of time.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "המטבחיים והטבעות קבועות ברצפה"
+   },
+   "problem": "This line is about the slaughtering-house and the rings fixed in the floor. The English belongs to Rashi line 62.",
+   "fix": "stood, and the rings were fixed into the floor"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 text of another line",
+   "quote": "stood, and the rings were fixed into the floor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "המוספין וזמן הראוי לבו ביום אין זה חסרון זמן"
+   },
+   "problem": "This line is about lack of time and the lottery. The English belongs to Rashi line 21.",
+   "fix": "for the additional offerings, and a time that is fit to occur later within that same day is not considered a lack of time. But the lottery, though not an act on their bodies (for we have said that the rising of the lot from the container is what is indispensable),"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 opposite",
+   "quote": "he would not be exempt for slaughtering them outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "לא היה מתחייב על שחיטתן בחוץ"
+   },
+   "problem": "מתחייב means liable, not exempt; the reasoning is reversed.",
+   "fix": "he would not be liable for slaughtering them outside"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 opposite",
+   "quote": "But did we not teach this same requirement regarding the daily offerings?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "והלא לא שנינו זאת אצל תמידין"
+   },
+   "problem": "Rashi says that we have NOT taught this about the daily offerings (והלא לא שנינו), which is why the Gemara's suggestion is a difficulty. The English rhetorical question says that it was taught.",
+   "fix": "equal to each other? But surely we have not learned this regarding the daily offerings!"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[3].links",
+    "rashi[4].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-062b-l05, yoma-062b-l07 (line 3); yoma-062b-l07 (line 4)",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-062b-l06",
+    "quote": "דַּעְתָּךְ אָמֵינָא, ״שְׁנֵי״ ״שְׁנֵי״ ״שְׁנֵי״ כְּתִיב"
+   },
+   "problem": "Rashi's comment headed 'סד\"א שני שני שני' and its explanation 'תלתא כתיבי ושנה עליהן הכתוב לעכב' explain segment l06, which holds those words, but neither line is linked to l06. Line 3 is shown under l07, whose words it does not explain.",
+   "fix": "rashi 3: l05 and l06; rashi 4: l06 and l07"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "working through the 'point of no return' principle - after blood sprinkling the sin-offering's atonement is secured; after dispatch the Azazel goat's atonement is secured. Each goat has its own independent critical stage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תניא נמי הכי גבי כבשי מצורע"
+   },
+   "problem": "No line of 62b discusses sprinkling, dispatch or a point of no return. After the goats, topic 1 applies the same derivation to the leper's lambs and birds, then discusses the daily offerings and the Shabbat additional offerings.",
+   "fix": "Describe the page: two goats should match but are valid if not; the same for the leper's lambs and birds; why 'two' at the daily offering teaches 'opposite the day'; the Shabbat additional lambs should match."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 misstates the topic; beyond the page",
+   "quote": "what happens when the HP slaughters both goats: the lottery designation is binding and cannot be overridden; only the goat designated 'for God' can serve as the sin-offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "ששחטן בחוץ עד שלא הגריל עליהן חייב על שניהם משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The baraita is about liability for slaughtering the goats outside the courtyard, before or after the lottery. It does not discuss overriding the lottery or which goat may serve as the sin-offering.",
+   "fix": "Second, one who slaughters the two goats outside: before the lottery he is liable for both, after it only for the one for God; Rav Chisda explains why, and Ravina links this to a statement of Shmuel."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].topicTags[1]",
+    "sugyot[0].topicTags[2]",
+    "sugyot[0].topicTags[3]",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, rests on no line of the range",
+   "quote": "Points of No Return",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "אי הכי גבי תמידין נמי נימא כבשים מיעוט כבשים שנים"
+   },
+   "problem": "Points of no return, secured atonement, a goat that dies or is invalidated mid service, and targeted recovery are nowhere on lines 1 to 37. The real content (goat, goat; the leper's lambs and birds; daily offerings; Shabbat additional offerings) is missing from every field.",
+   "fix": "Rewrite topic 1 from the page: 'two' teaches matching, the repeated singular includes unmatched ones, 'two, two, two' teaches appearance, height and value; the parallels; the daily offering's 'two' is needed for 'opposite the day'."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The sin-offering's atonement is secured after blood sprinkling; the Azazel goat's after dispatch",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אע\"פ שאין שניהן שוין כשירין"
+   },
+   "problem": "The topic's lines state no such ruling. The only thing ruled about the goats is that they should match and are valid even if they do not.",
+   "fix": "Leave empty, or: per the baraita, the two goats should be alike, but are valid even if they are not."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "be acquired together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "למה לי חד למראה וחד לקומה וחד לדמים"
+   },
+   "problem": "The three words teach appearance, height and value only. Being acquired together is in the Mishnah on 62a, not on 62b.",
+   "fix": "appearance, height and value"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added condition",
+   "quote": "post-facto",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "שיהיו שניהן שוים מניין אע\"פ שאין שניהן שוין כשירין"
+   },
+   "problem": "The baraita validates goats that are not alike, from the start and without condition. It does not distinguish a strict requirement at acquisition from differences discovered later during the service.",
+   "fix": "They should match as the preferred way to do the mitzva; if they do not match they are still valid."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "they must be matched in appearance, height, and value",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "והשתא דרבי רחמנא שעיר שעיר שני שני שני למה לי חד למראה וחד לקומה וחד לדמים"
+   },
+   "problem": "The step is credited to the baraita at line 1, which says only that the two should be alike. Appearance, height and value come from the Gemara's own answer on lines 7 to 9.",
+   "fix": "Baraita: the two should be alike. Give appearance, height and value to a separate Gemara step on lines 7 to 9."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "After the fact, appearance differences don't invalidate.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מניין אע\"פ שאין שניהן שוין כשירין תלמוד לומר שעיר שעיר ריבה"
+   },
+   "problem": "This is the baraita's ruling on lines 3 and 4, not the Gemara's. On line 5 the Gemara asks why one would have thought them invalid without the repeated word.",
+   "fix": "Speaker Baraita: even if they are not alike they are valid, from 'goat, goat'. Then a Gemara question: how would we have known that it is indispensable?"
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0].lineId",
+    "sugyot[0].argumentFlow[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 line outside the segment",
+   "quote": "yoma-062b-l05",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אע\"פ שאין שניהן שוין כשירין"
+   },
+   "problem": "The step's words stand on lines 3 and 4 in segment l01, but the link goes to segment l05, a question.",
+   "fix": "lineId yoma-062b-l01, line 3"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the cited lines",
+   "quote": "If the Azazel goat is slaughtered first,",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "גבי כבשי מצורע יקח שני כבשים"
+   },
+   "problem": "Line 9 brings a baraita on the leper's two lambs. No case of slaughtering the Azazel goat first, or of a new pair, is on the page.",
+   "fix": "Baraita: the leper's two lambs should be alike, but are valid if not ('lamb, lamb')."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the cited lines",
+   "quote": "If the Azazel goat dies after the",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "טעמא דרבי רחמנא הא לא רבי רחמנא הוה אמינא פסולין עיכובא מנא לן סלקא דעתך אמינא תהיה כתיב"
+   },
+   "problem": "Line 14 asks what would have made unmatched leper's lambs invalid, and answers 'shall be'. The death of the Azazel goat is not on the page.",
+   "fix": "Gemara: without the repetition, 'shall be' would have made matching indispensable for the leper's lambs."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the cited lines",
+   "quote": "Point of no return for sin-offering: after",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "פסולות עכובא מנא לן סלקא דעתך אמינא תהיה כתיב"
+   },
+   "problem": "Line 23 is the Gemara's question on the leper's birds. No principle about sprinkling or dispatch is there.",
+   "fix": "Gemara: the same question and answer for the leper's birds."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the cited lines",
+   "quote": "Working through all the stages where failure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ההוא מיבעי ליה לכדתניא שנים ליום כנגד היום"
+   },
+   "problem": "Line 31 answers the question on the daily offerings: 'two' is needed for the baraita 'opposite the day'. No stages of failure are discussed.",
+   "fix": "Gemara, citing a baraita: 'two for the day' teaches slaughter opposite the sun."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah/Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "טעמא דרבי רחמנא הא לא רבי רחמנא פסולות עכובא מנא לן סלקא דעתך אמינא"
+   },
+   "problem": "No Mishnah speaks on either step's lines. Line 23 is the Gemara's own question; line 31 is the Gemara's answer, which then cites a baraita.",
+   "fix": "Step 5: Gemara. Step 6: Gemara, citing a baraita."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].topicTags[0]",
+    "sugyot[1].topicTags[3]",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Lottery is Binding",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "ששחטן בחוץ עד שלא הגריל עליהן חייב על שניהם משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The topic is liability for slaughtering the goats OUTSIDE the courtyard, before or after the lottery. That fact is missing from every field. Reverse or simultaneous slaughter, an invalid service, divine designation and the High Priest overriding the lottery are not on the page.",
+   "fix": "Rewrite: slaughtered outside before the lottery, liable for both; after it, liable only for the one for God. Rav Chisda: before the lottery they are fit for the goat offered outside; lacking the lottery is like lacking an act, but lacking time within the day is not a lack."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the page; same screen contradiction",
+   "quote": "only the first properly slaughtered goat is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "ששחטן בחוץ עד שלא הגריל עליהן חייב על שניהם"
+   },
+   "problem": "The page never says that the first slaughtered goat is valid. It also contradicts the topic's hint, which makes the lottery decide.",
+   "fix": "Slaughtering the two goats outside the courtyard: when is one liable for both, and when for one?"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "only the designated 'for God' goat can be the sin-offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "משהגריל עליהן חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "The topic's lines state no such ruling. The baraita rules on liability for slaughter outside.",
+   "fix": "Per the baraita: outside before the lottery, liable for both; after the lottery, liable for the one for God and exempt for the one for Azazel."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the cited lines",
+   "quote": "If the HP slaughtered both goats, the",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ששחטן בחוץ עד שלא הגריל עליהן חייב על שניהם"
+   },
+   "problem": "The step omits that the slaughter is outside and turns a ruling on liability into one on validity. Before the lottery there is no designation at all, and he is liable for both.",
+   "fix": "Baraita: slaughtered outside before the lottery, liable for both; after it, liable for the one for God, exempt for the one for Azazel."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "תנו רבנן שני שעירי יום הכיפורים"
+   },
+   "problem": "Line 38 opens with תנו רבנן: this is a baraita, not the Gemara.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the cited lines",
+   "quote": "Only the goat designated 'for God' through",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "למאי חזו אמר רב חסדא הואיל וראוי לשעיר הנעשה בחוץ"
+   },
+   "problem": "Lines 40 and 41 ask what the goats are fit for before the lottery; Rav Chisda answers that they are fit for the goat offered outside. No ruling on who can be the sin-offering is given.",
+   "fix": "The Gemara asks what they are fit for before the lottery; Rav Chisda: since each is fit for the goat offered outside."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "אמר רב חסדא הואיל וראוי"
+   },
+   "problem": "The statement on this step's lines is Rav Chisda's. No field of the topic names him.",
+   "fix": "Rav Chisda (answering the Gemara)"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the cited lines",
+   "quote": "Slaughtering the Azazel goat violates the lottery",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "ומאי שנא לשעיר הנעשה בפנים דלא דמחוסר הגרלה לשעיר הנעשה בחוץ נמי לא חזי דמחסרי עבודת היום"
+   },
+   "problem": "The cited lines are the Gemara's objection to Rav Chisda: as the goats lack the lottery for the inner goat, so they lack the day's service for the outer one. Nothing is said about violating the lottery.",
+   "fix": "Gemara objection: they are not fit for the outer goat either, since the day's service has not been done."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on the cited lines",
+   "quote": "The lottery creates binding legal status that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "קסבר רב חסדא אין מחוסר זמן לבו ביום"
+   },
+   "problem": "Line 43 gives Rav Chisda's principle that a lack of time within the same day is not a lack. No principle on binding status is stated.",
+   "fix": "Rav Chisda holds: something lacking only time, within the same day, is not considered lacking."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "קסבר רב חסדא אין מחוסר זמן לבו ביום"
+   },
+   "problem": "The line attributes the principle to Rav Chisda by name.",
+   "fix": "Gemara, explaining Rav Chisda",
+   "doubt": true
+  },
+  {
+   "id": "F35",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 43",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "השתא דאמר רב חסדא מחוסר הגרלה כמחוסר מעשה דמי"
+   },
+   "problem": "Ravina's statement begins on line 43 and runs through line 46, but the range ends at 43. The segment begins inside the range, so only a coordinate point.",
+   "fix": "endVilnaLine 46"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 omission",
+   "quote": "The lottery creates binding legal status",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     46
+    ],
+    "quote": "אמר רבינא השתא דאמר רב חסדא מחוסר הגרלה כמחוסר מעשה דמי הא דאמר רב יהודה אמר שמואל"
+   },
+   "problem": "The argument flow stops before Ravina's application to Shmuel's law of peace-offerings slaughtered before the Sanctuary doors open.",
+   "fix": "Add a step for Ravina, saying that his sentence is cut off at the foot of the page."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 form",
+   "quote": "requires the pair be matched in appearance and value",
+   "problem": "The hints are statements, not questions, and the first leaves out height.",
+   "fix": "Phrase each hint as a question."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "baraita/Baraita",
+   "problem": "Duplicated label.",
+   "fix": "Baraita"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 125,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; only the packet was used.",
+  "The catchword on Vilna line 47 has no segment in the packet; treated as a catchword, not a finding.",
+  "Verses were checked from memory, since only the packet may be opened."
+ ]
+}

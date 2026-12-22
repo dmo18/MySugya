@@ -1,0 +1,5970 @@
+{
+ "module": "yoma",
+ "daf": "68b",
+ "candidateFingerprint": "877c386ce1348ccfc711e525c53e0b4746a0436b873cbfed8091a2d9497d96b2",
+ "topics": [
+  {
+   "sugyaId": "yoma-068b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 13
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "68a",
+    "startVilnaLine": 31,
+    "endVilnaLine": 32,
+    "justification": "Line 1 opens mid-answer: 68a lines 31 to 32 ask where they are burned and begin 'to the north'."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked summary, whats and flow against lines 1 to 13 and Rashi 1 to 17; no wrong statement found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked R. Yosei, Rava, Abaye, R. Eliezer ben Yaakov and R. Elazar son of R. Shimon against lines 1 to 13."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared flow speakers with quiz answers, takeaway and misconceptions; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, memory anchor and aha moment against the resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution leaves Abaye's perhaps and the impurity dispute open, matching lines 6 to 13."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked at every s01 field; the topic ends on line 13 and states nothing from the next amud."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim tied to lines 1 to 13 or Rashi; background item tied to 68a lines."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked both quiz seeds against lines 2 to 7 and 13 and Rashi 13 to 17."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, fitting an undecided analytical topic."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary's first part matches lines 1 to 13."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields against the Hebrew and Rashi."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked both misconceptions against lines 5 to 13."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked both elements against lines 5, 11 to 13 and Rashi 13 to 17."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each argument step and quiz source line against its claim."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All step and quiz references fall within lines 1 to 13."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The place of ash, where R. Yosei says they are burned. Rashi: altar ash must be put there first.",
+     "claims": [
+      {
+       "claim": "place of ash where R. Yosei says burned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "Rashi: altar ash put there first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שיקדים לשם דשן המזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "בֵּית הַדֶּשֶׁן",
+     "claims": [
+      {
+       "claim": "term beit hadeshen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אבית הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "beit hadeshen",
+     "claims": [
+      {
+       "claim": "transliteration of beit hadeshen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אבית הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The place three mil from Jerusalem in R. Yehuda's sign; Abaye infers that it stands in the wilderness. Rashi: the beginning of the wilderness.",
+     "claims": [
+      {
+       "claim": "three mil from Jerusalem in R. Yehuda's sign",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מירושלים ועד בית חדודו שלשה מילין"
+       }
+      },
+      {
+       "claim": "Abaye: stands in the wilderness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר אביי ש\"מ בית חדודו במדבר קיימא"
+       }
+      },
+      {
+       "claim": "Rashi: beginning of wilderness",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "הוא ראש המדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "בֵּית חֲדוֹדוֹ",
+     "claims": [
+      {
+       "claim": "term Beit Chadudo",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "בית חדודו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Beit Chadudo",
+     "claims": [
+      {
+       "claim": "transliteration of Beit Chadudo",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "בית חדודו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A need of the service; the Gemara says that perhaps reading, and likewise eating, is different because it is one.",
+     "claims": [
+      {
+       "claim": "perhaps reading differs as a need of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "likewise eating",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "צוֹרֶךְ עֲבוֹדָה",
+     "claims": [
+      {
+       "claim": "term tzorekh avodah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "דצורך עבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "tzorekh avodah",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "דצורך עבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "An unnamed view has them burned north of Jerusalem and outside three camps; R. Yosei says they are burned at the place of ash. Rava identifies the tanna who disagrees with R. Yosei as R. Eliezer ben Yaakov, and Abaye objects that perhaps the dispute is only about whether the place must slope. A baraita limits the impurity of garments to the one who burns, meaning one who assists at the time of burning, and says that once the bodies are ash they no longer make garments impure; R. Elazar son of R. Shimon ends the impurity when the flesh is dissolved, and the difference is a body that was charred. A Mishnah tells how it was known that the goat had reached the wilderness: relay signals with scarves, R. Yehuda's timing by the three mil to Beit Chadudo, and R. Yishmael's crimson strip that turned white. Abaye infers that Beit Chadudo is in the wilderness and that for R. Yehuda the goat's mitzvah is done once it arrives there. The chapter closes, and a new Mishnah describes the High Priest's Torah reading: his clothing, the passing of the scroll, the passages read and the one said by heart, the blessings, and why one who saw the reading did not see the burning. The Gemara asks whether priestly garments were given to benefit from. The proofs from reading and from eating are rejected, and the amud ends in the middle of the reply to a proof from walking.",
+     "claims": [
+      {
+       "claim": "unnamed view: north and outside three camps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לצפונה של ירושלים וחוץ לשלש מחנות"
+       }
+      },
+      {
+       "claim": "R. Yosei: place of ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "Rava identifies R. Eliezer ben Yaakov",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר רבא מאן תנא דפליג עליה דר' יוסי ר' אליעזר בן יעקב הוא"
+       }
+      },
+      {
+       "claim": "Abaye: perhaps only about slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "one who burns makes garments impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "והשורף השורף מטמא בגדים"
+       }
+      },
+      {
+       "claim": "meaning one who assists",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ואי זהו השורף זה המסייע בשעת שריפה"
+       }
+      },
+      {
+       "claim": "not once ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      },
+      {
+       "claim": "R. Elazar b. R. Shimon: ends at dissolved flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      },
+      {
+       "claim": "difference is charred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      },
+      {
+       "claim": "relay signals with scarves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "R. Yehuda timing three mil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מירושלים ועד בית חדודו שלשה מילין"
+       }
+      },
+      {
+       "claim": "R. Yishmael strip turned white",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכשהגיע שעיר למדבר היה הלשון מלבין"
+       }
+      },
+      {
+       "claim": "Abaye: Beit Chadudo in wilderness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר אביי ש\"מ בית חדודו במדבר קיימא"
+       }
+      },
+      {
+       "claim": "mitzvah done for R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "והא קמ\"ל דקסבר רבי יהודה כיון שהגיע שעיר למדבר נעשית מצותו"
+       }
+      },
+      {
+       "claim": "chapter closes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הדרן עלך שני שעירי"
+       }
+      },
+      {
+       "claim": "clothing for reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואם לאו קורא באצטלית לבן משלו"
+       }
+      },
+      {
+       "claim": "passing of scroll",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה ונותנו לראש הכנסת וראש הכנסת נותנו לסגן והסגן נותנו לכהן גדול"
+       }
+      },
+      {
+       "claim": "passages read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "וקורא אחרי מות ואך בעשור"
+       }
+      },
+      {
+       "claim": "one said by heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ובעשור שבחומש הפקודים קורא על פה"
+       }
+      },
+      {
+       "claim": "blessings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומברך עליה שמונה ברכות"
+       }
+      },
+      {
+       "claim": "why seer of reading did not see burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ולא מפני שאינו רשאי אלא שהיתה דרך רחוקה ומלאכת שניהן שוה כאחת"
+       }
+      },
+      {
+       "claim": "question whether garments given to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "reading proof rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "eating proof rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "ends mid reply to walking proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l01].label",
+     "class": "SEMANTIC",
+     "value": "North of Jerusalem and outside three camps",
+     "claims": [
+      {
+       "claim": "north and outside three camps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לצפונה של ירושלים וחוץ לשלש מחנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l01].speaker",
+     "class": "SEMANTIC",
+     "value": "First view (continued from 68a)",
+     "claims": [
+      {
+       "claim": "view continues the teaching begun on 68a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היכן נשרפין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "anonymous view before R. Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לצפונה של ירושלים וחוץ לשלש מחנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l01].text",
+     "class": "SEMANTIC",
+     "value": "They are burned north of Jerusalem and outside three camps. Rashi: north, because the whole procedure of a sin offering is in the north.",
+     "claims": [
+      {
+       "claim": "burned north and outside three camps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לצפונה של ירושלים וחוץ לשלש מחנות"
+       }
+      },
+      {
+       "claim": "Rashi: sin offering acts in north",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שכל מעשה חטאת בצפון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l01].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A bare statement of where the burning is done, a legal rule."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l02].label",
+     "class": "SEMANTIC",
+     "value": "R. Yosei: at the place of ash",
+     "claims": [
+      {
+       "claim": "R. Yosei: place of ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l02].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yosei",
+     "claims": [
+      {
+       "claim": "R. Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l02].text",
+     "class": "SEMANTIC",
+     "value": "R. Yosei says they are burned at the place of ash. Rashi: altar ash must be put there first, so that it is already called the pouring place of the ash; this implies that the first view does not require it.",
+     "claims": [
+      {
+       "claim": "R. Yosei: at place of ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "Rashi: ash put first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שיקדים לשם דשן המזבח"
+       }
+      },
+      {
+       "claim": "already called pouring place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שיהא נקרא קודם לכן מקום שפך הדשן"
+       }
+      },
+      {
+       "claim": "implies first view does not require",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מכלל דלתנא קמא לא צריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l02].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yosei gives a view that differs from the first one on the place, so it is a dispute."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l03].label",
+     "class": "SEMANTIC",
+     "value": "Rava: the one who disagrees is R. Eliezer ben Yaakov",
+     "claims": [
+      {
+       "claim": "Rava: R. Eliezer ben Yaakov disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר רבא מאן תנא דפליג עליה דר' יוסי ר' אליעזר בן יעקב הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l03].text",
+     "class": "SEMANTIC",
+     "value": "Who is the tanna who disagrees with R. Yosei? Rava says it is R. Eliezer ben Yaakov, and a baraita is cited for this.",
+     "claims": [
+      {
+       "claim": "who disagrees; Rava answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר רבא מאן תנא דפליג עליה דר' יוסי ר' אליעזר בן יעקב הוא"
+       }
+      },
+      {
+       "claim": "baraita cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הוא דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l03].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava explains who the opposing tanna is."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l04].label",
+     "class": "SEMANTIC",
+     "value": "The baraita: ash there, or a sloping place",
+     "claims": [
+      {
+       "claim": "ash there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שיהא לשם דשן"
+       }
+      },
+      {
+       "claim": "sloping place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l04].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דתניא אל שפך הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l04].text",
+     "class": "SEMANTIC",
+     "value": "On 'at the pouring place (shefekh) of the ash it shall be burned', one view says that ash must be there. R. Eliezer ben Yaakov says that its place must slope (meshupakh). Rashi: on Rava's reading, he teaches only that the place must slope so that its ash pours down.",
+     "claims": [
+      {
+       "claim": "verse quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אל שפך הדשן ישרף"
+       }
+      },
+      {
+       "claim": "one view: ash must be there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שיהא לשם דשן"
+       }
+      },
+      {
+       "claim": "R. Eliezer b. Yaakov: must slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      },
+      {
+       "claim": "Rashi: only that place slopes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שיהא מקומו מדרון שיהא דשנו משתפך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l04].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita is brought through dat'nya as support for Rava's identification."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l06].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: perhaps they disagree only about the slope",
+     "claims": [
+      {
+       "claim": "Abaye: perhaps only slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l06].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אמר ליה אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l06].text",
+     "class": "SEMANTIC",
+     "value": "Abaye said to him: perhaps it is about whether its place must slope that they disagree. Rashi: R. Eliezer ben Yaakov would agree that ash must be put there first, but would also require that the place slope.",
+     "claims": [
+      {
+       "claim": "Abaye's objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "Rashi: agrees ash first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ומודה רבי אליעזר בן יעקב שיקדים"
+       }
+      },
+      {
+       "claim": "also requires slope",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא דבעי נמי מקומו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l06].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye challenges the proof with ve-dilma, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l08].label",
+     "class": "SEMANTIC",
+     "value": "Whose garments become impure",
+     "claims": [
+      {
+       "claim": "whose garments become impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "והשורף השורף מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l08].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "Sages taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הוא דפליגי ת\"ר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l08].text",
+     "class": "SEMANTIC",
+     "value": "The Sages taught: 'And the one who burns': the one who burns makes garments impure, but not the one who lights the fire and not the one who arranges the wood pile. Who is the one who burns? The one who assists at the time of burning.",
+     "claims": [
+      {
+       "claim": "the burner makes garments impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "והשורף השורף מטמא בגדים"
+       }
+      },
+      {
+       "claim": "not kindler or arranger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ולא המצית את האור ולא המסדר את המערכה"
+       }
+      },
+      {
+       "claim": "burner is one assisting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ואי זהו השורף זה המסייע בשעת שריפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l08].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A baraita teaching defining who becomes impure."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l10].label",
+     "class": "SEMANTIC",
+     "value": "Not once they have become ash",
+     "claims": [
+      {
+       "claim": "not once ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l10].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "same baraita continues",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "יכול אף משנעשו אפר מטמאין בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l10].text",
+     "class": "SEMANTIC",
+     "value": "One might think that they make garments impure even after they have become ash. The verse says 'them': they make garments impure, but not once they have become ash.",
+     "claims": [
+      {
+       "claim": "might think even after ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "יכול אף משנעשו אפר מטמאין בגדים"
+       }
+      },
+      {
+       "claim": "'them' excludes ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l10].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita continues teaching from the word otam when the impurity ends."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l12].label",
+     "class": "SEMANTIC",
+     "value": "R. Elazar son of R. Shimon: not once the flesh is dissolved",
+     "claims": [
+      {
+       "claim": "not once flesh dissolved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l12].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Elazar son of R. Shimon",
+     "claims": [
+      {
+       "claim": "R. Elazar son of R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ר\"א ברבי שמעון אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l12].text",
+     "class": "SEMANTIC",
+     "value": "R. Elazar son of R. Shimon says: the bull makes garments impure; once the flesh is dissolved, it does not make garments impure.",
+     "claims": [
+      {
+       "claim": "bull makes impure, not once dissolved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l12].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Elazar son of R. Shimon states a differing endpoint, a dispute."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l13].label",
+     "class": "SEMANTIC",
+     "value": "The difference: a charred body",
+     "claims": [
+      {
+       "claim": "difference is charred body",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l13].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l13].text",
+     "class": "SEMANTIC",
+     "value": "What is the difference between them? A case where he made it charred. Rashi: the flesh is dissolved but has not become ash. For the first tanna it still makes garments impure, since 'them' still applies to it; for R. Elazar son of R. Shimon it does not, since it is not called a bull.",
+     "claims": [
+      {
+       "claim": "question and answer: charred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      },
+      {
+       "claim": "Rashi: flesh dissolved, not ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דהוי ניתך הבשר ואפר"
+       }
+      },
+      {
+       "claim": "first tanna still impure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מיהו לא הוו לתנא קמא מטמאין"
+       }
+      },
+      {
+       "claim": "'them' still applies",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "עד שיעשו אפר דאותם קרינא ביה"
+       }
+      },
+      {
+       "claim": "R. Elazar b. R. Shimon: not a bull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חרוכא לא מטמא דלא פר מיקרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l13].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara asks and answers what separates the two views, an explanation."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two baraitot with a short Rava and Abaye exchange and Rashi's reading make this moderately demanding."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Does the place of burning need ash, a slope, or both, and at what point do the burning bodies stop making garments impure?",
+     "claims": [
+      {
+       "claim": "ash, slope or both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "when bodies stop making impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The place of ash, and when the burning stops making garments impure",
+     "claims": [
+      {
+       "claim": "place of ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "when impurity stops",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The first view: they are burned north of Jerusalem and outside three camps. R. Yosei: they are burned at the place of ash (Rashi: altar ash must be put there beforehand). Rava says the tanna who disagrees with R. Yosei is R. Eliezer ben Yaakov, citing a baraita on 'at the pouring place of the ash it shall be burned': one view reads that ash must be there, and R. Eliezer ben Yaakov reads that its place must slope. Abaye objects: perhaps they disagree only about the slope. A second baraita, on 'the one who burns', says that he makes his garments impure, but not the one who lights the fire or the one who arranges the wood pile; the one who burns is the one who assists at the time of burning. From 'them' it learns that the bodies make garments impure, but not once they have become ash. R. Elazar son of R. Shimon says the bull makes garments impure, but once the flesh is dissolved it does not. The difference between them is a body that was charred.",
+     "claims": [
+      {
+       "claim": "first view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לצפונה של ירושלים וחוץ לשלש מחנות"
+       }
+      },
+      {
+       "claim": "R. Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "Rashi ash first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שיקדים לשם דשן המזבח"
+       }
+      },
+      {
+       "claim": "Rava and baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר רבא מאן תנא דפליג עליה דר' יוסי ר' אליעזר בן יעקב הוא"
+       }
+      },
+      {
+       "claim": "one view ash there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שיהא לשם דשן"
+       }
+      },
+      {
+       "claim": "R. Eliezer slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      },
+      {
+       "claim": "Abaye objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "burner impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "והשורף השורף מטמא בגדים"
+       }
+      },
+      {
+       "claim": "not kindler",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ולא המצית את האור ולא המסדר את המערכה"
+       }
+      },
+      {
+       "claim": "who is burner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ואי זהו השורף זה המסייע בשעת שריפה"
+       }
+      },
+      {
+       "claim": "'them': not once ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      },
+      {
+       "claim": "R. Elazar b. R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      },
+      {
+       "claim": "difference charred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The place of ash, where R. Yosei says they are burned. Rashi: altar ash must be put there first.",
+     "claims": [
+      {
+       "claim": "place of ash for R. Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "Rashi: altar ash first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שיקדים לשם דשן המזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "בֵּית הַדֶּשֶׁן",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אבית הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "beit hadeshen",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אבית הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Sloping; R. Eliezer ben Yaakov's requirement for the place. Rashi: a slope, so that its ash pours down.",
+     "claims": [
+      {
+       "claim": "R. Eliezer's requirement: slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      },
+      {
+       "claim": "Rashi: ash pours down",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שיהא מקומו מדרון שיהא דשנו משתפך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "מְשׁוּפָּךְ",
+     "claims": [
+      {
+       "claim": "term meshupakh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מקומו משופך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "meshupakh",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מקומו משופך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A charred state. Rashi: the flesh is dissolved but has not become ash.",
+     "claims": [
+      {
+       "claim": "charred state",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דשויה חרוכא"
+       }
+      },
+      {
+       "claim": "Rashi: dissolved not ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דהוי ניתך הבשר ואפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "חֲרוֹכָא",
+     "claims": [
+      {
+       "claim": "term charokha",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "חרוכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "charokha",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "חרוכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Abaye shows that requiring a slope does not by itself mean giving up the ash: as Rashi explains him, R. Eliezer ben Yaakov may want both.",
+     "claims": [
+      {
+       "claim": "slope need not give up ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "Rashi: may want both",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שם דשן אלא דבעי נמי מקומו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rava names R. Eliezer ben Yaakov as the tanna who disagrees with R. Yosei, because in the baraita he reads the verse as requiring a sloping place, against the view that ash must be there. Abaye answers that the dispute may be only about the slope; Rashi: R. Eliezer ben Yaakov may agree that ash must be put there first and also require a slope. The next baraita defines who becomes impure (the one assisting at the time of burning, not the one who lights the fire or arranges the pile) and until when (until the bodies are ash). R. Elazar son of R. Shimon sets an earlier end, when the flesh is dissolved, and the Gemara places the difference at a charred body.",
+     "claims": [
+      {
+       "claim": "Rava names R. Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר רבא מאן תנא דפליג עליה דר' יוסי ר' אליעזר בן יעקב הוא"
+       }
+      },
+      {
+       "claim": "slope against ash reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      },
+      {
+       "claim": "Abaye answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "Rashi: agrees ash and slope",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ומודה רבי אליעזר בן יעקב שיקדים"
+       }
+      },
+      {
+       "claim": "burner is assister",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ואי זהו השורף זה המסייע בשעת שריפה"
+       }
+      },
+      {
+       "claim": "not kindler or arranger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ולא המצית את האור ולא המסדר את המערכה"
+       }
+      },
+      {
+       "claim": "until ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      },
+      {
+       "claim": "earlier end at dissolved flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      },
+      {
+       "claim": "difference charred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "'The pouring place of the ash' can be read as a place where ash already lies or as a place that slopes, and it is unclear whether the one who requires the slope also requires the ash. In the second part, the tannaim differ over whether a body that is charred but not yet ash still makes garments impure.",
+     "claims": [
+      {
+       "claim": "ash reading of verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שיהא לשם דשן"
+       }
+      },
+      {
+       "claim": "slope reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      },
+      {
+       "claim": "unclear whether slope view also needs ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "charred case disputed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does R. Yosei require of the place of burning, who disagrees with him, and until what stage does the burning make garments impure?",
+     "claims": [
+      {
+       "claim": "R. Yosei's requirement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "who disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר רבא מאן תנא דפליג עליה דר' יוסי ר' אליעזר בן יעקב הוא"
+       }
+      },
+      {
+       "claim": "until what stage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think the second dispute is about when the impurity begins. It is about when it ends: at ash for the first tanna, and at dissolved flesh for R. Elazar son of R. Shimon.",
+     "claims": [
+      {
+       "claim": "first tanna ends at ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      },
+      {
+       "claim": "R. Elazar b. R. Shimon ends at dissolved flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "R. Yosei: ash there. R. Eliezer ben Yaakov: a sloping place. Charred: still impure for the first tanna, no longer for R. Elazar son of R. Shimon.",
+     "claims": [
+      {
+       "claim": "R. Yosei ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "R. Eliezer slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      },
+      {
+       "claim": "charred still impure for first tanna",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מיהו לא הוו לתנא קמא מטמאין"
+       }
+      },
+      {
+       "claim": "no longer for R. Elazar b. R. Shimon",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חרוכא לא מטמא דלא פר מיקרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Abaye's 'perhaps' stands without a reply on these lines, so whether R. Eliezer ben Yaakov disagrees with R. Yosei about ash is left open. The Gemara does settle what separates the first tanna and R. Elazar son of R. Shimon: the case of a charred body. It does not decide between them.",
+     "claims": [
+      {
+       "claim": "Abaye's perhaps unanswered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "difference settled as charred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      },
+      {
+       "claim": "dispute not decided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "R. Yosei requires a place of ash and R. Eliezer ben Yaakov a sloping place; Rava and Abaye differ over whether the second view denies the first. On garments, the first tanna ends the impurity when the bodies are ash, and R. Elazar son of R. Shimon already when the flesh is dissolved.",
+     "claims": [
+      {
+       "claim": "R. Yosei place of ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "R. Eliezer sloping place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      },
+      {
+       "claim": "Rava and Abaye differ",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "first tanna ends at ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      },
+      {
+       "claim": "R. Elazar b. R. Shimon at dissolved flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines define what two views require and when impurity ends, which is conceptual rather than a practical ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "R. Yosei says the burning is at the place of ash, and Rashi explains that ash must be put there first. R. Eliezer ben Yaakov says that the place must slope. Only on Abaye's suggestion, as Rashi explains it, might he require ash as well.",
+     "claims": [
+      {
+       "claim": "R. Yosei place of ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ר' יוסי אומר אבית הדשן"
+       }
+      },
+      {
+       "claim": "Rashi ash put first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שיקדים לשם דשן המזבח"
+       }
+      },
+      {
+       "claim": "R. Eliezer slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      },
+      {
+       "claim": "on Abaye might require ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ומודה רבי אליעזר בן יעקב שיקדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer ben Yaakov is the one who requires that ash be at the place first.",
+     "claims": [
+      {
+       "claim": "R. Eliezer's requirement is slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "רבי אליעזר בן יעקב אומר שיהא מקומו משופך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita says the opposite: they make garments impure, but not once they have become ash (ולא משנעשו אפר). R. Elazar son of R. Shimon ends the impurity even earlier, when the flesh is dissolved.",
+     "claims": [
+      {
+       "claim": "not once ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      },
+      {
+       "claim": "R. Elazar b. R. Shimon earlier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ר\"א ברבי שמעון אומר הפר מטמא ניתך הבשר אינו מטמא בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Once the bodies have turned to ash, they begin to make garments impure.",
+     "claims": [
+      {
+       "claim": "page says ash does not make impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud: 68a ends by asking where the Rabbis have them burned and cites a teaching that opens 'Where are they burned?'. The first words of 68b are the answer to that question.",
+     "claims": [
+      {
+       "claim": "68a asks where Rabbis burn them",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ורבנן היכא שריף להו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "cites teaching 'where are they burned'",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "כדתניא היכן נשרפין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "68b opens with the answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לצפונה של ירושלים וחוץ לשלש מחנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Rava says that R. Eliezer ben Yaakov, who reads the verse as requiring a sloping place, is the tanna who disagrees with R. Yosei. Abaye says that perhaps the dispute is only about the slope; Rashi: R. Eliezer ben Yaakov may agree that ash must be put there first.",
+     "claims": [
+      {
+       "claim": "Rava: slope tanna disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר רבא מאן תנא דפליג עליה דר' יוסי ר' אליעזר בן יעקב הוא"
+       }
+      },
+      {
+       "claim": "Abaye: only slope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      },
+      {
+       "claim": "Rashi: agrees ash first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ומודה רבי אליעזר בן יעקב שיקדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does Rava use the baraita on 'the pouring place of the ash', and how does Abaye object?",
+     "claims": [
+      {
+       "claim": "Rava uses baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר רבא מאן תנא דפליג עליה דר' יוסי ר' אליעזר בן יעקב הוא"
+       }
+      },
+      {
+       "claim": "Abaye objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר ליה אביי ודילמא במקומו משופך הוא דפליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "When the body was charred. Rashi: for the first tanna it makes garments impure until it becomes ash; for R. Elazar son of R. Shimon a charred body does not, since it is not called a bull.",
+     "claims": [
+      {
+       "claim": "charred case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      },
+      {
+       "claim": "first tanna until ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "עד שיעשו אפר דאותם קרינא ביה"
+       }
+      },
+      {
+       "claim": "R. Elazar b. R. Shimon: not a bull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חרוכא לא מטמא דלא פר מיקרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In which case do the first tanna and R. Elazar son of R. Shimon differ, and what does each say?",
+     "claims": [
+      {
+       "claim": "case of difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two readings of the pouring place of the ash: a place where ash already lies, and a place that slopes so that its ash pours down (Rashi)",
+     "claims": [
+      {
+       "claim": "ash already lies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שיהא לשם דשן"
+       }
+      },
+      {
+       "claim": "slopes so ash pours",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שיהא מקומו מדרון שיהא דשנו משתפך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The two readings of shefekh hadeshen are set against each other, a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The stages of the burning: a body, a charred body, ash. For the first tanna the impurity of garments ends at ash; for R. Elazar son of R. Shimon it has already ended when the body is charred",
+     "claims": [
+      {
+       "claim": "charred body",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאי בינייהו איכא בינייהו דשויה חרוכא"
+       }
+      },
+      {
+       "claim": "first tanna ends at ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ת\"ל אותם אותם מטמאין בגדים ולא משנעשו אפר"
+       }
+      },
+      {
+       "claim": "R. Elazar b. R. Shimon ended at charred",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חרוכא לא מטמא דלא פר מיקרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Body, charred body and ash are successive stages, a sequence."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-068b-s02",
+   "lineRange": {
+    "startVilnaLine": 13,
+    "endVilnaLine": 42
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked summary, whats and flow against lines 13 to 42 and Rashi 18 to 59; only minor S3 wording points."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Mishnah, R. Yehuda, R. Yishmael, Abaye and anonymous Gemara attributions."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across flow, whats, core move and quizzes; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, blocker and misconceptions against the open resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The benefit question is left open in resolution and misconception 3, matching line 42."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Line 42 reply is reported only as cut off; no continuation content is stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim tied to lines 13 to 42 or Rashi shown there; the nine item count was verified on lines 29 to 32."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked three quiz seeds; question 3 has a minor missing object."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, fitting a narrative and unresolved topic."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary's second part matches lines 14 to 42."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields; core move has a minor attribution compression."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked three misconceptions against lines 27 to 42."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked three elements against lines 15, 19 to 20, 25 to 27 and Rashi 23 to 27."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each argument step source line against its claim."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All step references fall within lines 13 to 42."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-068b-l14].label",
+     "class": "SEMANTIC",
+     "value": "The report, and the relay signals",
+     "claims": [
+      {
+       "claim": "the report",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לכהן גדול הגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "relay signals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l14].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah heading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מתני' אמרו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l14].text",
+     "class": "SEMANTIC",
+     "value": "They said to the High Priest: the goat has reached the wilderness. How did they know? They would set up dirka'ot and wave scarves, and so they knew. Rashi: he may not begin another service until the goat has reached the wilderness; dirka'ot are people standing from Jerusalem to the cliff, each seeing the other's signal.",
+     "claims": [
+      {
+       "claim": "report to High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לכהן גדול הגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "how did they know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומניין היו יודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "dirka'ot and scarves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "Rashi: no other service until arrival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאינו רשאי להתחיל בעבודה אחרת"
+       }
+      },
+      {
+       "claim": "until arrival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "עד שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "Rashi: people from Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בני אדם עומדים מירושלים"
+       }
+      },
+      {
+       "claim": "each sees signal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לצוק בכדי שיראה זה סימנו של זה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l14].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Mishnah text teaching how the arrival was known."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l16].label",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda: a sign by timing",
+     "claims": [
+      {
+       "claim": "R. Yehuda timing sign",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הולכין מיל וחוזרין מיל ושוהין כדי מיל ויודעין שהגיע שעיר למדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l16].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda",
+     "claims": [
+      {
+       "claim": "R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ר' יהודה והלא סימן גדול היה להם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l16].text",
+     "class": "SEMANTIC",
+     "value": "Did they not have a great sign? From Jerusalem to Beit Chadudo is three mil. They walk a mil, go back a mil, and wait the time of a mil, and they know that the goat has reached the wilderness. Rashi: the walk is the escort by some of the notables of Jerusalem as far as the first sukkah; Beit Chadudo is the beginning of the wilderness.",
+     "claims": [
+      {
+       "claim": "great sign",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ר' יהודה והלא סימן גדול היה להם"
+       }
+      },
+      {
+       "claim": "three mil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מירושלים ועד בית חדודו שלשה מילין"
+       }
+      },
+      {
+       "claim": "walk, return, wait, know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הולכין מיל וחוזרין מיל ושוהין כדי מיל ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "Rashi: escort by notables",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ירושלים מלוין אותו עד סוכה"
+       }
+      },
+      {
+       "claim": "first sukkah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "מלוין אותו עד סוכה"
+       }
+      },
+      {
+       "claim": "Rashi: start of wilderness",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "הוא ראש המדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l16].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yehuda teaches another way of knowing inside the Mishnah."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l18].label",
+     "class": "SEMANTIC",
+     "value": "R. Yishmael: the crimson strip",
+     "claims": [
+      {
+       "claim": "crimson strip",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לשון של זהורית היה קשור על פתחו של היכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l18].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yishmael",
+     "claims": [
+      {
+       "claim": "R. Yishmael",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ר' ישמעאל אומר והלא סימן אחר היה להם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l18].text",
+     "class": "SEMANTIC",
+     "value": "Did they not have a different sign? A strip of crimson was tied to the entrance of the Sanctuary, and when the goat reached the wilderness the strip would turn white, as it says: 'If your sins are like scarlet, they shall become white as snow.'",
+     "claims": [
+      {
+       "claim": "different sign",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ר' ישמעאל אומר והלא סימן אחר היה להם"
+       }
+      },
+      {
+       "claim": "strip tied at Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לשון של זהורית היה קשור על פתחו של היכל"
+       }
+      },
+      {
+       "claim": "turned white",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכשהגיע שעיר למדבר היה הלשון מלבין"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אם יהיו חטאיכם כשנים כשלג ילבינו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l18].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yishmael teaches a further sign inside the Mishnah."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l21].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: Beit Chadudo is in the wilderness",
+     "claims": [
+      {
+       "claim": "Beit Chadudo in wilderness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר אביי ש\"מ בית חדודו במדבר קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l21].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l21].text",
+     "class": "SEMANTIC",
+     "value": "Learn from this that Beit Chadudo stands in the wilderness, and this teaches us that R. Yehuda holds that once the goat has reached the wilderness, its mitzvah is done. Rashi: and he begins to read the portion. The chapter Shnei Se'irei closes on line 23.",
+     "claims": [
+      {
+       "claim": "stands in wilderness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר אביי ש\"מ בית חדודו במדבר קיימא"
+       }
+      },
+      {
+       "claim": "R. Yehuda: mitzvah done",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "והא קמ\"ל דקסבר רבי יהודה כיון שהגיע שעיר למדבר נעשית מצותו"
+       }
+      },
+      {
+       "claim": "Rashi: begins reading",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ומתחיל לקרות הפרשה"
+       }
+      },
+      {
+       "claim": "chapter closes on line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הדרן עלך שני שעירי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: 'Rashi: and he begins to read the portion' follows a sentence about the goat and does not say that 'he' is the High Priest.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Confirmed as a minor wording point that leaves the meaning of the page right; logged, not repaired alone."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l21].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye explains what follows from R. Yehuda's sign."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l24].label",
+     "class": "SEMANTIC",
+     "value": "A new Mishnah: what he wears to read",
+     "claims": [
+      {
+       "claim": "what he wears",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואם לאו קורא באצטלית לבן משלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l24].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah text of new chapter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "כהן גדול לקרות אם רצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l24].text",
+     "class": "SEMANTIC",
+     "value": "The High Priest came to read. If he wished to read in linen garments, he reads; if not, he reads in a white robe of his own. Rashi: the linen garments are those he is wearing now, from the day's service.",
+     "claims": [
+      {
+       "claim": "came to read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לו כהן גדול לקרות"
+       }
+      },
+      {
+       "claim": "linen garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אם רצה לקרות בבגדי בוץ קורא"
+       }
+      },
+      {
+       "claim": "own white robe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואם לאו קורא באצטלית לבן משלו"
+       }
+      },
+      {
+       "claim": "Rashi: garments worn now",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "שהוא לבוש עכשיו שעבד בהן עבודת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l24].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah rules which garments the High Priest may wear to read."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l25].label",
+     "class": "SEMANTIC",
+     "value": "The scroll passes to him, and he reads",
+     "claims": [
+      {
+       "claim": "scroll passes to him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה ונותנו לראש הכנסת וראש הכנסת נותנו לסגן והסגן נותנו לכהן גדול"
+       }
+      },
+      {
+       "claim": "he reads",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "וקורא אחרי מות ואך בעשור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l25].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah narrative",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l25].text",
+     "class": "SEMANTIC",
+     "value": "The attendant of the synagogue takes a Torah scroll and gives it to the head of the synagogue, he gives it to the deputy, and the deputy gives it to the High Priest, who stands, receives it, and reads 'After the death' and 'But on the tenth'. He rolls up the scroll, places it in his bosom, and says: 'More than what I have read before you is written here.' 'And on the tenth' in the book of Numbers he says by heart.",
+     "claims": [
+      {
+       "claim": "passing chain",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה ונותנו לראש הכנסת וראש הכנסת נותנו לסגן והסגן נותנו לכהן גדול"
+       }
+      },
+      {
+       "claim": "stands and receives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "וכהן גדול עומד ומקבל"
+       }
+      },
+      {
+       "claim": "reads two passages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "וקורא אחרי מות ואך בעשור"
+       }
+      },
+      {
+       "claim": "rolls, bosom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "וגולל ספר תורה ומניחו בחיקו"
+       }
+      },
+      {
+       "claim": "says more is written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ואומר יותר ממה שקראתי לפניכם כתוב כאן"
+       }
+      },
+      {
+       "claim": "Numbers by heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ובעשור שבחומש הפקודים קורא על פה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l25].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah teaches the procedure of the reading."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l29].label",
+     "class": "SEMANTIC",
+     "value": "The blessings",
+     "claims": [
+      {
+       "claim": "blessings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומברך עליה שמונה ברכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l29].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומברך עליה שמונה ברכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l29].text",
+     "class": "SEMANTIC",
+     "value": "He recites over it eight blessings: on the Torah, on the service, on thanksgiving, on pardon of sin, on the Temple by itself, on Israel by themselves, on Jerusalem by itself, on the priests by themselves, and on the rest of the prayer. (The list as printed here has nine items, though the count is eight.) Rashi: the blessing on the Torah is the one said after it, 'who has given us'.",
+     "claims": [
+      {
+       "claim": "eight blessings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומברך עליה שמונה ברכות"
+       }
+      },
+      {
+       "claim": "first four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "על התורה ועל העבודה ועל ההודאה ועל מחילת העון"
+       }
+      },
+      {
+       "claim": "Temple, Israel, Jerusalem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "ועל המקדש בפני עצמו ועל ישראל בפני עצמן ועל ירושלים בפני עצמה"
+       }
+      },
+      {
+       "claim": "priests and rest (nine listed)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ועל הכהנים בפני עצמן ועל שאר התפלה"
+       }
+      },
+      {
+       "claim": "Rashi: blessing after it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "ברכה של אחריה"
+       }
+      },
+      {
+       "claim": "who has given us",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "אשר נתן לנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l29].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah teaches which blessings are recited."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l33].label",
+     "class": "SEMANTIC",
+     "value": "Seeing the reading or the burning",
+     "claims": [
+      {
+       "claim": "reading or burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "הרואה כהן גדול כשהוא קורא אינו רואה פר ושעיר הנשרפין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l33].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "הרואה כהן גדול כשהוא קורא אינו רואה פר ושעיר הנשרפין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l33].text",
+     "class": "SEMANTIC",
+     "value": "One who sees the High Priest reading does not see the bull and goat that are burned, and one who sees them burned does not see him reading. This is not because one is not permitted, but because the way was far and both were done at the same time.",
+     "claims": [
+      {
+       "claim": "reading viewer misses burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "הרואה כהן גדול כשהוא קורא אינו רואה פר ושעיר הנשרפין"
+       }
+      },
+      {
+       "claim": "and reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "והרואה פר ושעיר הנשרפין אינו רואה"
+       }
+      },
+      {
+       "claim": "not prohibition; far and simultaneous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ולא מפני שאינו רשאי אלא שהיתה דרך רחוקה ומלאכת שניהן שוה כאחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l33].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah explains why one cannot see both events."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l35].label",
+     "class": "SEMANTIC",
+     "value": "Reading is not a service",
+     "claims": [
+      {
+       "claim": "reading not service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מדקתני באצטלית לבן משלו מכלל דקריאה לאו עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l35].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Gemara analyses Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "גמ' מדקתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l35].text",
+     "class": "SEMANTIC",
+     "value": "Since it teaches 'in a white robe of his own', it follows that reading is not a service.",
+     "claims": [
+      {
+       "claim": "inference from own robe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מדקתני באצטלית לבן משלו מכלל דקריאה לאו עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l35].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara explains what the Mishnah's robe clause implies."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l36].label",
+     "class": "SEMANTIC",
+     "value": "A proof from reading in the linen garments",
+     "claims": [
+      {
+       "claim": "proof from linen reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "וקתני אם רצה לקרות בבגדי בוץ קורא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l36].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "וקתני אם רצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l36].text",
+     "class": "SEMANTIC",
+     "value": "And it teaches: if he wished to read in linen garments, he reads. Learn from this that priestly garments were given to benefit from. Rashi: permission was given to benefit from them outside the time of service.",
+     "claims": [
+      {
+       "claim": "teaches linen option",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "וקתני אם רצה לקרות בבגדי בוץ קורא"
+       }
+      },
+      {
+       "claim": "garments given to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "Rashi: outside service time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "נתן רשות ליהנות בהן בלא שעת עבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l36].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara draws a proof from the Mishnah with shema't mina."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l37].label",
+     "class": "SEMANTIC",
+     "value": "Perhaps reading is different",
+     "claims": [
+      {
+       "claim": "perhaps reading differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l37].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דילמא שאני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l37].text",
+     "class": "SEMANTIC",
+     "value": "Perhaps reading is different, since it is a need of the service.",
+     "claims": [
+      {
+       "claim": "need of service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l37].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Dilma shani rejects the proof, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l38].label",
+     "class": "SEMANTIC",
+     "value": "The question stated",
+     "claims": [
+      {
+       "claim": "question stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l38].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "דאיבעיא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l38].text",
+     "class": "SEMANTIC",
+     "value": "The proof was sought because we had a question: were priestly garments given to benefit from, or were they not given to benefit from?",
+     "claims": [
+      {
+       "claim": "we had a question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l38].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara states the open dilemma with ibaya lan, a question."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l39].label",
+     "class": "SEMANTIC",
+     "value": "A proof from eating",
+     "claims": [
+      {
+       "claim": "proof from eating",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "שינה הוא דלא הא מיכל אכלי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l39].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ת\"ש לא היו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l39].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: they did not sleep in the sacred garments. It is sleep that they did not do, but they did eat in them. Rashi on sleep: lest he pass gas.",
+     "claims": [
+      {
+       "claim": "come and hear: no sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ת\"ש לא היו ישנים בבגדי קודש"
+       }
+      },
+      {
+       "claim": "but ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "שינה הוא דלא הא מיכל אכלי"
+       }
+      },
+      {
+       "claim": "Rashi: lest pass gas",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "שמא יפיח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l39].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ta shema introduces a proof."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l40].label",
+     "class": "SEMANTIC",
+     "value": "Perhaps eating is different",
+     "claims": [
+      {
+       "claim": "eating differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l40].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "Gemara citing baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "כדתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l40].text",
+     "class": "SEMANTIC",
+     "value": "Perhaps eating is different, since it is a need of the service, as a baraita teaches: 'And they shall eat those things with which atonement was made' teaches that the priests eat and the owners gain atonement.",
+     "claims": [
+      {
+       "claim": "need of service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "baraita on eating and atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         42
+        ],
+        "quote": "כדתניא ואכלו אותם אשר כופר בהם מלמד שהכהנים אוכלים ובעלים מתכפרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l40].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Dilma shani rejects the eating proof, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l42].label",
+     "class": "SEMANTIC",
+     "value": "A proof from walking, and a reply cut off",
+     "claims": [
+      {
+       "claim": "proof from walking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שינה הוא דלא הא הלוכי מהלכי"
+       }
+      },
+      {
+       "claim": "reply cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l42].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שינה הוא דלא הא הלוכי מהלכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l42].text",
+     "class": "SEMANTIC",
+     "value": "It is sleep that they did not do, but they did walk in them. The Gemara begins a reply: by right, walking too is not allowed. The sentence is cut off at the foot of the amud and continues on the next.",
+     "claims": [
+      {
+       "claim": "but walked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שינה הוא דלא הא הלוכי מהלכי"
+       }
+      },
+      {
+       "claim": "by right walking also not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       }
+      },
+      {
+       "claim": "cut off at foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-068b-l42].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An inference offered as proof from walking, with the reply only begun."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A narrative Mishnah and a layered chain of attempted proofs make this moderately demanding."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How was it known that the goat had reached the wilderness, and does the High Priest's reading in the linen garments show that priestly garments were given to benefit from?",
+     "claims": [
+      {
+       "claim": "how arrival known",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומניין היו יודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "does linen reading prove benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Signs that the goat arrived, the High Priest's reading, and benefit from priestly garments",
+     "claims": [
+      {
+       "claim": "signs of arrival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "וקורא אחרי מות ואך בעשור"
+       }
+      },
+      {
+       "claim": "benefit from garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The High Priest was told that the goat had reached the wilderness. How was it known? They set up dirka'ot (Rashi: people standing from Jerusalem to the cliff) and waved scarves. R. Yehuda points to a great sign, the timing of a mil out, a mil back and a mil's wait against the three mil to Beit Chadudo. R. Yishmael points to a crimson strip on the Sanctuary entrance that turned white. Abaye infers that Beit Chadudo is in the wilderness and that for R. Yehuda the goat's mitzvah is done when it reaches the wilderness. The chapter closes, and a new Mishnah has the High Priest come to read, in the linen garments or in a white robe of his own. The scroll passes from the attendant to the head of the synagogue, to the deputy, to him; he reads 'After the death' and 'But on the tenth', says 'And on the tenth' of Numbers by heart, and recites the blessings. One who saw him reading did not see the bull and goat burned, because of the distance and because both were done at once. The Gemara then asks whether priestly garments were given to benefit from. It rejects the proofs from reading and from eating, and the amud ends in the middle of its reply to a proof from walking.",
+     "claims": [
+      {
+       "claim": "told goat arrived",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לכהן גדול הגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "dirka'ot and scarves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "Rashi people",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בני אדם עומדים מירושלים"
+       }
+      },
+      {
+       "claim": "R. Yehuda timing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הולכין מיל וחוזרין מיל ושוהין כדי מיל ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "three mil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מירושלים ועד בית חדודו שלשה מילין"
+       }
+      },
+      {
+       "claim": "strip white",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכשהגיע שעיר למדבר היה הלשון מלבין"
+       }
+      },
+      {
+       "claim": "Abaye wilderness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר אביי ש\"מ בית חדודו במדבר קיימא"
+       }
+      },
+      {
+       "claim": "mitzvah done",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "והא קמ\"ל דקסבר רבי יהודה כיון שהגיע שעיר למדבר נעשית מצותו"
+       }
+      },
+      {
+       "claim": "chapter closes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הדרן עלך שני שעירי"
+       }
+      },
+      {
+       "claim": "linen or own robe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואם לאו קורא באצטלית לבן משלו"
+       }
+      },
+      {
+       "claim": "scroll passes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה ונותנו לראש הכנסת וראש הכנסת נותנו לסגן והסגן נותנו לכהן גדול"
+       }
+      },
+      {
+       "claim": "reads two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "וקורא אחרי מות ואך בעשור"
+       }
+      },
+      {
+       "claim": "Numbers by heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ובעשור שבחומש הפקודים קורא על פה"
+       }
+      },
+      {
+       "claim": "blessings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומברך עליה שמונה ברכות"
+       }
+      },
+      {
+       "claim": "distance and simultaneous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ולא מפני שאינו רשאי אלא שהיתה דרך רחוקה ומלאכת שניהן שוה כאחת"
+       }
+      },
+      {
+       "claim": "question of benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "reading proof rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "eating rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "ends mid reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "What they set up to signal the goat's arrival. Rashi: people standing from Jerusalem to the cliff, each seeing the other's signal.",
+     "claims": [
+      {
+       "claim": "set up to signal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "Rashi people",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בני אדם עומדים מירושלים"
+       }
+      },
+      {
+       "claim": "each sees signal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לצוק בכדי שיראה זה סימנו של זה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "דִּירְכָּאוֹת",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "dirka'ot",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A strip of crimson tied to the entrance of the Sanctuary; R. Yishmael says it turned white when the goat reached the wilderness.",
+     "claims": [
+      {
+       "claim": "strip tied at entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לשון של זהורית היה קשור על פתחו של היכל"
+       }
+      },
+      {
+       "claim": "turned white",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכשהגיע שעיר למדבר היה הלשון מלבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "לָשׁוֹן שֶׁל זְהוֹרִית",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לשון של זהורית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "lashon shel zehorit",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לשון של זהורית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A white robe; the High Priest may read in one of his own. Rashi: a garment like a robe.",
+     "claims": [
+      {
+       "claim": "white robe of own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואם לאו קורא באצטלית לבן משלו"
+       }
+      },
+      {
+       "claim": "Rashi: like a robe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לבוש כמין חלוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "אִצְטְלִית לָבָן",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "באצטלית לבן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "itztelit lavan",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "באצטלית לבן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The attendant of the synagogue, who takes the scroll first. Rashi: the sexton.",
+     "claims": [
+      {
+       "claim": "takes scroll first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      },
+      {
+       "claim": "Rashi sexton",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "חזן הכנסת. שמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "חַזַּן הַכְּנֶסֶת",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חזן הכנסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "chazzan hakeneset",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חזן הכנסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Were given to benefit from; the Gemara's question about priestly garments. Rashi: permission to benefit from them outside the time of service.",
+     "claims": [
+      {
+       "claim": "question about garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "Rashi: outside service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "נתן רשות ליהנות בהן בלא שעת עבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "נִיתְּנוּ לֵיהָנוֹת בָּהֶן",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "nittenu lehanot bahen",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Gemara's reply separates two things: reading is not itself a service, yet it may be a need of the service. It says the same of the priests' eating, through which the owners gain atonement.",
+     "claims": [
+      {
+       "claim": "reading not a service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מדקתני באצטלית לבן משלו מכלל דקריאה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "may be need of service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "same of eating",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "owners gain atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         42
+        ],
+        "quote": "כדתניא ואכלו אותם אשר כופר בהם מלמד שהכהנים אוכלים ובעלים מתכפרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The first Mishnah gives three signs for the goat's arrival: relay signals with scarves, R. Yehuda's timing of three mil, and R. Yishmael's crimson strip. Abaye draws from R. Yehuda's sign that Beit Chadudo is in the wilderness and that the mitzvah is done once the goat reaches the wilderness. The second Mishnah sets out the reading. From its two clothing options the Gemara tries to prove that priestly garments were given to benefit from, and answers that reading may be different because it is a need of the service. It tries again from 'they did not sleep in the sacred garments', which implies that they ate in them, and answers that eating too may be a need of the service. It then infers that they walked in them, and begins a reply.",
+     "claims": [
+      {
+       "claim": "scarves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "R. Yehuda three mil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מירושלים ועד בית חדודו שלשה מילין"
+       }
+      },
+      {
+       "claim": "strip",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכשהגיע שעיר למדבר היה הלשון מלבין"
+       }
+      },
+      {
+       "claim": "Abaye wilderness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר אביי ש\"מ בית חדודו במדבר קיימא"
+       }
+      },
+      {
+       "claim": "mitzvah done",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "והא קמ\"ל דקסבר רבי יהודה כיון שהגיע שעיר למדבר נעשית מצותו"
+       }
+      },
+      {
+       "claim": "second Mishnah reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "וקורא אחרי מות ואך בעשור"
+       }
+      },
+      {
+       "claim": "proof from options",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "reading differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "no sleep implies ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "שינה הוא דלא הא מיכל אכלי"
+       }
+      },
+      {
+       "claim": "eating differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "walked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שינה הוא דלא הא הלוכי מהלכי"
+       }
+      },
+      {
+       "claim": "begins reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: The sentence on Abaye's inference says the mitzvah is done once the goat reaches the wilderness without saying this is R. Yehuda's view (only its link to R. Yehuda's sign implies it).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Confirmed as a minor wording point that leaves the meaning of the page right; logged, not repaired alone."
+     }
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah lets the High Priest read in a white robe of his own, which implies that reading is not a service, and also lets him read in the linen garments. If reading is not a service, does wearing the linen garments for it show that priestly garments were given to benefit from?",
+     "claims": [
+      {
+       "claim": "own robe implies not service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מדקתני באצטלית לבן משלו מכלל דקריאה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "also linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "וקתני אם רצה לקרות בבגדי בוץ קורא"
+       }
+      },
+      {
+       "claim": "does it show benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What signs showed that the goat had reached the wilderness, how did the High Priest's reading proceed, and what can be learned from the garments he wore for it?",
+     "claims": [
+      {
+       "claim": "signs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "how reading proceeded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה ונותנו לראש הכנסת וראש הכנסת נותנו לסגן והסגן נותנו לכהן גדול"
+       }
+      },
+      {
+       "claim": "learn from garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take the inference 'learn from this: priestly garments were given to benefit from' as the conclusion. It is a suggested proof, and the Gemara answers it with 'perhaps reading is different'.",
+     "claims": [
+      {
+       "claim": "suggested proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "answered perhaps reading differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Three signs: scarves, three mil, crimson turned white. Three attempted proofs about the garments: reading, eating, walking.",
+     "claims": [
+      {
+       "claim": "scarves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "three mil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מירושלים ועד בית חדודו שלשה מילין"
+       }
+      },
+      {
+       "claim": "crimson white",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכשהגיע שעיר למדבר היה הלשון מלבין"
+       }
+      },
+      {
+       "claim": "reading proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "וקתני אם רצה לקרות בבגדי בוץ קורא"
+       }
+      },
+      {
+       "claim": "eating proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "שינה הוא דלא הא מיכל אכלי"
+       }
+      },
+      {
+       "claim": "walking proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שינה הוא דלא הא הלוכי מהלכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The question about benefit from priestly garments is not resolved on this amud. The proofs from reading and from eating are rejected, and the reply to the proof from walking is cut off at the foot of the page and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "question open",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "reading rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "eating rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "walking reply cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah lets the High Priest read in linen garments or in a white robe of his own. The Gemara infers from the robe that reading is not a service, but says that it may still be a need of the service, so reading in the linen garments does not prove that priestly garments were given to benefit from.",
+     "claims": [
+      {
+       "claim": "linen or own robe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ואם לאו קורא באצטלית לבן משלו"
+       }
+      },
+      {
+       "claim": "robe implies not service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מדקתני באצטלית לבן משלו מכלל דקריאה לאו עבודה היא"
+       }
+      },
+      {
+       "claim": "may be need of service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "does not prove benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines analyze whether reading is a service or a need of it, a conceptual point."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "He read 'After the death' and 'But on the tenth' from the scroll and then rolled it up. 'And on the tenth' in the book of Numbers he said by heart (קורא על פה).",
+     "claims": [
+      {
+       "claim": "read two passages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "וקורא אחרי מות ואך בעשור"
+       }
+      },
+      {
+       "claim": "rolled scroll",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "וגולל ספר תורה ומניחו בחיקו"
+       }
+      },
+      {
+       "claim": "Numbers by heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ובעשור שבחומש הפקודים קורא על פה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The High Priest read the passage from Numbers from the scroll, like the other two.",
+     "claims": [
+      {
+       "claim": "Numbers passage by heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ובעשור שבחומש הפקודים קורא על פה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says that it was not for lack of permission, but because the way was far and both were done at the same time.",
+     "claims": [
+      {
+       "claim": "not for lack of permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ולא מפני שאינו רשאי אלא שהיתה דרך רחוקה ומלאכת שניהן שוה כאחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "One who saw the High Priest reading was not permitted to watch the burning of the bull and goat.",
+     "claims": [
+      {
+       "claim": "not a prohibition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ולא מפני שאינו רשאי אלא שהיתה דרך רחוקה ומלאכת שניהן שוה כאחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara raises this as a question. It rejects the proofs from reading and from eating, and its reply to the proof from walking is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "raised as question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "reading rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "eating rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "walking cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "This amud concludes that priestly garments were given to benefit from.",
+     "claims": [
+      {
+       "claim": "page leaves it open",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Dirka'ot and the waving of scarves (Rashi: people standing from Jerusalem to the cliff); R. Yehuda: walking a mil, going back a mil and waiting the time of a mil, against the three mil to Beit Chadudo; R. Yishmael: the crimson strip on the entrance of the Sanctuary turning white.",
+     "claims": [
+      {
+       "claim": "dirka'ot scarves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירכאות היו עושין ומניפין בסודרין ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "Rashi people",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בני אדם עומדים מירושלים"
+       }
+      },
+      {
+       "claim": "R. Yehuda timing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הולכין מיל וחוזרין מיל ושוהין כדי מיל ויודעין שהגיע שעיר למדבר"
+       }
+      },
+      {
+       "claim": "three mil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מירושלים ועד בית חדודו שלשה מילין"
+       }
+      },
+      {
+       "claim": "strip white",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכשהגיע שעיר למדבר היה הלשון מלבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What three signs does the Mishnah give for knowing that the goat had reached the wilderness?",
+     "claims": [
+      {
+       "claim": "how known goat arrived",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומניין היו יודעין שהגיע שעיר למדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because, the Gemara says, perhaps reading is different, since it is a need of the service.",
+     "claims": [
+      {
+       "claim": "reading a need of service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דילמא שאני קריאה דצורך עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the High Priest's reading in the linen garments not prove that priestly garments were given to benefit from?",
+     "claims": [
+      {
+       "claim": "linen reading proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "וקתני אם רצה לקרות בבגדי בוץ קורא"
+       }
+      },
+      {
+       "claim": "garments benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שמעת מינה בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "It infers that only sleep was not done in them, but the priests did eat in them. The answer: perhaps eating is different, since it is a need of the service; the priests eat and the owners gain atonement.",
+     "claims": [
+      {
+       "claim": "only sleep, they ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "שינה הוא דלא הא מיכל אכלי"
+       }
+      },
+      {
+       "claim": "eating need of service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      },
+      {
+       "claim": "priests eat, owners atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         42
+        ],
+        "quote": "כדתניא ואכלו אותם אשר כופר בהם מלמד שהכהנים אוכלים ובעלים מתכפרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara try to prove from 'they did not sleep in the sacred garments', and how is the proof from eating answered?",
+     "claims": [
+      {
+       "claim": "no sleep in sacred garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ת\"ש לא היו ישנים בבגדי קודש"
+       }
+      },
+      {
+       "claim": "proof from eating answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דילמא שאני אכילה דצורך עבודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: The question asks how the Gemara tries to prove from the sleep clause but never says what it tries to prove.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Confirmed as a minor wording point that leaves the meaning of the page right; logged, not repaired alone."
+     }
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "People standing from Jerusalem to the cliff, each waving a scarf when he sees the signal of the one nearer the wilderness (Rashi)",
+     "claims": [
+      {
+       "claim": "Rashi people from Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בני אדם עומדים מירושלים"
+       }
+      },
+      {
+       "claim": "waving in turn",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ומניפין אותם הסמוכין למדבר בסודרין"
+       }
+      },
+      {
+       "claim": "next sees and waves",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וזה הסמוך לו רואה ומניף גם הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Signals pass from person to person in order, a sequence."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The crimson strip tied to the entrance of the Sanctuary, turning white when the goat reaches the wilderness (R. Yishmael)",
+     "claims": [
+      {
+       "claim": "strip tied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לשון של זהורית היה קשור על פתחו של היכל"
+       }
+      },
+      {
+       "claim": "turns white",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכשהגיע שעיר למדבר היה הלשון מלבין"
+       }
+      },
+      {
+       "claim": "R. Yishmael",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ר' ישמעאל אומר והלא סימן אחר היה להם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The strip changes color at a moment, an action."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "The Torah scroll passing from the attendant to the head of the synagogue, to the deputy, to the High Priest, who stands to receive it",
+     "claims": [
+      {
+       "claim": "scroll passes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה ונותנו לראש הכנסת וראש הכנסת נותנו לסגן והסגן נותנו לכהן גדול"
+       }
+      },
+      {
+       "claim": "stands to receive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "וכהן גדול עומד ומקבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The scroll moves through a fixed chain of holders, a sequence."
+    }
+   ]
+  }
+ ]
+}

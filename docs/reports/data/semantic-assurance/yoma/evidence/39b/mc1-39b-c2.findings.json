@@ -1,0 +1,318 @@
+{
+ "reviewId": "mc1-39b-c2",
+ "daf": "39b",
+ "pageReading": "L1 end of the 'son of chamtzan' story; L1-5 Rabba bar (bar) Sheila (Psalms 71:4) and Rava (Isaiah 1:17) on chamtzan as robber. L5-13 baraita: Shimon HaTzaddik's last year, white and black old man, priests stop blessing with the Name. L13-21 baraita: forty years before the destruction, signs, doors, Rabban Yochanan ben Zakkai. L21-32 names Lebanon and Forest, golden trees, restoration. L32-35 mishnah lemma (two goats), ten mentions of the Name. L35-42 voice, hinge, incense reports. L42-43 R. Yannai vs R. Yochanan. L43-47 first version, L47-50 second version. L50-51 objection from 'mitzva lehagril' and its fit with the first version; L52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rava bar Sheila",
+   "problem": "The Psalms verse is brought by Rabba bar (bar) Sheila, not Rava bar Sheila; it also contradicts the summary and the shown English.",
+   "fix": "Rabba bar bar Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמר רבה בר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabba",
+   "problem": "The Isaiah derivation is Rava's (רבא), but the write-up gives it to Rabba, a different sage.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "רבא אמר מהכא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the page concerns doubt or stringency; the passage is aggadic and ends with the promise of restoration.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "פרוח תפרח ותגל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he placed them on the three goats",
+   "problem": "The Mishnah words quoted say two goats, not three.",
+   "fix": "he placed them on the two goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "נתנן על שני השעירים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three in each of the three confessions, three with the goat that is sent away",
+   "problem": "The baraita counts two confessions plus the scapegoat; this wording gives three confessions and then the scapegoat separately, which would total thirteen.",
+   "fix": "three in each of the two confessions, three with the goat that is sent away and one with the lots",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בוידוי ראשון ושלשה בוידוי שני ושלשה בשעיר המשתלח"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "all agree it is dispensable",
+   "problem": "According to R. Nechemya all agree the lot is indispensable; the label says the opposite and contradicts its own step text.",
+   "fix": "Second version: according to R. Nechemya all agree it is indispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כולי עלמא לא פליגי דמעכבא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah repeated 'which came up' two times",
+   "problem": "The repetition is in the verse (קרא, Leviticus 16), not in a Mishnah.",
+   "fix": "Because the verse repeated 'which came up' two times, so this case is different.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "תנא ביה קרא אשר עלה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halakhic ruling; the dispute between R. Yannai and R. Yochanan is left undecided.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "איכא דאמרי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "but the lottery, since it is not a service, is valid",
+   "problem": "The line says the goats are (not) designated one to the Name and one to Azazel; the English belongs to a different line (entry 55).",
+   "fix": "the goats are [not] designated, this one to the Name and this one to Azazel,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "השעירים מתפרשין זה לשם וזה לעזאזל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "are not designated as 'to the Lord' or 'to Azazel' except",
+   "problem": "The line says 'but the lottery, which is not a service, which is valid'; the English is that of a different line (entry 16).",
+   "fix": "but the lottery, which is not a service, since it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "אבל הגרלה דלאו עבודה היא שכשרה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; S1 reversed statement",
+   "quote": "dispensable, since the statute written in the passage",
+   "problem": "מעכב means indispensable; the English reverses R. Nechemya's position.",
+   "fix": "indispensable, since the statute written in the passage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "מעכב דחוקה דכתיבא בענינא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; S1 reversed statement",
+   "quote": "to render it dispensable",
+   "problem": "לעכב means to render indispensable; the English says dispensable.",
+   "fix": "though the statute does not itself stand over it to render it indispensable,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "דחוקה לאו עלה קיימא לעכב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 idiom",
+   "quote": "Up to here, Rabbi Nechemia said only",
+   "problem": "עד כאן לא אמר is the idiom 'R. Nechemya only said this (regarding)', not 'up to here'.",
+   "fix": "(Rabbi Nechemia said only that 'chukah' is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "עד כאן לא אמר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "would the goats still be invalid",
+   "problem": "The question is worded confusingly ('still be invalid' though nothing earlier calls them invalid).",
+   "fix": "would the goats be invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "לא הגריל כשר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Cross-references to other daf sugya ids (relatedSugyot) cannot be verified from the packet."
+ ]
+}

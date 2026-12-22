@@ -1,0 +1,1031 @@
+{
+ "reviewId": "mc1-72b-d2",
+ "daf": "72b",
+ "pageReading": "L1-2 end of the homily begun on 72a: without the vestments no remnant of Israel. L2-5 R. Shmuel bar Nachmani from R. Shimon's school: garments cut from the loom complete, a little left over; Reish Lakish: needlework. L6-11 objection from a baraita (weaving, not needle); Abaye: only the sleeves, woven separately and attached. L11-16 Rachava/Rav Yehuda: three arks; 10 or 11 and a bit, by the base thickness; the bit is the crown. L16-21 R. Yochanan: three crowns, Aaron, David, the ark's still open. L21-26 R. Yochanan: zar/zeir; town must do a scholar's work. L26-30 Rava: inside like outside; Abaye or Rabba bar Ulla: loathsome. L30-37 R. Shmuel bar Nachmani/R. Yonatan, R. Yannai, Rava: Torah without fear of Heaven. L37-43 life or death potion; gladdens or refines; Reish Lakish. L44-46 pure fear, faithful testimony. L46-47 rokem/choshev. L47 Mishnah's last words; L48-50 Rav Dimi: war-anointed priest wears the garments; objection about his son, cut off. L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 the page closes differently",
+   "quote": "closes with the laws of Urim VeTummim consultation",
+   "problem": "The page ends with whether the priest anointed for war serves in the vestments and whether his son succeeds him. Only the Mishnah's last words mention the Urim VeTummim.",
+   "fix": "closes with the vestments of the priest anointed for war and whether his son succeeds him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "משוח מלחמה משמש בהן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "endVilnaLine 6",
+   "problem": "The topic's segments (objection, Abaye's answer, sleeve baraita) run to line 11, but the range ends at line 6.",
+   "fix": "lines 1 to 11",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "אמר אביי לא נצרכה אלא לבית יד שלהם"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Vestments Woven Without Seams",
+   "problem": "The page says the sleeves are woven separately and attached, and Reish Lakish's needlework is exactly that. So the vestments were not seamless and were not free of sewing.",
+   "fix": "The garments were woven, but the sleeves were woven separately and attached by needle.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "נארגת בפני עצמה ונדבקת עם הבגד"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Any physical defect could potentially invalidate them",
+   "problem": "Neither the Gemara nor Rashi says anything about defects, weak points, flawlessness or validity as the reason for the weaving.",
+   "fix": "Remove the flaw and validity reasoning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בגדים שגורדין אותן כברייתן מכליהן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page and its Rashi say nothing about a Rambam ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ריש לקיש אמר אלו מעשה מחט"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 added comparison",
+   "quote": "atone like sacrifices",
+   "problem": "The page does not compare the vestments to sacrifices; Rashi says the atoning offerings are brought by means of the vestments.",
+   "fix": "Without the priestly vestments Israel would not have survived.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שעל ידיהן מקריבין הקרבנות המכפרין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 euphemism rendered literally",
+   "quote": "Without them Israel's enemies would have been wiped out",
+   "problem": "'Haters of Israel' is a euphemism for Israel; as written a learner thinks the vestments preserve Israel's enemies.",
+   "fix": "Without them no remnant of the Jewish people would have survived.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הקרבנות המכפרין על ישראל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "Vestments made by loom not by needle - consistent",
+   "problem": "The baraita is an objection to Reish Lakish, not a confirmation; Abaye's answer about the sleeves is missing.",
+   "fix": "Challenge: a baraita says not needlework but weaving; Abaye answers that the needlework is only for the sleeves.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מיתיבי בגדי כהונה אין עושין אותן מעשה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued speaker",
+   "quote": "Aggadic tradition",
+   "problem": "The opening statement continues R. Chama bar Chanina's homily from 72a.",
+   "fix": "R. Chama bar Chanina (continued from 72a)"
+  },
+  {
+   "id": "F10",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "endVilnaLine 16",
+   "problem": "The three crowns (the topic's title subject) run to line 21, outside the range 11-16.",
+   "fix": "lines 11 to 21",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "זכה אהרן ונטלו של שלחן זכה דוד ונטלו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "problem": "The three arks statement is Rachava citing Rav Yehuda.",
+   "fix": "Rachava citing Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר רחבה אמר רב יהודה שלש"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rachava/Rav Yehuda",
+   "problem": "The three crowns statement is Rabbi Yochanan's.",
+   "fix": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "א\"ר יוחנן שלשה זירים הן"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "even a stranger can earn the Torah crown",
+   "problem": "Zar describes the Torah becoming estranged from one who does not merit it; it does not teach that a stranger can earn the crown.",
+   "fix": "If he merits it the Torah becomes a crown for him; if not, it becomes a stranger to him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "לא זכה זרה הימנו"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests outside the topic's lines",
+   "quote": "Torah as inner/outer integrity, scholars' warnings",
+   "problem": "Inner and outer integrity and the warnings are lines 26 onward, in the next topic; the three arks, which are in this topic, are not mentioned.",
+   "fix": "Bezalel's three arks and the three crowns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "תלמיד חכם שאין תוכו כברו"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests outside the topic's lines",
+   "quote": "What is the 'gate without a courtyard'?",
+   "problem": "The quiz asks about R. Yannai's saying on lines 34-36, outside this topic.",
+   "fix": "Replace with a question on the arks or crowns.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "חבל על דלית ליה דרתא ותרעא"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on aggadah",
+   "quote": "Crown of Torah is open to all who earn it through genuine internalization.",
+   "problem": "These are aggadic topics with no ruling; 'genuine internalization' is stated nowhere.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כל הרוצה ליקח יבא ויקח"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yannai",
+   "problem": "Rava, not R. Yannai, says a scholar's inside must be like his outside.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבא כל תלמיד חכם שאין תוכו כברו"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The courtyard and gate saying is R. Yannai's, not Rava's.",
+   "fix": "R. Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ינאי חבל על דלית ליה דרתא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yannai",
+   "problem": "Rava addresses the Sages about inheriting Gehenna twice.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר להו רבא לרבנן במטותא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi on these lines",
+   "quote": "Learning Torah externally without internalizing it",
+   "problem": "Rashi: Torah is the gate into fear of Heaven (the courtyard). The saying is about Torah without fear of Heaven, not outer form without internalized content.",
+   "fix": "Torah study without fear of Heaven is a gate built by one who has no courtyard.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     56
+    ],
+    "quote": "אלא שער ליכנס בה ליראת שמים"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "God says make it for Me, but if you merit, it becomes yours",
+   "problem": "The resolution is that a Torah scholar's townspeople must do his work for him.",
+   "fix": "From here: the members of a Torah scholar's town are commanded to do his work for him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לתלמיד חכם שבני עירו מצווין לעשות לו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Torah scholars are loved everywhere they go",
+   "problem": "The statement is a lament over scholars who study Torah without fear of Heaven.",
+   "fix": "Woe to Torah scholars who study Torah and have no fear of Heaven.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שעוסקין בתורה ואין בהן יראת שמים"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Do not inherit Gehenna twice - shame them once in this world",
+   "problem": "Rava asks the Sages not to toil in Torah without fulfilling it (Gehenna after death and no enjoyment in life). Nothing is about shaming scholars.",
+   "fix": "Rava begs the Sages: do not toil in Torah without fear of Heaven and so inherit Gehenna twice.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     59
+    ],
+    "quote": "תקיימוה ותירשו גיהנם במותכם"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].sourceRefs"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated statement",
+   "quote": "Given through fire, water, wilderness - all are free",
+   "problem": "R. Yehoshua ben Levi says the Torah is a potion of life for one who merits and of death for one who does not. The step also has no source link.",
+   "fix": "If he merits, the Torah is a potion of life; if not, a potion of death. Link to line 37.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "זכה נעשית לו סם חיים"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Fear of God is impure and endures",
+   "problem": "The verse says pure, and R. Chanina speaks of studying Torah in purity (marrying first, then studying).",
+   "fix": "Fear of the Lord is pure and endures: one who studies Torah in purity, marrying first.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "יראת ה' טהורה עומדת לעד"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[7].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-072b-l41",
+   "problem": "The step links to line 41 (the gladdening and refining passage); R. Chanina's words are on lines 44-45.",
+   "fix": "yoma-072b-l44, line 44",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אמר רבי חנינא זה הלומד תורה בטהרה"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "God faithfully repays each person",
+   "problem": "R. Chiyya bar Abba says the Torah is faithful to testify about those who study it; nothing about God repaying.",
+   "fix": "The Torah is faithful to testify about those who study it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "נאמנה היא להעיד בלומדיה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong statement attributed",
+   "quote": "Weaver shows pattern on both sides; embroiderer only on front",
+   "problem": "R. Elazar says they embroider in the place where they designed. He says nothing about sides, and Rashi says embroidery shows the same form on both sides.",
+   "fix": "They embroidered where they had first marked the design.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "אמר רבי אלעזר שרוקמין במקום שחושבין"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[9].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-072b-l45",
+   "problem": "The link points to line 45 (R. Chiyya bar Abba); R. Elazar's statement is on line 46.",
+   "fix": "yoma-072b-l46a, line 46",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "אמר רבי אלעזר שרוקמין במקום שחושבין"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text",
+    "glossary[2].en",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "one side visible",
+   "problem": "Rashi: embroidery has the same form on this side as on that side; 'one face' means one design, not a front-only pattern.",
+   "fix": "Embroidery: the same design on both sides; weaving: two different designs.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70,
+     71
+    ],
+    "quote": "כצורתו מכאן כך צורתו מכאן"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text",
+    "sugyot[2].argumentFlow[11].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Only when actively performing service in the eight vestments",
+   "problem": "Rav Dimi says the priest anointed for war serves in the garments the High Priest serves in; he sets no condition on the Urim VeTummim. The passage also belongs to the next topic (line 47 onward).",
+   "fix": "Move to the last topic: the war-anointed priest serves in the High Priest's garments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "בגדים שכהן גדול משמש בהן משוח מלחמה משמש בהן"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[3].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "endVilnaLine 49",
+   "problem": "Line 50, which carries most of the objection, is outside the range.",
+   "fix": "lines 47 to 50",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "לה כדי יכול יהא בנו של משוח מלחמה"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page is about doubts or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "מתיב רב אדא בר אהבה ואמרי"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].display.title",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; P3",
+   "quote": "actively performing Temple service",
+   "problem": "The page only has the Mishnah's words that in these one consults the Urim VeTummim. No active-service condition is taught; the topic's Gemara is about the war-anointed priest.",
+   "fix": "Rebuild the topic around Rav Dimi and the objection; leave the ruling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "באורים ותומים כי אתא רב דימי אמר"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the vestments required the more complex choshev technique",
+   "problem": "The page does not say the vestments required choshev over rokem; Rashi's example of the two-faced weave is belts.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "רוקם מעשה מחט לפיכך פרצוף אחד"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Not just any son of the HP - must be the anointed one",
+   "problem": "Rav Adda bar Ahava objects from a baraita about whether the war-anointed priest's son serves in his place as a High Priest's son does. It is nothing about who may consult.",
+   "fix": "Objection: one might think the war-anointed priest's son serves in his place as the High Priest's son does.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "יכול יהא בנו של משוח מלחמה משמש"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "'in his place, from his sons' - meaning specifically one whose son stands",
+   "problem": "The English belongs to another line (it is exchanged with 89).",
+   "fix": "the gold is a handbreadth, just as there is in the thickness of the base of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "הזהב טפח כאשר יש בעובי שולי"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[89].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "gold rim is a handbreadth, just as the thickness of the",
+   "problem": "The English belongs to line 28.",
+   "fix": "teaches, 'in his place, from his sons': one whose son stands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     89,
+     89
+    ],
+    "quote": "תחתיו מבניו מי שבנו עומד"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "silk, and this is called 'two faces'; but embroidery",
+   "problem": "The English belongs to line 70.",
+   "fix": "'Commanded to do his work' - for the ark,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "מצווין לעשות מלאכתו"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "'They are commanded to do his work' - for regarding the ark,",
+   "problem": "The English belongs to line 50.",
+   "fix": "silk, and this is 'two faces'; but embroidery",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70,
+     70
+    ],
+    "quote": "משי והיינו ב' פרצופים אבל רוקם"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "anointed priest': I would know only that this applies to the priest anointed with many",
+   "problem": "The English belongs to line 86.",
+   "fix": "'They embroider where they design' - first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "שרוקמין במקום שחושבים"
+   }
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[86].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "'They embroider where they weave the design' - first",
+   "problem": "The English belongs to line 63 (where 'weave' is also wrong: they mark the design with dye). The line's own Hebrew says: I know only the anointed one; the one of many garments is the next question.",
+   "fix": "'anointed': I know only the one anointed with oil; one of many",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     86,
+     86
+    ],
+    "quote": "המשיח אין לי אלא משיח מרובה"
+   }
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[87].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added meaning",
+   "quote": "from where do we derive it applies to others too?",
+   "problem": "The question is from where we know the law for the priest distinguished by many garments, not for unspecified others.",
+   "fix": "garments, from where? The verse teaches, 'and the priest' - one might think",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     86,
+     87
+    ],
+    "quote": "אין לי אלא משיח מרובה בגדים מניין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F44",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[20].en",
+    "rashi[23].en",
+    "rashi[27].en",
+    "rashi[29].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "the thickness of its rim",
+   "problem": "Shulayim here is the bottom (base) of each ark, not a rim; the height arithmetic depends on it and the Gemara English beside it says base.",
+   "fix": "base (bottom) in place of rim on all these lines",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "עובי שוליו ועובי שולי העץ"
+   }
+  },
+  {
+   "id": "F45",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "mnemonic support",
+   "problem": "Asmakhta is a scriptural support, not a mnemonic.",
+   "fix": "merely a scriptural support"
+  },
+  {
+   "id": "F46",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[99].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 verse sense",
+   "quote": "'and whoever shall fill it.'",
+   "problem": "The verse words are 'and who shall be consecrated (have his hand filled)'.",
+   "fix": "'and who shall be consecrated'",
+   "doubt": true
+  },
+  {
+   "id": "F47",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss slip",
+   "quote": "could still contain the outer ark",
+   "problem": "The outer ark contains the middle ark.",
+   "fix": "could still contain the middle ark"
+  },
+  {
+   "id": "F48",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072b-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against the page",
+   "quote": "although only Moses actually constructed the Ark",
+   "problem": "Line 11-12 says Bezalel made the arks.",
+   "fix": "although the command was addressed to Moses",
+   "doubt": true
+  },
+  {
+   "id": "F49",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072b-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "typo",
+   "quote": "but</b> though",
+   "problem": "'though' should be 'through'.",
+   "fix": "but through woven work"
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail",
+   "quote": "nitvav",
+   "problem": "Omits 'some say Rabba bar Ulla' and 'citing R. Yonatan'; the word is nit'av, not nitvav.",
+   "fix": "nit'av; add the alternative attribution and R. Yonatan."
+  },
+  {
+   "id": "F51",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 46",
+   "problem": "The last words of the R. Nechemya statement stand at the head of line 47.",
+   "fix": "declare the shared line 47"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 100,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory, not against a Tanakh.",
+  "Vilna page layout was not checked."
+ ]
+}

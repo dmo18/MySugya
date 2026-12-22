@@ -1,0 +1,333 @@
+{
+ "reviewId": "mc1-84a-c3",
+ "daf": "84a",
+ "pageReading": "Lines 1 to 3: mid sentence, to kill it with a thrown object; a baraita like Shmuel. The Aramaic adds: rubbed is in danger, bitten dies. 4 to 8: remedy for rubbing, strip and run; Rav Huna son of Rav Yehoshua did so. 8 to 17: remedy for a bite, Abaye: text on male hyena skin, clothes buried twelve months, burned, ashes scattered, copper tube for drinking; Abba bar Marta's gold tube. 17 to 21: lemma of Rabbi Matya; Rabbi Yochanan, the matron, the oath, the lecture. 21 to 23: two objections (oath, desecration of the Name) and two answers. 23 to 27: Rav Acha son of Rav Ami, Rav Yeimar, Rav Ashi on the remedy; Abaye cured by an Arab's remedy. 27 to 30: cause, sign; Rabbi Yochanan did so on Shabbat; Rav Nachman bar Yitzchak: begins in the mouth, ends in the intestines. 30 to 32: Rav Chiyya bar Abba asks if this is like Rabbi Matya; in this and not another. 32 to 36: support from 'in these' excluding medicine; rejected, it excludes bloodletting. 36 to 40: a baraita of three items brought to back the rejection; last two excluding the first, or first two excluding the last. Not settled. 41: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "with flour in their own oil. 'leftovers' - that had passed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "רוח רעה שורה עליו לא יקרב"
+   },
+   "problem": "The English of entry 1 is not a translation of this line. It is the English that belongs to entry 27. This line is about killing the dog with a thrown object.",
+   "fix": "'to kill it with a thrown object' - according to the one who says an evil spirit rests on it, one should not approach"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "'to kill it with a thrown object' - according to the one who says an evil spirit rests on it, one should not approach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "עם הקמח בשמן שלהן"
+   },
+   "problem": "The English of entry 27 is not a translation of this line. It is the English that belongs to entry 1. This line is about the fried fish leftovers.",
+   "fix": "with flour in their own oil. 'leftovers' - that had passed"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "'she made a remedy for him on the fifth [day] and the eve",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "משכא דאפא הוא הצבוע"
+   },
+   "problem": "The English of entry 4 is not a translation of this line. It is the English that belongs to entry 11. This line is about the hyena skin.",
+   "fix": "his garments. 'the skin of an afa' - that is the hyena, 'putois' in the vernacular. 'a male afa' -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "his garments. 'the skin of an afa' - that is the hyena, 'putois' in the vernacular. 'a male afa' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "עבדא ליה רפואה חמשא ומעלי"
+   },
+   "problem": "The English of entry 11 is not a translation of this line. It is the English that belongs to entry 4. This line is about the matron's remedy.",
+   "fix": "'she made a remedy for him on the fifth [day] and the eve"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "anything in his teeth, blood flows from the row of his teeth.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "צבוע זכר בגובתא דנחשא"
+   },
+   "problem": "The English of entry 5 is not a translation of this line. It is the English that belongs to entry 30. This line is about the male hyena and the copper tube.",
+   "fix": "a male hyena. 'through a copper tube' - by means of"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; P7",
+   "quote": "a male hyena. 'through a copper tube' - by means of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "כלום בשיניו זב הדם משורת שיניו"
+   },
+   "problem": "The English of entry 30 is not a translation of this line. It is the English that belongs to entry 5. This line is about blood from the row of teeth.",
+   "fix": "anything in his teeth, blood flows from the row of his teeth."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Chiyya bar Abba explains that tzefidna begins in the mouth and ends in the intestines. Rav Nachman bar Yitzchak asks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר ר\"נ בר יצחק שאני צפידנא"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Nachman bar Yitzchak says tzefidna is different (lines 29 to 30), and Rav Chiyya bar Abba asks Rabbi Yochanan 'in accordance with whom?' (lines 30 to 31). The page summary has them the right way round, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Rav Nachman bar Yitzchak explains that tzefidna is different; Rav Chiyya bar Abba asks in accordance with whom."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "In the Mishnah the whole question turns on which two items 'in these' points to.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דתניא שלשה דברים"
+   },
+   "problem": "The three item list, and the Sages' 'in these' read as the last two or the first two, is in a baraita (it was taught), not in the Mishnah.",
+   "fix": "In the baraita the whole question turns on which two items 'in these' points to."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbi Yochanan says 'in this one and not in another'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "לא אתרתי דרישא קמייתא ולמעוטי דסיפא"
+   },
+   "problem": "No halacha is stated on these lines, and the topic's own resolution says the matter is not settled on this amud. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara defends Rabbi Yochanan on two counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "הא לעמו ישראל מגלינא"
+   },
+   "problem": "The Gemara explains a story about an oath and states no halachic ruling here. 'The halacha follows' is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara raises three separate objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "והא איכא חלול השם"
+   },
+   "problem": "There are two objections (he swore to her; desecration of God's name), two counts of defence, and two parts to the reading of the oath (to the God of Israel no, to His people Israel yes). 'Three' is wrong in 'on three counts', 'three separate objections' and 'read in three parts', and each field goes on to list only two.",
+   "fix": "Use 'two': 'on two counts', 'two separate objections', 'read in two parts'."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "עבדי הכי ואיתסאי"
+   },
+   "problem": "The page says only that Abaye did this and was cured. Nothing speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ונקלינהו בתנורא ונבדרינהו לקטמיה"
+   },
+   "problem": "The page gives Abaye's remedy and says nothing about later generations adopting it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084a-l39].en"
+   ],
+   "severity": "S2",
+   "rule": "S2; added gloss that contradicts Rashi",
+   "quote": "to the first two</b> items of the <b>first</b> <i>baraita</i>",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "לא אתרתי דרישא ולמעוטי דסיפא"
+   },
+   "problem": "The answer reads 'in these' within the same three item baraita of Rabbi Yishmael son of Rabbi Yosei: its first two items (bloodletting and the dog's liver), excluding its last. The added word 'baraita' sends the reader to the earlier baraita, whose first two items are donkey meat and the dog's liver. The write-up has it right.",
+   "fix": "No, it refers to the first two items, in the first clause, and excludes the latter clause, medicine on Shabbat.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084a-l23].en",
+    "segments[yoma-084a-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; Rashi",
+   "quote": "row of gums",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הדבק בשורת השינים"
+   },
+   "problem": "Rashi explains the word as the row of teeth, here and in the sign of the sickness (entry 30); the shown English says gums. The write-up follows Rashi.",
+   "fix": "stick them along the row of teeth"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold marking",
+   "quote": "demon in the water and be endangered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דילמא חזי בבואה דשידא וליסתכן"
+   },
+   "problem": "'in the water' is bold though the Hebrew has no such words, while 'image', which translates a word that is there, is not bold.",
+   "fix": "lest he see the image of the demon (bold) in the water (plain) and be endangered (bold)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 396,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The shown English of segment l17 cites the Mishnah as 'pain in his throat'; the Mishnah text is not in the packet, so its wording was not checked.",
+  "Spelling and identification of Rashi's Old French words.",
+  "The Hebrew letters against a printed Vilna."
+ ]
+}

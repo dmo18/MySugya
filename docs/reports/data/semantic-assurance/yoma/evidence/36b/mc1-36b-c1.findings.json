@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-36b-c1",
+ "daf": "36b",
+ "pageReading": "Lines 1-3: continuing R. Yirmeya from 36a, the dispute is about the carcass prohibition: R. Akiva, a full prohibition; R. Yosei HaGelili, not full (Rashi: not lashed because the positive command is written after it, though it is not a prohibition converted to a positive one). Lines 3-6: Abaye: all agree the carcass prohibition is full; they dispute 'you shall leave', from the outset (R. Akiva) or now (R. Yosei HaGelili). Undecided. Lines 6-11: baraita on confession, R. Meir: wrong, rebelled, sinned, from the scapegoat verse and Moses. Lines 11-18: Sages define avonot as intentional, pesha'im as rebellious, chataot as unwitting, and object to confessing the unwitting last. Lines 18-24: so sinned, wrong, rebelled, with David, Solomon, Daniel. Lines 24-27: Moses' order is a request to make intentional sins like unwitting ones. Lines 28-31: Rabba bar Shmuel in Rav's name: halacha like the Sages; obvious, but Moses' verse might have favoured R. Meir. Lines 31-34: a man acted like R. Meir before Rabba and defended it from the Torah of Moses. Lines 34-42: baraita: 'and he shall atone' of the bull is atonement by words, not blood: from the (scape)goat, and from the bull's own verse, where it is not yet slaughtered. Lines 43-45: the second proof excludes learning from the inner goat, atoned by blood. Line 46: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "דברי ר' מאיר"
+   },
+   "problem": "The first order of confession is R. Meir's ('the words of R. Meir', and again on lines 30 to 34). The whole topic credits it to Shmuel, who gives no opinion here; the summary and topic tag correctly say R. Meir.",
+   "fix": "Replace 'Shmuel' with 'R. Meir' wherever the holder of the first opinion is named."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabba bar R. Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אמר רבה בר שמואל אמר רב"
+   },
+   "problem": "The one who reports Rav's ruling is Rabba bar Shmuel, not 'Rabba bar R. Meir'.",
+   "fix": "Rabba bar Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "יוסי הגלילי סבר השתא משמע"
+   },
+   "problem": "No later ruling appears in the Gemara or Rashi here; the lines leave the dispute undecided, and the topic's own resolution says so.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three explanations stand side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אביי אמר דכ\"ע לאו דנבילה"
+   },
+   "problem": "There are only two explanations of the dispute: the carcass prohibition (R. Yirmeya, continued) and Abaye's 'you shall leave'. The same topic elsewhere says two.",
+   "fix": "The two explanations stand side by side"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "והכא בתעזוב קא מיפלגי"
+   },
+   "problem": "Nothing on these lines concerns doubt or stringency; the passage is about a prohibition and the timing of 'you shall leave'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah says 'and he shall atone'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "הוא אומר וכפר ועדיין לא נשחט"
+   },
+   "problem": "'And he shall atone' is quoted from the verse (Leviticus 16), not from a Mishnah. The topic's display.whats correctly says 'the verse says'.",
+   "fix": "the verse says 'and he shall atone'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "וכפר בכפרת דברים הכתוב מדבר"
+   },
+   "problem": "The topic's lines derive the meaning of a verse and state no halachic ruling; 'the halacha follows' is the write-up's own addition.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the reading the baraita raises and accepts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "או אינו אלא כפרת דמים"
+   },
+   "problem": "The baraita raises atonement by blood only as an alternative and rejects it, concluding that the bull's atonement is by words.",
+   "fix": "Atonement by blood; the reading the baraita raises and rejects for 'and he shall atone' said of the bull."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "And he shall atone - what is stated regarding his own bull, 'and he shall atone for himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מעליא הוא ולוקין עליו ולאו דלקט"
+   },
+   "problem": "The helper English of Rashi 6 and Rashi 45 is exchanged. Line 6 says the prohibition is a full one and one is lashed for it; the English shown there belongs to line 45 (וכפר, said of his bull), and the reverse.",
+   "fix": "Rashi 6: 'is a full one - and one is lashed for it. And as for the prohibition of gleanings,'. Rashi 45: 'And he shall atone - what is stated regarding his own bull, 'and he shall atone for himself'."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'and he shall atone for the Sanctuary from the impurities of the children of Israel'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מעיקרא משמע והכי קאמר קרא"
+   },
+   "problem": "The helper English of Rashi 8 and Rashi 61 is exchanged. Line 8 says 'means from the outset, and this is what the verse says'; the English about the Sanctuary and the presentation of blood belongs to line 61.",
+   "fix": "Rashi 8: 'means from the outset, and this is what the verse says:'. Rashi 61: ''and he shall atone for the Sanctuary from the impurities of the children of Israel' - and that one is through the presentation of blood, since it is written after the presentation of the blood, and moreover it has no confession.'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "Treat their intentional sins as unintentional ones - and thus it means",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ולקי עליה דלא ניתק לעשה ואין עולה"
+   },
+   "problem": "The helper English of Rashi 29 and Rashi 38 is exchanged. Line 29 says he is lashed since it is not converted to a positive commandment and no burnt-offering comes; line 38 is the comment on making intentional sins like unwitting ones.",
+   "fix": "Rashi 29: 'and he is lashed for it, since it is not converted to a positive commandment, and no burnt-offering'. Rashi 38: 'Treat their intentional sins as unintentional ones - and thus it means'."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-036b-l01b].en",
+    "segments[yoma-036b-l01a].en"
+   ],
+   "severity": "S2",
+   "rule": "Added gloss that contradicts Rashi, P10",
+   "quote": "rather, it is a prohibition that after violation is transformed into a positive mitzva",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ומיהו על כרחך אין זה ניתק לעשה"
+   },
+   "problem": "The shown English explains R. Yosei HaGelili's view of the carcass prohibition as one transformed into a positive mitzva (and frames the dispute that way in the segment before). Rashi says it necessarily is not so transformed, since the carcass cannot be given after it is eaten; R. Yosei HaGelili exempts from lashes only because the positive command is written after it (Rashi 12 to 16). The write-up follows Rashi, so the screen disagrees with itself.",
+   "fix": "rather, since a positive command is written after it, one is not flogged for it, although it is not a prohibition transformed into a positive mitzva (Rashi)"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-036b-l18].en"
+   ],
+   "severity": "S3",
+   "rule": "Bold words that do not match the printed Hebrew",
+   "quote": "We have sinned, and we have done wrong, we have done evil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "חטאנו (והרשענו ומרדנו)"
+   },
+   "problem": "For Solomon the page prints 'we have done evil and we have rebelled' (in parentheses); the bold English follows the wording of I Kings 8:47 instead. The point, that 'we have sinned' comes first, is unaffected.",
+   "fix": "We have sinned, (and we have done evil, and we have rebelled)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 475,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Whether the related topics on 35b, 36a, 37a and 40b hold what their links imply: those topics are not in the packet.",
+  "The Hebrew letters against a printed Vilna page. Verse references were checked from memory only."
+ ]
+}

@@ -1,0 +1,927 @@
+{
+ "reviewId": "mc1-86a-d1",
+ "daf": "86a",
+ "pageReading": "Lines 1-12: the amud opens mid-sentence with 'except for lo tisa'; the Gemara answers lo tisa and all like it (Rashi: a full prohibition). Rabbi Yehuda (2-4): from lo tisa and below repentance atones, from it and above repentance suspends and Yom Kippur atones; same answer. Horeb baraita (5-8): 'and absolve' was said; lo tisa is excluded by 'will not absolve'; other prohibitions are absolved. Answer (8-12): tannaim differ; a baraita puts full prohibitions with karet and court death. Lines 12-17: Rabbi Elazar reconciles absolve and will not absolve: those who repent and those who do not. Lines 17-31: Rabbi Matya ben Charash asks Rabbi Elazar ben Azarya in Rome; he answers three, with repentance in each, lists them, and adds desecration of the Name, where all suspend and death cleanses. Lines 31-38: what is desecration of the Name: Rav (meat without paying at once), Abaye limits it to a place where they do not ask, Ravina on Mata Mechasya, Abaye's own practice with two partners, Rabbi Yochanan (four cubits without Torah and tefillin), Yitzchak of Rabbi Yannai's school, Rav Nachman bar Yitzchak. Lines 38-47: Abaye cites a baraita on 'and you shall love', the good and the bad student. Lines 47-53: Rabbi Chama bar Chanina: repentance brings healing; his contradiction, love against fear; Rav Yehuda's contradiction, love or fear against suffering (Rashi: children against servants); Rabbi Levi: repentance reaches the Throne of Glory. Line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page; also S2 rests on lines outside the topic",
+   "quote": "not sin-offering, not YK, not death alone, and not repentance alone",
+   "problem": "The whole display and learning block says desecration of the Name is beyond every atonement, persists even after death, and is repaired only by public Kiddush Hashem conduct. The page says death does cleanse it, and says so in the next topic (lines 28 to 31). This topic (lines 1 to 12) never mentions chilul Hashem, sin-offerings or public repair: it asks whether repentance alone atones for a full prohibition, or only for lighter ones, and what 'lo tisa' stands for.",
+   "fix": "Rewrite the block around the topic's own question: does repentance alone atone for a full prohibition; 'You shall not take' and all like it are excepted; the Horeb baraita differs; it is a dispute of tannaim.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "תולין ומיתה ממרקת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "persists even after repentance, YK, or death. The rupture is not only internal",
+   "problem": "Says the damage persists even after death and only sustained behavior repairs it, credited to 'The Gemara reasons'. The Gemara gives no such reasoning, and line 30 says death cleanses.",
+   "fix": "Remove; state the Gemara's actual move (the exception covers every full prohibition, then a tannaitic dispute).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "ומיתה ממרקת שנאמר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction; two parts of the screen contradict each other",
+   "quote": "it may refer only to that verse and things like it, not to every prohibition that warrants lashes",
+   "problem": "The Gemara's answer widens Rabbi Yehuda's phrase: 'lo tisa' means it and all like it, which Rashi explains as every full prohibition. The step says the answer excludes the ordinary full prohibitions, the opposite, and contradicts step 1.",
+   "fix": "The Gemara answers that here too 'You shall not take' means it and everything like it, that is, full prohibitions, so Rabbi Yehuda does not show that repentance alone atones for them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וכל דדמי ליה לא תעשה גמור"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "One Mishnah: repentance atones a positive mitzva",
+   "problem": "The source is introduced by detanya: it is a baraita, not a Mishnah.",
+   "fix": "One baraita: repentance atones for a positive mitzva ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנאי היא דתניא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Chilul Hashem is uniquely severe: Scripture states that God 'will not absolve'",
+   "problem": "The topic ends in an undecided tannaitic dispute and states no ruling. The field gives a derived statement about chilul Hashem, a subject these lines do not discuss.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנאי היא דתניא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 inexact detail",
+   "quote": "The Gemara rejects each proof",
+   "problem": "Only the first two sources are reinterpreted. The Horeb baraita is accepted as holding that repentance clears other prohibitions, and that is why the Gemara answers that it is a dispute of tannaim. The misconception also states the direction of the proofs backwards.",
+   "fix": "The Gemara explains the first two sources and, on the third, answers that tannaim dispute the point.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "Continuing the list of minor transgressions",
+   "problem": "Mentions the list begun on the previous amud outside a background item.",
+   "fix": "Say 'The amud opens mid-sentence with an exception'."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; lines outside the topic",
+   "quote": "The Gemara clarifies that bearing God's name in vain is not limited to liturgical misuse",
+   "problem": "Nothing in this topic defines 'bearing God's name in vain' or measures chilul Hashem by its effect on observers. The lines deal with 'absolve' and 'will not absolve' and with the categories of atonement. The hint, question, tension, move, anchor and takeaway are all put in the Gemara's mouth without source.",
+   "fix": "Rewrite around the topic: God absolves those who repent; Rabbi Elazar ben Azarya lists three categories, repentance with each, and desecration of the Name, which only death cleanses.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "שמעת ארבע חלוקי כפרה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "the Gemara details three ordinary categories",
+   "problem": "Speaker 'Gemara' on steps 3 and 4 (and 'the Gemara details' in whats) is wrong. The list of categories and the case of desecration of the Name are the continuation of Rabbi Elazar ben Azarya's reply to Rabbi Matya ben Charash; no new speaker begins until 'heichi damei' on line 31.",
+   "fix": "Speaker: Rabbi Elazar ben Azarya, on both steps; whats: 'and Rabbi Elazar ben Azarya details ...'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "אמר שלשה הן ותשובה עם כל אחד ואחד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "There are three categories of atonement, each requiring repentance",
+   "problem": "Given as a flat ruling with no source named. It is Rabbi Elazar ben Azarya's teaching, and its rule that a prohibition needs Yom Kippur is one side of the tannaitic dispute that the page left undecided at line 8.",
+   "fix": "Leave empty, or name it as Rabbi Elazar ben Azarya's teaching.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אבל מנקה שאר חייבי לאוין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "היכי דמי חילול השם אמר רב כגון אנא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "conclude that stealing is forbidden",
+   "problem": "Reversed: Rashi says the butcher learns from him to treat theft lightly.",
+   "fix": "and conclude that stealing is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ולמד ממני להיות מזלזל בגזל"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan limits Rav's case to a place where the butcher does not come to collect",
+   "problem": "Abaye makes this limitation, and Abaye is the one who paid two partners separately (lines 33 to 35). Rabbi Yochanan says neither.",
+   "fix": "Abaye, in speaker, label and text.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר אביי לא שנו אלא באתרא דלא תבעי"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye: for someone like him, walking four cubits without Torah or tefillin",
+   "problem": "Rabbi Yochanan says this, not Abaye. The quiz answer ('Abaye's walking without tefillin') repeats the error.",
+   "fix": "Rabbi Yochanan, in all three fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רבי יוחנן אמר כגון אנא דמסגינא ארבע אמות"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan cites a baraita on 'you shall love the Lord your God'",
+   "problem": "Abaye cites this baraita, not Rabbi Yochanan. The quiz question ('described by Rabbi Yochanan') repeats the error.",
+   "fix": "Abaye, in all three fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "אביי אמר כדתניא ואהבת"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "problem": "These words are the second half of the baraita that Abaye cites from line 38, not a statement of the Gemara.",
+   "fix": "Baraita (cited by Abaye)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אבל מי שקורא ושונה ומשמש"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "P5 inference put in the Gemara's mouth",
+   "quote": "The Gemara rules that for a Torah scholar, actions that are not technically prohibited",
+   "problem": "The Gemara gives examples and rules nothing about permitted acts or a separate standard for scholars. Several examples are not limited to scholars, and the closing case is actual dishonesty ('ein masao umatano be'emuna'). A general rule is made from cases and credited to the Gemara.",
+   "fix": "State the examples with their speakers and word any general lesson as the write-up's own inference.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "היכי דמי חילול השם אמר רב כגון אנא"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "chilul Hashem includes conduct that, even without violating halakha",
+   "problem": "No such ruling is stated. The write-up derives it from the amoraim's differing examples.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "היכי דמי חילול השם אמר רב כגון אנא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 incomplete link",
+   "quote": "yoma-086a-l33",
+   "problem": "The first half of the step (the limit to a place where they do not ask) stands on lines 32 to 33 in segment l31, but only l33 is linked.",
+   "fix": "Add a link to yoma-086a-l31, line 32.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.title",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "What circumstances cause a Torah scholar to desecrate God's name?",
+   "problem": "The Gemara asks generally what desecration of the Name is, not only for a scholar. Step 5 also drops the father from the 'woe' list and adds 'heavier burden' as its own inference.",
+   "fix": "What counts as desecrating God's name?"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[3].display.title",
+    "sugyot[3].display.hint",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].topicTags"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Hama bar Hanina: great repentance",
+   "problem": "Rabbi Levi says that repentance reaches the Throne of Glory. Rabbi Chama bar Chanina says it brings healing to the world. The display, learning and page summary credit Rabbi Levi's saying to Rabbi Chama and contradict the topic's own step 1.",
+   "fix": "Credit Rabbi Levi with the Throne saying and Rabbi Chama bar Chanina with the healing saying.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "אמר רבי לוי גדולה תשובה שמגעת עד כסא הכבוד"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[3].display.title",
+    "sugyot[3].display.hint",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].topicTags"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "great repentance (teshuva rabbah)",
+   "problem": "'Gedola teshuva' means 'great is repentance', praise of all repentance. The write-up reads it as a special grade, 'great repentance (teshuva rabbah)', a term not on the page, and builds the topic on it.",
+   "fix": "Great is repentance, for it reaches the Throne of Glory.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "גדולה תשובה שמגעת"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page concerns doubts or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "גדולה תשובה שמגעת עד כסא הכבוד"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "implying that even chilul Hashem can ultimately be addressed through deep, sincere repentance",
+   "problem": "Rabbi Levi says only that repentance reaches the Throne, with a verse. That it bypasses the atonement mechanisms, meets God face to face, or solves even chilul Hashem is added, and the last claim conflicts with lines 28 to 31.",
+   "fix": "Give the saying and its verse only; cover the two pairs of verses, which are most of the topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "אין לו כח בתשובה לתלות"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Yehuda resolves a parallel pair",
+   "problem": "The Hebrew names Rav Yehuda, the amora, not the tanna Rabbi Yehuda (who is cited on line 2 of this page).",
+   "fix": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "רב יהודה רמי כתיב"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi on the page",
+   "quote": "healing available to all (through suffering) versus to select individuals (through love or fear)",
+   "problem": "Rashi explains the contradiction as 'children' against 'I have mastered you' (servants): those who repent from love or fear are called children, those who repent only through suffering are called servants. The step gives a different contradiction (all against a few) and attaches each verse to the opposite answer.",
+   "fix": "Rav Yehuda: 'children' speaks of repentance from love or fear; 'I have mastered you' (servants, says Rashi) of repentance brought on by suffering.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     64
+    ],
+    "quote": "כאן מאהבה ומיראה קרויין בנים"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "is achieved by few; repentance from fear, or through suffering, still leaves the sin remembered but is available to everyone",
+   "problem": "The Gemara groups fear with love, against suffering. The answer groups fear with suffering and says it is open to everyone, which the page does not say and which also contradicts the topic's own step 1.",
+   "fix": "Repentance from love uproots the sin from its start; repentance from fear leaves a trace of it, like a healed blemish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "כאן מאהבה או מיראה כאן עי יסורין"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "repentance from fear or through suffering, where the sin is still remembered though forgiven",
+   "problem": "The contrast about the trace of the sin is only between love and fear. Suffering belongs to Rav Yehuda's separate pair, where Rashi's point is children against servants.",
+   "fix": "Drop 'or through suffering'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "כאן מאהבה כאן מיראה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "the three apparently conflicting verses about backsliding describe these three different qualities of repentance",
+   "problem": "The topic is aggadic and states no ruling. The sentence also merges two separate contradictions into 'three verses', names only two of its 'three qualities' and leaves out suffering, and ties the Throne especially to love, which Rabbi Levi does not say.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "כאן עי יסורין אמר רבי לוי גדולה תשובה"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 incomplete link",
+   "quote": "yoma-086a-l47",
+   "problem": "One link carries four teachings. The contradictions (l48, l50) and Rabbi Levi (l50, line 52) are not linked.",
+   "fix": "Split the step, or add links to yoma-086a-l48 and yoma-086a-l50."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].prerequisiteKnowledge",
+    "sugyot[0].topicTags",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].prerequisiteKnowledge",
+    "sugyot[2].topicTags",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].prerequisiteKnowledge",
+    "sugyot[3].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "S3 / P4",
+   "quote": "Understanding of Yom Kippur halachic framework",
+   "problem": "Scene items are cut mid word, background items are generic filler, and tags are display labels, not slugs. The hints of all topics are also statements, not questions.",
+   "fix": "Complete the scene items, give real background or none, and use slugs."
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the stringent mechanism applies to the lenient sin",
+   "problem": "Rashi says the light one goes with the light sin (and the severe with the severe). The English reverses it.",
+   "fix": "that requires suffering; and it stands to reason that the lighter [atonement] applies to the lighter [sin]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ומסתברא הקל לקלה"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in heaven is desecrated and His honor is diminished",
+   "problem": "The English belongs to Rashi line 51, not to this line.",
+   "fix": "'this iniquity shall be atoned for until you die' - we learn that there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "יכופר העון עד תמותון"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this sin shall be atoned before you die, we learn that there is",
+   "problem": "The English belongs to Rashi line 20, not to this line.",
+   "fix": "of Heaven is desecrated and His honor is diminished.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "שמים מתחלל וכבודו מתמעט"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a version that reads: it is written 'return to Me and I will return'",
+   "problem": "The English belongs to Rashi line 65, not to this line.",
+   "fix": "his deeds. 'is made beloved through you' - to your fellow.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "מתאהב על ידך לחבירך"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "his deeds. 'is made beloved through you' - to your fellow.",
+   "problem": "The English belongs to Rashi line 38, not to this line.",
+   "fix": "a version that reads: it is written 'return to Me and I will return'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "דגרסי כתיב שובו אלי ואשובה"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong actor",
+   "quote": "By the nations who were exiled among them",
+   "problem": "Reversed: Israel was exiled among the nations. The verse (Ezekiel 36:20) and Rashi line 50 ('could not save them from exile') show who was exiled. The English says the nations were exiled.",
+   "fix": "and how did they profane it? When the gentiles among whom they were exiled said of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "הנכרים שגלו ביניהן"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en",
+    "rashi[46].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 loose translation",
+   "quote": "what benefit was it to them",
+   "problem": "Rashi has 'what did they avail him? See the pious and the wise: evil has come upon them'. The English drops 'see' and turns 'him' into 'them'.",
+   "fix": "what did it avail him? / See the pious and the wise, evil has come",
+   "doubt": true
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 loose translation",
+   "quote": "that I have weakened in my studies",
+   "problem": "Can be read as slackening in study. Rashi means physical weakness that came from his study, which is why he walks without it.",
+   "fix": "that I have become weak through my study",
+   "doubt": true
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added word",
+   "quote": "He will not clear the guilty",
+   "problem": "'the guilty' is not in Rashi's quotation, and 'is also excluded' in line 2 is an unbracketed addition.",
+   "fix": "'He will not clear'; 'similar to it - a full prohibition.'"
+  },
+  {
+   "id": "F41",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[58].links",
+    "rashi[57].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-086a-l50",
+   "problem": "This comment explains 'here from love' in Rabbi Chama bar Chanina's answer (love against fear, the sin uprooted), which stands in segment l48. It precedes Rashi's comment on Rav Yehuda's 'it is written, return children', which opens l50. Line 58 is shown only under l50, and line 57 is also shown there.",
+   "fix": "Link both 57 and 58 to yoma-086a-l48 only.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "כאן מאהבה השב מאהבה נעקר עונו מתחלתו"
+   }
+  },
+  {
+   "id": "F42",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[38].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 link detail",
+   "quote": "yoma-086a-l38",
+   "problem": "The line's first word ends the comment on 'shra leih mareih', which is in l35; only l38 is linked.",
+   "fix": "Add yoma-086a-l35.",
+   "doubt": true
+  },
+  {
+   "id": "F43",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l50].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Yehuda raised a contradiction",
+   "problem": "The Hebrew names Rav Yehuda, not Rabbi Yehuda.",
+   "fix": "Rav Yehuda raised a contradiction",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-086a-l50",
+    "quote": "רַב יְהוּדָה רָמֵי"
+   }
+  },
+  {
+   "id": "F44",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 gloss contradicts Rashi",
+   "quote": "implying that repentance is available only to certain individuals",
+   "problem": "The gloss makes the contradiction 'everyone' against 'a few' and assigns love or fear to the 'one from a city' verse and suffering to the 'children' verse. Rashi explains children against servants, with love or fear for 'children' and suffering for 'I have mastered you'.",
+   "fix": "Gloss by Rashi: the first verse calls them children (repentance from love or fear); the second calls them servants (repentance through suffering).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     64
+    ],
+    "quote": "אלמא עבדים מיקרו"
+   }
+  },
+  {
+   "id": "F45",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l33].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "to see whether he received his change",
+   "problem": "Rashi explains the accounting as the partners giving him meat to match the money they took. Nothing on the page speaks of change.",
+   "fix": "and make the accounting, and they would give him meat for what they had taken",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "וחוזרין ונותנין לו בשר כנגד מה שנטלו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F46",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 verse number",
+   "quote": "(Exodus 20:6)",
+   "problem": "The same verse is cited as Exodus 20:7 in the first segment. Also 'the verses states' is a typo.",
+   "fix": "(Exodus 20:7)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 226,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse wording and chapter and verse numbers were checked from memory, not against a Bible text, since no other source may be opened.",
+  "The Hebrew letters were not compared with a printed Vilna page.",
+  "Rashi's second version (entries 64 to 67) is hard to parse; its English was checked word by word, not for the intended reading."
+ ]
+}

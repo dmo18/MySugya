@@ -1,0 +1,349 @@
+{
+ "reviewId": "mc1-49b-c2",
+ "daf": "49b",
+ "pageReading": "Lines 1-6: how he handles the ladle (fingertips, some say teeth; thumb up to between the elbows; back into the handfuls; heaps so smoke is slow, some say scatters so it is quick); line 6-7 'this is the difficult service'. Lines 7-10: Gemara objects with melika and kemitza, revises to one of the difficult services, learns he scoops twice. Lines 11-13: dilemma whether another may enter with the blood after he slaughtered and died. Lines 13-16: R. Chanina and R. Ami: not the blood; Reish Lakish and R. Yitzchak: even the blood. Lines 16-18: R. Ami objects to R. Yitzchak Nappacha from Pesach withdrawal until slaughter; answered by 'mihyot miseh'. Lines 18-20: Mar Zutra objects from redemption not with a slaughtered animal; answered by 'seh' 'seh' from Pesach. Lines 20-22: objections male/unblemished/yearling, answered by tifdeh tifdeh; then all of them? answered: what would 'seh' do. Line 23: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak and Rabbi Ami say not its blood; Reish Lakish and Rabbi Chanina say even its blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "Rabbi Chanina and Rabbi Ami say not its blood; Reish Lakish and Rabbi Yitzchak say even its blood. Chanina and Yitzchak are swapped.",
+   "fix": "Rabbi Chanina and Rabbi Ami say not its blood; Reish Lakish and Rabbi Yitzchak say even its blood"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak and Rabbi Ami; Reish Lakish and Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "The speaker pairing puts Yitzchak with Ami and Chanina with Reish Lakish, the reverse of the Gemara.",
+   "fix": "Rabbi Chanina and Rabbi Ami; Reish Lakish and Rabbi Yitzchak"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak: 'with a bull', and not with the blood of the bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "Yitzchak says even its blood; the same step also gives Chanina as 'even', but Chanina says not its blood.",
+   "fix": "Rabbi Chanina: not with the blood. Reish Lakish: even with the blood. Rabbi Ami: not with the blood. Rabbi Yitzchak: even with the blood."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "not with its blood (Rabbi Yitzchak, Rabbi Ami) and even with its blood (Reish Lakish, Rabbi Chanina)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "Chanina and Yitzchak are swapped.",
+   "fix": "not with its blood (Rabbi Chanina, Rabbi Ami) and even with its blood (Reish Lakish, Rabbi Yitzchak)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak and Rabbi Ami: not with the blood of the bull. Reish Lakish and Rabbi Chanina: even with the blood of the bull.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "The quiz answer swaps Chanina and Yitzchak.",
+   "fix": "Rabbi Chanina and Rabbi Ami: not with the blood. Reish Lakish and Rabbi Yitzchak: even with the blood."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "It is Rabbi Ami who says the same as Rabbi Yitzchak.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "Rabbi Ami holds the opposite of Rabbi Yitzchak; Reish Lakish agrees with Yitzchak (even its blood), so the 'misconception' and its correction are both wrong.",
+   "fix": "Replace with: Reish Lakish agrees with Rabbi Yitzchak (even its blood); Rabbi Ami agrees with Rabbi Chanina (not its blood)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ami objected to Rabbi Chanina Nappacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "איתיביה רבי אמי לרבי יצחק"
+   },
+   "problem": "The objection is addressed to Rabbi Yitzchak Nappacha, not Rabbi Chanina.",
+   "fix": "Rabbi Ami objected to Rabbi Yitzchak Nappacha"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three 'some say' views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ויש אומרים בשיניו"
+   },
+   "problem": "There are only two 'some say' views (teeth, line 2; scattering, line 5).",
+   "fix": "The two 'some say' views"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the act described is the second scooping, the one inside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "חפינה שניה שבפנים"
+   },
+   "problem": "Rashi, not the Gemara, identifies the act as the second scooping inside.",
+   "fix": "Rashi explains that the act described is the second scooping, the one inside"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "שמע מינה חופן וחוזר וחופן"
+   },
+   "problem": "Neither the page nor Rashi says anything about a Rambam ruling; in the second topic there is not even a single view to rule for, as the dispute is left open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "The dispute is unresolved on this amud, so finalRuling must be empty; the text claims a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and a ewe, even though from both its parents it has the status of a sheep.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "הגחלים: נימנין. על הפסח מי"
+   },
+   "problem": "The English belongs to another line (rashi 18); this line says the coals, then 'They register' for the Paschal offering.",
+   "fix": "the coals. 'They register' - for the Paschal offering, whoever"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the coals. 'They register' - for the Paschal offering, whoever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ורחל ואע\"ג דמשני צדדיו הוא שה"
+   },
+   "problem": "The English belongs to rashi 7; this line says 'and a ewe, although from both sides it is a sheep'.",
+   "fix": "and a ewe, even though from both its parents it has the status of a sheep."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "- with a slaughtered sheep. 'Nor with a mixed-breed animal' - the offspring of a goat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "שרוצה לימשך עד שישחט"
+   },
+   "problem": "The English belongs to rashi 17; this line says whoever wishes to withdraw, until it is slaughtered.",
+   "fix": "wishes to withdraw, until it is slaughtered. 'And if it is so'"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "wishes to withdraw, until it is slaughtered. 'And if it is so'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בשה שחוטה: ולא בכלאים"
+   },
+   "problem": "The English belongs to rashi 9; this line says with a slaughtered sheep, nor with a mixed breed, from a goat.",
+   "fix": "- with a slaughtered sheep. 'Nor with a mixed-breed animal' - the offspring of a goat"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'Nor with a koy' - [the offspring] of a he-goat and a doe.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דלאחר שחיטה נמי קרינן ביה על"
+   },
+   "problem": "The English belongs to rashi 19; this line says that after slaughter too we still call it 'for'.",
+   "fix": "that after slaughter too we still apply to it 'for"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that after slaughter too we still apply to it 'for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ולא בכוי. דתיש וצביי'"
+   },
+   "problem": "The English belongs to rashi 10; this line explains koy as from a he-goat and a doe.",
+   "fix": "'Nor with a koy' - [the offspring] of a he-goat and a doe. It teaches, in any case, 'and not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 21,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Exodus verse numbers in the shown English were checked from memory only"
+ ]
+}

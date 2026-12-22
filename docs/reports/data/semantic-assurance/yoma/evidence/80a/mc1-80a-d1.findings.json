@@ -1,0 +1,945 @@
+{
+ "reviewId": "mc1-80a-d1",
+ "daf": "80a",
+ "pageReading": "Lines 1-3: continuing a baraita of Rabbi (named at the foot of 79b): all measures are an olive-bulk except food impurity, where the verse changed its wording and the Sages changed the measure; the proof is Yom Kippur. 3-5: the Gemara explains the Yom Kippur change: 'shall not be afflicted', and a date-bulk. 5-7: why is Yom Kippur needed as proof? From impurity alone I would say that is the verse's ordinary style. 7-11: source of the egg-bulk for food impurity: R. Abbahu in R. Elazar's name, food that comes from food, a chicken's egg; a kid lacks slaughter, a ben pekua needs cutting. 12-14: bar yokhani's egg is rejected by 'grasped many'; a tiny bird's egg is left unanswered. 14-17: R. Abbahu's own reading: food eaten at one time; the throat holds no more than a chicken's egg. 17-20: R. Elazar: one who eats forbidden fat nowadays writes down the amount, lest another court increase the measures. 20-24: not that a small olive would obligate, since only one who repents from his knowledge brings an offering. 24-25: rather, no offering until a large olive. 25-28: on the first idea, 'increase' means more offerings. 28-31: R. Yochanan: measures of punishments are halacha to Moses from Sinai. 31-36: a baraita says the same; others say the court of Jabez instituted them; they were forgotten and reestablished. 36-40: Rav Yehuda in Shmuel's name: not literally a cheekful, but what looks like it when moved to one side; the Mishnah is read 'like a cheekful'. 40-43: objection from a baraita: Beit Shammai a quarter-log, Beit Hillel a cheekful, R. Yehuda for R. Eliezer like a cheekful, R. Yehuda ben Beteira a gulp. 43-46: Beit Hillel is also read by appearance; the difference from R. Eliezer is a tight cheekful. 46-47: Rav Hoshaya: then this is a Beit Shammai leniency and a Beit Hillel stringency; 'he said to him', cut off. 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "חוץ מטומאת אוכלין ששינה הכתוב במשמען"
+   },
+   "problem": "Nothing on these lines concerns doubt or stringency; the lines only deal with measures and changed wording.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "pure foods and Yom Kippur carry larger measures",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חוץ מטומאת אוכלין"
+   },
+   "problem": "The exception is the impurity of foods, not pure foods.",
+   "fix": "the impurity of foods and Yom Kippur carry larger measures"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "The Yom Kippur case establishes the general rule that whenever a verse deviates from standard language, it implies a corresponding change in the halacha.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     22
+    ],
+    "quote": "את ששינו בטומאה נמי משום טעמא דשינה הכתוב"
+   },
+   "problem": "The Gemara says only that without Yom Kippur one would call the impurity wording ordinary style. Rashi says Yom Kippur shows that the impurity measure too was changed because of the wording. No rule for every deviating verse is stated.",
+   "fix": "Yom Kippur, where the wording clearly changed and the Sages changed the measure, shows that the impurity measure was also changed because of the verse's wording.",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כל השיעורין כולן בכזית"
+   },
+   "problem": "The amud opens inside a baraita statement whose speaker is Rabbi, named at the foot of 79b (context: תניא רבי אומר). The step should carry the continued speaker.",
+   "fix": "Rabbi, in a baraita (continued from 79b)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 ruling not named as its source's",
+   "quote": "The default Torah measure for eating prohibitions is an olive-bulk",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כל השיעורין כולן בכזית"
+   },
+   "problem": "The ruling is given without saying it is the baraita's, and it drops the baraita's other exception, food impurity.",
+   "fix": "The baraita rules that all the measures are an olive-bulk except food impurity; for Yom Kippur the measure is a large date."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Elazar in the name of Rabbi Abbahu ... Rabbi Elazar gives his own derivation ... Rabbi Abbahu rules that one who unwittingly ate forbidden fat ... why Rabbi Abbahu said ... Rabbi Elazar's independent physical criterion ... Rabbi Elazar's accepted basis ... follows Rabbi Elazar's criterion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     18
+    ],
+    "quote": "רבי אבהו דידיה אמר מכל האוכל אשר יאכל"
+   },
+   "problem": "The sages are exchanged. Rabbi Abbahu said the first derivation in Rabbi Elazar's name (line 8), the throat derivation is Rabbi Abbahu's own (line 14), and the forbidden-fat statement with its word 'increase' is Rabbi Elazar's (lines 17 to 20).",
+   "fix": "Exchange the names: Rabbi Abbahu in the name of Rabbi Elazar; Rabbi Abbahu's own derivation and criterion; Rabbi Elazar rules on the fat and said 'increase'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "since such measures are a Sinaitic tradition ... once such measures are grounded in oral Sinaitic tradition ... so a forgotten fat-amount matters ... since such measures are themselves an ancient Sinaitic tradition ... which is exactly why one who ate a borderline amount of something forbidden should record it precisely",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "שמא יבא בית דין אחר וירבה בשיעורין"
+   },
+   "problem": "Rabbi Elazar's reason for recording the amount is that another court may come and increase the measures. The Sinai tradition is a separate statement by Rabbi Yochanan (line 28); the page never makes it the reason for recording.",
+   "fix": "State the two separately: record the amount because a later court may change the measure; separately, Rabbi Yochanan says the measures for punishments are halacha to Moses from Sinai."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].finalRuling",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 scope widened beyond the page",
+   "quote": "Precise Torah measures like the egg-bulk for food-impurity are not simply read off a verse ... Measures like this trace to Sinai ... the halachic measures themselves are treated as an ancient Sinaitic tradition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "שיעורים של עונשין הלכה למשה מסיני"
+   },
+   "problem": "The Gemara limits the Sinai statement to measures of punishments. The egg-bulk for food impurity is not a punishment measure, and on this page it is derived from a verse and the Sages' estimate.",
+   "fix": "Limit the Sinai claim to the measures that determine liability for punishments and do not apply it to the egg-bulk."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 derivation presented as successful; same-screen contradiction",
+   "quote": "until only a chicken's egg survives as the measure for a food's impurity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     16
+    ],
+    "quote": "ואימא ביעתא דציפורתא דזוטר טובא"
+   },
+   "problem": "The 'food from food' reading does not end with only the chicken's egg left: the tiny bird's egg challenge gets no answer, and Rabbi Abbahu gives a different derivation (food eaten at one time). The learningBlocker and step 2 of this topic say so, so the screen contradicts itself.",
+   "fix": "The first reading is left open by the tiny bird's egg; Rabbi Abbahu's own reading, food eaten at one time, with the Sages' estimate of the throat, gives the chicken's egg."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts the Gemara's answer",
+   "quote": "it could not exclude a tiny or giant egg",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "תפסת מרובה לא תפסת"
+   },
+   "problem": "The giant bar yokhani egg was excluded, by 'if you grasped many you did not grasp'. Only the tiny bird's egg was left unanswered.",
+   "fix": "it could not exclude a tiny bird's egg"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "reestablished by the prophets ... later forgotten and restored by the prophets ... the court of Jabez and the prophets reestablished them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "אלא שכחום וחזרו ויסדום"
+   },
+   "problem": "The Hebrew does not say prophets restored the measures. The restoring answers the view that the court of Jabez instituted them; the prophet is mentioned only as one who may not introduce anything new.",
+   "fix": "they were forgotten and then reestablished (by the court of Jabez, on the view of the 'others')",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P8 and P15 (speaker label contradicts the step's own text)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "א\"ר יוחנן שיעורין"
+   },
+   "problem": "These steps are statements of named sages or a baraita, not of the Gemara: Rabbi Abbahu in Rabbi Elazar's name (8), Rabbi Abbahu (14), Rabbi Elazar (17), Rabbi Yochanan (28), a baraita (31).",
+   "fix": "Name the speaker of each step.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "wording of a quotation",
+   "quote": "'food which may be eaten, food that comes from food'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אוכל הבא מחמת אוכל"
+   },
+   "problem": "'Food that comes from food' is the sage's exposition, not part of the verse's doubled phrase, but both stand inside one quotation.",
+   "fix": "the doubled phrase 'food which may be eaten', read as food that comes from food"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "imprecise contrast",
+   "quote": "independent physical criterion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "אוכל שאתה אוכלו בבת אחת"
+   },
+   "problem": "The throat criterion is not independent of the verse; it is a second reading of the same verse combined with the Sages' estimate.",
+   "fix": "a second reading of the same verse, food eaten at one time, with the Sages' estimate of the throat"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     39
+    ],
+    "quote": "לא מלא לוגמיו ממש"
+   },
+   "problem": "The page says nothing about the Rambam or later rulings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason credited to the Gemara",
+   "quote": "The Gemara derives that 'affliction' by thirst is subjective ... thirst is personal: what relieves one person may not relieve another ... the prohibition targets the relief of thirst-affliction, which is subjective ... calibrated to subjective relief ... YK drinking liability follows the individual",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     39
+    ],
+    "quote": "אלא כל שאילו יסלקנו לצד אחד ויראה כמלא לוגמיו"
+   },
+   "problem": "No line of this amud derives the cheekful or gives a reason for it, and nothing here speaks of thirst, relief or differences between people. The amud only defines the cheekful by appearance and compares the Tannaim.",
+   "fix": "Rebuild these fields on the page: Shmuel's appearance definition, the baraita challenge, the tight cheekful distinction and Rav Hoshaya's objection."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 claims a derivation the page lacks",
+   "quote": "how it is derived ... The Gemara derives and explains this unusual measure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     39
+    ],
+    "quote": "אמר רב יהודה אמר שמואל לא מלא לוגמיו ממש"
+   },
+   "problem": "The amud never derives the cheekful measure; it explains what a cheekful means and tests that against a baraita.",
+   "fix": "what it means, and how Beit Hillel and Rabbi Eliezer differ"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three literally full cheeks ... it looks like three cheeks full ... Beit Hillel three cheeks full ... the appearance of three cheeks full ... three literally stuffed cheeks ... not three cheeks crammed full",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "לא מלא לוגמיו ממש אלא כל שאילו יסלקנו לצד אחד"
+   },
+   "problem": "Lugmav is a person's two cheeks; liquid pushed to one side implies two sides. No 'three' stands in the Hebrew, and the English shown says two.",
+   "fix": "Replace 'three' with 'two' throughout."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah seems to require an actual cheekful",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     43
+    ],
+    "quote": "מיתיבי כמה ישתה ויהא חייב"
+   },
+   "problem": "The objection is from a baraita; the Gemara then asks whether it is any better than our Mishnah (line 43). The step's own text says baraita.",
+   "fix": "A baraita seems to require an actual cheekful"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the larger and stricter measure, an unusual case of Beit Shammai being stringent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מקולי ב\"ש ומחומרי ב\"ה"
+   },
+   "problem": "Rav Hoshaya says this would be a leniency of Beit Shammai and a stringency of Beit Hillel. A larger measure for liability is more lenient.",
+   "fix": "the larger and more lenient measure, an unusual case of Beit Shammai being lenient"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Beit Hillel holds one exempt only for a full cheekful",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "לבית הלל בעינן כדי שיסלקנו לצד אחד ויראה כמלא לוגמיו בריוח"
+   },
+   "problem": "Beit Hillel makes one liable, not exempt, only for a full cheekful.",
+   "fix": "Beit Hillel holds one liable only for a full cheekful"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "How do the Sages distinguish Beit Hillel's measure from Rabbi Eliezer's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "איכא בינייהו מלא לוגמיו דחוק"
+   },
+   "problem": "The distinction is the anonymous Gemara's, not a statement of the Sages. Step 3 credits the Gemara.",
+   "fix": "How does the Gemara distinguish Beit Hillel's measure from Rabbi Eliezer's"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Within this appearance-based reading, Beit Hillel requires a full cheek's-worth appearance, while Rabbi Eliezer's stricter view is already satisfied by a slightly lesser 'paltry' cheekful.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מתקיף לה רב הושעיא אם כן"
+   },
+   "problem": "A bottom line may not hold an undecided dispute or a discussion that is cut off on this amud. The field itself says the objection is not resolved here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P8 and P15 (speaker label contradicts the step's own text)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "מתקיף לה רב הושעיא"
+   },
+   "problem": "The first step is Rav Yehuda in Shmuel's name (lines 36 and 37) and the last is Rav Hoshaya's objection; both are labelled Gemara.",
+   "fix": "Rav Yehuda in the name of Shmuel; Rav Hoshaya",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P13",
+   "quote": "the answer continues on the next page ... is answered only on the next page",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר ליה"
+   },
+   "problem": "The page shows only that a reply opens ('he said to him'); that it answers the objection is seen on the next amud.",
+   "fix": "a reply begins ('he said to him') and is cut off at the end of the page"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "hint is not a question",
+   "quote": "The drinking measure for YK liability is a cheekful (male'o lugmav), not a standard liquid measure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לא מלא לוגמיו ממש"
+   },
+   "problem": "The hint is a statement, not a question.",
+   "fix": "Does 'a cheekful' mean a mouth literally full, or only an amount that looks full when moved to one side?"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].topicTags[2]",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "male'o lugmav",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-080a-l36",
+    "quote": "מְלֹא לוּגְמָיו"
+   },
+   "problem": "The pointed text reads melo lugmav (the fullness of his cheeks), not male'o.",
+   "fix": "melo lugmav"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].prerequisiteKnowledge[1]",
+    "sugyot[2].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 and stock wording",
+   "quote": "Background knowledge of drinking measure context",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "השותה מלא לוגמיו"
+   },
+   "problem": "The background items are stock phrases that tell the learner nothing, and several tags are display labels, not slugs.",
+   "fix": "Name the needed background (the Mishnah's liability for drinking a cheekful on Yom Kippur; what a quarter-log is) and use slug tags."
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong actor (active given as passive)",
+   "quote": "is it written 'which shall be eaten.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ולא כתיב אשר תאכל"
+   },
+   "problem": "The subject is the soul (person) of Leviticus 23:29: the verse says 'which shall not be afflicted' and not 'which shall eat'. The English makes the person the thing eaten.",
+   "fix": "is it written 'which shall eat.' 'What is the proof' - why"
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "'said, etc.' - he interpreted the implication of the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "מהאי מה פורש ביום הכפורים"
+   },
+   "problem": "This is the English of Rashi line 35, not of this line.",
+   "fix": "than that; what is explicit regarding Yom Kippur"
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "than that; what is explicit regarding Yom Kippur",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "פירש במשמעו של מקרא"
+   },
+   "problem": "This is the English of Rashi line 7. The line says that Rabbi Abbahu interpreted the implication of the verse.",
+   "fix": "'said, etc.' - he interpreted the implication of the verse"
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "he is Otniel ben Kenaz. 'how much shall he drink' - he raises the difficulty from Beit Hillel's view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "עשה אבל בשגגה עשה ואשם"
+   },
+   "problem": "This is the English of Rashi line 62.",
+   "fix": "done it, but he did it in error and is liable. 'rather'"
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "done it, but he did it in error and is liable. 'rather'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "הוא עתניאל בן קנז כמה ישתה"
+   },
+   "problem": "This is the English of Rashi line 54.",
+   "fix": "he is Otniel ben Kenaz. 'how much shall he drink' - he raises the difficulty from Beit Hillel's view. This is the correct reading: 'the difference between them is a tight cheekful.' For Beit Hillel we require"
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that for Beit Hillel he is exempt with enough",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "דלבית הלל מיחייב בכדי"
+   },
+   "problem": "מיחייב means liable, not exempt.",
+   "fix": "that for Beit Hillel he is liable with enough"
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "the Sages' measure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שינו חכמים בשיעורן"
+   },
+   "problem": "The Sages are the subject of 'changed'; the line opens 'the Sages, their measure', not a possessive.",
+   "fix": "the Sages [changed] their measure; there is proof from Yom Kippur, that also in it the Sages changed"
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "is stronger evidence than had it not been explicit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     10
+    ],
+    "quote": "הוא יותר משלא פירשו התם"
+   },
+   "problem": "Rashi asks what is made more explicit about Yom Kippur than what they left unexplained there, regarding impurity. The English turns this into a hypothetical and adds 'evidence'.",
+   "fix": "the text changed, more than what they did not explain",
+   "doubt": true
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "there is no need to object to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "ואין להשיב עליו"
+   },
+   "problem": "The phrase means there is no refutation of it, unlike the first derivation, not that objecting is unnecessary.",
+   "fix": "and it cannot be refuted",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "bringing non-sacred food",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "ונמצא מביא חולין לעזרה"
+   },
+   "problem": "Chullin here is an unconsecrated animal brought as an offering, not food.",
+   "fix": "bringing a non-sacred animal"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[53].links",
+    "rashi[52].links",
+    "rashi[54].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown away from the Gemara words it explains",
+   "quote": "yoma-080a-l23",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     54
+    ],
+    "quote": "אשר לא תעשינה משמע שאילו ידע לא עשה"
+   },
+   "problem": "This comment's opening words, 'which shall not be done', stand in the verse quoted in segment l20 (Vilna lines 21 and 22). The lines are linked to l23, which does not contain the verse, and none is linked to l20.",
+   "fix": "Link line 53 to yoma-080a-l20, and add l20 to lines 52 and 54.",
+   "doubt": true
+  },
+  {
+   "id": "F40",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[30].links"
+   ],
+   "severity": "S3",
+   "rule": "missing second link",
+   "quote": "yoma-080a-l12",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "קורעו ומוציא את דמו"
+   },
+   "problem": "The first half of the line finishes the comment on 'requires cutting' in segment l07; only the second half explains bar yokhani in l12.",
+   "fix": "Link to yoma-080a-l07 and yoma-080a-l12."
+  },
+  {
+   "id": "F41",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-080a-l36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda said",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-080a-l36",
+    "quote": "אָמַר רַב\nיְהוּדָה אָמַר שְׁמוּאֵל"
+   },
+   "problem": "The Hebrew names Rav Yehuda, Shmuel's student, not the tanna Rabbi Yehuda, who is quoted in the baraita a few lines later.",
+   "fix": "Rav Yehuda said"
+  },
+  {
+   "id": "F42",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-080a-l20].en",
+    "segments[yoma-080a-l23].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicts Rashi",
+   "quote": "he would not be liable to bring a guilt-offering ... It was said with regard to guilt-offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "אל יכתוב מחוייבני חטאת"
+   },
+   "problem": "The offering for unwittingly eating forbidden fat, and the subject of Leviticus 4:27, is a sin-offering, as Rashi says here. The glosses call it a guilt-offering.",
+   "fix": "sin-offering in each place"
+  },
+  {
+   "id": "F43",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-080a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss wider than Rashi",
+   "quote": "whenever a verse deviates from the usual language, it implies a change in the halakha as well",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     22
+    ],
+    "quote": "את ששינו בטומאה נמי משום טעמא דשינה הכתוב"
+   },
+   "problem": "The gloss states a general rule for all verses; Rashi says only that Yom Kippur shows the reason for the impurity measure.",
+   "fix": "the verse pertaining to Yom Kippur shows that the impurity measure too was changed because of the verse's wording",
+   "doubt": true
+  },
+  {
+   "id": "F44",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-080a-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "subsequently the prophets",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "אלא שכחום וחזרו ויסדום"
+   },
+   "problem": "The Hebrew does not name who reestablished the measures; the view being explained credits the court of Jabez.",
+   "fix": "and they were later reestablished",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 193,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse and Talmud cross-references were checked from memory only, since no outside source may be opened"
+ ]
+}

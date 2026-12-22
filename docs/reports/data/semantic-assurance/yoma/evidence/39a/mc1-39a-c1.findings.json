@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-39a-c1",
+ "daf": "39a",
+ "pageReading": "Lines 1-3: end of the school of Rabbi Yishmael's parable begun on 38b: the seller lets the naphtha buyer measure alone and asks the balsam buyer to wait so both are perfumed. 3-6: school of Rabbi Yishmael: sin dulls the heart, read ve-nitamtem. 6-10: Sages: a little self-made impurity brings much, below and above, this world and the next. 10-12: the same for holiness. 13: Hadran. 14-19 Mishnah: he snatches two lots; deputy at right, head of the father's house at left, each tells him to raise the hand with the lot for the Name; he places them and says 'to the Lord, a sin-offering'; Rabbi Yishmael: only 'to the Lord'; they answer Barukh Shem. 19-20 Gemara: why snatch? So he not aim and take. 20-21 Rava: urn of wood, unconsecrated, holding two hands. 21-24 Ravina: why not consecrate? It would be a wooden service vessel; silver or gold? The Torah spares Israel's money. 24-27: Mishnah is not like Rabbi Yehuda in the name of Rabbi Eliezer: deputy and High Priest both put in a hand; if it comes up in the deputy's right, the head of the father's house says 'speak your word'. 27-28: not the deputy, since the High Priest would be disheartened. 28-29: is the deputy's right better than the High Priest's left, or equal. 29-32: the disputing tanna is Rabbi Chanina, deputy of the priests: the deputy is there to replace a disqualified High Priest. 32-42 baraita: forty years of Shimon HaTzaddik (lot in right, strip white, western lamp lit, altar fire strong with only two logs added, blessing in omer, two loaves, showbread); from then on the first four only sometimes, and a curse in the breads, bean-sized shares, modest withdraw, gluttons take. 42: one who took his fellow's share was called 'son of', cut off; 43 is the catchword. No halachic decision anywhere.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[18].label",
+    "sugyot[0].argumentFlow[18].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina said: the urn was of wood ... Rava, deputy of the priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     31
+    ],
+    "quote": "אמר רבא קלפי של עץ היתה"
+   },
+   "problem": "Two sages are exchanged through the whole topic. Rava describes the urn (line 20); the deputy of the priests who disagrees with Rabbi Yehuda is Rabbi Chanina (line 30, רבי חנינא סגן הכהנים). The page summary and page glossary have it right, so the screen also contradicts itself.",
+   "fix": "Rava describes the urn in every field; the tanna is Rabbi Chanina, deputy of the priests, in every field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and do not make yourselves pure with them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ולא תטמאו בהם"
+   },
+   "problem": "The verse forbids making oneself impure, not pure.",
+   "fix": "'and do not make yourselves impure with them, and you will become impure through them'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who comes to become impure is helped",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הבא ליטהר מסייעין אותו"
+   },
+   "problem": "Rashi says that one who comes to become pure is helped; the write-up says impure.",
+   "fix": "Rashi: one who comes to become pure is helped."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "baraita: drawing the two lots",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     19
+    ],
+    "quote": "טרף בקלפי והעלה שני גורלות"
+   },
+   "problem": "These lines are the opening Mishnah of the new chapter, after the Hadran and before the Gemara mark on line 19, not a baraita. The step text and source type say Mishnah.",
+   "fix": "Mishnah: drawing the two lots"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same things are described in three periods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מכאן ואילך"
+   },
+   "problem": "The teaching has two periods only: the forty years of Shimon HaTzaddik, and from then onward.",
+   "fix": "The same things are described in two periods"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].quizSeeds[2].question",
+    "sugyot[1].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three loaves ... three logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     39
+    ],
+    "quote": "משני גזירי עצים"
+   },
+   "problem": "The Hebrew has two logs (line 36, שני גזירי עצים) and the two loaves (line 39, ובשתי הלחם). The topic says three for both throughout, against the page summary and the shown English.",
+   "fix": "two loaves and two logs in every field"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "יש אוכלו ושבע ויש אוכלו ומותיר"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, speaks of doubts or of a rule of stringency. The lines report a blessing in the priests' shares.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "תנו רבנן ארבעים שנה ששמש שמעון הצדיק"
+   },
+   "problem": "The topic is a narrative report with no ruling, and its last sentence is cut off on this amud. The field presents the write-up's own takeaway as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "They make him pure greatly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מטמאין אותו הרבה"
+   },
+   "problem": "The lemma says they make him impure greatly. The rest of the line says he is left to become impure.",
+   "fix": "They make him impure greatly"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "this testimony? The western lamp, into which he would pour oil ... turn white on its own, and this was a sign that the Holy One, Blessed be He, had forgiven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מלבין מאיליו והוא סימן"
+   },
+   "problem": "The English of entries 39 and 50 is exchanged. Entry 39 is about the strip turning white by itself; entry 50 (עדות זה נר מערבי) is about the western lamp and its oil.",
+   "fix": "39: turn white on its own, and this was a sign that the Holy One, Blessed be He, had forgiven. 50: this testimony? The western lamp, into which he would pour oil"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "of the testimony.' And we say in tractate Shabbat (22b): ... lamps had gone out; and even though the evening kindling would begin from it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "כל הנרות ואע\"פ שממנו מתחיל"
+   },
+   "problem": "The English of entries 43 and 47 is exchanged. Entry 43 says the lamps had gone out though the kindling began from this one; entry 47 (העדות ואמרינן במסכת שבת) ends the verse and cites Shabbat.",
+   "fix": "43: lamps had gone out; and even though the evening kindling would begin from it, 47: of the testimony.' And we say in tractate Shabbat (22b):"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-039a-l14].en",
+    "segments[yoma-039a-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "P10, shown English against Rashi",
+   "quote": "would mix ... mixed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "פתאום בטריפה ובחטיפה"
+   },
+   "problem": "The shown English renders טרף as mixing the lots in the receptacle before drawing. Rashi explains it as snatching suddenly, and the write-up follows Rashi, so the screen gives two different acts. The answer (so that he not aim and take) explains the snatching.",
+   "fix": "would snatch the lots from the receptacle; Why do I need him to snatch from the receptacle?",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-039a-l38].en"
+   ],
+   "severity": "S2",
+   "rule": "Added gloss that contradicts Rashi",
+   "quote": "a bean-bulk being less that the quantity needed to properly fulfill the mitzva",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "מאחר שראו שאינו משביע הצנועין מושכין את ידיהן"
+   },
+   "problem": "The gloss says the discreet withdrew because the share was too small for the mitzva. Rashi says they withdrew once they saw that it did not satisfy, and that in Shimon's days they did not withdraw even from a bean-sized share. The gloss also has the typo \"less that\".",
+   "fix": "Replace the gloss with: once they saw that it did not satisfy",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 359,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The full Hebrew of the related topics on 37a and 39b, which are not in the packet.",
+  "argumentFlow speaker fields: none exist in this packet, so speakers were checked in the labels and texts.",
+  "Hebrew letters against a printed Vilna."
+ ]
+}

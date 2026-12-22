@@ -1,0 +1,1183 @@
+{
+ "reviewId": "mc1-52b-d1",
+ "daf": "52b",
+ "pageReading": "Lines 1: the baraita of Isi ben Yehuda, begun at the foot of 52a (five verses in the Torah with no decision), lists se'et, meshukkadim, mahar, arur, vekam. Rashi: each can be read with what precedes or follows. 1-5: a baraita identifies Yosef of Hutzal with Yosef the Babylonian, Isi ben Yehuda, ben Gur Arye, ben Gamliel, ben Mahalalel; his name is Isi ben Akiva (so his doubt about the Kings verse would be a sixth). 5-6: in the Torah there are no others, in the Prophets there are. 6-10: objection from Rav Hisda's doubt on Exodus 24:5 (were the burnt offerings sheep, or both bulls); Rav Hisda doubted, Isi was sure. 11-20 Mishnah: outer curtain clasped open at the south, inner at the north; he walks between them to the north, turns south, goes left along the curtain to the Ark, puts the pan between the staves, piles the incense on the coals, the House fills with smoke, he leaves the way he came in and says a short prayer in the outer House, not long so as not to frighten Israel. 20-27 Gemara: which Temple? In the First there were no curtains; in the Second no Ark, as a baraita says it was hidden with the manna jar, anointing oil, Aaron's staff and the Philistines' chest. 27-34: Josiah hid it, because of Deuteronomy 28:36, shown from II Chronicles 35:3. 34-36: Rabbi Elazar derives the hiding of the other items by three verbal analogies. 36-39: it is the Second Temple; the Ark means the place of the Ark, and between the staves means as if between them. 39-40: the Mishnah follows the view that he piles. 40-42: one baraita says he piles inward, which is away from him; another outward, which is near him. 42-44: Abaye: a dispute of tannaim; and he finds the first more reasonable, from a Mishnah 'they teach him: take care', cut off here. 45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].topicTags[0]",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Four Torah Words ... Four words in the Torah ... Four uncertain Torah words ... four uncertain words ... Four Torah words with uncertain meanings ... Four biblical words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שאת משוקדים מחר ארור וקם"
+   },
+   "problem": "Line 1 lists five words, not four; vekam is left out. The list belongs to a baraita that says five verses. Other fields of the same topic say five, so the screen also contradicts itself.",
+   "fix": "Five words: se'et, meshukkadim, mahar, arur, vekam."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four uncertain Torah words (Se'et, Meshukkadim, Mahar, Arur)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ארור וקם"
+   },
+   "problem": "The page lists five, ending with vekam.",
+   "fix": "five Torah words whose place in the verse is undecided (se'et, meshukkadim, mahar, arur, vekam)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, list incomplete",
+   "quote": "Mahar (tomorrow/soon?), and Arur (cursed?) ... (se'et, meshukkadim, mahar, arur) ... Se'et, Meshukkadim, Mahar, and Arur - five words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ארור וקם"
+   },
+   "problem": "These fields say five but name only four; the fifth, vekam, is missing.",
+   "fix": "Add vekam to each list."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].prerequisiteKnowledge[2]",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false description of the subject",
+   "quote": "Uncertain Meaning ... whose meaning is uncertain ... uncertain meanings ... whose precise meaning was uncertain ... whose meanings affect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ארבעה גביעים משוקדים שמות כה או משוקדים כפתוריה ופרחיה"
+   },
+   "problem": "The doubt is not what rare words mean. It is whether each word attaches to what stands before it or after it in the verse, as Rashi 1 to 11 sets out for all five. Mahar, arur and vekam are ordinary words.",
+   "fix": "Five words where it is undecided whether the word is read with the phrase before it or after it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "Se'et (elevation/skin disease?) ... skin disease, Temple vessels, timing, and oaths/curses ... tzara'at laws",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולשון סליחה הוא או שאת אם לא תיטיב ולשון נשיאות עון הוא"
+   },
+   "problem": "Se'et here is Genesis 4:7, forgiveness or bearing sin. It has nothing to do with skin disease. Likewise arur is Genesis 49:7, not oaths, and mahar is always \"tomorrow\", never \"soon\".",
+   "fix": "Se'et (Genesis 4:7): forgiveness if you improve, or bearing of sin if you do not. Remove the tzara'at item."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].learning.ahaMoment",
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim not on the page",
+   "quote": "affects practical halachic rulings ... Each word appears in a context that affects halachic ruling ... affecting halachic decisions ... halachic precision requires ... whose meanings affect halachic decisions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שאת משוקדים מחר ארור"
+   },
+   "problem": "Nothing on the page says these readings affect halachic rulings; the verses named are mostly narrative.",
+   "fix": "Delete the claim; describe the two ways each verse can be read."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "the Sages preserved the uncertainty rather than deciding arbitrarily ... gaps in their lexical tradition ... when the chain of direct transmission was thin ... rare words could become unclear when direct oral transmission was thin ... the uncertainty is preserved by tradition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "בדאורייתא ליכא בדנביאי איכא"
+   },
+   "problem": "The page gives no theory of thin transmission, lexical gaps or rare words. It only counts undecided verses in the Torah and in the Prophets.",
+   "fix": "Replace with the actual move: in the Torah there are only these five; in the Prophets there are more."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim not on the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שאת משוקדים מחר ארור וקם"
+   },
+   "problem": "The Rambam is not on this page and no halachic view is stated that he could follow.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שאת משוקדים מחר"
+   },
+   "problem": "The list continues the baraita of Isi ben Yehuda that opens at the foot of 52a; no new speaker formula stands between.",
+   "fix": "Isi ben Yehuda, in a baraita (continued from 52a)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, the topic's argument is replaced",
+   "quote": "Each word appears in a context that affects halachic ruling ... The Talmud acknowledges that even the Sages had gaps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לרב חסדא מספקא ליה לאיסי בן יהודה פשיטא ליה"
+   },
+   "problem": "What lines 1 to 10 argue is absent from the whole topic: the baraita that Yosef of Hutzal is Isi ben Yehuda, the answer that the Torah has no others but the Prophets do, the objection from Rav Hisda's doubt on Exodus 24:5, and the answer that Isi found that verse clear. An invented explanation stands in its place.",
+   "fix": "Add steps for the identity baraita (1 to 5), Torah versus Prophets (5 to 6), Rav Hisda's doubt (6 to 9) and the answer (9 to 10)."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "have uncertain meanings preserved by tradition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מספקא ליה לאיסי בן יהודה פשיטא ליה"
+   },
+   "problem": "The topic is purely analytical and states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between the three curtains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "החיצונה היתה פרופה מן הדרום ופנימית מן הצפון מהלך ביניהן"
+   },
+   "problem": "The Mishnah has two curtains, an outer and an inner one, and he walks between them.",
+   "fix": "between the two curtains"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "that held it in place ... Structural attachments that held the outer parochet in place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ונאחזת בקרס של זהב להיות פתוחה ועומדת"
+   },
+   "problem": "Perufa does not describe hooks that hold the curtain up. Rashi: its edge was folded back outward and caught in a golden clasp so that it would stand open.",
+   "fix": "The outer curtain was folded back and clasped open on the south side, making an entrance there."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 term not on the page (P6)",
+   "quote": "hookings (kavim)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "פרופה ראשה כפולה לצד החוץ ונאחזת בקרס"
+   },
+   "problem": "No word \"kavim\" is on the page. The Mishnah says perufa and Rashi says keres.",
+   "fix": "clasped open (perufa)"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara ... The Gemara describes the outer parochet's hookings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מתני החיצונה היתה פרופה מן הדרום"
+   },
+   "problem": "The curtain arrangement and the route are the Mishnah's words, not the Gemara's.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs[0]",
+    "sugyot[1].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-052b-l05, lines 8 and 9",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ויעלו עולות כבשים ויזבחו זבחים שלמים פרים"
+   },
+   "problem": "The links land on Rav Hisda's verse about burnt offerings, in the previous topic. The curtains are on lines 11 to 14.",
+   "fix": "Step 1: yoma-052b-l11 line 11. Step 2: yoma-052b-l11 line 12."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "Temple architecture was precisely designed to support the service ... The Talmud establishes that the south-side hookings were practically significant ... because that aligned with the High Priest's entry path ... legally and ritually significant facts ... Temple architecture was designed to align with",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "פרופה מן הדרום ופנימית מן הצפון"
+   },
+   "problem": "The page gives no reason for the choice of the south side and no principle about Temple architecture; it only reports where each curtain was open and how he walked.",
+   "fix": "State the arrangement and the route only."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, half the case and the Gemara's question missing",
+   "quote": "positioned the parochet's accessible opening along the HP's route into the Holy of Holies ... These hookings determined the path ... affected the path the HP could take",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "במאי עסקינן אילימא במקדש ראשון מי הוו פרוכת אלא במקדש שני מי הוה ארון"
+   },
+   "problem": "The south opening alone does not lead into the Holy of Holies: the inner curtain was open on the north, which no field says. The rest of the topic is also missing: the coal pan, smoke and short prayer, and the Gemara's question which Temple the Mishnah means, with the baraita of the hidden Ark.",
+   "fix": "Enter at the south, walk between the curtains to the north opening, turn south to the Ark; then add the First or Second Temple question and the baraita (20 to 27)."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The outer curtain had hookings on the south side that shaped the HP's path",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "אלא במקדש שני מי הוה ארון"
+   },
+   "problem": "A description with the write-up's own inference is given as a ruling, while the topic's lines end on an open question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "a Mishna records this tradition ... The Mishna records that King Josiah hid the Ark",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ומי גנזו יאשיהו גנזו"
+   },
+   "problem": "The Mishnah on this page (11 to 20) assumes an Ark and never mentions Josiah. This is in the Gemara's discussion, following the baraita about the Ark being hidden.",
+   "fix": "The Gemara records that Josiah hid the Ark"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishna records Josiah hiding the Ark",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ומי גנזו יאשיהו גנזו"
+   },
+   "problem": "It is the Gemara (following a baraita), not the Mishnah, that tells of Josiah.",
+   "fix": "The Gemara records that Josiah hid the Ark"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].finalRuling",
+    "sugyot[2].topicTags[2]",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].prerequisiteKnowledge[2]",
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim not on the page",
+   "quote": "Sprinkled on the Even Ha-Shetiya ... the HP sprinkled on the even ha-shetiya ... aim his blood sprinkling ... The inner sprinkling rite requires a target ... sprinkled blood on the even ha-shetiya ... sprinkled blood on the foundation stone ... foundation stone ... blood sprinkling location",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     39
+    ],
+    "quote": "לעולם במקדש שני ומאי הגיע לארון מקום ארון והא קתני נתן את המחתה לבין שני הבדים אימא כבין שני הבדים"
+   },
+   "problem": "Neither the foundation stone nor blood sprinkling is on this page. The page speaks of where the coal pan is placed: at the place of the Ark, as if between the staves.",
+   "fix": "In the Second Temple he reached the place where the Ark had been and set the coal pan as if between the two staves."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "hid the Ark underground",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "תנו את ארון הקודש בבית אשר בנה שלמה"
+   },
+   "problem": "The page says only that he hid it; it does not say underground.",
+   "fix": "hid the Ark"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "preserving hope of its future restoration",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ודאג שמא יגלה לבבל"
+   },
+   "problem": "The only motive given is worry that the Ark would be exiled to Babylon. Hope of restoration is not on the page.",
+   "fix": "hidden so that it would not be exiled"
+  },
+  {
+   "id": "F25",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs[0]",
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-052b-l11, lines 12 and 13",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ופנימית מן הצפון מהלך ביניהן עד שמגיע לצפון"
+   },
+   "problem": "The links land on the Mishnah's curtain route. Josiah is on lines 27 to 34 and the Second Temple answer on lines 36 to 39.",
+   "fix": "Step 1: yoma-052b-l27 line 28. Step 2: yoma-052b-l36 line 36."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Josiah hid the Ark; in the Second Temple the HP sprinkled blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ומאי הגיע לארון מקום ארון"
+   },
+   "problem": "A narrative plus a claim that is not on the page is given as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, the topic's argument is replaced",
+   "quote": "In the Second Temple, the HP sprinkled blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "אתיא שמה שמה ואתיא דורות דורות ואתיא משמרת משמרת"
+   },
+   "problem": "The verse Josiah saw, the proof verse from Chronicles, Rabbi Elazar's three verbal analogies that the other items were hidden with the Ark, and the answer to the First or Second Temple question are all missing from the topic.",
+   "fix": "Add steps for lines 28 to 30, 30 to 34, 34 to 36 and 36 to 39.",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].type",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].learning.takeaway.type",
+    "sugyot[1].learning.takeaway.type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "Ruling: King Josiah hid the Ark ... legal_principle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ומי גנזו יאשיהו גנזו"
+   },
+   "problem": "Historical report and description are typed as ruling and legal principle.",
+   "fix": "Use a narrative or textual type."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim not on the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אמר אביי תנאי היא"
+   },
+   "problem": "The page says nothing of later practice and leaves a dispute of tannaim.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim not on the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אמר אביי תנאי היא"
+   },
+   "problem": "The page says nothing of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "The Sadducean view was that the HP should load the incense outside ... the Pharisaic view requires ... The Talmud establishes the Pharisaic ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "תני חדא צוברה פנימה שהיא חוצה לו ותניא אידך צוברה חוצה שהיא פנימה לו"
+   },
+   "problem": "The dispute with the Sadducees begins only on 53a. The dispute on this page is between two baraitot about which edge of the pan he starts piling from.",
+   "fix": "Tension: does he start piling at the inner edge, far from him, or at the outer edge, near him?"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "carries the fire pan and incense pan separately ... carrying a full incense pan and fire pan separately into a small chamber ... carries the fire pan and incense separately",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "צבר את הקטרת על גבי גחלים תנן כמאן דאמר צוברה"
+   },
+   "problem": "Nothing on these lines says how the incense and coals are carried in, or that this is difficult.",
+   "fix": "Delete.",
+   "doubt": true
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].finalRuling",
+    "sugyot[3].topicTags[4]"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim not on the page",
+   "quote": "before the HP approaches the kapporet ... before the blood sprinkling ... before the blood service begins ... then the blood is sprinkled toward the kapporet ... then blood is sprinkled ... kapporet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "יצא ובא לו בדרך בית כניסתו ומתפלל תפלה קצרה"
+   },
+   "problem": "No blood service and no kapporet are mentioned on this page. After the smoke fills the House the Mishnah has him leave and say a short prayer.",
+   "fix": "Delete the blood and kapporet clauses."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].finalRuling",
+    "sugyot[3].topicTags[3]",
+    "sugyot[3].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "creates the divine protective presence ... creating the protective cloud ... creating the protective smoke cloud ... creating protective cloud ... protective smoke ... protective cloud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ונתמלא כל הבית כולו עשן"
+   },
+   "problem": "The page says only that the House filled with smoke. It gives the cloud no protective purpose, and does not call it a divine presence.",
+   "fix": "the whole House filled with smoke"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and misdescribed",
+   "quote": "He must approach from a specific direction and pile it carefully ... from a specific approach direction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "תני חדא צוברה פנימה שהיא חוצה לו ותניא אידך צוברה חוצה שהיא פנימה לו"
+   },
+   "problem": "The Mishnah says only that he piled the incense on the coals. The question of direction is about the piling, not his approach, and belongs to two conflicting baraitot, not to the Mishnah.",
+   "fix": "The Mishnah says he piles it; two baraitot differ on whether he starts at the inner or the outer edge of the pan."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, the topic's argument is replaced",
+   "quote": "The HP piles incense on the coal pan ... The incense smoke fills the Holy of Holies ... only then places the incense on the coals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "אמר אביי תנאי היא ואמר אביי מסתברא כמאן דאמר פנימה שהיא חוצה לו"
+   },
+   "problem": "Everything the topic's own lines (39 to 44) discuss is missing: the Mishnah fits the view that he piles, the two baraitot, Abaye that it is a dispute of tannaim, and Abaye's preference for starting at the inner edge with its proof from a Mishnah that is cut off here.",
+   "fix": "Add these four steps with speakers Gemara, baraita, baraita, Abaye."
+  },
+  {
+   "id": "F37",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[0].sourceRefs[0]",
+    "sugyot[3].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line, outside range",
+   "quote": "yoma-052b-l14, lines 17 and 18",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "יצא ובא לו בדרך בית כניסתו ומתפלל תפלה קצרה בבית החיצון"
+   },
+   "problem": "The links land on the exit and the short prayer in the previous topic. Piling is quoted in this topic on line 39; the smoke is on lines 16 to 17, outside this topic.",
+   "fix": "Step 1: yoma-052b-l39 line 39. Move the smoke step to the Mishnah topic."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "incense is piled on coals first (creating protective cloud), then blood is sprinkled",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אמר אביי תנאי היא"
+   },
+   "problem": "No such ruling is on the topic's lines, which leave a dispute of tannaim and break off in a proof.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 order",
+   "quote": "The Mishna then describes the HP piling incense",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "צבר את הקטרת על גבי גחלים"
+   },
+   "problem": "The Mishnah with the incense comes before the Josiah passage, not after it. What follows Josiah is the Gemara's discussion of the piling.",
+   "fix": "Reorder the summary to follow the page."
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "generations' - it is written regarding the jar: 'for a keeping ... the south' - the Rabbis say this. 'hung' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "הדרום רבנן קאמרי לה פרופה"
+   },
+   "problem": "The English of lines 18 and 53 is exchanged. Line 18 is about the south and perufa; line 53 is about \"generations\" and the jar.",
+   "fix": "18: the south' - the Rabbis say this. 'clasped' - ; 53: generations' - it is written regarding the jar: 'for a keeping"
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "before rising. 'one baraita taught: he piles it on the inner side ... had ten cubits of airspace around it in the House",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "היה לו אויר עשרה אמות בבית"
+   },
+   "problem": "The English of lines 28 and 60 is exchanged. Line 28 is about the ten cubits of space around the Ark; line 60 is about the first baraita on piling.",
+   "fix": "28: had ten cubits of airspace around it in the House ; 60: before rising. 'one baraita taught: he piles it on the inner side...' - he begins piling it at the edge"
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and we thereby learn that it was hidden together with it ... and one at its head to the south, and the length was two cubits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "ואחד בראשו לדרום ואורך אמתים"
+   },
+   "problem": "The English of lines 36 and 45 is exchanged. Line 36 is about the staves; line 45 is about the chest hidden with the Ark.",
+   "fix": "36: and one at its head to the south, and the length was two cubits ; 45: and we thereby learn that it was hidden together with it."
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[53].en",
+    "rashi[22].en",
+    "rashi[23].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "the outer curtain was hung from ... 'hung' - ... southern hanging-point ... northern hanging-point",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ונאחזת בקרס של זהב להיות פתוחה"
+   },
+   "problem": "Perufa and perifa mean clasped back to stand open, as Rashi explains, not hung. \"Hung from the south\" suggests where the curtain was suspended.",
+   "fix": "was clasped open on ; the southern clasped opening ; the northern clasped opening",
+   "doubt": true
+  },
+  {
+   "id": "F44",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[3].links",
+    "rashi[4].links",
+    "rashi[5].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi under a line it does not explain",
+   "quote": "yoma-052b-l01b",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "מחר וצא הלחם בעמלק מחר"
+   },
+   "problem": "The comment on mahar shows under meshukkadim (l01b) and not under mahar (l01c).",
+   "fix": "4 and 5: l01c. 3: l01b and l01c."
+  },
+  {
+   "id": "F45",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[6].links",
+    "rashi[7].links",
+    "rashi[8].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi under a line it does not explain",
+   "quote": "yoma-052b-l01a, yoma-052b-l01b",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "ארור וברצונם עקרו שור"
+   },
+   "problem": "The comment on arur shows under se'et and meshukkadim and not under arur (l01d).",
+   "fix": "l01d only"
+  },
+  {
+   "id": "F46",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[9].links",
+    "rashi[10].links",
+    "rashi[11].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi under a line it does not explain",
+   "quote": "yoma-052b-l01a, yoma-052b-l01b, yoma-052b-l05",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "וקם הנך שוכב עם אבותיך וקם"
+   },
+   "problem": "The comment on vekam shows under se'et and meshukkadim (9, 10) or only under Rav Hisda's question (11), never under vekam (l01e).",
+   "fix": "9 and 10: l01e. 11: l01e and l05."
+  },
+  {
+   "id": "F47",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[62].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi under a line it does not explain",
+   "quote": "yoma-052b-l42",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "ותניא אידך מתחיל לצוברה בראש הפונה חוצה"
+   },
+   "problem": "The line explains only the second baraita, which is in segment l39. It also shows under Abaye's statement (l42), whose words it does not explain; Abaye there favours the other baraita.",
+   "fix": "l39 only"
+  },
+  {
+   "id": "F48",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[58].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 opening word not linked",
+   "quote": "yoma-052b-l35, yoma-052b-l36",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "תנן מתני כמד בברייתא דלעיל"
+   },
+   "problem": "The line ends with the opening word \"we learned\", which belongs to segment l39, but it has no link there.",
+   "fix": "Add l39."
+  },
+  {
+   "id": "F49",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 5",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ובדאורייתא ליכא והא איכא"
+   },
+   "problem": "The topic's last segment begins on printed line 6, not 5, and runs to line 10, so the range stops before the Rav Hisda question.",
+   "fix": "1 to 10 (or at least to 6)",
+   "doubt": true
+  },
+  {
+   "id": "F50",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-052b-l30].en"
+   ],
+   "severity": "S2",
+   "rule": "wrong verse citation",
+   "quote": "(I Chronicles 35:3)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ויאמר ללוים המבינים לכל ישראל"
+   },
+   "problem": "The verse is II Chronicles 35:3. I Chronicles has only 29 chapters.",
+   "fix": "(II Chronicles 35:3)"
+  },
+  {
+   "id": "F51",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-052b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew",
+   "quote": "peace-offerings of bulls to the Lord",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-052b-l05",
+    "quote": "זְבָחִים שְׁלָמִים\nפָּרִים"
+   },
+   "problem": "\"to the Lord\" is in bold, but the Gemara's quotation does not include those words.",
+   "fix": "Take \"to the Lord\" out of bold or bracket it."
+  },
+  {
+   "id": "F52",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-052b-l05].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 line break",
+   "quote": "start line 5; break after the first two words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "בדנביאי איכא ובדאורייתא ליכא והא איכא"
+   },
+   "problem": "The segment begins mid line 6 in the print, not on line 5, and the print has no break between its first two words and the next two.",
+   "fix": "startVilnaLine 6; join the first two rows."
+  },
+  {
+   "id": "F53",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-052b-l14].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 label",
+   "quote": "kind: gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     20
+    ],
+    "quote": "הגיע לארון נותן את המחתה"
+   },
+   "problem": "This segment is still the Mishnah; the Gemara begins only on line 20.",
+   "fix": "kind: mishna",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 167,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: no outside copy allowed.",
+  "Verse citations were checked from memory, with no Bible text in the packet.",
+  "The gloss in segment l20 that the First Temple had one curtain over the one-cubit partition: the Hebrew asks whether there were curtains and Rashi says there was a partition; the page does not settle whether it also had one curtain."
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "reviewId": "mc1-32b-c1",
+ "daf": "32b",
+ "pageReading": "Lines 1-6: school of R. Yishmael infers immersion for white garments from golden; refuted because golden garments' atonement is extensive; so derived from Rebbi. 6-10: Rebbi's verse (Lev 16:4) for five immersions and ten sanctifications. 10-14: golden to white found, white to golden from where? School of R. Yishmael infers golden from white; 14-15 refuted because he enters the innermost place in white. 15-17: source is Rebbi's 'and it says: they are sacred garments'. 17-20: five services and their garments. 20-24: two sanctifications per immersion from 'remove and wash, wash and put on', not needed for immersion so applied to sanctification. 24-27: written as washing to teach that immersion too is in a sacred place. 27-28: R. Yehuda derives sanctification from R. Elazar b'R. Shimon. 28-34: Rav Chisda: Rebbi (undressed) departs from the Rabbis (dressed) and from R. Meir (last one dressed). 34-38: Rav Acha bar Yaakov: all agree on the second that he dresses, then sanctifies, from Ex 30:20. 38-42: Rav Acha son of Rava to Rav Ashi: neither holds with the other, else Rebbi would have fifteen. 42-46: keratzo; Ulla: term of killing; Rav Nachman bar Yitzchak: Jer 46:20; Rav Yosef translates. 46-47: how much? Ulla, R. Yochanan, and Reish Lakish: majority of two. 47-49: Reish Lakish: why teach majority of one in a bird and two in an animal; because of 'another completed', one might think it is invalid without completion. 49-50: objection, service by another, valid only through him; answer: invalid by rabbinic law. Open at the end; 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "וכן אמר ר' יוחנן ברוב שנים"
+   },
+   "problem": "The second amora who says 'the majority of two' is R. Yochanan, not Rav Yosef. Rav Yosef (line 46) only translates the verse. The page summary and glossary correctly say R. Yochanan, so the screen also contradicts itself.",
+   "fix": "Replace Rav Yosef with R. Yochanan in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "כדמתרגם רב יוסף"
+   },
+   "problem": "The translation of Jeremiah's verse is Rav Yosef's, not R. Yochanan's.",
+   "fix": "Replace R. Yochanan with Rav Yosef in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אם אינו ענין לטבילה דנפקא ליה"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא רב חסדא"
+   },
+   "problem": "The page states no halachic ruling here: it derives sources, and the topic's own resolution leaves the timing of the second sanctification as a disagreement. The field must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "R. Yehuda uses the Mishnah of removing, washing and putting on for the immersion of the golden garments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "להאי קרא לטבילת בגדי זהב"
+   },
+   "problem": "Rashi says R. Yehuda uses this verse, not a Mishnah.",
+   "fix": "R. Yehuda uses the verse of removing, washing and putting on for the immersion of the golden garments"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "before dressing (Rav Chisda, as The Gemara states)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אחד לפני טבילה ואחד לאחריה קודם"
+   },
+   "problem": "The Gemara's Rav Chisda says only that he sanctifies when undressed. That the second one comes after immersion and before dressing is Rashi's explanation.",
+   "fix": "before dressing (Rav Chisda, as Rashi explains)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "אם כן הויא ליה עבודה באחר"
+   },
+   "problem": "The page says nothing about doubt or about a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "all the services of Yom Kippur are invalid only through him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "כל עבודות יום הכפורים אינן כשרות אלא בו"
+   },
+   "problem": "The Hebrew says the services are valid only through him.",
+   "fix": "all the services of Yom Kippur are valid only through him"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "we learned - in the slaughtering of non-sacred animals, that the majority of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "היינו דקתני. במילתא דרבי ואומר"
+   },
+   "problem": "This is the English of Rashi line 48. Line 5 explains 'this is what is taught' as part of Rebbi's statement.",
+   "fix": "This is what is taught - in Rebbi's statement: 'And it says,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "This is what is taught - in Rebbi's statement: 'And it says,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ששנינו. בשחיטת חולין ורובו של"
+   },
+   "problem": "This is the English of Rashi line 5. Line 48 says this was learned of the slaughter of non-sacred animals.",
+   "fix": "we learned - in the slaughtering of non-sacred animals, that the majority of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "of one is like it,' we learned this regarding non-sacred slaughter.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "אם אינו ענין לטבילה דנפקא ליה"
+   },
+   "problem": "This is the English of Rashi line 54. Line 12 is about the verse not being needed for immersion.",
+   "fix": "if it is not needed for the matter of immersion, since it is derived"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "if it is not needed for the matter of immersion, since it is derived",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "של אחד כמוהו בחולין תנן"
+   },
+   "problem": "This is the English of Rashi line 12. Line 54 says 'the majority of one is like it' was taught of non-sacred slaughter.",
+   "fix": "of one is like it,' we learned this regarding non-sacred slaughter."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "valid by rabbinic law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "פסול מדרבנן. הואיל וכל עצמו"
+   },
+   "problem": "The Hebrew says invalid by rabbinic law.",
+   "fix": "invalid by rabbinic law - since his whole need"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-032b-l49].en"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer in an added gloss, owner layer",
+   "quote": "in a <i>baraita</i>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "(ותנן) כל עבודות יום הכפורים"
+   },
+   "problem": "The printed word (in parentheses in the text) is the formula for citing a Mishnah; the added words 'in a baraita' name a different layer.",
+   "fix": "And we learned: All Yom Kippur services are valid only if performed by the High Priest.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 361,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Existence of the related topic ids on 32a and 33a: not in the packet.",
+  "Rashi's reference to Shevuot 7b and the project's Hebrew text against a printed Vilna: not in the packet."
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "reviewId": "mc1-87a-c2",
+ "daf": "87a",
+ "pageReading": "L1-3 Rava's words on going out to judgment (continued from 86b); L3-5 at a crowd he recites Job 20:6-7; L6-8 Rav Zutra carried on shoulders recites Prov 27:24. L8-12 Prov 18:5, favor not good for the wicked (Ahab); L12-17 good for the righteous not to be favored (Moses); L17-21 righteous bring merit to descendants (Aaron); L21-26 wicked bring liability (Canaan); L26-31 one who brings the many to merit or to sin, with reasons and verses. L31-33 why the Mishnah doubles 'I will sin and repent' (Rav Huna citing Rav); L33-35 'Yom Kippur atones' versus Rabbi's baraita, answered. L35-38 Rav Yosef bar Chavu and Rabbi Abbahu on I Sam 2:25. L38-41 Rabbi Yitzchak on appeasement; L41-42 Rav Chisda three rows; L42-44 Rabbi Yosei bar Chanina, three requests and ten at the grave; L44-47 Rabbi Yirmeya and Rabbi Abba; L47-48 Rabbi Zeira; L48-51 Rav and the butcher; L51 Rav before Rabbi, cut off; L52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yirmeya bar Chanina",
+   "problem": "The statement about three requests and ten people at the grave is Rabbi Yosei bar Chanina's, not Rabbi Yirmeya's.",
+   "fix": "Rabbi Yosei bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "ר' יוסי בר חנינא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[5].label",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].misconceptions[1].correction",
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rabbi Yosei",
+   "problem": "The story at Rabbi Abba's door is about Rabbi Yirmeya, not Rabbi Yosei.",
+   "fix": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ר' ירמיה הוה ליה מילתא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba",
+   "problem": "The closing line is the Gemara's narration about Rav before Rabbi; Rabbi Abba neither speaks nor appears in it.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "רב הוה פסיק סידרא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three times",
+   "problem": "The Gemara asks why the Mishnah says it twice, not three times.",
+   "fix": "two times (twice)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "תרי זימני"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three clauses",
+   "problem": "This topic's lines explain two Mishnah clauses (the doubled 'I will sin and repent' and 'Yom Kippur atones'), not three.",
+   "fix": "two clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "אחטא ואשוב אחטא ואשוב:"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different explanations",
+   "problem": "There are two clauses with two explanations.",
+   "fix": "The two clauses have two different explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אחטא ויום הכפורים מכפר אין יום הכפורים מכפר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three clauses",
+   "problem": "Only two clauses are explained.",
+   "fix": "the two clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אחטא ויום הכפורים מכפר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three explanations",
+   "problem": "Two clauses get two explanations, not three.",
+   "fix": "two explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "תרי זימני"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "it was taught in a Mishnah",
+   "problem": "Rabbi's statement is a baraita (דתניא), not a Mishnah.",
+   "fix": "it was taught in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "דתניא רבי אומר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is exempt for the life lost through him",
+   "problem": "Rashi (entries 16-17) says he is liable (מחויב) for the life lost through him, the opposite of exempt.",
+   "fix": "he is liable for the life lost through him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בנפש שאבדה על ידו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is narrative; no ruling is stated, yet a halachic bottom line is presented.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "הוה אמר כי לא לעולם חסן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "הכי קאמר אם יחטא איש לאיש"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in his windpipe. 'sidra' - a Scripture portion",
+   "problem": "The English belongs to another line; this line says people walking after him in his honor, then the lemma 'if'.",
+   "fix": "people walking after him in his honor. 'if'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בני אדם הולכין אחריו"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "people walking after him in his honor. 'if'",
+   "problem": "The English belongs to another line; this line says 'in his windpipe' and begins the comment on sidra.",
+   "fix": "in his windpipe. 'sidra' - a Scripture portion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "סידרא. פרשת מקרא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this is two; 'and it did not profit me' - this is three.",
+   "problem": "The English belongs to another line; this line says we learn that the Holy One prevents the sin.",
+   "fix": "we learn that the Holy One prevents the sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "למדנו שהקב\"ה מונע את החטא"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "we learn that the Holy One prevents the sin",
+   "problem": "The English belongs to another line; this line counts two and three.",
+   "fix": "this is two; 'and it did not profit me' - this is three.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "הרי שתים ולא שוה לי"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "forbidden to him",
+   "problem": "Rashi says the transgression seems permitted (היתר) to him, not forbidden.",
+   "fix": "permitted to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "עליו היתר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087a-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "whoever causes the public to sin has almost no ability to repent,",
+   "problem": "In the second statement the Hebrew has no 'almost' (כמעט).",
+   "fix": "has no ability to repent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "וכל המחטיא את הרבים אין מספיקין"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087a-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "verse number",
+   "quote": "(Leviticus 10:16)",
+   "problem": "The quoted form הנותרים is in Leviticus 10:12 (בניו הנותרים); 10:16 spells it differently.",
+   "fix": "(Leviticus 10:12)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "הנותרים אלא שעמד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087a-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "person of verb",
+   "quote": "your time still would not have come",
+   "problem": "The Hebrew says their time, not your time; the write-up shows 'their'.",
+   "fix": "their time still would not have come",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "עדיין לא הגיע זמנם"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "against so-and-so whom I wronged",
+   "problem": "The Hebrew says whom I injured (struck), which is narrower than wronged.",
+   "fix": "against so-and-so whom I injured",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ולפלוני שחבלתי בו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087a-l51].en"
+   ],
+   "severity": "S3",
+   "rule": "omitted word",
+   "quote": "Rav was reciting the</b> Scripture <b>portion before Rabbi</b> Yehuda HaNasi.",
+   "problem": "The last word on the line, עייל (came in), is not rendered.",
+   "fix": "add: (someone) came in ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "קמיה דרבי עייל"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Words of the print against a physical Vilna edition",
+  "Rashi on the next amud and verse texts beyond what is quoted (verse numbers checked from memory)"
+ ]
+}

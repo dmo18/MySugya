@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-69a-c2",
+ "daf": "69a",
+ "pageReading": "L1-3: the latter clause was needed (they take off, fold and place the vestments under their heads); proposed: vestments were given to benefit from. L4-5: Rav Pappa: read beside their heads. L5-7: Rav Mesharshiyya: tefillin at the side are fine. L7-10: support for 'beside': under would be benefit from kilayim because of the belt, even if benefit from the vestments is allowed. L11-15: fine for one view on the ordinary priest's belt, what of the other (Rashi: the linen view). L15-19: spreading beneath is Torah-permitted but Sages forbade it. L19-22: a separation does not help (ten mattresses); so beside. L22-25: Rav Ashi: under, since the vestments are stiff, like Neresh felt. L25-27: teaching: forbidden in the country, permitted in the Temple in or out of service, since given to benefit from; learn from this. L27-41: objection from the Mount Gerizim baraita (25 Tevet): Shimon HaTzaddik in vestments meets Alexander; Kutim handed over; festival. L41-42: two answers (fit to be vestments; time to act for the Lord). L42-44: chazan takes the scroll; honor to a student before the teacher? Abaye: all for the High Priest's honor. L44: High Priest stands, so he sat; 'but we learned' begins an objection, cut off. L45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "It accepts two defenses of 'under'",
+   "problem": "The Gemara raises both defenses of 'under' (spreading beneath oneself, a separation) only to reject them, and concludes 'beside'.",
+   "fix": "It rejects two defenses of 'under'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "אלא לאו שמע מינה כנגד ראשיהן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ונהי נמי דניתנו ליהנות בהן"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halakhic ruling; this is the write-up's own analytical summary presented as halacha, while Rav Ashi still disputes the reading.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב אשי אמר לעולם תחת ראשיהן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted / forbidden)",
+   "quote": "If going out to the country in priestly vestments is permitted",
+   "problem": "Going out to the country in them is forbidden, not permitted.",
+   "fix": "If going out to the country in priestly vestments is forbidden, how could Shimon HaTzaddik wear them to meet Alexander?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "היוצא בהן למדינה אסור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states the verse: when a time comes to do something for the sake of God, it is permitted to override the Torah.",
+   "problem": "The explanation of the verse is Rashi's; the Gemara only quotes the verse.",
+   "fix": "Rashi explains the verse: when a time comes to do something for the sake of God, it is permitted to override the Torah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כשבא עת לעשות דבר לשמו של מקום"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / speaker",
+   "quote": "Gemara",
+   "problem": "These words are part of the baraita quoted with והתניא, not the Gemara's own narration (the other narrative steps say Baraita).",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "והתניא בעשרים וחמשה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The answer is Abaye's, named on the page.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "אמר אביי כולה משום"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "when the time comes to do something for the sake of the Omnipresent,",
+   "problem": "The English does not translate this line at all.",
+   "fix": "he is not concerned lest he pass wind. 'Tefillin from the side' - to place them near him when he is sleeping.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לא חייש לשמא יפיח"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "he is not concerned lest he pass wind. 'Tefillin from the side' - to place them near him when he is sleeping.",
+   "problem": "The English does not translate this line at all.",
+   "fix": "when the time comes to do something for the sake of the Omnipresent,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "כשבא עת לעשות דבר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "it is permitted to override the Torah on its account. 'To a student",
+   "problem": "The English does not translate this line at all.",
+   "fix": "says that the High Priest's belt on the day of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דאמר אבנטו של כהן גדול"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "says that the High Priest's belt on the day of",
+   "problem": "The English does not translate this line at all.",
+   "fix": "it is permitted to override the Torah on its account. 'To a student",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מותר להפר בו תורה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted / forbidden)",
+   "quote": "'It is forbidden' -",
+   "problem": "The lemma שרי means 'it is permitted'.",
+   "fix": "'It is permitted' -",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "שריא ת\"ש בגדי כהונה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword",
+   "quote": "the word 'and the latter clause' at the foot of 68b begins the sentence that opens this amud",
+   "problem": "The word at the foot of 68b is the printed catchword; the sentence itself starts at the top of 69a.",
+   "fix": "Say that the sentence opening this amud answers the question left on 68b.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "since these may be put near him",
+   "problem": "In Rashi it is the vestments that may be put near him; after 'put them near him' (tefillin) the word 'these' reads as the tefillin.",
+   "fix": "since the vestments may be put near him, there is no concern that he may pass wind; so tefillin too may be put near him when he sleeps.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 26,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Vilna line 12 prints (בשאר ימות השנה) in parentheses, which the pointed segment l11 omits; I did not judge this print bracket, and the write-up follows Rashi's reading.",
+  "writeupFieldsChecked is an approximate count; all fields were read."
+ ]
+}

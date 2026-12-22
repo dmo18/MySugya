@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-35a-c2",
+ "daf": "35a",
+ "pageReading": "L1-2: Gemara asks what Parva is; Rav Yosef: an amgusha. L2-4: why a sheet of fine linen; Rav Kahana: so he recognizes that the day's service is in linen garments. L4-7: on the Mishnah's eighteen maneh, does the tanna come to teach a tally? It teaches not to make them for less; less on these and more on those is no concern. L8-10: all agree the morning garments are superior; source, Rav Huna son of Rav Ilai: 'bad' four times, the choicest linen. L11 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[2].question",
+    "sugyot[2].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ilai son of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "רב הונא בריה דרב עילאי"
+   },
+   "problem": "The names are reversed: the speaker is Rav Huna son of Rav Ilai. The summary and page glossary on the same screen have it correctly.",
+   "fix": "Rav Huna son of Rav Ilai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "פרוה אמגושא"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about doubt or stringency; the unit only explains the name Parva.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Parva is a person's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מאי פרוה אמר רב יוסף"
+   },
+   "problem": "An explanation of a name is not a halachic ruling; the field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The tally teaches a minimum for the whole",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דבציר מהני לא נעביד"
+   },
+   "problem": "The page states no halachic decision in these words; this is the write-up's own summary of an analysis, including a scriptural source, presented as the halacha.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that is why it repeats and totals them, to teach us that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "גמ' פרווה אמגושא"
+   },
+   "problem": "The English does not translate this printed line; it belongs to a different Rashi line.",
+   "fix": "Gemara: 'Parva, an amgusha' - a certain sorcerer"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "Gemara: 'Parva, an amgusha' - a certain sorcerer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "להכי הדר כיילינהו"
+   },
+   "problem": "The English does not translate this printed line; it belongs to a different Rashi line.",
+   "fix": "that is why it repeats and totals them, to teach us that"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'and more on those' - the afternoon [garments], more than twelve",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "דשלשים מנה סך הכל"
+   },
+   "problem": "The English does not translate this printed line; it belongs to a different Rashi line.",
+   "fix": "that thirty maneh in all is what it gives as"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the sum of thirty maneh is the total that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "וטפי אהני דערבית"
+   },
+   "problem": "The English does not translate this printed line; it belongs to a different Rashi line.",
+   "fix": "ten, 'and more on those' - the afternoon [garments], more than twelve"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "times it is written regarding the wearing of the morning garments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "הא אי בציר מהני"
+   },
+   "problem": "The English does not translate this printed line; it belongs to a different Rashi line.",
+   "fix": "'But if it is less on these' - the morning [garments], less than eighteen"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'But if it is less on these' - the morning [garments], less than eighteen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "זימני כתיב בלבישת בגדי שחרית"
+   },
+   "problem": "The English does not translate this printed line; it belongs to a different Rashi line.",
+   "fix": "times it is written regarding the wearing of the morning garments, to say that 'linen, linen' means the choicest of the linen."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-035a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against the page",
+   "quote": "in any manner that he chooses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "דשחר עדיפי"
+   },
+   "problem": "The gloss says the thirty maneh may be split in any way, but the next lines say the morning garments must be superior.",
+   "fix": "in any manner, provided the morning garments remain the more valuable.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-035a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi",
+   "quote": "associated with the chamber due to a particular incident",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מכשף אחד"
+   },
+   "problem": "The Hebrew mentions no incident; Rashi says the sorcerer built the chamber.",
+   "fix": "whose name is attached to the chamber; according to Rashi he built it.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S2 wrong layer, lowered: entailed by the question",
+   "quote": "The Gemara states the difficulty: the tanna teaches 'in all, thirty maneh', yet we know without him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ותנא מניינא אתא"
+   },
+   "problem": "The Gemara asks only whether the tanna comes to teach a tally; the spelled-out difficulty is Rashi's.",
+   "fix": "Rashi spells out the difficulty: ...",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 14,
+  "segmentsChecked": 4
+ },
+ "notChecked": [
+  "relatedSugyot targets on 31b and 34b beyond the given context lines"
+ ]
+}

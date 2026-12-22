@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-46a-c3",
+ "daf": "46a",
+ "pageReading": "Line 1-2: end of the 45b argument: from this side and that side I would say no, so both phrases are needed. 2-5: R. Elazar for bar Kappara: R. Meir would say leftover burnt-offering limbs get their own arrangement, even on Shabbat. 5-7: what is new, we learned four arrangements every day? R. Avin: needed only for disqualified limbs. 7-8: only if the fire took hold. 8-10: another version: valid and disqualified alike need the fire to have taken hold. 10-11: 'even on Shabbat' is known from 'today five'. 11-15: Rav Acha bar Yaakov: one might limit it to Yom Kippur after Shabbat. 15-16: Rava objects from 'every day'; difficult. 16-17: this disagrees with Rav Huna: its beginning overrides, its end does not. 18-22: Rav Huna's statement itself; Rav Chisda: the end overrides Shabbat, not impurity; (Rava): impurity, not Shabbat. 22-26: Abaye objects to both from 'in its season'. 26-27: the reply: difficult for neither; for me its end is like its beginning, cut off. 28: catchword. Rashi rejects the reading 'weekday burnt-offering', says Rav Huna reads 'every day' as except Shabbat, and gives two explanations of beginning and end, preferring the first.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "א\"ר אבין לא נצרכה אלא לפסולין"
+   },
+   "problem": "The answer 'needed only for disqualified ones' is R. Avin's. Rav Acha bar Yaakov speaks only from line 11, on 'even on Shabbat'.",
+   "fix": "R. Avin"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Another version: invalid and disqualified alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אחד כשירין ואחד פסולין"
+   },
+   "problem": "The second version is about valid and disqualified limbs. The label turns valid into invalid and contradicts the step's own text.",
+   "fix": "Another version: valid and disqualified alike"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "לישנא אחרינא תחילתו הקטר חלבים"
+   },
+   "problem": "Rashi gives two explanations, the first and 'another version', and compares only those two. The step itself lists only two.",
+   "fix": "Rashi gives two explanations"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     25
+    ],
+    "quote": "אמר ליה אביי"
+   },
+   "problem": "The objection to Rav Chisda is the second half of Abaye's statement, announced on lines 22 and 23. Rav Acha bar Yaakov has no part in it, and the step's label says Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Each says that it overrides one of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "דוחה את השבת ואינו דוחה את הטומאה"
+   },
+   "problem": "Only two things are in question, Shabbat and impurity. There is no third.",
+   "fix": "Each says that it overrides one of the two."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "לא לדידי קשיא ולא לרב חסדא קשיא"
+   },
+   "problem": "No halacha is stated on this amud. The dispute is undecided and the reply is cut off, as the topic's own resolution field says, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תמיד תחילתו דוחה סופו אינו דוחה"
+   },
+   "problem": "Nothing in the Gemara or Rashi here deals with doubt or gives a rule of stringency. The sentence invents a general rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "שבת נמי במועדו ואפי' בשבת"
+   },
+   "problem": "The page says nothing about later practice. Abaye's words are an objection, not a practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "holds that 'every day' means every day except Shabbat. Its beginning ... for limbs that were left over. For disqualified offerings -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "לאיברים שניתותרו: לפסולין"
+   },
+   "problem": "The English of Rashi 9 and Rashi 20 is exchanged. Line 9 says 'for limbs that were left over. For disqualified ones'; line 20 (סבר בכל יום לבר משבת: תחילתו) says 'holds that every day means except Shabbat. Its beginning'.",
+   "fix": "rashi[9]: for limbs that were left over. For disqualified offerings - ; rashi[20]: holds that 'every day' means every day except Shabbat. Its beginning"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "This is the reading: 'the matter itself: Rav Huna said,' ... overrides - the Shabbat daily-offering is slaughtered on Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "דוחה. תמיד של שבת נשחט בשבת"
+   },
+   "problem": "The English of Rashi 21 and Rashi 25 is exchanged. Line 21 says 'overrides: the Shabbat daily offering is slaughtered on Shabbat'; line 25 (הכי גרסינן גופא אמר רב הונא) gives the reading.",
+   "fix": "rashi[21]: overrides - the Shabbat daily-offering is slaughtered on Shabbat ; rashi[25]: This is the reading: 'the matter itself: Rav Huna said,'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite of the Hebrew",
+   "quote": "And Rav Huna's view agrees - with bar Kappara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "ופליגא דרב הונא. אדבר קפרא"
+   },
+   "problem": "ופליגא means disagrees. Rashi says Rav Huna's view disagrees with bar Kappara and with Rava.",
+   "fix": "And Rav Huna's view disagrees - with bar Kappara"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l19].en",
+    "segments[yoma-046a-l22].en",
+    "segments[yoma-046a-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "P8, P10",
+   "quote": "And Rabba said",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046a-l19",
+    "quote": "ורבא אמר"
+   },
+   "problem": "The Hebrew shown names Rava (in parentheses) as Rav Chisda's disputant and as the one Abaye addresses; the English names Rabba, a different sage. Doubt because the parentheses mark the printed name as a questioned reading; the page glossary discloses the difference.",
+   "fix": "And Rava said; Abaye said to Rava; Rava said to him (or keep Rabba with a note on the reading)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "where he answers Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "ורבא) אמר דוחה את הטומאה"
+   },
+   "problem": "He does not answer Rav Chisda; he gives a different explanation of Rav Huna's words.",
+   "fix": "where he differs with Rav Chisda",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 238,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The relatedSugyot target yoma-045b-s01: only the Hebrew of 45b is in the packet, not its topic list.",
+  "Whether Rava or Rabba is the right reading on lines 21 to 27: the page only marks the name with parentheses."
+ ]
+}

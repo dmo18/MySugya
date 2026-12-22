@@ -1,0 +1,941 @@
+{
+ "reviewId": "mc1-55a-d2",
+ "daf": "55a",
+ "pageReading": "L1-4: end of 'kemangedana'; a baraita: he sprinkles not on the kapporet but against its thickness; up sprinkle hand tilted down, down sprinkles hand tilted up. L4-19: R. Aha b. Yaakov in R. Zeira's name derives non-contact by juxtaposing al and lifnei; counter-argument that lifnei means actually on it; rejected (bull's al is needed for R. Eliezer b. Yaakov's tanna: penei means east). L19-37: baraita deriving seven below for goat and one above for bull from comparisons and 'ka'asher asah'. L37-45: Mishnah lemma; baraita R. Meir (one and one...one and seven) vs R. Yehuda (two and one...seven and one); each per his place; all count the first sprinkle with each: R. Elazar so he not err, R. Yohanan from 'yazeh'; difference: did not count and did not err. L45-46: Mishnah lemma, he left and placed it on the golden stand. L46-49: R. Yehuda no horns for obligatory bird pairs because of mixtures; R. Yosef: obligatory with voluntary; Abaye: make two and label them; reply begins 'R. Yehuda does not', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "analogy is insufficient when kareth penalties are at stake",
+   "problem": "The page never mentions kareth or a rule that analogy is insufficient. The baraita in fact derives the counts by comparison and by 'ka'asher asah'.",
+   "fix": "The baraita derives seven below for the goat and one above for the bull from 'he shall do with its blood as he did with the blood of the bull'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ועשה את דמו כאשר עשה לדם הפר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute presented as decided",
+   "quote": "designed to prevent any error during this most critical service",
+   "problem": "Preventing error is only R. Elazar's reason; R. Yohanan derives the counting from a verse.",
+   "fix": "R. Elazar says it prevents error; R. Yohanan derives it from 'yazeh'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי אלעזר אמר שלא יטעה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "re-enters",
+   "problem": "This amud only says he left and placed the bowl on the golden stand (then turns to the shofar-boxes). Taking the goat's blood, re-entering and sprinkling it are not on these lines.",
+   "fix": "State only that he left and placed the blood on the golden stand in the Sanctuary.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "יצא והניחו על כן הזהב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "whip",
+   "problem": "The whip comparison (kemangedana, finishing the previous amud's line) describes the manner of sprinkling, each drop lower (Rashi 1). It is not said of tilting the hand.",
+   "fix": "Remove the whip comparison from the hand-tilting.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כמכה ברצועה שמתחיל מן הכתפים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "forward-and-upward flick",
+   "problem": "Only the one upper sprinkling is upward; the seven lower ones are sprinkled downward (with the hand tilted up).",
+   "fix": "One sprinkling is upward and seven downward, all toward the thickness of the kapporet.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "וכשהוא מזה למטה מצדד ידו למעלה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "encodes spiritual precision - the blood must fly true without landing on the most sacred surface",
+   "problem": "No such reason is given; the Gemara derives it by juxtaposing 'al' to 'lifnei'.",
+   "fix": "The Gemara derives from the juxtaposition of 'on' and 'before' that the blood does not go onto the kapporet.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לאקושי על ללפני"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The hand-tilting is part of the statement introduced by 'tanna' (a baraita), not the Gemara.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "תנא כשהוא מזה אינו מזה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-055a-l04",
+   "problem": "The hand-tilting words are in segment l01 (lines 2-4); l04 is the question 'from where' and R. Zeira's derivation.",
+   "fix": "lineId yoma-055a-l01, vilnaLine 2",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כשהוא מזה למעלה מצדד"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "'on the kapporet' = once above; 'before the kapporet' = seven below",
+   "problem": "The step at l08 does not derive any count. It juxtaposes 'al' to 'lifnei' to teach that the blood does not go onto the kapporet.",
+   "fix": "Just as 'before' is not upon it, so 'upon' is not upon it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מה לפני דלאו על אף על דלאו על"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "Source:",
+   "problem": "The counter-argument (lifnei means actually on) and its rejection (R. Eliezer ben Yaakov) on lines 9-19 are missing.",
+   "fix": "Add the objection and the rejection as steps."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "bull's blood service as the first inner service",
+   "problem": "The incense is the first inner service; the bull's blood is not.",
+   "fix": "Familiarity with the bull's blood service inside the Holy of Holies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כשהוא מזה אינו מזה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "Counting",
+   "problem": "Lines 19-37 are a baraita deriving how many sprinklings are made above and below for bull and goat. It says nothing about a counting formula or error prevention.",
+   "fix": "The baraita derives: one above and seven below for both the bull and the goat.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "למדנו כמה למעלה בשעיר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "formula",
+   "problem": "The topic's lines discuss derivation of the numbers, not why a verbal formula is used.",
+   "fix": "Rewrite around the baraita's derivation of the numbers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ונאמרו דמים למטה בשעיר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one and three",
+   "problem": "The count runs one, one and one, one and two; the write-up jumps from 'one and one' to 'one and three'.",
+   "fix": "one; one and one; one and two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "אחת אחת ואחת אחת ושתים"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content and wrong speaker",
+   "quote": "The HP counts",
+   "problem": "Line 19 opens a baraita (tanu rabbanan) deriving that the goat's upper sprinkling is one; it is not the Gemara giving the count.",
+   "fix": "Baraita: from the verse we learn one sprinkling above for the goat; the number below is unknown.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "תנו רבנן והזה אותו על הכפורת"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content and wrong speaker",
+   "quote": "Why the compound formula?",
+   "problem": "Line 21 compares lower bloods of bull and goat to learn that the goat's lower sprinklings are seven.",
+   "fix": "Baraita: as below for the bull is seven, so below for the goat is seven.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "נאמרו דמים למטה בפר"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content and wrong speaker",
+   "quote": "perpetually acknowledges the first upward sprinkle",
+   "problem": "Line 25 is the baraita's argument about which comparison is better, settled by 'ka'asher asah'.",
+   "fix": "Baraita: the verse 'as he did' teaches that all his actions are alike: seven below for the goat.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ועשה את דמו כאשר עשה"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 false ruling",
+   "quote": "If he lost count, he continues from the last number he is certain of",
+   "problem": "No such ruling exists on the page. Line 31 considers learning the bull's upper count from its lower count of seven.",
+   "fix": "Baraita: perhaps the bull's upper sprinklings are seven like its lower ones.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מה למטה בפר שבע אף למעלה בפר שבע"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the topic's lines",
+   "quote": "embed",
+   "problem": "The embedding of the upper sprinkle and its purpose are not on lines 19-37; they belong to the later dispute, where R. Yohanan gives a verse instead.",
+   "fix": "Empty the bottom line; base quiz and misconception on the derivation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "לימד על הזאה ראשונה שצריכה מנין"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Knowing what happens if the HP loses count during the service",
+   "problem": "The page says nothing about what happens if count is lost.",
+   "fix": "Remove.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "דלא מנה ולא טעה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "Scripture",
+   "problem": "Lines 37-45 are the dispute of R. Meir and R. Yehuda on how to count, and R. Elazar and R. Yohanan on why the first sprinkling is counted with each. None of it derives the goat's count.",
+   "fix": "Rewrite around the counting dispute and its reasons.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ושש אחת ושבע דברי רבי מאיר"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed derivation",
+   "quote": "not",
+   "problem": "The page derives the goat's lower seven from the bull ('as he did with the blood of the bull'), not independently of it.",
+   "fix": "The goat's seven lower sprinklings are learned from the bull through 'ka'asher asah'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "כשם שלמטה בפר שבע כך למטה בשעיר שבע"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].finalRuling",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].prerequisiteKnowledge"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "kareth",
+   "problem": "Kareth and a bar on imposing penalties by analogy appear nowhere on the page; the bottom line is fabricated.",
+   "fix": "Remove; no bottom line.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "הזאה ראשונה צריכה מנין"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "ולא פליגי מר כי אתריה"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content and wrong speaker",
+   "quote": "why does Scripture state it explicitly?",
+   "problem": "Line 37 quotes the Mishnah's count and line 38 opens a baraita of R. Meir and R. Yehuda; no such question is asked.",
+   "fix": "Baraita: R. Meir counts 'one and one... one and seven'; R. Yehuda 'two and one... seven and one'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "יהודה אומר אחת אחת ואחת"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false content",
+   "quote": "Analogy is insufficient to impose kareth penalties",
+   "problem": "The step at l41a says the two tannaim do not disagree; each follows his own place.",
+   "fix": "They do not disagree: each master follows the custom of his place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "מר כי אתריה ומר כי אתריה"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "Each explicit statement serves a distinct purpose",
+   "problem": "Line 43 is R. Yohanan teaching from the extra word 'yazeh' that the first sprinkling is counted with each one.",
+   "fix": "R. Yohanan: 'yazeh' teaches that the first sprinkling is counted with each one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "רבי יוחנן אמר אמר קרא"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "more than twice",
+   "problem": "Nothing on lines 45-49 discusses the number of entries or the incense entry; 'the Talmud establishes' it is false for this page.",
+   "fix": "Describe the placing on the golden stand and the shofar-box discussion.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "לא היו שופרות לקיני חובה"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 topic misrepresents its lines",
+   "quote": "HP exits",
+   "problem": "Most of the topic (lines 46-49: R. Yehuda on collection horns, Rav Yosef, Abaye's proposal) is missing from every field.",
+   "fix": "Add the Shekalim teaching, Rav Yosef's explanation and Abaye's question.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר רב יוסף מפני תערובת חובה בנדבה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita",
+   "problem": "The words 'he left and placed it on the golden stand' are the Mishnah's, quoted as a lemma.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "יצא והניחו על כן הזהב"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong line",
+   "quote": "yoma-055a-l01",
+   "problem": "The link goes to line 1 (hand technique), outside the topic's range and unrelated.",
+   "fix": "Remove the step or link within lines 45-47.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תנא כשהוא מזה אינו"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "swaps bowls at the gold stand",
+   "problem": "A narrative topic with no stated ruling; swapping bowls and the parallel service are not on these lines.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "יצא והניחו על כן הזהב"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The HP serves as messenger for both",
+   "problem": "Messenger status and whom each blood represents are not on the page.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "יצא והניחו על כן הזהב"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "'Like this, facing me'",
+   "problem": "The lemma kemangedana means 'like one who lashes', not 'like this, facing me'.",
+   "fix": "'Like one who lashes' - like striking with a strap...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כמנגדנא. כמכה ברצועה"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "first, 'two and twenty, three and twenty.'",
+   "problem": "The English is that of another line.",
+   "fix": "upward; and when he sprinkles the seven downward, he tilts his hand upward and sprinkles facing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "כלפי למעלה וכשהוא מזה"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "toward above; and when he sprinkles the seven downward ones",
+   "problem": "The English is that of another line.",
+   "fix": "first, 'two and twenty, three and twenty.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "תחילה שתים ועשרים"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "since one sprinkling is specified there",
+   "problem": "The English is that of another line.",
+   "fix": "than it, and all of them fall to the ground. 'From where",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "הימנה וכולן נופלות לארץ"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "lower than it, and all of them fall to the ground",
+   "problem": "The English is that of another line.",
+   "fix": "since one is specified for it, as it is written, 'and he shall sprinkle it'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "דמפורש בו אחת דכתיב"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "with the bull's above-sprinkling as we said",
+   "problem": "'As we said' closes the juxtaposition of the goat's lower sprinkling (to the goat's upper, Rashi 26). 'The bull's above' begins the next clause: it is what is needed for the baraita. It is not juxtaposed with the goat's lower.",
+   "fix": "as we said; the bull's 'above', about which you asked 'let it not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "כדאמרן למעלה דפר דקשיא לך"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "indicating that it is dispensable",
+   "problem": "Le'ikuva means indispensable.",
+   "fix": "indicating that it is indispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "לעיכובא"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[43].links",
+    "rashi[44].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi under a line it does not explain",
+   "quote": "",
+   "problem": "Rashi 43-44 explain the baraita's 'we learned that above for the goat is one' (segment l19, line 20), but are shown under l23 instead.",
+   "fix": "Link 43 to yoma-055a-l19; link 44 to yoma-055a-l19 and l25.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "למדנו למעלה בשעיר אחת"
+   }
+  },
+  {
+   "id": "F42",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l09].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslating gloss",
+   "quote": "upward,</b> i.e., “before the Ark cover,”",
+   "problem": "The bull's upward sprinkling is 'upon' the kapporet, not 'before' it.",
+   "fix": "not say upward, i.e., 'upon the face of the Ark cover', with regard to the bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לא יאמר למעלה בפר"
+   }
+  },
+  {
+   "id": "F43",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "P10 gloss contradicts Rashi",
+   "quote": "stated with regard to the goat",
+   "problem": "Rashi 35 says the juxtaposition is of the bull's 'before' to the bull's own 'upon', not to the goat's; so it is the bull's blood that would touch.",
+   "fix": "juxtapose the bull's 'before' to the bull's 'upon'; the blood of the bull would touch",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "לפני דפר לעל דפר"
+   }
+  },
+  {
+   "id": "F44",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l12].en"
+   ],
+   "severity": "S2",
+   "rule": "P10 gloss contradicts Rashi",
+   "quote": "juxtapose it to upward</b> stated with regard <b>to the bull",
+   "problem": "The goat's lower is juxtaposed to the goat's own upper (Rashi 26-27), not to the bull's.",
+   "fix": "juxtapose it to the upward sprinkling of the goat itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "לאקושי ליה מעלה דשעיר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse citations checked from memory of Leviticus 16, no verse text in the packet beyond quotes",
+  "Layout and line breaks beyond consistency with the Vilna lines"
+ ]
+}

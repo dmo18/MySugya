@@ -1,0 +1,416 @@
+{
+ "reviewId": "mc1-86a-c2",
+ "daf": "86a",
+ "pageReading": "L1-4: 'except for lo tisa'; lo tisa and all like it, also on R. Yehuda (down: repentance; up: suspends, Yom Kippur atones). L5-8: Horeb source (He clears others liable for prohibitions); L8-12: tannaim dispute, baraita. L12-17: Amar mar, R. Elazar: clears penitents only. L17-31: R. Matya and R. Elazar ben Azarya, three divisions with repentance, desecration of the Name ends at death. L31-35: Rav, Abaye's limit, Ravina, Abaye and two partners. L35-38: R. Yochanan, Yitzchak of R. Yannai's school, Rav Nachman bar Yitzchak. L38-47: Abaye's baraita, both sides. L47-53: R. Chama bar Chanina (healing; love vs fear), Rav Yehuda (love or fear vs suffering), R. Levi (Throne). L54: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah says 'He will not clear'",
+   "problem": "The words are introduced by תלמוד לומר, a verse cited inside the source; no Mishnah says it here.",
+   "fix": "the verse says 'He will not clear'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ת\"ל לא ינקה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The amud says nothing about the Rambam or a later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנאי היא דתניא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable/exempt)",
+   "quote": "the others exempt for prohibitions",
+   "problem": "The Hebrew speaks of those liable (חייבי) for prohibitions, not exempt.",
+   "fix": "the others liable for prohibitions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "שאר חייבי לאוין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the amud says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אלא כולן תולין ומיתה ממרקת"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Yitzchak of the school of Rav Nachman bar Yitzchak",
+   "problem": "The Hebrew says Yitzchak of the school of R. Yannai.",
+   "fix": "Yitzchak of the school of R. Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "יצחק דבי ר' ינאי אמר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yannai",
+   "problem": "The 'may his Master forgive so-and-so' case is said by Rav Nachman bar Yitzchak, not R. Yannai.",
+   "fix": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמר רב נחמן בר יצחק כגון דקא אמרי אינשי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic lists examples; no line states a halachic conclusion.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "היכי דמי חילול השם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "problem": "Each contradiction sets two verses against each other, not three.",
+   "fix": "two verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "כתיב שובו בנים שובבים דמעיקרא שובבים אתם וכתיב ארפא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three from a family",
+   "problem": "The verse says two from a family.",
+   "fix": "two from a family",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "אחד מעיר ושנים ממשפחה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three pairs of verses",
+   "problem": "There are two pairs of verses and two answers, not three.",
+   "fix": "The two pairs of verses; two answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "כאן מאהבה כאן מיראה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers",
+   "problem": "The amud gives two 'it is not difficult' answers, not three.",
+   "fix": "two answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "ל\"ק כאן מאהבה או מיראה כאן ע\"י יסורין"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "Rashi's three pictures",
+   "problem": "Only two pictures are given (uprooted sin, healed blemish).",
+   "fix": "Rashi's two pictures",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "השב מאהבה נעקר עונו מתחלתו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'have mastered you' - this shows they are called servants.",
+   "problem": "This English belongs to entry 61; the line says a transgression needs Yom Kippur, then quotes 'I will visit'.",
+   "fix": "that there is a transgression that requires Yom Kippur. 'and I will visit'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שיש עבירה שצריכה יוה\"כ"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that there is a transgression that requires Yom Kippur. 'and I will visit'",
+   "problem": "This English belongs to entry 14.",
+   "fix": "'I have mastered you' - this shows they are called servants.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "בעלתי בכם. אלמא עבדים מיקרו"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "comes upon him, and everyone says: what did they avail him",
+   "problem": "This English belongs to entry 45; the line says Mata Mechasya is Ravina's place.",
+   "fix": "'and Mata Mechasya' - the place of Ravina.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ומתא מחסיא. מקומו של רבינא"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'and Mata Mechasya' - the place of Ravina.",
+   "problem": "This English belongs to entry 28.",
+   "fix": "comes upon him, and everyone says: what did they avail him?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "באה עליו והכל אומרים מה הועילו לו"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction / P7",
+   "quote": "the stringent mechanism applies to the lenient sin",
+   "problem": "Rashi says the lenient goes with the lenient sin, not the stringent with the lenient.",
+   "fix": "the lenient mechanism applies to the lenient sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ומסתברא הקל לקלה"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l05].en"
+   ],
+   "severity": "S2",
+   "rule": "wrong verse number",
+   "quote": "(Exodus 20:6)",
+   "problem": "'Will not absolve' of 'You shall not take' is Exodus 20:7, as the English itself cites on line 1.",
+   "fix": "(Exodus 20:7)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ת\"ל לא ינקה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l01a].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicts Rashi",
+   "quote": "all severe prohibitions that carry punishment by a court",
+   "problem": "Rashi explains 'everything like it' as a full prohibition in general; the baraita lists full prohibition separately from court-imposed death.",
+   "fix": "meaning a full-fledged prohibition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לא תעשה גמור"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S3",
+   "rule": "source link omits a line",
+   "quote": "For karet, court-imposed death and a full prohibition",
+   "problem": "The quiz links stop at line 11; 'דין ועל לא תעשה גמור' stands on line 12.",
+   "fix": "Add line 12 to quizSeeds[2].sourceRefs."
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S3",
+   "rule": "source link omits a line",
+   "quote": "Israel, in whom I will be glorified",
+   "problem": "The end of the verse stands on line 43, not in the step's links (38 to 42).",
+   "fix": "Add line 43 to the step's sourceRefs."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse numbering checked from memory of standard numbering, not from an outside text",
+  "Hebrew against a printed Vilna scan"
+ ]
+}

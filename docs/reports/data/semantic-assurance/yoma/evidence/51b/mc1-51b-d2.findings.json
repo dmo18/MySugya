@@ -1,0 +1,1274 @@
+{
+ "reviewId": "mc1-51b-d2",
+ "daf": "51b",
+ "pageReading": "L1-8: the Gemara asks why not derive it from 'asher lo': a baraita says the High Priest brings the bull from his own, not the community's or the priests', and the repeated phrase makes this indispensable. L8-12: rejected, since the priests are atoned by it; Aaron's property is made ownerless for them, so perhaps also for substitution. L13-18: Mishnah, he walks in the Sanctuary to the two curtains, a cubit apart; R. Yosei: one curtain (Exodus 26:33). L18-23: Gemara, the Rabbis: that was the Tabernacle; in the Second Temple there was no amah teraksin, its sanctity was doubtful, so two curtains. L23-26: baraita, route: R. Yehuda altar and menorah, R. Meir table and altar, some say table and wall. L26-28: Rav Hisda, that is R. Yosei, entrance north; R. Yehuda, entrance south. L29-35: whom does R. Meir follow? R. Yosei, the table (arranged north-south) blocks him; or tables east-west and it is improper because of the Shekhina. L36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false ruling; dilemma presented as resolved",
+   "quote": "resolves R. Elazar's dilemma by establishing exclusive designation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "The proof from asher lo is rejected (lines 8-12: Aaron's property is made ownerless for his brothers, here too for substitution). The dilemma is about substitution for the bull, not exclusive designation of the service.",
+   "fix": "The Gemara tries to prove from 'which is for himself' that the other priests are not owners of the bull, then rejects the proof."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "on the right (south) side as a mark of kavod",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בין שלחן למזבח"
+   },
+   "problem": "The page gives no side as a rule and no kavod reason; a baraita disputes the route (R. Yehuda south, R. Meir north). Heading west, south is the left.",
+   "fix": "The Mishnah says he walks to the two curtains; a baraita disputes which route he takes."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Inside the Holy of Holies, he sprinkles the bull's blood once upward and seven times downward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "Nothing on 51b mentions sprinkling or counting; lines 23-36 concern the route to the curtain.",
+   "fix": "Delete and describe the dispute about the High Priest's route."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject of the dilemma",
+   "quote": "R. Elazar's question about personal obligations in Yom Kippur service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "נמי שאני בי גזא דאהרן"
+   },
+   "problem": "R. Elazar's question is whether the High Priest can make substitution for his bull, not about personal obligations.",
+   "fix": "Can 'which is for himself' settle whether the High Priest's bull admits substitution?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the Yom Kippur service covers only its specific atonement, not any personal obligations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משלו הוא מביא ולא משל ציבור"
+   },
+   "problem": "The verse teaches that the bull comes from his own property and not the community's; nothing concerns personal obligations.",
+   "fix": "'Which is for himself' teaches that he brings the bull from his own property."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 invented topic",
+   "quote": "The Verse That Closes the Door on Dual Intent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "There is no question of dual intent, and the proof from the verse is rejected.",
+   "fix": "'Which Is for Himself': Does It Settle Substitution?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "locks an entire service to its designated purpose - no personal intent may attach to it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משלו הוא מביא ולא משל ציבור"
+   },
+   "problem": "The phrase governs whose property the bull comes from, not intent.",
+   "fix": "The phrase teaches the bull must be his own, and repetition makes this indispensable."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דאשר לו אמר רחמנא"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the verse seals the Yom Kippur service to its designated atonement only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דאשר לו אמר רחמנא"
+   },
+   "problem": "The verse is about ownership of the bull.",
+   "fix": "'Which is for himself': the bull comes from his own property."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 false attribution",
+   "quote": "R. Elazar's ruling that the Yom Kippur service cannot serve as a personal vow fulfillment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "נמי שאני בי גזא דאהרן"
+   },
+   "problem": "R. Elazar gave no such ruling; he asked a question about substitution.",
+   "fix": "Does 'which is for himself' prove the other priests do not own the bull?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "the prohibition against using the designated service for a personal vow",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דאשר לו אמר רחמנא"
+   },
+   "problem": "No prohibition about personal vows and no derivation from a Mishnah appears.",
+   "fix": "The tension is whether the fellow priests own a share in the bull they are atoned by."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; proof rejection omitted",
+   "quote": "excluding any additional personal-vow function - the limiting phrase seals the exclusivity ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "The Gemara's actual move is to reject the proof; no vow function or exclusivity ruling exists.",
+   "fix": "The Gemara rejects the proof: Aaron's property is made ownerless for his brothers, for atonement and so perhaps for substitution."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "provides the textual basis for R. Elazar's ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "There is no ruling and the verse does not decide the question.",
+   "fix": "The verse does not settle R. Elazar's question."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.type"
+   ],
+   "severity": "S2",
+   "rule": "P4 claims a resolution the page does not reach",
+   "quote": "derivation_principle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "The attempted derivation for R. Elazar's question is rejected.",
+   "fix": "unresolved / rejected proof"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "closes off any additional personal-vow function",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דאשר לו אמר רחמנא"
+   },
+   "problem": "The phrase has nothing to do with personal vows.",
+   "fix": "Learners may think the verse settles substitution; the Gemara rejects that."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].type",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction; a question shown as a ruling",
+   "quote": "the Yom Kippur service is designated for its specific atonement - personal obligations cannot be discharged through it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ותיפוק לי דאשר לו"
+   },
+   "problem": "Line 1 is the Gemara's question ('let me derive it'), not a ruling about personal obligations.",
+   "fix": "Question: let it be derived from 'which is for himself' that he brings it from his own."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].type",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 undecided/rejected shown as resolved",
+   "quote": "R. Elazar's question is answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "Line 2 is a baraita, and the proof built on it is rejected at lines 8-12; the question is not answered.",
+   "fix": "Baraita: from his own, not the community's or the priests'; then the Gemara rejects the proof."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S2",
+   "rule": "P4 tag claims a resolution",
+   "quote": "R. Elazar resolution",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "No resolution is reached.",
+   "fix": "R. Elazar's question"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false correction",
+   "quote": "it excludes, rather than expands, any personal-vow use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דאשר לו אמר רחמנא"
+   },
+   "problem": "The correction states as fact something the page does not say at all.",
+   "fix": "'Asher lo' teaches the bull is from his own property."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The verse pins the Yom Kippur service to its specific designated atonement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "The verse does not resolve the question; the proof is rejected.",
+   "fix": "It does not: Aaron's property is made ownerless for the priests, so it proves nothing."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty",
+   "quote": "establishes that the Yom Kippur service is exclusively designated for its specific atonement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "וליטעמיך אחיו הכהנים אי לאו דקנו"
+   },
+   "problem": "The topic states no such ruling and ends with the proof rejected.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "walks west through the Sanctuary on the right (south) side as a mark of respect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בין שלחן למזבח"
+   },
+   "problem": "The Mishnah names no side and no reason; heading west the south is on the left.",
+   "fix": "The High Priest walks to the two curtains; one curtain or two?"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "היה מהלך בהיכל עד שמגיע"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The rule is to walk on the right side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "היה מהלך בהיכל עד שמגיע"
+   },
+   "problem": "No rule of walking on the right appears anywhere on the page.",
+   "fix": "The Mishnah and Gemara dispute whether one curtain or two separated the Holy of Holies."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Entering any important space: turn right as a mark of respect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "היה מהלך בהיכל עד שמגיע"
+   },
+   "problem": "No such rule is on the page.",
+   "fix": "In the Second Temple two curtains enclosed a cubit of doubtful sanctity."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "היה מהלך בהיכל עד שמגיע"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "walks south side (right)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בין שלחן למזבח"
+   },
+   "problem": "Heading west, south is the left; the page does not call the south side right or give kavod as a reason.",
+   "fix": "Two curtains or one before the Holy of Holies."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Turning right upon entry is a halachic norm of respect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אבל במקדש שני כיון דלא הואי אמה"
+   },
+   "problem": "No halachic norm of turning right is on the page; the topic's Gemara is about the missing one-cubit partition.",
+   "fix": "The Rabbis made two curtains because of doubt about the sanctity of the partition's cubit."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "enters the Sanctuary on the right (south) side because turning right upon entry is a halachic norm of respect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בין שלחן למזבח"
+   },
+   "problem": "Neither the side nor the reason is stated; the route is disputed.",
+   "fix": "The Rabbis require two curtains due to doubt; R. Yosei requires one."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 put in the Mishnah's mouth",
+   "quote": "The HP walks through the Sanctuary on the right (south) side heading west",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "היה מהלך בהיכל עד שמגיע"
+   },
+   "problem": "The Mishnah says only that he walks in the Sanctuary until between the two curtains; R. Yosei says there was one curtain.",
+   "fix": "The High Priest walks through the Sanctuary until between the two curtains, a cubit apart; R. Yosei: one curtain."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Walking on the right when entering is a mark of kavod (respect)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שפיר קאמר להו רבי יוסי לרבנן"
+   },
+   "problem": "The Gemara says nothing about walking on the right; it discusses R. Yosei's proof and the Rabbis' answer.",
+   "fix": "The Gemara: R. Yosei argues well; the Rabbis answer that his verse applies to the Tabernacle."
+  },
+  {
+   "id": "F32",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-051b-l02",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "היה מהלך בהיכל עד שמגיע"
+   },
+   "problem": "The Mishnah step links to segment l02, line 5, which is the baraita about the bull; the Mishnah starts on line 13.",
+   "fix": "lineId yoma-051b-l13, vilnaLine 13"
+  },
+  {
+   "id": "F33",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-051b-l06",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שפיר קאמר להו רבי יוסי לרבנן"
+   },
+   "problem": "The step links to line 6, in the bull topic, outside this topic's lines.",
+   "fix": "lineId yoma-051b-l18, vilnaLine 18"
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "HP right side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "היה מהלך בהיכל עד שמגיע"
+   },
+   "problem": "The tags 'HP right side' and 'kavod' name things not on the page.",
+   "fix": "parochet, amah teraksin"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false correction",
+   "quote": "Turning right upon entry is a halachic norm of respect, applied in the Temple as a legal requirement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בין שלחן למזבח"
+   },
+   "problem": "The correction asserts a rule the page never states.",
+   "fix": "The route is disputed between R. Yehuda, R. Meir and R. Yosei."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Walking on the right side is a mark of respect (kavod)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בין שלחן למזבח"
+   },
+   "problem": "The page says neither that he walks on the right nor why.",
+   "fix": "Ask why the Rabbis made two curtains."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 unsupported bottom line",
+   "quote": "The HP walks on the right (south) side of the Sanctuary heading west",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "No line states this ruling; the route is disputed.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject of the passage",
+   "quote": "Blood sprinkling inside the Holy of Holies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "Lines 23-36 are a baraita and discussion of the High Priest's route to the Holy of Holies; there is no sprinkling or counting.",
+   "fix": "Which route does the High Priest take to the Holy of Holies?"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content from another page",
+   "quote": "Once Up, Seven Down: The Counting Formula for Blood Sprinkling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "The counting formula is not on this amud.",
+   "fix": "The High Priest's route: altar, menorah, table and wall."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the same screen contradict; wrong number",
+   "quote": "eight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "This topic gives eight downward sprinklings while its own title and the page summary give seven; none of it is on the page.",
+   "fix": "Remove the sprinkling content; if kept anywhere it is seven downward."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "How does the High Priest count the blood sprinklings inside the Holy of Holies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "The page does not discuss counting sprinklings.",
+   "fix": "Where did the High Priest walk?"
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer; invented Mishnah",
+   "quote": "The Mishna establishes the formula",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "No Mishnah in this topic states a sprinkling formula; these lines are a baraita about the route.",
+   "fix": "A baraita disputes the route: R. Yehuda, R. Meir, and 'some say'."
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.takeaway.type",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the one upward sprinkling comes first, not last",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "No sprinkling appears on the page.",
+   "fix": "Rav Hisda: 'some say' is R. Yosei, who puts the entrance in the north."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].type",
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false ruling",
+   "quote": "HP sprinkles: once upward, then eight times downward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "The first step of this passage is the baraita on the route (R. Yehuda, R. Meir, some say).",
+   "fix": "Baraita: he walked between altar and menorah (R. Yehuda); between table and altar (R. Meir); some say between table and wall."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מאן יש אומרים אמר רב חסדא"
+   },
+   "problem": "No Mishnah speaks here; the passage is the Gemara and Rav Hisda.",
+   "fix": "Gemara / Rav Hisda"
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The formula keeps 'one' (achat) in every count",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מאן יש אומרים אמר רב חסדא"
+   },
+   "problem": "Nothing about a counting formula is said.",
+   "fix": "Who is 'some say'? Rav Hisda: R. Yosei, who says the entrance is in the north."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The counting must prevent any possibility of error",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שולחנות צפון ודרום מונחין"
+   },
+   "problem": "The page states no such principle; R. Meir's route turns on how the tables stood and on the Shekhina.",
+   "fix": "Tables north-south block the way; or east-west and it is improper due to the Shekhina."
+  },
+  {
+   "id": "F48",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs",
+    "sugyot[2].argumentFlow[1].sourceRefs",
+    "sugyot[2].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-051b-l0",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "All three steps link to lines 7 to 9 (bull topic), outside this topic's lines 23-34.",
+   "fix": "Link to segments l23, l28 and l31/l34."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].topicTags"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "counting formula",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "Tags name sprinkling and counting, which are not on the page.",
+   "fix": "High Priest's route, curtain entrance, table"
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "one sprinkling upward first, then eight times downward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "Asserts sprinkling facts that are not on this page, and eight contradicts the title's seven.",
+   "fix": "Replace with a correction about the route dispute."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "If he loses count he must restart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "Neither counting nor restarting nor why the formula was invented is on the page.",
+   "fix": "Ask why R. Meir does not have him enter directly."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 unsupported bottom line",
+   "quote": "The HP sprinkles once upward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "המזבח למנורה היה מהלך"
+   },
+   "problem": "The topic states no ruling and nothing about sprinkling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F53",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Eliezer's dilemma",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בעיא דרבי אלעזר"
+   },
+   "problem": "Rashi names R. Elazar, not R. Eliezer.",
+   "fix": "Rabbi Elazar's dilemma"
+  },
+  {
+   "id": "F54",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added wrong words",
+   "quote": "or fixedly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "הוא דמתכפרי ביה"
+   },
+   "problem": "Rashi says the priests are atoned by it only incidentally; line 2 continues that sentence. There is no 'whether ... or fixedly' alternative.",
+   "fix": "Line 1 '... that the priests only incidentally'; line 2 'are atoned by it, since which is his is written three times, to exclude the community'."
+  },
+  {
+   "id": "F55",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line",
+   "quote": "and the table - there is no path there either, since the altar is in the middle of the Sanctuary, and the southern table's edge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "פריפתה בצפון היא"
+   },
+   "problem": "This English translates printed line 57, not this line.",
+   "fix": "Give this line its own translation (now at line 57)."
+  },
+  {
+   "id": "F56",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line",
+   "quote": "its hanging is on the north, for regarding this he does not disagree,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "לשולחן אין דרך"
+   },
+   "problem": "This English translates printed line 34, not this line.",
+   "fix": "Give this line its own translation (now at line 34)."
+  },
+  {
+   "id": "F57",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line",
+   "quote": "and he cannot enter between the table and the wall. And if you should say he could go even between the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "שולחנות עשה שלמה"
+   },
+   "problem": "This English translates printed line 56, not this line.",
+   "fix": "Give this line its own translation (now at line 56)."
+  },
+  {
+   "id": "F58",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line",
+   "quote": "tables Shlomo made, as it is stated (II Chronicles 4):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "ולא מתעייל ליה"
+   },
+   "problem": "This English translates printed line 41, not this line.",
+   "fix": "Give this line its own translation (now at line 41)."
+  },
+  {
+   "id": "F59",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line",
+   "quote": "for any of the table to be in the south; therefore the tables block the path,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ראשי שולחנות מן הצפון לדרום"
+   },
+   "problem": "This English translates printed line 55, not this line.",
+   "fix": "Give this line its own translation (now at line 55)."
+  },
+  {
+   "id": "F60",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line",
+   "quote": "The heads of the tables from north to south were five in a single row, facing edge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "להיות כלום מן השולחן בדרום"
+   },
+   "problem": "This English translates printed line 50, not this line.",
+   "fix": "Give this line its own translation (now at line 50)."
+  },
+  {
+   "id": "F61",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge",
+    "sugyot[1].prerequisiteKnowledge",
+    "sugyot[2].prerequisiteKnowledge"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose background items",
+   "quote": "kavod in sacred spaces",
+   "problem": "Prerequisite items name kavod, sprinkling and service exclusivity, which do not prepare a learner for this page.",
+   "fix": "Temurah; the two curtains; layout of the Sanctuary."
+  },
+  {
+   "id": "F62",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 words moved between lines",
+   "quote": "when it does not come from their own property",
+   "problem": "The words translating line 3 (the fellow priests, not from their property) are given on line 2.",
+   "fix": "Keep each line's words on its own line."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Verse wording of Exodus, Chronicles and Leviticus checked only as quoted on the page or from knowledge of the text; no outside lookup",
+  "Step id numbers in argumentFlow (not reader-facing)"
+ ]
+}

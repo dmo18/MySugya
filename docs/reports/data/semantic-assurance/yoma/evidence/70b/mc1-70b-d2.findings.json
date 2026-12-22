@@ -1,0 +1,755 @@
+{
+ "reviewId": "mc1-70b-d2",
+ "daf": "70b",
+ "pageReading": "Lines 1-4: continuing from 70a, the Tanna devei Shmuel order for Rabbi Eliezer: the outer goat, then his ram and the people's ram, then the sin-offering parts, then the afternoon tamid. 4-9: Rabbi Eliezer follows the written order (Leviticus then Numbers); Rabbi Akiva puts the additional offerings with the morning tamid from 'besides the morning burnt-offering'. 9-12: Rabbi Eliezer uses 'besides the sin-offering of atonement' to teach that the outer goat atones for what the inner one does. 12-16: in Rabbi Akiva's name, Rabbi Yehuda says one lamb in the morning and six later; Rabbi Elazar son of Rabbi Shimon says six then one. 16-19: two verses, so split them. 19-24: Rabbi Yehuda fears weakness; Rabbi Elazar son of Rabbi Shimon fears negligence. 24-29: all there agree on one ram, like Rabbi; Rabbi Elazar son of Rabbi Shimon says two. 29-32: meaning of 'one' and the two verses on choice offerings. 32-35: lemma on sanctifying hands and feet; baraita: Aaron comes to take out the spoon and pan, cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "five immersions and ten sanctifications of the HP",
+   "problem": "The page's Gemara is about the order of the offerings, the seven lambs and the one ram; it says nothing of ten sanctifications, vestment changes or the kiyor, and the summary omits all its real content.",
+   "fix": "The order of the afternoon offerings (Rabbi Eliezer, Rabbi Akiva), how the seven lambs are divided, whether there is one ram or two, and the start of a baraita on removing the spoon and coal pan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "עביד כדכתיב עביד ברישא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Mishnah's service sequence for the HP after the Torah reading",
+   "problem": "Lines 1-11 are not a Mishnah: they continue the Tanna devei Shmuel baraita (Rabbi Eliezer's order) and the Gemara's analysis. Nothing here says he went to the bull and goat or counts immersions.",
+   "fix": "The end of Rabbi Eliezer's order of offerings (continued from 70a) and the Gemara's reasons for Rabbi Eliezer and Rabbi Akiva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שעיר הנעשה בחוץ"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Why did the HP need five immersions during the Yom Kippur service?",
+   "problem": "The topic's lines discuss the order of the offerings; five immersions, ten sanctifications and vestment changes as the subject are not on lines 1-11.",
+   "fix": "Rebuild the topic around the order of the offerings: Rabbi Eliezer (Leviticus first, then Numbers) against Rabbi Akiva (additional offerings with the morning tamid).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "עם תמיד של שחר עביד"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מאי טעמא דרבי אליעזר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "problem": "These steps are not from a Mishnah: line 1 continues the Tanna devei Shmuel baraita stating Rabbi Eliezer's view.",
+   "fix": "Tanna devei Shmuel, Rabbi Eliezer (continued from 70a).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שעיר הנעשה בחוץ"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as derived from the passage sequence",
+   "problem": "The Gemara on these lines does not discuss the removal of the ladle and fire-pan at all; this comes from Rashi, who says the tanna does not discuss it here.",
+   "fix": "Rashi: the baraita does not mention the removal of the ladle and fire-pan, which comes after the rams.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בטבילה חמישית ולא איירי הכא בהוצאת כף ומחתה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "",
+   "problem": "The step's words stand on lines 4-6 (segment l04), but the link names segment l07, line 7, which is Rabbi Akiva's reasoning.",
+   "fix": "lineId yoma-070b-l04, vilnaLine 4.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "עביד כדכתיב עביד ברישא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute presented as decided",
+   "quote": "The service follows scripture",
+   "problem": "This is only Rabbi Eliezer's reasoning; Rabbi Akiva holds the additional offerings go with the morning tamid, and his side appears in no step.",
+   "fix": "Rabbi Eliezer's reason: he follows the written order, Leviticus and then Numbers. Add Rabbi Akiva's reason as its own step.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "אלמא מוספין עם תמיד של שחר עביד להו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Mishnah",
+   "problem": "Here it is the Gemara answering on Rabbi Eliezer's behalf, not a Mishnah.",
+   "fix": "Gemara, for Rabbi Eliezer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ההוא מיבעי ליה על מה שזה מכפר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslated rule",
+   "quote": "atones for the same category of sin as the internal Yom Kippur goat - sins with awareness at the end but not at the beginning",
+   "problem": "Rashi gives sins with awareness at the end but not the beginning as what the external goat atones for; the shared feature with the inner goat is only that each atones for a matter that has awareness, not this category for the inner goat.",
+   "fix": "What the inner goat atones for, the outer one atones for: each atones only for a matter involving awareness, as explained in Shevuot.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בה ידיעה בתחילה שעיר הנעשה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 one side of an undecided dispute",
+   "quote": "Service follows Torat Kohanim sequence",
+   "problem": "The page records an open tannaitic dispute and states no ruling; the bottom line adopts Rabbi Eliezer and adds counts that are not on the page.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ורבי אליעזר האי מלבד חטאת הכפורים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order of vestments",
+   "quote": "(3) rams + eimurim - white",
+   "problem": "The rams and sacrificial parts are outer service done in golden vestments (the third immersion); the list also gives the first service as white and the bull burning as a separate gold immersion.",
+   "fix": "(1) morning tamid - gold; (2) day's service - white; (3) rams and eimurim - gold; (4) ladle and fire-pan - white; (5) afternoon tamid - gold.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כל אלו בטבילה שלישית"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "when the HP sanctified his hands and feet from the kiyor, he sat rather than stood",
+   "problem": "Lines 12-31 say nothing of a kiyor, a golden stool or sitting. They discuss how the seven lambs are divided between the morning and afternoon tamid and whether there is one ram or two.",
+   "fix": "Rewrite the topic: Rabbi Yehuda (one lamb in the morning, six later) against Rabbi Elazar son of Rabbi Shimon (six and one), their reasons, and Rabbi against Rabbi Elazar son of Rabbi Shimon on one ram or two.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אחד קרב עם תמיד של שחר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why is the HP forbidden to sit for sanctification",
+   "problem": "The page says nothing about sitting, and the question says forbidden while the same topic says he sat on a stool.",
+   "fix": "Why do Rabbi Yehuda and Rabbi Elazar son of Rabbi Shimon divide the seven lambs differently?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אחד קרב עם תמיד של שחר"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].finalRuling",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twice for each of the six immersions",
+   "problem": "There are five immersions and ten sanctifications, not six; six would give twelve, and the same topic's quiz and picture say five.",
+   "fix": "five immersions / five vestment changes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כל אלו בטבילה שלישית"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].sourceRefs[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "baraita",
+   "problem": "Line 12 is Rabbi Yehuda, in Rabbi Akiva's name, on the lambs; no baraita here speaks of the kiyor or ten sanctifications.",
+   "fix": "Rabbi Yehuda, citing Rabbi Akiva: one lamb with the morning tamid and six with the afternoon tamid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "רבי יהודה אומר משמו אחד"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].sourceRefs[0]",
+    "sugyot[1].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The HP wore white linen vestments for all inner (Holy of Holies) services",
+   "problem": "None of the vestment or immersion steps is on lines 12-31; the source links land on text about lambs and rams.",
+   "fix": "Remove these steps and write the page's actual steps.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מאי טעמא דרבי דכתיב אחד"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order of vestments",
+   "quote": "(3) white - rams and eimurim",
+   "problem": "The rams and sacrificial parts are performed in golden vestments, and the day's service (white) comes after the morning tamid (gold); white-gold-white-white-gold is wrong.",
+   "fix": "gold (morning tamid), white (day's service), gold (rams), white (spoon and pan), gold (afternoon tamid).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כל אלו בטבילה שלישית"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 narrative or not on the lines",
+   "quote": "The HP sanctified hands and feet from the kiyor ten times",
+   "problem": "The topic's lines state no ruling about sanctification or vestments.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דכולי עלמא מיהת חד איל"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The HP used the kiyor for sanctification between each service segment.",
+   "problem": "Lines 32-35 quote 'sanctified his hands and feet' and open a baraita asking why Aaron comes into the Tent of Meeting: to take out the spoon and coal pan. No kiyor or count of sanctifications appears, and the real content is omitted.",
+   "fix": "The Gemara cites a baraita: 'And Aaron shall come into the Tent of Meeting' means he comes to take out the spoon and the coal pan; the passage continues on the next amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "למה הוא בא להוציא את הכף"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "למה הוא בא להוציא את הכף"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "problem": "The content of lines 33-35 is a baraita (tanu rabbanan) that the Gemara cites.",
+   "fix": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "למה הוא בא להוציא את הכף"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated",
+   "quote": "The HP sanctified from the kiyor ten times on Yom Kippur.",
+   "problem": "The topic's lines state no such ruling.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "למה הוא בא להוציא את הכף"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange",
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "",
+   "problem": "Line 32 opens with the end of the second topic's last sentence, but the ranges give the line only to the third topic.",
+   "fix": "Declare line 32 shared (second topic ends at 32).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שמעון חד בחובה וחד בנדבה"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong actor",
+   "quote": "And [Rashi] does not",
+   "problem": "The one who does not discuss the removal here is the tanna of the baraita, not Rashi.",
+   "fix": "And [the tanna] does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולא איירי הכא בהוצאת כף ומחתה"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "outside atones, as it says, 'and a sin-offering goat,",
+   "problem": "The English belongs to Rashi line 22, not this line.",
+   "fix": "first; therefore his ram, the people's ram, and the sacrificial parts of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ברישא הלכך אילו ואיל העם"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "first; therefore his ram, the people's ram, and the sin-offering's",
+   "problem": "The English belongs to Rashi line 6, not this line.",
+   "fix": "outside atones, as it says, 'and a sin-offering goat,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "בחוץ מכפר שנאמר ושעיר חטאת"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the essential atonement. 'Perhaps he will be negligent' - and not",
+   "problem": "The English belongs to Rashi line 35, not this line.",
+   "fix": "For if you say he offers all the mussafin with",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "דאי אמרת כל המוספין"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "For if you say he offers all the mussafin with",
+   "problem": "The English belongs to Rashi line 32, not this line.",
+   "fix": "the essential atonement. 'Perhaps he will be negligent' - and not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "עיקר הכפרה דילמא פשע"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "Catchword: 'That the entire'",
+   "problem": "The English belongs to Rashi line 49, not this line.",
+   "fix": "since for the day's service he is diligent, and he renews",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דלגבי עבודת היום זריז הוא"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "since for the day's service he is diligent, and he renews",
+   "problem": "The English belongs to Rashi line 38, not this line.",
+   "fix": "Catchword: 'That the entire'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שכל"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "so one cannot learn from it",
+   "problem": "The Hebrew says 'and he does not derive from the Festivals' (regalim, where that verse is written); the English drops the Festivals and says one cannot learn from the verse.",
+   "fix": "of Atonement, and he does not derive [Yom Kippur] from the Festivals,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ומרגלים לא יליף"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[49].links"
+   ],
+   "severity": "S3",
+   "rule": "P14 catchword placement",
+   "quote": "",
+   "problem": "The Rashi catchword is shown under the segment about obligatory and voluntary offerings, not under the last Gemara segment or catchword row.",
+   "fix": "yoma-070b-l32",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שכל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F34",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[4].links"
+   ],
+   "severity": "S3",
+   "rule": "Rashi line under segment it explains",
+   "quote": "",
+   "problem": "The line ends with the lemma of the next comment (עביד, segment l04) but is linked only to l01.",
+   "fix": "add yoma-070b-l04",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "הסדר וכו עביד"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-070b-l24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong verse cited",
+   "quote": "(Leviticus 16:3)",
+   "problem": "The verse meant is the people's ram, 'and one ram for a burnt-offering' (Leviticus 16:5); Leviticus 16:3, as quoted, is Aaron's own ram and has no 'one'.",
+   "fix": "'and one ram for a burnt-offering' (Leviticus 16:5)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "בתורת כהנים ואיל אחד לעולה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether the High Priest sanctified from the kiyor at all on Yom Kippur (memory of another page says a golden flask was used); not shown on this page.",
+  "Vilna page layout geometry."
+ ]
+}

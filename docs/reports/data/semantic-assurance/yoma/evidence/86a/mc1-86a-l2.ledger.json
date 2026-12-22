@@ -1,0 +1,7413 @@
+{
+ "module": "yoma",
+ "daf": "86a",
+ "candidateFingerprint": "4bc2e668e47c54d58f5fb6724a308b6004e6af11364c4d5427d6473206f49277",
+ "topics": [
+  {
+   "sugyaId": "yoma-086a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 12
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "85b",
+    "startVilnaLine": 43,
+    "endVilnaLine": 45,
+    "justification": "The amud opens with מלא תשא, completing the source cut off after חוץ on 85b; the background item alone rests on those lines."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines of this topic and Rashi; no leftover wrong statement seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each named speaker against the speaker words on the lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, title, quiz, misconceptions and takeaway; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared hint, anchor, aha, takeaway and quiz conclusions with the step texts."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution, takeaway and finalRuling; no ruling is claimed beyond the lines."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The amud ends on a complete saying of R. Levi; no field uses the next amud's lines."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was traced to a Gemara line or Rashi entry, background to 85b lines."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer with its source lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the topic states no ruling to hold there."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared title, whats and page summary with the steps."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and its correction against the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot holds only ids on this amud and no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked each visualizable item against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz sourceRefs land on the lines that carry the words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Compared all references with the topic's line range, including shared edge lines."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "'You shall not take', the prohibition on taking God's name; the Gemara says of the first two sources that this means it 'and everything like it' (Rashi: a full prohibition).",
+     "claims": [
+      {
+       "claim": "'lo tisa' and everything like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "said of R. Yehuda's source too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Rashi: full prohibition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      },
+      {
+       "claim": "lo tisa is about His name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אף לא תשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "לֹא תִשָּׂא",
+     "claims": [
+      {
+       "claim": "headword lo tisa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא תשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "lo tisa",
+     "claims": [
+      {
+       "claim": "transliterates the words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "'And He clears', said at Horeb; R. Elazar reads it of those who repent, and 'He will not clear' of those who do not.",
+     "claims": [
+      {
+       "claim": "ונקה was said at Horeb",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לפי שנאמר"
+       }
+      },
+      {
+       "claim": "Horeb and He clears",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "בחורב ונקה"
+       }
+      },
+      {
+       "claim": "R. Elazar: clears repenters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מנקה הוא לשבין"
+       }
+      },
+      {
+       "claim": "does not clear non-repenters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואינו מנקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "וְנַקֵּה",
+     "claims": [
+      {
+       "claim": "headword venakeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "בחורב ונקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "venakeh",
+     "claims": [
+      {
+       "claim": "transliterates נקה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "תשובה ונקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A prohibition linked to a positive mitzva; a baraita lists it, with a positive mitzva, among the things for which repentance atones.",
+     "claims": [
+      {
+       "claim": "linked to a positive mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "לא תעשה שניתק לעשה"
+       }
+      },
+      {
+       "claim": "listed with positive mitzva under repentance atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על מה תשובה מכפרת על עשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "לֹא תַעֲשֶׂה שֶׁנִּיתַּק לַעֲשֵׂה",
+     "claims": [
+      {
+       "claim": "headword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "לא תעשה שניתק לעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "lo ta'aseh shenitak la'aseh",
+     "claims": [
+      {
+       "claim": "transliteration of the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ועל לא תעשה שניתק לעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "A full prohibition; a baraita lists it with karet and court-imposed death, where repentance suspends and Yom Kippur atones.",
+     "claims": [
+      {
+       "claim": "full prohibition listed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ועל לא תעשה גמור"
+       }
+      },
+      {
+       "claim": "with karet and court death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "על כריתות ועל מיתות בית"
+       }
+      },
+      {
+       "claim": "suspends and Yom Kippur atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "תולה ויוה\"כ מכפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "לֹא תַעֲשֶׂה גָּמוּר",
+     "claims": [
+      {
+       "claim": "headword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "lo ta'aseh gamur",
+     "claims": [
+      {
+       "claim": "transliteration of the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ועל לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Divisions of atonement; Rashi: they are divided in their atonement, this one thus and that one thus.",
+     "claims": [
+      {
+       "claim": "divisions of atonement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "חלוקי כפרה"
+       }
+      },
+      {
+       "claim": "divided in atonement, this thus that thus",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בכפרתן זה כך וזה כך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "חִלּוּקֵי כַפָּרָה",
+     "claims": [
+      {
+       "claim": "headword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "חלוקי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "chilukei kapara",
+     "claims": [
+      {
+       "claim": "transliterates chilukei kapara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ארבע' חלוקי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Desecration of the Name; Rashi, on R. Elazar ben Azarya's words: one who sins and causes others to sin.",
+     "claims": [
+      {
+       "claim": "desecration of the Name case in R. Elazar b. Azarya's answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מי שיש חילול השם בידו"
+       }
+      },
+      {
+       "claim": "Rashi: sins and causes others to sin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חילול השם. חוטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "חִילּוּל הַשֵּׁם",
+     "claims": [
+      {
+       "claim": "headword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "chilul Hashem",
+     "claims": [
+      {
+       "claim": "transliterates chilul Hashem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "Suffering; R. Elazar ben Azarya says it cleanses in cases of karet and court-imposed death, after repentance and Yom Kippur suspend.",
+     "claims": [
+      {
+       "claim": "suffering cleanses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "תשובה ויוה\"כ תולין ויסורין"
+       }
+      },
+      {
+       "claim": "for karet and court death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "עבר על כריתות ומיתות בית דין"
+       }
+      },
+      {
+       "claim": "R. Elazar b. Azarya is the answerer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר בן עזריה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "יִסּוּרִין",
+     "claims": [
+      {
+       "claim": "headword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ויסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "yisurin",
+     "claims": [
+      {
+       "claim": "transliterates yisurin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ביסורין למרק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].en",
+     "class": "SEMANTIC",
+     "value": "A place where they ask for payment; Abaye says that there Rav's case is no problem.",
+     "claims": [
+      {
+       "claim": "place where they ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "באתרא דתבעי"
+       }
+      },
+      {
+       "claim": "Abaye: no problem there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לית לן בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].he",
+     "class": "SEMANTIC",
+     "value": "אַתְרָא דְּתָבְעִי",
+     "claims": [
+      {
+       "claim": "headword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "באתרא דתבעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].translit",
+     "class": "SEMANTIC",
+     "value": "atra detav'i",
+     "claims": [
+      {
+       "claim": "transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "באתרא דלא תבעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the words 'except for \"You shall not take\"', and the Gemara replies that this means 'You shall not take' and everything like it (Rashi: a full prohibition); it gives the same reply on R. Yehuda, who says that from 'You shall not take' down repentance atones, while from 'You shall not take' up repentance suspends and Yom Kippur atones. A source on 'and He clears', said at Horeb, says God does not clear the taking of His name but does clear others liable for prohibitions. The Gemara answers that this is a dispute of tannaim and cites a baraita that puts a full prohibition among the cases where repentance suspends and Yom Kippur atones. R. Elazar explains 'He clears' and 'He will not clear': He clears those who repent and does not clear those who do not. R. Matya ben Charash asks R. Elazar ben Azarya in Rome about the four divisions of atonement that R. Yishmael would expound; he answers that they are three, with repentance in each, and goes through the cases, ending with desecration of the Name, where only death cleanses. The Gemara asks what desecration of the Name is like. Rav, R. Yochanan, Yitzchak of the school of R. Yannai and Rav Nachman bar Yitzchak each answer, and Abaye cites a baraita on making the Name of Heaven beloved. R. Chama (bar) Chanina says repentance brings healing to the world, and he and Rav Yehuda each resolve a pair of verses about it. R. Levi says repentance reaches the Throne of Glory.",
+     "claims": [
+      {
+       "claim": "opens with except for lo tisa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "חוץ מלא תשא"
+       }
+      },
+      {
+       "claim": "reply lo tisa and like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Rashi: full prohibition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      },
+      {
+       "claim": "R. Yehuda: from lo tisa down repentance atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר' יהודה אומר כל שהוא מלא תשא ולמטה"
+       }
+      },
+      {
+       "claim": "from it up suspends, YK atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "מלא תשא ולמעלה תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "source on ונקה at Horeb",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שנאמר בחורב תשובה ונקה"
+       }
+      },
+      {
+       "claim": "does not clear His name but clears other lavin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "את שמו שמו הוא דאינו מנקה אבל מנקה שאר חייבי לאוין"
+       }
+      },
+      {
+       "claim": "dispute of tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "baraita puts full lav with suspension",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "תולה ויוה\"כ מכפר על כריתות"
+       }
+      },
+      {
+       "claim": "R. Elazar: clears repenters not others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מנקה הוא לשבין ואינו מנקה לשאינן שבין"
+       }
+      },
+      {
+       "claim": "R. Matya asks R. Elazar b. Azarya in Rome about four divisions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שאל ר' מתיא בן חרש את ר' אלעזר בן עזריה ברומי"
+       }
+      },
+      {
+       "claim": "R. Yishmael expounded them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שהיה רבי ישמעאל דורש"
+       }
+      },
+      {
+       "claim": "three with repentance in each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "שלשה הן ותשובה עם כל אחד ואחד"
+       }
+      },
+      {
+       "claim": "death cleanses for desecration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ומיתה ממרקת"
+       }
+      },
+      {
+       "claim": "Gemara asks what desecration is like",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היכי דמי חילול השם"
+       }
+      },
+      {
+       "claim": "Rav answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אמר רב כגון אנא"
+       }
+      },
+      {
+       "claim": "R. Yochanan answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רבי יוחנן אמר כגון אנא"
+       }
+      },
+      {
+       "claim": "Yitzchak of R. Yannai's school",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "יצחק דבי ר' ינאי אמר"
+       }
+      },
+      {
+       "claim": "Rav Nachman b. Yitzchak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אמר רב נחמן בר יצחק"
+       }
+      },
+      {
+       "claim": "Abaye cites baraita on making the Name beloved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "שיהא שם שמים מתאהב על ידך"
+       }
+      },
+      {
+       "claim": "R. Chama: repentance brings healing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "גדולה תשובה שמביאה רפאות לעולם"
+       }
+      },
+      {
+       "claim": "R. Chama resolves verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "חנינא רמי כתיב שובו בנים שובבים"
+       }
+      },
+      {
+       "claim": "Rav Yehuda resolves verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "רב יהודה רמי"
+       }
+      },
+      {
+       "claim": "R. Levi: reaches the Throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         53
+        ],
+        "quote": "לוי גדולה תשובה שמגעת עד כסא הכבוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l01].label",
+     "class": "SEMANTIC",
+     "value": "'You shall not take' and everything like it",
+     "claims": [
+      {
+       "claim": "label: lo tisa and like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l01].text",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the words 'except for \"You shall not take\"'. The reply: 'You shall not take' and everything like it. Rashi: at first one would think it is excepted because 'He will not clear' is written; 'everything like it' means a full prohibition.",
+     "claims": [
+      {
+       "claim": "opens with except for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "חוץ מלא תשא"
+       }
+      },
+      {
+       "claim": "reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "would think excepted because He will not clear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "משום דכתיב לא ינקה"
+       }
+      },
+      {
+       "claim": "full prohibition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ליה. לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l01].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step gives the Gemara's reply that lo tisa stands for itself and everything like it."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l02].label",
+     "class": "SEMANTIC",
+     "value": "Come and hear: R. Yehuda's line",
+     "claims": [
+      {
+       "claim": "come and hear R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ת\"ש ר' יהודה אומר"
+       }
+      },
+      {
+       "claim": "his line at lo tisa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר' יהודה אומר כל שהוא מלא תשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l02].text",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda says: anything from 'You shall not take' down, repentance atones; from 'You shall not take' up, repentance suspends and Yom Kippur atones.",
+     "claims": [
+      {
+       "claim": "from lo tisa down atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מלא תשא ולמטה תשובה מכפרת"
+       }
+      },
+      {
+       "claim": "up suspends and YK atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ולמעלה תשובה תולה ויוה\"כ מכפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l02].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yehuda's baraita is brought with תא שמע against the earlier explanation and is then answered."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l04].label",
+     "class": "SEMANTIC",
+     "value": "The same reply",
+     "claims": [
+      {
+       "claim": "same reply label",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l04].text",
+     "class": "SEMANTIC",
+     "value": "Here too: 'You shall not take' and everything like it.",
+     "claims": [
+      {
+       "claim": "here too the reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מכפר לא תשא וכל דדמי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step repeats the reply that answers R. Yehuda's challenge."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l05].label",
+     "class": "SEMANTIC",
+     "value": "Come and hear: 'and He clears' at Horeb",
+     "claims": [
+      {
+       "claim": "come and hear Horeb",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ת\"ש לפי שנאמר בחורב תשובה ונקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l05].text",
+     "class": "SEMANTIC",
+     "value": "Since repentance was said at Horeb, 'and He clears', one might think that even 'You shall not take' is among them; the verse says 'He will not clear'. One might think the same of the others liable for prohibitions; the verse says 'His name': it is His name that He does not clear, but He clears the others liable for prohibitions. Rashi: 'and He clears' was said after the incident of the Calf, when Moshe went up to pray for them, and the clearing is through repentance.",
+     "claims": [
+      {
+       "claim": "might think lo tisa is among them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "יכול אף לא תשא עמהן"
+       }
+      },
+      {
+       "claim": "verse says He will not clear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ת\"ל לא ינקה"
+       }
+      },
+      {
+       "claim": "might think same of other lavin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "יכול אף שאר חייבי לאוין כן"
+       }
+      },
+      {
+       "claim": "His name: does not clear it, clears others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ת\"ל את שמו שמו הוא דאינו מנקה אבל מנקה שאר חייבי לאוין"
+       }
+      },
+      {
+       "claim": "said after the Calf when Moshe prayed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מעשה העגל כשעלה משה להתפלל עליהן"
+       }
+      },
+      {
+       "claim": "clearing through repentance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ינקה בתשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l05].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Horeb source is brought with תא שמע as a further challenge, answered next by תנאי היא."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l08].label",
+     "class": "SEMANTIC",
+     "value": "It is a dispute of tannaim",
+     "claims": [
+      {
+       "claim": "dispute of tannaim label",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l08].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers: it is a dispute of tannaim, as taught in a baraita. For what does repentance atone? For a positive mitzva and for a prohibition linked to a positive mitzva. For what does repentance suspend and Yom Kippur atone? For karet, for court-imposed death and for a full prohibition.",
+     "claims": [
+      {
+       "claim": "dispute, as taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "repentance atones for positive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על מה תשובה מכפרת על עשה"
+       }
+      },
+      {
+       "claim": "and linked prohibition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ועל לא תעשה שניתק לעשה"
+       }
+      },
+      {
+       "claim": "suspends and YK atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ועל מה תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "karet, court death, full lav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "על כריתות ועל מיתות בית דין ועל לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l08].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara closes the challenge by saying tannaim dispute the point, which answers it without ruling."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three short sources with one repeated reply and a tannaitic dispute make a moderate argument."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When a source sets 'You shall not take' apart, does it mean that one prohibition, or others like it too?",
+     "claims": [
+      {
+       "claim": "lo tisa set apart and like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Horeb source sets name apart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "את שמו שמו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "'You shall not take' and everything like it: when does repentance atone?",
+     "claims": [
+      {
+       "claim": "lo tisa and like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "when repentance atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על מה תשובה מכפרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the words 'except for \"You shall not take\"'. The Gemara replies: 'You shall not take' and everything like it (Rashi: a full prohibition). It then brings R. Yehuda: from 'You shall not take' down, repentance atones; from 'You shall not take' up, repentance suspends and Yom Kippur atones. The reply is the same. A third source, on 'and He clears' said at Horeb, says that God does not clear the taking of His name but does clear the others liable for prohibitions. The Gemara answers that this is a dispute of tannaim, and cites a baraita: repentance atones for a positive mitzva and for a prohibition linked to a positive mitzva; for karet, court-imposed death and a full prohibition, repentance suspends and Yom Kippur atones.",
+     "claims": [
+      {
+       "claim": "opening words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "חוץ מלא תשא"
+       }
+      },
+      {
+       "claim": "Rashi full prohibition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      },
+      {
+       "claim": "R. Yehuda's line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מלא תשא ולמטה תשובה מכפרת"
+       }
+      },
+      {
+       "claim": "above: suspends and YK",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "מלא תשא ולמעלה תשובה תולה"
+       }
+      },
+      {
+       "claim": "same reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Horeb source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בחורב תשובה ונקה"
+       }
+      },
+      {
+       "claim": "clears other lavin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אבל מנקה שאר חייבי לאוין"
+       }
+      },
+      {
+       "claim": "tannaim dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "baraita atones list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "לא תעשה שניתק לעשה"
+       }
+      },
+      {
+       "claim": "baraita suspend list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "על כריתות ועל מיתות בית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same words, 'You shall not take', are read widely in the first two sources, together with everything like them, while the source on Horeb sets the taking of His name apart from the others liable for prohibitions.",
+     "claims": [
+      {
+       "claim": "first two read widely",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Horeb sets name apart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שמו הוא דאינו מנקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "On the first two sources the Gemara gives one reply: 'You shall not take' and everything like it, which Rashi explains as a full prohibition. The source on Horeb says in so many words that God clears the others liable for prohibitions, and there the Gemara gives a different reply: it is a dispute of tannaim (תנאי היא), as the baraita it cites shows.",
+     "claims": [
+      {
+       "claim": "one reply on first two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Rashi full prohibition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      },
+      {
+       "claim": "Horeb says clears others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אבל מנקה שאר חייבי לאוין"
+       }
+      },
+      {
+       "claim": "different reply: tannai hi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The source on Horeb says God does not clear the taking of His name but does clear the others liable for prohibitions. The baraita cited at the end says that for a full prohibition repentance suspends and Yom Kippur atones.",
+     "claims": [
+      {
+       "claim": "does not clear His name, clears others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שמו הוא דאינו מנקה אבל מנקה"
+       }
+      },
+      {
+       "claim": "baraita: full lav suspended",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "full prohibition in that list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ועל לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does 'You shall not take' stand apart from all other prohibitions, or does a full prohibition go together with it?",
+     "claims": [
+      {
+       "claim": "lo tisa apart or together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "full prohibition in baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners take 'You shall not take and everything like it' as shrinking the group to that one verse. It widens it: per Rashi, everything like it means a full prohibition.",
+     "claims": [
+      {
+       "claim": "everything like it widens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Rashi: full prohibition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "First two sources: 'and everything like it'. Horeb: 'His name', but not the others. So: a dispute of tannaim.",
+     "claims": [
+      {
+       "claim": "first two: like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Horeb: His name not others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "את שמו שמו הוא דאינו מנקה"
+       }
+      },
+      {
+       "claim": "so tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The matter is left as a dispute of tannaim; these lines do not decide between them.",
+     "claims": [
+      {
+       "claim": "left as dispute of tannaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara reads 'You shall not take' in the first two sources as including everything like it, and answers the source on Horeb by saying that tannaim dispute the matter.",
+     "claims": [
+      {
+       "claim": "first two include like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Horeb answered by dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway is about how the sources are read, not a practical ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "'Everything like it' adds to that verse. Rashi explains it as a full prohibition.",
+     "claims": [
+      {
+       "claim": "adds to that verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "full prohibition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ליה. לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "'You shall not take and everything like it' means only the taking of God's name.",
+     "claims": [
+      {
+       "claim": "phrase in question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "On R. Yehuda's words it replies 'You shall not take and everything like it'. On the source on Horeb, which says God clears the others liable for prohibitions, it replies that it is a dispute of tannaim.",
+     "claims": [
+      {
+       "claim": "reply on R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "Horeb says clears others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מנקה שאר חייבי לאוין"
+       }
+      },
+      {
+       "claim": "reply: tannai hi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives the source on Horeb the same reply as it gives on R. Yehuda's words.",
+     "claims": [
+      {
+       "claim": "Horeb gets different reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "It separates them: for a prohibition linked to a positive mitzva repentance atones, while for a full prohibition repentance suspends and Yom Kippur atones.",
+     "claims": [
+      {
+       "claim": "linked lav: atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "תשובה מכפרת על עשה ועל לא תעשה שניתק לעשה"
+       }
+      },
+      {
+       "claim": "full lav: suspends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "full lav listed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita at the end treats every prohibition alike.",
+     "claims": [
+      {
+       "claim": "baraita distinguishes prohibitions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "לא תעשה שניתק לעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 85b: Rav Yehuda explained the Mishnah's 'repentance atones for a positive mitzva and for a prohibition' as a prohibition linked to a positive mitzva, but not a full prohibition. Against this a source was raised that lists as light ones a positive mitzva and a prohibition, 'except for'; its next words open this amud.",
+     "claims": [
+      {
+       "claim": "Rav Yehuda explained it as linked prohibition, not full",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר רב יהודה הכי קאמר על עשה ועל לא תעשה שניתק לעשה ועל לא תעשה גמור לא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "source raised listing light ones, except",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "ורמינהו אלו הן קלות עשה ולא תעשה חוץ"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "next words open this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מלא תשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "It means 'You shall not take' and everything like it. Rashi, on the same words in the first reply: a full prohibition.",
+     "claims": [
+      {
+       "claim": "lo tisa and like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא תשא וכל דדמי ליה"
+       }
+      },
+      {
+       "claim": "full prohibition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara explain 'You shall not take' in R. Yehuda's words, and what does Rashi say it includes?",
+     "claims": [
+      {
+       "claim": "R. Yehuda's words with lo tisa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר' יהודה אומר כל שהוא מלא תשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "That it is the taking of His name that God does not clear, but He does clear the others liable for prohibitions.",
+     "claims": [
+      {
+       "claim": "His name not cleared",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "את שמו שמו הוא דאינו מנקה"
+       }
+      },
+      {
+       "claim": "others cleared",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אבל מנקה שאר חייבי לאוין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does the source on Horeb learn from the words 'His name'?",
+     "claims": [
+      {
+       "claim": "source expounds His name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ת\"ל את שמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "For a positive mitzva and for a prohibition linked to a positive mitzva. For karet, court-imposed death and a full prohibition, repentance suspends and Yom Kippur atones.",
+     "claims": [
+      {
+       "claim": "atones list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מכפרת על עשה ועל לא תעשה שניתק לעשה"
+       }
+      },
+      {
+       "claim": "suspend list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "על כריתות ועל מיתות בית דין ועל לא תעשה גמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "In the baraita cited at the end, for what does repentance alone atone?",
+     "claims": [
+      {
+       "claim": "baraita: what repentance atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דתניא על מה תשובה מכפרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's line at 'You shall not take': from it down, repentance atones; from it up, repentance suspends and Yom Kippur atones",
+     "claims": [
+      {
+       "claim": "R. Yehuda line at lo tisa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מלא תשא ולמטה תשובה מכפרת"
+       }
+      },
+      {
+       "claim": "above: suspends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "מלא תשא ולמעלה תשובה תולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A single line at lo tisa with rules above and below it suits a diagram."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The baraita's two lists: repentance atones (positive mitzva, prohibition linked to a positive mitzva); repentance suspends and Yom Kippur atones (karet, court-imposed death, full prohibition)",
+     "claims": [
+      {
+       "claim": "atones list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מכפרת על עשה ועל לא תעשה שניתק"
+       }
+      },
+      {
+       "claim": "suspend list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "על כריתות ועל מיתות בית דין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita sets two lists side by side, which is a comparison."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-086a-s02",
+   "lineRange": {
+    "startVilnaLine": 12,
+    "endVilnaLine": 31
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines of this topic and Rashi; no leftover wrong statement seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each named speaker against the speaker words on the lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, title, quiz, misconceptions and takeaway; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared hint, anchor, aha, takeaway and quiz conclusions with the step texts."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution, takeaway and finalRuling; no ruling is claimed beyond the lines."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The amud ends on a complete saying of R. Levi; no field uses the next amud's lines."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was traced to a Gemara line or Rashi entry, background to 85b lines."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer with its source lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the topic states no ruling to hold there."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared title, whats and page summary with the steps."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and its correction against the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot holds only ids on this amud and no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked each visualizable item against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz sourceRefs land on the lines that carry the words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Compared all references with the topic's line range, including shared edge lines."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-086a-l12].label",
+     "class": "SEMANTIC",
+     "value": "How do we know?",
+     "claims": [
+      {
+       "claim": "how do we know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מנא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l12].text",
+     "class": "SEMANTIC",
+     "value": "The Master said: since repentance was said at Horeb, 'and He clears'. How do we know this?",
+     "claims": [
+      {
+       "claim": "Master said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמר מר לפי שנאמר"
+       }
+      },
+      {
+       "claim": "Horeb and He clears, how know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "בחורב ונקה מנא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l12].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words מנא לן ask for the source of the statement quoted from the Master."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l13].label",
+     "class": "SEMANTIC",
+     "value": "R. Elazar: those who repent and those who do not",
+     "claims": [
+      {
+       "claim": "R. Elazar: repenters and not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מנקה הוא לשבין ואינו מנקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l13].text",
+     "class": "SEMANTIC",
+     "value": "As taught in a baraita, R. Elazar says: one cannot say 'He clears', since 'He will not clear' was already said, and one cannot say 'He will not clear', since 'He clears' was already said. How so? He clears those who repent and does not clear those who do not repent. Rashi: the two phrases are written next to each other.",
+     "claims": [
+      {
+       "claim": "baraita R. Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "דתניא ר' אלעזר אומר"
+       }
+      },
+      {
+       "claim": "cannot say clears since will not clear said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אי אפשר לומר נקה שכבר נאמר לא ינקה"
+       }
+      },
+      {
+       "claim": "cannot say will not clear since clears said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ואי אפשר לומר לא ינקה שכבר נאמר נקה"
+       }
+      },
+      {
+       "claim": "how: clears repenters only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "הא כיצד מנקה הוא לשבין ואינו מנקה לשאינן שבין"
+       }
+      },
+      {
+       "claim": "written next to each other",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דכתיב נקה לא ינקה גבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l13].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Elazar's baraita supplies the source the question asked for."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l17].label",
+     "class": "SEMANTIC",
+     "value": "R. Matya ben Charash asks in Rome",
+     "claims": [
+      {
+       "claim": "R. Matya asks in Rome",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שאל ר' מתיא בן חרש"
+       }
+      },
+      {
+       "claim": "in Rome",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלעזר בן עזריה ברומי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l17].text",
+     "class": "SEMANTIC",
+     "value": "R. Matya ben Charash asked R. Elazar ben Azarya in Rome: have you heard the four divisions of atonement that R. Yishmael would expound? Rashi: divided in their atonement, this one thus and that one thus.",
+     "claims": [
+      {
+       "claim": "question to R. Elazar b. Azarya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שאל ר' מתיא בן חרש את ר' אלעזר בן עזריה ברומי"
+       }
+      },
+      {
+       "claim": "four divisions R. Yishmael expounded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "שמעת ארבע' חלוקי כפרה שהיה רבי ישמעאל דורש"
+       }
+      },
+      {
+       "claim": "divided in atonement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "בכפרתן זה כך וזה כך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l17].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Matya puts a direct question to R. Elazar ben Azarya about the divisions."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l19].label",
+     "class": "SEMANTIC",
+     "value": "Three, and repentance with each",
+     "claims": [
+      {
+       "claim": "three and repentance with each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "שלשה הן ותשובה עם כל אחד ואחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l19].text",
+     "class": "SEMANTIC",
+     "value": "He said: they are three, and repentance is with each one. Rashi: repentance is not one of the divisions, because it is needed for all of them.",
+     "claims": [
+      {
+       "claim": "he said three with repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר שלשה הן ותשובה"
+       }
+      },
+      {
+       "claim": "repentance not one of divisions",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "תשובה אינה מן החלוקין"
+       }
+      },
+      {
+       "claim": "needed for all",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לכולן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l19].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The reply that there are three answers R. Matya's question."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l20].label",
+     "class": "SEMANTIC",
+     "value": "A positive mitzva",
+     "claims": [
+      {
+       "claim": "positive mitzva case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "עבר על עשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l20].text",
+     "class": "SEMANTIC",
+     "value": "One who transgressed a positive mitzva and repented does not move from there until he is forgiven, as it is said: 'Return, wayward children'. Rashi: and immediately 'I will heal'; so there is a transgression that is atoned through repentance alone.",
+     "claims": [
+      {
+       "claim": "positive and repented",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "עבר על עשה ושב"
+       }
+      },
+      {
+       "claim": "forgiven before moving",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אינו זז משם עד שמוחלין לו שנאמר"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שובו בנים שובבים"
+       }
+      },
+      {
+       "claim": "immediately I will heal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שובו בנים. ומיד ארפא"
+       }
+      },
+      {
+       "claim": "atoned through repentance alone",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שיש עבירה שמכפרת בתשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l20].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The line states the rule for a positive mitzva with its verse."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l22].label",
+     "class": "SEMANTIC",
+     "value": "A prohibition",
+     "claims": [
+      {
+       "claim": "prohibition case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "עבר על לא תעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l22].text",
+     "class": "SEMANTIC",
+     "value": "One who transgressed a prohibition and repented: repentance suspends and Yom Kippur atones, as it is said: 'For on this day shall atonement be made for you, from all your sins'.",
+     "claims": [
+      {
+       "claim": "prohibition and repented",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "עבר על לא תעשה ועשה תשובה"
+       }
+      },
+      {
+       "claim": "suspends, YK atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "שנאמר כי ביום הזה יכפר עליכם מכל חטאתיכם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l22].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The line states the rule for a prohibition with its verse."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l25].label",
+     "class": "SEMANTIC",
+     "value": "Karet and court-imposed death",
+     "claims": [
+      {
+       "claim": "karet and court death case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "עבר על כריתות ומיתות בית דין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l25].text",
+     "class": "SEMANTIC",
+     "value": "One who transgressed what carries karet or court-imposed death and repented: repentance and Yom Kippur suspend and suffering cleanses, as it is said: 'I will visit their transgression with the rod, and their iniquity with strokes'.",
+     "claims": [
+      {
+       "claim": "karet/court death repented",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "עבר על כריתות ומיתות בית דין ועשה תשובה"
+       }
+      },
+      {
+       "claim": "repentance and YK suspend, suffering cleanses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "תשובה ויוה\"כ תולין ויסורין ממרקין"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "שנאמר ופקדתי בשבט פשעם ובנגעים עונם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l25].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The line states the rule for karet and court death with its verse."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l28].label",
+     "class": "SEMANTIC",
+     "value": "Desecration of the Name",
+     "claims": [
+      {
+       "claim": "desecration label",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l28].text",
+     "class": "SEMANTIC",
+     "value": "But for one who has desecration of the Name on his hands, repentance has no power to suspend, nor Yom Kippur to atone, nor suffering to cleanse. Rather, all of them suspend and death cleanses, as it is said: 'This iniquity shall not be atoned for until you die'. Rashi: this is one who sins and causes others to sin.",
+     "claims": [
+      {
+       "claim": "no power to suspend",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אבל מי שיש חילול השם בידו אין לו כח בתשובה לתלות"
+       }
+      },
+      {
+       "claim": "nor YK nor suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ולא ביוה\"כ לכפר ולא ביסורין למרק"
+       }
+      },
+      {
+       "claim": "all suspend, death cleanses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אלא כולן תולין ומיתה ממרקת"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אם יכופר העון הזה לכם עד תמותון"
+       }
+      },
+      {
+       "claim": "sins and causes others",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חוטא"
+       }
+      },
+      {
+       "claim": "causes others to sin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ומחטיא אחרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l28].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The line states the rule for desecration of the Name with its verse."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A derivation from two verses and a tiered set of cases make a moderate level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If repentance goes with every division of atonement, what else is needed in each case?",
+     "claims": [
+      {
+       "claim": "repentance with each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ותשובה עם כל אחד ואחד"
+       }
+      },
+      {
+       "claim": "more needed per case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ויוה\"כ מכפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "He clears those who repent; the divisions of atonement and desecration of the Name",
+     "claims": [
+      {
+       "claim": "clears repenters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מנקה הוא לשבין"
+       }
+      },
+      {
+       "claim": "divisions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ארבע' חלוקי"
+       }
+      },
+      {
+       "claim": "desecration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "How do we know that repentance was said at Horeb? R. Elazar, in a baraita: one cannot say 'He clears', since 'He will not clear' was said, and one cannot say 'He will not clear', since 'He clears' was said; so He clears those who repent and does not clear those who do not. Then R. Matya ben Charash asks R. Elazar ben Azarya in Rome whether he has heard the four divisions of atonement that R. Yishmael would expound. He answers: they are three, and repentance goes with each one. He goes through the cases: a positive mitzva, a prohibition, karet and court-imposed death, and then one who has desecration of the Name on his hands, for whom repentance, Yom Kippur and suffering all suspend and death cleanses.",
+     "claims": [
+      {
+       "claim": "how do we know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "בחורב ונקה מנא לן"
+       }
+      },
+      {
+       "claim": "R. Elazar baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אי אפשר לומר נקה שכבר נאמר לא ינקה"
+       }
+      },
+      {
+       "claim": "other direction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ואי אפשר לומר לא ינקה שכבר נאמר נקה"
+       }
+      },
+      {
+       "claim": "clears repenters only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מנקה הוא לשבין ואינו מנקה לשאינן שבין"
+       }
+      },
+      {
+       "claim": "R. Matya asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שאל ר' מתיא בן חרש"
+       }
+      },
+      {
+       "claim": "four divisions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "שמעת ארבע' חלוקי כפרה"
+       }
+      },
+      {
+       "claim": "three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "שלשה הן ותשובה"
+       }
+      },
+      {
+       "claim": "positive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "עבר על עשה"
+       }
+      },
+      {
+       "claim": "prohibition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "עבר על לא תעשה"
+       }
+      },
+      {
+       "claim": "karet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "עבר על כריתות"
+       }
+      },
+      {
+       "claim": "desecration: all suspend, death cleanses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "כולן תולין ומיתה ממרקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The two phrases 'He clears' and 'He will not clear' do not cancel each other: R. Elazar gives one to those who repent and the other to those who do not.",
+     "claims": [
+      {
+       "claim": "clears to repenters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מנקה הוא לשבין"
+       }
+      },
+      {
+       "claim": "not to non-repenters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואינו מנקה לשאינן שבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "R. Elazar ben Azarya gives each case with a verse. A positive mitzva: he does not move from there until he is forgiven. A prohibition: repentance suspends and Yom Kippur atones. Karet and court-imposed death: repentance and Yom Kippur suspend and suffering cleanses. Desecration of the Name: all of these suspend and death cleanses. On which verse goes with which case, Rashi says it stands to reason that the lighter goes with the lighter and the severe with the severe.",
+     "claims": [
+      {
+       "claim": "positive: does not move",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אינו זז משם עד שמוחלין לו שנאמר"
+       }
+      },
+      {
+       "claim": "prohibition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "karet: suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "תשובה ויוה\"כ תולין ויסורין ממרקין"
+       }
+      },
+      {
+       "claim": "desecration: death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "כולן תולין ומיתה ממרקת"
+       }
+      },
+      {
+       "claim": "lighter to lighter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומסתברא הקל לקלה"
+       }
+      },
+      {
+       "claim": "severe to severe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "והחמור לחמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "R. Matya ben Charash asks about four divisions of atonement; R. Elazar ben Azarya says they are three, and repentance goes with each one. Rashi: repentance is not one of the divisions, since it is needed for all of them.",
+     "claims": [
+      {
+       "claim": "asks about four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ארבע' חלוקי כפרה"
+       }
+      },
+      {
+       "claim": "three with repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "שלשה הן ותשובה עם כל אחד ואחד"
+       }
+      },
+      {
+       "claim": "repentance not a division",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "תשובה אינה מן החלוקין שהיא צריכה"
+       }
+      },
+      {
+       "claim": "needed for all",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לכולן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does repentance do by itself, and when are Yom Kippur, suffering or death needed as well?",
+     "claims": [
+      {
+       "claim": "repentance alone for positive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "עבר על עשה ושב"
+       }
+      },
+      {
+       "claim": "death needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ומיתה ממרקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners hear that repentance has no power to suspend for desecration of the Name and conclude that it does nothing there. The next words say that all of them suspend, and death cleanses.",
+     "claims": [
+      {
+       "claim": "no power to suspend",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אין לו כח בתשובה לתלות"
+       }
+      },
+      {
+       "claim": "all suspend, death cleanses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אלא כולן תולין ומיתה ממרקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Positive mitzva: forgiven on the spot. Prohibition: Yom Kippur. Karet and court-imposed death: suffering. Desecration of the Name: death.",
+     "claims": [
+      {
+       "claim": "positive on the spot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אינו זז משם עד שמוחלין לו"
+       }
+      },
+      {
+       "claim": "YK",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ויסורין ממרקין"
+       }
+      },
+      {
+       "claim": "death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומיתה ממרקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "R. Elazar's reading answers how repentance is known from 'and He clears'. R. Elazar ben Azarya answers R. Matya ben Charash: three, with repentance in each, and he gives the cases with their verses.",
+     "claims": [
+      {
+       "claim": "R. Elazar reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא כיצד מנקה הוא לשבין"
+       }
+      },
+      {
+       "claim": "three with repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "שלשה הן ותשובה"
+       }
+      },
+      {
+       "claim": "cases with verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שובו בנים שובבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In R. Elazar ben Azarya's answer, repentance goes with every case, and what is needed beyond it differs: nothing more for a positive mitzva, Yom Kippur for a prohibition, suffering as well for karet and court-imposed death, and death for desecration of the Name.",
+     "claims": [
+      {
+       "claim": "repentance in every case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ותשובה עם כל אחד ואחד"
+       }
+      },
+      {
+       "claim": "positive nothing more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "עד שמוחלין לו"
+       }
+      },
+      {
+       "claim": "prohibition YK",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "karet suffering too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "תולין ויסורין ממרקין"
+       }
+      },
+      {
+       "claim": "desecration death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ומיתה ממרקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway describes how atonement is structured rather than a practical ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "He answers that they are three, and that repentance is with each one.",
+     "claims": [
+      {
+       "claim": "three with repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "שלשה הן ותשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Elazar ben Azarya agrees that there are four divisions.",
+     "claims": [
+      {
+       "claim": "four were asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ארבע' חלוקי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "They do not complete the atonement, but all of them suspend, and death cleanses.",
+     "claims": [
+      {
+       "claim": "all suspend death cleanses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אלא כולן תולין ומיתה ממרקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "For desecration of the Name, repentance, Yom Kippur and suffering do nothing.",
+     "claims": [
+      {
+       "claim": "no power alone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אין לו כח בתשובה לתלות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "He does not move from there until he is forgiven. Rashi: this is a transgression atoned through repentance alone.",
+     "claims": [
+      {
+       "claim": "not move until forgiven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אינו זז משם עד שמוחלין לו"
+       }
+      },
+      {
+       "claim": "repentance alone",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לבדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "One who transgressed a positive mitzva and repented must wait for Yom Kippur.",
+     "claims": [
+      {
+       "claim": "positive and repented forgiven at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "עבר על עשה ושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He clears those who repent and does not clear those who do not repent.",
+     "claims": [
+      {
+       "claim": "clears repenters only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מנקה הוא לשבין ואינו מנקה לשאינן שבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does R. Elazar resolve 'He clears' and 'He will not clear'?",
+     "claims": [
+      {
+       "claim": "the two phrases question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אי אפשר לומר נקה"
+       }
+      },
+      {
+       "claim": "how so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא כיצד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Repentance suspends and Yom Kippur atones, from 'For on this day shall atonement be made for you, from all your sins'.",
+     "claims": [
+      {
+       "claim": "suspends YK atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "כי ביום הזה יכפר עליכם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to R. Elazar ben Azarya, what happens when one transgressed a prohibition and repented?",
+     "claims": [
+      {
+       "claim": "case of prohibition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "עבר על לא תעשה ועשה תשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "For karet and court-imposed death, suffering cleanses after repentance and Yom Kippur suspend. For desecration of the Name, all of these suspend and death cleanses.",
+     "claims": [
+      {
+       "claim": "karet: suffering cleanses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "תשובה ויוה\"כ תולין ויסורין ממרקין"
+       }
+      },
+      {
+       "claim": "desecration: death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "כולן תולין ומיתה ממרקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What completes atonement for karet and court-imposed death, and what for desecration of the Name?",
+     "claims": [
+      {
+       "claim": "karet case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "עבר על כריתות ומיתות בית דין"
+       }
+      },
+      {
+       "claim": "desecration case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מי שיש חילול השם בידו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "R. Elazar ben Azarya's cases: positive mitzva (repentance, forgiven on the spot); prohibition (repentance suspends, Yom Kippur atones); karet and court-imposed death (repentance and Yom Kippur suspend, suffering cleanses); desecration of the Name (all of these suspend, death cleanses)",
+     "claims": [
+      {
+       "claim": "positive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אינו זז משם עד שמוחלין לו"
+       }
+      },
+      {
+       "claim": "prohibition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "תשובה תולה ויוה\"כ מכפר"
+       }
+      },
+      {
+       "claim": "karet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "תשובה ויוה\"כ תולין ויסורין ממרקין"
+       }
+      },
+      {
+       "claim": "desecration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "כולן תולין ומיתה ממרקת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The cases rise step by step from lightest to gravest, which is a sequence."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "R. Elazar's reading: 'He clears' for those who repent, 'He will not clear' for those who do not",
+     "claims": [
+      {
+       "claim": "clears repenters, not others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מנקה הוא לשבין ואינו מנקה לשאינן שבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Repenters and non-repenters are set against each other, which is a contrast."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-086a-s03",
+   "lineRange": {
+    "startVilnaLine": 31,
+    "endVilnaLine": 47
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines of this topic and Rashi; no leftover wrong statement seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each named speaker against the speaker words on the lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, title, quiz, misconceptions and takeaway; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared hint, anchor, aha, takeaway and quiz conclusions with the step texts."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution, takeaway and finalRuling; no ruling is claimed beyond the lines."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The amud ends on a complete saying of R. Levi; no field uses the next amud's lines."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was traced to a Gemara line or Rashi entry, background to 85b lines."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer with its source lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the topic states no ruling to hold there."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared title, whats and page summary with the steps."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and its correction against the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot holds only ids on this amud and no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked each visualizable item against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz sourceRefs land on the lines that carry the words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Compared all references with the topic's line range, including shared edge lines."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-086a-l31].label",
+     "class": "SEMANTIC",
+     "value": "What is desecration of the Name like?",
+     "claims": [
+      {
+       "claim": "what is desecration like",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היכי דמי חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l31].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: what is a case of desecration of the Name?",
+     "claims": [
+      {
+       "claim": "Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היכי דמי חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l31].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words היכי דמי ask for a concrete case of the term."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l31b].label",
+     "class": "SEMANTIC",
+     "value": "Rav: meat not paid for at once",
+     "claims": [
+      {
+       "claim": "Rav: meat not paid at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אמר רב כגון אנא אי שקילנא בישרא מטבחא ולא יהיבנא דמי לאלתר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l31b].text",
+     "class": "SEMANTIC",
+     "value": "Rav said: like me, if I take meat from the butcher and do not give the money at once. Rashi: when I delay paying, he says that I am a thief and learns from me to be lax about theft.",
+     "claims": [
+      {
+       "claim": "Rav: like me, meat from butcher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אמר רב כגון אנא אי שקילנא בישרא מטבחא"
+       }
+      },
+      {
+       "claim": "not paid at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ולא יהיבנא דמי לאלתר"
+       }
+      },
+      {
+       "claim": "delay: says I am a thief",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מאחר לפרוע הוא אומר שאני גזלן"
+       }
+      },
+      {
+       "claim": "learns to be lax about theft",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ולמד ממני להיות מזלזל בגזל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l31b].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav's words give a case that answers the question."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l32].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: only where they do not ask",
+     "claims": [
+      {
+       "claim": "Abaye: only where not asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר אביי לא שנו אלא באתרא דלא תבעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l32].text",
+     "class": "SEMANTIC",
+     "value": "Abaye said: this was taught only in a place where they do not ask for payment, but where they ask, there is no problem with it. Rashi: where they do not ask, it is not the butcher's way to go and ask for what is owed him, and it is on the buyer to bring him the money at his house.",
+     "claims": [
+      {
+       "claim": "taught only where they do not ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר אביי לא שנו אלא באתרא דלא תבעי"
+       }
+      },
+      {
+       "claim": "where they ask no problem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "אבל באתרא דתבעי לית לן בה"
+       }
+      },
+      {
+       "claim": "not butcher's way to ask",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שאין דרך"
+       }
+      },
+      {
+       "claim": "butcher does not demand credit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הטבח לילך ולתבוע הקפותיו"
+       }
+      },
+      {
+       "claim": "buyer must bring money home",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "הלוקח להביא לו מעותיו לביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l32].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye states a limit on when Rav's case holds."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l33].label",
+     "class": "SEMANTIC",
+     "value": "Ravina: Mata Mechasya",
+     "claims": [
+      {
+       "claim": "Ravina: Mata Mechasya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רבינא ומתא מחסיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l33].text",
+     "class": "SEMANTIC",
+     "value": "Ravina said: Mata Mechasya is a place where they ask. Rashi: it is Ravina's place.",
+     "claims": [
+      {
+       "claim": "place where they ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רבינא ומתא מחסיא אתרא דתבעי הוא"
+       }
+      },
+      {
+       "claim": "Ravina's place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מקומו של רבינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l33].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ravina states a fact about which kind of place his town is."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l34].label",
+     "class": "SEMANTIC",
+     "value": "Abaye with two partners",
+     "claims": [
+      {
+       "claim": "Abaye and two partners",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "הוא אביי כדשקיל בישרא מתרי שותפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l34].text",
+     "class": "SEMANTIC",
+     "value": "When Abaye took meat from two partners, he gave a zuz to this one and a zuz to that one, and afterwards brought them together and made the accounting. Rashi: perhaps the one's partner would not know that he had been paid, and there would be desecration of the Name here; at the accounting they give him meat to match what they took.",
+     "claims": [
+      {
+       "claim": "zuz to each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אביי כדשקיל בישרא מתרי שותפי יהיב זוזא להאי וזוזא להאי"
+       }
+      },
+      {
+       "claim": "then brought together and accounted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והדר מקרב להו גבי הדדי ועביד חושבנא"
+       }
+      },
+      {
+       "claim": "partner might not know",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ידע חבירו שנתתיו לו ויש כאן חילול"
+       }
+      },
+      {
+       "claim": "give him meat to match",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ונותנין לו בשר כנגד מה שנטלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l34].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The line reports Abaye's own conduct as a statement of fact."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l35].label",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan: four cubits",
+     "claims": [
+      {
+       "claim": "R. Yochanan four cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רבי יוחנן אמר כגון אנא דמסגינא ארבע אמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l35].text",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan said: like me, who walks four cubits without Torah and without tefillin. Rashi: not everyone knows that I have been weakened by my study, and they learn from me to be idle from Torah study.",
+     "claims": [
+      {
+       "claim": "like me walking four cubits without Torah and tefillin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "כגון אנא דמסגינא ארבע אמות בלא תורה ובלא תפילין"
+       }
+      },
+      {
+       "claim": "not everyone knows weakened by study",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שנחלשתי בגרסתי ולמדין הימני"
+       }
+      },
+      {
+       "claim": "learn to be idle from Torah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "להבטל מתלמוד תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l35].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yochanan offers another case in answer to the same question."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l36].label",
+     "class": "SEMANTIC",
+     "value": "Yitzchak of the school of R. Yannai: fellows ashamed",
+     "claims": [
+      {
+       "claim": "Yitzchak: fellows ashamed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "יצחק דבי ר' ינאי אמר כל שחביריו מתביישין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l36].text",
+     "class": "SEMANTIC",
+     "value": "Yitzchak of the school of R. Yannai said: anyone whose fellows are ashamed because of his reputation (this is desecration of the Name). Rashi: because of a bad name that goes out about him.",
+     "claims": [
+      {
+       "claim": "anyone whose fellows are ashamed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "כל שחביריו מתביישין מחמת שמועתו"
+       }
+      },
+      {
+       "claim": "this is desecration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "היינו חילול השם"
+       }
+      },
+      {
+       "claim": "bad name goes out",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מחמת שם רע היוצא עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l36].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Yitzchak offers a further definition in answer to the question."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l37].label",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman bar Yitzchak: what people say",
+     "claims": [
+      {
+       "claim": "Rav Nachman: what people say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אמר רב נחמן בר יצחק כגון דקא אמרי אינשי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l37].text",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman bar Yitzchak said: as when people say, 'May his Master forgive so-and-so'. Rashi: may his Maker forgive him for his deeds.",
+     "claims": [
+      {
+       "claim": "May his Master forgive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "כגון דקא אמרי אינשי שרא ליה מריה לפלניא"
+       }
+      },
+      {
+       "claim": "Maker forgive his deeds",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ימחול יוצרו על"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l37].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Nachman bar Yitzchak gives another example in answer."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l38].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: a baraita on 'You shall love'",
+     "claims": [
+      {
+       "claim": "Abaye baraita on You shall love",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אביי אמר כדתניא ואהבת את ה' אלהיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l38].text",
+     "class": "SEMANTIC",
+     "value": "Abaye said: as taught in a baraita, 'You shall love the Lord your God': that the Name of Heaven should become beloved through you. One should read, repeat and serve Torah scholars, and his dealings with people should be gentle. People say: fortunate is his father who taught him Torah, fortunate is his teacher who taught him Torah, woe to people who did not learn Torah; see how pleasant are his ways, how proper are his deeds. Of him the verse says: 'You are My servant, Israel, in whom I will be glorified'. Rashi: 'read' is Scripture and 'repeat' is Mishnah.",
+     "claims": [
+      {
+       "claim": "Name beloved through you",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "שיהא שם שמים מתאהב על ידך"
+       }
+      },
+      {
+       "claim": "read repeat serve, gentle dealings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "שיהא קורא ושונה ומשמש ת\"ח ויהא משאו ומתנו בנחת עם הבריות"
+       }
+      },
+      {
+       "claim": "fortunate father and teacher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אשרי אביו שלמדו תורה אשרי רבו שלמדו תורה"
+       }
+      },
+      {
+       "claim": "woe to unlearned; pleasant ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אוי להם לבריות שלא למדו תורה פלוני שלמדו תורה ראו כמה נאים דרכיו"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ויאמר לי עבדי אתה ישראל אשר בך אתפאר"
+       }
+      },
+      {
+       "claim": "read is Scripture, repeat Mishnah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "קורא. מקרא: ושונה. משנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: The text drops the baraita's words 'So-and-so who was taught Torah', so 'see how pleasant are his ways' follows 'woe to people who did not learn Torah' with no stated subject.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed with the auditor. Minor: the law, the speaker and the source stay right for the reader; logged."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l38].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye's baraita is his answer to the question about desecration and its opposite."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l43].label",
+     "class": "SEMANTIC",
+     "value": "The baraita's other side",
+     "claims": [
+      {
+       "claim": "other side of baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "אבל מי שקורא ושונה ומשמש ת\"ח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l43].text",
+     "class": "SEMANTIC",
+     "value": "But one who reads, repeats and serves Torah scholars, and whose dealings are not faithful and whose speech with people is not gentle: people say, woe to so-and-so who learned Torah, woe to his father, woe to his teacher; see how corrupt are his deeds and how ugly are his ways. Of him the verse says: 'when it was said of them, These are the people of the Lord, and they have gone out of His land'. Rashi: this is what Scripture calls desecration of the Name.",
+     "claims": [
+      {
+       "claim": "reads but dealings not faithful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אבל מי שקורא ושונה ומשמש ת\"ח ואין משאו ומתנו באמונה"
+       }
+      },
+      {
+       "claim": "speech not gentle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ואין דבורו בנחת עם הבריות"
+       }
+      },
+      {
+       "claim": "woe to him, father, teacher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "אוי לו לפלוני שלמד תורה אוי לו לאביו שלמדו תורה אוי לו לרבו"
+       }
+      },
+      {
+       "claim": "corrupt deeds ugly ways",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "ראו כמה מקולקלין מעשיו וכמה מכוערין דרכיו"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "באמור להם עם ה' אלה ומארצו יצאו"
+       }
+      },
+      {
+       "claim": "Scripture calls this desecration",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "את זו קרא הכתוב חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l43].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The second half of the baraita states the contrary case."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A list of short cases and one baraita make a moderate level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "What does each sage give as a case of desecration of the Name?",
+     "claims": [
+      {
+       "claim": "sages' cases of desecration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היכי דמי חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "What is desecration of the Name like? The sages' cases and Abaye's baraita",
+     "claims": [
+      {
+       "claim": "what is desecration like",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היכי דמי חילול השם"
+       }
+      },
+      {
+       "claim": "Abaye's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "אביי אמר כדתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks what desecration of the Name is like. Rav: like me, if I take meat from the butcher and do not give the money at once. Abaye limits this to a place where they do not ask for payment. Ravina says Mata Mechasya is a place where they ask, and Abaye's own practice with two partners is told. R. Yochanan: like me, who walks four cubits without Torah and without tefillin. Yitzchak of the school of R. Yannai: anyone whose fellows are ashamed because of his reputation. Rav Nachman bar Yitzchak: when people say 'may his Master forgive so-and-so'. Abaye cites a baraita on 'You shall love the Lord your God': the Name of Heaven should become beloved through you. It sets the learned person whose dealings with people are gentle against the one whose dealings are not faithful and whose speech with people is not gentle.",
+     "claims": [
+      {
+       "claim": "asks what desecration is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היכי דמי חילול השם"
+       }
+      },
+      {
+       "claim": "Rav's meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אי שקילנא בישרא מטבחא ולא יהיבנא"
+       }
+      },
+      {
+       "claim": "Abaye limits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר אביי לא שנו אלא באתרא דלא תבעי"
+       }
+      },
+      {
+       "claim": "Ravina Mata Mechasya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ומתא מחסיא אתרא דתבעי"
+       }
+      },
+      {
+       "claim": "Abaye's practice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "כדשקיל בישרא מתרי שותפי"
+       }
+      },
+      {
+       "claim": "R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ארבע אמות בלא תורה ובלא תפילין"
+       }
+      },
+      {
+       "claim": "Yitzchak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "כל שחביריו מתביישין מחמת שמועתו"
+       }
+      },
+      {
+       "claim": "Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שרא ליה מריה לפלניא"
+       }
+      },
+      {
+       "claim": "Abaye's baraita on love",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "שיהא שם שמים מתאהב על ידך"
+       }
+      },
+      {
+       "claim": "gentle versus not faithful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ואין משאו ומתנו באמונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "In the baraita both people read, repeat and serve Torah scholars. What differs is their dealings and speech with people, and with it what people say of their fathers and teachers.",
+     "claims": [
+      {
+       "claim": "both read and serve: first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "שיהא קורא ושונה ומשמש ת\"ח"
+       }
+      },
+      {
+       "claim": "second also",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "מי שקורא ושונה ומשמש ת\"ח ואין משאו ומתנו"
+       }
+      },
+      {
+       "claim": "what people say differs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "אוי לו לפלוני שלמד תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The sages answer with cases, Rav and R. Yochanan each saying 'like me'. Rashi explains Rav: when I delay paying, the butcher says that I am a thief and learns from me to be lax about theft. Rashi explains R. Yochanan: not everyone knows that I have been weakened by my study, and they learn from me to be idle from Torah. Abaye then cites a baraita that sets out both sides: what people say of a learned person whose dealings are gentle, and what they say of one whose dealings are not faithful.",
+     "claims": [
+      {
+       "claim": "Rav like me",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אמר רב כגון אנא"
+       }
+      },
+      {
+       "claim": "R. Yochanan like me",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רבי יוחנן אמר כגון אנא"
+       }
+      },
+      {
+       "claim": "Rashi on Rav: thief",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הוא אומר שאני גזלן"
+       }
+      },
+      {
+       "claim": "Rashi on R. Yochanan",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שנחלשתי בגרסתי ולמדין הימני"
+       }
+      },
+      {
+       "claim": "gentle side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "ויהא משאו ומתנו בנחת עם הבריות"
+       }
+      },
+      {
+       "claim": "not faithful side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ואין משאו ומתנו באמונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rav gives not paying the butcher at once as a case, but Abaye says that where they ask for payment there is no problem with it.",
+     "claims": [
+      {
+       "claim": "Rav's case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ולא יהיבנא דמי לאלתר"
+       }
+      },
+      {
+       "claim": "Abaye: no problem where they ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "באתרא דתבעי לית לן בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does desecration of the Name look like in practice?",
+     "claims": [
+      {
+       "claim": "question of what it looks like",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היכי דמי חילול השם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners think Rav's case applies everywhere. Abaye says it was taught only where they do not ask for payment; where they ask, there is no problem with it.",
+     "claims": [
+      {
+       "claim": "taught only where not asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר אביי לא שנו אלא באתרא דלא תבעי"
+       }
+      },
+      {
+       "claim": "where asked no problem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "אבל באתרא דתבעי לית לן בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Rav: meat unpaid. R. Yochanan: four cubits. Yitzchak: fellows ashamed. Rav Nachman bar Yitzchak: 'may his Master forgive him'. Abaye: beloved through you.",
+     "claims": [
+      {
+       "claim": "Rav meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "שקילנא בישרא מטבחא"
+       }
+      },
+      {
+       "claim": "four cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ארבע אמות"
+       }
+      },
+      {
+       "claim": "ashamed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שחביריו מתביישין"
+       }
+      },
+      {
+       "claim": "Master forgive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שרא ליה מריה"
+       }
+      },
+      {
+       "claim": "beloved through you",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "שם שמים מתאהב על ידך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara lists the answers one after another and does not choose between them. Rav's case is limited by Abaye to a place where they do not ask for payment.",
+     "claims": [
+      {
+       "claim": "answers listed: Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אמר רב כגון אנא"
+       }
+      },
+      {
+       "claim": "then R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רבי יוחנן אמר"
+       }
+      },
+      {
+       "claim": "Abaye limits Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לא שנו אלא באתרא דלא תבעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The sages answer with cases: meat not paid for at once where they do not ask for payment, four cubits without Torah and tefillin, a reputation that shames one's fellows, people saying 'may his Master forgive so-and-so', and the baraita's learned person whose dealings are not faithful.",
+     "claims": [
+      {
+       "claim": "meat where not asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר אביי לא שנו אלא באתרא דלא תבעי"
+       }
+      },
+      {
+       "claim": "four cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ארבע אמות בלא תורה ובלא תפילין"
+       }
+      },
+      {
+       "claim": "shames fellows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "שחביריו מתביישין מחמת שמועתו"
+       }
+      },
+      {
+       "claim": "Master forgive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שרא ליה מריה לפלניא"
+       }
+      },
+      {
+       "claim": "not faithful learner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ואין משאו ומתנו באמונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway gathers examples of a concept and states no ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Abaye says it was taught only in a place where they do not ask for payment. Where they ask, there is no problem with it.",
+     "claims": [
+      {
+       "claim": "only where not asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר אביי לא שנו אלא באתרא דלא תבעי"
+       }
+      },
+      {
+       "claim": "where asked no problem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "באתרא דתבעי לית לן בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav's case is desecration of the Name in every town.",
+     "claims": [
+      {
+       "claim": "limit on Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לא שנו אלא באתרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "He gave a zuz to each one, and only afterwards brought them together and made the accounting.",
+     "claims": [
+      {
+       "claim": "zuz each then accounting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "יהיב זוזא להאי וזוזא להאי והדר מקרב להו גבי הדדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Abaye brought the two partners together before he paid them.",
+     "claims": [
+      {
+       "claim": "order of paying and bringing together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והדר מקרב להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "He reads, repeats and serves Torah scholars. What is wrong is that his dealings are not faithful and his speech with people is not gentle.",
+     "claims": [
+      {
+       "claim": "he reads repeats serves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "מי שקורא ושונה ומשמש ת\"ח"
+       }
+      },
+      {
+       "claim": "dealings not faithful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ואין משאו ומתנו באמונה"
+       }
+      },
+      {
+       "claim": "speech not gentle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ואין דבורו בנחת עם הבריות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "In the baraita, the one of whom people say 'woe' did not learn Torah.",
+     "claims": [
+      {
+       "claim": "woe is said of one who learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "אוי לו לפלוני שלמד תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Only in a place where they do not ask for payment. Where they ask, there is no problem with it.",
+     "claims": [
+      {
+       "claim": "only where not asked, no problem where asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "לא שנו אלא באתרא דלא תבעי אבל באתרא דתבעי לית לן בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Where, according to Abaye, does Rav's case of the butcher apply?",
+     "claims": [
+      {
+       "claim": "Abaye on Rav's case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר אביי לא שנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan, speaking of himself. Rashi: not everyone knows that he has been weakened by his study, and they learn from him to be idle from Torah study.",
+     "claims": [
+      {
+       "claim": "R. Yochanan speaks of himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רבי יוחנן אמר כגון אנא"
+       }
+      },
+      {
+       "claim": "weakened by study",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שנחלשתי בגרסתי"
+       }
+      },
+      {
+       "claim": "idle from Torah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "להבטל מתלמוד תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Who gives walking four cubits without Torah and without tefillin as a case, and how does Rashi explain it?",
+     "claims": [
+      {
+       "claim": "four cubits case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ארבע אמות בלא תורה ובלא תפילין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "That the Name of Heaven should become beloved through you: one should read, repeat and serve Torah scholars, and deal gently with people.",
+     "claims": [
+      {
+       "claim": "Name beloved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "שיהא שם שמים מתאהב על ידך"
+       }
+      },
+      {
+       "claim": "read repeat serve gently",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "שיהא קורא ושונה ומשמש ת\"ח ויהא משאו ומתנו בנחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What does the baraita learn from 'You shall love the Lord your God'?",
+     "claims": [
+      {
+       "claim": "verse learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ואהבת את ה' אלהיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "Woe to so-and-so who learned Torah, woe to his father who taught him Torah, woe to his teacher who taught him Torah; see how corrupt are his deeds and how ugly are his ways.",
+     "claims": [
+      {
+       "claim": "woe formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "אוי לו לפלוני שלמד תורה אוי לו לאביו שלמדו תורה אוי לו לרבו שלמדו תורה"
+       }
+      },
+      {
+       "claim": "corrupt and ugly",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "ראו כמה מקולקלין מעשיו וכמה מכוערין דרכיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "What do people say of the one whose dealings are not faithful and whose speech is not gentle?",
+     "claims": [
+      {
+       "claim": "one with unfaithful dealings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ואין משאו ומתנו באמונה"
+       }
+      },
+      {
+       "claim": "speech",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ואין דבורו בנחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Abaye's practice: a zuz to one partner, a zuz to the other, then the two brought together for the accounting",
+     "claims": [
+      {
+       "claim": "zuz each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יהיב זוזא להאי וזוזא להאי"
+       }
+      },
+      {
+       "claim": "together for accounting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והדר מקרב להו גבי הדדי ועביד חושבנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Paying each partner and then meeting them happens in order, which is a sequence."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The baraita's two learned people: gentle dealings ('fortunate is his father, fortunate is his teacher') against dealings that are not faithful ('woe to his father, woe to his teacher')",
+     "claims": [
+      {
+       "claim": "fortunate father teacher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אשרי אביו שלמדו תורה אשרי רבו"
+       }
+      },
+      {
+       "claim": "gentle dealings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משאו ומתנו בנחת"
+       }
+      },
+      {
+       "claim": "not faithful",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ואין משאו ומתנו באמונה"
+       }
+      },
+      {
+       "claim": "woe father teacher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אוי לו לאביו שלמדו תורה אוי לו לרבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The two learners in the baraita are set against each other, which is a contrast."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-086a-s04",
+   "lineRange": {
+    "startVilnaLine": 47,
+    "endVilnaLine": 53
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines of this topic and Rashi; no leftover wrong statement seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each named speaker against the speaker words on the lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, title, quiz, misconceptions and takeaway; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared hint, anchor, aha, takeaway and quiz conclusions with the step texts."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution, takeaway and finalRuling; no ruling is claimed beyond the lines."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The amud ends on a complete saying of R. Levi; no field uses the next amud's lines."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was traced to a Gemara line or Rashi entry, background to 85b lines."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz question and answer with its source lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the topic states no ruling to hold there."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared title, whats and page summary with the steps."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and its correction against the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot holds only ids on this amud and no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked each visualizable item against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz sourceRefs land on the lines that carry the words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Compared all references with the topic's line range, including shared edge lines."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-086a-l47].label",
+     "class": "SEMANTIC",
+     "value": "R. Chama (bar) Chanina: healing to the world",
+     "claims": [
+      {
+       "claim": "R. Chama: healing to world",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "א\"ר חמא (בר) חנינא גדולה תשובה"
+       }
+      },
+      {
+       "claim": "healing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שמביאה רפאות לעולם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l47].text",
+     "class": "SEMANTIC",
+     "value": "R. Chama (bar) Chanina said: great is repentance, for it brings healing to the world, as it is said: 'I will heal their waywardness, I will love them freely'.",
+     "claims": [
+      {
+       "claim": "great is repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "גדולה תשובה"
+       }
+      },
+      {
+       "claim": "brings healing with verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שמביאה רפאות לעולם שנא' ארפא משובתם אוהבם נדבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l47].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Chama states a teaching about repentance supported by a verse."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l48].label",
+     "class": "SEMANTIC",
+     "value": "R. Chama (bar) Chanina: two verses",
+     "claims": [
+      {
+       "claim": "two verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "רמי כתיב שובו בנים שובבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l48].text",
+     "class": "SEMANTIC",
+     "value": "He raised a contradiction: it is written 'Return, wayward children', so that from the start you are wayward; and it is written 'I will heal your waywardness'. Rashi: the first counts it as though the start of the sin came through youth and folly; the second implies that from here on he is like one with a blemish who was healed, on whom a trace of it remains.",
+     "claims": [
+      {
+       "claim": "first verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "רמי כתיב שובו בנים שובבים דמעיקרא שובבים אתם"
+       }
+      },
+      {
+       "claim": "second verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "וכתיב ארפא משובותיכם"
+       }
+      },
+      {
+       "claim": "youth and folly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "תחילת החטא על ידי נערות ושטות"
+       }
+      },
+      {
+       "claim": "from here on like healed blemish",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "מכאן ואילך כבעל מום שנתרפא"
+       }
+      },
+      {
+       "claim": "trace remains",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "שמקצת שמו עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l48].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The word רמי marks two verses set against each other."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l50].label",
+     "class": "SEMANTIC",
+     "value": "From love, from fear",
+     "claims": [
+      {
+       "claim": "love, fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "כאן מאהבה כאן מיראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l50].text",
+     "class": "SEMANTIC",
+     "value": "It is not difficult: here from love, here from fear. Rashi: one who repents from love has his sin uprooted from its start.",
+     "claims": [
+      {
+       "claim": "not difficult: love, fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "לא קשיא כאן מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "uprooted from start",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "השב מאהבה נעקר עונו מתחלתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l50].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words לא קשיא resolve the contradiction just raised."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l50b].label",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda: two verses",
+     "claims": [
+      {
+       "claim": "Rav Yehuda two verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "רב יהודה רמי כתיב שובו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l50b].text",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda raised a contradiction: it is written 'Return, wayward children, I will heal your waywardness', and it is written 'I have mastered you, and I will take you one from a city and two from a family'. Rashi: the first shows that those who repent are called children, and the second that they are called servants.",
+     "claims": [
+      {
+       "claim": "first verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         51
+        ],
+        "quote": "רב יהודה רמי כתיב שובו בנים שובבים ארפא משובותיכם"
+       }
+      },
+      {
+       "claim": "second verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         51,
+         52
+        ],
+        "quote": "אנכי בעלתי בכם ולקחתי אתכם אחד מעיר ושנים ממשפחה"
+       }
+      },
+      {
+       "claim": "called children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "תשובה קרויין בנים"
+       }
+      },
+      {
+       "claim": "called servants",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "עבדים מיקרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l50b].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Yehuda raises a second contradiction between verses."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l52].label",
+     "class": "SEMANTIC",
+     "value": "From love or fear, through suffering",
+     "claims": [
+      {
+       "claim": "love or fear; suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "כאן מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l52].text",
+     "class": "SEMANTIC",
+     "value": "It is not difficult: here from love or from fear, here through suffering. Rashi: from love and from fear they are called children; those who did not return until they suffered are called servants.",
+     "claims": [
+      {
+       "claim": "not difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ל\"ק כאן מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      },
+      {
+       "claim": "children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "כאן מאהבה ומיראה. קרויין בנים"
+       }
+      },
+      {
+       "claim": "did not return until suffered",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "שלא שבו עד"
+       }
+      },
+      {
+       "claim": "servants",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "שנתיסרו ביסורין קרויין עבדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l52].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words לא קשיא resolve Rav Yehuda's contradiction."
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l53].label",
+     "class": "SEMANTIC",
+     "value": "R. Levi: up to the Throne of Glory",
+     "claims": [
+      {
+       "claim": "R. Levi Throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "אמר רבי"
+       }
+      },
+      {
+       "claim": "reaches Throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "שמגעת עד כסא הכבוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l53].text",
+     "class": "SEMANTIC",
+     "value": "R. Levi said: great is repentance, for it reaches the Throne of Glory, as it is said: 'Return, Israel, to the Lord your God'.",
+     "claims": [
+      {
+       "claim": "R. Levi great is repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "לוי גדולה תשובה שמגעת עד כסא הכבוד"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "שנא' שובה ישראל עד ה' אלהיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-086a-l53].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Levi states a teaching about repentance supported by a verse."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two verse contradictions with short resolutions make a moderate level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How can the verses speak in different ways of those who return?",
+     "claims": [
+      {
+       "claim": "verses about those who return",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "שובו בנים שובבים"
+       }
+      },
+      {
+       "claim": "second formulation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "אנכי בעלתי בכם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Great is repentance: it brings healing and reaches the Throne of Glory",
+     "claims": [
+      {
+       "claim": "healing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "רפאות לעולם"
+       }
+      },
+      {
+       "claim": "throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "עד כסא הכבוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "R. Chama (bar) Chanina: great is repentance, for it brings healing to the world. He then sets two verses against each other: 'Return, wayward children', and 'I will heal your waywardness'; one speaks of repentance from love and the other from fear. Rav Yehuda sets 'Return, wayward children, I will heal your waywardness' against 'I have mastered you, and I will take you one from a city and two from a family'; one speaks of repentance from love or from fear and the other of repentance through suffering. R. Levi: great is repentance, for it reaches the Throne of Glory.",
+     "claims": [
+      {
+       "claim": "R. Chama healing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שמביאה רפאות לעולם"
+       }
+      },
+      {
+       "claim": "two verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "שובו בנים שובבים דמעיקרא שובבים אתם וכתיב ארפא"
+       }
+      },
+      {
+       "claim": "love and fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "כאן מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "Rav Yehuda's second verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         51,
+         52
+        ],
+        "quote": "אנכי בעלתי בכם ולקחתי אתכם אחד מעיר"
+       }
+      },
+      {
+       "claim": "love or fear vs suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "כאן מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      },
+      {
+       "claim": "R. Levi throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "לוי גדולה תשובה שמגעת עד כסא הכבוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Fear changes sides between the two answers: in the first it is set against love, and in the second it stands together with love against suffering.",
+     "claims": [
+      {
+       "claim": "first: love against fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "כאן מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "second: love or fear against suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Each pair is resolved by what the repentance comes from. R. Chama (bar) Chanina: here from love, here from fear; Rashi: one who repents from love has his sin uprooted from its start. Rav Yehuda: here from love or from fear, here through suffering; Rashi: from love or fear they are called children, and those who did not return until they suffered are called servants.",
+     "claims": [
+      {
+       "claim": "first resolution",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "לא קשיא כאן מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "love uproots",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "נעקר עונו מתחלתו"
+       }
+      },
+      {
+       "claim": "second resolution",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "כאן מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      },
+      {
+       "claim": "children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "קרויין בנים"
+       }
+      },
+      {
+       "claim": "servants",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "קרויין עבדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "First pair, per Rashi: 'wayward children' implies that the sin is counted as youth and folly from its start, while 'I will heal' implies one like a person with a blemish who was healed, on whom a trace of it remains. Second pair, per Rashi: one verse calls those who repent children, and the other shows that they are called servants.",
+     "claims": [
+      {
+       "claim": "youth and folly from start",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "תחילת החטא על ידי נערות ושטות"
+       }
+      },
+      {
+       "claim": "healed blemish",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "כבעל מום שנתרפא"
+       }
+      },
+      {
+       "claim": "trace",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "שמקצת שמו עליו"
+       }
+      },
+      {
+       "claim": "children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "תשובה קרויין בנים"
+       }
+      },
+      {
+       "claim": "servants",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "אלמא עבדים מיקרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What do the sages here say repentance does, and how do love, fear and suffering explain the verses that seem to differ?",
+     "claims": [
+      {
+       "claim": "healing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שמביאה רפאות"
+       }
+      },
+      {
+       "claim": "love, fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ע\"י יסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners merge the two answers into one scale. Rashi explains the first by what becomes of the sin, and the second by whether those who repent are called children or servants.",
+     "claims": [
+      {
+       "claim": "first by what becomes of sin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "נעקר עונו מתחלתו"
+       }
+      },
+      {
+       "claim": "second by children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "קרויין בנים"
+       }
+      },
+      {
+       "claim": "or servants",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "קרויין עבדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "First pair: love against fear. Second pair: love or fear against suffering. R. Chama: healing. R. Levi: the Throne.",
+     "claims": [
+      {
+       "claim": "love/fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "כאן מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "love or fear/suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      },
+      {
+       "claim": "healing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "רפאות לעולם"
+       }
+      },
+      {
+       "claim": "throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "כסא הכבוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Both contradictions are answered with 'it is not difficult'. The sayings of R. Chama (bar) Chanina and R. Levi each rest on a verse and are not challenged here.",
+     "claims": [
+      {
+       "claim": "not difficult first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "לא קשיא כאן מאהבה"
+       }
+      },
+      {
+       "claim": "not difficult second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ל\"ק כאן מאהבה או מיראה"
+       }
+      },
+      {
+       "claim": "R. Chama verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שנא' ארפא משובתם"
+       }
+      },
+      {
+       "claim": "R. Levi verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "שנא' שובה ישראל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "R. Chama (bar) Chanina says repentance brings healing to the world, and R. Levi that it reaches the Throne of Glory. The two pairs of verses are resolved by whether repentance comes from love, from fear or through suffering.",
+     "claims": [
+      {
+       "claim": "R. Chama healing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שמביאה רפאות לעולם"
+       }
+      },
+      {
+       "claim": "R. Levi throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "תשובה שמגעת עד כסא הכבוד"
+       }
+      },
+      {
+       "claim": "love fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "כאן מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "כאן ע\"י יסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway sets out ideas about repentance and states no ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "That is R. Levi. R. Chama (bar) Chanina says repentance brings healing to the world.",
+     "claims": [
+      {
+       "claim": "R. Levi says throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "לוי גדולה תשובה שמגעת עד כסא הכבוד"
+       }
+      },
+      {
+       "claim": "R. Chama says healing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שמביאה רפאות לעולם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Chama (bar) Chanina says that repentance reaches the Throne of Glory.",
+     "claims": [
+      {
+       "claim": "R. Chama's saying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "גדולה תשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda puts fear together with love: 'here from love or from fear, here through suffering'.",
+     "claims": [
+      {
+       "claim": "fear with love",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "כאן מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "In Rav Yehuda's answer, repentance from fear goes together with repentance through suffering.",
+     "claims": [
+      {
+       "claim": "suffering stands apart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "כאן ע\"י יסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "One is repentance from love and the other from fear. Rashi: one who repents from love has his sin uprooted from its start.",
+     "claims": [
+      {
+       "claim": "love vs fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "כאן מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "uprooted",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "השב מאהבה נעקר עונו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does R. Chama (bar) Chanina resolve 'Return, wayward children' with 'I will heal your waywardness'?",
+     "claims": [
+      {
+       "claim": "R. Chama's pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "שובו בנים שובבים"
+       }
+      },
+      {
+       "claim": "healing verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "ארפא משובותיכם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "One is repentance from love or from fear, the other through suffering. Rashi: the first are called children; those who did not return until they suffered are called servants.",
+     "claims": [
+      {
+       "claim": "love or fear vs suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "כאן מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      },
+      {
+       "claim": "children",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "קרויין בנים"
+       }
+      },
+      {
+       "claim": "servants",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "שנתיסרו ביסורין קרויין עבדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Rav Yehuda resolve his pair of verses, and how does Rashi explain it?",
+     "claims": [
+      {
+       "claim": "Rav Yehuda's pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "רב יהודה רמי"
+       }
+      },
+      {
+       "claim": "second verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "אנכי בעלתי בכם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "R. Levi, from 'Return, Israel, to the Lord your God'.",
+     "claims": [
+      {
+       "claim": "R. Levi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "לוי גדולה תשובה"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "שובה ישראל עד ה' אלהיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Who says that repentance reaches the Throne of Glory, and from which verse?",
+     "claims": [
+      {
+       "claim": "throne",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "שמגעת עד כסא הכבוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two pairs of verses and their answers: 'wayward children' and 'I will heal' (love, fear); 'Return, wayward children' and 'I have mastered you' (love or fear, suffering)",
+     "claims": [
+      {
+       "claim": "first pair love fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "שובו בנים שובבים"
+       }
+      },
+      {
+       "claim": "answer love fear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "כאן מאהבה כאן מיראה"
+       }
+      },
+      {
+       "claim": "second pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "אנכי בעלתי בכם"
+       }
+      },
+      {
+       "claim": "answer suffering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "מאהבה או מיראה כאן ע\"י יסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two pairs of verses with their answers are laid side by side, a comparison."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Rashi's two pictures: a sin uprooted from its start, and a healed blemish that leaves a trace",
+     "claims": [
+      {
+       "claim": "uprooted from start",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "נעקר עונו מתחלתו"
+       }
+      },
+      {
+       "claim": "healed blemish leaves trace",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "כבעל מום שנתרפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A sin uprooted is set against a blemish that leaves a trace, a contrast."
+    }
+   ]
+  }
+ ]
+}

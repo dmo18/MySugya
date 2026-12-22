@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-38b-c2",
+ "daf": "38b",
+ "pageReading": "L1-3 end of Ben Azzai (from 38a): from your own they give you; no one touches another's portion; no kingdom touches another by a hair. L3-6 baraita on Hugras ben Levi's singing. L6-14 baraita on Ben Kamtzar's four quills; he had no answer; Prov 10:7 split. L14-16 R. Elazar on 'name of the wicked shall rot'. L16-21 Ravina objects from Doeg ben Yosef; see what befell him. L21-23 R. Elazar: righteous by himself, wicked by his fellow. L23-29 Ravina asks a rabbi for sources, Proverbs then Torah. L29-32 R. Elazar: Obadiah and Esau, each between two. L32-37 R. Elazar: blessing/curse. L37-39 world created for one righteous. L39-40 R. Elazar on forgetting; L40-41 R. Abbahu: brought down. L41-45 R. Chiyya bar Abba in R. Yochanan's name (three sayings begin). L45-46 R. Chiyya's own proof, question, Rav Nachman bar Yitzchak. L46-47 R. Yochanan on most of one's years. L48-49 school of R. Sheila. L49-50 Reish Lakish on Prov 3:34. L50 school of R. Yishmael parable begins; L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[11].label",
+    "sugyot[3].argumentFlow[11].text",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[2].misconception",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer",
+    "sugyot[3].quizSeeds[4].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Reish Lakish: he is brought down from his greatness",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ר' אבהו אמר מורידין אותו"
+   },
+   "problem": "R. Abbahu and Reish Lakish are exchanged through the topic: line 40 gives 'he is brought down from his greatness' to R. Abbahu, and line 49 gives the impure/pure saying on Proverbs 3:34 to Reish Lakish. The page summary and the shown English have it correctly.",
+   "fix": "R. Abbahu: he is brought down from his greatness. Reish Lakish: one who comes to become impure is given an opening, one who comes to become pure is helped."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[2].correction",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between three wicked people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "צדיק דר בין שני רשעים"
+   },
+   "problem": "The page says Obadiah lived between two wicked people and Esau between two righteous people, not three.",
+   "fix": "two wicked people; two righteous people"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רקביבות תעלה בשמותן דלא מסקינן בשמייהו"
+   },
+   "problem": "The passage is aggadic and states no halachic ruling; the bottom line invents one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מצאו תשובה לדבריהם בן קמצר לא מצא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions doubt or any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah R. Chiyya brings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ר' חייא דידיה אמר מהכא רגלי חסידיו ישמור"
+   },
+   "problem": "R. Chiyya brings a verse (1 Samuel 2:9), not a Mishnah.",
+   "fix": "yet the verse R. Chiyya brings says 'His pious ones'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "כיון שבאה לידו דבר עבירה"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states 'feet' as 'for the sake of', as 'the end of', and as 'times'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "רגלי חסידיו. בשביל חסידיו"
+   },
+   "problem": "The three readings of 'feet' are Rashi's; the Gemara quotes the verse and glosses none of them.",
+   "fix": "Rashi explains 'feet' as 'for the sake of', as 'the end of', and as 'times', according to the saying it supports."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and it is not written '[the] name of a wicked person' [in the singular]. Shall I hide",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "ברזל שאין משתמשין בו"
+   },
+   "problem": "The English belongs to Rashi line 23, not to this line.",
+   "fix": "iron vessel no longer in use. That we do not bring up -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "iron vessel no longer in use. That we do not name after them -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ולא כתיב שם רשע"
+   },
+   "problem": "The English belongs to Rashi line 11, not to this line.",
+   "fix": "and it is not written 'the name of a wicked man'. Shall I hide"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to be foundations, a support, and a base to sustain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "דהא דואג האדומי רשע"
+   },
+   "problem": "The English belongs to Rashi line 33, not to this line.",
+   "fix": "their names, for Doeg the Edomite was wicked"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "after them [the wicked], for Doeg the Edomite was wicked",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "להיות שתות וקיום"
+   },
+   "problem": "The English belongs to Rashi line 17, not to this line.",
+   "fix": "to be foundations, a support and a base to sustain"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "comes to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "כיון שבא אדם לטמא"
+   },
+   "problem": "The Hebrew says to become impure, the opposite.",
+   "fix": "him from sin. Once a person comes to become impure -"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-038b-l03].en"
+   ],
+   "severity": "S2",
+   "rule": "Added gloss contradicting Rashi (segmentEn)",
+   "quote": "between the strings</b> of a lyre",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בין חליקת נימת השפה"
+   },
+   "problem": "Rashi explains the נימין as the hair of the lip, not the strings of a lyre; the gloss adds an instrument and contradicts the same screen's write-up.",
+   "fix": "places his finger between the hairs (of his upper lip)"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 omission",
+   "quote": "a person should not name his son after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "לא יקרא אדם לבנו שם"
+   },
+   "problem": "The lemma 'by their names' that opens the line is not translated.",
+   "fix": "By their names - a person should not name his son after"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Printed letters against an external Vilna edition.",
+  "Layout and line breaks against a page image."
+ ]
+}

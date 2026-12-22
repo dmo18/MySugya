@@ -1,0 +1,656 @@
+{
+ "reviewId": "mc1-46b-d1",
+ "daf": "46b",
+ "pageReading": "Lines 1-3: continuing a reply from 46a (end is like beginning): since the beginning of the daily offering can override impurity, its end does too; since the beginning of Friday's offering cannot override Shabbat, its end does not. Lines 3-8: Rav Chisda does not hold that the end is like the beginning. Shabbat is hutrah for the community, so the end overrides it; impurity is only dechuyah, so the beginning (essential atonement) overrides it and the end does not. Lines 8-9: one who extinguishes the fire of the fire-pan or lampstand: Abaye liable, Rava exempt. Lines 10-13: version one: on top of the altar all agree he is liable; they dispute a coal brought down to the ground. Lines 13-17: Rav Nachman in the name of Rabba bar Avuh holds one who takes down a coal and extinguishes it liable; this fits even Rava, since there it was not removed for its mitzvah. Lines 17-19: version two: on the ground all agree he is exempt; they dispute the top of the altar. Lines 20-22: Rav Nachman then seems to fit neither; same distinction. Line 23: end of chapter. No dispute is decided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "המכבה אש מחתה ומנורה"
+   },
+   "problem": "Nothing on the amud deals with doubt or derives a rule about it. The topics are the end of the daily offering and extinguishing removed coals.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "כיון דנתקה נתקה"
+   },
+   "problem": "No line of the amud states or derives a rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אביי אמר חייב רבא אמר פטור"
+   },
+   "problem": "A later codifier's ruling is not on the page, and the page itself leaves its disputes undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Hutrah = truly forbidden.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "שבת דהותרה היא בציבור"
+   },
+   "problem": "Hutrah means permitted, the opposite of forbidden.",
+   "fix": "Hutrah = truly permitted."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: hutrah and dechuyah reversed",
+   "quote": "tumah hutrah b'tzibur (permitted for communal service)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דדחויה היא בציבור"
+   },
+   "problem": "The page says impurity is only dechuyah for the community; it is Shabbat that is hutrah (line 5).",
+   "fix": "Shabbat is hutrah for a communal offering; ritual impurity is only dechuyah (overridden)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: contradicts the page",
+   "quote": "it is not merely tolerated but genuinely allowed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דדחויה היא בציבור"
+   },
+   "problem": "The entry states as fact that impurity is permitted for communal service. The amud says impurity is overridden, and uses hutrah only of Shabbat.",
+   "fix": "Replace with an entry for 'Shabbat hutrah b'tzibur'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: hutrah and dechuyah reversed",
+   "quote": "Communal tumah is hutrah - truly permitted, not merely suspended.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דדחויה היא בציבור"
+   },
+   "problem": "The page says the opposite: communal impurity is dechuyah, Shabbat is hutrah. The title carries the same claim.",
+   "fix": "Shabbat is hutrah for a communal offering; ritual impurity is only dechuyah (overridden)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: hutrah and dechuyah reversed",
+   "quote": "communal impurity is truly permitted, not just tolerated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דדחויה היא בציבור"
+   },
+   "problem": "The page says communal impurity is only overridden.",
+   "fix": "Shabbat is hutrah for a communal offering; ritual impurity is only dechuyah (overridden)."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: hutrah and dechuyah reversed",
+   "quote": "Communal ritual impurity is hutrah (truly permitted), not merely dechuyah (suspended)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דדחויה היא בציבור"
+   },
+   "problem": "The page says communal impurity is dechuyah. The core move repeats the reversal ('communal tumah must be hutrah').",
+   "fix": "Shabbat is hutrah for a communal offering; ritual impurity is only dechuyah (overridden)."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Communal tumah is hutrah (permitted), not merely dechuyah (suspended) - it was never prohibited in this context.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "טומאה דתחילתו בר מידחא טומאה הוא סופו נמי דחי"
+   },
+   "problem": "The cited lines say something else: the end of the daily offering follows its beginning, so it overrides impurity but not Shabbat. Line 6 calls impurity dechuyah, not hutrah.",
+   "fix": "The end is like the beginning: since the beginning can override impurity, so can the end; since the beginning of Friday's offering cannot override Shabbat, neither can its end."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 false; also P3",
+   "quote": "Communal tumah is hutrah (truly permitted) for Temple service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דדחויה היא בציבור"
+   },
+   "problem": "The bottom line states the reverse of the page's words about impurity.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: fabricated proof",
+   "quote": "if dechuyah, three competing dechuyot should cancel; since they don't, it must be hutrah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "טומאה דדחויה היא בציבור תחלתו דעיקר כפרה דחי סופו דלאו עיקר כפרה לא דחי"
+   },
+   "problem": "No argument about three dechuyot cancelling exists here. In Rav Chisda's view impurity is dechuyah, so only the beginning, the essential atonement, overrides it and the end does not.",
+   "fix": "For Rav Chisda, impurity is only overridden: the beginning, which is the essential atonement, overrides it; the end, which is not, does not."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The prohibition against extinguishing the altar fire applies on Shabbat - the fire was never included in the Shabbat labor prohibitions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אפילו תימא כרבא התם לא אינתיק למצותה הכא אינתיקה למצותה"
+   },
+   "problem": "The extinguishing discussion never mentions Shabbat. The lines cited for step 4 reconcile Rav Nachman's ruling with Rava: there the coal was not removed for its mitzvah, here it was.",
+   "fix": "Even Rava can agree with Rav Nachman: there the coal was not removed for its mitzvah; in the disputed case it was."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "even on Shabbat the fire is not among the 39 prohibited labors because it was never included",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אש המזבח הוא רבא אמר פטור כיון דנתקה נתקה"
+   },
+   "problem": "Whether tending the altar fire on Shabbat is a labor is not raised on this amud. The question is whether a coal removed from the altar still counts as altar fire.",
+   "fix": "Describe the dispute over a removed coal and drop the Shabbat claims."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "the altar fire prohibition applies on Shabbat since the fire is not among the 39 prohibited labors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אביי אמר חייב רבא אמר פטור"
+   },
+   "problem": "No line states this ruling. The amud holds undecided disputes (Rav Chisda's view and the other view; Abaye and Rava in two versions), so no bottom line is due.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.type"
+   ],
+   "severity": "S2",
+   "rule": "P4 claims a resolution the page does not reach",
+   "quote": "legal_principle",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "איכא דאמרי דאחתיה אארעא וכבייה דכולי עלמא לא פליגי דפטור"
+   },
+   "problem": "The takeaway is typed as a settled legal principle although the amud gives competing views and two versions, with no decision.",
+   "fix": "Use a type for an undecided dispute.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The difference appears when impurity arises mid-service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "סופו דלאו עיקר כפרה לא דחי"
+   },
+   "problem": "No priest becoming impure mid-service appears here. The difference the page draws is whether the end of the offering overrides; Rashi adds that with dechuyah pure priests are sought where possible.",
+   "fix": "The difference shows in whether burning the leftover parts also overrides the prohibition."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, individual for communal",
+   "quote": "Whether individual tumah is hutrah or dechuyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דדחויה היא בציבור"
+   },
+   "problem": "The page speaks of impurity for the community, not for an individual.",
+   "fix": "Say communal impurity, and state that the page calls it dechuyah."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 dispute replaced by an undisputed rule",
+   "quote": "applies continuously",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     13
+    ],
+    "quote": "כי פליגי דאחתיה אארעא וכבייה אביי אמר חייב אש המזבח הוא רבא אמר פטור"
+   },
+   "problem": "The cited lines hold the Abaye and Rava dispute about a coal taken down and extinguished. The step gives an uncontested rule about a continuous fire and never mentions the dispute; no field of the write-up does.",
+   "fix": "Extinguished on top of the altar, all agree he is liable; taken down and extinguished, Abaye says liable (it is altar fire) and Rava says exempt (once removed, it is removed)."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 misstates the question",
+   "quote": "Is ritual impurity hutrah (permitted) or dechuyah (suspended) for communal service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "סופו נמי דחי שבת דתחילתו לאו בר מידחא"
+   },
+   "problem": "The page does not debate this; it takes impurity to be dechuyah within Rav Chisda's view. The question is whether the end of the daily offering overrides impurity or Shabbat as its beginning does.",
+   "fix": "Does the end of the daily offering override impurity and Shabbat as its beginning does, and is one liable for extinguishing coals taken from the altar?",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "which prohibitions override Temple service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "טומאה הוא סופו נמי דחי"
+   },
+   "problem": "The direction is reversed: the offering overrides the prohibitions of impurity or Shabbat, not the prohibitions the service.",
+   "fix": "which prohibitions the Temple service overrides"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לרב חסדא לא קשיא"
+   },
+   "problem": "The amud opens inside a reply begun on 46a (the 'to me it is not difficult' speaker, printed there as Rava in parentheses). The step should name that speaker as continued; the same reply also explains Rav Chisda in step 2.",
+   "fix": "Rava (continued from 46a)"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "tumah hutrah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "דדחויה היא בציבור"
+   },
+   "problem": "The tag fits the reversed claim; the page has Shabbat as hutrah and impurity as dechuyah.",
+   "fix": "Tag Shabbat hutrah instead."
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "as is possible we go back after pure ones. 'One who extinguishes'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "בר מדחי טומאה הוא אם אין כהן"
+   },
+   "problem": "This is the English of Rashi line 8, not of this line.",
+   "fix": "capable of overriding impurity? When there is no priest"
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "capable of overriding impurity? When there is no priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "דאפשר מהדרינן אטהורין"
+   },
+   "problem": "This is the English of Rashi line 2, not of this line.",
+   "fix": "as is possible we go back after pure ones. 'One who extinguishes'"
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "who is impure to sprinkle its blood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אם אין כהן טהור לזרוק דמו"
+   },
+   "problem": "The Hebrew says a pure priest; the English says impure, which reverses the case.",
+   "fix": "who is pure to sprinkle its blood"
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "it was forbidden only with difficulty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בקושי הותרה"
+   },
+   "problem": "The Hebrew says it was permitted only with difficulty.",
+   "fix": "it was permitted only with difficulty"
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "'That he extinguished it on top of the altar' - after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "גחלים למחתה או למנורה כיבן"
+   },
+   "problem": "This is the English of Rashi line 14, not of this line.",
+   "fix": "coals into the fire-pan or for the lampstand, and extinguished them."
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "coals into the fire-pan or for the lampstand, and extinguished them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "דכבייה בראשו של מזבח"
+   },
+   "problem": "This is the English of Rashi line 10, not of this line.",
+   "fix": "'That he extinguished it on top of the altar' - after"
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "He tossed the lots into the receptacle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "טרף בקלפי"
+   },
+   "problem": "The chapter name describes the priest snatching (taraf) in the lottery box to draw the lots, not tossing lots into it.",
+   "fix": "'We shall return to you, [chapter] He snatched in the lottery box.'",
+   "doubt": true
+  },
+  {
+   "id": "F31",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046b-l06].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts the Hebrew",
+   "quote": "its slaughter and the sprinkling of its blood, and its burning,",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-046b-l06",
+    "quote": "סוֹפוֹ דְּלָאו עִיקַּר\nכַּפָּרָה"
+   },
+   "problem": "The added gloss counts burning as part of the beginning that is the essential atonement, while the Hebrew, and the same English a line later, make the burning the end, which is not essential.",
+   "fix": "its slaughter and the sprinkling of its blood,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 71,
+  "rashiLinesChecked": 16,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Whether 'The Rambam rules' and similar outside claims are true in themselves; only their absence from the page was checked.",
+  "The full 46a exchange beyond the unpointed context lines; its speaker is printed there in parentheses."
+ ]
+}

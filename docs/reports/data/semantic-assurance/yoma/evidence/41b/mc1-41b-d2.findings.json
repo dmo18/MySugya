@@ -1,0 +1,816 @@
+{
+ "reviewId": "mc1-41b-d2",
+ "daf": "41b",
+ "pageReading": "L1-3: continuing 41a, emend the baraita to 'afterward he took and said'; then what does 'adds and brings his obligation' mean, redemption suggested, rejected (no redemption for a bird). L4-8: Rav Pappa: he bought one bird; olah: adds from chatat money, olah to nedava; chatat: cannot, chatat left to die. L8-11: Rabbi Elazar vs Rabbi Haga (both citing Rabbi Hoshaya) on a rich Temple-defiler bringing a poor offering. L11-17: objection from the leper, answered by zot; torat includes poor bringing rich; 'if he is poor' excludes deriving. L18-30: Mishnah: crimson on scapegoat, both goats positioned, second confession over bull, response. L30-40: tying or positioning; Rav Yosef's baraita proves tying. L41-45: Rabbi Yitzhak on two strips, Rav Yosef, Rami bar Hama, Rava. L45-46: Abaye's objection from Parah, answered 'tail'. L46-51: Rav on flame catching; objection; Abaye and Rava resolve (tannaim on weight). L51-53: Rav Dimi on three strips' weights; Ravin explains, continuing on 42a. L54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling",
+    "sugyot[0].topicTags[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation changing the meaning; P3",
+   "quote": "after he confessed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואחר כך לקח ואמר"
+   },
+   "problem": "The emendation is not 'after he confessed' but 'and afterward he took and said' (bought the birds, then said). There is no verb of confession, no viduy category and no High Priest confession in this discussion; the bottom line built on it is false.",
+   "fix": "Do not say 'and afterward he said'; say 'and afterward he took (bought the birds) and said'. Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The confession must be completed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא תימא ואח\"כ אמר אלא"
+   },
+   "problem": "Nothing on lines 1-17 requires completing a confession.",
+   "fix": "Ask a question about the baraita's wording and the rich person who brought a poor person's offering."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rule added beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא תימא ואח\"כ אמר אלא"
+   },
+   "problem": "The page says nothing about a general rule that doubts are treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The kinnim edge cases are resolved",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ומביא חובתו מאי ניהו"
+   },
+   "problem": "Line 2 raises a difficulty (if he already bought, what does 'adds and brings his obligation' mean?); nothing is resolved.",
+   "fix": "Question: if he already bought the bird, how can he add money and bring his obligation?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "what if the woman died",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אין פדיון לעוף"
+   },
+   "problem": "No woman and no death appear; line 3 suggests he redeemed the bird and rejects it because birds cannot be redeemed.",
+   "fix": "Suggestion that he redeemed it, rejected: a bird has no redemption."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "What if the pair was lost then found",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "כגון שלקח פרידה אחת"
+   },
+   "problem": "Line 4 is Rav Pappa's answer that he bought only one bird; nothing is lost or found.",
+   "fix": "Rav Pappa: he bought one bird; if a burnt-offering, he adds and brings his obligation; if a sin-offering, he cannot, and it is left to die."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Additional kinnim cases involving death and replacement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "מטמא מקדש עשיר והביא קרבן עני לא יצא"
+   },
+   "problem": "Line 8 opens the dispute of Rabbi Elazar and Rabbi Ḥaga (both citing Rabbi Hoshaya) on a rich person who defiled the Temple and brought a poor person's offering.",
+   "fix": "State that dispute."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The kinnim discussion draws to a close",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מיתיבי מצורע עני שהביא"
+   },
+   "problem": "Line 11 raises an objection from the law of the leper and answers it from 'zot'.",
+   "fix": "Objection from the leper (rich who brought poor offering did not fulfill); answered: there it says 'zot'."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Summary of kinnim rules: designation at slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רבי רחמנא תורת והתניא"
+   },
+   "problem": "Lines 13-17 ask why the poor leper with a rich offering fulfills and answer from 'torat'; no kinnim rules or slaughter designation.",
+   "fix": "'Torat' includes a poor leper who brought a rich offering; 'zot' excludes the reverse."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Transition: return to the Yom Kippur service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "מיעט רחמנא ואם דל הוא"
+   },
+   "problem": "Line 17 asks to derive the sliding-scale offering from the leper and answers that 'if he is poor' excludes it.",
+   "fix": "Why not derive other sliding-scale offerings from the leper? The Torah excluded this with 'if he is poor'."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: Mishnah credited with content it does not have",
+   "quote": "opens a detailed Mishna about the Azazel goat's journey",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "ולנשחט כנגד בית שחיטתו בא לו אצל"
+   },
+   "problem": "The Mishnah here has the crimson strip, the placing of the two goats and the second confession over the bull; no ish iti, booths, cliff or impurity. The Gemara on lines 30-53 (the crimson strips) is omitted.",
+   "fix": "Mishnah: crimson on the scapegoat, both goats positioned, second confession over the bull; Gemara: tying or standing, and the measures of the crimson strips."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The appointed person who led the Azazel goat to the cliff",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "בראש שעיר המשתלח"
+   },
+   "problem": "The ish iti and a cliff do not appear on this amud.",
+   "fix": "Remove the entry."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "12 mil from Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והעמידו כנגד בית שילוחו"
+   },
+   "problem": "The Tsuk and 12 mil do not appear on this amud.",
+   "fix": "Remove the entry."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].finalRuling",
+    "sugyot[1].prerequisiteKnowledge",
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: content of the Mishnah and topic invented",
+   "quote": "10 booths",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "פרו שניה וסומך שתי ידיו עליו ומתודה"
+   },
+   "problem": "The topic (lines 18-53) has no booths, journey, escorts, cliff, 12 mil or ish iti; after positioning the goats the High Priest returns to his bull and confesses, and the Gemara discusses the crimson strips.",
+   "fix": "Rewrite from lines 18-53: crimson strips, positioning, second confession, tying vs standing, measures of the strips."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later ruling added beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "קשר לשון של זהורית"
+   },
+   "problem": "No Rambam or ruling is on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "ish iti becomes pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ולנשחט כנגד בית שחיטתו"
+   },
+   "problem": "The write-up's own other fields say he becomes impure, and the page states no purity or impurity of any handler; this bottom line is false.",
+   "fix": "Remove; finalRuling should not mention the handler."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "ish iti takes it to the desert",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והעמידו כנגד בית שילוחו"
+   },
+   "problem": "The Mishnah only positions the goat opposite the gate it will be sent from, and positions the other goat opposite its slaughter place.",
+   "fix": "Crimson tied on the scapegoat; it is positioned opposite its exit, the other goat opposite its slaughter place."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "Ten booths were set up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "פרו שניה וסומך שתי ידיו"
+   },
+   "problem": "Line 20 is the High Priest's second confession over his bull.",
+   "fix": "Second confession over the bull, and the people's response."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "people offered food and drink",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "ולנשחט אקשירה קאי או אהעמדה"
+   },
+   "problem": "Line 30 is the Gemara's dilemma: does 'and for the slaughtered one' refer to tying or positioning?",
+   "fix": "State the dilemma."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "accompanied by the prominent men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ת\"ש דתני רב יוסף"
+   },
+   "problem": "Line 32 is the baraita Rav Yosef taught, offered to resolve the dilemma.",
+   "fix": "Rav Yosef's baraita: so the goats not be mixed with each other or with others."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "a new group accompanied him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אי אמרת בשלמא אקשירה קאי"
+   },
+   "problem": "Line 36 analyses the baraita and concludes it refers to tying.",
+   "fix": "The proof: it must refer to tying."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "Jerusalem to Tsuk was 12 mil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "שתי לשונות שמעתי"
+   },
+   "problem": "Line 41 is Rabbi Yitzḥak on two crimson strips, one requiring a measure and one not.",
+   "fix": "Rabbi Yitzḥak's statement."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "The Tsuk was outside the inhabited area",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "של שעיר המשתלח דבעי חלוקה"
+   },
+   "problem": "Line 42 is Rav Yosef's reasoning about which strip needs a measure.",
+   "fix": "Rav Yosef: the scapegoat's strip is divided so it needs a measure."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "he removed the scarlet thread",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מתקיף לה רמי בר חמא"
+   },
+   "problem": "Line 44 is Rami bar Ḥama's objection about weight and Rava's reply.",
+   "fix": "Rami bar Ḥama: the heifer's strip needs weight; Rava: a tannaitic dispute."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "He split the goat in three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "איתיביה אביי כיצד הוא עושה"
+   },
+   "problem": "Line 45 is Abaye's objection that the heifer's strip is divided.",
+   "fix": "Abaye's objection and the answer 'the tail of the strip'."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "The ish iti became impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "עץ ארז ושני תולעת שקלטתן שלהבת כשרה"
+   },
+   "problem": "Line 46 is Rav's ruling about cedar and crimson caught by the flame, and an objection.",
+   "fix": "Rabbi Ḥanin in Rav's name: valid if caught by the flame; objection from 'singed'."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "He did not enter Jerusalem until nightfall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "כאן בקולחת כאן בנכפפת"
+   },
+   "problem": "Line 48 is Abaye's resolution: rising flame versus bent flame.",
+   "fix": "Abaye's resolution."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "first-degree impurity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "כובד תנאי היא דתניא"
+   },
+   "problem": "Line 48 (second part) is Rava: the need for weight is a tannaitic dispute (Rabbi and Rabbi Elazar son of Rabbi Shimon).",
+   "fix": "Rava's tannaitic dispute."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "any Israelite may serve this role",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "שלש לשונות שמעתי"
+   },
+   "problem": "Line 51 is Rav Dimi in Rabbi Yoḥanan's name on the weights of three strips.",
+   "fix": "Rav Dimi's statement."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[13].text",
+    "sugyot[1].argumentFlow[13].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: step does not match its lines",
+   "quote": "ish iti becomes impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "כי אתא רבין פירשה משמיה דרבי יונתן"
+   },
+   "problem": "Line 53 introduces Ravin's explanation in Rabbi Yonatan's name, continuing on 42a; it summarizes nothing.",
+   "fix": "Ravin explained it in Rabbi Yonatan's name (continues)."
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "among tanna'im' - below, in this discussion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "יוצאין בקרבן עשיר"
+   },
+   "problem": "The English belongs to another Rashi line (68).",
+   "fix": "fulfill their obligation with a rich person's offering. 'And so it was taught' -"
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "fulfill their obligation with a rich person's offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     68
+    ],
+    "quote": "לקמן בשמעתין: כיצד הוא עושה"
+   },
+   "problem": "The English belongs to another Rashi line (29).",
+   "fix": "among tanna'im - below in this discussion. 'How does he do it' - in tractate Parah (3:11) we learned it. 'He wraps them' - the cedar and hyssop. 'With the remainder of the strip' - since it teaches"
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "mixed up with the inner goat, since this one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "דקשירת שעיר המשתלח לחודיה"
+   },
+   "problem": "The English belongs to line 50.",
+   "fix": "the Mishnah speaks of the tying of the sent-away goat alone,"
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "the Mishnah speaks of the tying of the sent-away goat alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "מיערב שעיר הפנימי דהאי"
+   },
+   "problem": "The English belongs to line 47.",
+   "fix": "mixed up with the inner goat, since this one"
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "those exempt for a sliding-scale",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אבל שאר חייבי קרבן"
+   },
+   "problem": "חייבי means those liable, the opposite of exempt.",
+   "fix": "but the others liable to a sliding-scale"
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "for the Sages phrased a stipulation that omits one word",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "דעבדי תנאי דמחסרי תיבה אחת"
+   },
+   "problem": "Rashi says reciters (tanna'im) are apt to drop a word through forgetfulness, not that the Sages phrased a stipulation that omits a word.",
+   "fix": "for it is usual for reciters to drop one word through"
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor",
+   "quote": "for its sending away",
+   "problem": "בו here means 'through it' (the gate through which they take it out).",
+   "fix": "through it. 'And for the one that is slaughtered' - this is explained in the Gemara."
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor",
+   "quote": "and not on others",
+   "problem": "ולא באחרים means they are not mixed up with others either.",
+   "fix": "on its head and this one on its neck, nor with others,"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor",
+   "quote": "the kinnim discussion closes; transition to Mishna",
+   "problem": "The hint is a statement, not a question.",
+   "fix": "Phrase as a question."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 74,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "relatedSugyot targets on 41a and 42a: their content is not in the packet"
+ ]
+}

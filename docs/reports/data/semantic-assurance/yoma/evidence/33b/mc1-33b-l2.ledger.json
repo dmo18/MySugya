@@ -1,0 +1,4923 @@
+{
+ "module": "yoma",
+ "daf": "33b",
+ "candidateFingerprint": "94ebc298edcdad2c61e28431bc8d08d96f5e381b7c704754915566a72e32df41",
+ "topics": [
+  {
+   "sugyaId": "yoma-033b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 9
+   },
+   "dafEndState": "MID_PROOF",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "33a",
+    "startVilnaLine": 41,
+    "endVilnaLine": 45,
+    "justification": "Line 1 opens mid-statement; Rava's words begin at the foot of 33a and end in the catchword vekhi."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field of the topic against lines and Rashi; no leftover earlier error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rava, Abaye, Rav Pappa, Ravina, Rav Ashi, Reish Lakish, R. Yochanan and Rashi labels against the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker labels across steps, summary, learning fields and quizzes; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, memory anchor and visual items with the step texts."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and final ruling; the open baraita and the R. Yochanan difficulty are not presented as closed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for the answer after the catchword tav lamed; no field states it."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each claim against Gemara lines or linked Rashi; background item checked against 33a lines."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against its source lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the final ruling field or its absence against the lines of the topic."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and display text against the whole amud."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read learner question, core move, core tension, aha moment, blocker and resolution."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read each misconception and its correction against the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related entries carry only daf and id with no prose to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read each visual item and label against the lines and Rashi."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Compared step and quiz source links with the lines their words stand on."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that quoted support lies within the topic lines, apart from marked 33a background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "One does not pass over the mitzvot; Rashi's citation of the statement of Reish Lakish from which Rava draws his conclusion.",
+     "claims": [
+      {
+       "claim": "Rashi: Reish Lakish says one does not pass over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מדריש לקיש. דאמר אין"
+       }
+      },
+      {
+       "claim": "Rashi: not passing over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "Rava draws his conclusion from Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "אֵין מַעֲבִירִין עַל הַמִּצְוֹת",
+     "claims": [
+      {
+       "claim": "Rashi: not passing over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "Rashi: Reish Lakish says one does not pass over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מדריש לקיש. דאמר אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "ein ma'avirin al hamitzvot",
+     "claims": [
+      {
+       "claim": "Rashi: not passing over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מעבירין על המצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The head phylactery (so Rashi); set against 'the arm', the arm phylactery.",
+     "claims": [
+      {
+       "claim": "Rashi: totafta is the head phylactery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "בשביל תפילין של ראש"
+       }
+      },
+      {
+       "claim": "set against the arm",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "עבורי דרעא אטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "טוֹטֶפְתָּא",
+     "claims": [
+      {
+       "claim": "the term totafta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "totafta",
+     "claims": [
+      {
+       "claim": "the term totafta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Tending the lamps of the menorah; done here in two parts, five lamps and then two.",
+     "claims": [
+      {
+       "claim": "tending the lamps",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בהטבת נרות"
+       }
+      },
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הֲטָבַת נֵרוֹת",
+     "claims": [
+      {
+       "claim": "the term",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בהטבת נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "hatavat nerot",
+     "claims": [
+      {
+       "claim": "the term",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בהטבת נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "What atones takes precedence; Abaye's reason for putting the blood of the daily offering before two lamps when each has 'in the morning' twice.",
+     "claims": [
+      {
+       "claim": "with two against two, what atones takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "מְכַפֵּר עָדִיף",
+     "claims": [
+      {
+       "claim": "the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "mechaper adif",
+     "claims": [
+      {
+       "claim": "the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "The two logs of wood; the doubled 'in the morning' written of them is the phrase Abaye casts onto the lamps and the blood.",
+     "claims": [
+      {
+       "claim": "Abaye takes the logs' 'in the morning' which is not needed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "אמר אביי ההוא בבקר בבקר דשני גזירי עצים דלא צריכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "שְׁנֵי גְּזִירֵי עֵצִים",
+     "claims": [
+      {
+       "claim": "the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דשני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "shnei gezirei etzim",
+     "claims": [
+      {
+       "claim": "the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "Rava's statement (continued from 33a) ends: when he enters the Sanctuary he meets the altar first. A baraita supports this: the table is in the north and the menorah in the south, each two and a half cubits from the wall, and the altar is centered between and drawn slightly outward. It is not set in line with them because 'the menorah opposite the table' requires that they see each other. Rava concludes from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm phylactery for the head one is forbidden. The amud then takes up an order of services: five lamps before the blood of the daily offering, and the blood before two lamps. Abaye derives both from the doubled 'in the morning' written of the two logs of wood, casting one to each. Rav Pappa proposes casting them otherwise, so that the blood comes before the five lamps; the reply asks what would then separate the two tendings, a difficulty for R. Yochanan, though not for Reish Lakish. Ravina asks Rav Ashi whether the phrase is really superfluous, and Rav Ashi answers. The Gemara asks why five lamps come first, and why not six. Two lamps come before the incense by the order of the verse, and the incense before the limbs by a baraita that puts what has 'in the morning' twice before what has it once. For the limbs before the meal-offering a baraita is quoted that asks from where we know that nothing precedes the daily morning offering; the amud ends there, and the baraita continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Rava's statement ends: he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "table in the north, two and a half cubits from the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שלחן בצפון משוך מן הכותל שתי אמות ומחצה"
+       }
+      },
+      {
+       "claim": "menorah in the south, two and a half cubits from the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומנורה בדרום משוכה מן הכותל שתי אמות ומחצה"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      },
+      {
+       "claim": "the verse 'menorah opposite the table' requires they see each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+       }
+      },
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      },
+      {
+       "claim": "Rashi: not passing over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "Abaye takes the logs' 'in the morning' which is not needed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "אמר אביי ההוא בבקר בבקר דשני גזירי עצים דלא צריכי"
+       }
+      },
+      {
+       "claim": "one is cast to the five lamps so it precedes the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "חד שדייה להטבת חמש נרות דליקדמי לדם התמיד"
+       }
+      },
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "Rav Pappa asks Abaye to cast one to clearing the inner altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב פפא לאביי ואימא חד שדייה לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "and one to the blood so it precedes the five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדום להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      },
+      {
+       "claim": "this works for Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הניחא לריש לקיש"
+       }
+      },
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      },
+      {
+       "claim": "what can be said for R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Ravina asks Rav Ashi whether the logs' phrase is superfluous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר ליה רבינא לרב אשי האי בבקר בבקר דעצים מי מייתר"
+       }
+      },
+      {
+       "claim": "Rav Ashi: 'on it' and not its fellow, so its fellow is there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ולאו מי אוקימנא עליה ולא על חברתה מכלל דאיתה לחברתה"
+       }
+      },
+      {
+       "claim": "why five lamps first and not two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מאי שנא דעביד הטבת חמש נרות ברישא נעביד הטבת שתי נרות ברישא"
+       }
+      },
+      {
+       "claim": "why not six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ונעביד שית"
+       }
+      },
+      {
+       "claim": "two lamps precede the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והטבת שתי נרות קודמת לקטורת"
+       }
+      },
+      {
+       "claim": "by the order of the verse: tends the lamps and then burns it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהיטיבו את הנרות והדר יקטירנה"
+       }
+      },
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      },
+      {
+       "claim": "what has 'morning' twice precedes what has it once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         43
+        ],
+        "quote": "יוקדם דבר שנאמר בו בבקר בבקר לדבר שלא נאמר בו אלא בקר אחד בלבד"
+       }
+      },
+      {
+       "claim": "limbs precede the meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואברים למנחה"
+       }
+      },
+      {
+       "claim": "the baraita asks from where nothing precedes the daily morning offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The continued-from-33a speaker label follows P15; the speaker is quoted in the background item."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l01].label",
+     "class": "SEMANTIC",
+     "value": "Rava (continued from 33a): he meets the altar first",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The continued-from-33a speaker label follows P15; the speaker is quoted in the background item."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l01].text",
+     "class": "SEMANTIC",
+     "value": "Rava's statement (continued from 33a) ends: and when he enters the Sanctuary, he meets the altar first. Rashi: before he reaches the menorah, since the altar is drawn slightly to the east.",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "Rashi: before he reaches the menorah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "קודם שיגיע למנורה"
+       }
+      },
+      {
+       "claim": "Rashi: the altar is drawn slightly to the east",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "משוך כלפי מזרח קימעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The continued-from-33a speaker label follows P15; the speaker is quoted in the background item."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l01].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation fits because line 1 closes Rava's account of why the altar is reached first."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l02].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: where the table, menorah and altar stand",
+     "claims": [
+      {
+       "claim": "a baraita on the places of the furnishings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "דתניא שלחן בצפון"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l02].text",
+     "class": "SEMANTIC",
+     "value": "As it was taught: the table is in the north, two and a half cubits from the wall; the menorah is in the south, two and a half cubits from the wall; the altar is centered, standing in the middle, and drawn slightly outward. Rashi: two and a half cubits is the measure of a passage for two priests side by side.",
+     "claims": [
+      {
+       "claim": "table in the north, two and a half cubits from the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שלחן בצפון משוך מן הכותל שתי אמות ומחצה"
+       }
+      },
+      {
+       "claim": "menorah in the south, two and a half cubits from the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומנורה בדרום משוכה מן הכותל שתי אמות ומחצה"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      },
+      {
+       "claim": "Rashi: the measure of a path for two priests side by side",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שיעור דרך שני כהנים זה אצל זה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l02].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proof fits because the baraita introduced by datanya supports that the altar is met first by giving the positions."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l05].label",
+     "class": "SEMANTIC",
+     "value": "Why not stand the altar in line with them?",
+     "claims": [
+      {
+       "claim": "why not stand it alongside them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ונוקמיה להדייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l05].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: let us stand it alongside them. Rashi: set directly between them; why was it drawn outward?",
+     "claims": [
+      {
+       "claim": "why not stand it alongside them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ונוקמיה להדייהו"
+       }
+      },
+      {
+       "claim": "Rashi: set directly between them, why drawn outward",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מכוון בינייהו ולמה נמשך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l05].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because venokmei lehadayhu asks why the altar is not set alongside."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l06].label",
+     "class": "SEMANTIC",
+     "value": "The menorah and the table must see each other",
+     "claims": [
+      {
+       "claim": "the verse 'menorah opposite the table' requires they see each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l06].text",
+     "class": "SEMANTIC",
+     "value": "Since it is written 'and the menorah opposite the table', we require that they see each other.",
+     "claims": [
+      {
+       "claim": "the verse 'menorah opposite the table' requires they see each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because keivan dikhtiv resolves that question from the verse."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l07].label",
+     "class": "SEMANTIC",
+     "value": "Rava: do not pass over the arm for the head",
+     "claims": [
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l07].text",
+     "class": "SEMANTIC",
+     "value": "Rava said: conclude from Reish Lakish that passing over the arm for the head phylactery is forbidden. How does he do it? From the arm to the head phylactery. Rashi: Reish Lakish says one does not pass over the mitzvot, and he meets the arm first; he puts on the arm one first and afterward the head one.",
+     "claims": [
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      },
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      },
+      {
+       "claim": "Rashi: Reish Lakish says one does not pass over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מדריש לקיש. דאמר אין"
+       }
+      },
+      {
+       "claim": "Rashi: not passing over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "Rashi: he meets the arm first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בזרוע פגע תחילה"
+       }
+      },
+      {
+       "claim": "Rashi: the arm one first and afterward the head one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שבזרוע תחילה ואח\"כ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l07].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling fits because Rava concludes that passing over the arm phylactery is forbidden."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits a short layout baraita with one question and a derived rule about phylacteries."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Which does he meet first when he enters the Sanctuary, and which does he meet first when he puts on phylacteries?",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The altar is met first, and the arm phylactery before the head",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "When he enters the Sanctuary he meets the altar first (Rashi: before he reaches the menorah). A baraita gives the places: table in the north, menorah in the south, each two and a half cubits from the wall, and the altar centered between and drawn slightly outward (Rashi: toward the east, toward the entrance). Why not stand it in line with them? Because it is written 'and the menorah opposite the table', and we require that they see each other. Rava: conclude from Reish Lakish (Rashi: one does not pass over the mitzvot) that passing over the arm phylactery for the head one is forbidden. How does he do it? From the arm to the head.",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "Rashi: before he reaches the menorah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "קודם שיגיע למנורה"
+       }
+      },
+      {
+       "claim": "table in the north, two and a half cubits from the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שלחן בצפון משוך מן הכותל שתי אמות ומחצה"
+       }
+      },
+      {
+       "claim": "menorah in the south, two and a half cubits from the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומנורה בדרום משוכה מן הכותל שתי אמות ומחצה"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      },
+      {
+       "claim": "Rashi: toward the entrance of the Sanctuary",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כלפי מזרח לצד פתח ההיכל"
+       }
+      },
+      {
+       "claim": "why not stand it alongside them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ונוקמיה להדייהו"
+       }
+      },
+      {
+       "claim": "the verse 'menorah opposite the table' requires they see each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+       }
+      },
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      },
+      {
+       "claim": "Rashi: not passing over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מעבירין על המצות"
+       }
+      },
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "Rava: passing over the arm phylactery for the head phylactery is forbidden; he goes from the arm to the head.",
+     "claims": [
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      },
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The altar and the arm phylactery are described in the same way: Rava (continued from 33a) says he meets the altar first, and Rashi says he meets the arm first.",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "Rashi: he meets the arm first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בזרוע פגע תחילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The continued-from-33a speaker label follows P15; the speaker is quoted in the background item."
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers from 'and the menorah opposite the table': we require that the two see each other. So the altar is drawn outward (Rashi: toward the entrance) and is met first. Rava then concludes from Reish Lakish that one may not pass over the arm phylactery for the head one. Rashi: Reish Lakish says one does not pass over the mitzvot, and the arm is met first.",
+     "claims": [
+      {
+       "claim": "the verse 'menorah opposite the table' requires they see each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      },
+      {
+       "claim": "Rashi: toward the entrance of the Sanctuary",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כלפי מזרח לצד פתח ההיכל"
+       }
+      },
+      {
+       "claim": "the altar is met first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      },
+      {
+       "claim": "Rashi: Reish Lakish says one does not pass over the mitzvot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מדריש לקיש. דאמר אין"
+       }
+      },
+      {
+       "claim": "Rashi: he meets the arm first",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בזרוע פגע תחילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The altar stands in the middle, between the table and the menorah, so one would expect it to stand in line with them. Yet the baraita says it is drawn slightly outward, and the Gemara asks why.",
+     "claims": [
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      },
+      {
+       "claim": "why not stand it alongside them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ונוקמיה להדייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why is the altar what he meets first in the Sanctuary, and what does Rava conclude from Reish Lakish about the order of phylacteries?",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think that the altar, being in the middle, stands in one line with the table and the menorah. The baraita says it is drawn slightly outward, and that is why it is met first.",
+     "claims": [
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      },
+      {
+       "claim": "that is why it is met first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Enter and meet the altar first; put on the arm first, then the head.",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The question about the altar's place is answered from the verse, and Rava states how phylacteries are put on: from the arm to the head.",
+     "claims": [
+      {
+       "claim": "the verse 'menorah opposite the table' requires they see each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+       }
+      },
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rava draws a ruling about phylacteries from Reish Lakish: the arm phylactery may not be passed over for the head one.",
+     "claims": [
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Derivation principle fits because Rava derives a phylactery rule from Reish Lakish's principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rava (continued from 33a) says he meets the altar first. The baraita explains the place: the altar is drawn slightly outward (Rashi: toward the entrance).",
+     "claims": [
+      {
+       "claim": "on entering the Sanctuary he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      },
+      {
+       "claim": "Rashi: toward the entrance of the Sanctuary",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כלפי מזרח לצד פתח ההיכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The continued-from-33a speaker label follows P15; the speaker is quoted in the background item."
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "He meets the menorah before the altar when he enters the Sanctuary.",
+     "claims": [
+      {
+       "claim": "corrected by: he meets the altar first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      },
+      {
+       "claim": "Rashi: before he reaches the menorah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "קודם שיגיע למנורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rava's conclusion is about phylacteries: one may not pass over the arm for the head.",
+     "claims": [
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava's conclusion on these lines is about the order of tending the lamps.",
+     "claims": [
+      {
+       "claim": "Rava's conclusion is about phylacteries, not lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "עבורי דרעא אטוטפתא אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 33a: in the order of services stated there, clearing the ash of the inner altar comes before tending the five lamps. Asked the reason, Abaye says he has it as a tradition and does not know the reasoning. Rava says it is as Reish Lakish said, one does not pass over the mitzvot. Rava's words run on to the first line of 33b.",
+     "claims": [
+      {
+       "claim": "33a: clearing the inner altar precedes five lamps",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Abaye: a tradition, reasoning unknown",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rava: as Reish Lakish, one does not pass over mitzvot",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         45
+        ],
+        "quote": "ורבא אמר כריש לקיש דאמר ריש לקיש אין מעבירין על המצות וכי"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rava's words run on to the first line of 33b",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להיכל במזבח פגע ברישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "That passing over the arm phylactery for the head one is forbidden; he goes from the arm to the head.",
+     "claims": [
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      },
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does Rava conclude from Reish Lakish about phylacteries?",
+     "claims": [
+      {
+       "claim": "Rava: from Reish Lakish, passing over the arm one for the head one is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "אמר רבא ש\"מ מדריש לקיש עבורי דרעא אטוטפתא אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because it is written 'and the menorah opposite the table', and we require that they see each other.",
+     "claims": [
+      {
+       "claim": "the verse 'menorah opposite the table' requires they see each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why is the altar not set in line with the table and the menorah?",
+     "claims": [
+      {
+       "claim": "why not stand it alongside them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ונוקמיה להדייהו"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The Sanctuary from above: table in the north and menorah in the south, each two and a half cubits from its wall, the altar centered between them and drawn slightly outward (Rashi: to the east), so that table and menorah see each other",
+     "claims": [
+      {
+       "claim": "table in the north, two and a half cubits from the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שלחן בצפון משוך מן הכותל שתי אמות ומחצה"
+       }
+      },
+      {
+       "claim": "menorah in the south, two and a half cubits from the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומנורה בדרום משוכה מן הכותל שתי אמות ומחצה"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      },
+      {
+       "claim": "Rashi: the altar is drawn slightly to the east",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "משוך כלפי מזרח קימעא"
+       }
+      },
+      {
+       "claim": "the verse 'menorah opposite the table' requires they see each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואת המנורה נכח השלחן בעינן דחזו אהדדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Where the table, menorah and altar stand",
+     "claims": [
+      {
+       "claim": "table and menorah places",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שלחן בצפון משוך מן הכותל"
+       }
+      },
+      {
+       "claim": "altar centred in the middle and drawn slightly outward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מזבח ממוצע ועומד באמצע ומשוך כלפי חוץ קימעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "place",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Place fits because the element draws where the table, menorah and altar stand."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Rava's order for phylacteries: first the arm, then the head",
+     "claims": [
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "From the arm to the head",
+     "claims": [
+      {
+       "claim": "how he does it: from the arm to the head phylactery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היכי עביד מדרעא לטוטפתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Sequence fits because the element is the order arm then head."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-033b-s02",
+   "lineRange": {
+    "startVilnaLine": 9,
+    "endVilnaLine": 44
+   },
+   "dafEndState": "MID_PROOF",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field of the topic against lines and Rashi; no leftover earlier error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rava, Abaye, Rav Pappa, Ravina, Rav Ashi, Reish Lakish, R. Yochanan and Rashi labels against the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker labels across steps, summary, learning fields and quizzes; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, memory anchor and visual items with the step texts."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and final ruling; the open baraita and the R. Yochanan difficulty are not presented as closed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for the answer after the catchword tav lamed; no field states it."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each claim against Gemara lines or linked Rashi; background item checked against 33a lines."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against its source lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the final ruling field or its absence against the lines of the topic."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and display text against the whole amud."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read learner question, core move, core tension, aha moment, blocker and resolution."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read each misconception and its correction against the lines."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related entries carry only daf and id with no prose to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read each visual item and label against the lines and Rashi."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Compared step and quiz source links with the lines their words stand on."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that quoted support lies within the topic lines, apart from marked 33a background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-033b-l09].label",
+     "class": "SEMANTIC",
+     "value": "The order: five lamps, the blood, two lamps",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l09].text",
+     "class": "SEMANTIC",
+     "value": "Tending five lamps comes before the blood of the daily offering, and the blood of the daily offering comes before tending two lamps. The Gemara asks: what is the reason?",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "the Gemara asks the reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מאי טעמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l09].type",
+     "class": "METADATA",
+     "value": "premise",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Premise fits because lines 9 to 11 state the order whose reason is then sought."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l11].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: cast the logs' 'in the morning, in the morning' here",
+     "claims": [
+      {
+       "claim": "Abaye takes the logs' 'in the morning' which is not needed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "אמר אביי ההוא בבקר בבקר דשני גזירי עצים דלא צריכי"
+       }
+      },
+      {
+       "claim": "cast them here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "שדינהו להכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l11].text",
+     "class": "SEMANTIC",
+     "value": "Abaye said: that 'in the morning, in the morning' of the two logs of wood, which is not needed, cast it here: one to the tending of five lamps, so that it precedes the blood of the daily offering, and one to the blood, so that it precedes the tending of two lamps. Rashi: it is not needed for the logs because we already said that what enables takes precedence, and it is a rule in the Torah that a matter not relevant in its own place is applied to another.",
+     "claims": [
+      {
+       "claim": "Abaye takes the logs' 'in the morning' which is not needed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "אמר אביי ההוא בבקר בבקר דשני גזירי עצים דלא צריכי"
+       }
+      },
+      {
+       "claim": "one is cast to the five lamps so it precedes the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "חד שדייה להטבת חמש נרות דליקדמי לדם התמיד"
+       }
+      },
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "Rashi: not needed, since what enables takes precedence",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דלא צריך דהא אמרן מכשיר"
+       }
+      },
+      {
+       "claim": "Rashi: a Torah rule",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שזו מדה"
+       }
+      },
+      {
+       "claim": "Rashi: a matter not relevant in its place is applied to another",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בתורה דבר שאינו ענין לו תנהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l11].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Derivation fits because Abaye derives the order by transferring the unneeded words of the logs."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l16].label",
+     "class": "SEMANTIC",
+     "value": "Five lamps before the blood: three against two",
+     "claims": [
+      {
+       "claim": "one is cast to the five lamps so it precedes the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "חד שדייה להטבת חמש נרות דליקדמי לדם התמיד"
+       }
+      },
+      {
+       "claim": "five lamps have three against two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דהכא תלתא והכא תרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l16].text",
+     "class": "SEMANTIC",
+     "value": "One is cast to the five lamps to precede the blood, since here there are three and here two. Rashi: 'in the morning, in the morning' is written of the lamps, and the one cast onto them makes three; of the daily offering 'you shall offer in the morning' is written, and one is cast onto it.",
+     "claims": [
+      {
+       "claim": "one is cast to the five lamps so it precedes the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "חד שדייה להטבת חמש נרות דליקדמי לדם התמיד"
+       }
+      },
+      {
+       "claim": "five lamps have three against two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דהכא תלתא והכא תרי"
+       }
+      },
+      {
+       "claim": "Rashi: written of the tending of the lamps",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "הכא תלתא בהטבת נרות כתיב"
+       }
+      },
+      {
+       "claim": "Rashi: the cast one makes three; written of the daily offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "הא תלתא ובתמיד כתיב"
+       }
+      },
+      {
+       "claim": "Rashi: 'you shall offer in the morning' of the daily offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "את הכבש האחד תעשה בבקר"
+       }
+      },
+      {
+       "claim": "Rashi: one is cast onto it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "דשדינן עליה כדאמר חד שדי לדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l16].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation fits because lines 16 to 18 explain the first casting by counting three against two."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l18].label",
+     "class": "SEMANTIC",
+     "value": "The blood before two lamps: what atones takes precedence",
+     "claims": [
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "with two against two, what atones takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l18].text",
+     "class": "SEMANTIC",
+     "value": "One is cast to the blood to precede the two lamps. Although here there are two and here two, what atones takes precedence. Rashi: the burnt-offering atones.",
+     "claims": [
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "with two against two, what atones takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+       }
+      },
+      {
+       "claim": "Rashi: the burnt-offering atones",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הני מכפרי שהעולה מכפרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l18].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation fits because lines 18 to 20 explain the second casting by the priority of atonement."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l20].label",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: cast them to the inner altar and the blood",
+     "claims": [
+      {
+       "claim": "Rav Pappa asks Abaye to cast one to clearing the inner altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב פפא לאביי ואימא חד שדייה לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "and one to the blood so it precedes the five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדום להטבת חמש נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l20].text",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa said to Abaye: say instead that one is cast to the clearing of the inner altar, so that it precedes the blood, since here there are three and here two; and one to the blood, so that it precedes the five lamps, for although here there are two and here two, what atones takes precedence.",
+     "claims": [
+      {
+       "claim": "Rav Pappa asks Abaye to cast one to clearing the inner altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב פפא לאביי ואימא חד שדייה לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "so it precedes the blood, three against two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "דנקדמיה לדם התמיד דהכא תלתא והכא תרי"
+       }
+      },
+      {
+       "claim": "and one to the blood so it precedes the five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדום להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "two against two, atonement takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאף על גב דהכא תרי והכא תרי מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l20].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits because Rav Pappa's veima proposes a competing casting against Abaye."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l25].label",
+     "class": "SEMANTIC",
+     "value": "Reply: then what separates the two tendings?",
+     "claims": [
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l25].text",
+     "class": "SEMANTIC",
+     "value": "If so, with what do you separate them? Rashi: according to Abba Shaul, who holds that he tends the lamps and afterward burns the incense, you would put the blood earlier and the incense later, and which service would then separate the tendings of the lamps?",
+     "claims": [
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      },
+      {
+       "claim": "Rashi: according to Abba Shaul",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "להטבת הנרות לאבא"
+       }
+      },
+      {
+       "claim": "Rashi: he tends and afterward burns",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שאול כיון דאית ליה מיטיב ואח\"כ"
+       }
+      },
+      {
+       "claim": "Rashi: blood earlier, incense later",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "יקטיר דם התמיד תקדים והקטורת"
+       }
+      },
+      {
+       "claim": "Rashi: with which service would you separate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "תאחר ובאיזו עבודה תפסיקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l25].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rejection fits because im ken asks what would separate the tendings under the proposal."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l26].label",
+     "class": "SEMANTIC",
+     "value": "For Reish Lakish this is no difficulty",
+     "claims": [
+      {
+       "claim": "this works for Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הניחא לריש לקיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l26].text",
+     "class": "SEMANTIC",
+     "value": "This works for Reish Lakish, who said: why do they tend, and go back and tend? To stir the whole courtyard. Rashi: one can say he pauses to wait between these and those, to go out and come in, with no service in between.",
+     "claims": [
+      {
+       "claim": "this works for Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הניחא לריש לקיש"
+       }
+      },
+      {
+       "claim": "Reish Lakish: they tend and tend again to stir the whole courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "למה מטיבין וחוזרים ומטיבין כדי להרגיש כל העזרה כולה"
+       }
+      },
+      {
+       "claim": "Rashi: he can wait between them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "יפסיק ביניהם להמתין בין אלו"
+       }
+      },
+      {
+       "claim": "Rashi: to go out and come in, with no service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לאלו לצאת וליכנס ולא תהא עבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l26].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation fits because lines 26 to 28 explain why Reish Lakish's view leaves no problem."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l28].label",
+     "class": "SEMANTIC",
+     "value": "But for R. Yochanan, what can be said?",
+     "claims": [
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      },
+      {
+       "claim": "what can be said for R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l28].text",
+     "class": "SEMANTIC",
+     "value": "But for R. Yochanan, who said 'in the morning, in the morning' means divide it into two mornings, what can be said? Rashi: this implies a service between them. It cannot be the clearing of the inner altar, for if the five lamps came before that clearing he would be passing over the mitzvot; and no other service can be moved up, since all are ordered here by the verses.",
+     "claims": [
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      },
+      {
+       "claim": "what can be said for R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Rashi: R. Yochanan's reading implies a service between them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "אלמא יש עבודה ביניהם"
+       }
+      },
+      {
+       "claim": "Rashi: cannot be the clearing of the inner altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "ליכא למימר אפסקיה בדישון מזבח"
+       }
+      },
+      {
+       "claim": "Rashi: he would be passing over",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "נרות לדישון הוה ליה מעביר על"
+       }
+      },
+      {
+       "claim": "Rashi: no other service can be moved there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ועבודה תו ליכא להקדים"
+       }
+      },
+      {
+       "claim": "Rashi: all are ordered by the verses",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "שכולם סדורות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l28].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because ela leRabbi Yochanan asks what can be said for that view."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l30].label",
+     "class": "SEMANTIC",
+     "value": "Ravina: is the logs' phrase really superfluous?",
+     "claims": [
+      {
+       "claim": "Ravina asks Rav Ashi whether the logs' phrase is superfluous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר ליה רבינא לרב אשי האי בבקר בבקר דעצים מי מייתר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l30].text",
+     "class": "SEMANTIC",
+     "value": "Ravina said to Rav Ashi: is this 'in the morning, in the morning' of the wood superfluous? It is needed for itself, for the Merciful One says: let them precede the second arrangement, that of the incense.",
+     "claims": [
+      {
+       "claim": "Ravina asks Rav Ashi whether the logs' phrase is superfluous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר ליה רבינא לרב אשי האי בבקר בבקר דעצים מי מייתר"
+       }
+      },
+      {
+       "claim": "it is needed for itself: let them precede the second arrangement of the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         33
+        ],
+        "quote": "הא מיבעי ליה לגופיה דקאמר רחמנא נקדמו למערכה שניה של קטורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l30].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits because Ravina disputes that the logs' phrase is free for derivation."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l33].label",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: 'on it', and not on its fellow",
+     "claims": [
+      {
+       "claim": "Rav Ashi: 'on it' and not its fellow, so its fellow is there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ולאו מי אוקימנא עליה ולא על חברתה מכלל דאיתה לחברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l33].text",
+     "class": "SEMANTIC",
+     "value": "He said to him: did we not establish 'on it', and not on its fellow, which implies that its fellow is there? It would follow, though the lines do not spell it out, that the second arrangement is already there when the logs are placed, so the phrase is not telling us to put the logs before it.",
+     "claims": [
+      {
+       "claim": "Rav Ashi: 'on it' and not its fellow, so its fellow is there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ולאו מי אוקימנא עליה ולא על חברתה מכלל דאיתה לחברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the last sentence adds that the second arrangement is already there and that the phrase is not ordering the logs before it, an inference the lines do not state, though worded as the write-up's own (P5).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "P5: the sentence itself says 'though the lines do not spell it out', so the learner is told it is an inference."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l33].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because Rav Ashi replies to Ravina from the word aleha."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l35].label",
+     "class": "SEMANTIC",
+     "value": "Why five lamps first and not two?",
+     "claims": [
+      {
+       "claim": "why five lamps first and not two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מאי שנא דעביד הטבת חמש נרות ברישא נעביד הטבת שתי נרות ברישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l35].text",
+     "class": "SEMANTIC",
+     "value": "Why does he tend five lamps first? Let him tend two lamps first. The answer: since he has begun with them, he does the majority.",
+     "claims": [
+      {
+       "claim": "why five lamps first and not two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מאי שנא דעביד הטבת חמש נרות ברישא נעביד הטבת שתי נרות ברישא"
+       }
+      },
+      {
+       "claim": "having begun with them he does the majority",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "כיון דאתחיל בהו עביד רוב'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l35].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because mai shena asks why five lamps come first."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l37].label",
+     "class": "SEMANTIC",
+     "value": "Then why not six?",
+     "claims": [
+      {
+       "claim": "why not six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ונעביד שית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l37].text",
+     "class": "SEMANTIC",
+     "value": "Let him do six. The answer: the verse said 'when he tends the lamps he shall burn it', and 'lamps' are not fewer than two.",
+     "claims": [
+      {
+       "claim": "why not six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ונעביד שית"
+       }
+      },
+      {
+       "claim": "the verse: when he tends the lamps; lamps are not fewer than two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר קרא בהיטיבו את הנרות יקטירנה ואין נרות פחותות משתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l37].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because venaavid shit asks why not six lamps."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l39].label",
+     "class": "SEMANTIC",
+     "value": "Two lamps before the incense: the order of the verse",
+     "claims": [
+      {
+       "claim": "two lamps precede the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והטבת שתי נרות קודמת לקטורת"
+       }
+      },
+      {
+       "claim": "by the order of the verse: tends the lamps and then burns it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהיטיבו את הנרות והדר יקטירנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l39].text",
+     "class": "SEMANTIC",
+     "value": "Tending two lamps comes before the incense, since the verse said 'when he tends the lamps', and then 'he shall burn it'.",
+     "claims": [
+      {
+       "claim": "two lamps precede the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והטבת שתי נרות קודמת לקטורת"
+       }
+      },
+      {
+       "claim": "by the order of the verse: tends the lamps and then burns it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהיטיבו את הנרות והדר יקטירנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l39].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Derivation fits because the order is drawn from the word order of the verse."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l41].label",
+     "class": "SEMANTIC",
+     "value": "The incense before the limbs: twice against once",
+     "claims": [
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      },
+      {
+       "claim": "what has 'morning' twice precedes what has it once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         43
+        ],
+        "quote": "יוקדם דבר שנאמר בו בבקר בבקר לדבר שלא נאמר בו אלא בקר אחד בלבד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l41].text",
+     "class": "SEMANTIC",
+     "value": "The incense comes before the limbs, as it was taught: let a thing of which 'in the morning, in the morning' is said precede a thing of which only one 'morning' is said. Rashi: the latter is the daily offering. The 'in the morning' taken from the logs was cast onto its blood and not onto the limbs, and there is no atonement except through blood.",
+     "claims": [
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      },
+      {
+       "claim": "what has 'morning' twice precedes what has it once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         43
+        ],
+        "quote": "יוקדם דבר שנאמר בו בבקר בבקר לדבר שלא נאמר בו אלא בקר אחד בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: the once-mentioned one is the daily offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "נאמר בו אלא בקר אחד. התמיד"
+       }
+      },
+      {
+       "claim": "Rashi: cast onto the blood, not the limbs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "אדם התמיד הוא דשדינן עליה ולא"
+       }
+      },
+      {
+       "claim": "Rashi: no atonement except through blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "אין כפרה אלא בדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l41].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Derivation fits because the baraita orders incense before limbs from the count of 'morning'."
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l43].label",
+     "class": "SEMANTIC",
+     "value": "The limbs before the meal-offering: a baraita begins",
+     "claims": [
+      {
+       "claim": "limbs precede the meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואברים למנחה"
+       }
+      },
+      {
+       "claim": "the baraita asks from where nothing precedes the daily morning offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l43].text",
+     "class": "SEMANTIC",
+     "value": "The limbs come before the meal-offering, as it was taught: from where do we know that nothing should precede the daily morning offering? Rashi: that nothing be placed on the large arrangement before its limbs. The amud ends here, and the baraita continues on the next amud.",
+     "claims": [
+      {
+       "claim": "limbs precede the meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואברים למנחה"
+       }
+      },
+      {
+       "claim": "the baraita asks from where nothing precedes the daily morning offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+       }
+      },
+      {
+       "claim": "Rashi: placed on the large arrangement before its limbs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "ניתן על מערכה גדולה קודם לאברי התמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-033b-l43].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because the amud ends on the baraita's minayin question."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced fits a chain of verse counting, a competing casting and two amoraic views on the division of the lamps."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the blood came before the five lamps, what would separate the five lamps from the two?",
+     "claims": [
+      {
+       "claim": "and one to the blood so it precedes the five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדום להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Five lamps, the blood, two lamps, the incense, the limbs: where the order comes from",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps precede the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והטבת שתי נרות קודמת לקטורת"
+       }
+      },
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The order: five lamps before the blood of the daily offering, and the blood before two lamps. Abaye derives it from the 'in the morning, in the morning' of the two logs of wood, which is not needed there: one is cast to the five lamps and one to the blood. Rav Pappa proposes casting one to the clearing of the inner altar and one to the blood, so that the blood comes before the five lamps. The reply: if so, with what do you separate the two tendings? That is no difficulty for Reish Lakish, but it is for R. Yochanan. Ravina and Rav Ashi discuss whether the phrase is superfluous, and the Gemara asks why five lamps come first, and why not six. Then: two lamps before the incense, the incense before the limbs, and the limbs before the meal-offering, whose proof breaks off at the foot of the amud and continues on the next.",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "Abaye takes the logs' 'in the morning' which is not needed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "אמר אביי ההוא בבקר בבקר דשני גזירי עצים דלא צריכי"
+       }
+      },
+      {
+       "claim": "one is cast to the five lamps so it precedes the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "חד שדייה להטבת חמש נרות דליקדמי לדם התמיד"
+       }
+      },
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "Rav Pappa asks Abaye to cast one to clearing the inner altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב פפא לאביי ואימא חד שדייה לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "and one to the blood so it precedes the five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדום להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      },
+      {
+       "claim": "this works for Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הניחא לריש לקיש"
+       }
+      },
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      },
+      {
+       "claim": "Ravina asks Rav Ashi whether the logs' phrase is superfluous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אמר ליה רבינא לרב אשי האי בבקר בבקר דעצים מי מייתר"
+       }
+      },
+      {
+       "claim": "why five lamps first and not two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מאי שנא דעביד הטבת חמש נרות ברישא נעביד הטבת שתי נרות ברישא"
+       }
+      },
+      {
+       "claim": "why not six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ונעביד שית"
+       }
+      },
+      {
+       "claim": "two lamps precede the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והטבת שתי נרות קודמת לקטורת"
+       }
+      },
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      },
+      {
+       "claim": "limbs precede the meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואברים למנחה"
+       }
+      },
+      {
+       "claim": "the baraita asks from where nothing precedes the daily morning offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Counting alone does not settle the second step. The blood and the two lamps each have 'in the morning' twice, so Abaye adds a reason: what atones takes precedence.",
+     "claims": [
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "with two against two, what atones takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The reply to Rav Pappa is that nothing would then separate the two tendings of the lamps. For Reish Lakish, who says they tend and tend again to stir the whole courtyard, that is fine (Rashi: he can simply wait between them, with no service in between). For R. Yochanan, who says 'in the morning, in the morning' means divide it into two mornings, what can be said? Rashi: his reading implies a service between them, and no other service can be moved there.",
+     "claims": [
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      },
+      {
+       "claim": "this works for Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הניחא לריש לקיש"
+       }
+      },
+      {
+       "claim": "Reish Lakish: they tend and tend again to stir the whole courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "למה מטיבין וחוזרים ומטיבין כדי להרגיש כל העזרה כולה"
+       }
+      },
+      {
+       "claim": "Rashi: he can wait between them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "יפסיק ביניהם להמתין בין אלו"
+       }
+      },
+      {
+       "claim": "Rashi: no service need be between",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ולא תהא עבודה"
+       }
+      },
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      },
+      {
+       "claim": "what can be said for R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Rashi: R. Yochanan's reading implies a service between them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "אלמא יש עבודה ביניהם"
+       }
+      },
+      {
+       "claim": "Rashi: no other service can be moved there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "ועבודה תו ליכא להקדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Abaye takes a doubled 'in the morning' from the two logs and casts one to the five lamps and one to the blood. Rav Pappa asks why it should not be cast differently, to the clearing of the inner altar and to the blood, which would put the blood before the five lamps.",
+     "claims": [
+      {
+       "claim": "Abaye takes the logs' 'in the morning' which is not needed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "אמר אביי ההוא בבקר בבקר דשני גזירי עצים דלא צריכי"
+       }
+      },
+      {
+       "claim": "one is cast to the five lamps so it precedes the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "חד שדייה להטבת חמש נרות דליקדמי לדם התמיד"
+       }
+      },
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "Rav Pappa asks Abaye to cast one to clearing the inner altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב פפא לאביי ואימא חד שדייה לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "and one to the blood so it precedes the five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדום להטבת חמש נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "From where do we know that five lamps are tended before the blood of the daily offering and two after it, and what fixes the order of the incense and the limbs?",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps precede the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והטבת שתי נרות קודמת לקטורת"
+       }
+      },
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think Reish Lakish and R. Yochanan are cited here on why five lamps come first. They are cited on why the tending is done in two parts, and so on whether a service must stand between the parts.",
+     "claims": [
+      {
+       "claim": "Reish Lakish: they tend and tend again to stir the whole courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "למה מטיבין וחוזרים ומטיבין כדי להרגיש כל העזרה כולה"
+       }
+      },
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      },
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Five lamps, blood, two lamps, incense, limbs, meal-offering.",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps precede the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והטבת שתי נרות קודמת לקטורת"
+       }
+      },
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      },
+      {
+       "claim": "limbs precede the meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואברים למנחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Open in part at the end of this amud. Against Rav Pappa's proposal the Gemara asks what would then separate the two tendings: for Reish Lakish this is no difficulty, but for R. Yochanan it is. Ravina's question is answered by Rav Ashi, and sources are given for the two lamps before the incense and for the incense before the limbs. The baraita for the limbs before the meal-offering has only asked its question, and it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      },
+      {
+       "claim": "this works for Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הניחא לריש לקיש"
+       }
+      },
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      },
+      {
+       "claim": "what can be said for R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Rav Ashi: 'on it' and not its fellow, so its fellow is there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ולאו מי אוקימנא עליה ולא על חברתה מכלל דאיתה לחברתה"
+       }
+      },
+      {
+       "claim": "by the order of the verse: tends the lamps and then burns it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהיטיבו את הנרות והדר יקטירנה"
+       }
+      },
+      {
+       "claim": "what has 'morning' twice precedes what has it once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         43
+        ],
+        "quote": "יוקדם דבר שנאמר בו בבקר בבקר לדבר שלא נאמר בו אלא בקר אחד בלבד"
+       }
+      },
+      {
+       "claim": "the baraita asks from where nothing precedes the daily morning offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Abaye uses the doubled 'in the morning' of the two logs for both steps: with one added, the five lamps have three against the blood's two; with one added to the blood, it and the two lamps have two each, and what atones takes precedence.",
+     "claims": [
+      {
+       "claim": "Abaye takes the logs' 'in the morning' which is not needed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "אמר אביי ההוא בבקר בבקר דשני גזירי עצים דלא צריכי"
+       }
+      },
+      {
+       "claim": "one is cast to the five lamps so it precedes the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "חד שדייה להטבת חמש נרות דליקדמי לדם התמיד"
+       }
+      },
+      {
+       "claim": "five lamps have three against two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דהכא תלתא והכא תרי"
+       }
+      },
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "with two against two, what atones takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Derivation principle fits because Abaye's transfer of superfluous words is the method learned."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Five lamps are tended before the blood, and two after it.",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "All the lamps are tended before the blood of the daily offering.",
+     "claims": [
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish says they tend and tend again to stir the whole courtyard; Rashi explains that he can wait between them with no service in between. It is R. Yochanan's reading, 'divide it into two mornings', that implies a service between them (Rashi).",
+     "claims": [
+      {
+       "claim": "Reish Lakish: they tend and tend again to stir the whole courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "למה מטיבין וחוזרים ומטיבין כדי להרגיש כל העזרה כולה"
+       }
+      },
+      {
+       "claim": "Rashi: he can wait between them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "יפסיק ביניהם להמתין בין אלו"
+       }
+      },
+      {
+       "claim": "Rashi: no service need be between",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ולא תהא עבודה"
+       }
+      },
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      },
+      {
+       "claim": "Rashi: R. Yochanan's reading implies a service between them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "אלמא יש עבודה ביניהם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish says a service must stand between the tending of the five lamps and the two.",
+     "claims": [
+      {
+       "claim": "this works for Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הניחא לריש לקיש"
+       }
+      },
+      {
+       "claim": "Reish Lakish: they tend and tend again to stir the whole courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "למה מטיבין וחוזרים ומטיבין כדי להרגיש כל העזרה כולה"
+       }
+      },
+      {
+       "claim": "Rashi: no service need be between",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ולא תהא עבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The amud quotes only the baraita's question, 'from where do we know that nothing should precede the daily morning offering?', and the baraita continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the baraita asks from where nothing precedes the daily morning offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The amud gives the source for the limbs coming before the meal-offering.",
+     "claims": [
+      {
+       "claim": "limbs precede the meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואברים למנחה"
+       }
+      },
+      {
+       "claim": "the baraita asks from where nothing precedes the daily morning offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "מניין שלא יהא דבר קודם לתמיד של שחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because what atones takes precedence.",
+     "claims": [
+      {
+       "claim": "with two against two, what atones takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "The blood and the two lamps each have 'in the morning' twice. Why does Abaye put the blood first?",
+     "claims": [
+      {
+       "claim": "with two against two, what atones takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+       }
+      },
+      {
+       "claim": "one is cast to the blood so it precedes two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדמיה להטבת שתי נרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "One to the clearing of the inner altar, so that it precedes the blood, and one to the blood, so that it precedes the five lamps. The reply: if so, with what do you separate the two tendings of the lamps?",
+     "claims": [
+      {
+       "claim": "Rav Pappa asks Abaye to cast one to clearing the inner altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב פפא לאביי ואימא חד שדייה לדישון מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "and one to the blood so it precedes the five lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "וחד שדייה לדם התמיד דנקדום להטבת חמש נרות"
+       }
+      },
+      {
+       "claim": "reply: if so, with what do you separate them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם כן אפסוקי במאי מפסקת להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Rav Pappa propose to cast the two phrases, and what is the reply?",
+     "claims": [
+      {
+       "claim": "Rav Pappa asks Abaye to cast one to clearing the inner altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אמר ליה רב פפא לאביי ואימא חד שדייה לדישון מזבח הפנימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "A thing of which 'in the morning, in the morning' is said should precede a thing of which only one 'morning' is said.",
+     "claims": [
+      {
+       "claim": "what has 'morning' twice precedes what has it once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         43
+        ],
+        "quote": "יוקדם דבר שנאמר בו בבקר בבקר לדבר שלא נאמר בו אלא בקר אחד בלבד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "How does the baraita show that the incense comes before the limbs?",
+     "claims": [
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      },
+      {
+       "claim": "what has 'morning' twice precedes what has it once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         43
+        ],
+        "quote": "יוקדם דבר שנאמר בו בבקר בבקר לדבר שלא נאמר בו אלא בקר אחד בלבד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "Because the verse says 'when he tends the lamps he shall burn it', and 'lamps' are not fewer than two.",
+     "claims": [
+      {
+       "claim": "the verse: when he tends the lamps; lamps are not fewer than two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר קרא בהיטיבו את הנרות יקטירנה ואין נרות פחותות משתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "Why does he not tend six lamps first?",
+     "claims": [
+      {
+       "claim": "why not six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ונעביד שית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The order on this amud: five lamps, the blood of the daily offering, two lamps, the incense, the limbs, the meal-offering",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      },
+      {
+       "claim": "the blood before two lamps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ודם התמיד קודם להטבת שתי נרות"
+       }
+      },
+      {
+       "claim": "two lamps precede the incense",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "והטבת שתי נרות קודמת לקטורת"
+       }
+      },
+      {
+       "claim": "the incense precedes the limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וקטורת לאברים"
+       }
+      },
+      {
+       "claim": "limbs precede the meal-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ואברים למנחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "The order discussed here",
+     "claims": [
+      {
+       "claim": "five lamps before the blood of the daily offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והטבת חמש נרות קודם לדם התמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Sequence fits because the element lists the services in order."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Abaye's count of 'in the morning': five lamps three against the blood two; then the blood two against two lamps two, where what atones takes precedence",
+     "claims": [
+      {
+       "claim": "five lamps have three against two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דהכא תלתא והכא תרי"
+       }
+      },
+      {
+       "claim": "with two against two, what atones takes precedence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אע\"ג דהכא תרי והכא תרי מכפר עדיף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "Abaye's count",
+     "claims": [
+      {
+       "claim": "Abaye takes the logs' 'in the morning' which is not needed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "אמר אביי ההוא בבקר בבקר דשני גזירי עצים דלא צריכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Comparison fits because the element sets the two counts of 'morning' against each other."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Why the lamps are tended in two parts: Reish Lakish, to stir the whole courtyard; R. Yochanan, 'in the morning, in the morning' divides it into two mornings",
+     "claims": [
+      {
+       "claim": "Reish Lakish: they tend and tend again to stir the whole courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "למה מטיבין וחוזרים ומטיבין כדי להרגיש כל העזרה כולה"
+       }
+      },
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].label",
+     "class": "SEMANTIC",
+     "value": "Reish Lakish and R. Yochanan",
+     "claims": [
+      {
+       "claim": "this works for Reish Lakish",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "הניחא לריש לקיש"
+       }
+      },
+      {
+       "claim": "but for R. Yochanan, who says divide it into two mornings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "אלא לרבי יוחנן דאמר בבקר בבקר חלקהו לשני בקרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits because the element sets Reish Lakish's reason against R. Yochanan's reading."
+    }
+   ]
+  }
+ ]
+}

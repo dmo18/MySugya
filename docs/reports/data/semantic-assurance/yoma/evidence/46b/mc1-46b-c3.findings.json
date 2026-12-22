@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-46b-c3",
+ "daf": "46b",
+ "pageReading": "Lines 1-3: the reply begun on 46a (end is like beginning) continues: impurity, whose beginning can override, so its end overrides; Shabbat, whose beginning cannot, so its end does not. Lines 3-8: for Rav Chisda, who does not hold that the end is like the beginning, Shabbat is hutrah for the community so the end overrides it; impurity is dechuyah, so the beginning, the essential atonement, overrides and the end does not. Lines 8-9: one who extinguishes fire of the fire-pan or lampstand: Abaye liable, Rava exempt. Lines 10-13: first version, on top of the altar all say liable; dispute is on the ground. Lines 13-17: Rav Nachman in the name of Rabba bar Avuh holds liable one who took a coal down and extinguished it; like Abaye? Even like Rava, since there it was not detached for its mitzvah and here it was. Lines 17-19: second version, on the ground all say exempt; dispute is on top of the altar. Lines 20-22: the ruling then fits neither; same distinction. Line 23: end of the chapter. Neither dispute is decided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "who is impure to sprinkle its blood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "טהור לזרוק דמו"
+   },
+   "problem": "The Hebrew says a pure priest (tahor). Impurity is overridden when there is no pure priest; the English says the reverse.",
+   "fix": "who is pure to sprinkle its blood. 'Shabbat, whose beginning' -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation of the line, P7",
+   "quote": "coals into the fire-pan or for the lampstand, and extinguished them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "שבת שהרי בין הערבים נשחט ודם"
+   },
+   "problem": "This is the English of Rashi line 10. Line 5 says that the offering is slaughtered in the afternoon and the blood (is disqualified at sunset).",
+   "fix": "Shabbat, since it is slaughtered in the afternoon and the blood"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation of the line, P7",
+   "quote": "Shabbat, since it is slaughtered in the afternoon and the blood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "גחלים למחתה או למנורה כיבן"
+   },
+   "problem": "This is the English of Rashi line 5. Line 10 speaks of coals for the fire-pan or lampstand that he extinguished.",
+   "fix": "coals into the fire-pan or for the lampstand, and extinguished them."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation of the line, P7",
+   "quote": "it had been detached from its arrangement.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "בציבור. בקושי הותרה וכל כמה"
+   },
+   "problem": "This is the English of Rashi line 15. Line 7 says that for the community it was permitted with difficulty, and as much as (is possible).",
+   "fix": "'for the community' - it was permitted only with difficulty, and as much"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation of the line, P7",
+   "quote": "'for the community' - it was permitted only with difficulty, and as much",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שניתקה ממערכתה"
+   },
+   "problem": "This is the English of Rashi line 7. Line 15 says that it had been detached from its arrangement.",
+   "fix": "it had been detached from its arrangement."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "התם לא אינתיק למצותה הכא אינתיק למצותה"
+   },
+   "problem": "The page ends the discussion with the distinction and cites no later authority and no ruling. The Rambam is nowhere in the Gemara or Rashi here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "איכא דאמרי דאחתיה אארעא וכבייה דכולי עלמא לא פליגי דפטור"
+   },
+   "problem": "There are only two versions of the dispute: the first on lines 10 to 13 and the 'some say' on lines 17 to 19. The same screen also says 'both versions'.",
+   "fix": "two versions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לרב חסדא לא קשיא סופו כתחילתו"
+   },
+   "problem": "Only two views on the end of the offering are explained: that the end follows the beginning, and Rav Chisda's. The fields themselves list only two.",
+   "fix": "two views"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Chisda's three terms give three results here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "שבת דהותרה היא בציבור סופו נמי דחי טומאה דדחויה היא בציבור"
+   },
+   "problem": "Rav Chisda has two terms, hutrah for Shabbat and dechuyah for impurity, with two results.",
+   "fix": "Rav Chisda's two terms give two results here"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Shabbat is forbidden for the community",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "שבת דהותרה היא בציבור"
+   },
+   "problem": "The Hebrew says Shabbat is permitted (hutrah) for the community. The label says the reverse and contradicts its own step text.",
+   "fix": "For Rav Chisda: Shabbat is permitted for the community"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Gemara (some say)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "טומאה דדחויה היא בציבור תחלתו דעיקר כפרה דחי"
+   },
+   "problem": "These words continue the reply begun on 46a, in which the speaker explains why neither view is difficult. No 'some say' stands here; that formula appears only on line 17, in the coals dispute.",
+   "fix": "Rava (continued from 46a)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye and Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "כמאן לא כאביי ולא כרבא"
+   },
+   "problem": "The Gemara asks this question about Rav Nachman's ruling. Abaye and Rava are those it is compared with, not the askers.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "all agree that one who extinguishes it on the ground is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דאחתיה אארעא וכבייה דכולי עלמא לא פליגי דפטור"
+   },
+   "problem": "In the second version all agree that he is exempt on the ground. The correction says liable.",
+   "fix": "all agree that one who extinguishes it on the ground is exempt"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אביי אמר חייב אש המזבח הוא רבא אמר פטור"
+   },
+   "problem": "The page states no halachic conclusion. Rav Chisda's view and the coals dispute are both left undecided, as the resolution field itself says, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 162,
+  "rashiLinesChecked": 16,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The remark in prerequisiteKnowledge[0] that the English shown on 46a has Rabba: the packet gives only the Hebrew of 46a."
+ ]
+}

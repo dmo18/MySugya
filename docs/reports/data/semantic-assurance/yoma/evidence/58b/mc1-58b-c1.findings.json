@@ -1,0 +1,354 @@
+{
+ "reviewId": "mc1-58b-c1",
+ "daf": "58b",
+ "pageReading": "Lines 1-8 Mishnah: 'he shall go out to the altar before the Lord' is the golden altar; order NE, NW, SW, SE; where he begins on the outer altar (SE) he ends on the inner. R. Eliezer (4): he stood in his place. On all he gives upward except the one before him, downward (5-6). Seven sprinklings on its tohoro, remainder on the western base of the outer altar, the outer altar's on the southern base, both mix in the channel, go to Kidron, are sold to gardeners, misuse applies (6-8).\nLines 9-11 baraita, R. Nechemya: with the bull for all the mitzvot the priest stands outside the altar; on Yom Kippur 'he shall go out' shows he was inside. Lines 12-15 second baraita, R. Nechemya: Yom Kippur he stands inside; for the other bull (Rashi: anointed priest) the altar is before the Lord and not the priest, so he stands outside.\nLines 15-20 baraita: R. Akiva SE, SW, NW, NE (Rashi: two curtains, exit south); R. Yosei HaGelili NE, NW, SW, SE (Rashi: one curtain, exit north). Lines 20-22 all agree not at the first corner met; Shmuel's verse. Lines 22-27 for R. Akiva let him go right; suggestion that they dispute Rami bar Yechezkel. Lines 27-29 rejected: they dispute learning inside from outside.\nLines 29-33 for R. Akiva why not either way? By rights the first corner met is first (Reish Lakish), the verse prevents it, so after the first application he returns to the corner that should have been first. Line 34 is the catchword; the next amud continues with an alternative.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Nechemya says he stood in his place and applied it",
+   "problem": "The Mishnah names R. Eliezer, not R. Nechemya, as the one who says the priest stood in his place. The page summary and the shown English name R. Eliezer, so the screen also contradicts itself.",
+   "fix": "R. Eliezer in each of these places (R. Eliezer says he stood in his place and applied it; \"in line with R. Eliezer\"; \"records the first view and R. Eliezer side by side\").",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "רבי אליעזר אומר במקומו היה עומד ומחטא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Then two baraitot of R. Eliezer",
+   "problem": "Both baraitot (lines 9 and 12) are taught by R. Nechemya, not R. Eliezer. All these fields credit R. Eliezer, against the Hebrew, Rashi and the page summary.",
+   "fix": "R. Nechemya in each of these places.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אמר רבי נחמיה לפי שמצינו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling; the lines end with the baraita alone.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הא כיצד עומד חוץ למזבח ומזה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is permitted to benefit from them without payment",
+   "problem": "Rashi says there is a prohibition on benefiting from them without payment. The text says the opposite and also contradicts the glossary.",
+   "fix": "Rashi: it is forbidden to benefit from them without payment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יש בהן איסור ליהנות בלא דמים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the baraita identifies it as the altar",
+   "problem": "The identification of the golden altar, and the name inner altar, are in the Mishnah (lines 1 and 4), not in a baraita. The page glossary says the Mishnah.",
+   "fix": "the Mishnah identifies it as the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אשר לפני ה' זה מזבח הזהב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three orders start and end at opposite points",
+   "problem": "Only two sages with two orders stand here, R. Akiva and R. Yosei HaGelili (lines 17 to 20, one master and one master). The text says three orders and three sages.",
+   "fix": "The two orders; One of the two sages; the two sages disagree about this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "והכא בהא קא מיפלגי מר סבר ילפינן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Akiva holds there were three curtains",
+   "problem": "Rashi says R. Akiva holds there were two curtains, not three.",
+   "fix": "R. Akiva holds there were two curtains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "קסבר שתי פרוכת היו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is an undecided dispute and an analysis of it; the page states no halacha. The topic's own resolution says the Gemara does not decide here.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והכא בהא קא מיפלגי מר סבר ילפינן פנים מחוץ"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, single case made a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The lines say nothing about doubt or stringency; the only principle cited is that one does not pass over mitzvot.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אין מעבירין על המצות"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "stands outside the altar and sprinkles on the parochet",
+   "problem": "The English belongs to Rashi line 37. This line says that the three corners are [not] close to him, so he can give the blood [from below upward].",
+   "fix": "the three other corners are not close to him, he could give it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "שלשת הקרנות סמוכות לו יכול ליתן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the three other corners are not close to him, he could give it",
+   "problem": "The English belongs to Rashi line 14. This line says he stands outside the altar and sprinkles on the curtain.",
+   "fix": "stands outside the altar and sprinkles on the parochet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "עומד חוץ למזבח ומזה על הפרכת"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "He should have written 'and he shall atone upon the altar that is before the Lord'",
+   "problem": "The English belongs to Rashi line 46. This line only ends the question and has R. Nechemya begin 'since we find regarding the bull of' (Yom Kippur, next line). It wrongly brings in the anointed priest's and the community's bulls, which reverses the comparison of this baraita.",
+   "fix": "R. Nechemya said: since we find regarding the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "לומר אמר רבי נחמיה לפי שמצינו בפר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "R. Nechemya said: since we find regarding the",
+   "problem": "The English belongs to Rashi line 41. Most of this line is missing: it should have written 'and he shall atone upon the altar', why say 'he shall go out', and the anointed priest's bull and the community's bull at which the priest stands (outside).",
+   "fix": "why is this stated? He should have written 'and he shall atone upon the altar that is before the Lord'; why does it say 'and he shall go out'? R. Nechemya said: since we find regarding the anointed priest's bull and the community's bull that he stands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "היה לו לכתוב וכפר על המזבח"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "one may be exempt for misuse regarding them",
+   "problem": "The Hebrew says that misuse does apply to them, and Rashi explains that there is a prohibition. The English says one is exempt.",
+   "fix": "'And one may be liable for misuse regarding them' - there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ומועלין בהן"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-058b-l12].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, wrong verse and gloss that contradicts Rashi",
+   "quote": "With regard to the bull for an unwitting communal sin the verse states: “And he shall sprinkle seven times before the Lord in front of the curtain” (Leviticus 4:17)",
+   "problem": "Rashi says this baraita is about the anointed priest's bull, and that 'before the Lord' is the phrase in 'the altar of sweet incense before the Lord' (Leviticus 4:7, cited in the next segment). The shown English makes it the communal bull and cites 4:17, the sprinkling before the curtain. The gloss 'in the case of the bull for an unwitting communal sin' repeats the error.",
+   "fix": "With regard to the bull of the anointed priest the verse states: 'the altar of sweet incense before the Lord' (Leviticus 4:7); and 'here, too, in the case of the bull of the anointed priest'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "תניא אידך גבי פר כהן משיח לפני ה' מה תלמוד לומר"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-058b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 narrowed gloss",
+   "quote": "the bull that must be brought in the event that the community errs",
+   "problem": "Rashi explains the bull brought for all the mitzvot here as both the anointed priest's bull and the community's bull; the gloss names only the communal one.",
+   "fix": "i.e., the bull of the anointed priest and the bull of the community",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "בפר כהן משיח ופר העדה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 419,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna or outside sources.",
+  "Steps have no speaker field on this page, so speakers were checked in the labels and texts.",
+  "Whether the segment kind \"gemara\" on the Mishnah segments l04 and l05 is shown to a learner.",
+  "Verses and other tractates cited by Rashi were checked from general knowledge only, no outside text was opened."
+ ]
+}

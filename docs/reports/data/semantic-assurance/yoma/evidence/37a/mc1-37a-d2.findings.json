@@ -1,0 +1,907 @@
+{
+ "reviewId": "mc1-37a-d2",
+ "daf": "37a",
+ "pageReading": "L1-5 confession: anna learned by 'atonement' from Horeb, the Name from the broken-necked heifer. L5-9 Abaye: Horeb cannot learn from the heifer, but the heifer should learn anna from Horeb; the priests' formula lacks it; difficult. L9-15 'and they answer after him': baraita, Rabbi (Deut 32:3) and Hananya (Prov 10:7). L16-28 Mishnah: north of altar, deputy right, head of family left, two goats, two lots (boxwood, made gold by ben Gamla), ben Katin, Munbaz, Helene, Nicanor. L28-31 Gemara: altar not in north, so R. Eliezer b. Yaakov; challenge and emendation. L31-37 Rav Yehuda on walking at teacher's right; challenges and resolutions. L37-46 baraita on lots: one each, equal, any material. L47-51 ben Katin's spigots, mukheni, Munbaz handles; question why not the vessels of gold, open at page end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction/speaker",
+   "quote": "R. Yehuda's reversed positions",
+   "problem": "Rav Yehuda does not reverse the positions. He states that one who walks to the right of his teacher is a boor, and the Gemara asks from the Mishnah.",
+   "fix": "Rav Yehuda's rule about walking at a teacher's right, challenged from the Mishnah and resolved",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "המהלך לימין רבו הרי זה בור"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "lot box material (boxwood then gold)",
+   "problem": "The boxwood and gold are the material of the two lots, not of the lot box.",
+   "fix": "material of the lots (boxwood, then gold)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ובה שני גורלו' של אשכרוע היו ועשאן בן גמלא של זהב"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 false (wrong verse and book)",
+   "quote": "Num. 14",
+   "problem": "The source is Moses's prayer at Horeb after the Golden Calf (Exodus 32:30-31), not anything in Numbers.",
+   "fix": "Moses's prayer at Horeb (Exodus 32:30-31)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ונאמר להלן בחורב כפרה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation of a quotation",
+   "quote": "anna HaShem",
+   "problem": "Moses at Horeb says 'Please, this people has sinned', not 'anna HaShem'; only the word anna comes from there, and the Name is derived separately from the heifer.",
+   "fix": "Moses's 'anna' (please, this people has sinned)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "מה להלן באנא אף כאן באנא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "linking a shared word ('kappara') in three unrelated passages transfers a specific verbal formula",
+   "problem": "There are two separate gezerot shavot: anna from Horeb and the Name from the broken-necked heifer. No single formula passes through three passages.",
+   "fix": "'Atonement' links the confession to Horeb for 'anna' and, separately, to the heifer for the Name.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "נאמר כאן כפרה ונאמרה בעגלה ערופה כפרה מה להלן בשם אף כאן בשם"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or its Rashi mentions the Rambam, and no dispute is presented for him to decide.",
+   "fix": "delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומנין שבאנא נאמר כאן כפרה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Gezerah shavah",
+   "problem": "The step giving the gezerah shavah links to Abaye's segment at line 5, but the derivation stands on lines 1-2 (segment yoma-037a-l01).",
+   "fix": "link to yoma-037a-l01, lines 1-2",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בחורב כפרה מה להלן באנא אף כאן באנא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: undecided point presented as settled",
+   "quote": "Gezerah shavah: 'kappara' appears in both",
+   "problem": "The steps stop at the derivation and omit Abaye's challenge about the heifer confession lacking 'anna', which the Gemara leaves as a difficulty.",
+   "fix": "add Abaye's challenge and that it remains difficult",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "ואילו באנא לא קא אמר קשיא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yehuda: they respond to the Divine Name",
+   "problem": "The speaker is Rabbi (Yehuda HaNasi), not R. Yehuda, a different tanna.",
+   "fix": "Rabbi: the response follows from 'When I call the name of the Lord, give glory'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תניא רבי אומר כי שם ה' אקרא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The congregation prostrates and says 'Baruch Shem'",
+   "problem": "Nothing on these lines or their Rashi mentions prostration; the page only says they answer after him and brings two verses.",
+   "fix": "remove prostration",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "והן עונין אחריו תניא רבי אומר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "marking the only occasion this was done aloud",
+   "problem": "Claims that this was done three times, aloud, and only on this occasion, unlike the quiet daily recitation, are not on the page.",
+   "fix": "delete the frequency, aloud and uniqueness claims",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "והן עונין אחריו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah teaches that whenever the High Priest spoke the Shem HaMeforash",
+   "problem": "The content taught here about answering at the mention of the Name is a baraita (Rabbi and Ḥananya), not a Mishnah rule about prostration.",
+   "fix": "A baraita gives verses for answering after him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תניא רבי אומר כי שם ה'"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: page content replaced",
+   "quote": "When the KG speaks the Shem HaMeforash, the congregation responds",
+   "problem": "The topic omits its substance: Rabbi's proof from Deuteronomy 32:3 and Ḥananya's rival proof from Proverbs 10:7.",
+   "fix": "add the two sources with their speakers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "חנניה בן אחי ר' יהושע אומר זכר צדיק לברכה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].finalRuling",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The lot ceremony for the three goats",
+   "problem": "There are two goats and two lots, not three goats or three lots.",
+   "fix": "two goats, two lots",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שני שעירים וקלפי היתה שם ובה שני גורלו'"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / outside the range",
+   "quote": "The KG shook the box and drew one lot with each hand simultaneously.",
+   "problem": "Shaking the box, drawing with each hand and the hand deciding the goat are not on this amud.",
+   "fix": "delete; say only that the box with two lots was there",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ושם שני שעירים וקלפי היתה שם"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs",
+    "sugyot[2].argumentFlow[2].sourceRefs",
+    "sugyot[2].argumentFlow[3].sourceRefs",
+    "sugyot[2].argumentFlow[4].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "The Deputy stood to his right, head of bet av to his left.",
+   "problem": "These steps link to the segments on ben Katin, Munbaz, the Gemara on the altar and the R. Elazar b'R. Shimon question, none of which states the step; the Mishnah's words are on lines 17-18.",
+   "fix": "link the Deputy and box steps to yoma-037a-l16 and delete the unsupported ones",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הסגן מימינו וראש בית אב משמאלו"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: the Gemara unit is missing",
+   "quote": "Whatever hand drew the 'for God' lot",
+   "problem": "Lines 28-31 (the altar is not in the north, so the Mishnah follows R. Eliezer ben Ya'akov; the challenge from the first clause and its answer) appear nowhere in the topic's steps.",
+   "fix": "add the Gemara's inference, attribution, challenge and answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "והא רישא ר\"א בר\"ש היא כולה ראב\"י היא"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].display.title",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and direction",
+   "quote": "R. Yehuda reverses",
+   "problem": "Rav Yehuda (an amora) gives no opposite arrangement; he says walking at a teacher's right is boorish, which the Gemara challenges from the Mishnah.",
+   "fix": "Rav Yehuda: one who walks to the right of his teacher is a boor; the Gemara asks from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "אמר רב יהודה המהלך לימין רבו הרי זה בור"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented dispute",
+   "quote": "the dispute is about relative precedence",
+   "problem": "There is no dispute over precedence; the difficulty is resolved by walking so that the teacher and student partly cover each other, slightly to the side.",
+   "fix": "Rav Shmuel bar Pappa explains Rav Yehuda's intent; no dispute between the positions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "תרגומא רב שמואל בר פפא קמיה דרב אדא כדי שיתכסה בו רבו"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Neither the page nor its Rashi mentions the Rambam.",
+   "fix": "delete",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הסגן בימינו וראש בית"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 page content missing",
+   "quote": "Deputy to his right, head of bet av to his left (Mishna's view).",
+   "problem": "The steps omit the baraita of three walking (with the three angels), Rav Shmuel bar Pappa's answer, and the second challenge and its answer.",
+   "fix": "add these moves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שלשה שהיו מהלכין בדרך הרב באמצע"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic",
+   "quote": "Ben Katin made 12 spigots",
+   "problem": "Ben Katin is not mentioned in this topic's lines 37-44.",
+   "fix": "remove ben Katin from this topic",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בן קטין עשה י\"ב דד לכיור"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.hint",
+    "sugyot[4].display.title",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the range and wrong layer",
+   "quote": "A Mishnah records that the lots were originally made of boxwood",
+   "problem": "The topic's lines are a baraita on the lots; the boxwood-to-gold history is the Mishnah on line 19, outside the range, and no later honorific trend is stated here.",
+   "fix": "base the topic on the baraita: any material, one lot each, equal to each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "ת\"ר ונתן אהרן על שני השעירים גורלות"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 page content missing",
+   "quote": "A KG had them made of gold to honor the Temple service.",
+   "problem": "The baraita's actual teachings (lots of any material, one per goat, the two must match, gold not required) are absent from the steps.",
+   "fix": "state those teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "שיהיו שוין שלא יעשה אחד של זהב"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[4].argumentFlow[0].sourceRefs",
+    "sugyot[4].argumentFlow[1].sourceRefs",
+    "sugyot[4].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "originally boxwood, later replaced with gold",
+   "problem": "The links land on the baraita's lines 37, 39 and 44, which do not say what the steps say (boxwood to gold, ben Katin).",
+   "fix": "link to the lines that state each step after rewriting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "של אשכרוע היו ועשאן בן גמלא של זהב"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Golden lot box",
+   "problem": "Only the lots are said to be gold, not the box.",
+   "fix": "Lot box holding two golden lots",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ועשאן בן גמלא של זהב"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to prevent the water from becoming valid",
+   "problem": "The device prevents the water from becoming invalid (disqualified) overnight.",
+   "fix": "to prevent the water from being disqualified by remaining overnight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "שלא יהיו מימיו נפסלין בלינה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "golden doors (Nicanor)",
+   "problem": "The page speaks of miracles done to Nicanor's doors, not of golden doors.",
+   "fix": "miraculous doors (Nicanor)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "נקנור נעשו נסים לדלתותיו"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.hint",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's lines",
+   "quote": "Ben Katin, Queen Helene, and others made various gifts",
+   "problem": "Helene and Nicanor are in the Mishnah on lines 24-28, not in this topic's lines 47-51.",
+   "fix": "limit to ben Katin and Munbaz",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הילני אמו עשתה נברשת של זהב"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Baraita lists contributors",
+   "problem": "The list of contributors is the Mishnah, not a baraita (nor the Gemara).",
+   "fix": "The Mishnah lists contributors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הילני אמו עשתה"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[5].argumentFlow[1].sourceRefs",
+    "sugyot[5].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Baraita lists contributors: Monobaz, Helene, Nicanor with his doors.",
+   "problem": "The linked segments are Abaye's explanation of the mukheni and the question about Munbaz's vessels, neither of which states these steps.",
+   "fix": "rewrite the steps to match yoma-037a-l50 and l51",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "מאי מוכני אמר אביי גילגלא דהוה משקעא ליה"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: question replaced by a conclusion",
+   "quote": "All their gifts were preserved and honored as Temple improvements.",
+   "problem": "At line 51 the Gemara asks why Munbaz did not make the vessels themselves of gold; it rules nothing about gifts being preserved.",
+   "fix": "Gemara asks: let him make the vessels themselves of gold (the answer is not on this amud)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "נעבדינהו לדידהו דזהב"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on a narrative topic",
+   "quote": "multiple donors beautified the Temple",
+   "problem": "This is a narrative and explanatory topic with no ruling in its lines.",
+   "fix": "leave empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כדי שיהיו שנים עשר אחיו הכהנים"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "opposite the east side of the altar is not considered north. The urn -",
+   "problem": "The English does not translate this printed line; it belongs to another line.",
+   "fix": "(Leviticus 16), 'and he shall stand them before the Lord,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "והעמיד אותם לפני ה'"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "'and he shall stand them before the Lord,'",
+   "problem": "The English does not translate this printed line; it belongs to another line.",
+   "fix": "opposite the east side of the altar is not considered north. The urn -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "צפון כנגד מזרחו של מזבח"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "is an ignoramus - he is not even versed in proper conduct.",
+   "problem": "The English does not translate this printed line; it belongs to another line.",
+   "fix": "of the altar - 'northward' implies a term of open space;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "צפונה לשון אויר משמע"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "of the altar - 'northward' implies a term of open space;",
+   "problem": "The English does not translate this printed line; it belongs to another line.",
+   "fix": "is an ignoramus - he is not even versed in proper conduct.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "אפי' בדרך ארץ אינו בקי"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "bring it closer, for if he brought it in opposite",
+   "problem": "The English does not translate this printed line; it belongs to another line.",
+   "fix": "unoccupied space. But the first clause is Rabbi Elazar b'Rabbi Shimon's - who says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "והא רישא ר\"א בר\"ש"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "unoccupied space. But the first clause is Rabbi Elazar b'Rabbi Shimon's - who says",
+   "problem": "The English does not translate this printed line; it belongs to another line.",
+   "fix": "bring it closer, for if he brought it in opposite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "דאי מעייל ליה כנגד"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 derivation shown as bottom line",
+   "quote": "The word 'anna' in the viduy is derived via gezerah shavah",
+   "problem": "An analytical derivation is shown as a ruling.",
+   "fix": "leave empty",
+   "doubt": true
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "P6 transliteration",
+   "quote": "kavod malchuto",
+   "problem": "The construct form is kevod.",
+   "fix": "kevod malchuto"
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 garbled clause",
+   "quote": "that this is the confession",
+   "problem": "The Hebrew says this confession should be so worded.",
+   "fix": "that this confession should be with 'please'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "Printed layout against a scan"
+ ]
+}
