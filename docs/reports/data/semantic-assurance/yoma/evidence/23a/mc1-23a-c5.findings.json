@@ -1,0 +1,494 @@
+{
+ "reviewId": "mc1-23a-c5",
+ "daf": "23a",
+ "pageReading": "Lines 1: end of R. Yochanan's statement in the name of R. Shimon ben Yehotzadak (begun on 22b): a scholar who does not avenge and bear a grudge like a snake is no scholar. 2-10: objection from Leviticus; answer, the verse is about money; baraita defines nekima (sickle refused, axe refused) and netira (axe refused, robe lent with 'I am not like you'). 11-14: but personal anguish? baraita of the insulted who do not insult. 15: he keeps it in his heart. 15-17: Rava on one who forgoes his reckonings; answer, when they appease him he is appeased. 17-19: Mishnah, one or two; why say one? 19-24: Rav Chisda, healthy and sick; baraita agrees, solitary ones put out two and count as one. 24-28: objection from a baraita on third finger and thumb (cheaters; third counted, thumb not, and lashed by the officer of the pakia); answer, counted as one. 29-30: Rav, madra; Rav Pappa, Arab whip with split head. 30-36: Abaye first thought pakia meant wicks, then from the baraita, lashes. 36-39: Mishnah lemma; baraita of two priests on the ramp, one stabbed. 39-42: R. Tzadok, city or courtyards; the people weep. 42-45: the father, the son still convulsing and the knife not impure; the baraita's lesson and Manasseh verse. 45-49: which of the two incidents came first; bloodshed first, thought a chance event, then danger even of itself, so the lottery. 49-51: R. Tzadok quoted again; is Jerusalem subject to egla arufa? baraita of ten things, cut off. 52: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line; beyond the page",
+   "quote": "The halacha follows this conclusion: On this page the verse against vengeance is read as speaking of money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "לעולם דנקיט ליה בליביה"
+   },
+   "problem": "The page has a give and take of objections and answers and states no halachic ruling. 'The halacha follows this conclusion' is not in the Hebrew or in Rashi.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye says a madra is an Arab whip whose head is split. Rav Pappa says he first took",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "אמר רב פפא מטרקא דטייעי דפסיק רישיה אמר אביי מריש הוה אמינא"
+   },
+   "problem": "The two sages are exchanged. Rav Pappa defines madra as the Arab whip; Abaye reports his change of mind from wicks to lashes. The page summary, page glossary and shown English have it right.",
+   "fix": "Rav Pappa says a madra is an Arab whip whose head is split. Abaye says he first took ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye's split Arab whip, and Rav Pappa's change of mind from wicks to lashes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "אמר רב פפא מטרקא דטייעי דפסיק רישיה אמר אביי מריש הוה אמינא"
+   },
+   "problem": "Same exchange of Abaye and Rav Pappa.",
+   "fix": "Rav Pappa's split Arab whip, and Abaye's change of mind from wicks to lashes"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye: a whip of the Arabs whose head is split",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר רב פפא מטרקא דטייעי"
+   },
+   "problem": "The definition of madra is Rav Pappa's, not Abaye's.",
+   "fix": "Rav Pappa: a whip of the Arabs whose head is split"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa: from wicks to lashes ... Rav Pappa: at first I said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר אביי מריש הוה אמינא"
+   },
+   "problem": "The speaker of 'at first I said' is Abaye, not Rav Pappa.",
+   "fix": "Abaye: from wicks to lashes / Abaye: at first I said ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa always held that the pakia was a lash ... Rav Pappa says that at first he took",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר אביי מריש הוה אמינא"
+   },
+   "problem": "The one who changed his mind is Abaye.",
+   "fix": "Abaye always held ... / Abaye says that at first ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "split into thin straps (Abaye; Rashi) ... Abaye: an Arab whip whose head is split. Rav Pappa at first understood it as wicks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר רב פפא מטרקא דטייעי"
+   },
+   "problem": "The split Arab whip is credited to Abaye (and in the glossary the wicks reading to Rav Pappa); the Hebrew has them the other way round.",
+   "fix": "Rav Pappa for the whip; Abaye for the wicks, then lashes."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The baraita: one or two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ומה הן מוציאין אחת או שתים וכו'"
+   },
+   "problem": "The quoted words are the Mishnah's, as the step's own text says, not a baraita's.",
+   "fix": "The Mishnah: one or two"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מעשה בשני כהנים שהיו שניהן שוין"
+   },
+   "problem": "Both the Mishnah quotation (שניהן) and the baraita speak of two priests, not three. The page summary says two.",
+   "fix": "two priests (both places)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מעשה בשני כהנים שהיו שניהן שוין"
+   },
+   "problem": "There were two priests, not three, in both the Mishnah and the baraita.",
+   "fix": "two priests (both places)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three incidents",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הי מעשה קדים אילימא דשפיכות דמים"
+   },
+   "problem": "The Gemara compares two incidents, the bloodshed and the broken leg. There is no third.",
+   "fix": "two incidents"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of a strawman",
+   "quote": "one incident told three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הי מעשה קדים אילימא דשפיכות דמים"
+   },
+   "problem": "Only two tellings are at issue, the stabbing and the broken leg. Same number mistake as the correction beside it.",
+   "fix": "one incident told two ways"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ללמדך שקשה עליהם טהרת כלים יותר משפיכות דמים"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any ruling from this remark.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "P5 entailed inference",
+   "quote": "The baraita reads the father's words as a rebuke of the generation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ללמדך שקשה עליהם טהרת כלים יותר משפיכות דמים"
+   },
+   "problem": "The baraita says the words teach that vessel purity weighed on them more than bloodshed. Calling the father's words a rebuke is the write-up's characterization, put in the baraita's mouth.",
+   "fix": "The baraita learns from the father's words that the purity of vessels was graver to them than bloodshed",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the knife is not yet pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ולא נטמאה סכין"
+   },
+   "problem": "The father says the knife has not become impure. The anchor reverses it.",
+   "fix": "the knife is not yet impure"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "But a Mishnah teaches: ten things were said of Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "והתניא עשרה דברים נאמרו בירושלים"
+   },
+   "problem": "והתניא introduces a baraita, not a Mishnah; the step's next sentence itself calls it a baraita.",
+   "fix": "But a baraita teaches: ten things were said of Jerusalem"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail",
+   "quote": "a sick one may put out two, counted as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "והיחידין מוציאין שתים ואין מונין להן אלא אחת"
+   },
+   "problem": "The baraita says 'counted as one' of the solitary ones among the sick; the takeaway states it of the sick in general.",
+   "fix": "a sick one may put out two, and solitary sick priests who do so are counted as one",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "they are enumerated in the chapter Merubah (82b).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הוציא שליש מונין לו. שאינו רמאי"
+   },
+   "problem": "This is the English of Rashi line 44. Line 12 says the third finger is counted because he is no cheat.",
+   "fix": "he put out the third, they count for him - for he is not a cheat,"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "he put out the third, they count for him - for he is not a cheat,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "חשיב להו בפרק מרובה"
+   },
+   "problem": "This is the English of Rashi line 12. Line 44 says where the ten things are listed.",
+   "fix": "they are enumerated in the chapter Merubah (82b)."
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "did they serve - regarding the running in the case of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דטייעי. רצועות ישמעאלים העשויה"
+   },
+   "problem": "This is the English of Rashi line 42. Line 21 explains the Arab whip.",
+   "fix": "of the Arabs - straps of the Ishmaelites, made"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "of the Arabs - straps of the Ishmaelites, made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "עבידתייהו. גבי מרוצת שפיכות"
+   },
+   "problem": "This is the English of Rashi line 21. Line 42 explains the four cubits as those of the running in the bloodshed incident.",
+   "fix": "did they serve - regarding the running in the case of"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "its head into thin straps, so that the horse would feel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שוט לסוסים: דפסיק רישיה. לכך"
+   },
+   "problem": "This is the English of Rashi line 25.",
+   "fix": "into a whip for horses. Whose head is split - for that"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "into a whip for horses. Whose head is split - for that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בראשה לרצועות דקות כדי שירגיש"
+   },
+   "problem": "This is the English of Rashi line 22.",
+   "fix": "its head into thin straps, so that the horse would feel"
+  },
+  {
+   "id": "F24",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-023a-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 same-screen agreement",
+   "quote": "once they saw that in any event",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-023a-l47",
+    "quote": "אֲפִילּוּ מִמֵּילָא אָתוּ לִידֵי סַכָּנָה"
+   },
+   "problem": "אפילו ממילא means even of itself, without intent; 'in any event' blurs the contrast with the deliberate stabbing that the write-up gives correctly.",
+   "fix": "once they saw that even unintentionally",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 78,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether related and prerequisite sugya ids on 22a and 22b hold the content implied: those topics are not in the packet.",
+  "Outside citations in Rashi (Shekalim, Bava Kama 82b, Tosefta, Yosef ben Gurion) against their sources.",
+  "The Hebrew letters against a scan of the printed page."
+ ]
+}

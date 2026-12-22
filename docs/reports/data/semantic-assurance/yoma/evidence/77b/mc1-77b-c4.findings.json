@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-77b-c4",
+ "daf": "77b",
+ "pageReading": "Lines 1-6: 'if you afflict' is from relations, 'and if you take' from rivals; two suggestions that both mean rivals are rejected by the wording. Lines 6-9: Rav Pappa objects to Abaye from Genesis 34:2; Abaye: other relations. Lines 9-13: baraita on bathing and anointing part of the body with exceptions. Lines 13-16: school of Menashe, Rabban Shimon ben Gamliel on rinsing one hand; Shammai the Elder; Abaye: Shivta. Lines 16-31: passing through water up to the neck: father/teacher, teacher to student (Rav Ashi reverses the report), fruit guards, Bei Tarbu in two versions, Rami bar Pappa and the hem condition in two versions. Lines 31-35: Rav Yosef objects from Ezekiel 47:3-5; Abaye: a river with rushing water differs. Lines 35-39: no swimming, small or large boat; Rav Yosef's targum. Lines 39-41: R. Yehuda ben Pazi, Angel of Death. Lines 41-44: R. Pinchas in the name of Rav Huna of Tzippori on the spring; R. Eliezer ben Yaakov's statement begins and is cut off. Line 45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Eliezer ben Yaakov's translation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "כדמתרגם רב יוסף"
+   },
+   "problem": "The translation of Isaiah 33:21 is Rav Yosef's, not R. Eliezer ben Yaakov's.",
+   "fix": "Rav Yosef's translation"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef's statement begins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ראב\"י אומר מים"
+   },
+   "problem": "The statement that begins at the foot of the amud is R. Eliezer ben Yaakov's, not Rav Yosef's.",
+   "fix": "R. Eliezer ben Yaakov's statement begins"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah says 'no oared galley shall go in it'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ת\"ל בל תלך בו אני שיט"
+   },
+   "problem": "'No oared galley shall go in it' is a verse (Isaiah 33:21) introduced by talmud lomar, not a Mishnah.",
+   "fix": "the verse says 'no oared galley shall go in it'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "From which three expressions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "וכתיב התם משוט בארץ"
+   },
+   "problem": "R. Yehuda ben Pazi compares two expressions, one here and one there.",
+   "fix": "From which two expressions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מי כתיב אם תקח ואם תקח כתיב"
+   },
+   "problem": "The passage is an interpretation of a verse; the page states no halachic ruling and never says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "התם שעינה מביאות אחרות"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "sets forbidden cases beside the prohibition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "רוחץ כדרכו ואינו חושש"
+   },
+   "problem": "The cases set beside the prohibition are permitted ones.",
+   "fix": "sets permitted cases beside the prohibition"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the point as danger",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והאיכא סכנה שלא ישטפוהו"
+   },
+   "problem": "The danger of being swept away is Rashi's explanation; the Gemara only asks whether this is permitted on a weekday.",
+   "fix": "Rashi states the point as danger"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that it teaches above, up to his neck in water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אידי ואידי מצרות"
+   },
+   "problem": "The English does not translate this line (it is line 50's).",
+   "fix": "both refer to rivals, and this is what it means: 'if you afflict"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "both refer to rivals, and this is what it means",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "דקתני לעיל עד צוארו"
+   },
+   "problem": "The English does not translate this line (it is line 7's).",
+   "fix": "such as this - that it teaches above, up to his neck in water."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to caution him first about the lighter matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אם תענה אם תקח"
+   },
+   "problem": "The English does not translate this line (it is line 22's).",
+   "fix": "'if you afflict, if you take,' so that 'if you take'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'if you afflict, if you take,' so that 'if you take'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "להזהירו תחילה על הקל"
+   },
+   "problem": "The English does not translate this line (it is line 9's).",
+   "fix": "a person [speaks] this way - to caution him first about the lighter matter"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so this shows it is permitted to cross above the waist",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אסור לעבור למעלה ממתנים"
+   },
+   "problem": "Rashi says it is forbidden to cross above the waist; the English says permitted.",
+   "fix": "so this shows it is forbidden to cross above the waist"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l06].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "added gloss against Rashi",
+   "quote": "meaning he slept with her in an unnatural way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שהיתה מתאוה לו ולא בא עליה"
+   },
+   "problem": "The unbolded gloss follows the explanation Rashi reports and finds difficult; Rashi's own reading is that he withheld relations. It also differs from the write-up on the same screen.",
+   "fix": "meaning he did not come to her when she desired him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 676,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Words of the cited verses in Genesis, Ezekiel, Isaiah and Job were checked only as quoted on the page and from memory of chapter and verse."
+ ]
+}

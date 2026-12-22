@@ -124,20 +124,87 @@
    "ledgerEntries": 175,
    "ledgerClaims": 470,
    "ledgerCheck": "PASS"
+  },
+  {
+   "reviewId": "mc1-24b-c3",
+   "contextId": "ab465473dcc09b9b1",
+   "role": "confirmation",
+   "candidateFingerprint": "c6fec5f8d703711a4fa204e0f791bed25c5bb5a86687d012fffab662c4e0fd57",
+   "reviewerModel": "opus",
+   "agentId": "ab465473dcc09b9b1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "18e75dc89d57876cdbd8b5164f52536860c49c96ac6ac24e74a4f7626ed7fdc3",
+    "handback": "93874c21345555153a334cb52275bc90118aeba45260449ff57a6fe29fd31572",
+    "key": "9e2f102233f6acb0060fcaf2718d1c165bfe764043697569b47f82bc40afcab9"
+   }
+  },
+  {
+   "reviewId": "mc1-24b-c4",
+   "contextId": "af75e3fbd4b94ee06",
+   "role": "confirmation",
+   "candidateFingerprint": "c6fec5f8d703711a4fa204e0f791bed25c5bb5a86687d012fffab662c4e0fd57",
+   "reviewerModel": "sonnet",
+   "agentId": "af75e3fbd4b94ee06",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "be8299a124bc958c7fd11a6ca7461310d87543402f6f8e1f913ec6594f650a10",
+    "handback": "17b5ed62031017632361b5a89413114b22f5e9a17693f3f085003936cff26350",
+    "key": "ec600dc2fc3632dd04a1dfb8f711d0728fcdbc807aeb62b61782b2249e028812"
+   }
+  },
+  {
+   "reviewId": "mc1-24b-l2",
+   "contextId": "ab4693ab67d80d7ff",
+   "role": "ledger",
+   "candidateFingerprint": "c6fec5f8d703711a4fa204e0f791bed25c5bb5a86687d012fffab662c4e0fd57",
+   "reviewerModel": "sonnet",
+   "agentId": "ab4693ab67d80d7ff",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "e455cde16f1af8f99eb3bb5a181242eecf5a813a3aa804bba0dbcb44db10d71f",
+    "handback": "9b45f1681c93f5478f29ea635fb01775089ece9ddfaf7b5fa1ec568eb98829cb"
+   },
+   "ledgerEntries": 175,
+   "ledgerClaims": 459,
+   "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "0a15854d3836acb1dfe09e5099d04d499610b51f887e6c2e6b63df3853cbe870",
- "independentRulingsSha256": "6c4b524d39e6dec2f9c9062d088fc9941b827b4f04a5f633aeb4800f9b5f5b2b",
+ "adjudicationSha256": "56529f1b476e845f649148a4e13286c54cf4eb49138a224c8d459bc772dc1366",
+ "independentRulingsSha256": "baa2ccbe473b2c850e2aa6e15bfe84200f9f03e40c9b4238bc1bc55e56b62aa4",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerLayerFlags": [
   "segments[yoma-024b-l35].en: The question 'למה מפייסין' is anonymous (the stam Gemara); Steinsaltz's Hebrew says only 'ושואלים'. 'One of the Sages asked' names no particular person and does not attribute it to a wrong speaker, so it is a stylistic framing, not a false statement. Logged as minor. Ruled minor after five outside sources; left as is."
  ],
  "limitations": [
-  "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
   "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
@@ -145,6 +212,8 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md)."
+  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
+  "Version 3 differs only in the packet's context: the first Rashi line of 25a, shown as the next amud's opening, is corrected to the Vilna print (שהפסיקו to שהפיסו, approved by the owner on card cmsg_01S9Qp6SdGLURg9CpaL7vX2KPuVFypi48ZeEUjoDojFyE6). Measured again with mc1-24b-c3 (opus) and mc1-24b-c4 (sonnet), ledger mc1-24b-l2, independent mc1-24b-i2.",
+  "The Rashi and Gemara Hebrew of this page was compared letter by letter with two scans of the Vilna print on 2026-12-22 (docs/printed-page-check.md)."
  ]
 }

@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-24b-c3",
+ "daf": "24b",
+ "pageReading": "Lines 1-3 (continuing the answer begun at the foot of 24a): 'and within the veil, and you shall serve': within the veil giving counts and not removal; outside, even removal. Lines 3-6 object that 'and you shall serve', the complete service rule, should then also be confined to within the veil. Lines 6-7: the verse went back and joined it (Rashi: by the vav). Lines 7-9: Rava asks if removal in the Sanctuary is compared to inside or outside, and resolves from mibeit, ulemibeit (Rashi: like the Holy of Holies, exempt for removal). Lines 9-12: then a non-priest arranging the table should be liable (Rashi: since giving in the Sanctuary is liable); cups, then removal and burning, still follow. Lines 12-15: menorah, wick, oil, lighting; lighting is not a service. Lines 15-20: a baraita on kindling chips requires a fit priest and service vessel; kindling chips is a service, lighting is not. Lines 20-22: woodpile, two logs, limbs. Lines 23-26: Rav Asi for Rabbi Yochanan says two logs make one liable; it is a dispute if this is a complete service (Rashi: Rabbi Yochanan yes, Rav no). Lines 26-31: baraita for Rav; lines 31-35: baraita for Levi, including removing the ash. No decision. Lines 35-36: why lotteries, recast as why again and again. Lines 37-39: Rabbi Yochanan, to stir the courtyard, from the verse. Lines 39-43: Rav Nachman ordinary clothes (strong-armed men), Rav Sheshet sacred clothes (fondness). Lines 43-44: Rav Nachman cites a mishna on the attendants stripping them to trousers. Line 45 is the catchword; the dispute is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer or source; the text joined is a verse",
+   "quote": "the Mishnah went back and joined it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "הדר ערביה קרא"
+   },
+   "problem": "The Hebrew says the verse (kra) went back and joined it. No Mishnah is involved; the step's own label and every other field say the verse.",
+   "fix": "'And you shall serve': the verse went back and joined it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "a non-priest who arranged two logs of wood is exempt!",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "שני גזירי עצים חייב"
+   },
+   "problem": "Rabbi Yochanan's report says liable (chayav), not exempt. With 'exempt' the objection makes no sense and it contradicts the summary, whats and coreMove.",
+   "fix": "a non-priest who arranged two logs of wood is liable!"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "the Gemara accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ועבדתם הדר ערביה קרא"
+   },
+   "problem": "The Gemara answers the objection and so rejects confining the complete service rule to within the veil; it does not accept it. The rest of the same sentence gives the refutation.",
+   "fix": "That is the objection on lines 3 to 6, and the Gemara rejects it: with 'and you shall serve' the verse went back and joined it (lines 6 to 7)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בהא פליגי מר סבר עבודה תמה היא"
+   },
+   "problem": "No line of the topic states a halachic ruling. The field declares the write-up's own takeaway to be the halacha, on a topic that ends with an undecided dispute and a baraita for each side.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רב נחמן אמר בבגדי חול ורב ששת אמר בבגדי קדש"
+   },
+   "problem": "The Rambam is nowhere on the page, the sentence does not even say which of the two views it means, and it presents a dispute left open on this amud as decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that the sound of a great multitude, heard several times, is an honor for the King.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "להשמיע קול המון עם רב כמה פעמים שהוא כבוד למלך"
+   },
+   "problem": "This is Rashi's explanation of 'to stir'. The Gemara on lines 37 to 39 gives only Rabbi Yochanan's words and the verse.",
+   "fix": "Rashi: to make heard the sound of a great multitude several times, which is an honor for the King."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number or S2 contradicting the same screen; lower level chosen",
+   "quote": "Learners swap the three reasons.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דאי אמרת בבגדי חול אגב"
+   },
+   "problem": "The clothes dispute has two reasons, one for each sage, and the field itself goes on to list only two. A learner would look for a third reason that is not on the page.",
+   "fix": "Learners swap the two reasons.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite; P7",
+   "quote": "in the Sanctuary a non-priest is exempt, since 'and to within' includes it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דעבודת מתנה מיחייב בהיכל זר דמרביה ולמבית"
+   },
+   "problem": "Rashi says a non-priest is liable (michayav) for a service of giving in the Sanctuary, which is why the Gemara asks about arranging the table. The English says exempt.",
+   "fix": "in the Sanctuary a non-priest is liable, since 'and to within' includes it. A non-priest"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another Rashi line; P7",
+   "quote": "which we derive from the verses further on (26b).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "תמה: הצתת אליתא. הצתת קיסמים"
+   },
+   "problem": "The English does not translate this line. It is the English of entry 44; the two were exchanged.",
+   "fix": "complete. Kindling of chips - kindling of sticks"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another Rashi line; P7",
+   "quote": "complete. Kindling of chips - kindling of sticks",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "דילפינן להו לקמן"
+   },
+   "problem": "The English does not translate this line, which says that the two logs are derived from verses later on. It is the English of entry 33.",
+   "fix": "which we derive from the verses further on (26b)."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another Rashi line; P7",
+   "quote": "sacred clothes. Who seize and serve - even though they did not win in the lot.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "והמקטיר. שהעולה כליל היא: והמנסך שלשת לוגין"
+   },
+   "problem": "The line is about burning the bird burnt-offering, the three log libation and the ash removal. The English is about lottery clothes and belongs to entry 64.",
+   "fix": "(Leviticus 1). And he who burns - since the burnt-offering is wholly burned. And he who pours three log - which is the least of the libations, a quarter of a hin for a lamb. Whereas terumat hadeshen [removing the ash]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another Rashi line; P7",
+   "quote": "And he who burns - since the burnt-offering is wholly burned.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "דחמסי ועבדי. אף על פי שלא זכו בגורל"
+   },
+   "problem": "The line explains the strong-armed men, serving in ordinary clothes and the attendants. The English is about offerings and libations and belongs to entry 59.",
+   "fix": "sacred clothes. Who seize and serve - even though they did not win in the lot. They might come to serve - [perform the] service in ordinary clothes, those who won the lottery. To the attendants - servants. Regarding those"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en",
+    "rashi[41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the priests, in their priesthood,' it implies",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "הכהנים בכהונם משמע"
+   },
+   "problem": "The quotation marks put 'in their priesthood' inside the verse phrase. It is Rashi's explanation of 'the sons of Aaron the priests', not part of the quotation.",
+   "fix": "the priests,' it implies in their priesthood, in their priestly"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 193,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Full text and speakers of the previous amud beyond the context lines supplied",
+  "The target topic yoma-024a-s03 named in requiresUnderstanding and relatedSugyot is not in the packet",
+  "Hebrew letters against a printed Vilna page",
+  "Verse citations were checked from memory, with no Bible text in the packet"
+ ]
+}

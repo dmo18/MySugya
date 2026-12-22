@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-77b-c1",
+ "daf": "77b",
+ "pageReading": "Lines 1-9: 'if you afflict' is from relations, 'if you take' from rival wives. Two suggestions that both are rivals are rejected, by the 'and' (1-3) and by the order (3-6). Rav Pappa objects to Abaye from 'and he lay with her and afflicted her'; Abaye: there it was from other relations (6-9; Rashi: he withheld relations she desired; Rashi rejects another explanation he heard). Lines 9-13: baraita, part of the body is like all of it for bathing and anointing; mud or excrement, illness or scabs are permitted. 13-14: school of Menashe, Rabban Shimon ben Gamliel, a woman rinses one hand to feed a child. 14-16: Shammai the Elder, decree of two hands, Abaye: Shivta. 16-17: baraita, crossing up to the neck to greet father, teacher or someone greater. 17-20: teacher to student, Rav Yitzchak bar bar Chana's report reversed by Rav Ashi. 20-22: Rava permits guarding fruit, Abaye supports from a baraita. 22-26: Rav Yosef and Bei Tarbu in two versions. 26-31: Rami bar Pappa asks; Rav Yehuda cites Rav and Shmuel, or Rav Shmuel bar Rav Yehuda cites a teaching; the hand stays under the hem. 31-35: Rav Yosef objects even for a weekday from Ezekiel 47 (ankles, knees, waist, then not passable); Abaye: a rushing river is different. 35-39: that river is not crossed by swimming, small boat or large boat, with Rav Yosef's translation. 39-41: R. Yehuda ben Pazi, not even the Angel of Death. 41-44: R. Pinchas in the name of Rav Huna of Tzippori, the spring's size at each point. 44-45: R. Eliezer ben Yaakov's statement opens and is cut off; line 45 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].quizSeeds[2].answer",
+    "sugyot[0].glossary[0].en",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye said to Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "א\"ל רב פפא לאביי"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Pappa objects to Abaye that relations themselves are called affliction, and Abaye answers that there he afflicted her from other relations. The page summary, the page glossary and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: 'Rav Pappa said to Abaye', and Abaye answers."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "147a): one who goes out with a folded cloak on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "את בנותי ליקח נשים עליהן מי כתיב"
+   },
+   "problem": "The helper English of Rashi 8 and Rashi 48 is exchanged. Line 8 speaks of taking wives over 'my daughters'; line 48 is the folded cloak citation.",
+   "fix": "Rashi 8: \"my daughters,' to take wives over them - is it written\". Rashi 48: \"147a): one who goes out with a folded cloak on\"."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "his shoulder on Shabbat is liable for a sin-offering. 'in this manner' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "תקח: מי כתיב אם תקח ואם"
+   },
+   "problem": "The helper English of Rashi 17 and Rashi 49 is exchanged. Line 17 asks 'is it written if you take and if'; line 49 is the sin-offering for carrying a folded cloak.",
+   "fix": "Rashi 17: \"you take.' Is it written 'if you take and if\". Rashi 49: \"his shoulder on Shabbat is liable for a sin-offering. 'in this manner' -\"."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "so this shows it is permitted to cross above the waist",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אלמא אסור לעבור למעלה ממתנים"
+   },
+   "problem": "Rashi says it is forbidden to cross above the waist; the English says permitted.",
+   "fix": "so this shows it is forbidden to cross above the waist"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "איכא דאמרי שרא להו למיתי"
+   },
+   "problem": "The Gemara gives two versions about Bei Tarbu: the first, and one 'some say'. The quiz answer and the ahaMoment also know only two.",
+   "fix": "two versions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rav Yosef forbidden the people of Bei Tarbu to cross the water to come to it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב יוסף שרא להו לבני בי תרבו למיעבר במיא למיתי לפירקא"
+   },
+   "problem": "Rav Yosef permitted them to cross to come to the lecture.",
+   "fix": "The lecture; Rav Yosef permitted the people of Bei Tarbu to cross the water to come to it."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the point as danger: the waters might sweep him away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והאיכא סכנה שלא ישטפוהו המים"
+   },
+   "problem": "The danger that the waters will sweep him away is stated by Rashi, not by the Gemara. The topic's coreTension credits Rashi correctly.",
+   "fix": "Rav Yosef asks about a weekday, and Rashi states the point as danger: the waters might sweep him away."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "והיינו דתנן ראב\"י אומר מים"
+   },
+   "problem": "Nothing in this topic speaks of doubt or of treating it stringently. The sentence is an added general rule with no basis on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מעין היוצא מבית קדשי הקדשים"
+   },
+   "problem": "The topic describes the river of the verses and the spring from the Holy of Holies. It states no practice, and nothing about later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "יכול יעבירנו בבורני גדולה ת\"ל וצי אדיר לא יעברנו"
+   },
+   "problem": "The topic is verse exposition and description. No ruling is stated in its lines, so the bottom line must be empty; 'the halacha follows' is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l06].en"
+   ],
+   "severity": "S2",
+   "rule": "S2, added gloss against Rashi",
+   "quote": "meaning he slept with her in an unnatural way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שהיתה מתאוה לו ולא בא עליה בעונתה"
+   },
+   "problem": "The gloss gives as the meaning the explanation that Rashi only reports having heard and rejects as difficult (Rashi 26 to 31). Rashi's own explanation is that he withheld relations she desired, as the write-up says beside it.",
+   "fix": "There, Shechem afflicted her from different relations, meaning that he did not come to her at her time when she desired him.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "he does not remove his hand from the hem of his cloak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "שלא יוציא ידו מתחת חפת חלוקו"
+   },
+   "problem": "In the second version the word 'under' is dropped, though the Hebrew is the same as in the first version, where the English has 'from under the hem'.",
+   "fix": "he does not remove his hand from under the hem of his cloak"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 646,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse references were checked from memory, since only the packet may be opened.",
+  "How the page looks on screen (layout rendering) cannot be seen from the packet."
+ ]
+}
