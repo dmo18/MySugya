@@ -68595,7 +68595,7 @@ const DAF_CONTENT = {
         daf: "28b",
         vilnaLine: 46,
         he: "ומצינו בתלמוד ירושלמי (פ\"ג ה\"א) כדי",
-        en: "and we find in the Jerusalem Talmud (3:1) that in order",
+        en: "and we find in the Jerusalem Talmud (chapter 3, halacha 1) that in order",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
