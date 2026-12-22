@@ -1,0 +1,8 @@
+1. Entries filled: all 208 of 208 (59, 65 and 84 for topics s01, s02 and s03). End state is MID_QUESTION on every topic, because the amud's last line breaks off mid-question. I declared continuity from 42a lines 32-42 for s01. All sweep categories are noted, with none found true.
+2. Claims quoted: 345, each with its Hebrew quote. The METADATA entries have their own notes. No field imports a conclusion from the next amud.
+3. Defects recorded: S1 0, S2 0, S3 3.
+   - s01 `learning.ahaMoment`: "the inheritance from the father" names the father, who appears only on 42a (line 33).
+   - s03 `argumentFlow[step-01].sourceRefs[1].note`: the link gives line 22, but "through a competent person" stands on line 23 of the same segment (P2).
+   - s03 `argumentFlow[step-10].sourceRefs[1].note`: the link gives line 45, but "but for Beit Shammai" stands on line 44 of the same segment (P2).
+4. Checker result: FAIL, only because of those three S3 defects, which need a repair or a lead ruling. No quote or structure problems remain, and I wrote no `leadRuling`.
+5. Owner layers (Sefaria English, Hebrew layout): I have nothing to report, but I did not audit them separately. The ledger is at /tmp/mc/42b/mc1-42b-l2/ledger.json. mc1-42b-l2

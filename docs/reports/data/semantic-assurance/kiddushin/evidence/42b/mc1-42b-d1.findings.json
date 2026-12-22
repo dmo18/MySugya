@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-42b-d1",
+ "daf": "42b",
+ "pageReading": "Lines 1-2: end of the answer begun on 42a: one ruling is where they erred, one where they did not; if they did not err, the protest is about locations (Rashi: a portion in the south, but he has a field from his mother in the north). Lines 2-5: Rav Nachman: brothers who divide are like purchasers; less than a sixth stands, more is void, exactly a sixth stands and the overcharge is returned. Lines 5-20: Rava limits the three rules: (1) only if no agent was appointed; (2) only if they did not agree to a court appraisal, supported by the mishna where Rabban Shimon ben Gamliel upholds the sale; (3) only movables, since land has no overcharge, and for land only when divided by value, not by measure, as Rabba says that errors of measure, weight and number always go back. Lines 20-26: mishna: sender of fire through a deaf-mute, shoteh or minor is exempt in human law and liable to Heaven; through a competent person, that person is liable. Why, if an agent is like oneself? No agency for transgression: master's words against student's. Lines 26-32: baraita on misuse: if the agent did his agency the householder committed misuse; answer: learned from teruma by 'sin'. Lines 32-35: derive generally? No, misuse and misappropriation are two verses that come as one. Lines 35-44: baraita: Beit Shammai read 'for every matter of trespass' as liability for thought like deed; Beit Hillel require putting forth a hand and use the verse for a slave or agent. Lines 44-46: fine for Beit Hillel, but for Beit Shammai; the sentence is cut off, with the catchword 'let us derive'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that one whose portion fell in the south says that a portion in the north suits him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חלק בדרום אומר נוח לי חלק בצפון"
+   },
+   "problem": "The Gemara says only 'they can protest about locations'. The south and north example is Rashi's.",
+   "fix": "Rashi gives an example: one whose portion fell in the south says that a portion in the north suits him, because he has a field next to it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "פחות מכדי אונאה נמי חוזר"
+   },
+   "problem": "Nothing on the page speaks of later practice; the unit ends with Rabba's rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Nachman's four rules in order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "פחות משתות נקנה מקח"
+   },
+   "problem": "Rav Nachman gives three rules (less than, more than, exactly a sixth), and Rava limits those three.",
+   "fix": "Rava goes through Rav Nachman's three rules in order"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "רבא הא דאמרן פחות משתות נקנה מקח"
+   },
+   "problem": "The limit about the agent is said by Rava, not Rav Nachman.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דאין שליח לדבר"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "is obligated in human law and liable in the law of Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "פטור מדיני אדם וחייב בדיני שמים"
+   },
+   "problem": "The mishna exempts the sender in human law. The step says the reverse and also contradicts the topic's own overview.",
+   "fix": "is exempt in human law and liable in the law of Heaven"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: There is no agent for a matter of transgression",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אלא לב\"ש"
+   },
+   "problem": "The page never says that the halacha follows this, and the topic's own resolution says the question is left open at the foot of the amud, so this field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "of movable property - for overcharge is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "הדיינין אפי' יותר על שתות מכרן"
+   },
+   "problem": "The English belongs to Rashi line 17. This line says that under the judges' appraisal even more than a sixth leaves the sale standing.",
+   "fix": "judges' appraisal, then even with more than a sixth their sale"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "judges' appraisal, then even with more than a sixth their sale",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אמרו אלא במטלטלי. דאונאה כתיבה"
+   },
+   "problem": "The English belongs to Rashi line 11. This line speaks of movable property, about which overcharge is written.",
+   "fix": "of movable property - for overcharge is written"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "his hand\" it is written. \"To make him liable for the thought\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ולא השליח: אין שליח. חשוב שליח"
+   },
+   "problem": "The English belongs to Rashi line 48. This line ends the comment on 'his agent is like himself' and opens the one on 'there is no agent'.",
+   "fix": "and not the agent. \"There is no agent\" - he is not considered an agent"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "and not the agent. \"There is no agent\" - he is not considered an agent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ידו כתיב: לחייב על המחשבה"
+   },
+   "problem": "The English belongs to Rashi line 29. This line ends the comment on the verse's place and opens the one on liability for thought.",
+   "fix": "his hand\" it is written. \"To make him liable for the thought\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "so that the one who sent him would be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "לדבר עבירה שיתחייב שולחו אלא"
+   },
+   "problem": "The Hebrew says 'that his sender should be liable', not exempt.",
+   "fix": "for a matter of transgression, so that the one who sent him would be liable; rather,"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose attribution of who cites",
+   "quote": "Mishnah, cited by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מכרן קיים דתנן שום הדיינים"
+   },
+   "problem": "The mishna is cited inside Rava's own statement, as his support for the second limit; the shown English also has Rava continuing.",
+   "fix": "Mishnah, cited by Rava",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[8].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 right segment, neighbouring line",
+   "quote": "41",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "א\"כ על כל דבר פשע למה לי"
+   },
+   "problem": "The question 'why is the verse needed' stands on line 42; line 41 holds only the words introducing the speaker.",
+   "fix": "42"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 366,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Content of the related topics on 42a and 43a beyond the context lines in the packet",
+  "Printed line breaks and Hebrew text against a scan of the page",
+  "Cited tractate pages (Ketubot 99b, Bava Kamma 59b, Bava Metzia 49b, Me'ila 18b) beyond their agreement with Rashi where Rashi gives them"
+ ]
+}

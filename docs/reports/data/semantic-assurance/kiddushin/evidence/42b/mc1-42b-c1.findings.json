@@ -1,0 +1,210 @@
+{
+ "reviewId": "mc1-42b-c1",
+ "daf": "42b",
+ "pageReading": "1-2: the answer begun at the foot of 42a: one ruling is where they erred, the other where they did not; if they did not err, what is the protest? About locations (Rashi: south portion, wants north beside his mother's field). 2-5: Rav Nachman: brothers who divide are like purchasers; below a sixth stands, above is void, exactly a sixth acquires and returns. 5-20: Rava limits the three rules: below a sixth only with no agent; above only where they did not agree to a court's appraisal, citing the mishna where the Sages void and Rabban Shimon ben Gamliel upholds (Rashi: Rava follows him); exactly a sixth only for movables, since land has no overcharge, and that only if divided by value, not measure, as Rabba said. 20-26: mishna on sending fire; why is the competent messenger liable? No agent for transgression: words of the master or of the student? 26-32: baraita on misuse: if the agent did his agency the householder committed misuse; misuse is learned from teruma by 'sin'. 32-35: derive from it? No: misuse and misappropriation are two verses that come as one. 35-44: baraita: Beit Shammai, liable for thought as for deed; Beit Hillel, only when he puts forth his hand, and the extra verse teaches his slave or agent. 44-46: the Gemara: fine for Beit Hillel, but for Beit Shammai...; cut off, 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Nachman's four rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "פחות משתות נקנה מקח יתר על שתות בטל מקח שתות קנה ומחזיר אונאה"
+   },
+   "problem": "Rav Nachman states three rules (less than, more than, exactly a sixth), and Rava qualifies three. There is no fourth.",
+   "fix": "Rava goes through Rav Nachman's three rules in order"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     5
+    ],
+    "quote": "אמר רב נחמן האחין שחלקו הרי הן כלקוחות"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam or any later ruling; the sentence adds later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     10
+    ],
+    "quote": "אמר רבא הא דאמרן"
+   },
+   "problem": "The limit on 'more than a sixth' (והא דאמרן יתר משתות) continues Rava's statement that began on lines 5-6. Rabba is first cited on line 18, for the rule about measure.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rava follows Rabban Shimon ben Gamliel.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "דקיל כרשבג דאמר מכרן קיים"
+   },
+   "problem": "The Gemara only quotes the mishna with both opinions. It is Rashi who says that the ruling follows Rabban Shimon ben Gamliel and that Rava does not accept Rav Nachman's ruling like the Sages.",
+   "fix": "Rashi explains that Rava follows Rabban Shimon ben Gamliel."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Brothers who divide are like purchasers, but the rule for an error depends on how they divided",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "אמר רבא הא דאמרן פחות משתות נקנה מקח לא אמרן אלא דלא שויה שליח"
+   },
+   "problem": "No line of the topic says that the halacha follows this. The field presents the write-up's own summary of Rav Nachman and Rava as a declared halachic conclusion.",
+   "fix": "Leave empty, or give only Rav Nachman's ruling in his name with Rava's limits, without 'The halacha follows this conclusion'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to do something permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דאין שליח לדבר עבירה"
+   },
+   "problem": "The topic is about sending someone to commit a transgression, not something permitted. For a permitted act a person's agent is like himself.",
+   "fix": "When someone sends another person to do something forbidden, who is responsible?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Beit Shammai and Beit Hillel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "הניחא לבה אלא לבש דמוקמי ליה להאי קרא"
+   },
+   "problem": "The objection 'this works for Beit Hillel, but for Beit Shammai' is the Gemara's own, in Aramaic, after the baraita ends with the repeated verse on line 44. It speaks about both houses and is not said by them.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English exchanged between two lines",
+   "quote": "a person forgoes; for there no one is able ... \"This one is where they erred\" - that one, where they went a sixth too low or a sixth too high. \"About the locations\" - one to whom there fell",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "הא דטעו הא דפיחת שתות או הותיר"
+   },
+   "problem": "The English of Rashi 1 and Rashi 25 is exchanged. Rashi 1 explains 'they erred' and opens 'about the locations'; Rashi 25 (מחיל אינש דהתם אין כל אדם יכול) says that a person forgoes less than a sixth because no one can set a price exactly.",
+   "fix": "rashi[1]: \"This one is where they erred\" - that one, where they went a sixth too low or a sixth too high. \"About the locations\" - one to whom there fell | rashi[25]: a person forgoes; for there no one is able"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "so that the one who sent him would be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": 30,
+    "quote": "לדבר עבירה שיתחייב שולחו אלא"
+   },
+   "problem": "שיתחייב שולחו means that the sender would be liable. Rashi says the messenger is not considered an agent such that his sender would be liable. The English says the opposite.",
+   "fix": "for a matter of transgression, so that the one who sent him would be liable; rather,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 and P1, English exchanged between two lines",
+   "quote": "Catchword: 'Let us derive' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own. ... even if he was an unpaid guardian, who was not",
+   "hebrew": {
+    "src": "r",
+    "lines": 53,
+    "quote": "אפילו הוי שומר חנם שלא היה"
+   },
+   "problem": "The English of Rashi 53 and Rashi 57 is exchanged. Rashi 53 is part of a comment, 'even if he was an unpaid guardian, who was not', and is not a catchword. Rashi 57 is the single catchword ניליף and says nothing about a guardian.",
+   "fix": "rashi[53]: even if he was an unpaid guardian, who was not | rashi[57]: Catchword: 'Let us derive' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 366,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters and line breaks against a printed Vilna",
+  "Verse, mishna and tractate references were checked from general knowledge only, since no outside source was allowed",
+  "Content of the linked topics on 42a and 43a beyond the context lines in the packet"
+ ]
+}
