@@ -74,12 +74,6 @@
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "range",
-   "key": "yoma-024a-s03",
-   "finding": "yoma-024a-s03: lineRange 13-49 does not fit its lines (first line starts 13, last line spans 26-29)",
-   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
-  },
-  {
    "kind": "catchword-row",
    "key": "24b",
    "finding": "24b: printed catchword row 45 ('מאי') has no segment",

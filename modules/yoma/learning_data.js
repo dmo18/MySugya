@@ -316,9 +316,6 @@ TRACTATE_META.enCorrections = {
   }
 };  // owner-approved, see assets/en_corrections.json
 TRACTATE_META.rulingHolds = [
-  "yoma-024a-s01",
-  "yoma-024a-s02",
-  "yoma-024a-s03",
   "yoma-024b-s01",
   "yoma-024b-s02",
   "yoma-025a-s01",
@@ -58869,7 +58866,7 @@ const DAF_CONTENT = {
   "24a": {
     canonicalRef: "Yoma 24a",
     daf: "24a",
-    summary: "Three major topics: (1) The worn garments for ash removal are described in detail - they are one-quarter the size of the regular four garments but are otherwise valid priestly vestments. The verse source and rabbinic tradition for this requirement. (2) How much ash must be removed from the altar: enough to fill the golden pan used for the ash, but not so much that the pile overflows. (3) Whether non-priests may perform certain Temple support services (carrying wood, removing ash from the ramp to the ash pit) - a dispute between R. Elazar and R. Shimon bar R. Yosi about non-priests performing ancillary Temple tasks.",
+    summary: "The amud opens at the end of Rebbi's (continued from 23b) reading of 'he shall wear': it comes to include worn garments (Rashi: valid for any service so long as they are not torn). The same passage then reads 'and he shall leave them there' as teaching that the Yom Kippur garments require storing away; R. Dosa says they are fit for an ordinary priest and the verse only means they are not used on another Yom Kippur. The Gemara suggests that R. Yehuda and R. Dosa (so Rashi) disagree whether lifting the ash is a service, and rejects it: all agree it is a service, and they differ only on whether a verse is needed to include it. R. Avin asks how much ash is lifted: is it learned from terumat maaser or from the levy of Midian? R. Chiyya's baraita answers from 'and he shall take up' said here and there: as there with his handful, so here with his handful. Rav lists four services for which a non-priest is liable to death: sprinkling, burning, the water libation and the wine libation; Levi adds the lifting of the ash, and so he taught in his baraita collection. Rav reads Numbers 18:7: a service of gift and not of removal, a complete service and not one followed by another service. Levi includes it from 'for every matter of the altar', which Rav uses for the seven sprinklings inside and those of the leper. A challenge to Levi follows: 'every matter of the altar' is a generalization and 'a service of gift' a specification, so removal would be excluded. The Gemara begins its answer, 'the verse says', and the answer continues on the next amud.",
     sugyot: [
       {
         id: "yoma-024a-s01",
@@ -58883,22 +58880,22 @@ const DAF_CONTENT = {
           endVilnaLine: 7
         },
         display: {
-          whats: "The four garments for ash removal are elaborated: they are the same four standard priestly garments but one-quarter the fabric (smaller, worn). The verse source: 'and he shall put on his linen garments' - this teaches that the ash removal garments are the same type but worn versions. The rabbinic tradition clarifies they must still be valid, proper priestly vestments - just not the finest.",
-          title: "One-quarter the fabric, the same priestly status: the worn garments of ash removal",
-          hint: "The one-quarter size detail is important: the worn garments are literally smaller versions of the standard four. This is not just old fabric - it is a scaled-down set of valid vestments. The distinction matters because one might think any old clothes would suffice; in fact, proper (if smaller) priestly garments are required."
+          title: "Worn garments, storing away the Yom Kippur garments, and whether lifting the ash is a service",
+          whats: "Rebbi's (continued from 23b) reading of 'he shall wear' ends: it comes to include worn garments (Rashi: valid for any service so long as they are not torn). Then: 'and he shall leave them there' teaches that the garments require storing away. R. Dosa says they are fit for an ordinary priest; 'and he shall leave them there' means only that they are not used on another Yom Kippur. The Gemara suggests that the two masters (Rashi: R. Yehuda and R. Dosa) disagree whether lifting the ash is a service, and rejects it: all agree it is a service, and they differ on whether a verse is needed to include it. Rashi: R. Yehuda needs the verse to include the turban and sash; R. Dosa learns it from the tunic and breeches the verse names, and reads his verse as including the Yom Kippur garments.",
+          hint: "If both masters hold that lifting the ash is a service, what is left for them to disagree about?"
         },
         learning: {
-          learnerQuestion: "If the ash-removal garments are smaller and visibly worn, what stops them from being just ordinary clothes the priest changes into for a dirty job?",
-          coreTension: "Smaller and worn sounds like a step outside priestly dress entirely, yet the Gemara grounds the requirement in the very same verse that governs the regular service garments, suggesting the worn garments are not an exception to priestly dress but a reduced-scale application of it.",
-          coreMove: "'And he shall put on his linen garments' is read to govern both the regular service and the ash removal: the same word, the same type of garment, requiring a kohen in valid linen vestments for both. The only difference the Gemara identifies is quantity, one-quarter the fabric, and condition, worn through use, not category. The tradition attributes the wear itself to the kohen gadol's own prior years' garments naturally filling this role as they aged, rather than to a separately manufactured 'worn garment' set.",
-          resolution: "The ash-removal garments are the same four types of valid priestly vestments required for regular service, made from one-quarter the fabric and worn through prior use. They remain real bigdei kehuna throughout the ash-removal service.",
+          learnerQuestion: "Do R. Yehuda and R. Dosa (as Rashi names them) disagree whether lifting the ash is a service, or about something else?",
+          coreTension: "As Rashi explains, one master reads 'he shall wear' as including the turban and sash for lifting the ash and the other does not, which looks like a dispute over whether lifting the ash is a service at all.",
+          coreMove: "The Gemara first suggests exactly that: one master holds it is a service, the other holds it is not. It then rejects the suggestion: all agree it is a service, and they differ only on whether a verse is needed to include it. Rashi: R. Yehuda needs the verse, lest one say that only the tunic and breeches the verse names are required, implying it is not a service; R. Dosa does not, since naming the tunic and breeches already taught that it is a service requiring all the garments, so his verse is free to include the Yom Kippur garments.",
+          resolution: "The suggestion is rejected on the page: both masters hold that lifting the ash is a service, and they disagree only on whether a verse is needed to include it.",
           takeaway: {
-            type: "legal_principle",
-            text: "A garment's priestly validity depends on its type and verse-derived source, not on its size or condition. Smaller and worn does not mean disqualified."
+            type: "conceptual",
+            text: "In the Gemara's conclusion both masters treat lifting the ash as a service; their dispute is only whether a verse is needed to include it (Rashi: the turban and sash)."
           },
-          ahaMoment: "The most unglamorous Temple task did not get a holiness downgrade in personnel or dress category, only a quantity downgrade. The priest removing ash is fully a priest in valid priestly dress the entire time.",
-          learningBlocker: "Learners may treat the four ash-removal garments as a separately manufactured fixed category. The Gemara's own account is that they were the kohen gadol's prior years' garments, worn down through use, not items specially produced to look worn; 'worn' describes their history, not their original design.",
-          memoryAnchor: "Ash removal garments: same 4 types, same verse, one-quarter fabric, worn through use, not separately made. Still valid bigdei kehuna - smaller, not lesser in kind."
+          ahaMoment: "Rashi shows that R. Dosa's lighter use of the verse is not a lighter view of the service: for him the tunic and breeches the verse names already show it is a full service.",
+          learningBlocker: "Learners stop at the Gemara's suggestion and leave thinking R. Dosa holds lifting the ash is not a service. The page rejects that suggestion with 'no, all agree it is a service'.",
+          memoryAnchor: "Worn garments included; Yom Kippur garments stored away (R. Dosa: fit for an ordinary priest); all agree lifting the ash is a service, only the verse is in dispute."
         },
         lines: [
           { id: "yoma-024a-l01a", kind: "gemara", he: "לְרַבּוֹת אֶת הַשְּׁחָקִים.",
@@ -58917,38 +58914,79 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-024a-l01",
-            type: "ruling",
-            label: "Worn garments are one-quarter the fabric of standard garments",
-            text: "The four garments used for ash removal are the same four types as the standard priestly garments but one-quarter the fabric, making them smaller and worn in appearance.",
+            type: "derivation",
+            label: "Rebbi (continued from 23b): 'he shall wear' includes worn garments",
+            text: "Rebbi's (continued from 23b) reading ends: 'he shall wear' comes to include worn garments (לרבות את השחקים). Rashi: they are valid for any service so long as they are not torn, as is said in Zevachim.",
             sourceRefs: [
-              "Yoma.24a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l01a",
+                vilnaLine: 1
+              }
             ]
           },
           {
             id: "yoma-024a-l01b",
-            type: "proof",
-            label: "Verse source for the worn garment requirement",
-            text: "'And he shall put on his linen garments' (Leviticus 6:3) - the same type of garments as regular priestly service, establishing that both the ash removal and regular services require proper linen vestments.",
+            type: "dispute",
+            label: "Storing away the garments, and R. Dosa",
+            text: "'And he shall leave them there' teaches that they require storing away (טעונין גניזה). R. Dosa says: they are fit for an ordinary priest; what does 'and he shall leave them there' teach? That they are not used on another Yom Kippur.",
             sourceRefs: [
-              "Yoma.24a.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l01b",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l01b",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l01b",
+                vilnaLine: 3
+              }
             ]
           },
           {
             id: "yoma-024a-l04",
-            type: "elaboration",
-            label: "The garments must be valid priestly vestments",
-            text: "Even though worn, the ash removal garments must be kosher priestly garments - not ordinary clothes. They are the smallest acceptable set.",
+            type: "proposal",
+            label: "Suggestion: the dispute is whether lifting the ash is a service",
+            text: "Is it not about this that they disagree: one master holds it is a service and one holds it is not a service? Rashi: R. Yehuda, who expounds 'he shall wear' to include the turban and sash, holds it is a service; R. Dosa holds it is not and does not require the turban and sash.",
             sourceRefs: [
-              "Yoma.24a.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l04",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l04",
+                vilnaLine: 5
+              }
             ]
           },
           {
             id: "yoma-024a-l06",
-            type: "elaboration",
-            label: "The KG's worn garments and their reuse",
-            text: "The tradition suggests the KG used his previous year's garments for ash removal, which had become worn through use - thus naturally becoming the 'lesser' set.",
+            type: "rejection",
+            label: "Rejected: all agree it is a service; the dispute is whether a verse is needed",
+            text: "No, all agree it is a service. Here they disagree on this: one master holds a verse is needed to include it, and one holds a verse is not needed. Rashi: without the verse one might say that only the tunic and breeches named are required, implying it is not a service; the other master holds that naming the tunic and breeches already taught it is a service requiring all of them, and his verse comes to include the Yom Kippur garments.",
             sourceRefs: [
-              "Yoma.24a.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l06",
+                vilnaLine: 8
+              }
             ]
           }
         ],
@@ -58956,14 +58994,18 @@ const DAF_CONTENT = {
         requiresUnderstanding: [
           "yoma-023b-s02"
         ],
+        prerequisiteKnowledge: [
+          "Background from 23b: Reish Lakish says the dispute about taking the ash out applies also to lifting it (הרמה); R. Yochanan says all agree that lifting it is a service. Reish Lakish asks whether any service is valid in two garments, and R. Yochanan answers that the verse names the tunic and breeches and the same holds for the turban and sash. The Gemara then asks whether this is a dispute of tannaim.",
+          "Background from 23b: a baraita asks why the verse on the ash says 'he shall wear'. R. Yehuda: to bring the turban and sash for the lifting. R. Dosa: to include the High Priest's Yom Kippur garments, which are fit for an ordinary priest. Rebbi raises two objections and begins his own reading, 'rather, why does the verse say \"he shall wear\"? To include', which ends at the top of 24a (Rebbi, continued from 23b)."
+        ],
         misconceptions: [
           {
-            misconception: "The worn garments are regular clothes or second-hand ordinary fabric rather than priestly vestments.",
-            correction: "They are actual bigdei kehuna (priestly vestments) made of the same materials and type as the regular four, just one-quarter the fabric and worn from use."
+            misconception: "The Gemara concludes that R. Dosa holds lifting the ash is not a service.",
+            correction: "That is only the Gemara's suggestion (lines 4 to 6). It is rejected: all agree it is a service, and they differ on whether a verse is needed to include it."
           },
           {
-            misconception: "The garments were dirty or degraded, marking ash removal as a lesser, less dignified service.",
-            correction: "The Gemara does not describe them as dirty or degraded, only smaller and worn. A priest wearing them was still in fully valid priestly service attire."
+            misconception: "The page teaches without dispute that the Yom Kippur garments must be stored away.",
+            correction: "That is only the first view. R. Dosa says they are fit for an ordinary priest, and reads 'and he shall leave them there' as meaning only that they are not used on another Yom Kippur."
           }
         ],
         relatedSugyot: [
@@ -58974,34 +59016,59 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Standard priestly four garments (full size, fine) vs. ash removal four garments (quarter size, worn) - same type, different dimensions",
+            item: "The Gemara's suggestion (one master: a service; the other: not a service) beside its rejection (both: a service; only the need for a verse differs)",
             type: "contrast"
           },
           {
-            item: "A priest in smaller worn linen garments removing ash from the altar, with the fine garments hung nearby for the main morning service",
-            type: "object"
+            item: "Two readings of 'and he shall leave them there': stored away, or fit for an ordinary priest but not used on another Yom Kippur (R. Dosa)",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What were the ash removal garments, and how did they differ from the standard priestly garments?",
-            answer: "They were the same four types of priestly garments (linen vestments) but one-quarter the fabric - smaller and worn. They were still valid priestly vestments, just not the finest quality."
+            question: "What does the Gemara first suggest R. Yehuda and R. Dosa (as Rashi names them) disagree about, and how is the suggestion rejected?",
+            answer: "It suggests one holds lifting the ash is a service and the other that it is not. It rejects this: all agree it is a service, and they differ only on whether a verse is needed to include it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l04",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l06",
+                vilnaLine: 6
+              }
+            ]
           },
           {
-            question: "What verse establishes that the ash removal garments must be proper linen vestments?",
-            answer: "'And he shall put on his linen garments' (Leviticus 6:3) - the word 'linen garments' applies both to the regular service and to the ash removal, requiring proper vestments for both."
+            question: "How does R. Dosa read 'and he shall leave them there'?",
+            answer: "Not as requiring the garments to be stored away: they are fit for an ordinary priest, and the verse means only that they are not used on another Yom Kippur.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l01b",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l01b",
+                vilnaLine: 3
+              }
+            ]
           }
         ],
-        finalRuling: "Ash removal garments are one-quarter the size of standard priestly garments but must still be valid linen priestly vestments. Worn but proper.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "priestly garments",
-          "ash removal",
-          "worn garments",
-          "linen vestments",
-          "kohen gadol",
-          "bigdei kehuna"
+          "priestly-garments",
+          "worn-garments",
+          "geniza",
+          "rabbi-dosa",
+          "rabbi-yehuda",
+          "terumat-hadeshen",
+          "avodah"
         ],
         review: "reviewed"
       },
@@ -59017,22 +59084,22 @@ const DAF_CONTENT = {
           endVilnaLine: 12
         },
         display: {
-          whats: "How much ash must be removed in the morning terumat hadeshen? A full fistful - specifically, the ash is taken into the golden pan (machta) designed for this purpose. The quantity is halakhically fixed: the fistful must be from the top of the altar heap, not from the sides, and the pan must not overflow.",
-          title: "Gold for ash: the exact fistful and the vessel that dignifies it",
-          hint: "The golden pan for ash removal adds a dignity element: even the ash is collected in a golden vessel. The requirement that the fistful come from the top (where the most recent ash is) rather than from the sides has a practical reason - the top ash is lighter and cleaner."
+          title: "How much ash is lifted: R. Avin's question and R. Chiyya's handful",
+          whats: "R. Avin asks: how much is the lifting of the ash? Is it learned from terumat maaser or from the levy of Midian? Rashi: terumat maaser, since 'and he shall take up' is the language of 'and you shall set apart from it' (Numbers 18), which would be an estimated one in ten of the ash on the pile; Midian, from 'and you shall levy a tribute for the Lord... one soul of five hundred' (Numbers 31). The Gemara answers from R. Chiyya's baraita: 'and he shall take up' is said here and 'and he shall take up' is said there; as there with his handful, so here with his handful. Rashi: it is learned from the taking up of the handful; not less than an estimated full handful, and he may add, since one cannot say the handful is precise when he cannot spread his hands among the hot coals to take it.",
+          hint: "Is the amount of ash lifted learned from terumat maaser, from the levy of Midian, or from somewhere else?"
         },
         learning: {
-          learnerQuestion: "Why does ash, the least valuable substance on the altar, get collected in a golden vessel?",
-          coreTension: "A golden pan for ash looks like a mismatch between the value of the vessel and the value of its contents, unless the vessel's purpose has nothing to do with what the ash is worth.",
-          coreMove: "The Gemara fixes the procedure with precision: a full fistful, taken specifically from the top of the pile rather than the sides, placed into the machta shel zahav so that the pan does not overflow. The exactness of the requirement, not the ash's value, is what the golden pan marks: a designated, dignified vessel for a designated, exact quantity, turning ash removal into a defined ritual act rather than ordinary housekeeping.",
-          resolution: "Terumat hadeshen requires a full fistful taken from the top of the ash pile, deposited into the machta shel zahav, the golden pan reserved for this purpose, without overflowing it.",
+          learnerQuestion: "How much ash does the priest lift from the altar?",
+          coreTension: "The word 'and he shall take up' points to other portions set apart in the Torah, and two of them, terumat maaser and the levy of Midian, have very different measures (Rashi: one in ten, one in five hundred).",
+          coreMove: "R. Chiyya's baraita links 'and he shall take up' here with 'and he shall take up' there, where it is done with the handful (Rashi: the taking up of the handful), so the ash too is lifted with a handful rather than a fraction of the pile.",
+          resolution: "The question is answered on the page by R. Chiyya's baraita: as there with his handful, so here with his handful.",
           takeaway: {
-            type: "conceptual",
-            text: "A sacred vessel's value signals the dignity of the act being performed, not the value of what it holds."
+            type: "derivation_principle",
+            text: "R. Chiyya's baraita sets the amount by the shared words 'and he shall take up': the ash is lifted with a handful, not by a fraction learned from terumat maaser or the levy of Midian."
           },
-          ahaMoment: "Gold for ash stops looking like a contradiction once the pan is read as honoring the act of ash removal as a defined Temple ritual, not the ash itself.",
-          learningBlocker: "Learners may assume the fistful is an approximate handful. The requirement is exact: specifically from the top of the pile, filling but not overflowing the pan, the same precision the Gemara applies to far more visibly central Temple measurements.",
-          memoryAnchor: "Fistful from the top of the pile, into the machta shel zahav (golden pan). Precise quantity, dignified vessel, defined ritual act."
+          ahaMoment: "Neither proposed source is used: the answer comes from a third place where the same word 'and he shall take up' appears, the handful.",
+          learningBlocker: "Learners take 'with his handful' as an exact amount. Rashi: it may not be less than an estimated full handful, and if he wishes to add he may, since one cannot say the handful is precise when he cannot spread his hands among the hot coals to take it.",
+          memoryAnchor: "R. Avin: a tenth or a five-hundredth? R. Chiyya: 'and he shall take up' and 'and he shall take up': a handful."
         },
         lines: [
           { id: "yoma-024a-l08", kind: "gemara", he: "בָּעֵי\nרַבִּי אָבִין: תְּרוּמַת הַדֶּשֶׁן בְּכַמָּה? מִתְּרוּמַת מַעֲשֵׂר\nיָלְפִינַן לַהּ, אוֹ מִתְּרוּמַת מִדְיָן יָלְפִינַן לַהּ? תָּא\nשְׁמַע, דְּתָנֵי רַבִּי חִיָּיא: נֶאֱמַר כָּאן ״וְהֵרִים״, וְנֶאֱמַר\nלְהַלָּן ״וְהֵרִים״. מָה לְהַלָּן — בְּקוּמְצוֹ, אַף כָּאן\n— בְּקוּמְצוֹ.",
@@ -59042,11 +59109,48 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-024a-l08",
-            type: "ruling",
-            label: "A fistful of ash placed in the golden pan",
-            text: "The priest takes a full fistful of ash from the top of the altar heap and places it in the machta shel zahav (golden pan). The pan is the dedicated vessel for this purpose.",
+            type: "question",
+            label: "R. Avin: from terumat maaser or from the levy of Midian?",
+            text: "R. Avin asks: the lifting of the ash, how much? Do we learn it from terumat maaser or from the levy of Midian? Rashi: from terumat maaser, an estimated one in ten of the ash on the pile; from Midian, one soul of five hundred.",
             sourceRefs: [
-              "Yoma.24a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 10
+              }
+            ]
+          },
+          {
+            id: "yoma-024a-l10",
+            type: "answer",
+            label: "R. Chiyya's baraita: with his handful",
+            text: "Come and hear: R. Chiyya taught, 'and he shall take up' is said here and 'and he shall take up' is said there; as there with his handful, so here with his handful. Rashi: it is learned from the taking up of the handful; not less than an estimated full handful, and he may add if he wishes.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 12
+              }
             ]
           }
         ],
@@ -59056,12 +59160,12 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The golden pan was an improvised vessel, not a dedicated Temple object.",
-            correction: "The machta shel zahav was a dedicated Temple vessel specifically manufactured for the ash removal service, not an improvised container."
+            misconception: "The amount of ash lifted is a fixed fraction of the pile, as with terumat maaser.",
+            correction: "That is one side of R. Avin's question. R. Chiyya's baraita answers: with a handful, learned from 'and he shall take up' said there."
           },
           {
-            misconception: "Any handful of ash from the pile satisfies the fistful requirement.",
-            correction: "The fistful must be taken specifically from the top of the accumulated ash, not scooped from the sides. This is a specific halachic requirement, not a loose approximation."
+            misconception: "The priest must lift exactly one handful and no more.",
+            correction: "Rashi: not less than an estimated full handful, and if he wishes to add he may, since one cannot say the handful is precise when he cannot spread his hands among the hot coals to take it."
           }
         ],
         relatedSugyot: [
@@ -59072,26 +59176,54 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "A golden pan (machta shel zahav) being filled with a fistful of ash from the top of the altar heap",
-            type: "object"
+            item: "Three possible sources for the amount of ash: terumat maaser (Rashi: one in ten), the levy of Midian (one in five hundred), and the handful (R. Chiyya's answer)",
+            type: "comparison"
           }
         ],
         quizSeeds: [
           {
-            question: "In what vessel is the ash placed during the terumat hadeshen, and from where on the altar must the ash come?",
-            answer: "The ash is placed in the machta shel zahav (golden pan). The ash must come from the top of the accumulated heap, not from the sides."
+            question: "What two sources does R. Avin weigh for the amount of ash, and what measure would each give according to Rashi?",
+            answer: "Terumat maaser, an estimated one in ten of the ash on the pile; and the levy of Midian, one in five hundred.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 10
+              }
+            ]
+          },
+          {
+            question: "On what shared word does R. Chiyya's baraita rest, and what amount does it give?",
+            answer: "'And he shall take up' (והרים), said here and there; as there with his handful, so here with his handful.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l08",
+                vilnaLine: 12
+              }
+            ]
           }
         ],
-        finalRuling: "A fistful of ash from the top of the altar heap is placed in the golden pan. Fixed quantity, specific location.",
+        finalRuling: "R. Chiyya's baraita (lines 11 to 13): as there with his handful, so here the ash is lifted with his handful (בקומצו).",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "ash removal",
-          "golden pan",
-          "machta",
-          "fistful",
-          "ash quantity",
-          "Temple vessels"
+          "terumat-hadeshen",
+          "rabbi-avin",
+          "rabbi-chiyya",
+          "kometz",
+          "gezera-shava",
+          "terumat-maaser"
         ],
         review: "reviewed"
       },
@@ -59104,25 +59236,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-024a-l13",
           endLineId: "yoma-024a-l26",
           startVilnaLine: 13,
-          endVilnaLine: 49
+          endVilnaLine: 29
         },
         display: {
-          whats: "Can non-priests (Israelites or Levites) perform certain ancillary Temple tasks? The Gemara examines a list of Temple support activities: slaughter (non-priests can do it), receiving the blood (priests only), carrying wood, carrying ashes from the ramp to the ash pit. A dispute between Tannaim: R. Elazar says all Israel is valid for these support tasks; R. Shimon argues that once the formal service is complete, non-priests may help with subsequent carrying.",
-          title: "Where the priesthood's monopoly ends: which Temple tasks anyone can do",
-          hint: "The boundary between 'service' (avodah) requiring priests and 'support tasks' permissible for non-priests is a fundamental Temple law question. The rule: any act that is inherent to the offering (blood sprinkling, burning) requires priests. Carrying wood to the fire or ash away from the ramp may be classified as logistical support, not formal avodah."
+          title: "Rav and Levi: the services for which a non-priest is liable to death",
+          whats: "Rav: there are four services for which a non-priest is liable to death: sprinkling, burning, the water libation and the wine libation. Levi: also the lifting of the ash, and so Levi taught in his baraita collection. Rav's reason is Numbers 18:7, which ends 'and the outsider who draws near shall be put to death': 'a service of gift', not a service of removal; 'and you shall serve', a complete service, not one after which there is another service. Levi: the Merciful One included 'for every matter of the altar'. Rav uses that phrase for the seven sprinklings inside and those of the leper; Levi derives both from 'matter' and 'every matter', which Rav does not expound. Then a challenge: say 'every matter of the altar' is a generalization and 'a service of gift' a specification, so only a service of gift is included and not a service of removal. The Gemara begins its answer, 'the verse says', which continues on the next amud.",
+          hint: "Why does Rav leave the lifting of the ash off his list of services that make a non-priest liable to death, when Levi adds it?"
         },
         learning: {
-          learnerQuestion: "If the priesthood exists to perform Temple service, why can any Israelite slaughter the daily offering?",
-          coreTension: "Slaughter looks like exactly the kind of act that should require a priest, since it initiates the entire offering process, yet the Gemara permits any Israelite to perform it, while other support tasks like carrying wood or ash are genuinely disputed. The line between priests-only and open-to-all does not track how central a task feels to the offering.",
-          coreMove: "The Gemara locates the boundary at the offering's actual sanctification, not at proximity to the altar or to the offering process generally. The priest's defined role begins with receiving the blood, the act that converts the slaughtered animal into a sacred offering; slaughter itself, though necessary, does not yet perform that sanctification, so it falls outside the priests-only category. Wood-carrying and ash-carrying are then debated using the same test: is the act inherent to the offering's sanctification (priests only), or merely logistical support around it (open to non-priests)?",
-          resolution: "Non-priests may slaughter the daily offering; receiving its blood is the priest's defined, non-delegable role. Carrying wood to the altar fire and carrying ash from the ramp to the ash pit remain disputed, judged by the same inherent-to-the-offering criterion.",
+          learnerQuestion: "For which Temple services is a non-priest liable to death, and is the lifting of the ash one of them?",
+          coreTension: "Rav and Levi read the same verse, Numbers 18:7: Rav finds in it limits that leave the lifting of the ash out, and Levi finds in 'for every matter of the altar' a reason to add it.",
+          coreMove: "Rav reads 'a service of gift' as excluding a service of removal (Rashi: such as lifting the ash) and 'and you shall serve' as a complete service, excluding one followed by another (Rashi: slaughter, receiving and carrying the blood, after which sprinkling follows). Levi includes the lifting of the ash from 'for every matter of the altar'; Rav uses that phrase for the seven sprinklings inside and those of the leper. Levi gets both: Rashi explains that 'matter of the altar' is superfluous and gives the lifting of the ash, and the extra 'every' gives the inner sprinkling. Rav does not expound 'matter' and 'every matter'. The Gemara then challenges Levi with a generalization and a specification.",
+          resolution: "Unresolved on this amud: the dispute between Rav and Levi stands, and the generalization and specification challenge to Levi's reading is still open. The Gemara begins its answer, 'the verse says', and it continues on the next amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "The boundary between priests-only and open-to-all Temple tasks runs through whether the act itself sanctifies the offering, not through how essential or how close to the altar the task feels."
+            type: "derivation_principle",
+            text: "Rav limits death for a non-priest to a service of gift that is complete, which leaves out the lifting of the ash; Levi includes it from 'for every matter of the altar', and that inclusion is challenged at the foot of the amud."
           },
-          ahaMoment: "Slaughter is clearly central to the offering, yet any Israelite can do it, because the priest's mandatory role begins specifically with receiving the blood. Carrying ash away feels purely logistical, yet it is genuinely disputed. The Gemara is not ranking tasks by how important they feel; it is asking one narrow question of each: does this act sanctify the offering?",
-          learningBlocker: "Learners may assume every task performed inside the Temple complex requires priestly status. The sugya's principle is narrower: only acts inherent to the offering's sanctification (blood reception, sprinkling, burning) are reserved for priests; logistical tasks, even ones that feel sacred by association, can be open to dispute or open to non-priests entirely.",
-          memoryAnchor: "Priests-only: receiving blood, sprinkling, burning, ketoret. Open to non-priests: slaughter (settled). Disputed: wood carrying, ash carrying from ramp to pit."
+          ahaMoment: "One verse, Numbers 18:7, serves both sides: Rav draws his limits from 'a service of gift' and 'and you shall serve', while Levi draws his addition from 'for every matter of the altar' in the same verse.",
+          learningBlocker: "Learners read Rav's list as saying a non-priest may perform the other services. Rashi: all of them are forbidden to a non-priest; the list is only of the services that carry death.",
+          memoryAnchor: "Rav: four (sprinkling, burning, water, wine). Levi: plus the ash. Gift, not removal; complete, not followed by another."
         },
         lines: [
           { id: "yoma-024a-l13", kind: "gemara", he: "אָמַר רַב: אַרְבַּע עֲבוֹדוֹת זָר חַיָּיב\nעֲלֵיהֶן מִיתָה: זְרִיקָה, וְהַקְטָרָה, וְנִיסּוּךְ הַמַּיִם,\nוְנִיסּוּךְ הַיַּיִן. וְלֵוִי אָמַר: אַף תְּרוּמַת הַדֶּשֶׁן. וְכֵן\nתָּנֵי לֵוִי בְּמַתְנִיתֵיהּ: אַף תְּרוּמַת הַדֶּשֶׁן.",
@@ -59144,47 +59276,112 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-024a-l13",
-            type: "ruling",
-            label: "Slaughter: valid by any Israelite",
-            text: "The slaughter of the daily offering may be performed by any Israelite, not only priests. The priest's mandatory role begins with the blood reception.",
+            type: "dispute",
+            label: "Rav: four services; Levi: also the lifting of the ash",
+            text: "Rav: there are four services for which a non-priest is liable to death: sprinkling, burning, the water libation and the wine libation. Levi: also the lifting of the ash; and so Levi taught in his baraita collection. Rashi: all the services are forbidden to a non-priest, but death applies only to these.",
             sourceRefs: [
-              "Yoma.24a.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l13",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l13",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l13",
+                vilnaLine: 15
+              }
             ]
           },
           {
             id: "yoma-024a-l16",
-            type: "dispute",
-            label: "Carrying wood to the altar: priests or non-priests?",
-            text: "A dispute: some hold carrying wood to the altar fire is formal service requiring priests. Others hold it is logistical support and non-priests may carry.",
+            type: "explanation",
+            label: "Rav's reason: a service of gift, a complete service",
+            text: "Rav's reason: 'And you and your sons with you shall keep your priesthood for every matter of the altar and for within the curtain, and you shall serve; a service of gift I give your priesthood, and the outsider who draws near shall be put to death' (Numbers 18:7). 'A service of gift', not a service of removal (Rashi: such as lifting the ash); 'and you shall serve', a complete service, not one after which there is another service (Rashi: such as slaughter, receiving and carrying, after which sprinkling follows).",
             sourceRefs: [
-              "Yoma.24a.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l16",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l16",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l16",
+                vilnaLine: 21
+              }
             ]
           },
           {
             id: "yoma-024a-l22",
-            type: "dispute",
-            label: "Carrying ash from ramp to ash pit: R. Elazar vs. others",
-            text: "R. Elazar: once the priest has placed the ash beside the ramp (fulfilling the mitzvah), subsequent carrying to the ash pit outside the Temple may be done by non-priests. Others disagree.",
+            type: "explanation",
+            label: "Levi: 'for every matter of the altar'; Rav: the inner sprinklings",
+            text: "Levi: the Merciful One included 'for every matter of the altar' (Rashi: a service of removal that is complete, such as lifting the ash). Rav: that phrase comes to include the seven sprinklings inside and those of the leper. Rashi: the sprinklings on the curtain from the bull for an unwitting communal sin, the anointed priest's bull and the Yom Kippur bull, and the leper's oil sprinkled in the Sanctuary, which one might have thought are not a matter of the altar.",
             sourceRefs: [
-              "Yoma.24a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l22",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l22",
+                vilnaLine: 24
+              }
             ]
           },
           {
             id: "yoma-024a-l25",
-            type: "principle",
-            label: "The governing principle: avodah vs. logistical support",
-            text: "Formal Temple service (avodah) requiring priests: blood reception, sprinkling, burning the offering, ketoret. Logistical support potentially open to non-priests: slaughter, wood carrying, final ash removal.",
+            type: "explanation",
+            label: "Levi derives both from 'matter' and 'every matter'",
+            text: "And Levi derives them from 'matter' and 'every matter'; Rav does not expound 'matter' and 'every matter'. Rashi: 'matter of the altar' itself is superfluous and gives the lifting of the ash, and from the extra 'every' Levi derives the inner sprinkling.",
             sourceRefs: [
-              "Yoma.24a.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l25",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l25",
+                vilnaLine: 26
+              }
             ]
           },
           {
             id: "yoma-024a-l26",
-            type: "conclusion",
-            label: "Summary of non-priest eligibility",
-            text: "The line between avodah (priests-only) and support tasks (potentially open) runs through the inherent-to-the-offering criterion: tasks inherent to the offering's sanctification require priests; purely logistical tasks may be broader.",
+            type: "challenge",
+            label: "Challenge: a generalization and a specification",
+            text: "But say: 'for every matter of the altar' is a generalization and 'a service of gift' is a specification; in a generalization and a specification the generalization includes only what is in the specification: a service of gift, yes; a service of removal, no. This would exclude the lifting of the ash that Levi includes. The Gemara begins its answer, 'the verse says', which continues on the next amud.",
             sourceRefs: [
-              "Yoma.24a.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l26",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l26",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l26",
+                vilnaLine: 29
+              }
             ]
           }
         ],
@@ -59192,12 +59389,16 @@ const DAF_CONTENT = {
         requiresUnderstanding: [],
         misconceptions: [
           {
-            misconception: "If non-priests can slaughter, the slaughter must not be an important or fully valid part of the offering.",
-            correction: "Slaughter is a proper, necessary part of the offering; it is simply not reserved for priests. Importance and priestly-only status are not the same thing."
+            misconception: "Rav's list of four means a non-priest may perform any other service.",
+            correction: "Rashi: all the services are forbidden to a non-priest; Rav lists only those for which he is liable to death."
           },
           {
-            misconception: "The dispute about wood-carrying is a minor practical detail with no real stakes.",
-            correction: "The dispute reflects a fundamental question about whether any part of the altar-fire process is inherently priestly, the same inherent-to-the-offering test applied throughout the sugya."
+            misconception: "Rav excludes the lifting of the ash because it is not a complete service.",
+            correction: "Rav excludes it as a service of removal, from 'a service of gift' (Rashi: lifting the ash is the example of removal). The 'complete service' rule excludes services followed by another, such as slaughter, receiving and carrying (Rashi)."
+          },
+          {
+            misconception: "The amud ends with the challenge to Levi answered.",
+            correction: "The Gemara only begins its answer, 'the verse says', at the foot of the amud; the answer continues on the next amud."
           }
         ],
         relatedSugyot: [
@@ -59208,60 +59409,125 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Service tasks (priests only: blood, sprinkling, burning) vs. support tasks (non-priests eligible: slaughter, wood, ash carrying). Shown as two columns.",
-            type: "contrast"
+            item: "Rav's four services (sprinkling, burning, water libation, wine libation) and Levi's fifth (lifting the ash)",
+            type: "comparison"
           },
           {
-            item: "An Israelite (non-priest) slaughtering an offering while a priest stands ready to receive the blood in a sacred vessel",
-            type: "action"
+            item: "Rav's two limits from Numbers 18:7: gift versus removal, complete versus followed by another service, with Rashi's examples",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "Which Temple task may be performed by a non-priest (Israelite), and which task specifically requires a priest?",
-            answer: "Non-priests may slaughter the daily offering. Receiving the blood from the slaughter is specifically reserved for priests - that is the mandatory priestly role in the offering."
+            question: "Which four services does Rav list, and what does Levi add?",
+            answer: "Sprinkling, burning, the water libation and the wine libation; Levi adds the lifting of the ash.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l13",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l13",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l13",
+                vilnaLine: 15
+              }
+            ]
           },
           {
-            question: "What is R. Elazar's ruling about carrying ash from the altar ramp to the ash pit?",
-            answer: "Once the formal ash removal mitzvah is completed (placing ash beside the ramp), the subsequent carrying to the ash pit outside may be done by non-priests, since it is logistical support rather than formal avodah."
+            question: "What does Rav learn from 'a service of gift' and from 'and you shall serve'?",
+            answer: "'A service of gift': not a service of removal. 'And you shall serve': a complete service, not one after which there is another service. Rashi gives lifting the ash as removal, and slaughter, receiving and carrying as services followed by sprinkling.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l16",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l16",
+                vilnaLine: 21
+              }
+            ]
+          },
+          {
+            question: "What does Rav learn from 'for every matter of the altar'?",
+            answer: "The seven sprinklings inside and those of the leper.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-024a-l22",
+                vilnaLine: 24
+              }
+            ]
           }
         ],
-        finalRuling: "Slaughter is valid by non-priests; blood reception requires priests. Carrying ash from ramp to pit: R. Elazar permits non-priests once the formal mitzvah is complete.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "non-priests",
-          "Temple service",
-          "avodah",
-          "slaughter",
-          "wood carrying",
-          "ash carrying",
-          "R. Elazar",
-          "priestly requirements"
+          "rav",
+          "levi",
+          "non-priest",
+          "death-penalty",
+          "terumat-hadeshen",
+          "avodat-matana",
+          "avoda-tama",
+          "kelal-uferat"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "בִּגְדֵי כְּהֻנָּה",
-        translit: "bigdei kehuna",
-        en: "Priestly garments; even ash removal requires valid bigdei kehuna, just smaller."
+        he: "שְׁחָקִים",
+        translit: "shechakim",
+        en: "Worn garments; Rebbi's (continued from 23b) reading of 'he shall wear' includes them (Rashi: valid for any service so long as they are not torn)."
       },
       {
-        he: "מַחְתָּה שֶׁל זָהָב",
-        translit: "machta shel zahav",
-        en: "Golden pan; dedicated vessel for collecting the morning ash."
+        he: "טְעוּנִין גְּנִיזָה",
+        translit: "te'unin geniza",
+        en: "Require storing away; the first reading of 'and he shall leave them there' for the Yom Kippur garments, which R. Dosa disputes."
+      },
+      {
+        he: "תְּרוּמַת הַדֶּשֶׁן",
+        translit: "terumat hadeshen",
+        en: "The lifting of the ash from the altar; R. Avin asks its amount, and Rav and Levi dispute whether a non-priest is liable to death for it."
+      },
+      {
+        he: "קֹמֶץ",
+        translit: "kometz",
+        en: "A handful; R. Chiyya's baraita sets the lifted ash at a handful (בקומצו). Rashi: not less than an estimated full handful, and he may add."
       },
       {
         he: "זָר",
         translit: "zar",
-        en: "Non-priest; may perform some Temple support tasks but not formal avodah."
+        en: "A non-priest; Rav lists four services for which a non-priest is liable to death, and Levi adds the lifting of the ash."
       },
       {
-        he: "עֲבוֹדָה",
-        translit: "avodah",
-        en: "Formal Temple service requiring priests; distinct from logistical support."
+        he: "עֲבוֹדַת מַתָּנָה",
+        translit: "avodat matana",
+        en: "A service of gift; Rav reads it as a service of placing on the altar, not a service of removal (עבודת סילוק) such as lifting the ash (Rashi)."
+      },
+      {
+        he: "עֲבוֹדָה תַּמָּה",
+        translit: "avoda tama",
+        en: "A complete service; Rav reads 'and you shall serve' as a service not followed by another service. Rashi: unlike slaughter, receiving and carrying, after which sprinkling still follows."
+      },
+      {
+        he: "כְּלָל וּפְרָט",
+        translit: "kelal uferat",
+        en: "A generalization followed by a specification; the generalization includes only what is in the specification. The Gemara raises it against Levi at the foot of the amud."
       }
     ],
     rashiLines: [
