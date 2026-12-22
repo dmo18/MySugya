@@ -102,6 +102,12 @@ class TestValidateBoundaryAuthorizations(unittest.TestCase):
         errors = validate(entries, corpus, max_authorized_entries=2)
         self.assertTrue(any("beyond the MAX_AUTHORIZED_ENTRIES ratchet" in e for e in errors))
 
+    def test_default_ceiling_refuses_a_third_authorization(self):
+        corpus = {("4b", n): corpus_entry("a", linked=[]) for n in (61, 62, 63)}
+        entries = [authorization("4b", n, "a") for n in (61, 62, 63)]
+        self.assertEqual(validate(entries[:2], {k: corpus[k] for k in list(corpus)[:2]}), [])
+        self.assertTrue(any("ratchet of 2" in e for e in validate(entries, corpus)))
+
     def test_multiple_failure_modes_all_reported_together(self):
         corpus = {
             ("4b", 61): corpus_entry("stub text", linked=[]),
@@ -114,7 +120,7 @@ class TestValidateBoundaryAuthorizations(unittest.TestCase):
             authorization("61a", 999, "ghost"),             # nonexistent -> fails
             # 61a L47 boundary entry has no authorization -> fails
         ]
-        errors = validate(entries, corpus)
+        errors = validate(entries, corpus, max_authorized_entries=3)
         self.assertEqual(len(errors), 3)
         joined = " | ".join(errors)
         self.assertIn("no longer empty-linked", joined)

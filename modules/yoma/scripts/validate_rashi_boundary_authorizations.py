@@ -19,7 +19,8 @@ Fails on:
   4. a duplicate authorization (same daf+vilnaLine appears twice)
   5. an authorization whose daf or vilnaLine does not exist at all
   6. registry growth beyond MAX_AUTHORIZED_ENTRIES (the current, real
-     count of 20). Raising this ratchet is only valid inside an explicitly
+     count of 2; 20 until 61a L46-63 were linked on their own daf in the
+     measured certification of 61a). Raising this ratchet is only valid inside an explicitly
      scoped docs-tooling PR that also documents the newly authorized
      entries - it is never bumped as an incidental part of unrelated work.
 
@@ -34,7 +35,7 @@ ROOT = Path(__file__).parent.parent
 LEARN_DIR = ROOT / "assets" / "learning" / "yoma"
 REGISTRY = Path(__file__).parent / "allowlists" / "rashi_boundary_authorizations.json"
 
-MAX_AUTHORIZED_ENTRIES = 20
+MAX_AUTHORIZED_ENTRIES = 2
 
 
 def fingerprint(en_text):

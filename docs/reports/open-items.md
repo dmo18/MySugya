@@ -43,7 +43,9 @@ on 2026-12-22 with the owner's approval. Details: `modules/kiddushin/MODULE.md`.
 - Corpus: Yoma, 173 daf (2a-88a), 492 sugyot, 8,854 `rashiTranslations` and
   8,854 runtime `rashiLines`.
 - Associations: 10,047 declared `linkedGemaraLineIds` (7,648 single-link,
-  1,186 multi-link, 279 Mishnah, 447 suffixed-id, 0 sparse, 20 boundary),
+  1,186 multi-link, 279 Mishnah, 447 suffixed-id, 0 sparse, 20 boundary;
+  boundary is 2 since the measured certification of 61a, and the link counts
+  move with every certified page),
   **0 broken, 0 cross-daf**.
 - Renderer: **linked is the only renderer.** It became the production
   default at VERSION 15.338 and the legacy renderer plus the `?rashiAssoc`
@@ -190,13 +192,13 @@ erase completion or cause one target to complete another.
 
 ## Standing constraints (not open items, but binding)
 
-- **The 20 boundary entries (4b L61; 61a L46-64) are authorized and
+- **The 2 boundary entries (4b L61; 61a L64) are authorized and
   intentionally unrendered.** They are recorded in
   `modules/yoma/scripts/allowlists/rashi_boundary_authorizations.json` and
-  validated by `validate_rashi_boundary_authorizations.py` (ratchet 20/20, 0
-  stale, 0 duplicate, 0 unauthorized). Each is a comment whose Gemara content
-  is truncated at the daf's final line and completes on the next daf, where
-  cross-daf linking is prohibited. They are **not** a defect and **not** a
+  validated by `validate_rashi_boundary_authorizations.py` (ratchet 2/2, 0
+  stale, 0 duplicate, 0 unauthorized). Each is a single word at the foot
+  of the page whose comment is completed on the next daf, where cross-daf
+  linking is prohibited. They are **not** a defect and **not** a
   backlog item.
 - **The 14 semantic findings are advisory and do not authorize content
   edits.** All 173 daf classify with zero SHIFTED, zero
