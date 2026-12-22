@@ -99,6 +99,11 @@ def test_seeds() -> None:
     check(first not in [pth for sd in ka["seeds"] for pth in sd["paths"]], "avoid-path keeps plants off the avoided field")
     check(ka["rngSeed"] > 1 and mc.seed_packet(p, ka["rngSeed"]) == (sa, ka), "avoid-path records a seed that recomputes to the same key")
     check(mc.seed_avoiding(p, 3, [r"."]) is None, "avoid-path gives up when every plant is avoided")
+    swap = lambda pairs: {"kind": "coherent-name-swap", "edits": [{"path": f"sugyot[0].steps[{i}].text", "before": x, "after": y} for i, (x, y) in enumerate(pairs)]}  # noqa: E731
+    order = ("Rav and Shmuel disagree.", "Shmuel and Rav disagree.")
+    check(mc.hollow_name_swap(swap([order, order, ("Rav permits.", "Shmuel permits.")])), "a swap that mostly reorders a pair of names is hollow")
+    check(not mc.hollow_name_swap(swap([order, ("Rav permits.", "Shmuel permits.")])), "a swap that changes who says what in half its fields is kept")
+    check(not mc.hollow_name_swap(dict(swap([order]), kind="coherent-number")), "only name swaps are tested")
     # A page whose finalRuling is null (10b, 2026-12-16): the key must record
     # the field as it is, or the record rejects the review as "not planted".
     pn = packet()
@@ -296,6 +301,18 @@ def test_lints() -> None:
     check("catchword-breaks-off" not in {h["rule"] for h in cl.lint_daf("2a", rec)}, "an open previous Rashi line is not flagged")
     check(cl.lint_daf("2a", {"rashiLines": [{"he": "x", "en": "as written (Leviticus 15:24) there"}], "sugyot": []})[0]["rule"] == "rashi-unbracketed-verse", "unbracketed verse number")
     check(cl.lint_daf("2a", {"rashiLines": [{"he": "x", "en": "as written [Leviticus 15:24] there"}], "sugyot": []}) == [], "bracketed verse number is allowed")
+    printed = "כדתנן (תמיד פ\"ו משנה א)"
+    check(cl.lint_daf("2a", {"rashiLines": [{"he": printed, "en": "as we learned (Mishnah Tamid 6:1)"}], "sugyot": []}) == [],
+          "a chapter and mishnah that Rashi's own line prints is a translation, not an added number")
+    for en in ("as we learned (Mishnah Tamid 6:2)", "as we learned (Mishnah Tamid 6:1), as written (Numbers 8:3)"):
+        check(len(cl.lint_daf("2a", {"rashiLines": [{"he": printed, "en": en}], "sugyot": []})) == 1, "any other number is still flagged")
+    check(len(cl.lint_daf("2a", {"rashiLines": [{"he": "(במדבר ח)", "en": "(Numbers 8:2)"}], "sugyot": []})) == 1,
+          "a verse number added to a printed chapter is still flagged")
+    # Chapter and mishna both printed in the Hebrew: translated, not added (Yoma 41b Rashi 68, 58a Rashi 24).
+    for he, en in (('במסכת פרה (פ"ג משנה יא) תנן', "in tractate Parah (3:11)"), ('(פרה פ"ו מ"ג) המקדש', "(Parah 6:3): if one")):
+        check(cl.lint_daf("2a", {"rashiLines": [{"he": he, "en": en}], "sugyot": []}) == [], "a printed Mishnah reference needs no brackets")
+    for he, en in (('במסכת פרה (פ"ג משנה יא) תנן', "in tractate Parah (3:12)"), ("(נחמיה ג) :", "(Nehemiah 3:8)"), ('במסכת פרה (פ"ג) תנן', "in Parah (3:11)")):
+        check(len(cl.lint_daf("2a", {"rashiLines": [{"he": he, "en": en}], "sugyot": []})) == 1, "a number the Hebrew does not print is still flagged")
 
 
 def test_live_smoke() -> None:
@@ -465,6 +482,17 @@ def test_selfcheck_paths() -> None:
     check(rs.path_problems(p, zero_based), "a Rashi path counted from 0 instead of by n is caught by its quote")
     missing = {"findings": [{"id": "F1", "layer": "writeup", "paths": ["sugyot[3].display.whats"], "quote": "anything at all"}]}
     check(rs.path_problems(p, missing), "a path that does not exist is caught")
+    seg = p["segments"][0]
+    seg["enShown"] = "<b>Rav</b> Ashi <b>said:</b> It is forbidden to wash in it."
+    own = lambda q: rs.owner_quote_problem(p, {"layer": "segmentEn", "paths": [f"segments[{seg['id']}].en"], "quote": q})  # noqa: E731
+    check(own("Rav Ashi said: It is") is None, "an unbroken quote of the shown English passes")
+    check(own("Ashi") and own("Rav Ashi ... to wash in it"), "a short or broken quote of the shown English is sent back")
+    p["writeup"]["summary"] += " It is forbidden to wash in it."
+    check(own("It is forbidden to wash in it"), "a quote that also stands in the write-up is sent back")
+    eng = {"id": "F1", "layer": "segmentEn", "severity": "S3", "paths": ["segments[l01].en"], "hebrew": {"src": "s", "lines": "l01", "quote": "x"}}
+    check(rs.segment_hebrew_problem(eng) is None, "a Sefaria English finding with its own segment's Hebrew passes")
+    for heb in ({"src": "r", "lines": "3", "quote": "x"}, {"src": "s", "lines": "l02", "quote": "x"}, {"src": "g", "lines": "1", "quote": "x"}, None):
+        check(rs.segment_hebrew_problem({**eng, "hebrew": heb}), f"a Sefaria English finding quoting other Hebrew is sent back ({heb})")
     key = {"seeds": [{"id": "SEED-01", "kind": "speaker-swap", "severity": "S1", "paths": ["sugyot[0].argumentFlow[1].speaker"]}]}
     found = {"findings": [{"id": "F1", "severity": "S1", "paths": ["writeup.sugyot[0].authored.argumentFlow[1].speaker"]}]}
     check(mc.score_seeds(key, found)["caught"] == 1, "a catch written with the packet's own nesting is scored")

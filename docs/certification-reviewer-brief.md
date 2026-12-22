@@ -82,7 +82,9 @@ Rules of independence:
    (Rav and Rabbi are different people), bold words the Hebrew does not
    have (bold marks the translated words), a verse cited by the wrong
    chapter or verse number (look the verse up; a phrase can sit in the verse
-   before), and an added gloss that contradicts the Hebrew or Rashi. These
+   before), and an added gloss that contradicts the Hebrew or Rashi. For each
+   one quote a phrase of at least three words of that English (not a single
+   name), and take the Hebrew quote from the same segment (`src` "s"). These
    were all real errors in Sefaria's English (Yoma 11a to 15b,
    `docs/sefaria-english-corrections.md`).
 7. Give every finding a severity from the standard (S1, S2, S3), using the
@@ -130,6 +132,10 @@ Rules for the file:
   Hebrew that is not on the cited lines). It checks form only; it never
   tells you whether a finding is right. A file with form problems can void
   your review.
+- For a finding on the shown Sefaria English (`segmentEn`), `quote` is one
+  unbroken piece of that English, 8 characters or more, without "...", that
+  stands nowhere in the write-up or the Rashi English. Add the words around it
+  when the wrong part is short.
 - Quote the words you object to in `quote`, exactly as they stand at your
   paths. If a path also holds an error you think was planted, still report
   any real error you see there as its own finding with its own quote: every
@@ -153,6 +159,10 @@ Rules for the file:
   of four letters or more, or the whole text of the one line cited when that
   line is a single short word, such as a page-end catchword). A finding whose
   quote is not on the page is discarded.
+- A `segmentEn` finding, S3 included, quotes its own segment on both sides:
+  `quote` is copied from that segment's shown English and `hebrew` is
+  `{"src": "s", "lines": "<that segment id>", "quote": ...}`. When Rashi or
+  another line is what proves it wrong, say so in `problem`.
 - Do not report something only because you remember a different reading from
   another edition or commentary. If you cannot show it on the page, put it
   in `notChecked`.

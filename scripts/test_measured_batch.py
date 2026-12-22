@@ -80,7 +80,27 @@ def main() -> int:
     check(refused(batch_of(a, {k: v for k, v in b.items() if k != "sugyaIds"}), "sugyaIds"), "a page without topics is refused")
     check(refused(batch_of(a, dict(b, type="measured-batch")), "unsupported"), "a batch inside a batch is refused")
     check(refused(batch_of(dict(a, catchwordRow={}), dict(b, segmentPlacement={})), "source store"),
-          "two pages that change the source store are refused")
+          "a catchword row next to another page that changes the source store is refused")
+    check(refused(batch_of(dict(a, sugyaStructure={}), dict(b, segmentPlacement={})), "source store"), "so is a topic change")
+    check(refused(batch_of(dict(a, segmentPlacement={}, sugyaStructure={}), dict(b, segmentPlacement={})), "source store"),
+          "and a page that mixes both")
+    check(load(batch_of(dict(a, segmentPlacement={}), dict(b, segmentPlacement={})))[0], "two placement pages may share a batch")
+
+    print("several placement pages in one batch")
+    def store(l1: int, l2: int, l3: int, he: str = "x") -> str:
+        block = '  "{}": {{\n          {{ kind: "gemara", he: "{}",\n          vilna_line: {}, en: "e" }},\n  }},\n'.format
+        return "const X = {\n" + block("1a", he, l1) + block("1b", "y", l2) + block("2a", "z", l3) + "};\n"
+
+    def placed(old: str, new: str, daf: str, others: list) -> list:
+        return scope.segment_placement_errors(scope.with_blocks_from(old, new, others), new, daf)
+
+    base_store = store(1, 5, 7)
+    check(not placed(base_store, store(2, 5, 8), "1a", ["2a"]) and not placed(base_store, store(2, 5, 8), "2a", ["1a"]),
+          "each of two declared placements passes")
+    check(has(placed(base_store, store(2, 5, 8), "1a", []), "outside the 1a block"), "an undeclared second page fails")
+    check(has(placed(base_store, store(2, 6, 8), "1a", ["2a"]), "outside the 1a block"), "a third page nobody declared fails")
+    check(has(placed(base_store, store(2, 5, 8, "w"), "1a", ["2a"]), "segment text"), "a changed letter fails on its own page")
+    check(not placed(base_store, store(2, 5, 8, "w"), "2a", ["1a"]), "and is reported there, not on the other page")
 
     other = unmeasured or "99a"
 
@@ -140,6 +160,51 @@ def main() -> int:
     for doc in (a, batch_of(a, b), batch_of(a, dict(b, module="kiddushin")), {"type": "measured-batch", "pages": "x"}, None):
         check(rashi.semantic_pages(doc) == scope.page_manifests(doc), f"same page list for {str(doc)[:60]}")
 
+    print("files that follow a renamed line id")
+    renames = {"yoma-081a-l48a": "yoma-081a-l48"}
+    corr = "modules/yoma/assets/en_corrections.json"
+    moving = {"changes": ["x"], "approval": "x", "lineIdRenames": renames}
+    check(scope.path_allowed(corr, a, moving, None), "a declared rename may touch the English corrections")
+    check(not scope.path_allowed(corr, a, None, None), "a page with no placement change may not")
+    check(not scope.path_allowed(corr, a, dict(moving, lineIdRenames={}), None), "nor one that renames no line")
+    before = {"corrections": [{"lineId": "yoma-081a-l48a", "en": "one"}, {"lineId": "yoma-081a-l48b", "en": "two"}]}
+    after = scope._apply_renames(before, renames)
+    check(after["corrections"] == [{"lineId": "yoma-081a-l48", "en": "one"}, before["corrections"][1]], "only the renamed id moves", after)
+    keep_root, keep_json, keep_run = scope.ROOT, scope.git_json, scope.run
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            scope.ROOT = Path(tmp)
+            for rel, text in ((corr, ""), ("modules/yoma/source_store.js", "x")):
+                (Path(tmp) / rel).parent.mkdir(parents=True, exist_ok=True)
+                (Path(tmp) / rel).write_text(text, encoding="utf-8")
+            scope.git_json = lambda ref, path: copy.deepcopy(before) if path == corr else None
+            files_now = [corr, "modules/yoma/source_store.js"]
+            for text, bad in ((after, False), (dict(after, corrections=[dict(after["corrections"][0], en="uno"), after["corrections"][1]]), True),
+                              (dict(after, corrections=after["corrections"][:1]), True)):
+                (Path(tmp) / corr).write_text(json.dumps(text), encoding="utf-8")
+                got = has(scope.page_errors("HEAD", files_now, a, moving, None), "en_corrections.json: changed beyond")
+                check(got == bad, "a correction whose English changed or that vanished fails" if bad else "the pure rename passes", got)
+        finally:
+            scope.ROOT, scope.git_json, scope.run = keep_root, keep_json, keep_run
+
+    print("placement in a work folder")
+    keep_root = measured_pr.ROOT
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            measured_pr.ROOT = Path(tmp)
+            store = lambda n1, n2, other: f'const X = {{\n  "1a": {{\n    vilna_line: {other},\n  }},\n  "1b": {{\n    vilna_line: {n1},\n  }},\n  "2a": {{\n    vilna_line: {n2},\n  }},\n}};\n'  # noqa: E731
+            dest = Path(tmp) / "modules/yoma/source_store.js"
+            dest.parent.mkdir(parents=True)
+            dest.write_text(store(1, 5, 7), encoding="utf-8")
+            src = Path(tmp) / "mine.js"
+            src.write_text(store(3, 9, 9), encoding="utf-8")
+            measured_pr.apply_placement(src, "yoma", "1b", {})
+            check(dest.read_text(encoding="utf-8") == store(3, 5, 7), "only this daf's block is taken from the folder", dest.read_text(encoding="utf-8"))
+            measured_pr.apply_placement(src, "yoma", "2a", {})
+            check(dest.read_text(encoding="utf-8") == store(3, 9, 7), "the last daf too, with nothing added at the end", dest.read_text(encoding="utf-8"))
+        finally:
+            measured_pr.ROOT = keep_root
+
     print("known-finding lists")
     keep_root = measured_pr.ROOT
     with tempfile.TemporaryDirectory() as tmp:
@@ -159,6 +224,57 @@ def main() -> int:
             check(left == ["yoma-025b-l10", "yoma-125a-s01"], "only this page's own retired entry goes, and none comes back", left)
         finally:
             measured_pr.ROOT = keep_root
+
+    print("a review whose hand-back was lost")
+    with tempfile.TemporaryDirectory() as tmp:
+        work, ev = Path(tmp) / "work", Path(tmp) / "ev"
+        work.mkdir()
+        ev.mkdir()
+        rid = "mc1-25a-d1"
+        for ext in ("findings.json", "key.json"):
+            (work / f"{rid}.{ext}").write_text("{}", encoding="utf-8")
+        agent = {"agentId": "a" + "1" * 16, "model": "opus"}
+        lost = dict(agent, provenance="not-recorded", provenanceNote="The closing message was lost before it was filed.")
+
+        def filed(who: dict, role: str):
+            try:
+                return measured_pr.file_review(rid, who, role, "fp", work, ev)
+            except (SystemExit, OSError) as exc:
+                return str(exc)
+
+        check(isinstance(filed(agent, "discovery"), str), "a missing hand-back that the plan does not declare stops the build")
+        row = filed(lost, "discovery")
+        check(isinstance(row, dict) and row["provenance"] == "not-recorded" and row["provenanceNote"] == lost["provenanceNote"],
+              "a discovery review may be declared lost, and its row says so", row)
+        check(not (ev / f"{rid}.handback.txt").exists(), "and no hand-back is made up for it")
+        check("final page" in str(filed(lost, "confirmation")), "a review of the final page can never be declared lost")
+        check("provenanceNote" in str(filed(dict(lost, provenanceNote="lost"), "discovery")), "the note must say what happened")
+        (work / f"{rid}.handback.txt").write_text("text", encoding="utf-8")
+        check("is in the folder" in str(filed(lost, "discovery")), "a hand-back that exists cannot be declared lost")
+        row = filed(agent, "confirmation")
+        check(isinstance(row, dict) and "provenance" not in row and (ev / f"{rid}.handback.txt").exists(),
+              "a review with its hand-back is filed as before", row)
+
+    print("escalation evidence")
+    with tempfile.TemporaryDirectory() as tmp:
+        work, ev = Path(tmp) / "work", Path(tmp) / "ev"
+        work.mkdir()
+        ev.mkdir()
+
+        def escalated(esc: dict) -> str:
+            try:
+                measured_pr.file_escalation(esc, work, ev)
+                return ""
+            except SystemExit as exc:
+                return str(exc)
+
+        esc = {"adjudicatorId": "mc1-25a-x1", "file": "mc1-25a-x1.json"}
+        (work / "mc1-25a-x1.json").write_text("{}", encoding="utf-8")
+        check("handback" in escalated(esc), "an escalation without its hand-back stops the build")
+        (work / "mc1-25a-x1.handback.txt").write_text("text", encoding="utf-8")
+        check(escalated(esc) == "" and (ev / "mc1-25a-x1.json").exists() and (ev / "mc1-25a-x1.handback.txt").exists(),
+              "a complete escalation is filed with the evidence")
+        check("must be named" in escalated(dict(esc, file="other.json")), "a file under another name is refused")
 
     print("measured batch tests: " + ("FAILED" if failures else "OK"))
     return 1 if failures else 0

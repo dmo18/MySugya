@@ -42,6 +42,17 @@ written down so every later page and tractate gets the same treatment.
    the current English and the proposed English, and ask them to find their
    own sources and say CONFIRMED or REJECTED. Keep their files (the Yoma run:
    `docs/reports/data/sefaria-english-check-2026-12-17/`). Both must confirm.
+   **A held reading that clashes with the page's own Rashi** (added from Yoma
+   81a to 88a, 2026-12-22). When a recognised commentator holds the reading of
+   the shown English, but the Rashi printed on the same screen says otherwise,
+   the checkers may answer IMPROVE: the old wording is not an error, the new
+   wording is right on every reading they found (or states that Rashi
+   correctly) and removes the clash. Such a line may be corrected only while
+   its page is being measured anyway, and only when neither checker rejects the
+   new wording and each finds it right. The reason must say that the old
+   wording is a held reading, and the approval must give both verdicts. A
+   finished page is not reopened for it: rule it minor and list it as an
+   owner-layer flag.
 3. **Write the ruling** in a dated report under `docs/reports/`, one row per
    candidate: finding, sources, ruling, action.
 
@@ -56,7 +67,7 @@ errors on the owner's to-do list.
    docs-tooling pull request (`withdrawn: {date, reason}`), because the shown
    English is part of the measured page and a correction would make the
    record `STALE`. Several pages may be withdrawn in one pull request.
-2. One `english-correction` pull request, for up to 20 daf at once: for each
+2. One `english-correction` pull request, for up to 120 daf at once: for each
    error add the entry to
    `modules/<id>/assets/en_corrections.json` (lineId, Sefaria's exact
    English, corrected English, reason, the sources, approval), rebuild,

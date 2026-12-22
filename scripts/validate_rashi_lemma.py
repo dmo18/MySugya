@@ -15,6 +15,8 @@ Method, per daf, on the shipped learning_data.js read through Node:
   4. Words are compared letters only, without vowels and without the letters
      vav and yod (the print and the vocalized text spell them differently).
      Words with an abbreviation mark are skipped.
+  5. A single last word linked to the last Gemara line is the page-end
+     catchword (standard P1, P14), not a comment, and is not checked.
 
 Result for each comment:
   linked     the lemma is in the linked Gemara
@@ -147,6 +149,14 @@ def check(module: str, days: list) -> tuple[list, dict]:
                 continue
             phrase = " " + " ".join(lemma) + " "
             if len(phrase.replace(" ", "")) < 3:
+                stats["unmatched"] += 1
+                continue
+            if entry == len(rashi) - 1 and len(rashi[entry]["he"].split()) == 1 \
+                    and ":" not in rashi[entry]["he"] and lines[-1]["id"] in links:
+                # The page-end catchword (standard P1, P14): the next amud's first
+                # word, not a comment. It belongs under the last Gemara line, so
+                # the same word standing elsewhere on the daf is no finding
+                # (Yoma 63b). A catchword linked anywhere else is still checked.
                 stats["unmatched"] += 1
                 continue
             idx = sorted(pos[x] for x in links)

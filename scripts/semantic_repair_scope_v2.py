@@ -44,6 +44,17 @@ RASHI_INVENTORY = "docs/reports/data/rashi-translation-quality-inventory.json"
 # a line id, so the cohort must follow, by the declared renames and nothing else.
 RASHI_PILOT_COHORT = "docs/reports/data/rashi-pilot-cohort.json"
 RENAME_FOLLOWERS = (RASHI_INVENTORY, RASHI_PILOT_COHORT)
+
+
+def rename_followers(module: str) -> tuple[str, ...]:
+    """Every file that stores Gemara line ids and must follow a declared rename.
+
+    The English corrections name their line by id and the build refuses an id
+    that is not on the page, so without this a page whose corrected line is
+    renumbered has no legal path (Yoma 81a, 2026-12-22)."""
+    return (*RENAME_FOLLOWERS, f"modules/{module}/assets/en_corrections.json")
+
+
 _DAF_HEADER_RE = re.compile(r'^  "(\d+[ab])": \{\s*$')
 _VILNA_LINE_RE = re.compile(r"\bvilna_line\s*:\s*\d+")
 
@@ -251,6 +262,22 @@ def _segment_and_skeleton(block: list[str]) -> tuple[list[str], list[str]]:
     return segments, skeleton
 
 
+def with_blocks_from(old_text: str | None, new_text: str, dafs: Any) -> str | None:
+    """The base's source store with the blocks of `dafs` as they are now.
+
+    In a batch several pages may each carry a placement change. Every one of
+    them proves its own block letter for letter, so when one page is checked
+    the blocks of the others are taken as they are now; what then still
+    differs outside its own block is a change nobody declared."""
+    for daf in dafs:
+        old = _split_source_store(old_text, daf) if old_text is not None else None
+        new = _split_source_store(new_text, daf)
+        if old is None or new is None:
+            return old_text  # the page's own check reports it
+        old_text = "\n".join([*([old[0]] if old[0] else []), *new[1], *([old[2]] if old[2] else [])])
+    return old_text
+
+
 def segment_placement_errors(old_text: str | None, new_text: str, daf: str) -> list[str]:
     """Prove a source store change is placement only, on one daf."""
     if old_text is None:
@@ -380,9 +407,10 @@ def load_manifests(path: Path) -> tuple[bool, list[Dict[str, Any]]]:
     if len(set(dafs)) != len(dafs):
         raise ValueError("a daf may appear only once in a measured batch")
     moving = [p["daf"] for p in pages if any(b in p for b in SOURCE_BLOCKS)]
-    if len(moving) > 1:
-        raise ValueError(f"only one page of a batch may change the source store, found {moving}; "
-                         "the letter-for-letter proof compares everything outside one daf")
+    placed = [p["daf"] for p in pages if "segmentPlacement" in p and "catchwordRow" not in p and "sugyaStructure" not in p]
+    if len(moving) > 1 and moving != placed:
+        raise ValueError(f"only one page of a batch may change the source store by a catchword row or a topic change, "
+                         f"found {moving}; several pages may do so only when each is a segmentPlacement")
     return True, pages
 
 
@@ -462,13 +490,14 @@ def path_allowed(path: str, manifest: Dict[str, Any], placement: Dict[str, Any] 
         or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
         or (path == f"modules/{module}/source_store.js" and placement is not None)
         or (path == f"modules/{module}/source_store.js" and structure is not None)
-        or (path in RENAME_FOLLOWERS and placement is not None and placement["lineIdRenames"])
+        or (path in rename_followers(module) and placement is not None and placement["lineIdRenames"])
     )
 
 
 def page_errors(base: str, files: list[str], manifest: Dict[str, Any], placement: Dict[str, Any] | None,
-                structure: Dict[str, Any] | None) -> list[str]:
-    """Every rule for one page. Which files the pull request may touch at all
+                structure: Dict[str, Any] | None, placements: Dict[str, Dict[str, Any]] | None = None) -> list[str]:
+    """Every rule for one page. `placements` holds the placement change of
+    every page of a batch that has one, by daf. Which files the pull request may touch at all
     is checked separately (path_allowed), because in a batch that depends on
     all its pages."""
     module = manifest["module"]
@@ -503,14 +532,17 @@ def page_errors(base: str, files: list[str], manifest: Dict[str, Any], placement
         else:
             old_store = run("git", "show", f"{base}:{source_store}")
             new_store = (ROOT / source_store).read_text(encoding="utf-8")
+            others = [d for d in placements or {} if d != daf]
             errors.extend(segment_placement_errors(
-                old_store.stdout if old_store.returncode == 0 else None, new_store, daf))
-        for follower in RENAME_FOLLOWERS:
+                with_blocks_from(old_store.stdout if old_store.returncode == 0 else None, new_store, others),
+                new_store, daf))
+        renames = {k: v for p in [placement, *(placements or {}).values()] for k, v in p["lineIdRenames"].items()}
+        for follower in rename_followers(module):
             if follower not in files:
                 continue
             old_doc = git_json(base, follower)
             new_doc = json.loads((ROOT / follower).read_text(encoding="utf-8"))
-            if _apply_renames(old_doc, placement["lineIdRenames"]) != new_doc:
+            if _apply_renames(old_doc, renames) != new_doc:
                 errors.append(f"{follower}: changed beyond the declared line id renames")
     if structure is not None:
         if source_store not in files:
@@ -691,14 +723,15 @@ def main() -> None:
     if is_batch:
         errors.extend(batch_errors(args.base, files, manifests))
     failed = [("batch" if is_batch else manifests[0]["daf"], errors)]
-    source_page = next((m["daf"] for m in manifests if any(b in m for b in SOURCE_BLOCKS)), None)
+    source_pages = {m["daf"] for m in manifests if any(b in m for b in SOURCE_BLOCKS)}
+    placements = {m["daf"]: p for m, p, _ in pages if p is not None}
     for manifest, placement, structure in pages:
-        # The one page that may change the source store proves that change; the
+        # Each page that may change the source store proves its own change; the
         # other pages of the batch are not blamed for it.
         page_files = files
-        if source_page is not None and manifest["daf"] != source_page:
+        if source_pages and manifest["daf"] not in source_pages:
             page_files = [f for f in files if f != f"modules/{manifest['module']}/source_store.js"]
-        failed.append((manifest["daf"], page_errors(args.base, page_files, manifest, placement, structure)))
+        failed.append((manifest["daf"], page_errors(args.base, page_files, manifest, placement, structure, placements)))
 
     if any(items for _, items in failed):
         for name, items in failed:

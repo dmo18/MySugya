@@ -14,7 +14,10 @@ It checks form only, never judgement:
     value at one of its paths (this catches a Rashi path counted from 0
     instead of by n, which on 2026-12-16 voided a review that had found all
     three Rashi plants);
-  * S1 and S2 findings carry Hebrew that is really on the cited lines.
+  * a finding on the shown Sefaria English quotes one unbroken piece of it
+    that stands nowhere in the write-up or the Rashi English;
+  * S1 and S2 findings carry Hebrew that is really on the cited lines;
+  * a segmentEn finding of any severity quotes the Hebrew of its own segment.
 
 The lead runs the same path checks again (`measured_cert.py check-findings`)
 and the authoritative Hebrew check. A form problem is the reviewer's to fix
@@ -135,6 +138,34 @@ def path_problems(packet: Dict[str, Any], findings_doc: Dict[str, Any]) -> List[
     return problems
 
 
+def owner_quote_problem(packet: Dict[str, Any], f: Dict[str, Any]) -> Optional[str]:
+    """The record accepts a finding on Sefaria's English as the owner's layer
+    only when its quote is one unbroken piece of the shown English that is
+    nowhere in the write-up or the Rashi English. On 75b and 78a (2026-12-22)
+    two true flags quoted "The Gemara asks: ... The Gemara explains:" and
+    "Ashi", failed that test, and each page had to be measured again."""
+    if f.get("layer") != "segmentEn":
+        return None
+
+    def plain(text: Any) -> str:
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", str(text or ""))).strip().lower()
+
+    quote = plain(f.get("quote"))
+    shown: List[str] = []
+    for p in f.get("paths") or []:
+        try:
+            shown.extend(plain(v) for v in _strings(resolve(packet, str(p))))
+        except LookupError:
+            return None  # reported by path_problems
+    if len(quote) < 8 or not any(quote in v for v in shown):
+        return ("quote one unbroken piece of the shown English, 8 characters or more, copied exactly "
+                "(no '...'); add the words around it when the wrong part is short")
+    elsewhere = _strings(packet.get("writeup")) + [r.get("en") for r in packet.get("rashi") or [] if isinstance(r, dict)]
+    if any(quote in plain(v) for v in elsewhere):
+        return "the quoted English also stands in the write-up or the Rashi English; quote a longer piece of the segment"
+    return None
+
+
 def hebrew_problem(packet: Dict[str, Any], hebrew: Any) -> Optional[str]:
     if not isinstance(hebrew, dict):
         return "hebrew must be an object {src, lines, quote}"
@@ -164,6 +195,23 @@ def hebrew_problem(packet: Dict[str, Any], hebrew: Any) -> Optional[str]:
     return None
 
 
+def segment_hebrew_problem(f: Dict[str, Any]) -> Optional[str]:
+    """A finding on the shown Sefaria English, S3 included, quotes the Hebrew of
+    its own segment (src "s"). With another line's or Rashi's Hebrew the record
+    cannot place it in the owner's layer, and the page needs another review
+    round (Yoma 51a to 60b, 2026-12-22, seven pages). What another line or
+    Rashi proves belongs in "problem"."""
+    if f.get("layer") != "segmentEn":
+        return None
+    ids = [m.group(1) for m in (re.fullmatch(r"segments\[(.+?)\]\.en", canonical_path(str(p)))
+                                for p in f.get("paths") or []) if m]
+    heb = f.get("hebrew")
+    if isinstance(heb, dict) and heb.get("src") == "s" and heb.get("lines") in ids:
+        return None
+    return ('a finding on the shown Sefaria English quotes the Hebrew of its own segment: '
+            '{"src": "s", "lines": "<that segment id>", "quote": ...}')
+
+
 def main(argv: List[str]) -> int:
     if len(argv) != 3:
         print(__doc__)
@@ -172,10 +220,17 @@ def main(argv: List[str]) -> int:
     doc = json.load(open(argv[2], encoding="utf-8"))
     problems = path_problems(packet, doc)
     for f in doc.get("findings") or []:
+        if isinstance(f, dict):
+            err = owner_quote_problem(packet, f)
+            if err:
+                problems.append(f"{f.get('id')}: {err}")
         if isinstance(f, dict) and f.get("severity") in ("S1", "S2"):
             err = hebrew_problem(packet, f.get("hebrew"))
             if err:
                 problems.append(f"{f.get('id')}: {err}")
+        err = segment_hebrew_problem(f) if isinstance(f, dict) else None
+        if err:
+            problems.append(f"{f.get('id')}: {err}")
     for p in problems:
         print("FIX:", p)
     print("OK: form checks pass" if not problems else f"{len(problems)} form problem(s); fix them and run again")

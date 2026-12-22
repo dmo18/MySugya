@@ -42,6 +42,9 @@ met - it is no longer gated on any remaining Phase 3 work.
 - [ ] Sefaria refs and talmud.dev cache fetched for every daf
 - [ ] source_store.js populated verbatim (he/en untouched)
 - [ ] raw Rashi line counts recorded per daf (they become gate baselines)
+- [ ] every printed Gemara and Rashi line compared with scans of the Vilna
+      page, and confirmed errors fixed, before any page is measured
+      (`docs/printed-page-check.md`)
 
 ## 2. Schema mapping
 

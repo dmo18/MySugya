@@ -54,6 +54,9 @@ def change_listed(d):
 
 
 case("a listed wrong link moved to another wrong line", change_listed, True)
+# Page-end catchword (standard P1): accepted only under the last Gemara line.
+case("63b: the page-end catchword moved to a line without the word",
+     relink("rashi-yoma-063b-056", "yoma-063b-l10"), True)
 
 if failures:
     print(f"\nFAIL: {failures} case(s)")

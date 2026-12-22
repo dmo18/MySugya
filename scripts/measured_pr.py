@@ -19,6 +19,11 @@ Work folder layout (one per amud, WORK/<daf>/), every name fixed:
   <reviewId>.key.json       every reviewer's seed key
   <reviewId>.handback.txt   every verbatim hand-back (reviewers, ledger
                             auditors and independent adjudicators)
+                            A discovery review whose hand-back was lost has
+                            none: its entry in plan.agents then carries
+                            "provenance": "not-recorded" and a
+                            "provenanceNote" that says what happened. Never
+                            reconstruct one.
   <reviewId>.ledger.json    every ledger audit, lead rulings filled in
   <adjudicatorId>.rulings.json  each independent adjudicator's rulings file
                             ({rulings: {reviewId: {findingId: ruling}},
@@ -28,7 +33,9 @@ Work folder layout (one per amud, WORK/<daf>/), every name fixed:
                             is (for example verification/<module>/structure_exceptions.json
                             when a repair removes a listed finding; only the
                             removals about this daf are applied, so the copy
-                            may be older than main)
+                            may be older than main). With a "placement" block
+                            in the plan, source_store.js here gives only this
+                            daf's block; the rest stays as on the base
   mc1-<daf>-x<n>.*          escalation or cap-ruling files, copied to the evidence
 
 PLAN (plan.json):
@@ -49,6 +56,15 @@ PLAN (plan.json):
 The last version is the final page; its reviews are recorded as
 confirmation reviews, all earlier ones as discovery reviews. A version's
 candidateFingerprint is read from its ledger when it has one.
+
+A page whose printed line labels or display breaks change (owner approval per
+page, docs/operator-recipes.md) adds to plan.json:
+
+  "placement": {"approval": "<owner decision, where and when>",
+                "changes": ["<each change in words>"],
+                "lineIdRenames": {"<old line id>": "<new line id>"}}
+
+The renames are then also applied to the other files that store line ids.
 
 Usage:
 
@@ -198,6 +214,28 @@ def json_indent(path: Path) -> int:
     return len(m.group(1)) if m else 1
 
 
+def apply_placement(src: Path, module: str, daf: str, placement: dict) -> None:
+    """Take this daf's source store block from the work folder's copy and let
+    every file that stores line ids follow the declared renames. The scope
+    check then proves that no letter and no other daf changed."""
+    import semantic_repair_scope_v2 as scope
+    dest = ROOT / "modules" / module / "source_store.js"
+    old = scope._split_source_store(dest.read_text(encoding="utf-8"), daf)
+    new = scope._split_source_store(src.read_text(encoding="utf-8"), daf)
+    if old is None or new is None:
+        raise SystemExit(f"cannot find the {daf} block in the source store")
+    dest.write_text("\n".join([old[0], *new[1], *([old[2]] if old[2] else [])]), encoding="utf-8")
+    renames = placement.get("lineIdRenames") or {}
+    for follower in scope.rename_followers(module):
+        path = ROOT / follower
+        if not renames or not path.exists():
+            continue
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        moved = scope._apply_renames(doc, renames)
+        if moved != doc:
+            write_json(path, moved, json_indent(path))
+
+
 def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | None = None) -> None:
     daf = plan["daf"]
     agents = plan["agents"]
@@ -211,11 +249,25 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
     write_json(tmp / "first.json", {"reviewId": first, "summary": (
         f"First source-first pass under the measured process. Blind reviewer {first} ({agents[first]['model']})"
         + (f" and {', '.join(f'{r} ({agents[r]['model']})' for r in others)}" if others else "")
-        + " read the Hebrew first from seeded packets of the page as found; agent ids and verbatim hand-backs are"
-        " kept in the assurance record evidence. The page needs repair: see the lead's and the independent"
+        + " read the Hebrew first from seeded packets of the page as found; agent ids, findings and "
+        + ("a note on their lost hand-backs" if agents[first].get("provenance") == "not-recorded" else "verbatim hand-backs")
+        + " are kept in the assurance record evidence. The page needs repair: see the lead's and the independent"
         " adjudicators' rulings in that evidence. Every topic is re-reviewed.")})
     cand = json.loads((work / "candidate.learning.json").read_text(encoding="utf-8"))
     same = unchanged_topics(module, daf, doc, cand, work, plan)
+    import semantic_repair_scope_v2 as scope
+    source_store = f"modules/{module}/source_store.js"
+    placement = plan.get("placement") or {}
+    renames = placement.get("lineIdRenames") or {}
+    placement_args = []
+    if placement:
+        if not (work / "files" / source_store).is_file():
+            raise SystemExit(f"the plan declares a placement change but files/{source_store} is missing")
+        for change in placement["changes"]:
+            placement_args += ["--placement-change", change]
+        for old_id, new_id in renames.items():
+            placement_args += ["--rename-line-id", f"{old_id}={new_id}"]
+        placement_args += ["--authorize", scope.SEGMENT_PLACEMENT_AUTHORIZATION, "--approval", placement["approval"]]
     write_json(tmp / "first-verified.json", {"reviewId": first, "summary": (
         f"First source-first pass under the measured process. Blind reviewer {first} ({agents[first]['model']})"
         " read the Hebrew first from a seeded packet of the page as found. No S1 or S2 was confirmed on this topic"
@@ -225,7 +277,7 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
         sh("python3", "scripts/semantic_review_state.py", "first", "--module", module, "--sugya", s, "--review-id", first,
            "--reviewer-context-id", agents[first]["agentId"], "--verdict", verdict, "--evidence-file", str(tmp / evidence))
     sh("python3", "scripts/make_semantic_repair_manifest.py", "--module", module, "--daf", daf, "--type", "semantic-daf-certify" if same == set(sids) else "semantic-daf-repair",
-       "--review-id", first, "--all-sugyot", "--out", ".semantic-repair-manifest.json")
+       "--review-id", first, "--all-sugyot", *placement_args, "--out", ".semantic-repair-manifest.json")
     if batch_pages is not None:
         # The manifest on the branch always names every page built so far, so
         # the pre-commit scope check passes on each commit of the batch.
@@ -236,7 +288,7 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
     registry = ROOT / "docs" / "reports" / "data" / f"{module}-semantic-certifications.json"
     commit(f"{TITLE} {daf}: first pass on the page as found ({first})", (registry,))
 
-    if cand.get("rashiTranslations") != doc.get("rashiTranslations"):
+    if cand.get("rashiTranslations") != scope._apply_renames(doc.get("rashiTranslations"), renames):
         raise SystemExit("candidate Rashi English differs from main: land it first in a rashi-translation-review PR")
     write_json(learning, cand, json_indent(learning))
     extra = work / "files"
@@ -248,6 +300,8 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
                     raise SystemExit(f"files/{rel} is not a tracked file; the write-up PR only changes existing files")
                 if KNOWN_FINDING_LIST.match(rel):
                     apply_known_finding_removals(f, rel, daf)
+                elif placement and rel == source_store:
+                    apply_placement(f, module, daf, placement)
                 else:
                     shutil.copy(f, ROOT / rel)
     sh("npm", "run", "-s", f"build:{module}")
@@ -284,6 +338,42 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
         print(sh("python3", "scripts/semantic_repair_scope_v2.py", "--base", base))
 
 
+def file_review(rid: str, agent: dict, role: str, fp: str, work: Path, ev: Path) -> dict:
+    """Copy one blind review's evidence and return its row of the record.
+
+    A discovery review whose hand-back was lost is filed without it, and its
+    row says so ("provenance": "not-recorded" and a note that the record
+    keeps). A review of the final page is never filed that way."""
+    lost = agent.get("provenance") == "not-recorded"
+    if lost and role != "discovery":
+        raise SystemExit(f"{rid}: a review of the final page needs its hand-back; not-recorded is for discovery reviews only")
+    if lost and len(str(agent.get("provenanceNote") or "").strip()) < 30:
+        raise SystemExit(f"{rid}: a lost hand-back needs a provenanceNote that says what happened")
+    if lost and (work / f"{rid}.handback.txt").exists():
+        raise SystemExit(f"{rid}: marked not-recorded, but its hand-back is in the folder")
+    for ext in ("findings.json", "key.json") + (() if lost else ("handback.txt",)):
+        shutil.copy(work / f"{rid}.{ext}", ev / f"{rid}.{ext}")
+    row = {"reviewId": rid, "contextId": agent["agentId"], "agentId": agent["agentId"],
+           "reviewerModel": agent["model"], "role": role, "candidateFingerprint": fp}
+    if lost:
+        row.update(provenance="not-recorded", provenanceNote=agent["provenanceNote"])
+    return row
+
+
+def file_escalation(esc: dict, work: Path, ev: Path) -> None:
+    """Copy the escalation adjudicator's file and hand-back into the evidence.
+
+    A page past the version limit names them in plan.meta.escalation;
+    measured_cert.py validate judges whether they are enough (83b, 2026-12-22)."""
+    aid = esc["adjudicatorId"]
+    if esc.get("file") != f"{aid}.json":
+        raise SystemExit(f"escalation file must be named {aid}.json")
+    for name in (f"{aid}.json", f"{aid}.handback.txt"):
+        if not (work / name).exists():
+            raise SystemExit(f"escalation evidence {name} is not in the work folder")
+        shutil.copy(work / name, ev / name)
+
+
 def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) -> None:
     daf = plan["daf"]
     agents = plan["agents"]
@@ -309,10 +399,7 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
             raise SystemExit(f"version {v['packet']}: no candidateFingerprint and no ledger to read it from")
         role = "confirmation" if vi == len(versions) - 1 else "discovery"
         for rid in v["reviews"]:
-            for ext in ("findings.json", "key.json", "handback.txt"):
-                shutil.copy(work / f"{rid}.{ext}", ev / f"{rid}.{ext}")
-            reviews.append({"reviewId": rid, "contextId": agents[rid]["agentId"], "agentId": agents[rid]["agentId"],
-                            "reviewerModel": agents[rid]["model"], "role": role, "candidateFingerprint": fp})
+            reviews.append(file_review(rid, agents[rid], role, fp, work, ev))
         for lid in v.get("ledgers") or []:
             reviews.append({"reviewId": lid, "contextId": agents[lid]["agentId"], "agentId": agents[lid]["agentId"],
                             "reviewerModel": agents[lid]["model"], "role": "ledger", "candidateFingerprint": fp})
@@ -342,6 +429,9 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
     for f in sorted(work.glob(f"mc1-{daf}-x*")):
         shutil.copy(f, ev / f.name)
     write_json(ev / "independent-rulings.json", {"module": module, "daf": daf, "adjudications": ind})
+    esc = (plan.get("meta") or {}).get("escalation")
+    if esc:
+        file_escalation(esc, work, ev)
     meta = {"reviews": reviews}
     meta.update(plan.get("meta") or {})
     tmp = work / "_pr"

@@ -143,7 +143,7 @@ def gemara_ids(daf):
     for i, (d, s) in enumerate(starts):
         if d == daf:
             e = starts[i + 1][1] if i + 1 < len(starts) else len(text)
-            return re.findall(r'id:\s*"(yoma-[0-9]+[ab]-l[0-9]+[ab]?)",\s*kind:\s*"gemara"',
+            return re.findall(r'id:\s*"(yoma-[0-9]+[ab]-l[0-9]+[a-z]?)",\s*kind:\s*"gemara"',
                               text[s:e])
     return []
 

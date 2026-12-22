@@ -1,4 +1,4 @@
-/* global DAF_CONTENT, TRACTATE_META */
+/* global DAF_CONTENT, DAF_INDEX, TRACTATE_META */
 import { test, expect } from '@playwright/test';
 
 // Feature checks for the daf reader: each test covers one feature the app
@@ -226,6 +226,40 @@ test.describe('Vilna layout', () => {
     }
     return [...rows].sort((a, b) => a - b);
   };
+
+  test('every line of a long Mishnah is labelled Mishnah, also across the foot of a page', async ({ page }) => {
+    // Segments after the heading's own segment used to be labelled Gemara.
+    const expected = {
+      '53b': { 'yoma-053b-l33': 'Mishnah', 'yoma-053b-l40': 'Mishnah', 'yoma-053b-l43': 'Gemara' },
+      '58b': { 'yoma-058b-l04': 'Mishnah', 'yoma-058b-l05': 'Mishnah', 'yoma-058b-l09': 'Gemara' },
+      '67a': { 'yoma-067a-l01': 'Mishnah', 'yoma-067a-l05': 'Mishnah' },
+      '2a': { 'yoma-002a-l01': 'Mishnah', 'yoma-002a-l04': 'Mishnah' },
+    };
+    for (const [daf, lines] of Object.entries(expected)) {
+      await page.goto(DAF(daf));
+      for (const [id, label] of Object.entries(lines)) {
+        await expect(page.locator(`.line[data-gemara-line-id="${id}"] .line-tag`).first()).toContainText(label);
+      }
+    }
+    // On every page of the tractate, no line between a Mishnah heading and the
+    // next Gemara heading carries any other label.
+    const wrong = await page.evaluate(() => {
+      const bare = h => h.replace(/<[^>]+>/g, '').replace(/[\u0591-\u05C7]/g, '').trim();
+      let inMishnah = null;
+      const bad = [];
+      for (const d of DAF_INDEX) {
+        for (const s of ((DAF_CONTENT[d.id] || {}).sugyot || [])) {
+          for (const l of (s.lines || []).filter(Boolean)) {
+            if (/^מתני[׳'’]/.test(bare(l.he))) inMishnah = true; // not מתניתין, a Gemara word
+            if (/^גמ[׳'’]/.test(bare(l.he))) inMishnah = false;
+            if (inMishnah !== null && (l.kind === 'mishna') !== inMishnah) bad.push(l.id);
+          }
+        }
+      }
+      return bad;
+    });
+    expect(wrong).toEqual([]);
+  });
 
   test('study view labels Mishnah and Gemara and sets whole printed lines to one justified measure', async ({ page }) => {
     const errors = collectPageErrors(page);

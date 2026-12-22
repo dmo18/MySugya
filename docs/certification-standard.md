@@ -247,6 +247,17 @@ added here in the same pull request, and applies to all later pages.
   (2026-12-18) labelled that step "Unnamed on this amud"; under P15 that is
   an S3, logged on 13a and fixed when the page is next opened.
 
+- **P17 Mishnah and Gemara labels.** The app labels every line from the
+  printed headings (`applyPrintedLineKinds` in `app.jsx`): from מתני׳ on a line
+  is Mishnah until גמ׳ opens the Gemara, also across the foot of a page. The
+  stored segment `kind`, which the packet shows, is often "gemara" on the later
+  segments of a long Mishnah (44 lines across Yoma, found 2026-12-22). A stored
+  `kind` that differs from the printed headings does not reach the reader and
+  is S3. A wrong label on the screen, or a write-up that calls Mishnah text
+  Gemara or the reverse, is rated on its own as before (S2 for a wrong layer).
+  Before the app read the headings, the same tag was ruled S3 on 25a and 26b
+  and S2 on 58b.
+
 ## The process for one amud
 
 1. **Mechanical checks first.** `npm run lint:content:yoma` and all existing
@@ -255,7 +266,11 @@ added here in the same pull request, and applies to all later pages.
    (`measured_cert.py packet` then `seed`): everything the reader sees, the
    pointed Hebrew, the Vilna lines, Rashi Hebrew and English, the write-up,
    five lines of the neighbouring amudim, and about ten planted errors it is
-   not told the location of. No certificate state, no earlier review.
+   not told the location of. No certificate state, no earlier review. The reviewer
+   writes its exact closing message to `<reviewId>.handback.txt` before it
+   sends it, and the lead checks that the file exists as soon as the reviewer
+   finishes: on 71a to 80b (2026-12-22) all 40 discovery hand-backs were lost
+   because they were only in the conversation.
 3. **Adjudication.** The lead scores the planted errors
    (`measured_cert.py score`), removes them, and confirms or rejects every
    other finding against the Hebrew. Every reviewer S1 or S2 that is not a
