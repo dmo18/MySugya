@@ -41,12 +41,14 @@ type works only for a module that does not exist on the base branch yet.
 
 ## Notes on Sefaria's text
 
-The Gemara Hebrew and English are Sefaria's, unchanged. Correcting the English needs the owner's
-approval (`docs/sefaria-english-corrections.md`). The blind reviewers raised these:
+The Gemara Hebrew is Sefaria's, unchanged. The English is Sefaria's with one correction the owner
+approved on 2026-12-22, shown as an overlay marked "Corrected" (`assets/en_corrections.json`):
+44b l41, her father "married her off to a man", not "betrothed her"
+(`docs/reports/english-correction-kiddushin-44b.md`). Further corrections follow
+`docs/sefaria-english-corrections.md`. The blind reviewers also raised these, not changed:
 
 | Place | Finding | Weight |
 |---|---|---|
-| 44b l41 | English says her father "betrothed her to a man"; Rashi says he married her off (nisuin), and the ruling depends on that | serious if Rashi is followed |
 | 43b l26 | "in a baraita" for a Hebrew term that cites a mishna | minor |
 | 44a l31 | cites 46b for a mishna clause that is probably on 46a; not confirmed | minor |
 | 42a l32, 44a l17 | bold marks do not match the Hebrew words | minor |
