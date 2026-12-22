@@ -247,6 +247,17 @@ added here in the same pull request, and applies to all later pages.
   (2026-12-18) labelled that step "Unnamed on this amud"; under P15 that is
   an S3, logged on 13a and fixed when the page is next opened.
 
+- **P17 Mishnah and Gemara labels.** The app labels every line from the
+  printed headings (`applyPrintedLineKinds` in `app.jsx`): from מתני׳ on a line
+  is Mishnah until גמ׳ opens the Gemara, also across the foot of a page. The
+  stored segment `kind`, which the packet shows, is often "gemara" on the later
+  segments of a long Mishnah (44 lines across Yoma, found 2026-12-22). A stored
+  `kind` that differs from the printed headings does not reach the reader and
+  is S3. A wrong label on the screen, or a write-up that calls Mishnah text
+  Gemara or the reverse, is rated on its own as before (S2 for a wrong layer).
+  Before the app read the headings, the same tag was ruled S3 on 25a and 26b
+  and S2 on 58b.
+
 ## The process for one amud
 
 1. **Mechanical checks first.** `npm run lint:content:yoma` and all existing

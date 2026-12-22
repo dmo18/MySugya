@@ -159,6 +159,10 @@ Rules for the file:
   of four letters or more, or the whole text of the one line cited when that
   line is a single short word, such as a page-end catchword). A finding whose
   quote is not on the page is discarded.
+- A `segmentEn` finding, S3 included, quotes its own segment on both sides:
+  `quote` is copied from that segment's shown English and `hebrew` is
+  `{"src": "s", "lines": "<that segment id>", "quote": ...}`. When Rashi or
+  another line is what proves it wrong, say so in `problem`.
 - Do not report something only because you remember a different reading from
   another edition or commentary. If you cannot show it on the page, put it
   in `notChecked`.

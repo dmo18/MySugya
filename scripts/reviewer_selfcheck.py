@@ -16,7 +16,8 @@ It checks form only, never judgement:
     three Rashi plants);
   * a finding on the shown Sefaria English quotes one unbroken piece of it
     that stands nowhere in the write-up or the Rashi English;
-  * S1 and S2 findings carry Hebrew that is really on the cited lines.
+  * S1 and S2 findings carry Hebrew that is really on the cited lines;
+  * a segmentEn finding of any severity quotes the Hebrew of its own segment.
 
 The lead runs the same path checks again (`measured_cert.py check-findings`)
 and the authoritative Hebrew check. A form problem is the reviewer's to fix
@@ -194,6 +195,23 @@ def hebrew_problem(packet: Dict[str, Any], hebrew: Any) -> Optional[str]:
     return None
 
 
+def segment_hebrew_problem(f: Dict[str, Any]) -> Optional[str]:
+    """A finding on the shown Sefaria English, S3 included, quotes the Hebrew of
+    its own segment (src "s"). With another line's or Rashi's Hebrew the record
+    cannot place it in the owner's layer, and the page needs another review
+    round (Yoma 51a to 60b, 2026-12-22, seven pages). What another line or
+    Rashi proves belongs in "problem"."""
+    if f.get("layer") != "segmentEn":
+        return None
+    ids = [m.group(1) for m in (re.fullmatch(r"segments\[(.+?)\]\.en", canonical_path(str(p)))
+                                for p in f.get("paths") or []) if m]
+    heb = f.get("hebrew")
+    if isinstance(heb, dict) and heb.get("src") == "s" and heb.get("lines") in ids:
+        return None
+    return ('a finding on the shown Sefaria English quotes the Hebrew of its own segment: '
+            '{"src": "s", "lines": "<that segment id>", "quote": ...}')
+
+
 def main(argv: List[str]) -> int:
     if len(argv) != 3:
         print(__doc__)
@@ -210,6 +228,9 @@ def main(argv: List[str]) -> int:
             err = hebrew_problem(packet, f.get("hebrew"))
             if err:
                 problems.append(f"{f.get('id')}: {err}")
+        err = segment_hebrew_problem(f) if isinstance(f, dict) else None
+        if err:
+            problems.append(f"{f.get('id')}: {err}")
     for p in problems:
         print("FIX:", p)
     print("OK: form checks pass" if not problems else f"{len(problems)} form problem(s); fix them and run again")

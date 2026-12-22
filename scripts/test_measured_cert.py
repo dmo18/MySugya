@@ -489,6 +489,10 @@ def test_selfcheck_paths() -> None:
     check(own("Ashi") and own("Rav Ashi ... to wash in it"), "a short or broken quote of the shown English is sent back")
     p["writeup"]["summary"] += " It is forbidden to wash in it."
     check(own("It is forbidden to wash in it"), "a quote that also stands in the write-up is sent back")
+    eng = {"id": "F1", "layer": "segmentEn", "severity": "S3", "paths": ["segments[l01].en"], "hebrew": {"src": "s", "lines": "l01", "quote": "x"}}
+    check(rs.segment_hebrew_problem(eng) is None, "a Sefaria English finding with its own segment's Hebrew passes")
+    for heb in ({"src": "r", "lines": "3", "quote": "x"}, {"src": "s", "lines": "l02", "quote": "x"}, {"src": "g", "lines": "1", "quote": "x"}, None):
+        check(rs.segment_hebrew_problem({**eng, "hebrew": heb}), f"a Sefaria English finding quoting other Hebrew is sent back ({heb})")
     key = {"seeds": [{"id": "SEED-01", "kind": "speaker-swap", "severity": "S1", "paths": ["sugyot[0].argumentFlow[1].speaker"]}]}
     found = {"findings": [{"id": "F1", "severity": "S1", "paths": ["writeup.sugyot[0].authored.argumentFlow[1].speaker"]}]}
     check(mc.score_seeds(key, found)["caught"] == 1, "a catch written with the packet's own nesting is scored")

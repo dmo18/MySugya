@@ -1253,6 +1253,26 @@ function applyEnCorrections() {
   }
 }
 
+// Mishnah and Gemara labels follow the printed headings: a line from מתני׳ on is
+// Mishnah until גמ׳ opens the Gemara, also across the foot of a page. The stored
+// kind marks only the heading's own line reliably, so a long Mishnah used to read
+// "Gemara" from its second segment on. Applied once at load, before mounting.
+// Lines before the first heading, and any other kind, keep what they carry.
+function applyPrintedLineKinds() {
+  let running = null;
+  const ids = (DAF_INDEX || []).map(d => d.id).filter(id => DAF_CONTENT[id]);
+  for (const id of ids) {
+    for (const sugya of (DAF_CONTENT[id].sugyot || [])) {
+      for (const line of (sugya.lines || [])) {
+        const opening = stripNekudot(stripHtml(line.he || "")).trim();
+        if (/^מתני[׳'’]/.test(opening)) running = "mishna";
+        else if (/^גמ[׳'’]/.test(opening)) running = "gemara";
+        if (running && (line.kind === "mishna" || line.kind === "gemara")) line.kind = running;
+      }
+    }
+  }
+}
+
 // Rulings a source-first audit found unsupported by the sugya's own lines
 // (TRACTATE_META.rulingHolds, built from modules/<id>/assets/ruling_holds.json).
 // A held sugya shows no "Bottom line" until its daf's certification rewrites
@@ -3899,6 +3919,7 @@ function LandingPage() {
       return;
     }
     applyEnCorrections();
+    applyPrintedLineKinds();
     initEnCache();
     initPerekByN();
     const rootEl = ReactDOM.createRoot(document.getElementById("root"));

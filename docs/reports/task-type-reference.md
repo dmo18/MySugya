@@ -115,14 +115,14 @@ Docs, scripts, CI, hooks, and pipeline changes. No module data. bounded-implemen
 
 ## english-correction
 
-Owner-approved correction of the Sefaria English shown for single Gemara lines, as an overlay. Adds or updates entries in modules/<module>/assets/en_corrections.json (lineId, Sefaria's exact English, corrected English, reason, at least 2 outside sources, approval) and the regenerated learning_data.js. source_store.js and every line's en stay verbatim Sefaria; the app shows the correction marked as ours, and the build fails if Sefaria's text for a listed line changes. Up to 80 daf per PR, every correction confirmed on its own. Requires --authorize ownerApprovedEnglishCorrection, issued only after the owner approves the specific correction and 2 blind outside sources confirm it.
+Owner-approved correction of the Sefaria English shown for single Gemara lines, as an overlay. Adds or updates entries in modules/<module>/assets/en_corrections.json (lineId, Sefaria's exact English, corrected English, reason, at least 2 outside sources, approval) and the regenerated learning_data.js. source_store.js and every line's en stay verbatim Sefaria; the app shows the correction marked as ours, and the build fails if Sefaria's text for a listed line changes. Up to 120 daf per PR, every correction confirmed on its own. Requires --authorize ownerApprovedEnglishCorrection, issued only after the owner approves the specific correction and 2 blind outside sources confirm it.
 
 - worker role: bounded-implementation-worker
 - escalation role: project-lead
 - review policy: none
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
-- max batch: 80
+- max batch: 120
 - REQUIRED authorization: ownerApprovedEnglishCorrection (operator-issued; preflight fails without it)
 - allowed files: modules/<module>/assets/en_corrections.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/english-correction-*.md, package.json, package-lock.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - allowlist policy: forbidden; structure policy: forbidden

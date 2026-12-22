@@ -26,7 +26,7 @@ which also lists the defects that are still open.
 | Write-up field on a certified page (hint, quiz, summary, glossary, steps) | Semantic repair PR for that daf: `scripts/make_semantic_repair_manifest.py`, first pass on the unedited file, edit, rebuild, `repaired`, independent second pass, final audit. Shared fields (daf summary, glossary) need `--all-sugyot`. | Full re-review of the touched sugyot |
 | Write-up field on an uncertified page | The same path. There is no cheaper one: the ratchet rejects any changed sugya that is not freshly CERTIFIED in the same PR. | Full certification of that page |
 | Worker types `glossary-edit`, `summary-edit`, `learning-copy-edit`, `quiz-edit`, `display-only-edit`, `gemara-learning`, `structural-repair` | Not usable alone. Preflight refuses them. `audited-sugya-enrichment-repair` hits the same ratchet in CI. Fold the change into the page's certification. | - |
-| Sefaria English line that is wrong | `english-correction` (overlay in `modules/yoma/assets/en_corrections.json`; the stored Sefaria text stays verbatim). Owner approval plus 2 blind outside sources. | Up to 80 daf in one PR (`--range`), one report file per daf. Procedure, sources and the candidate finder: `docs/sefaria-english-corrections.md`. |
+| Sefaria English line that is wrong | `english-correction` (overlay in `modules/yoma/assets/en_corrections.json`; the stored Sefaria text stays verbatim). Owner approval plus 2 blind outside sources. | Up to 120 daf in one PR (`--range`), one report file per daf. Procedure, sources and the candidate finder: `docs/sefaria-english-corrections.md`. |
 | Hebrew source text | `source-correction`, one daf per PR, `--authorize ownerApprovedSourceCorrection`, owner approval per correction plus 2 blind outside sources. Any change to `modules/yoma/source_store.js` now requires a manifest in CI. | One PR per daf |
 | Displayed row breaks in the wrong place (the break inside `he`, no word or label change) | `vilna-line-breaks`, `--authorize ownerApprovedLineBreaks`, no `--range`. Find candidates with `npm run audit:line-breaks:yoma`, confirm every moved break on a scan of the printed page, apply with `python3 scripts/vilna_break_audit.py --module yoma --apply --daf <pages>`, rebuild, and list the confirmations in `docs/reports/vilna-line-breaks-<date>.md`. The scope check runs `scripts/check_line_break_only.py`, which fails on any change other than break positions, so no fingerprint or certificate moves. Not for a segment whose `vilna_line` label is wrong, and not for a page with a MEASURED record unless that page is being re-measured anyway. | Many pages in one PR |
 | Tosafot column for the Vilna page view | `tosafot-layer`, `--authorize ownerApprovedTosafotLayer`, no `--range`. Files under `modules/yoma/assets/tosafot/` are written only by `modules/yoma/scripts/fetch_tosafot.py`; never edit one by hand. Report the word agreement from `validate_tosafot.py --compare <dir of Sefaria responses>`. The layer is text only and outside every fingerprint. | One PR for the tractate |
@@ -305,6 +305,27 @@ suite is not waited for.
 - Old `review: "reviewed"` labels in the data mean nothing. In the
   2026-12-10 outside check the pages carrying that label were the worst.
 - A local test server left on port 4173 is no longer reused by the tests.
+
+## Lessons from 51a to 60b (2026-12-22)
+
+- Do the Rashi grammar sweep and the Sefaria English outside check on the
+  DRAFTS, before the final reviews. Every later change to a Rashi line or a
+  corrected English line costs that page a new version.
+- Fix Rashi placement at the draft stage too, and take the entries it
+  resolves out of `verification/<module>/rashi_lemma_exceptions.json` then.
+- A finding about the shown Sefaria English must quote its own segment in
+  Hebrew and English. Otherwise the record cannot treat it as the owner's
+  layer and the page needs another version. Seven pages lost a round to this;
+  `scripts/reviewer_selfcheck.py` now refuses such a finding at hand-in.
+- An independent adjudicator's ledger ruling is
+  `{"verdict", "severity", "reason"}`, the same form as a finding ruling.
+- Only background and related-topic fields may quote the previous amud in a
+  ledger. Tell the auditor this in the task, or the ledger check fails late.
+- Run `measured_pr.py batch` on the folders as soon as the first page is
+  ruled, not after the last one: it shows record-form problems early.
+- Rulings a script fills in by default must say so in their reason. Never
+  write that a person or the lead checked what was not checked.
+- A session runs at most 32 subagents at once; plan rounds around that.
 
 ## Environment notes for cloud sessions
 
