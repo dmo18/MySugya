@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-21a-c1",
+ "daf": "21a",
+ "pageReading": "L1-2: end of the 20b baraita of sounds that travel the world: some say also Ridya (Rashi 1-5: angel over watering, like a calf, from plowing); the Sages prayed about the soul leaving the body and it was abolished. L3-6: baraita in accord with R. Sheila (rooster): one who sets out before keriat hagever, his blood on his head (Rashi: alone, demons, killed himself); R. Yoshiya until it repeats, some say three times; a medium rooster. L6-14: Rav Yehuda citing Rav: pilgrims stand crowded, bow spaced, extend 11 cubits behind beit hakaporet; Gemara: what does he mean? Even though they extend and stand crowded they bow spaced, one of ten Temple miracles. L14-22: Mishnah (דתנן) of ten miracles, last two in Jerusalem. L22-27: objection, opened in Temple ended in Jerusalem; two more Temple miracles from a baraita (rain, smoke). L27-29: and no more? Rav Shemaya in Kalnevo: shards swallowed; Abaye: crop, feathers, inner altar ash, menorah ash swallowed. L29-30: three disqualifications counted as one, take out two, bring in two; swallowings are two, count as one, short one. L30-32: R. Yehoshua ben Levi: shewbread hot at removal (I Sam 21:7). L32-34: and no more? R. Levi: place of the Ark not in the measure; Rabbenai citing Shmuel: cherubs stood by miracle. L34: outside miracles counted, inside not. L35-36: shewbread is inside? No, outside, as Reish Lakish: 'the pure table' implies it can be impure; cut off; L37 catchword כלי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "היוצא לדרך קודם"
+   },
+   "problem": "The page says nothing about later practice; the sentence adds a claim beyond the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The baraita on the road speaks of keriat hagever in terms of a rooster, one that repeats its call and is of medium size, so the Gemara says it accords with R. Sheila.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "תניא כוותיה דר' שילא"
+   },
+   "problem": "The topic is analytical (which reading the baraita supports); no ruling is stated, and 'the halacha follows' is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On this amud the Mishnah's ten Temple miracles are reached by trading the two Jerusalem miracles for two from a baraita, counting the three disqualifications as one and the swallowings as one, adding the hot shewbread, and counting only outside miracles.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ניסי דבראי קא חשיב"
+   },
+   "problem": "Aggadic counting discussion with no halachic ruling, and the resolution says it is cut off on this amud; a bottom line is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "and The Gemara states who Ridya is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מלאך הממונה"
+   },
+   "problem": "The Gemara does not explain Ridya; the identification as the angel over watering is Rashi's.",
+   "fix": "and Rashi explains who Ridya is."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita: ten miracles in the Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "דתנן עשרה נסים"
+   },
+   "problem": "The list is introduced with דתנן, a Mishnah (Avot 5:5), not a baraita; the step text itself says Mishnah.",
+   "fix": "The Mishnah: ten miracles in the Temple"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "איכא תרתי אחרנייתא"
+   },
+   "problem": "The Mishnah's list ends with two Jerusalem miracles (snake and scorpion; lodging) and the Gemara supplies two other Temple miracles (rain, smoke): תרתי. The topic says three throughout while naming only two.",
+   "fix": "Two Jerusalem miracles; two other Temple miracles from a baraita."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three loaves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אפיק תרי ועייל תרי"
+   },
+   "problem": "The Mishnah lists the two loaves (שתי הלחם); the Gemara says take out two and bring in two, and the swallowings are two (בלועין נמי תרי). The topic says three loaves, take out three and bring in three, and three swallowings.",
+   "fix": "the two loaves; take out two and bring in two; the swallowings are also two."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 Rashi English not the line",
+   "quote": "than the measure needed for a tenth-ephah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "מותו על ראשו מוטל"
+   },
+   "problem": "The English of entries 9 and 48 is exchanged: 9 says 'of his death falls upon his own head, for he has killed'; 48 is about harvesting only a sifted tenth and baking the two loaves before the festival.",
+   "fix": "rashi 9: 'of his death falls upon his own head, for he has killed'; rashi 48: 'than the measure needed for a tenth-ephah, sifted through thirteen sieves; and likewise the two loaves...'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 Rashi English not the line",
+   "quote": "were lifted off the ground. They would bow with ample space -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "צף מרוב העם"
+   },
+   "problem": "The English of entries 12 and 15 is exchanged: 12 says 'floating' from the great multitude they were pressed; 15 says were lifted off the ground. They bow spaced.",
+   "fix": "rashi 12: \"'floating' (tzaf): from the great multitude of the people they were pressed,\"; rashi 15: 'were lifted off the ground. They would bow with ample space -'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 reversed term",
+   "quote": "their absorbed taste becomes permitted as notar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ובליעתן נאסרת משום נותר"
+   },
+   "problem": "נאסרת means becomes forbidden, not permitted; that is why the vessels must be broken.",
+   "fix": "their absorbed taste becomes forbidden as notar"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Rashi Hebrew text against a printed Vilna edition",
+  "Tractate references in Rashi (Ta'anit 24a/25b, Zevachim 93b, Tamid 1:4, Middot 5:1) checked only against the Hebrew line, not the cited works"
+ ]
+}

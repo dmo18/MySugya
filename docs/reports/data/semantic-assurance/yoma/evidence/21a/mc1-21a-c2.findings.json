@@ -1,0 +1,470 @@
+{
+ "reviewId": "mc1-21a-c2",
+ "daf": "21a",
+ "pageReading": "Lines 1-2: some say also Ridya, and the Sages prayed about the soul leaving the body and abolished it. 3-6: baraita like R. Sheila (traveller before keriat hagever, blood on his head; R. Yoshiya until he repeats, some say third; medium rooster). 6-13: Rav Yehuda citing Rav, pilgrims stand crowded, bow spaced, eleven cubits behind Hall of Ark Cover; Gemara explains. 14-22: Mishnah ten miracles; Gemara objects it opened in the Temple and ended in Jerusalem; 22-26 two more Temple miracles from a baraita. 27-29 Rav Shemaya (shards) and Abaye (crop etc.) swallowed; 29-30 three disqualifications as one (take out two, bring in two); swallowings two, lacking one; 30-32 R. Yehoshua ben Levi shewbread. 32-34 R. Levi Ark and Rabbenai citing Shmuel cherubs; answer: outside miracles counted, inside not. 34-36 shewbread is outside, per Reish Lakish 'pure table', cut off at the foot; line 37 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than its Hebrew line (P7)",
+   "quote": "than the measure needed for a tenth-ephah",
+   "problem": "English of entry 9 is the text of entry 48 (tenth-ephah, thirteen sieves); the Hebrew says the guilt of his death rests on his own head, for he killed himself.",
+   "fix": "of his death falls upon his own head, for he has killed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מותו על ראשו מוטל שהוא המית"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than its Hebrew line (P7)",
+   "quote": "of his death falls upon his own head, for he has killed",
+   "problem": "English of entry 48 is the English of entry 9; the Hebrew is about the omer harvest measure and the two loaves.",
+   "fix": "than the measure needed for a tenth-ephah, sifted through thirteen sieves; and likewise the two loaves were baked ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "שיעור של עשרון מנופה בי\"ג נפה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than its Hebrew line (P7)",
+   "quote": "were lifted off the ground. They would bow with ample space",
+   "problem": "English of entry 12 belongs to entry 15; the Hebrew is the explanation of tzefufin (from tzaf, pressed one against another).",
+   "fix": "'floating' (tzaf): from the great multitude of the people they were pressed,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "צף מרוב העם היו נדחקים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than its Hebrew line (P7)",
+   "quote": "floating' (tzaf): from the great multitude of the people they were pressed",
+   "problem": "English of entry 15 belongs to entry 12; the Hebrew says their feet were lifted off the ground and then begins the comment on 'bowing spaced'.",
+   "fix": "were lifted off the ground. They would bow with ample space -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ניטלים מעל הארץ"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English reverses the Hebrew (P7)",
+   "quote": "becomes permitted as notar",
+   "problem": "Hebrew says the absorbed taste becomes forbidden because of notar (נאסרת); English says permitted.",
+   "fix": "becomes forbidden as notar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ובליעתן נאסרת משום נותר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Temple miracles",
+   "problem": "The baraita supplies two further Temple miracles (תרתי: rain, smoke), and the write-up itself lists only two.",
+   "fix": "two Temple miracles",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "איכא תרתי אחרנייתא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three other",
+   "problem": "The Gemara says two other miracles (תרתי), not three.",
+   "fix": "two other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "איכא תרתי אחרנייתא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three loaves",
+   "problem": "The Hebrew has שתי הלחם, the two loaves; the three items are omer, two loaves and shewbread.",
+   "fix": "the two loaves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ובשתי הלחם ובלחם הפנים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Jerusalem miracles",
+   "problem": "Two Jerusalem miracles are traded out for two (אפיק תרי ועייל תרי), not three.",
+   "fix": "the two Jerusalem miracles for two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אפיק תרי ועייל תרי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "last three",
+   "problem": "Only two items of the Mishnah's list are in Jerusalem (snake and scorpion; no lack of room), and the misconception itself names just two.",
+   "fix": "last two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "בירושלים מעולם ולא אמר אדם"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "ends with three miracles in Jerusalem",
+   "problem": "Two Jerusalem miracles, not three.",
+   "fix": "ends with two miracles in Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "צר לי המקום שאלין בירושלים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in place of the three in Jerusalem",
+   "problem": "Two, not three.",
+   "fix": "in place of the two in Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "איכא תרתי אחרנייתא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "swap Jerusalem's three",
+   "problem": "Two, not three.",
+   "fix": "swap Jerusalem's two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אפיק תרי ועייל תרי"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "taking out three and bringing in three",
+   "problem": "Gemara: take out two and bring in two.",
+   "fix": "taking out two and bringing in two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אפיק תרי ועייל תרי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "take out three and bring in three",
+   "problem": "Gemara: take out two and bring in two.",
+   "fix": "take out two and bring in two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אפיק תרי ועייל תרי"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three swallowings",
+   "problem": "The swallowings are two (תרי): the shards, and the crop, feathers and ashes.",
+   "fix": "the two swallowings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "בלועין נמי תרי הוו"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the swallowings are also three",
+   "problem": "The Hebrew says the swallowings are two.",
+   "fix": "the swallowings are also two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "בלועין נמי תרי הוו"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "Nothing on the page says this became accepted practice; it is an added statement about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "בתרנגול בינוני"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the lines; topic's resolution says nothing is weighed further",
+   "quote": "The halacha follows this conclusion",
+   "problem": "No ruling is stated on these lines; the baraita is only cited as according with R. Sheila. A derived ruling is filled in.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "תניא כוותיה דר' שילא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up; sugya is cut off",
+   "quote": "The halacha follows this conclusion",
+   "problem": "No ruling is stated; the write-up's own count presented as halacha, and its numbers (two) disagree with the rest of the topic. The topic is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "ניסי דבראי קא חשיב"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation given to the Gemara)",
+   "quote": "The Gemara states who Ridya is",
+   "problem": "The Gemara text gives no identification of Ridya; only Rashi explains it. The sentence credits the Gemara with Rashi's content.",
+   "fix": "Rashi states who Ridya is.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ויש אומרים אף רידייא"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita: ten miracles in the Temple",
+   "problem": "The ten miracles are quoted from a Mishnah (דתנן), as the step's own text says; the label calls it a baraita.",
+   "fix": "The Mishnah: ten miracles in the Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "דתנן עשרה נסים נעשו"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose",
+   "quote": "once, twice or three times",
+   "problem": "The baraita gives twice or three times (R. Yoshiya and 'some say'); 'once' is not a view stated.",
+   "fix": "twice or three times",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Sefaria English checked against Hebrew only at reading level; verse numbers checked from memory (1 Sam 21:7, Lev 24:6)"
+ ]
+}
