@@ -1,0 +1,810 @@
+{
+ "reviewId": "mc1-35b-d2",
+ "daf": "35b",
+ "pageReading": "Lines 1-3: objection from 'and they shall put on other garments' (Ezekiel 44:19): does 'other' mean more distinguished? No, inferior. Lines 3-7: Rav Huna bar Yehuda (or Rav Shmuel bar Yehuda): after the public service a priest may wear a tunic his mother made for an individual service if he gives it to the public; obvious? Lines 7-12: needed lest we fear he will not give it wholeheartedly; Rabbi Yishmael ben Pabi's 100 maneh tunic. Lines 12-16: Rabbi Elazar ben Harsum's 20,000 (maneh, Rashi) tunic disallowed as he looked naked; six-fold threads; Abaye: like wine in a glass. Lines 16-49: baraita on poor, rich, wicked at judgment; Hillel (19-32, snow), Rabbi Elazar ben Harsum (32-39), Joseph (39-48), conclusion (48-49). Lines 49-52: Mishnah: bull between Entrance Hall and altar, head south face west; priest east facing west, hands on it, confession (wrongs, rebellions, sins), Lev 16:30, response. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "'its tail to the east and its head to the west.' And the priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מיתיבי גרסינן ברישא"
+   },
+   "problem": "Line 1 is Rashi's textual note on the order of the passage; the English shown belongs to line 56.",
+   "fix": "We read 'they raised an objection' first and then 'Rav Shmuel taught' ... for that verse is not (the text now on rashi[56].en)."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "We read 'they raised an objection' first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "זנבו למזרח וראשו למערב"
+   },
+   "problem": "Line 56 says the tail is east and the head west; the English shown belongs to line 1.",
+   "fix": "'its tail to the east and its head to the west.' And the priest"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "No, [rather 'other' means] lesser than them - since the first service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "גבי שירות כתיב אלא גבי בגדים שאכלו בהן"
+   },
+   "problem": "This English belongs to line 17.",
+   "fix": "written regarding the service but regarding the garments in which they ate ... rather he raises the objection from this verse"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "written regarding the service but regarding the garments in which they ate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "לא פחותין מהן"
+   },
+   "problem": "This English belongs to line 2.",
+   "fix": "No, lesser than them - since the first service"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'an communal's service'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שמעתי עבודת יחיד מקרא פרשה"
+   },
+   "problem": "Rashi says an individual's service; the English says communal.",
+   "fix": "have heard that 'an individual's service' means he reads the Torah portion,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "chapter 4",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "בא לו אצל פרו"
+   },
+   "problem": "This Mishnah is in the third chapter of Yoma and does not open chapter 4, which begins with the lots (39a).",
+   "fix": "Call it the Mishnah of chapter 3 (no 'opening' or 'first Mishna of chapter 4')."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "whether the Yom Kippur linen garments require sanctification",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מאי לאו אחרים חשובין מהן לא אחרים פחותים מהן"
+   },
+   "problem": "The page never discusses sanctification; it asks whether the 'other' garments are superior or inferior, then treats a priest's private tunic.",
+   "fix": "whether the second linen garments are inferior to the first, and a tunic made by a priest's mother for an individual service"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לא אחרים פחותים מהן"
+   },
+   "problem": "No Rambam ruling appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Still Need Sanctification",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מאי לאו אחרים חשובין מהן לא אחרים פחותים מהן"
+   },
+   "problem": "The topic is framed as a sanctification and immersion question; the Hebrew asks whether 'other' garments are more or less distinguished than the first, then discusses a privately made tunic.",
+   "fix": "Rewrite: does 'other garments' mean superior ones? No, inferior ones; a priest's mother-made tunic may be worn for an individual service if given to the public."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda reads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "תני רב הונא בר יהודה ואמרי לה רב שמואל בר יהודה"
+   },
+   "problem": "No R. Yehuda reads 'other' here; the answer is the Gemara's, and Rav Huna bar Yehuda (some say Rav Shmuel bar Yehuda) teaches about a private tunic.",
+   "fix": "The Gemara answers that 'other' means inferior garments; no sanctification claim."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / reversed word",
+   "quote": "does not liable a change from sanctification",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "לא אחרים פחותים מהן"
+   },
+   "problem": "The sentence is garbled and states a sanctification rule the page does not have.",
+   "fix": "'Other' garments here means garments inferior to the first set."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong verse",
+   "quote": "Lev. 16:23",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולבשו בגדים אחרים ולא יקדשו את העם בבגדיהם"
+   },
+   "problem": "The quoted verse is Ezekiel 44:19, not Leviticus 16:23, and the Gemara's answer is that 'other' means inferior.",
+   "fix": "Ezekiel 44:19; answer: different garments, inferior to the first linen set."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "implies no sanctification needed?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מאי לאו אחרים חשובין מהן"
+   },
+   "problem": "The objection is that 'other' should mean more distinguished garments, not that no sanctification is needed.",
+   "fix": "Objection from 'and they shall put on other garments': does 'other' not mean more distinguished ones?"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The priest must immerse and sanctify when changing between sacred garment sets.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "לא אחרים פחותים מהן"
+   },
+   "problem": "This step is the rejection: 'other' means inferior garments; nothing about immersion.",
+   "fix": "Rejected: 'other' means garments inferior to them."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "R. Yehuda: 'other' = other sacred garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "אחר שכלתה עבודת ציבור כהן שעשתה לו אמו"
+   },
+   "problem": "This step is Rav Huna bar Yehuda's teaching about a tunic made by a priest's mother, worn for an individual service if given to the public.",
+   "fix": "Rav Huna bar Yehuda (some say Rav Shmuel bar Yehuda) taught: after the public service a priest may wear a tunic his mother made for an individual service, provided he gives it to the public."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The six immersions are derived from the six garment changes in Lev. 16.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "מהו דתימא ניחוש שמא לא ימסרנה יפה יפה"
+   },
+   "problem": "This step explains why the teaching is needed and tells of Rabbi Yishmael ben Pabi's tunic; no immersions appear.",
+   "fix": "Lest you fear he will not give it over wholeheartedly, it teaches otherwise; Rabbi Yishmael ben Pabi's hundred-maneh tunic."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Each Yom Kippur garment change requires immersion and sanctification.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "שעשתה לו אמו כתונת משתי ריבוא"
+   },
+   "problem": "This step is the story of Rabbi Elazar ben Harsum's tunic, the objection that it could not be transparent, and Abaye's answer.",
+   "fix": "Rabbi Elazar ben Harsum's tunic was disallowed as he appeared naked; Abaye: like wine in a glass."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 / S1 false",
+   "quote": "each change requires immersion and sanctification",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "כתונת לובשה ועובד בה עבודת יחיד ובלבד שימסרנה לציבור"
+   },
+   "problem": "No such ruling is stated on the page.",
+   "fix": "Empty, or the taught rule: a privately made tunic may be worn for an individual service provided it is given to the public."
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-035b-l12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong unit",
+   "quote": "twenty thousand</b> dinars",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "ריבוא. מנה"
+   },
+   "problem": "Rashi on these words says the two ten-thousands are maneh, not dinars (a hundredfold difference).",
+   "fix": "twenty thousand maneh"
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-035b-l50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order of confession",
+   "quote": "I have sinned, I have done wrong,</b> and <b>I have rebelled",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "עויתי פשעתי חטאתי"
+   },
+   "problem": "The Hebrew order is wrongs (avon), rebellions (pesha), sins (chet); the English puts sins first, in both the confession and the plea.",
+   "fix": "I have done wrong, I have rebelled, I have sinned ... for the wrongs, the rebellions and the sins that I have done wrong, rebelled and sinned"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four figures",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "נמצא הלל מחייב את העניים רבי אלעזר בן חרסום מחייב את העשירים יוסף מחייב את הרשעים"
+   },
+   "problem": "There are three figures and three excuses, not four.",
+   "fix": "three figures, three excuses"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah rebuts each excuse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ת\"ר עני"
+   },
+   "problem": "The passage is a baraita (Tanu Rabbanan), not a Mishnah.",
+   "fix": "The baraita rebuts each excuse"
+  },
+  {
+   "id": "F23",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not match its lines",
+   "quote": "Rich man pleads wealth and preoccupation as excuse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמרו אותו היום ערב שבת היה"
+   },
+   "problem": "The step's segment (l27) is Hillel buried in snow; the rich man's plea begins on line 32.",
+   "fix": "Step text: Shemaya and Avtalyon find Hillel under snow and rescue him; move the rich man's plea to line 32."
+  },
+  {
+   "id": "F24",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[4].sourceRefs",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 step does not match its lines",
+   "quote": "Wicked man pleads his evil inclination was too strong.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "פעם אחת מצאוהו עבדיו ועשו בו אנגריא"
+   },
+   "problem": "The step's segment (l36) is Rabbi Elazar's servants pressing him into service; the wicked man's plea begins on line 39.",
+   "fix": "Step text: the servants' story; move the wicked man's plea to line 39."
+  },
+  {
+   "id": "F25",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[6].sourceRefs",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong source line",
+   "quote": "Hillel condemns the poor; Elazar condemns the rich; Joseph condemns the wicked.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "נמצא הלל מחייב את העניים"
+   },
+   "problem": "The link is to line 43 (the wife of Potiphar's threats); the conclusion is in segment l47, lines 48 to 49.",
+   "fix": "Link to yoma-035b-l47, line 48; the l43 step should tell the threats and the silver."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "Joseph's reward in Egypt mirrored his trial.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "לשכב אצלה בעוה\"ז להיות עמה לעוה\"ב"
+   },
+   "problem": "The lines say he refused to lie with her in this world so as not to be with her in the next; no reward in Egypt. The conclusion about the three figures is also here.",
+   "fix": "'To lie by her' in this world, 'to be with her' in the World to Come; so Hillel, Rabbi Elazar and Joseph obligate the poor, rich and wicked."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "S3 slight stretch",
+   "quote": "or for sinning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "מפני מה לא עסקת בתורה"
+   },
+   "problem": "The page asks only why the person did not engage in Torah.",
+   "fix": "excuse for not studying Torah",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "climbed through the roof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "עלה ונתלה וישב על פי ארובה"
+   },
+   "problem": "He climbed up and sat at the skylight opening, not through the roof; the snow is in the next segment.",
+   "fix": "climbed to the roof and sat at the skylight"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 narrative topic",
+   "quote": "No one can claim poverty, wealth, or evil inclination as an excuse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "נמצא הלל מחייב את העניים"
+   },
+   "problem": "An aggadic topic should have no bottom-line ruling.",
+   "fix": "Leave empty.",
+   "doubt": true
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "והכהן עומד במזרח ופניו למערב"
+   },
+   "problem": "No Rambam ruling appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "toward the Divine Presence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "והכהן עומד במזרח ופניו למערב"
+   },
+   "problem": "The page gives no such reason for facing west.",
+   "fix": "Delete the reason."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "elements of a invalid confession",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "וסומך שתי ידיו עליו ומתודה"
+   },
+   "problem": "The Mishnah describes the proper, valid confession.",
+   "fix": "elements of the confession"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "tannaic dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "ופרו היה עומד בין האולם ולמזבח"
+   },
+   "problem": "No tannaic dispute or legal consequence appears on this page.",
+   "fix": "Delete the claim of a dispute."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / beyond the page",
+   "quote": "R. Yehuda vs. Rabbis) tied to nevelah liability in sacred zones",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "ופרו היה עומד בין האולם ולמזבח"
+   },
+   "problem": "No R. Yehuda, Rabbis, or carcass liability appears here; the claim is invented.",
+   "fix": "The Mishnah places the bull between the Entrance Hall and the altar, head south and face west."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 added detail",
+   "quote": "hands pressed on",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "וסומך שתי ידיו עליו"
+   },
+   "problem": "The Mishnah says on it, not on its head.",
+   "fix": "hands on the bull",
+   "doubt": true
+  },
+  {
+   "id": "F36",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 shared line",
+   "quote": "The bull's head faces south",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "ראשו לדרום ופניו למערב"
+   },
+   "problem": "The words are in segment l49; the link names l50, which starts later on line 50 (the confession).",
+   "fix": "Link to yoma-035b-l49."
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[10].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added words",
+   "quote": "law given orally",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "והילכתא הוו גמירי"
+   },
+   "problem": "'Given orally at Sinai' goes beyond 'they had it as a received law'.",
+   "fix": "and they had it as a received law [from Sinai]",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "it was actually the town official's own service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "עבודת שר העיר ועבודת"
+   },
+   "problem": "Garbled: Rashi says angarya is service for the town's lord, and here it was his own service.",
+   "fix": "Angarya - service for the town's lord; and it was his own service,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "relatedSugyot targets on other dapim (content not in packet)",
+  "Chapter numbering rests on tractate structure, not on words of this page"
+ ]
+}

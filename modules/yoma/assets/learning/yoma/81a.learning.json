@@ -1,13 +1,13 @@
 {
  "canonicalRef": "Yoma 81a",
- "summary": "Tractate Yoma daf 81a covers: Chewing unground barley of teruma without swallowing: does it count as eating?; Food and drink do not combine toward the eating or drinking measure; Mishna: if one ate and drank in one period of unawareness, one atonement covers both; YK and Shabbat: how the labor prohibition on YK compares to Shabbat.",
+ "summary": "The amud opens with a ruling on teruma: one who chews teruma barley pays the principal but not the added fifth, because 'if he eats' excludes one who damages. Rav Sheizvi in the name of R. Yochanan: if a non-priest swallowed teruma plums and vomited them, and another person ate them, the first pays the principal and a fifth, and the second pays only the value of wood, to the first. The Gemara then asks who taught the Mishnah's rule that eating and drinking do not combine. Rav Chisda, and likewise Reish Lakish, say it is R. Yehoshua, whose principle joins only things alike in both impurity and measure; Rav Nachman, and likewise R. Yochanan, say it can fit even the Rabbis, who spoke there only of impurity, while here the matter is settling the mind. The next Mishnah: eating and drinking in one lapse of awareness bring one sin-offering, eating and doing labor bring two, and one who ate or drank what is not fit for it, or drank brine or muryas, is exempt. Reish Lakish says no warning was stated about affliction because it was not possible to word it; Rav Hoshaya, Rav Bibi bar Abaye and Rav Ashi each propose a wording, and Rav Ashi's is left as 'difficult'. A tanna shows that the added time carries neither karet nor a warning, for labor or for affliction, and looks for the source of the warning about affliction on the day itself. Two attempts to learn it from the stated punishments are refuted. Ravina says this tanna learns from 'etzem' and 'etzem', the school of R. Yishmael learns from 'affliction' and 'affliction', and Rav Acha bar Yaakov learns 'Shabbat Shabbaton' from the Shabbat of Creation. Rav Pappa's statement is cut off at the foot of the amud.",
  "sugyot": [
   {
    "sugyaNumber": 1,
    "id": "yoma-081a-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 3
+    "endVilnaLine": 6
    },
    "lines": [
     {
@@ -24,91 +24,172 @@
     "Yoma.81a.2"
    ],
    "display": {
-    "whats": "Chewing unground barley of teruma without swallowing: does it count as eating?",
-    "hint": "The Gemara asks whether chewing unground teruma barley without swallowing counts as eating for liability purposes.",
-    "title": "Chewing Unground Teruma Without Swallowing"
+    "title": "Chewed barley and swallowed plums: who pays the added fifth for teruma",
+    "whats": "One who chews barley of teruma pays the principal but not the fifth: 'if he eats' excludes one who damages. Rashi: anything eaten not in its normal manner is called 'koses' (chewing). Rav Sheizvi in the name of R. Yochanan: a non-priest swallowed plums of teruma and vomited them, and another person ate them. The first pays the principal and a fifth (Rashi: swallowing them is also their manner of eating). The second pays only the value of wood, to the first (Rashi: the first acquired them and became liable to pay for them, and they are now fit only for burning).",
+    "hint": "Why does chewing teruma barley not bring the added fifth, while swallowing teruma plums does?"
    },
    "learning": {
-    "ahaMoment": "The teruma chewing question is a definitional probe: what exactly is the act that triggers 'eating' status? The answer may vary by context.",
-    "memoryAnchor": "Chewing without swallowing: does it count? The answer depends on what 'eating' means in the specific legal context.",
-    "learnerQuestion": "Does chewing unground teruma barley without swallowing constitute eating for ritual purposes?",
-    "coreTension": "Between the common-sense view that eating requires swallowing and the question of whether chewing alone can trigger ritual eating status in specialized halakhic contexts.",
-    "coreMove": "The Gemara explores the teruma case as a test of what constitutes ritual 'eating': if the concern is ingestion, chewing without swallowing should not count; if the concern is the physical act of taking food into the mouth and processing it, it might. The case probes the definition's edges.",
+    "learnerQuestion": "When does a person who consumed teruma pay the fifth along with the principal, and what does the second eater of the vomited plums owe?",
+    "coreTension": "One person chewed the barley and another swallowed the plums, yet only the one who swallowed the plums pays the fifth. The ruling on the barley says 'if he eats' excludes one who damages.",
+    "coreMove": "The barley ruling rests on the verse: 'if he eats' excludes one who damages, so he pays the principal without the fifth. For the plums, R. Yochanan has the first person pay both; Rashi explains that swallowing is also their manner of eating. The second person pays only the value of wood, and pays it to the first.",
+    "resolution": "Both rulings are stated without any objection on the page.",
     "takeaway": {
      "type": "legal_principle",
-     "text": "The question of whether chewing without swallowing constitutes ritual eating reveals that different halakhic contexts may define 'eating' differently, based on whether ingestion or oral processing is the operative act."
+     "text": "One who chews teruma barley pays the principal without the fifth, because 'if he eats' excludes one who damages; one who swallowed teruma plums pays both, and whoever ate them after they were vomited pays the first only the value of wood."
     },
-    "learningBlocker": "Students may assume a single universal definition of 'eating'; the teruma case shows that the definition can vary depending on which legal concern is operative."
+    "ahaMoment": "The second person did eat the plums, yet what he owes is the value of wood. Rashi: by then they were fit only for burning, and they belonged to the first, who had acquired them and become liable to pay for them.",
+    "learningBlocker": "It is easy to think that swallowing plums whole is not really eating them, and so should be free of the fifth like the barley. R. Yochanan rules that he pays the fifth, and Rashi says that this too is their manner of eating.",
+    "memoryAnchor": "Chewed barley: principal only. Swallowed plums: principal and fifth. Vomited plums: the price of wood."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
-     "type": "question",
-     "label": "Why is chewing raw barley not 'eating'?",
-     "speaker": "Gemara",
-     "text": "A non-priest who chews raw barley of teruma pays back the principal but not the added fifth, because the Torah's word 'eats' (Leviticus 22:14) excludes one who merely harms himself - swallowing unprocessed barley is treated as self-damage, not normal eating.",
+     "id": "yoma-081a-l01",
+     "type": "ruling",
+     "label": "Chewing teruma barley: principal, no fifth",
+     "speaker": "R. Yirmeya in the name of R. Yochanan (continued from 80b)",
+     "text": "One who chews barley of teruma pays the principal and does not pay the fifth. Rashi: anything a person eats not in its normal manner of eating is called 'koses' (chewing).",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-081a-l01",
        "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l01",
+       "vilnaLine": 2
       }
      ]
     },
     {
-     "id": "step-02",
-     "type": "analysis",
-     "label": "Vomited plums and the chain of liability",
-     "speaker": "Gemara",
-     "text": "Rav Sheizvi in the name of Rabbi Yochanan: if a non-priest swallows whole teruma plums and vomits them up, and a second person then eats them, the first pays principal plus a fifth (he benefited and thereby acquired them), while the second only owes the first the value of the plums as fuel, since once vomited they are fit only for burning.",
+     "id": "yoma-081a-l02",
+     "type": "derivation",
+     "label": "'If he eats' excludes one who damages",
+     "speaker": "R. Yirmeya in the name of R. Yochanan (continued from 80b)",
+     "text": "The reason is the verse's wording: 'if he eats', which excludes one who damages.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l01",
+       "vilnaLine": 3
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l03",
+     "type": "ruling",
+     "label": "Swallowed plums: the first pays principal and fifth",
+     "speaker": "Rav Sheizvi in the name of R. Yochanan",
+     "text": "A non-priest swallowed plums of teruma and vomited them, and another person ate them. The first pays the principal and a fifth. Rashi: he swallowed them without chewing, and that too is their manner of eating.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-081a-l03",
        "vilnaLine": 3
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l03",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l03",
+       "vilnaLine": 5
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l05",
+     "type": "ruling",
+     "label": "The second pays the first the value of wood",
+     "speaker": "Rav Sheizvi in the name of R. Yochanan",
+     "text": "The second pays only the value of wood, to the first. Rashi: the first acquired them and became liable to pay for them, and they are no longer fit for anything but burning.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l03",
+       "vilnaLine": 5
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l03",
+       "vilnaLine": 6
       }
      ]
     }
    ],
    "topicTags": [
-    "chewing",
     "teruma",
-    "eating liability",
-    "swallowing"
+    "chewing-barley",
+    "added-fifth",
+    "one-who-damages",
+    "swallowed-plums"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The added fifth is a flat penalty for any misuse of teruma.",
-     "correction": "The fifth applies only to normal 'eating' of teruma; abnormal consumption that counts as self-harm, like chewing raw barley, obligates only the principal."
+     "misconception": "One who chews teruma barley pays nothing, since chewing it is not eating.",
+     "correction": "He pays the principal. Only the fifth is dropped, because 'if he eats' excludes one who damages."
+    },
+    {
+     "misconception": "The second person, who ate the vomited plums, pays the principal and a fifth just like the first.",
+     "correction": "He pays only the value of wood, and he pays it to the first. Rashi: the plums are no longer fit for anything but burning."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "Chewing unground barley of teruma without swallowi",
-     "type": "action"
+     "item": "Payment for teruma: one who chews barley pays the principal only; one who swallowed plums pays the principal and a fifth",
+     "type": "comparison"
+    },
+    {
+     "item": "The plums: swallowed and vomited by the first person, eaten by the second, who pays the first the value of wood",
+     "type": "sequence"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Why does one who chews raw teruma barley pay only the principal and not the added fifth?",
-     "answer": "Because the verse says 'eats,' which excludes self-harm; chewing unprocessed barley counts as damaging oneself, not as eating teruma in the normal way."
+     "question": "Why does one who chews teruma barley not pay the fifth?",
+     "answer": "Because the verse says 'if he eats', which excludes one who damages. He still pays the principal.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l01",
+       "vilnaLine": 2
+      }
+     ]
     },
     {
-     "question": "Why does the second person who eats the vomited plums owe only the value of wood?",
-     "answer": "Once the first person swallowed and vomited them, the plums are no longer food but only fit for fuel, so the second person damaged only their value as firewood."
+     "question": "After the first person vomited the teruma plums and another person ate them, what does each one pay?",
+     "answer": "The first pays the principal and a fifth. The second pays only the value of wood, and pays it to the first.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l03",
+       "vilnaLine": 5
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l03",
+       "vilnaLine": 6
+      }
+     ]
     }
    ],
-   "finalRuling": "A non-priest who chews unground teruma barley without swallowing pays back only the principal value and not the added fifth, because the verse's word 'eats' excludes an act of self-damage, and chewing raw unprocessed grain is treated as damaging the produce rather than as its normal manner of eating.",
+   "finalRuling": "As stated in the topic's two rulings: one who chews teruma barley pays the principal but not the fifth (lines 1 to 3). R. Yochanan, reported by Rav Sheizvi: a non-priest who swallowed teruma plums and vomited them pays the principal and a fifth, and another person who then ate them pays only the value of wood, to the first (lines 3 to 6).",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
    "prerequisiteKnowledge": [
-    "Background knowledge of chewing context",
-    "Understanding of Yom Kippur halachic framework"
+    "Background from 80b: the statement that opens this amud begins there, 'R. Yirmeya said in the name of R. Yochanan: a non-priest', so the one who chews the barley is a non-priest."
    ]
   },
   {
@@ -116,7 +197,7 @@
    "id": "yoma-081a-s02",
    "lineRange": {
     "startVilnaLine": 6,
-    "endVilnaLine": 14
+    "endVilnaLine": 17
    },
    "lines": [
     {
@@ -143,119 +224,271 @@
     "Yoma.81a.6"
    ],
    "display": {
-    "whats": "Food and drink do not combine toward the eating or drinking measure",
-    "hint": "Food and drink do not combine toward each other's measures - you need a full cheekful of liquid separately, not a combination of food and liquid.",
-    "title": "Food and Drink Do Not Combine"
+    "title": "Who taught that eating and drinking do not combine?",
+    "whats": "The Gemara quotes the rule that eating and drinking do not combine, and asks who taught it. Rav Chisda: it is taught in a dispute and is R. Yehoshua's view, for he says that things alike in both impurity and measure combine, and things unlike in either one do not. Rav Nachman: it can fit even the Rabbis, for they spoke there only about impurity, since the name of impurity is one; here the matter is settling the mind, and this does not settle his mind. Reish Lakish says the same as Rav Chisda, and R. Yochanan gives the answer that it can fit even the Rabbis.",
+    "hint": "Must the rule that eating and drinking do not combine be R. Yehoshua's alone, or could the Rabbis agree to it?"
    },
    "learning": {
-    "ahaMoment": "The no-cross-combination rule reflects the fact that eating and drinking are separate prohibitions with separate rationales, even on the same day.",
-    "memoryAnchor": "Food + drink do not cross-combine on YK: two categories, two measures, each independent.",
-    "learnerQuestion": "Can eating a small amount of food and drinking a small amount of liquid combine to create Yom Kippur liability?",
-    "coreTension": "Between the combination rule (all foods combine) established in the previous sugya and the question of whether food and liquid cross-combine toward each other's measures.",
-    "coreMove": "The Gemara rules they do not combine: the food measure (date-bulk) and the drinking measure (cheekful) are separate categories. Partial eating plus partial drinking does not aggregate into liability in either category.",
+    "learnerQuestion": "Whose view is the rule that eating and drinking do not combine?",
+    "coreTension": "R. Yehoshua has a principle about impurity under which things that are not alike in both impurity and measure do not combine. Is the rule about eating and drinking his alone, or can it be the view of the Rabbis too?",
+    "coreMove": "Rav Chisda ties the rule to R. Yehoshua's principle. Rav Nachman separates the two subjects: the Rabbis spoke there only about impurity, whose name is one, but here what matters is settling the mind, and eating and drinking together do not settle it.",
+    "resolution": "Neither side is refuted on the page. Reish Lakish says the same as Rav Chisda, and R. Yochanan says that the rule can fit even the Rabbis.",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "Food and drink maintain separate measures on Yom Kippur and do not cross-combine; you need a full date-bulk of food or a full cheekful of liquid, not a combination of both, to create liability."
+     "type": "conceptual",
+     "text": "The rule that eating and drinking do not combine is either R. Yehoshua's view (Rav Chisda, Reish Lakish) or fits even the Rabbis (Rav Nachman, R. Yochanan), because here the matter is settling the mind and this does not settle it."
     },
-    "learningBlocker": "Students may apply the food-combination rule to cross-category combination; the Gemara's ruling limits combination to within-category aggregation only."
+    "ahaMoment": "Rav Nachman does not need the Rabbis to agree with R. Yehoshua about impurity. He says that here the question is a different one: whether the person's mind is settled.",
+    "learningBlocker": "The dispute here is not over whether eating and drinking combine. Both sides explain the rule that they do not; they differ over whether it can be the view of the Rabbis as well.",
+    "memoryAnchor": "Rav Chisda: only R. Yehoshua. Rav Nachman: even the Rabbis, for impurity is one name, but this does not settle the mind."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
-     "type": "ruling",
-     "label": "Who taught that food and drink do not combine?",
+     "id": "yoma-081a-l06",
+     "type": "question",
+     "label": "Who taught this rule?",
      "speaker": "Gemara",
-     "text": "The Mishnah ruled that eating and drinking do not combine to reach the measure of liability on Yom Kippur. Rav Chisda says this follows Rabbi Yehoshua, who held that two substances combine only when their type of impurity and their measure are identical.",
+     "text": "The Gemara quotes the rule that eating and drinking do not combine, and asks: who is the tanna who taught it?",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-081a-l06",
        "vilnaLine": 6
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l06",
+       "vilnaLine": 7
       }
      ]
     },
     {
-     "id": "step-02",
-     "type": "proof",
-     "label": "Rabbi Yehoshua's impurity principle",
-     "speaker": "Gemara",
-     "text": "Rabbi Yehoshua's rule: items that share both their kind of impurity and their measure combine; if they differ in either impurity-type or measure, they do not. Applied here, eating and drinking have different liability measures, so on Rav Chisda's reading the Mishnah must be Rabbi Yehoshua.",
+     "id": "yoma-081a-l07",
+     "type": "answer",
+     "label": "Rav Chisda: it is R. Yehoshua",
+     "speaker": "Rav Chisda",
+     "text": "It is taught in a dispute, and it is R. Yehoshua's view. Rashi: the dispute is one taught elsewhere, and our Mishnah is not the opinion of all but R. Yehoshua's.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l10",
+       "lineId": "yoma-081a-l06",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l06",
+       "vilnaLine": 8
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l09",
+     "type": "proof",
+     "label": "R. Yehoshua's principle",
+     "speaker": "R. Yehoshua, quoted from a Mishnah",
+     "text": "As we learned, R. Yehoshua stated a principle: anything whose impurity and measure are alike combines. Rashi: for example two half olive-bulks from two corpses or from two carcasses.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l06",
+       "vilnaLine": 9
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l06",
        "vilnaLine": 10
       }
      ]
     },
     {
-     "id": "step-03",
+     "id": "yoma-081a-l10",
      "type": "elaboration",
-     "label": "Rav Nachman: even the Rabbis agree here",
-     "speaker": "Gemara",
-     "text": "Rav Nachman counters that the Mishnah can even follow the Rabbis. The Rabbis only allowed differing items to combine for impurity, because impurity is one unified concept. But Yom Kippur liability rests on 'settling the mind,' and eating combined with drinking does not settle the mind together, so they do not combine.",
+     "label": "Unlike in either one: they do not combine",
+     "speaker": "R. Yehoshua, quoted from a Mishnah",
+     "text": "If the impurity is alike but not the measure, or the measure but not the impurity, or neither, they do not combine. Rashi: a creeping creature and a carcass share impurity until evening but not a measure; a corpse and a carcass share the olive-bulk but not the length of impurity.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l11",
+       "lineId": "yoma-081a-l10",
+       "vilnaLine": 10
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l10",
        "vilnaLine": 11
       }
      ]
     },
     {
-     "id": "step-04",
-     "type": "conclusion",
-     "label": "Reish Lakish and Rabbi Yochanan restate the split",
-     "speaker": "Gemara",
-     "text": "Reish Lakish aligns with Rav Chisda, reading the Mishnah as Rabbi Yehoshua; Rabbi Yochanan aligns with Rav Nachman, saying it can even be the Rabbis, since the YK measure is about settling the mind, which the eating-drinking mix does not accomplish.",
+     "id": "yoma-081a-l11",
+     "type": "answer",
+     "label": "Rav Nachman: it can fit even the Rabbis",
+     "speaker": "Rav Nachman",
+     "text": "You may even say it is the Rabbis. They said what they said there only about impurity, since the name of impurity is one. But here the matter is settling the mind, and this does not settle his mind.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l11",
+       "vilnaLine": 11
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l11",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l11",
+       "vilnaLine": 13
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l11",
+       "vilnaLine": 14
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l14",
+     "type": "claim",
+     "label": "Reish Lakish says the same as Rav Chisda",
+     "speaker": "Reish Lakish",
+     "text": "And so said Reish Lakish: it is taught in a dispute, and it is R. Yehoshua's view, as we learned in R. Yehoshua's principle.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-081a-l14",
        "vilnaLine": 14
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l14",
+       "vilnaLine": 15
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l15",
+     "type": "claim",
+     "label": "R. Yochanan: even the Rabbis",
+     "speaker": "R. Yochanan",
+     "text": "You may even say it is the Rabbis: they said it there only about impurity, but here the matter is settling his mind, and this does not settle his mind.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l14",
+       "vilnaLine": 15
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l14",
+       "vilnaLine": 16
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l14",
+       "vilnaLine": 17
       }
      ]
     }
    ],
    "topicTags": [
-    "food and drink",
-    "combination",
-    "measures",
-    "YK liability"
+    "eating-and-drinking",
+    "combining-measures",
+    "rabbi-yehoshua",
+    "impurity",
+    "settling-the-mind"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Eating and drinking stay separate because they are physically different acts.",
-     "correction": "The real reason is the liability measure: each has its own shiur, and combining them does not produce the 'settling of the mind' that the Yom Kippur prohibition is measured by."
+     "misconception": "Rav Nachman holds that, according to the Rabbis, eating and drinking do combine.",
+     "correction": "Rav Nachman says the rule that they do not combine can fit even the Rabbis: they spoke there only about impurity, and here this does not settle his mind."
+    },
+    {
+     "misconception": "R. Yehoshua's principle says that sharing the same measure is enough for two things to combine.",
+     "correction": "He says that both the impurity and the measure must be alike. If the measure is alike but not the impurity, they do not combine."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "Food and drink do not combine toward the eating or",
-     "type": "action"
+     "item": "R. Yehoshua's principle as a table: impurity and measure alike, combines; only impurity alike, only measure alike, or neither alike, does not combine",
+     "type": "table"
+    },
+    {
+     "item": "The two explanations of the rule: R. Yehoshua's view (Rav Chisda, Reish Lakish) and even the Rabbis' view (Rav Nachman, R. Yochanan)",
+     "type": "comparison"
     }
    ],
    "quizSeeds": [
     {
-     "question": "On what basis does Rav Chisda say eating and drinking do not combine on Yom Kippur?",
-     "answer": "He reads the Mishnah as Rabbi Yehoshua, who holds that items combine only if they share both their impurity-type and their measure; since eating and drinking have different measures, they do not combine."
+     "question": "According to Rav Chisda, whose view is the rule that eating and drinking do not combine, and which principle does he cite?",
+     "answer": "R. Yehoshua's. His principle is that anything whose impurity and measure are alike combines, and if either one is not alike they do not combine.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l06",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l06",
+       "vilnaLine": 9
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l06",
+       "vilnaLine": 10
+      }
+     ]
     },
     {
-     "question": "How does Rav Nachman reconcile the Mishnah with the Rabbis' view?",
-     "answer": "The Rabbis only let differing items combine for impurity, which is one concept; but Yom Kippur liability depends on 'settling the mind,' and eating plus drinking does not settle the mind, so even the Rabbis would keep them separate."
+     "question": "How does Rav Nachman explain that the rule can fit even the Rabbis?",
+     "answer": "What the Rabbis said there was only about impurity, since the name of impurity is one. Here the matter is settling the mind, and this does not settle his mind.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l11",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l11",
+       "vilnaLine": 13
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l11",
+       "vilnaLine": 14
+      }
+     ]
+    },
+    {
+     "question": "Which explanation does Reish Lakish give, and which does R. Yochanan give?",
+     "answer": "Reish Lakish says it is taught in a dispute and is R. Yehoshua's view. R. Yochanan says it can be even the Rabbis.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l14",
+       "vilnaLine": 14
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l14",
+       "vilnaLine": 15
+      }
+     ]
     }
    ],
-   "finalRuling": "Eating and drinking never combine toward each other's Yom Kippur liability measure, since even on Rav Nachman and Rabbi Yochanan's reading that the Mishna follows the Rabbis rather than Rabbi Yehoshua's impurity-based combination rule, liability is measured by the settling of the mind, and a combination of eating and drinking does not settle the mind together.",
+   "finalRuling": "The Mishnah's rule, as quoted here: eating and drinking do not combine (lines 6 to 7). The page leaves open whether this is R. Yehoshua's view alone or fits the Rabbis too.",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
    "prerequisiteKnowledge": [
-    "Background knowledge of food and drink context",
-    "Understanding of Yom Kippur halachic framework"
+    "The rule under discussion is about a person who eats and drinks on Yom Kippur.",
+    "'The Rabbis' here are the sages who disagree with R. Yehoshua about what combines for impurity."
    ]
   },
   {
@@ -263,7 +496,7 @@
    "id": "yoma-081a-s03",
    "lineRange": {
     "startVilnaLine": 17,
-    "endVilnaLine": 23
+    "endVilnaLine": 26
    },
    "lines": [
     {
@@ -290,119 +523,312 @@
     "Yoma.81a.10"
    ],
    "display": {
-    "whats": "Mishna: if one ate and drank in one period of unawareness, one atonement covers both",
-    "hint": "The Mishna rules that eating and drinking in one period of unawareness brings a single atonement, not separate ones for each act.",
-    "title": "Eating and Drinking in One Lapse of Awareness"
+    "title": "One sin-offering or two, and why no warning was stated about affliction",
+    "whats": "The Mishnah: one who ate and drank in one lapse of awareness is liable for only one sin-offering; one who ate and did labor is liable for two; one who ate foods not fit for eating, drank liquids not fit for drinking, or drank brine or muryas is exempt. In the Gemara, Reish Lakish asks why no warning was stated about affliction, and answers that it was not possible: 'shall not eat' would mean an olive-bulk, and 'shall not be afflicted' would mean 'get up and eat'. Rav Hoshaya and Rav Bibi bar Abaye propose other wordings, and each is answered. Rav Ashi proposes 'do not turn away from the affliction', and the Gemara says: difficult.",
+    "hint": "If the Torah wanted to state a warning about affliction, what words could it have used?"
    },
    "learning": {
-    "ahaMoment": "Halakhic liability tracks subjective awareness, not just objective acts; one lapse creates one liability, even if multiple prohibitions were violated within it.",
-    "memoryAnchor": "One lapse of awareness = one atonement, even for both eating and drinking on YK.",
-    "learnerQuestion": "If someone eats and drinks on Yom Kippur in a single period of unawareness, do they bring one atonement or two?",
-    "coreTension": "Between the principle that each separate prohibition requires separate atonement and the possibility that a single lapse of awareness unifies multiple acts into one.",
-    "coreMove": "The Mishna rules that eating and drinking in one period of unawareness brings a single atonement, because the single period of unawareness is the legally operative unit - it is one lapse, not two, even if multiple types of violation occurred within it.",
+    "learnerQuestion": "For which acts in one lapse of awareness does the Mishnah require one sin-offering and for which two, and why was no warning stated about affliction?",
+    "coreTension": "Reish Lakish says a warning about affliction could not be written: 'shall not eat' points to an olive-bulk, and 'shall not be afflicted' sounds like a command to eat. Three sages then suggest wordings that might have worked.",
+    "coreMove": "Each proposal is tested. 'Take heed lest you not be afflicted' would make the prohibitions too many. 'Take heed in the commandment of affliction' would be only a positive commandment, since 'take heed' said of a positive commandment is itself positive. For 'do not turn away from the affliction' no answer is given.",
+    "resolution": "The Mishnah's rulings are not questioned here. In the Gemara, the proposals of Rav Hoshaya and Rav Bibi bar Abaye are answered, and Rav Ashi's ends with 'difficult' (קשיא).",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "A single period of unawareness unifies all violations committed within it for the purpose of atonement; the subjective unit (one lapse of forgetting) is what halakhically counts, not the objective number of prohibited acts."
+     "type": "conceptual",
+     "text": "The Mishnah gives one sin-offering for eating and drinking in one lapse of awareness and two for eating and doing labor. Reish Lakish says no warning was stated about affliction because it was not possible to word it, and Rav Ashi's proposed wording is left as 'difficult'."
     },
-    "learningBlocker": "Students may expect each prohibited act to require separate atonement regardless of awareness; the Mishna's ruling shows that awareness-structure determines atonement-structure."
+    "ahaMoment": "One of the wordings considered would say the opposite of what is wanted: 'shall not be afflicted' means 'get up and eat'.",
+    "learningBlocker": "One lapse of awareness does not by itself mean one sin-offering: one who ate and did labor brings two. Rashi: eating and drinking are one category, from one verse, while eating and labor are two categories, from two verses.",
+    "memoryAnchor": "Ate and drank: one offering. Ate and worked: two. And 'shall not be afflicted' means 'get up and eat'."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
+     "id": "yoma-081a-l17",
      "type": "ruling",
-     "label": "Mishnah: one sin-offering, and exempt foods",
+     "label": "Mishnah: ate and drank, one sin-offering",
      "speaker": "Mishnah",
-     "text": "Eating and drinking within one lapse of awareness brings only one sin-offering, but eating plus performing labor brings two, since they are separate prohibitions. Eating food unfit to eat, drinking unfit liquids, or drinking fish brine carries no liability, since that is not the normal way of eating or drinking.",
+     "text": "One who ate and drank in one lapse of awareness is liable for only one sin-offering. Rashi: it is one category, since eating and drinking come from one verse.",
      "sourceRefs": [
       {
-       "sourceType": "gemara",
+       "sourceType": "mishnah",
        "lineId": "yoma-081a-l17",
        "vilnaLine": 17
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-081a-l17",
+       "vilnaLine": 18
       }
      ]
     },
     {
-     "id": "step-02",
-     "type": "elaboration",
-     "label": "Why no explicit warning against eating?",
+     "id": "yoma-081a-l18",
+     "type": "ruling",
+     "label": "Mishnah: ate and did labor, two",
      "speaker": "Mishnah",
-     "text": "Reish Lakish asks why the Torah never states an outright prohibition against eating on Yom Kippur. He answers it could not be phrased cleanly: 'do not eat' would set the measure at an olive-bulk rather than the actual date-bulk, and 'do not be afflicted' would perversely mean 'get up and eat.'",
+     "text": "One who ate and did labor is liable for two sin-offerings. Rashi: they are two categories, since they come from two verses.",
      "sourceRefs": [
       {
-       "sourceType": "gemara",
-       "lineId": "yoma-081a-l20",
+       "sourceType": "mishnah",
+       "lineId": "yoma-081a-l17",
+       "vilnaLine": 18
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l18b",
+     "type": "ruling",
+     "label": "Mishnah: exempt for what is not fit",
+     "speaker": "Mishnah",
+     "text": "One who ate foods that are not fit for eating, or drank liquids that are not fit for drinking, or drank brine or muryas, is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-081a-l17",
+       "vilnaLine": 18
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-081a-l17",
+       "vilnaLine": 19
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-081a-l17",
        "vilnaLine": 20
       }
      ]
     },
     {
-     "id": "step-03",
-     "type": "distinction",
-     "label": "Failed attempts to phrase the prohibition",
-     "speaker": "Mishnah",
-     "text": "Rav Hoshaya suggests 'guard lest you not be afflicted,' but that piles up too many negative terms. Rav Beivai suggests 'guard yourself in the mitzva of affliction,' but 'guard' attached to a positive command yields only a positive mitzva, not a prohibition.",
+     "id": "yoma-081a-l20",
+     "type": "question",
+     "label": "Why was no warning stated?",
+     "speaker": "Reish Lakish",
+     "text": "For what reason was no warning stated about affliction? Because it is not possible.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l22",
+       "lineId": "yoma-081a-l20",
+       "vilnaLine": 20
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l20",
+       "vilnaLine": 21
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l21",
+     "type": "proof",
+     "label": "The two plain wordings fail",
+     "speaker": "Reish Lakish",
+     "text": "How should it be written? If 'shall not eat', eating is an olive-bulk (Rashi: but the Torah made one liable for it only where the mind is settled). If 'shall not be afflicted', that means 'get up and eat'.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l20",
+       "vilnaLine": 21
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l20",
        "vilnaLine": 22
       }
      ]
     },
     {
-     "id": "step-04",
-     "type": "conclusion",
-     "label": "Rav Ashi's wording is left as a difficulty",
-     "speaker": "Mishnah",
-     "text": "Rav Ashi proposes 'do not stray from afflicting yourself,' which would clearly express a prohibition. The Gemara concedes this is a genuine difficulty: the Torah could in fact have written it this way, so Reish Lakish's claim that no clean phrasing exists is left unresolved.",
+     "id": "yoma-081a-l22",
+     "type": "objection",
+     "label": "Rav Hoshaya: 'Take heed lest'",
+     "speaker": "Rav Hoshaya",
+     "text": "Let the Merciful One write: 'Take heed lest you not be afflicted'.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l22",
+       "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l22",
+       "vilnaLine": 23
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l23",
+     "type": "answer",
+     "label": "Too many prohibitions",
+     "speaker": "Gemara",
+     "text": "If so, the prohibitions would be too many. Rashi: 'take heed' and 'lest' are both prohibitions, whereas we speak of one; perhaps He did not want to multiply prohibitions about it.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l22",
+       "vilnaLine": 23
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l24",
+     "type": "objection",
+     "label": "Rav Bibi bar Abaye: 'Take heed in the commandment'",
+     "speaker": "Rav Bibi bar Abaye",
+     "text": "Let the Merciful One write: 'Take heed in the commandment of affliction'.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-081a-l23",
        "vilnaLine": 23
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l23",
+       "vilnaLine": 24
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l24b",
+     "type": "answer",
+     "label": "'Take heed' follows what it is said about",
+     "speaker": "Gemara",
+     "text": "If so, 'take heed' said of a prohibition is a prohibition, and 'take heed' said of a positive commandment is a positive commandment. Rashi's example of the first is 'take heed in the plague of leprosy', and of the second, 'take heed that you be afflicted'.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l23",
+       "vilnaLine": 24
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l23",
+       "vilnaLine": 25
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l25",
+     "type": "objection",
+     "label": "Rav Ashi: 'Do not turn away'",
+     "speaker": "Rav Ashi",
+     "text": "Let it be written: 'Do not turn away from the affliction'.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l23",
+       "vilnaLine": 25
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l26",
+     "type": "challenge",
+     "label": "Difficult",
+     "speaker": "Gemara",
+     "text": "The Gemara gives Rav Ashi's proposal no answer and says: difficult (קשיא).",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l23",
+       "vilnaLine": 26
       }
      ]
     }
    ],
    "topicTags": [
-    "eating and drinking",
-    "unawareness",
-    "atonement",
-    "Mishna"
+    "sin-offering",
+    "one-lapse-of-awareness",
+    "eating-and-labor",
+    "unfit-food",
+    "warning",
+    "affliction"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Drinking fish brine is permitted on Yom Kippur because it is not really food.",
-     "correction": "It is not that brine is permitted; rather one is exempt from the sin-offering because drinking brine is not the normal manner of drinking, just as eating inedible food is not normal eating."
+     "misconception": "Everything done in one lapse of awareness is covered by one sin-offering.",
+     "correction": "The Mishnah says this of one who ate and drank. One who ate and did labor is liable for two. Rashi: those are two categories, from two verses."
+    },
+    {
+     "misconception": "Reish Lakish means that the Torah could simply have written 'shall not eat'.",
+     "correction": "He says that wording would not do, because eating means an olive-bulk. Rashi: the Torah made one liable here only where the mind is settled."
+    },
+    {
+     "misconception": "Rav Ashi's proposed wording is rejected like the two before it.",
+     "correction": "The two before it are answered. After Rav Ashi's the Gemara says 'difficult'."
     }
    ],
-   "relatedSugyot": [],
+   "relatedSugyot": [
+    {
+     "daf": "81a",
+     "sugyaId": "yoma-081a-s04"
+    }
+   ],
    "visualizableElements": [
     {
-     "item": "Mishna: if one ate and drank in one period of unaw",
-     "type": "action"
+     "item": "The Mishnah's cases: ate and drank, one sin-offering; ate and did labor, two sin-offerings; ate or drank what is not fit, or drank brine or muryas, exempt",
+     "type": "table"
+    },
+    {
+     "item": "The proposed wordings and what is said of each: 'shall not eat' (an olive-bulk), 'shall not be afflicted' (get up and eat), 'take heed lest' (too many prohibitions), 'take heed in the commandment' (a positive commandment), 'do not turn away' (difficult)",
+     "type": "table"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Why does eating plus labor bring two sin-offerings while eating plus drinking brings only one?",
-     "answer": "Eating and drinking are two facets of the single affliction prohibition, so they share one liability; labor is an entirely separate prohibition, so combining it with eating violates two distinct mitzvot."
+     "question": "In the Mishnah, how many sin-offerings does one bring who ate and drank in one lapse of awareness, and how many does one bring who ate and did labor?",
+     "answer": "One for eating and drinking, two for eating and labor. Rashi: the first pair is one category from one verse, the second is two categories from two verses.",
+     "sourceRefs": [
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-081a-l17",
+       "vilnaLine": 17
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-081a-l17",
+       "vilnaLine": 18
+      }
+     ]
     },
     {
-     "question": "What is Reish Lakish's claim, and why does Rav Ashi's suggestion leave it difficult?",
-     "answer": "Reish Lakish says the Torah could not phrase an explicit eating-prohibition cleanly; Rav Ashi's 'do not stray from afflicting yourself' shows a workable wording does exist, leaving Reish Lakish's claim unresolved."
+     "question": "Why, in the Gemara's words, could the Torah not write 'shall not be afflicted'?",
+     "answer": "Because it would mean 'get up and eat'.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l20",
+       "vilnaLine": 22
+      }
+     ]
+    },
+    {
+     "question": "What is the answer to Rav Bibi bar Abaye's wording, 'Take heed in the commandment of affliction'?",
+     "answer": "'Take heed' said of a prohibition is a prohibition, but said of a positive commandment it is a positive commandment.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l23",
+       "vilnaLine": 24
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l23",
+       "vilnaLine": 25
+      }
+     ]
     }
    ],
-   "finalRuling": "The Mishna rules that eating and drinking together within a single lapse of awareness create liability for only one sin-offering, since both derive from a single verse and form one category, while eating combined with performing labor requires two sin-offerings because each stems from its own separate verse.",
+   "finalRuling": "The Mishnah's rulings (lines 17 to 20): one who ate and drank in one lapse of awareness is liable for only one sin-offering; one who ate and did labor is liable for two; one who ate foods not fit for eating, drank liquids not fit for drinking, or drank brine or muryas is exempt.",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
    "prerequisiteKnowledge": [
-    "Background knowledge of eating and drinking context",
-    "Understanding of Yom Kippur halachic framework"
+    "The Mishnah's cases are about Yom Kippur, on which the Torah commands affliction and forbids labor.",
+    "A 'warning' (azhara) is the Torah's statement of a prohibition, as distinct from its statement of the punishment."
    ]
   },
   {
@@ -410,7 +836,7 @@
    "id": "yoma-081a-s04",
    "lineRange": {
     "startVilnaLine": 26,
-    "endVilnaLine": 48
+    "endVilnaLine": 50
    },
    "lines": [
     {
@@ -458,7 +884,7 @@
      "sefariaRef": "Yoma.81a.21"
     },
     {
-     "vilnaLine": 48,
+     "vilnaLine": 50,
      "sefariaRef": "Yoma.81a.22"
     }
    ],
@@ -477,85 +903,155 @@
     "Yoma.81a.22"
    ],
    "display": {
-    "whats": "YK and Shabbat: how the labor prohibition on YK compares to Shabbat",
-    "hint": "The work prohibition on Yom Kippur parallels the Shabbat prohibition; the Gemara compares liability and exceptions between the two.",
-    "title": "YK Labor Prohibition: Compared to Shabbat"
+    "title": "The added time, and the search for a warning about affliction",
+    "whats": "A tanna brings the warning about affliction from the verses. First he limits karet and warning: for labor, verses teach that karet and the warning apply to the day itself and not to the added time; for affliction, a verse teaches this about karet and a logical argument from labor teaches it about the warning. But the warning about affliction on the day itself has not yet been learned. The tanna learns it from the punishments stated for labor and for affliction, but the claim that one of these statements is free for a verbal analogy is refuted in each direction. Ravina: this tanna learns from 'etzem' and 'etzem', and the Gemara shows a free verse among five written about labor. The school of R. Yishmael and Rav Acha bar Yaakov give other sources, and Rav Pappa's words break off.",
+    "hint": "If the Torah states karet for one who is not afflicted, where does it warn him?"
    },
    "learning": {
-    "ahaMoment": "YK and Shabbat have the same labor prohibition - what distinguishes YK is the affliction layer, not any difference in the prohibition of work.",
-    "memoryAnchor": "YK = Shabbat labor prohibition + five afflictions: same labor rules, different added layer.",
-    "learnerQuestion": "How does the work prohibition on Yom Kippur compare to the work prohibition on Shabbat?",
-    "coreTension": "Between YK and Shabbat both having labor prohibitions and the question of whether they are identical, parallel, or different in their operative details.",
-    "coreMove": "The Gemara compares the two: both prohibit the 39 categories of labor, both carry karet for intentional violation, both require a sin-offering for unintentional violation. But YK has the additional five afflictions. The comparison helps define each by the other.",
+    "learnerQuestion": "Do karet and the warning apply to the added time, and from where is the warning about affliction on the day itself learned?",
+    "coreTension": "The verses state karet for one who is not afflicted on the day itself, but the tanna says that the warning about affliction on the day itself has not been learned.",
+    "coreMove": "The tanna wants a verbal analogy from labor, where the Torah punished only after it warned. For that, one of the stated punishments has to be free, and each attempt to show it is free is refuted by a difference between labor and affliction. Ravina moves the analogy to the word 'etzem', and the Gemara supports it with five verses about labor, one of them free for learning affliction from labor.",
+    "resolution": "The added time carries neither karet nor a warning. For the warning on the day itself the page gives several sources, from Ravina, the school of R. Yishmael and Rav Acha bar Yaakov, and does not choose between them; Rav Pappa's statement is cut off here.",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "The YK and Shabbat labor prohibitions share the same 39 categories and penalties; YK's distinctiveness lies in the additional five afflictions, not in the labor prohibition itself."
+     "type": "derivation_principle",
+     "text": "The tanna limits karet and warning to the day itself. The warning about affliction is learned by comparison: as the Torah did not punish there unless it warned, so it did not punish here unless it warned."
     },
-    "learningBlocker": "Students may assume YK has a special or different labor prohibition; the Gemara's comparison shows they share the same structure."
+    "ahaMoment": "The arguments from labor to affliction and back are not there to teach the punishment. They are there to show that one of the stated punishments was not needed, so that it is free to teach the warning.",
+    "learningBlocker": "The first argument runs from affliction to labor, not the other way: labor's punishment could be learned from affliction, so labor's stated punishment would be free. The second argument reverses this and makes affliction's stated punishment the free one.",
+    "memoryAnchor": "The day itself, not the added time. And as there He did not punish unless He warned, so here."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
-     "type": "comparison",
-     "label": "Verse pairs affliction and labor",
-     "speaker": "Gemara",
-     "text": "A tanna derives the affliction laws from 'you shall afflict your souls, you shall do no manner of labor' (Numbers 29:7), and the baraita works through which extensions of the day carry karet, lashes, or neither.",
+     "id": "yoma-081a-l26",
+     "type": "claim",
+     "label": "A tanna brings it from the verses",
+     "speaker": "A tanna",
+     "text": "A tanna brings it from here: 'And you shall afflict your souls, and you shall do no labor'. Rashi: what he brings is the warning about affliction.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-081a-l26",
        "vilnaLine": 26
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l26",
+       "vilnaLine": 27
       }
      ]
     },
     {
-     "id": "step-02",
+     "id": "yoma-081a-l27",
      "type": "derivation",
-     "label": "Karet only on the day itself, not the extension of labor",
-     "speaker": "Gemara",
-     "text": "One might think labor during the pre-YK extension carries karet; 'on that same day' (Leviticus 23:30) teaches that karet applies only to the day itself, not to the added time before it.",
+     "label": "Labor in the added time: no karet",
+     "speaker": "A tanna",
+     "text": "One might think he is punished for the added time of labor. The verse says: 'And any soul that does any labor on that very day (be'etzem hayom hazeh)': for the day itself he is punished with karet, and not for the added time. Rashi on the added time: he did not add from the mundane onto the holy, to stop labor while it was still day.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l29",
+       "lineId": "yoma-081a-l26",
+       "vilnaLine": 27
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l26",
+       "vilnaLine": 28
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l26",
        "vilnaLine": 29
       }
      ]
     },
     {
-     "id": "step-03",
-     "type": "elaboration",
-     "label": "Same limit for the extension of affliction",
-     "speaker": "Gemara",
-     "text": "One might think failing to afflict oneself during the extension carries karet; 'on that same day' (Leviticus 23:29) teaches that karet for non-affliction also applies only to the day itself.",
+     "id": "yoma-081a-l29",
+     "type": "derivation",
+     "label": "Affliction in the added time: no karet",
+     "speaker": "A tanna",
+     "text": "One might think that there is no karet for the added time of labor but there is for the added time of affliction. The verse says: 'For any soul that is not afflicted on that very day shall be cut off': karet is for the day itself, and not for the added time of affliction.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l32",
+       "lineId": "yoma-081a-l29",
+       "vilnaLine": 29
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l29",
+       "vilnaLine": 30
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l29",
+       "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l29",
        "vilnaLine": 32
       }
      ]
     },
     {
-     "id": "step-04",
-     "type": "analysis",
-     "label": "No lashes for labor in the extension either",
-     "speaker": "Gemara",
-     "text": "One might think labor in the extension at least carries a lashes-warning; 'no manner of labor on that same day' (Leviticus 23:28) limits even the warning to the day itself.",
+     "id": "yoma-081a-l32",
+     "type": "derivation",
+     "label": "Labor in the added time: no warning",
+     "speaker": "A tanna",
+     "text": "One might think that he is not punished but is warned about the added time of labor (Rashi: with a prohibition). The verse says: 'And you shall do no labor on that very day': he is warned about the day itself and not about the added time.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l34",
+       "lineId": "yoma-081a-l32",
+       "vilnaLine": 32
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l32",
+       "vilnaLine": 33
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l32",
        "vilnaLine": 34
       }
      ]
     },
     {
-     "id": "step-05",
-     "type": "ruling",
-     "label": "A fortiori: affliction should be even more lenient",
-     "speaker": "Gemara",
-     "text": "One might warn against non-affliction in the extension; logic blocks it - if labor, which applies on every Shabbat and Festival, carries no warning in the extension, then affliction, which does not even apply on those days, surely carries none.",
+     "id": "yoma-081a-l34",
+     "type": "derivation",
+     "label": "Affliction in the added time: no warning, by logic",
+     "speaker": "A tanna",
+     "text": "One might think that he is warned about the added time of affliction. It is a logical argument: labor applies on Shabbatot and Festivals, yet he is not warned about it in the added time; affliction does not apply on Shabbatot and Festivals, so is it not logical that he is not warned about it?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l34",
+       "vilnaLine": 34
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l34",
+       "vilnaLine": 35
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l34",
+       "vilnaLine": 36
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l34",
+       "vilnaLine": 37
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l37",
+     "type": "question",
+     "label": "The warning for the day itself is missing",
+     "speaker": "A tanna",
+     "text": "But the warning about affliction of the day itself we have not learned. From where is it learned?",
      "sourceRefs": [
       {
        "sourceType": "gemara",
@@ -565,147 +1061,361 @@
      ]
     },
     {
-     "id": "step-06",
-     "type": "distinction",
-     "label": "The warning for the day itself is still unsourced",
-     "speaker": "Gemara",
-     "text": "The baraita notes that the actual warning for affliction on the day itself has not yet been derived. It proposes deriving it from labor by a fortiori: if affliction carries karet though it is not observed on Shabbat and Festivals, labor, which is, should all the more so.",
+     "id": "yoma-081a-l38",
+     "type": "derivation",
+     "label": "First attempt: labor's punishment is free",
+     "speaker": "A tanna",
+     "text": "Labor's punishment need not be stated, for it can be learned from affliction: affliction does not apply on Shabbatot and Festivals and carries karet, so labor, which does apply on them, all the more so. Why is it stated? It is free for a verbal analogy from 'punishment' to 'punishment': as with labor He did not punish unless He warned, so with affliction He did not punish unless He warned.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-081a-l37",
-       "vilnaLine": 37
-      }
-     ]
-    },
-    {
-     "id": "step-07",
-     "type": "elaboration",
-     "label": "The a fortiori is set up to license a gezerah shavah",
-     "speaker": "Gemara",
-     "text": "Since the punishment for labor could be derived by logic, its explicit statement is 'available' to teach a verbal analogy: just as labor was punished only after a warning, so affliction was punished only after a warning.",
-     "sourceRefs": [
+       "vilnaLine": 38
+      },
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l41b",
+       "lineId": "yoma-081a-l37",
+       "vilnaLine": 39
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l37",
+       "vilnaLine": 40
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l37",
        "vilnaLine": 41
       }
      ]
     },
     {
-     "id": "step-08",
-     "type": "case",
-     "label": "First refutation of the analogy",
+     "id": "yoma-081a-l41",
+     "type": "objection",
+     "label": "Refuted: labor has an exception",
      "speaker": "Gemara",
-     "text": "The analogy can be refuted: affliction has no permitted exceptions, while labor does - the Temple service overrides it. So one cannot simply carry labor's rule to affliction.",
+     "text": "This can be refuted: affliction was not permitted out of its general rule, but labor was. Rashi: labor's punishment is therefore not free, since one who tries to learn it from affliction can be answered that labor was partly permitted for the Most High.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l44",
+       "lineId": "yoma-081a-l41a",
+       "vilnaLine": 41
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l42",
+     "type": "derivation",
+     "label": "Second attempt: affliction's punishment is free",
+     "speaker": "Gemara, revising the derivation",
+     "text": "Rather, affliction's punishment need not be stated, for it can be learned from labor: labor was permitted out of its general rule and carries karet, so affliction, which was not, all the more so. Why is it stated? It is free for a verbal analogy: as with labor He punished and warned, so with affliction He punished and warned.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l41b",
+       "vilnaLine": 41
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l41b",
+       "vilnaLine": 42
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l41b",
+       "vilnaLine": 43
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l41b",
        "vilnaLine": 44
       }
      ]
     },
     {
-     "id": "step-09",
-     "type": "question",
-     "label": "Reversed a fortiori and its own refutation",
+     "id": "yoma-081a-l44",
+     "type": "objection",
+     "label": "Refuted: labor applies on Shabbat and Festivals",
      "speaker": "Gemara",
-     "text": "Reversing direction: derive affliction's punishment from labor - if labor carries karet despite having exceptions, affliction with no exceptions surely does. But this too is refuted, since labor applies on Shabbat and Festivals while affliction does not.",
+     "text": "This can be refuted: labor applies on Shabbatot and Festivals. Will you say the same of affliction, which does not apply on them?",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l45",
+       "lineId": "yoma-081a-l44",
+       "vilnaLine": 44
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l44",
        "vilnaLine": 45
       }
      ]
     },
     {
-     "id": "step-10",
-     "type": "resolution",
-     "label": "Ravina: the analogy rests on 'same day,' not logic",
-     "speaker": "Gemara",
-     "text": "Ravina explains the tanna actually derives a gezerah shavah from 'same day' stated for both affliction and labor; because that phrase is textually free in both places, the verbal analogy cannot be refuted the way the logical inferences were.",
+     "id": "yoma-081a-l45",
+     "type": "answer",
+     "label": "Ravina: 'etzem' and 'etzem'",
+     "speaker": "Ravina",
+     "text": "This tanna learns from 'etzem' and 'etzem'. It is free, for if it were not free, it could be refuted as we have refuted.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l46",
+       "lineId": "yoma-081a-l45",
+       "vilnaLine": 45
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l45",
        "vilnaLine": 46
       }
      ]
     },
     {
-     "id": "step-11",
-     "type": "elaboration",
-     "label": "Five verses make 'same day' available",
+     "id": "yoma-081a-l46",
+     "type": "proof",
+     "label": "Five verses about labor, one of them free",
      "speaker": "Gemara",
-     "text": "Five verses govern labor on Yom Kippur - warnings for day and night, punishments for day and night, and one spare verse - leaving 'same day' free to teach the affliction-labor analogy for both day and night.",
+     "text": "It is indeed free. Five verses are written about labor: one for the warning by day, one for the warning by night, one for the punishment by day, one for the punishment by night, and one left free to learn affliction from labor, both by day and by night. Rashi: they are four prohibitions and one karet, and a verse not needed for a warning is applied to punishment.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-081a-l46",
        "vilnaLine": 46
-      }
-     ]
-    },
-    {
-     "id": "step-12",
-     "type": "conclusion",
-     "label": "Alternative analogies from Rabbi Yishmael and Rav Acha",
-     "speaker": "Gemara",
-     "text": "Rabbi Yishmael's school derives 'affliction'-'affliction' from the case of rape, and Rav Acha bar Yaakov derives 'Shabbat Shabbaton' from the weekly Shabbat - in each, the Torah punished only where it first warned, so too on Yom Kippur.",
-     "sourceRefs": [
+      },
       {
        "sourceType": "gemara",
-       "lineId": "yoma-081a-l48a",
+       "lineId": "yoma-081a-l46",
+       "vilnaLine": 47
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l46",
        "vilnaLine": 48
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l48",
+     "type": "derivation",
+     "label": "The school of R. Yishmael: 'affliction' and 'affliction'",
+     "speaker": "The school of R. Yishmael",
+     "text": "'Affliction' is stated here and 'affliction' is stated there. As there He did not punish unless He warned, so here He did not punish unless He warned.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l48",
+       "vilnaLine": 48
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l48",
+       "vilnaLine": 49
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l49",
+     "type": "derivation",
+     "label": "Rav Acha bar Yaakov: from the Shabbat of Creation",
+     "speaker": "Rav Acha bar Yaakov",
+     "text": "He learns 'Shabbat Shabbaton' from the Shabbat of Creation: as there He did not punish unless He warned, so here He did not punish unless He warned.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l48",
+       "vilnaLine": 49
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l48",
+       "vilnaLine": 50
+      }
+     ]
+    },
+    {
+     "id": "yoma-081a-l50",
+     "type": "claim",
+     "label": "Rav Pappa's statement begins",
+     "speaker": "Rav Pappa",
+     "text": "'Rav Pappa said': his statement is cut off at the foot of the amud and continues on the next one.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l50",
+       "vilnaLine": 50
       }
      ]
     }
    ],
    "topicTags": [
-    "labor prohibition",
-    "YK and Shabbat",
-    "liability",
-    "comparison"
+    "added-time",
+    "karet",
+    "warning",
+    "affliction",
+    "labor",
+    "gezera-shava",
+    "mufneh"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The pre-Yom-Kippur extension carries the same karet as the day itself.",
-     "correction": "The verses repeatedly limit karet, lashes, and the warning to 'that same day'; the extension is a mitzva to add time but carries none of the day's punishments."
+     "misconception": "One who does labor in the added time is punished with karet.",
+     "correction": "The tanna reads 'on that very day' as the day itself: for that he is punished with karet, and not for the added time of labor. Nor is he warned about the added time."
+    },
+    {
+     "misconception": "A verse teaches that there is no warning about the added time of affliction.",
+     "correction": "The tanna learns that one by a logical argument: labor, which applies on Shabbatot and Festivals, has no warning in the added time, so affliction, which does not apply on them, has none."
+    },
+    {
+     "misconception": "Ravina upholds the analogy from 'punishment' to 'punishment'.",
+     "correction": "Ravina says that this tanna learns from 'etzem' and 'etzem', and that it is free, since otherwise it could be refuted as before."
     }
    ],
-   "relatedSugyot": [],
+   "relatedSugyot": [
+    {
+     "daf": "81a",
+     "sugyaId": "yoma-081a-s03"
+    }
+   ],
    "visualizableElements": [
     {
-     "item": "YK and Shabbat: how the labor prohibition on YK co",
-     "type": "action"
+     "item": "Table of karet and warning for labor and for affliction in the added time: none of the four applies; three are learned from verses, and the warning about affliction by a logical argument",
+     "type": "table"
+    },
+    {
+     "item": "The two refuted attempts: labor's punishment is free (refuted: labor has an exception) and affliction's punishment is free (refuted: labor applies on Shabbatot and Festivals)",
+     "type": "comparison"
+    },
+    {
+     "item": "The five verses about labor: warning by day, warning by night, punishment by day, punishment by night, and one free to learn affliction from labor",
+     "type": "list"
     }
    ],
    "quizSeeds": [
     {
-     "question": "What does the repeated phrase 'on that same day' establish about the extension before and after Yom Kippur?",
-     "answer": "It limits karet, lashes, and even the prohibition's warning to the day itself; performing labor or failing to afflict during the added extension time carries no punishment."
+     "question": "How does the tanna know that there is no warning about the added time of affliction?",
+     "answer": "By a logical argument: labor applies on Shabbatot and Festivals and he is not warned about it in the added time, so for affliction, which does not apply on them, he is not warned either.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l34",
+       "vilnaLine": 36
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l34",
+       "vilnaLine": 37
+      }
+     ]
     },
     {
-     "question": "Why does Ravina insist the affliction-labor link is a gezerah shavah rather than an a fortiori?",
-     "answer": "The logical inferences were refuted in both directions; only a verbal analogy from the textually free phrase 'same day' survives, since a free gezerah shavah cannot be refuted."
+     "question": "What refutes the first attempt, which says that labor's punishment could have been learned from affliction?",
+     "answer": "Affliction was not permitted out of its general rule, but labor was. Rashi: labor was partly permitted for the Most High.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l41a",
+       "vilnaLine": 41
+      }
+     ]
+    },
+    {
+     "question": "According to the Gemara, what are the five verses written about labor for?",
+     "answer": "A warning by day, a warning by night, a punishment by day, a punishment by night, and one left free to learn affliction from labor, by day and by night.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l46",
+       "vilnaLine": 46
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l46",
+       "vilnaLine": 47
+      }
+     ]
+    },
+    {
+     "question": "From what does Rav Acha bar Yaakov learn the matter?",
+     "answer": "He learns 'Shabbat Shabbaton' from the Shabbat of Creation: as there He did not punish unless He warned, so here.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l48",
+       "vilnaLine": 49
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-081a-l48",
+       "vilnaLine": 50
+      }
+     ]
     }
    ],
-   "finalRuling": "Since both the direct and reversed a fortiori arguments linking affliction's punishment to labor's are refuted, Ravina establishes that the warning for failing to afflict oneself on Yom Kippur itself is instead derived from a gezerah shavah on the textually free phrase 'that same day,' stated for both labor and affliction, so that affliction is punished only where it was warned, exactly as labor is.",
-   "difficulty": "intermediate",
+   "finalRuling": "",
+   "difficulty": "advanced",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
    "prerequisiteKnowledge": [
-    "Background knowledge of labor prohibition context",
-    "Understanding of Yom Kippur halachic framework"
+    "The verses discussed are about Yom Kippur.",
+    "In a verbal analogy (gezera shava), a law is carried from one verse to another through a word they share."
    ]
   }
  ],
- "glossary": [],
+ "glossary": [
+  {
+   "he": "תְּרוּמָה",
+   "translit": "teruma",
+   "en": "The produce in the amud's first rulings; one who chews its barley pays the principal without the fifth, and one who swallowed its plums pays the principal and a fifth."
+  },
+  {
+   "he": "כּוֹסֵס",
+   "translit": "koses",
+   "en": "Chews; Rashi: anything a person eats not in its normal manner of eating is called this."
+  },
+  {
+   "he": "חוֹמֶשׁ",
+   "translit": "chomesh",
+   "en": "The fifth paid in addition to the principal; it is not paid by one who chews teruma barley."
+  },
+  {
+   "he": "יַתּוֹבֵי דַּעְתָּא",
+   "translit": "yatuvei da'ata",
+   "en": "Settling the mind; Rav Nachman and R. Yochanan say this is what matters here, and that eating and drinking together do not do it."
+  },
+  {
+   "he": "הֶעְלֵם אֶחָד",
+   "translit": "he'elem echad",
+   "en": "One lapse of awareness; one who ate and drank in it is liable for only one sin-offering."
+  },
+  {
+   "he": "אַזְהָרָה",
+   "translit": "azhara",
+   "en": "A warning, that is, a prohibition stated in the Torah (Rashi explains 'warned' as 'with a prohibition'); Reish Lakish asks why none was stated about affliction."
+  },
+  {
+   "he": "עִינּוּי",
+   "translit": "inui",
+   "en": "Affliction, commanded in 'and you shall afflict your souls'; the amud asks where the warning about it comes from."
+  },
+  {
+   "he": "תּוֹסֶפֶת",
+   "translit": "tosefet",
+   "en": "The added time; Rashi: adding from the mundane onto the holy, to stop labor while it is still day."
+  },
+  {
+   "he": "מוּפְנֶה",
+   "translit": "mufneh",
+   "en": "Free: said of a verse whose own content is not needed, so that it is available for a verbal analogy."
+  },
+  {
+   "he": "גְּזֵרָה שָׁוָה",
+   "translit": "gezera shava",
+   "en": "A verbal analogy; the tanna uses it to learn the warning about affliction from labor."
+  }
+ ],
  "rashiTranslations": [
   {
    "vilnaLine": 1,
@@ -1198,7 +1908,7 @@
    "confidence": "helper",
    "linkedGemaraLineIds": [
     "yoma-081a-l46",
-    "yoma-081a-l48a"
+    "yoma-081a-l48"
    ]
   },
   {
@@ -1209,7 +1919,7 @@
    "source": "talmud.dev",
    "confidence": "helper",
    "linkedGemaraLineIds": [
-    "yoma-081a-l48a"
+    "yoma-081a-l48"
    ]
   }
  ],

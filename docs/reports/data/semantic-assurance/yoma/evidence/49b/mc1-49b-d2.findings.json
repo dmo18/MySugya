@@ -1,0 +1,571 @@
+{
+ "reviewId": "mc1-49b-d2",
+ "daf": "49b",
+ "pageReading": "Lines 1-6 (cited source continued from 49a): how the High Priest moves incense from ladle to palms: fingertips, some say teeth, raised with thumb to between the elbows, returned into the handfuls, heaped (some say scattered). Lines 6-10: hardest rite; revised to one of the hard rites; learn that he scoops twice. Lines 11-13: dilemma whether another priest may enter with the blood if the slaughterer died. 13-16: R. Chanina and R. Ammi no; Reish Lakish and R. Yitzchak yes. 16-18: R. Ammi objects from Pesach withdrawal until slaughter; Pesach differs (mihyot miseh). 18-22: Mar Zutra objects from redeeming a firstborn donkey with a lamb; answered seh-seh from Pesach, tifdeh amplifies, but then what does seh add. Left open; line 23 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].topicTags[0]",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong rite; P6 one name for another",
+   "quote": "kometz",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "והא איכא קמיצה"
+   },
+   "problem": "The page's hard rite is the High Priest's handful of incense (chafina). Kemitza, the meal offering handful, is raised as a different rite.",
+   "fix": "the High Priest's taking of the handful of incense (chafina)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Gemara's revision",
+   "quote": "most difficult",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא זו היא עבודה קשה מעבודות קשות שבמקדש"
+   },
+   "problem": "The Gemara rejects 'the hardest' and concludes it is one of the difficult rites. The write-up states it was called the hardest.",
+   "fix": "one of the most difficult rites in the Temple"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted",
+   "quote": "the most awkward act in the Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "עבודה קשה מעבודות קשות שבמקדש"
+   },
+   "problem": "It is only one of the hard rites, not the single most difficult.",
+   "fix": "one of the hardest rites in the Temple"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וזו היא עבודה קשה שבמקדש"
+   },
+   "problem": "No Mishnah is on this amud. The lines are a source cited by the Gemara (opened with ta shema on 49a) and Gemara discussion.",
+   "fix": "the baraita the Gemara cites (and the Gemara's discussion)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "כיצד הוא עושה"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אוחז את הבזך בראש אצבעותיו"
+   },
+   "problem": "No Rambam or ruling is on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The HP must use bare hands to transfer incense; no vessel is permitted for this step.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אוחז את הבזך בראש"
+   },
+   "problem": "The page states no such ruling, and the transfer is from a vessel, the ladle.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "no vessel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אוחז את הבזך בראש"
+   },
+   "problem": "The page gives no 'no vessel allowed' rule; the incense is moved with the ladle.",
+   "fix": "Delete the vessel clause."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "his thumbs are occupied gripping the spoon and cannot be used for scooping",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ומעלה בגודלו"
+   },
+   "problem": "The page says he holds it with his fingertips (or teeth) and raises it with his thumb; it states no constraint about scooping.",
+   "fix": "he holds the ladle with fingertips or teeth and works it up with his thumb until he can turn it back into his palms"
+  },
+  {
+   "id": "F10",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049b-l01",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וזו היא עבודה קשה"
+   },
+   "problem": "The step about the hardest service links to segment l01 line 2; the words are in segment l06 on lines 6 to 9.",
+   "fix": "yoma-049b-l06, line 6"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "HP grips ladle top with fingertips",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ויש אומרים בשיניו"
+   },
+   "problem": "The alternative that he holds it with his teeth, and the heap or scatter dispute, are left out.",
+   "fix": "Add 'some say with his teeth' and the heap or scatter dispute."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "How does the HP transfer incense from the ladle into his bare palms inside the Holy of Holies?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "שמע מינה חופן וחוזר וחופן"
+   },
+   "problem": "The topic never states the page's conclusion that the High Priest scoops and scoops again, which settles the question from 49a.",
+   "fix": "Add that the Gemara learns from this that he scoops a second time."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "post-slaughter registration is valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ומושכין ידיהן ממנו עד שישחט"
+   },
+   "problem": "Registration and withdrawal end at slaughter.",
+   "fix": "post-slaughter registration is not valid"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source for the derivation",
+   "quote": "ccording to the sheep",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "מהיות משה מחיותה דשה"
+   },
+   "problem": "The Gemara derives the deadline from 'mihyot miseh', read as from the life of the lamb. 'According to the sheep' is not the phrase it expounds.",
+   "fix": "'From being for a lamb' (mihyot miseh), read as: from the life of the lamb"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The verse says the lamb is counted 'according to its eating,'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "שני התם דכתיב מהיות משה"
+   },
+   "problem": "No such verse or reading appears on the page; the difficulty raised is why withdrawal is not allowed until the blood is sprinkled.",
+   "fix": "R. Ammi objects: if blood counts as part of the animal, the baraita should allow withdrawal until sprinkling."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "replacement HP",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "שני התם דכתיב מהיות משה"
+   },
+   "problem": "The Pesach case is raised to test whether blood counts as part of the animal, and the Gemara answers that Pesach is different. The write-up instead makes it a parallel about another person joining an act and says it decides against the replacement priest.",
+   "fix": "R. Ammi objects from the Paschal baraita to 'even with the blood of the bull'; the Gemara answers that Pesach differs, so nothing about the replacement priest follows."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 undecided dispute stated as decided, against two named amoraim",
+   "quote": "cannot simply",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי יצחק אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "Reish Lakish and R. Yitzchak hold the replacement may enter with the first bull's blood, and the page does not decide.",
+   "fix": "It is disputed: R. Chanina and R. Ammi forbid, Reish Lakish and R. Yitzchak permit."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "this parallels the replacement HP question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "וריש לקיש אמר בפר ואפילו בדמו של פר"
+   },
+   "problem": "The topic is undecided and the page rejects the Pesach comparison, so no bottom line belongs.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading about what the topic asks",
+   "quote": "Passover",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "שחט ומת מה הוא שיכנס אחר בדמו"
+   },
+   "problem": "The topic (lines 11 to 22) is whether another priest may enter with the blood after the slaughterer died, with a four-amora dispute and two objections. None of this is stated; a Pesach question the Gemara never asks is put first.",
+   "fix": "Start with the dilemma, the dispute, R. Ammi's objection and Mar Zutra's objection with their answers."
+  },
+  {
+   "id": "F20",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs",
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-049b-l01",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "עד שישחט ואם איתא"
+   },
+   "problem": "All three steps link to segment l01 (incense, lines 3 to 5), outside the topic.",
+   "fix": "Link to yoma-049b-l11, l16 and l18a at their lines."
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "with a slaughtered sheep. 'Nor with a mixed-breed animal'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ומעלה בשני גודליו"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "of the ladle facing between his arms; he raises it with his two thumbs and draws its handle with his thumbs"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "facing between his arms; he raises it with his two thumbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בשה שחוטה"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "with a slaughtered sheep. 'Nor with a mixed breed' - of a goat"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "while it still has the status of a sheep they may do so, but not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מגיע לגובה פס ידו"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "reaches the height of the back of his hand; he then turns it back"
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "reaches the height of the back of his hand; he then turns it back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "בעוד שהווייתו קיימת"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "while it still has the status of a sheep they may withdraw, but not"
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "that even after slaughter it may still be called 'upon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דרך צדה לתוך חפניו"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "sideways into his handfuls, and piles it onto"
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "sideways into his handfuls, and piles it onto",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דלאחר שחיטה נמי"
+   },
+   "problem": "The English belongs to a different Rashi line.",
+   "fix": "that even after slaughter it is still called 'upon"
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 misread syntax",
+   "quote": "since it teaches, in any case, of a goat-and-deer hybrid, and yet not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ולא בכוי. דתיש"
+   },
+   "problem": "'Of a he-goat and a doe' defines the koy. 'It teaches in any case' opens the next point, that the baraita teaches 'and not with a slaughtered one'.",
+   "fix": "'Nor with a koy' - [the offspring] of a he-goat and a doe. It teaches, in any case, 'and not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 21,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The layer of lines 1-6 (baraita) rests on the context lines of 49a",
+  "Vilna print letters against an outside edition"
+ ]
+}

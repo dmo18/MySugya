@@ -1,0 +1,6010 @@
+{
+ "module": "yoma",
+ "daf": "76b",
+ "candidateFingerprint": "7f0d563f9a76e2d9e8be60e6051b36bc74af79880cd439d70182adb581491c83",
+ "topics": [
+  {
+   "sugyaId": "yoma-076b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 17
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "76a",
+    "startVilnaLine": 43,
+    "endVilnaLine": 49,
+    "justification": "Line 1 opens with the last word of a baraita begun on 76a; used only for that speaker label and the background item."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared all s01 authored fields with lines 1 to 17 and found no leftover wrong reading."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked speakers: continued baraita, anonymous Gemara, Rav Kahana line 13, Rava lines 15 to 17."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with whats, summary and misconceptions for Rav Kahana and Rava; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read resolution, takeaway, misconceptions and quiz against the conclusion on lines 8 to 10."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The tirosh question is closed on lines 8 to 10; no field closes anything left open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No s01 field states anything from 77a; the topic ends on line 17."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked Rashi attributions against entries 1 to 24 and Gemara claims against lines 1 to 17."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Three quiz seeds checked against lines 3 to 4, 6 to 10 and 13 to 14."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Final ruling repeats the baraita rule and the vows rule stated on lines 3 to 4 and 9 to 10."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary read sentence by sentence against lines 1 to 40."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "All learning fields read against lines 2 to 17."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Three misconceptions and their line numbers checked."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugyot list is empty, so there is no description to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Four elements checked against lines 5 to 16 and Rashi 8 to 10."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz source lines checked against the words on each cited line."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All s01 source refs fall on lines 1 to 17; only the background item uses 76a."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The word whose meaning the amud discusses. The Gemara concludes that according to everyone it is wine, while in vows one follows the way people speak.",
+     "claims": [
+      {
+       "claim": "the Gemara asks whether tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ותירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "תִּירוֹשׁ",
+     "claims": [
+      {
+       "claim": "the word tirosh is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ותירוש חמרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "tirosh",
+     "claims": [
+      {
+       "claim": "read as tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "וקרינן תירוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A word the Gemara explains here as wine, deriving it from the shekhar of the nazirite.",
+     "claims": [
+      {
+       "claim": "shekhar is derived from the shekhar of the nazirite",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא יליף שכר שכר מנזיר"
+       }
+      },
+      {
+       "claim": "as there it is wine, so here it is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מה להלן יין אף כאן יין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "שֵׁכָר",
+     "claims": [
+      {
+       "claim": "the word shekhar is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שכר שכר מנזיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "shekhar",
+     "claims": [
+      {
+       "claim": "shekhar is the word derived",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יליף שכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Anointing the body with oil; Daniel says 'and anointing I did not anoint'.",
+     "claims": [
+      {
+       "claim": "anointing with oil, from outside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "סכין אותו ונבלע בעצמותיו"
+       }
+      },
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "סִיכָה",
+     "claims": [
+      {
+       "claim": "the word sikhah is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אשכחן סיכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "sikhah",
+     "claims": [
+      {
+       "claim": "sikhah, anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Bathing; Rav Ashi derives from Daniel's words 'and anointing I did not anoint' that refraining from it too is called affliction.",
+     "claims": [
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "as written: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דכתיב וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "asks from where bathing and anointing are called affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "רְחִיצָה",
+     "claims": [
+      {
+       "claim": "the word rechitzah is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "רחיצה מנא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "rechitzah",
+     "claims": [
+      {
+       "claim": "rechitzah, bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רחיצה מגופיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Affliction; the second topic asks from where we know that refraining from bathing and anointing is called by this name.",
+     "claims": [
+      {
+       "claim": "asks from where bathing and anointing are called affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "עִינּוּי",
+     "claims": [
+      {
+       "claim": "the word inui is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "דאיקרי עינוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "inui",
+     "claims": [
+      {
+       "claim": "inui, affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דחשיב כעינוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the word 'liable', which Rashi connects to the verse 'shekhar, do not drink' (Leviticus 10). The Gemara then derives shekhar from the shekhar of the nazirite: just as there it is wine, so here it is wine. It asks whether tirosh is wine, since a baraita teaches that one who vows off tirosh is forbidden all kinds of sweet things and permitted wine. Two verses that suggest tirosh is wine are explained as speaking of what comes from tirosh, but after a third verse, 'harlotry and wine and tirosh take the heart', the Gemara concludes that according to everyone tirosh is wine, and in vows one follows the way people speak. It explains the names yayin (it brings wailing to the world) and tirosh (whoever indulges in it becomes poor), and brings Rav Kahana and Rava, who each read a word as it is written and as it is read: one who merits becomes a head and is gladdened, one who does not becomes poor and desolate. The second topic asks from where we know that refraining from bathing and anointing is called affliction. Anointing is found in Daniel's words 'and anointing I did not anoint', which another verse in Daniel calls afflicting himself. For bathing, Rav Zutra son of Rabbi Toviya cites 'and it came like water within him and like oil in his bones'; the Gemara objects that the tanna used that verse the opposite way, and Rav Ashi derives bathing from the Daniel verse itself. The Gemara then asks what 'and I have come because of your words' means and begins to answer with verses from Ezekiel; the amud ends in the middle of the quotation.",
+     "claims": [
+      {
+       "claim": "the amud opens with the word liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "(חייב)"
+       }
+      },
+      {
+       "claim": "Rashi: because of 'shekhar do not drink'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "חייב. משום שכר אל תשת"
+       }
+      },
+      {
+       "claim": "shekhar is derived from the shekhar of the nazirite",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא יליף שכר שכר מנזיר"
+       }
+      },
+      {
+       "claim": "as there it is wine, so here it is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מה להלן יין אף כאן יין"
+       }
+      },
+      {
+       "claim": "the Gemara asks whether tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ותירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דבר הבא מן התירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      },
+      {
+       "claim": "yayin is so called because it brings wailing to the world",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "יין שמביא יללה לעולם"
+       }
+      },
+      {
+       "claim": "tirosh: whoever indulges in it becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שכל המתגרה בו נעשה רש"
+       }
+      },
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      },
+      {
+       "claim": "Rava contrasts the written form with the read form 'gladdens'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "רמי כתיב ישמח וקרינן ישמח"
+       }
+      },
+      {
+       "claim": "if he merits he becomes a head, if not he becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה ראש לא זכה נעשה רש"
+       }
+      },
+      {
+       "claim": "if he merits it gladdens him, if not it makes him desolate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "זכה משמחו לא זכה משממו"
+       }
+      },
+      {
+       "claim": "asks from where bathing and anointing are called affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+       }
+      },
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "Daniel was told he set his heart to understand and to afflict himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מן היום הראשון אשר נתת את לבך להבין ולהתענות לפני אלהיך"
+       }
+      },
+      {
+       "claim": "Rav Zutra son of Rabbi Toviya cites a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אמר רב זוטרא ברבי טוביה אמר קרא"
+       }
+      },
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "the tanna takes the verse the opposite way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והא תנא איפכא קא נסיב לה"
+       }
+      },
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "asks what 'and I have come because of your words' means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מאי ואני באתי בדבריך"
+       }
+      },
+      {
+       "claim": "answers 'this is what is written' with Ezekiel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היינו דכתיב ושבעים"
+       }
+      },
+      {
+       "claim": "brought to Jerusalem to the inner gate facing north, cut off at 'where'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אל פתח שער הפנימית הפונה צפונה אשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l01a].label",
+     "class": "SEMANTIC",
+     "value": "The opening word: 'liable'",
+     "claims": [
+      {
+       "claim": "the amud opens with the word liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "(חייב)"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l01a].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita (continued from 76a)",
+     "claims": [
+      {
+       "claim": "the word ends a baraita begun on 76a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "ונכנס למקדש חייב"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l01a].text",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the single word 'liable'. Rashi: because of 'shekhar, do not drink' (Leviticus 10).",
+     "claims": [
+      {
+       "claim": "the amud opens with the word liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "(חייב)"
+       }
+      },
+      {
+       "claim": "Rashi: because of 'shekhar do not drink'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "חייב. משום שכר אל תשת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l01a].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The single word on line 1 closes a taught ruling from the previous amud, so it is labelled a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l01b].label",
+     "class": "SEMANTIC",
+     "value": "Shekhar is derived from the nazirite",
+     "claims": [
+      {
+       "claim": "shekhar is derived from the shekhar of the nazirite",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא יליף שכר שכר מנזיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l01b].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara rejects and derives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא יליף שכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l01b].text",
+     "class": "SEMANTIC",
+     "value": "Rather, derive shekhar from the shekhar of the nazirite: just as there it is wine, here too it is wine. Rashi: with wine there is no intoxication except through drinking it.",
+     "claims": [
+      {
+       "claim": "shekhar is derived from the shekhar of the nazirite",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא יליף שכר שכר מנזיר"
+       }
+      },
+      {
+       "claim": "as there it is wine, so here it is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מה להלן יין אף כאן יין"
+       }
+      },
+      {
+       "claim": "Rashi: with wine there is no intoxication",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וביין אין שכרות"
+       }
+      },
+      {
+       "claim": "Rashi: except through drinking it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא בשתייתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l01b].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 replaces the fig reading with a verbal analogy, which answers what shekhar means here."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l02].label",
+     "class": "SEMANTIC",
+     "value": "Is tirosh wine? The baraita on vows",
+     "claims": [
+      {
+       "claim": "the Gemara asks whether tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ותירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "the Gemara brings a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "והתניא הנודר מן התירוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l02].text",
+     "class": "SEMANTIC",
+     "value": "Is tirosh wine? But it was taught: one who vows off tirosh is forbidden all kinds of sweet things and permitted wine. Rashi: the sweet things are new fruits, apples and grapes.",
+     "claims": [
+      {
+       "claim": "the Gemara asks whether tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ותירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "Rashi: sweet things are new fruits, apples",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "בפירות חדשים בתפוחים"
+       }
+      },
+      {
+       "claim": "Rashi: and grapes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בענבים: ומותר ביין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l02].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 2 to 4 challenge the identification of tirosh as wine from a baraita, so it is an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l04].label",
+     "class": "SEMANTIC",
+     "value": "'Tirosh makes maidens speak', and the answer",
+     "claims": [
+      {
+       "claim": "verse: tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ותירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דבר הבא מן התירוש ינובב בתולות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous challenge and answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ולאו חמרא הוא והכתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l04].text",
+     "class": "SEMANTIC",
+     "value": "And is it not wine? But it is written, 'and tirosh makes maidens speak' (Zechariah 9:17). Rashi: this is good wine, which intoxicates a person so that he reveals the secrets of his heart, sealed like a maiden. Answer: something that comes from tirosh makes maidens speak. Rashi: it comes from the grapes.",
+     "claims": [
+      {
+       "claim": "is it not wine, but it is written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ולאו חמרא הוא והכתיב"
+       }
+      },
+      {
+       "claim": "verse: tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ותירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "Rashi: good wine that makes a person reveal the secrets of his heart",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "טוב שהוא משכר את האדם לגלות סתרי לבו"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דבר הבא מן התירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "Rashi: tirosh in the verse means the grapes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מן הענבים והכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l04].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4 to 6 push back with a verse from Zechariah and then answer it, so objection fits the move that opens the step."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l06].label",
+     "class": "SEMANTIC",
+     "value": "'Your vats will overflow with tirosh', and the answer",
+     "claims": [
+      {
+       "claim": "verse: your vats will overflow with tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "והכתיב ותירוש יקביך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l06].text",
+     "class": "SEMANTIC",
+     "value": "But it is written, 'and your vats will overflow with tirosh' (Proverbs 3:10). Rashi: a yekev in Scripture is the pit in front of the winepress, where wine is put and not grapes. Answer: something that comes from tirosh will make your vats overflow. Rashi: only the grapes are called tirosh, not the wine.",
+     "claims": [
+      {
+       "claim": "verse: your vats will overflow with tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "Rashi: a yekev is the pit before the winepress",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "וכל יקב שבמקרא הוא הבור"
+       }
+      },
+      {
+       "claim": "Rashi: grapes are not placed there, only wine",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שלפני הגת ושם אין הענבים נתונים"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "Rashi: only grapes, never wine, are called tirosh",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "היין נקרא תירוש אלא הענבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l06].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 6 to 7 raise a second verse against the answer and then resolve it, so objection fits."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l07].label",
+     "class": "SEMANTIC",
+     "value": "'Harlotry and wine and tirosh take the heart'",
+     "claims": [
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "והא כתיב זנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l07].text",
+     "class": "SEMANTIC",
+     "value": "But it is written, 'harlotry and wine and tirosh take the heart' (Hosea 4:11). Rashi: and eating grapes does not intoxicate.",
+     "claims": [
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      },
+      {
+       "claim": "Rashi: eating grapes does not intoxicate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ענבים אינה משכרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l07].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 7 to 8 raise a third verse that the Gemara does not answer the same way, which is an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l08].label",
+     "class": "SEMANTIC",
+     "value": "Tirosh is wine; vows follow the way people speak",
+     "claims": [
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous conclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l08].text",
+     "class": "SEMANTIC",
+     "value": "Rather, according to everyone tirosh is wine, and in vows follow the way people speak. Rashi: people do not usually call wine tirosh, and so he is permitted wine.",
+     "claims": [
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      },
+      {
+       "claim": "Rashi: people do not usually call wine tirosh, so wine is permitted",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואין דרכן לקרות"
+       }
+      },
+      {
+       "claim": "Rashi: wine is not called tirosh, therefore it is permitted",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "את היין תירוש לכך מותר ביין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l08].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 8 to 10 give the concluding reply that tirosh is wine and vows follow speech, so it is an answer."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l10].label",
+     "class": "SEMANTIC",
+     "value": "Why it is called yayin and why tirosh",
+     "claims": [
+      {
+       "claim": "asks why both names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואמאי קרי ליה יין ואמאי קרי ליה תירוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l10].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואמאי קרי ליה יין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l10].text",
+     "class": "SEMANTIC",
+     "value": "Why is it called yayin, and why is it called tirosh? Yayin, because it brings wailing to the world; tirosh, because whoever indulges in it becomes poor (rash). Rashi: through wine licentiousness increases and punishment comes to the world, and yayin is a term of mourning and wailing.",
+     "claims": [
+      {
+       "claim": "asks why both names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואמאי קרי ליה יין ואמאי קרי ליה תירוש"
+       }
+      },
+      {
+       "claim": "yayin is so called because it brings wailing to the world",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "יין שמביא יללה לעולם"
+       }
+      },
+      {
+       "claim": "tirosh: whoever indulges in it becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שכל המתגרה בו נעשה רש"
+       }
+      },
+      {
+       "claim": "Rashi: through wine licentiousness increases",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ע\"י היין רב הניאוף"
+       }
+      },
+      {
+       "claim": "Rashi: punishment comes to the world",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ופורענות באה לעולם"
+       }
+      },
+      {
+       "claim": "Rashi: a term of mourning and wailing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "תאניה ויללה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l10].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 10 to 13 explain the two names homiletically, which is a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l13].label",
+     "class": "SEMANTIC",
+     "value": "Written tirash, read tirosh",
+     "claims": [
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l13].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana",
+     "claims": [
+      {
+       "claim": "Rav Kahana is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רב כהנא רמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l13].text",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana raised a contradiction: it is written tirash and we read tirosh. If he merits, he becomes a head (rosh); if he does not merit, he becomes poor (rash). Rashi: 'merits' means to drink in measure, and he becomes a head because the wine opens his heart with wisdom.",
+     "claims": [
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      },
+      {
+       "claim": "if he merits he becomes a head, if not he becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה ראש לא זכה נעשה רש"
+       }
+      },
+      {
+       "claim": "Rashi: merits means drinking in measure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "זכה. לשתות לפי"
+       }
+      },
+      {
+       "claim": "Rashi: he becomes a head since it opens his heart with wisdom",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "נעשה ראש. שמפקח לבו"
+       }
+      },
+      {
+       "claim": "Rashi: with wisdom",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בחכמה: כתיב ישמח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l13].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 13 to 14 are Rav Kahana's homily on the spelling, which is a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l15].label",
+     "class": "SEMANTIC",
+     "value": "Written with a shin, read 'gladdens'",
+     "claims": [
+      {
+       "claim": "Rava contrasts the written form with the read form 'gladdens'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "רמי כתיב ישמח וקרינן ישמח"
+       }
+      },
+      {
+       "claim": "Rashi: with a shin, a term of desolation",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "כתיב ישמח. בשי\"ן לשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l15].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava raised the contradiction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "(והיינו דרבא דרבא) רמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l15].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara links this with Rava. Rava raised a contradiction: it is written with a shin (Rashi: a term of desolation) and we read 'gladdens'. If he merits, it gladdens him; if he does not merit, it makes him desolate. The Gemara adds: this is what Rava said, 'wine and fragrant scents made me perceptive'.",
+     "claims": [
+      {
+       "claim": "the Gemara links this with Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "(והיינו דרבא דרבא)"
+       }
+      },
+      {
+       "claim": "Rava contrasts the written form with the read form 'gladdens'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "רמי כתיב ישמח וקרינן ישמח"
+       }
+      },
+      {
+       "claim": "Rashi: with a shin, a term of desolation",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "כתיב ישמח. בשי\"ן לשון"
+       }
+      },
+      {
+       "claim": "if he merits it gladdens him, if not it makes him desolate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "זכה משמחו לא זכה משממו"
+       }
+      },
+      {
+       "claim": "this is what Rava said: wine and fragrances made me perceptive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דאמר רבא חמרא וריחני פקחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l15].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 15 to 17 are Rava's homily on written and read forms, which is a teaching."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three verse challenges, a rule about vows and two spelling homilies make an intermediate passage."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If one who vows off tirosh may still drink wine, how can the Gemara conclude that according to everyone tirosh is wine?",
+     "claims": [
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Is tirosh wine? Verses, vows, and what wine does to the one who drinks it",
+     "claims": [
+      {
+       "claim": "the Gemara asks whether tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ותירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      },
+      {
+       "claim": "this is what Rava said: wine and fragrances made me perceptive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דאמר רבא חמרא וריחני פקחין"
+       }
+      },
+      {
+       "claim": "if he merits it gladdens him, if not it makes him desolate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "זכה משמחו לא זכה משממו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara derives shekhar from the shekhar of the nazirite: there it is wine, and here too it is wine. Is tirosh wine? A baraita says that one who vows off tirosh is forbidden all kinds of sweet things and permitted wine. Yet verses suggest that it is wine. 'Tirosh makes maidens speak' and 'your vats will overflow with tirosh' are explained as speaking of something that comes from tirosh (Rashi: tirosh here means the grapes). After 'harlotry and wine and tirosh take the heart', the Gemara concludes: according to everyone tirosh is wine, and in vows follow the way people speak. Why the two names? Yayin, because it brings wailing to the world; tirosh, because whoever indulges in it becomes poor (rash). Rav Kahana: it is written tirash and we read tirosh; if he merits he becomes a head (rosh), if he does not merit he becomes poor (rash). Rava: it is written with a shin and we read 'gladdens'; if he merits it gladdens him, if he does not merit it makes him desolate. This is what Rava said: wine and fragrant scents made me perceptive.",
+     "claims": [
+      {
+       "claim": "shekhar is derived from the shekhar of the nazirite",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא יליף שכר שכר מנזיר"
+       }
+      },
+      {
+       "claim": "as there it is wine, so here it is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מה להלן יין אף כאן יין"
+       }
+      },
+      {
+       "claim": "the Gemara asks whether tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ותירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "verse: tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ותירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "verse: your vats will overflow with tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "Rashi: tirosh in the verse means the grapes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מן הענבים והכי"
+       }
+      },
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      },
+      {
+       "claim": "yayin is so called because it brings wailing to the world",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "יין שמביא יללה לעולם"
+       }
+      },
+      {
+       "claim": "tirosh: whoever indulges in it becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שכל המתגרה בו נעשה רש"
+       }
+      },
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      },
+      {
+       "claim": "if he merits he becomes a head, if not he becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה ראש לא זכה נעשה רש"
+       }
+      },
+      {
+       "claim": "Rava contrasts the written form with the read form 'gladdens'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "רמי כתיב ישמח וקרינן ישמח"
+       }
+      },
+      {
+       "claim": "if he merits it gladdens him, if not it makes him desolate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "זכה משמחו לא זכה משממו"
+       }
+      },
+      {
+       "claim": "this is what Rava said: wine and fragrances made me perceptive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דאמר רבא חמרא וריחני פקחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The baraita's rule (lines 3 to 4): one who vows off tirosh is forbidden all kinds of sweet things and permitted wine. The Gemara (lines 9 to 10): in vows, follow the way people speak.",
+     "claims": [
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The way people speak; the Gemara says that this is what one follows in vows.",
+     "claims": [
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "לְשׁוֹן בְּנֵי אָדָם",
+     "claims": [
+      {
+       "claim": "the phrase is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "leshon benei adam",
+     "claims": [
+      {
+       "claim": "leshon benei adam",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Rashi: wherever it appears in Scripture, the pit in front of the winepress, where the wine is put and not the grapes.",
+     "claims": [
+      {
+       "claim": "Rashi: every yekev in Scripture is the pit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "וכל יקב שבמקרא הוא הבור"
+       }
+      },
+      {
+       "claim": "Rashi: before the winepress, grapes not placed there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שלפני הגת ושם אין הענבים"
+       }
+      },
+      {
+       "claim": "but the wine",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אלא היין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "יֶקֶב",
+     "claims": [
+      {
+       "claim": "Rashi uses the word yekev",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "וכל יקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "yekev",
+     "claims": [
+      {
+       "claim": "yekev in Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "יקב שבמקרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "'He merited'; Rashi explains it here as drinking in measure.",
+     "claims": [
+      {
+       "claim": "he merited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה ראש"
+       }
+      },
+      {
+       "claim": "Rashi: merits means drinking in measure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "זכה. לשתות לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "זָכָה",
+     "claims": [
+      {
+       "claim": "the word is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "zakhah",
+     "claims": [
+      {
+       "claim": "zakhah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "זכה משמחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana finds both outcomes in one word: written tirash, it holds 'poor' (rash); read tirosh, it holds 'head' (rosh). Which one happens depends on whether the person merits, which Rashi explains as drinking in measure.",
+     "claims": [
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      },
+      {
+       "claim": "if he merits he becomes a head, if not he becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה ראש לא זכה נעשה רש"
+       }
+      },
+      {
+       "claim": "Rashi: merits means drinking in measure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "זכה. לשתות לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara first defends the view that tirosh is not wine: in 'tirosh makes maidens speak' and 'your vats will overflow with tirosh', the verse means something that comes from tirosh. When 'harlotry and wine and tirosh take the heart' is quoted, it does not give that answer again (Rashi on this verse: eating grapes does not intoxicate). It says 'rather': according to everyone tirosh is wine, and the baraita's rule is about vows, where one follows the way people speak.",
+     "claims": [
+      {
+       "claim": "answer: what comes from tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דבר הבא מן התירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      },
+      {
+       "claim": "Rashi: eating grapes does not intoxicate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ענבים אינה משכרת"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The baraita permits wine to one who vows off tirosh, so tirosh seems not to be wine. The verses the Gemara quotes speak of tirosh as something that makes maidens speak, fills the vats and takes the heart, so tirosh seems to be wine.",
+     "claims": [
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "verse: tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ותירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "verse: your vats will overflow with tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does the word tirosh mean wine, or the sweet fruit that wine comes from?",
+     "claims": [
+      {
+       "claim": "the Gemara asks whether tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ותירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "Rashi: tirosh in the verse means the grapes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מן הענבים והכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The answer 'something that comes from tirosh' is given twice, so it is easy to take it as the Gemara's conclusion. After the third verse the Gemara says 'rather' and concludes that tirosh is wine.",
+     "claims": [
+      {
+       "claim": "answer: what comes from tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דבר הבא מן התירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Three verses: maidens, vats, heart. The first two are answered with 'what comes from tirosh'; the third brings 'rather, tirosh is wine'. Then rosh or rash, gladdened or desolate.",
+     "claims": [
+      {
+       "claim": "verse: tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ותירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "verse: your vats will overflow with tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דבר הבא מן התירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "if he merits he becomes a head, if not he becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה ראש לא זכה נעשה רש"
+       }
+      },
+      {
+       "claim": "if he merits it gladdens him, if not it makes him desolate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "זכה משמחו לא זכה משממו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "According to everyone tirosh is wine, and in vows follow the way people speak. Rashi: people do not usually call wine tirosh, and so wine is permitted to the one who vowed.",
+     "claims": [
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      },
+      {
+       "claim": "Rashi: people do not usually call wine tirosh, so wine is permitted",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואין דרכן לקרות"
+       }
+      },
+      {
+       "claim": "Rashi: wine is not called tirosh, therefore it is permitted",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "את היין תירוש לכך מותר ביין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this page the verses and the baraita do not conflict about tirosh: according to everyone the word means wine, and the baraita permits wine because in vows one follows the way people speak.",
+     "claims": [
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway concerns what the word means versus how vows are read, which is a conceptual point."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes that according to everyone tirosh is wine, and in vows one follows the way people speak (ובנדרים הלך אחר לשון בני אדם, lines 8 to 10).",
+     "claims": [
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      },
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita that permits wine to one who vows off tirosh shows that tirosh in the verses is not wine.",
+     "claims": [
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "It gives that answer for 'makes maidens speak' and 'your vats will overflow'. After 'harlotry and wine and tirosh take the heart' it says 'rather, according to everyone tirosh is wine' (lines 5 to 9).",
+     "claims": [
+      {
+       "claim": "answer: what comes from tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דבר הבא מן התירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers all three verses by saying that they speak of something that comes from tirosh.",
+     "claims": [
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana speaks of tirosh, written tirash (lines 13 to 14). Rava speaks of a different word, written with a shin and read 'gladdens' (lines 15 to 16).",
+     "claims": [
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      },
+      {
+       "claim": "Rava contrasts the written form with the read form 'gladdens'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "רמי כתיב ישמח וקרינן ישמח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana and Rava both explain the spelling of the word tirosh.",
+     "claims": [
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      },
+      {
+       "claim": "Rava contrasts the written form with the read form 'gladdens'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "רמי כתיב ישמח וקרינן ישמח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 76a: the Gemara was looking for a source that drinking is included in eating. It first cited a verse that says 'and you shall eat' about tirosh, saying that tirosh is wine. Rav Acha bar Yaakov then cited 'and for wine and for shekhar', since shekhar is a drink and the Torah calls it eating. The Gemara suggested that this shekhar might be pressed figs of Ke'ilah, because a baraita teaches that one who ate them, and drank honey and milk, and entered the Temple is liable. The word 'liable' at the top of this amud ends that baraita.",
+     "claims": [
+      {
+       "claim": "76a sought a source that drinking is in eating",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "מנין לשתיה שהיא בכלל אכילה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "a verse with 'you shall eat' about tirosh, which is wine",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "תירושך ויצהרך תירוש חמרא הוא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav Acha bar Yaakov cites wine and shekhar",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "אמר רב אחא בר יעקב מהכא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "shekhar is a drink and the Torah calls it eating",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "שכר שתיה הוא וקרייה רחמנא ואכלת"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "perhaps Keilah pressed figs, per a baraita",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ודילמא דבילה קעילית דתניא אכל דבילה קעילית ושתה דבש וחלב ונכנס למקדש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the word liable ends the baraita",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "חייב"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "In vows one follows the way people speak. Rashi: people do not usually call wine tirosh, and so he is permitted wine.",
+     "claims": [
+      {
+       "claim": "in vows one follows the way people speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ובנדרים הלך אחר לשון בני אדם"
+       }
+      },
+      {
+       "claim": "Rashi: people do not usually call wine tirosh, so wine is permitted",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואין דרכן לקרות"
+       }
+      },
+      {
+       "claim": "Rashi: wine is not called tirosh, therefore it is permitted",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "את היין תירוש לכך מותר ביין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "A baraita permits wine to one who vows off tirosh. How does the Gemara fit this with its conclusion that tirosh is wine?",
+     "claims": [
+      {
+       "claim": "a baraita: one who vows off tirosh is forbidden all sweet things and permitted wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Something that comes from tirosh will make the vats overflow. Rashi: the grapes are what is called tirosh, and they make the vats overflow with wine.",
+     "claims": [
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "Rashi: grapes will make your vats overflow with wine",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "המפריצים יקביך ביין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara at first explain 'your vats will overflow with tirosh' if tirosh is not wine?",
+     "claims": [
+      {
+       "claim": "verse: your vats will overflow with tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "answer: what comes from tirosh makes the vats overflow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דבר הבא מן התירוש יקביך יפרוצו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "If he merits, he becomes a head (rosh); if he does not merit, he becomes poor (rash). Rashi explains 'merits' as drinking in measure.",
+     "claims": [
+      {
+       "claim": "if he merits he becomes a head, if not he becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה ראש לא זכה נעשה רש"
+       }
+      },
+      {
+       "claim": "Rashi: merits means drinking in measure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "זכה. לשתות לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What two outcomes does Rav Kahana find in the word written tirash and read tirosh?",
+     "claims": [
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Three verses about tirosh in order: maidens who speak, overflowing vats, and a heart taken away; the first two are answered, and the third leads to 'rather, tirosh is wine'",
+     "claims": [
+      {
+       "claim": "verse: tirosh makes maidens speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ותירוש ינובב בתולות"
+       }
+      },
+      {
+       "claim": "verse: your vats will overflow with tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותירוש יקביך יפרוצו"
+       }
+      },
+      {
+       "claim": "verse: harlotry, wine and tirosh take the heart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "זנות ויין ותירוש יקח לב"
+       }
+      },
+      {
+       "claim": "conclusion: according to everyone tirosh is wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The three verses come one after another on lines 5 to 9, so sequence fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The pit in front of the winepress, which holds wine and not grapes (Rashi)",
+     "claims": [
+      {
+       "claim": "Rashi: the pit before the winepress",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "וכל יקב שבמקרא הוא הבור"
+       }
+      },
+      {
+       "claim": "Rashi: grapes are not placed there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ושם אין הענבים נתונים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "object",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element depicts a physical pit described by Rashi, so object fits."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "One word in two forms: written tirash and read tirosh, leading to 'poor' (rash) or 'head' (rosh)",
+     "claims": [
+      {
+       "claim": "Rav Kahana contrasts written tirash with read tirosh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב כהנא רמי כתיב תירש וקרינן תירוש"
+       }
+      },
+      {
+       "claim": "if he merits he becomes a head, if not he becomes poor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "זכה נעשה ראש לא זכה נעשה רש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 14 sets head against poor for two forms of one word, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[3].item",
+     "class": "SEMANTIC",
+     "value": "Wine that gladdens the one who merits and makes desolate the one who does not",
+     "claims": [
+      {
+       "claim": "if he merits it gladdens him, if not it makes him desolate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "זכה משמחו לא זכה משממו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[3].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 16 sets gladdening against desolation, so contrast fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-076b-s02",
+   "lineRange": {
+    "startVilnaLine": 17,
+    "endVilnaLine": 40
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared all s02 authored fields with lines 17 to 40 and found no leftover wrong reading."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Yehuda line 21, Rav Zutra line 27, Rav Ashi line 35 and the anonymous steps."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Step speakers agree with whats, learning fields and visualizable elements."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, takeaway and quiz all give Rav Ashi's source as on lines 35 to 36."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The Ezekiel quotation is described as cut off in whats, resolution and the last step."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No field states what follows the word asher on line 40."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked Rashi attributions against entries 25 to 43 and Gemara claims against lines 17 to 40."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Three quiz seeds checked against lines 22 to 36."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Final ruling is empty for this source-seeking topic."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Second half of the page summary checked against lines 17 to 40."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "All learning fields read against lines 17 to 40."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Three misconceptions and their line numbers checked."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugyot list is empty, so there is no description to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Four elements checked against lines 18 to 38 and Rashi 29 to 34."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz source lines checked against the words on each cited line."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All s02 source refs fall on lines 17 to 40."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-076b-l17].label",
+     "class": "SEMANTIC",
+     "value": "Where are they called affliction? Daniel's words",
+     "claims": [
+      {
+       "claim": "asks from where bathing and anointing are called affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+       }
+      },
+      {
+       "claim": "Daniel: pleasant bread I did not eat, meat and wine did not enter my mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לחם חמודות לא אכלתי ובשר ויין לא בא אל פי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l17].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וסיכה מנא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l17].text",
+     "class": "SEMANTIC",
+     "value": "From where do we know that bathing and anointing are called affliction? As it is written: 'Pleasant bread I did not eat, and meat and wine did not enter my mouth, and anointing I did not anoint' (Daniel 10:3).",
+     "claims": [
+      {
+       "claim": "asks from where bathing and anointing are called affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+       }
+      },
+      {
+       "claim": "Daniel: pleasant bread I did not eat, meat and wine did not enter my mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לחם חמודות לא אכלתי ובשר ויין לא בא אל פי"
+       }
+      },
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l17].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 17 to 20 open with the question of a source and cite Daniel, so question fits."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l20].label",
+     "class": "SEMANTIC",
+     "value": "What 'pleasant bread' means",
+     "claims": [
+      {
+       "claim": "asks what pleasant bread means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מאי לחם חמודות לא אכלתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l20].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda son of Rav Shmuel bar Shilat",
+     "claims": [
+      {
+       "claim": "Rav Yehuda son of Rav Shmuel bar Shilat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יהודה בריה דרב שמואל בר שילת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l20].text",
+     "class": "SEMANTIC",
+     "value": "What is 'pleasant bread I did not eat'? Even bread of pure wheat he did not eat. Rashi: fine, clean wheat; the Aramaic translation uses the same word for the 'choice' (chamudot) garments of Esau.",
+     "claims": [
+      {
+       "claim": "asks what pleasant bread means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מאי לחם חמודות לא אכלתי"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: even bread of pure wheat he did not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אמר רב יהודה בריה דרב שמואל בר שילת אפילו נהמא דחיטי דכייתא לא אכל"
+       }
+      },
+      {
+       "claim": "Rashi: fine clean wheat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חטים נאות ונקיות"
+       }
+      },
+      {
+       "claim": "Rashi: as the translation of Esau's choice garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כדמתרגמינן את בגדי עשו החמודות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l20].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20 to 22 are an amora's explanation of the words pleasant bread, which is a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l22].label",
+     "class": "SEMANTIC",
+     "value": "It counts as affliction: 'and to afflict yourself'",
+     "claims": [
+      {
+       "claim": "Daniel was told he set his heart to understand and to afflict himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מן היום הראשון אשר נתת את לבך להבין ולהתענות לפני אלהיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l22].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question and proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומנא לן דחשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l22].text",
+     "class": "SEMANTIC",
+     "value": "And from where do we know that it is considered like affliction? As it is written: 'Fear not, Daniel, for from the first day that you set your heart to understand and to afflict yourself before your God, your words were heard, and I have come because of your words' (Daniel 10:12).",
+     "claims": [
+      {
+       "claim": "asks how we know it is considered affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומנא לן דחשיב כעינוי"
+       }
+      },
+      {
+       "claim": "Daniel was told he set his heart to understand and to afflict himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מן היום הראשון אשר נתת את לבך להבין ולהתענות לפני אלהיך"
+       }
+      },
+      {
+       "claim": "your words were heard and I came because of them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "נשמעו דבריך ואני באתי בדבריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l22].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 22 to 26 supply the verse that answers how this is considered affliction."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l27].label",
+     "class": "SEMANTIC",
+     "value": "Bathing: 'like water within him and like oil in his bones'",
+     "claims": [
+      {
+       "claim": "anointing is found; from where bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אשכחן סיכה רחיצה מנא לן"
+       }
+      },
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l27].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Zutra son of Rabbi Toviya",
+     "claims": [
+      {
+       "claim": "Rav Zutra son of Rabbi Toviya cites a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אמר רב זוטרא ברבי טוביה אמר קרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l27].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara: we have found anointing; from where do we know bathing? Rav Zutra son of Rabbi Toviya: the verse says, 'and it came like water within him and like oil in his bones' (Psalms 109:18).",
+     "claims": [
+      {
+       "claim": "anointing is found; from where bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אשכחן סיכה רחיצה מנא לן"
+       }
+      },
+      {
+       "claim": "Rav Zutra son of Rabbi Toviya cites a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אמר רב זוטרא ברבי טוביה אמר קרא"
+       }
+      },
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l27].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 27 to 29 answer the question about bathing with Rav Zutra's verse."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l29].label",
+     "class": "SEMANTIC",
+     "value": "Perhaps the water means drinking?",
+     "claims": [
+      {
+       "claim": "objection: say it means drinking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואימא כשתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l29].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection and reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואימא כשתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l29].text",
+     "class": "SEMANTIC",
+     "value": "But say that it is like drinking! Answer: it is like the oil. Just as the oil is from outside, so the water is from outside. Rashi: oil is smeared from outside and absorbed in his bones, and so the water is absorbed from outside through bathing.",
+     "claims": [
+      {
+       "claim": "objection: say it means drinking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואימא כשתיה"
+       }
+      },
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      },
+      {
+       "claim": "Rashi: oil is smeared from outside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מה שמן מבחוץ"
+       }
+      },
+      {
+       "claim": "Rashi: absorbed in his bones",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "סכין אותו ונבלע בעצמותיו"
+       }
+      },
+      {
+       "claim": "Rashi: water absorbed from outside through bathing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מים בקרבו הנבלעות דרך החוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l29].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29 to 31 raise the drinking reading against the proof and reject it, so objection fits."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l31].label",
+     "class": "SEMANTIC",
+     "value": "The tanna takes the verse the opposite way",
+     "claims": [
+      {
+       "claim": "the tanna takes the verse the opposite way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והא תנא איפכא קא נסיב לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l31].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a mishnah",
+     "claims": [
+      {
+       "claim": "the Gemara cites a taught source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "קא נסיב לה דתנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l31].text",
+     "class": "SEMANTIC",
+     "value": "But the tanna takes it the opposite way, as we learned: From where do we know that anointing is like drinking on Yom Kippur? Though there is no proof of the matter, there is a hint of it, as it says, 'and it came like water within him and like oil in his bones'. Rashi: so the water in the verse is drinking, and oil is learned from water, yet you learn water from oil.",
+     "claims": [
+      {
+       "claim": "the tanna takes the verse the opposite way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והא תנא איפכא קא נסיב לה"
+       }
+      },
+      {
+       "claim": "source that anointing is like drinking on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה שהיא כשתיה ביום הכפורים"
+       }
+      },
+      {
+       "claim": "no proof of the matter, only a hint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "על פי שאין ראיה לדבר זכר לדבר"
+       }
+      },
+      {
+       "claim": "the hint is the verse of water and oil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "Rashi: the water of the verse is drinking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אלמא מים דקרא שתיה הוא"
+       }
+      },
+      {
+       "claim": "Rashi: oil is learned from water, yet you learn water from oil",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושמן הוא דיליף ממים ואת ילפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l31].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31 to 34 challenge the proof from the tanna's opposite use of the verse."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l34].label",
+     "class": "SEMANTIC",
+     "value": "Bathing from the Daniel verse itself",
+     "claims": [
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l34].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi",
+     "claims": [
+      {
+       "claim": "Rav Ashi is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l34].text",
+     "class": "SEMANTIC",
+     "value": "Rather, Rav Ashi said: bathing is learned from the verse itself, as it is written, 'and anointing I did not anoint'. Rashi: from the extra wording, since it could have written 'and I did not anoint'.",
+     "claims": [
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "as written: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דכתיב וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "Rashi: learned from the extra wording",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מריבויא דלישנא וסוך"
+       }
+      },
+      {
+       "claim": "Rashi: it could have written 'and I did not anoint'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ומצי למכתב ולא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l34].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 34 to 36 give Rav Ashi's replacement source, which answers the objection."
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l36].label",
+     "class": "SEMANTIC",
+     "value": "What does 'and I have come because of your words' mean?",
+     "claims": [
+      {
+       "claim": "asks what 'and I have come because of your words' means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מאי ואני באתי בדבריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l36].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מאי ואני באתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l36].text",
+     "class": "SEMANTIC",
+     "value": "What is 'and I have come because of your words'? Rashi: 'I entered inside the Curtain for your sake', and the question is when he was driven out of it, that he needed to enter. The Gemara answers, 'this is what is written', and quotes from Ezekiel (8:11 and 8:3): seventy men of the elders of Israel with Yaazanyahu son of Shafan among them, each with his censer in his hand, and then 'and he sent forth the form of a hand and took me by the lock of my head, and a spirit lifted me up between the earth and the heavens and brought me to Jerusalem in visions of God, to the entrance of the inner gate that faces north, where'. The quotation is cut off at the end of the amud and continues on the next.",
+     "claims": [
+      {
+       "claim": "asks what 'and I have come because of your words' means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מאי ואני באתי בדבריך"
+       }
+      },
+      {
+       "claim": "Rashi: I entered inside the Curtain for your sake",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפרגוד בשבילך"
+       }
+      },
+      {
+       "claim": "Rashi: when was he driven out, that he needed to enter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "מתי נגרש מתוכו שהוצרך ליכנס"
+       }
+      },
+      {
+       "claim": "answers 'this is what is written' with Ezekiel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היינו דכתיב ושבעים"
+       }
+      },
+      {
+       "claim": "seventy elders with Yaazanyahu son of Shafan among them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "איש מזקני [בית] ישראל ויאזניהו בן שפן עומד בתוכם"
+       }
+      },
+      {
+       "claim": "each with censer in hand, cloud of incense rising",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ואיש מקטרתו בידו ועתר ענן הקטורת עולה"
+       }
+      },
+      {
+       "claim": "the form of a hand took him by the lock of his head",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "וישלח תבנית יד ויקחני בציצת ראשי"
+       }
+      },
+      {
+       "claim": "a spirit lifted him between earth and heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ותשא אותי רוח בין הארץ ובין השמים"
+       }
+      },
+      {
+       "claim": "brought to Jerusalem to the inner gate facing north, cut off at 'where'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אל פתח שער הפנימית הפונה צפונה אשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-076b-l36].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 36 opens a new question about the angel's words; the verses that follow are cut off."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A source chain with one two way use of a verse makes an intermediate passage."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Of bathing and anointing, Daniel's words name only anointing, so from where does the Gemara learn that refraining from bathing also counts as affliction?",
+     "claims": [
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "anointing is found; from where bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אשכחן סיכה רחיצה מנא לן"
+       }
+      },
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Where refraining from bathing and anointing is called affliction: Daniel, a verse in Psalms, and Rav Ashi",
+     "claims": [
+      {
+       "claim": "asks from where bathing and anointing are called affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+       }
+      },
+      {
+       "claim": "Daniel: pleasant bread I did not eat, meat and wine did not enter my mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לחם חמודות לא אכלתי ובשר ויין לא בא אל פי"
+       }
+      },
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "From where do we know that bathing and anointing are called affliction (that is, refraining from them)? Daniel says: 'Pleasant bread I did not eat, meat and wine did not enter my mouth, and anointing I did not anoint.' Rav Yehuda son of Rav Shmuel bar Shilat explains the pleasant bread: even bread of pure wheat he did not eat. That this counts as affliction is learned from the words said to Daniel: 'you set your heart to understand and to afflict yourself before your God.' This gives anointing; what of bathing? Rav Zutra son of Rabbi Toviya cites 'and it came like water within him and like oil in his bones'. Perhaps the water means drinking? No, it is like the oil: as oil is from outside, so water is from outside. But the tanna took the verse the opposite way, to show that anointing is like drinking. Rav Ashi therefore learns bathing from the Daniel verse itself: 'and anointing I did not anoint.' The Gemara then asks what 'and I have come because of your words' means and answers with verses from Ezekiel, which are cut off at the end of the amud.",
+     "claims": [
+      {
+       "claim": "asks from where bathing and anointing are called affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רחיצה וסיכה מנא לן דאיקרי עינוי"
+       }
+      },
+      {
+       "claim": "Daniel: pleasant bread I did not eat, meat and wine did not enter my mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לחם חמודות לא אכלתי ובשר ויין לא בא אל פי"
+       }
+      },
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: even bread of pure wheat he did not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אמר רב יהודה בריה דרב שמואל בר שילת אפילו נהמא דחיטי דכייתא לא אכל"
+       }
+      },
+      {
+       "claim": "Daniel was told he set his heart to understand and to afflict himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מן היום הראשון אשר נתת את לבך להבין ולהתענות לפני אלהיך"
+       }
+      },
+      {
+       "claim": "anointing is found; from where bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אשכחן סיכה רחיצה מנא לן"
+       }
+      },
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "objection: say it means drinking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואימא כשתיה"
+       }
+      },
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      },
+      {
+       "claim": "the tanna takes the verse the opposite way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והא תנא איפכא קא נסיב לה"
+       }
+      },
+      {
+       "claim": "source that anointing is like drinking on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה שהיא כשתיה ביום הכפורים"
+       }
+      },
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "as written: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דכתיב וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "asks what 'and I have come because of your words' means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מאי ואני באתי בדבריך"
+       }
+      },
+      {
+       "claim": "answers 'this is what is written' with Ezekiel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היינו דכתיב ושבעים"
+       }
+      },
+      {
+       "claim": "brought to Jerusalem to the inner gate facing north, cut off at 'where'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אל פתח שער הפנימית הפונה צפונה אשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "From outside; the Gemara says that as the oil in the verse is from outside, so the water is from outside.",
+     "claims": [
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מֵאַבָּרַאי",
+     "claims": [
+      {
+       "claim": "the word is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "שמן מאבראי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "me'abarai",
+     "claims": [
+      {
+       "claim": "me'abarai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מה שמן מאבראי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A hint of the matter; the mishnah quoted here offers this where it says there is no proof.",
+     "claims": [
+      {
+       "claim": "no proof of the matter, only a hint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "על פי שאין ראיה לדבר זכר לדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "זֵכֶר לַדָּבָר",
+     "claims": [
+      {
+       "claim": "the phrase is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "זכר לדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "zekher ladavar",
+     "claims": [
+      {
+       "claim": "zekher ladavar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "זכר לדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The Curtain; Rashi explains 'and I have come because of your words' as 'I entered inside the Curtain for your sake'.",
+     "claims": [
+      {
+       "claim": "Rashi: I entered into",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "נכנסתי לתוך"
+       }
+      },
+      {
+       "claim": "Rashi: I entered inside the Curtain for your sake",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפרגוד בשבילך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "פַּרְגּוֹד",
+     "claims": [
+      {
+       "claim": "Rashi's word pargod",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפרגוד בשבילך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "pargod",
+     "claims": [
+      {
+       "claim": "pargod",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הפרגוד בשבילך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "One verse is used in two opposite directions. Rav Zutra son of Rabbi Toviya learns the water from the oil; the tanna, as Rashi explains, learns the oil from the water.",
+     "claims": [
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      },
+      {
+       "claim": "source that anointing is like drinking on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה שהיא כשתיה ביום הכפורים"
+       }
+      },
+      {
+       "claim": "Rashi: oil is learned from water, yet you learn water from oil",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושמן הוא דיליף ממים ואת ילפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Anointing comes from Daniel's words, with a second verse in Daniel that uses the word 'afflict'. For bathing, the Gemara tries the verse about water and oil, defends it against the suggestion that the water means drinking, and then objects from the tanna's opposite use of it. Rav Ashi goes back to the Daniel verse itself. Rashi: the extra wording teaches it, since 'and anointing I did not anoint' could have been written 'and I did not anoint'.",
+     "claims": [
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "Daniel was told he set his heart to understand and to afflict himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מן היום הראשון אשר נתת את לבך להבין ולהתענות לפני אלהיך"
+       }
+      },
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "objection: say it means drinking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואימא כשתיה"
+       }
+      },
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      },
+      {
+       "claim": "the tanna takes the verse the opposite way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והא תנא איפכא קא נסיב לה"
+       }
+      },
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "Rashi: learned from the extra wording",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מריבויא דלישנא וסוך"
+       }
+      },
+      {
+       "claim": "Rashi: it could have written 'and I did not anoint'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ומצי למכתב ולא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The verse 'like water within him and like oil in his bones' puts water and oil side by side. Rav Zutra son of Rabbi Toviya needs the water to be like the oil, from outside, to teach about bathing. The tanna uses the same verse to show that anointing is like drinking; Rashi: for the tanna the water in the verse is drinking, and oil is learned from water.",
+     "claims": [
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      },
+      {
+       "claim": "source that anointing is like drinking on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה שהיא כשתיה ביום הכפורים"
+       }
+      },
+      {
+       "claim": "Rashi: the water of the verse is drinking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אלמא מים דקרא שתיה הוא"
+       }
+      },
+      {
+       "claim": "Rashi: oil is learned from water, yet you learn water from oil",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושמן הוא דיליף ממים ואת ילפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara find a source for bathing when the verse it starts from speaks of bread, meat, wine and anointing?",
+     "claims": [
+      {
+       "claim": "Daniel: pleasant bread I did not eat, meat and wine did not enter my mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לחם חמודות לא אכלתי ובשר ויין לא בא אל פי"
+       }
+      },
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "anointing is found; from where bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אשכחן סיכה רחיצה מנא לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The verse about water and oil is used for two different things: by Rav Zutra son of Rabbi Toviya for bathing, and by the tanna for anointing being like drinking. If the two uses are not kept apart, the objection from the tanna is hard to follow.",
+     "claims": [
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "Rav Zutra son of Rabbi Toviya cites a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אמר רב זוטרא ברבי טוביה אמר קרא"
+       }
+      },
+      {
+       "claim": "source that anointing is like drinking on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה שהיא כשתיה ביום הכפורים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Daniel's anointing, then water and oil, then back to Daniel's anointing for bathing.",
+     "claims": [
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "as written: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דכתיב וסוך לא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi derives bathing from the Daniel verse itself, 'and anointing I did not anoint'. The next question, what 'and I have come because of your words' means, is answered with verses from Ezekiel that are cut off at the end of the amud.",
+     "claims": [
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "as written: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דכתיב וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "asks what 'and I have come because of your words' means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מאי ואני באתי בדבריך"
+       }
+      },
+      {
+       "claim": "answers 'this is what is written' with Ezekiel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היינו דכתיב ושבעים"
+       }
+      },
+      {
+       "claim": "brought to Jerusalem to the inner gate facing north, cut off at 'where'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אל פתח שער הפנימית הפונה צפונה אשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this page anointing and bathing are both learned from one verse in Daniel, 'and anointing I did not anoint': anointing is stated in it, and Rav Ashi learns bathing from it as well. A second verse in Daniel shows that this is considered affliction.",
+     "claims": [
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "Daniel was told he set his heart to understand and to afflict himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מן היום הראשון אשר נתת את לבך להבין ולהתענות לפני אלהיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states how two practices are sourced from one verse, a conceptual point."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The verse lists pleasant bread, meat, wine and anointing (lines 18 to 20). The Gemara says 'we have found anointing; from where do we know bathing?' (line 27), and Rav Ashi hears bathing in the words 'and anointing I did not anoint' (lines 35 to 36).",
+     "claims": [
+      {
+       "claim": "Daniel: pleasant bread I did not eat, meat and wine did not enter my mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לחם חמודות לא אכלתי ובשר ויין לא בא אל פי"
+       }
+      },
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "anointing is found; from where bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אשכחן סיכה רחיצה מנא לן"
+       }
+      },
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "as written: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דכתיב וסוך לא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Daniel's words mention bathing explicitly, next to anointing.",
+     "claims": [
+      {
+       "claim": "Daniel: pleasant bread I did not eat, meat and wine did not enter my mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לחם חמודות לא אכלתי ובשר ויין לא בא אל פי"
+       }
+      },
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "It says that there is no proof of the matter, only a hint of it (אף על פי שאין ראיה לדבר זכר לדבר, lines 32 to 33).",
+     "claims": [
+      {
+       "claim": "no proof of the matter, only a hint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "על פי שאין ראיה לדבר זכר לדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The mishnah quoted here calls the verse about water and oil a proof that anointing is like drinking.",
+     "claims": [
+      {
+       "claim": "no proof of the matter, only a hint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "על פי שאין ראיה לדבר זכר לדבר"
+       }
+      },
+      {
+       "claim": "source that anointing is like drinking on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה שהיא כשתיה ביום הכפורים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara defends his source by saying that the water is like the oil, from outside (lines 29 to 31). It is the tanna's use of the verse that, as Rashi explains, takes the water as drinking.",
+     "claims": [
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      },
+      {
+       "claim": "the tanna takes the verse the opposite way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והא תנא איפכא קא נסיב לה"
+       }
+      },
+      {
+       "claim": "Rashi: the water of the verse is drinking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אלמא מים דקרא שתיה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The water in 'like water within him' means drinking according to Rav Zutra son of Rabbi Toviya's source for bathing.",
+     "claims": [
+      {
+       "claim": "Rav Zutra son of Rabbi Toviya cites a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אמר רב זוטרא ברבי טוביה אמר קרא"
+       }
+      },
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "From the words said to him, 'you set your heart to understand and to afflict yourself before your God'.",
+     "claims": [
+      {
+       "claim": "Daniel was told he set his heart to understand and to afflict himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מן היום הראשון אשר נתת את לבך להבין ולהתענות לפני אלהיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "From which words does the Gemara know that what Daniel did is considered affliction?",
+     "claims": [
+      {
+       "claim": "asks how we know it is considered affliction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומנא לן דחשיב כעינוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The tanna takes the verse the opposite way, to show that anointing is like drinking. Rashi: there the water is drinking and oil is learned from water, while here water would be learned from oil.",
+     "claims": [
+      {
+       "claim": "the tanna takes the verse the opposite way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והא תנא איפכא קא נסיב לה"
+       }
+      },
+      {
+       "claim": "source that anointing is like drinking on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה שהיא כשתיה ביום הכפורים"
+       }
+      },
+      {
+       "claim": "Rashi: the water of the verse is drinking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אלמא מים דקרא שתיה הוא"
+       }
+      },
+      {
+       "claim": "Rashi: oil is learned from water, yet you learn water from oil",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושמן הוא דיליף ממים ואת ילפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What is the objection to deriving bathing from 'like water within him and like oil in his bones'?",
+     "claims": [
+      {
+       "claim": "verse: it came like water within him and like oil in his bones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ותבא כמים בקרבו וכשמן בעצמותיו"
+       }
+      },
+      {
+       "claim": "the tanna takes the verse the opposite way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והא תנא איפכא קא נסיב לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "In the Daniel verse itself, 'and anointing I did not anoint'. Rashi: the wording is extra, since it could have written 'and I did not anoint'.",
+     "claims": [
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "as written: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דכתיב וסוך לא סכתי"
+       }
+      },
+      {
+       "claim": "Rashi: learned from the extra wording",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מריבויא דלישנא וסוך"
+       }
+      },
+      {
+       "claim": "Rashi: it could have written 'and I did not anoint'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ומצי למכתב ולא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Where does Rav Ashi find bathing, and what in the wording teaches it according to Rashi?",
+     "claims": [
+      {
+       "claim": "Rav Ashi derives bathing from the verse itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רב אשי רחיצה מגופיה דקרא שמיע"
+       }
+      },
+      {
+       "claim": "Rashi: learned from the extra wording",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מריבויא דלישנא וסוך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Daniel's list: no pleasant bread, no meat or wine, no anointing",
+     "claims": [
+      {
+       "claim": "Daniel: pleasant bread I did not eat, meat and wine did not enter my mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לחם חמודות לא אכלתי ובשר ויין לא בא אל פי"
+       }
+      },
+      {
+       "claim": "Daniel: anointing I did not anoint",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "וסוך לא סכתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "list",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 18 to 20 enumerate the things Daniel abstained from, so list fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two directions of one verse: Rav Zutra son of Rabbi Toviya learns water from oil; the tanna learns oil from water (Rashi)",
+     "claims": [
+      {
+       "claim": "like the oil: as oil is from outside, so water is from outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "דומיא דשמן מה שמן מאבראי אף מים מאבראי"
+       }
+      },
+      {
+       "claim": "source that anointing is like drinking on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מנין לסיכה שהיא כשתיה ביום הכפורים"
+       }
+      },
+      {
+       "claim": "Rashi: oil is learned from water, yet you learn water from oil",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושמן הוא דיליף ממים ואת ילפת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 30 to 34 set two opposite directions of derivation against each other, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Oil smeared on the outside and absorbed in the bones, beside water absorbed from outside through bathing (Rashi)",
+     "claims": [
+      {
+       "claim": "Rashi: oil from outside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מה שמן מבחוץ"
+       }
+      },
+      {
+       "claim": "Rashi: applied and absorbed in bones",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "סכין אותו ונבלע בעצמותיו"
+       }
+      },
+      {
+       "claim": "Rashi: water absorbed from outside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הנבלעות דרך החוץ"
+       }
+      },
+      {
+       "claim": "Rashi: through bathing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "על ידי רחיצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 30 to 31 liken water to oil, so comparison fits."
+    },
+    {
+     "path": "visualizableElements[3].item",
+     "class": "SEMANTIC",
+     "value": "Seventy elders, each with his censer in his hand, and a cloud of incense rising",
+     "claims": [
+      {
+       "claim": "seventy elders with Yaazanyahu son of Shafan among them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "איש מזקני [בית] ישראל ויאזניהו בן שפן עומד בתוכם"
+       }
+      },
+      {
+       "claim": "each with censer in hand, cloud of incense rising",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ואיש מקטרתו בידו ועתר ענן הקטורת עולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[3].type",
+     "class": "METADATA",
+     "value": "scene",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36 to 38 describe the elders standing with censers, which is a scene."
+    }
+   ]
+  }
+ ]
+}

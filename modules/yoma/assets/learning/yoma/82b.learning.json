@@ -1,13 +1,13 @@
 {
  "canonicalRef": "Yoma 82b",
- "summary": "Tractate Yoma daf 82b covers: Rava's reasoning that one must accept death rather than murder another, since no one's blood is redder than another's; and two contrasting cases of a pregnant woman craving food on Yom Kippur, where Rabbi Yehuda HaNasi's reminder settles the craving but Rabbi Chanina's does not.",
+ "summary": "The Gemara asks from where we know the law of the murderer himself (Rashi: that he should be killed rather than transgress) and answers that it is reasoning (sevara). A man told Rava that the lord of his village had ordered him to kill so-and-so or be killed. Rava answered: let him kill you, and do not kill; what makes you think your blood is redder? Perhaps that man's blood is redder. Two stories follow of a pregnant woman who smelled food. In the first, Rabbi said to go and whisper to her that it is Yom Kippur; the whisper was accepted, he read 'Before I formed you in the belly I knew you', and Rabbi Yochanan came from her. In the second, Rabbi Chanina said to whisper to her and the whisper was not accepted; the amud ends as the Gemara introduces what he read, which continues on the next amud.",
  "sugyot": [
   {
    "sugyaNumber": 1,
    "id": "yoma-082b-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 1
+    "endVilnaLine": 5
    },
    "lines": [
     {
@@ -19,29 +19,29 @@
     "Yoma.82b.1"
    ],
    "display": {
-    "whats": "Must a person accept death rather than murder another to save himself?",
-    "hint": "If a ruler orders you to kill an innocent person or be killed yourself, why does Rava say you must accept death rather than commit the murder - what makes you so sure your own blood is redder than his?",
-    "title": "Is My Blood Redder Than His?"
+    "title": "The murderer himself: what makes you think your blood is redder?",
+    "whats": "The Gemara asks from where we know the law of the murderer himself (Rashi: that he should be killed rather than transgress), and answers: it is reasoning (sevara). A man came before Rava and said: the lord of my village told me, kill so-and-so, and if not, I will kill you. Rava said to him: let him kill you, and do not kill. What makes you think your blood is redder? Perhaps that man's blood is redder.",
+    "hint": "When a man is told to kill so-and-so or be killed himself, what does Rava ask him about his own blood?"
    },
    "learning": {
-    "ahaMoment": "The law is derived by pure reason, not a verse: since no one can prove his own blood is worth more than another's, self-preservation never justifies murder.",
-    "memoryAnchor": "Who says your blood is redder? Die rather than murder.",
-    "learnerQuestion": "If someone will kill me unless I kill an innocent person first, why can't I save myself?",
-    "coreTension": "Between the instinct to preserve one's own life at any cost and the impossibility of proving that one person's life outweighs another's.",
-    "coreMove": "Rava answers the man's dilemma with a rhetorical question - who says your blood is redder than his? - showing there is no basis to value one's own life above another's, so murder to save oneself is forbidden even on pain of death.",
+    "learnerQuestion": "From where do we know that a person should let himself be killed rather than kill?",
+    "coreTension": "The man before Rava will be killed unless he kills so-and-so. Rashi spells out the thinking that might permit it: 'and he shall live by them', and not that he should die by them.",
+    "coreMove": "The Gemara answers that the source is reasoning, and shows it in Rava's reply: what makes you think your blood is redder? Perhaps that man's blood is redder. Rashi explains: a commandment gives way so that an Israelite may live, because the souls of Israel are dearer to God than the commandments; but here an Israelite is killed and the commandment is nullified as well, so why should your blood be dearer to Him than the blood of your fellow Israelite?",
+    "resolution": "The question is answered: the source is reasoning, and Rava tells the man to let himself be killed and not to kill.",
     "takeaway": {
      "type": "legal_principle",
-     "text": "Murder may never be committed to save one's own life, since there is no way to establish that one's own blood is worth more than the victim's."
+     "text": "The law of the murderer himself is known by reasoning: Rava tells the man to let himself be killed and not to kill, asking what makes him think his own blood is redder; perhaps the other man's blood is redder."
     },
-    "learningBlocker": "Students may assume self-preservation justifies nearly anything; the sevara shows it cannot justify taking an innocent life, since no objective standard makes one life worth more than another."
+    "ahaMoment": "Rava does not say that the other man's blood is redder. He says 'perhaps' (דילמא), and asks what makes the man think that his own is.",
+    "learningBlocker": "Learners may think that 'and he shall live by them' permits the man to kill in order to live. Rashi explains why it does not: there the commandment is nullified and the person lives, but here an Israelite is killed and the commandment is nullified as well.",
+    "memoryAnchor": "What makes you think your blood is redder? Perhaps his is."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
+     "id": "yoma-082b-l01",
      "type": "question",
-     "label": "Why must one die rather than murder? Rava's logic",
-     "speaker": "Gemara",
-     "text": "Where do we derive that the murderer himself must be killed rather than transgress? From reason. A man came to Rava: the village ruler ordered him to kill someone or be killed himself. Rava answered: let yourself be killed and do not kill - what makes you think your blood is redder than his? Perhaps his blood is redder than yours.",
+     "label": "From where do we know the murderer himself?",
+     "text": "The Gemara asks: and the murderer himself, from where do we know it? Rashi: that he should be killed rather than transgress.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
@@ -49,52 +49,155 @@
        "vilnaLine": 1
       }
      ]
+    },
+    {
+     "id": "yoma-082b-l01b",
+     "type": "answer",
+     "label": "It is reasoning",
+     "text": "The Gemara answers: it is reasoning (סברא היא), as in the case of a certain man who came before Rava.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 2
+      }
+     ]
+    },
+    {
+     "id": "yoma-082b-l02",
+     "type": "narrative",
+     "label": "The village lord's threat",
+     "text": "The man said to Rava: the lord of my village said to me, 'Kill so-and-so, and if not, I will kill you.' Rashi: the ruler of a village where I live.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 3
+      }
+     ]
+    },
+    {
+     "id": "yoma-082b-l04",
+     "type": "ruling",
+     "label": "Rava: do not kill",
+     "text": "Rava said to him: let him kill you, and do not kill.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 4
+      }
+     ]
+    },
+    {
+     "id": "yoma-082b-l04b",
+     "type": "claim",
+     "label": "Whose blood is redder?",
+     "text": "Rava continues: what makes you think your blood is redder? Perhaps that man's blood is redder. Rashi: a commandment is nullified so that an Israelite may live, but here an Israelite is killed and the commandment is nullified as well; why should your blood be dearer to God than the blood of your fellow Israelite?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 5
+      }
+     ]
     }
    ],
    "topicTags": [
     "murder",
-    "self-preservation",
     "yehareg-veal-yaavor",
-    "sevara"
+    "sevara",
+    "rava"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "One may kill another to save his own life since his own life takes priority.",
-     "correction": "Reason gives no priority to one's own blood over another's; one must accept death rather than commit murder, since no one can claim his blood is redder."
+     "misconception": "A person who is told 'kill or be killed' may kill, since his own life comes first.",
+     "correction": "Rava tells the man: let him kill you, and do not kill. What makes you think your blood is redder? Perhaps that man's blood is redder."
+    },
+    {
+     "misconception": "Rava decides that the other man's blood is redder.",
+     "correction": "Rava says only 'perhaps' (דילמא) that man's blood is redder, and asks what makes the man think that his own is."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "Man ordered to kill or be killed: Rava rules on whose blood is redder",
+     "item": "A man stands before Rava, ordered by the lord of his village to kill so-and-so or be killed; Rava asks what makes him think his blood is redder",
      "type": "action"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Why did Rava tell the man to let himself be killed rather than carry out the murder?",
-     "answer": "Because there is no logical basis to assume one's own life is worth more than the intended victim's - 'who says your blood is redder than his?' - so one may not kill to save oneself."
+     "question": "What does Rava tell the man whose village lord ordered him to kill so-and-so or be killed, and what does he ask him?",
+     "answer": "Let him kill you, and do not kill. He asks: what makes you think your blood is redder? Perhaps that man's blood is redder.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 5
+      }
+     ]
     },
     {
-     "question": "On what basis is the law that one must die rather than murder derived?",
-     "answer": "Not from a verse but from pure reason: there is no way to value one life above another, so a person may not take an innocent life even to save his own."
+     "question": "What source does the Gemara give for the law of the murderer himself?",
+     "answer": "Reasoning (sevara), shown in Rava's reply to the man who came before him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 1
+      }
+     ]
+    },
+    {
+     "question": "According to Rashi, why does 'and he shall live by them' not permit the man to kill?",
+     "answer": "A commandment is nullified so that an Israelite may live, because the souls of Israel are dearer to God than the commandments. Here an Israelite is killed and the commandment is nullified as well, so why should one man's blood be dearer to God than his fellow Israelite's?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l01",
+       "vilnaLine": 4
+      }
+     ]
     }
    ],
-   "finalRuling": "One must accept death rather than murder another person, since there is no basis for preferring one's own life over the life of the intended victim.",
+   "finalRuling": "Rava's ruling to a man ordered to kill so-and-so or be killed: let him kill you, and do not kill.",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
-   "prerequisiteKnowledge": []
+   "prerequisiteKnowledge": [
+    "Background from 82a: a baraita there compares a murderer and a betrothed girl, and says that just as with a murderer one should be killed rather than transgress, so too with a betrothed girl. This amud opens by asking for the source of the law of the murderer himself."
+   ]
   },
   {
    "sugyaNumber": 2,
    "id": "yoma-082b-s02",
    "lineRange": {
     "startVilnaLine": 6,
-    "endVilnaLine": 9
+    "endVilnaLine": 10
    },
    "lines": [
     {
@@ -111,48 +214,93 @@
     "Yoma.82b.3"
    ],
    "display": {
-    "whats": "Two pregnant women crave food on Yom Kippur: why does a reminder settle one and not the other?",
-    "hint": "Two pregnant women craving food on Yom Kippur are each reminded that it is Yom Kippur - why does Rabbi Yehuda HaNasi's reminder settle the first woman's craving, while Rabbi Chanina's reminder, in a parallel case, does not settle the second woman's craving?",
-    "title": "When a Whispered Reminder Works and When It Doesn't"
+    "title": "Two pregnant women who smelled food: a whisper accepted and a whisper not accepted",
+    "whats": "A pregnant woman smelled food, and they came before Rabbi. He told them: go and whisper to her that it is Yom Kippur. They whispered to her and the whisper was accepted. He read about the child 'Before I formed you in the belly I knew you', and Rabbi Yochanan came from her. Another pregnant woman smelled food, and they came before Rabbi Chanina. He told them to whisper to her, and the whisper was not accepted. The amud ends as the Gemara introduces what he read, which continues on the next amud.",
+    "hint": "What happened when each of the two pregnant women was whispered to, and who came from the first?"
    },
    "learning": {
-    "ahaMoment": "The contrast between Rabbi Yehuda HaNasi's successful reminder and Rabbi Chanina's failed one shows that a sage may try a gentler intervention first, but the underlying halakhic obligation to feed her remains available the moment that intervention fails.",
-    "memoryAnchor": "Rabbi Yehuda HaNasi's whisper worked; Rabbi Chanina's whisper didn't - the rule to feed her was always the safety net.",
-    "learnerQuestion": "Why does Rabbi Yehuda HaNasi's reminder to a craving pregnant woman succeed while Rabbi Chanina's reminder, in a similar case, fails?",
-    "coreTension": "Between the halakhic rule (feed a pregnant woman who craves food) and a seemingly miraculous alternative where the craving is resolved without feeding.",
-    "coreMove": "Rabbi Yehuda HaNasi's reminder that it is Yom Kippur settles the first woman's craving, so feeding her is never triggered. In a parallel case, the same kind of reminder given by Rabbi Chanina fails to settle the second woman's craving. The contrast between the two outcomes shows that a reminder is tried first, but the halakha permitting her to eat remains available whenever the reminder does not work.",
+    "learnerQuestion": "What did Rabbi and Rabbi Chanina each tell those who came before them to do, and what happened?",
+    "coreTension": "Two pregnant women smell food and both sages say to whisper to her, yet one whisper is accepted and the other is not.",
+    "coreMove": "The Gemara sets two stories side by side. Before Rabbi, the whisper that it is Yom Kippur is accepted (Rashi: the fetus ceased its craving), he reads 'Before I formed you in the belly I knew you', and Rabbi Yochanan comes from her. Before Rabbi Chanina, the whisper is not accepted, and what he read continues on the next amud.",
+    "resolution": "The first story is complete on this amud: Rabbi Yochanan came from that woman. The second is cut off at the words 'he read about him' and continues on the next amud.",
     "takeaway": {
      "type": "conceptual",
-     "text": "The contrast between Rabbi Yehuda HaNasi's whisper, which worked, and Rabbi Chanina's whispered reminder, which did not, shows that halakhic defaults like feeding a craving woman represent the baseline: a sage might try another intervention first when available, but the halakha remains the safety net when that alternative fails."
+     "text": "In the story before Rabbi the whisper was accepted and Rabbi Yochanan came from the woman; in the story before Rabbi Chanina the whisper was not accepted, and the story continues on the next amud."
     },
-    "learningBlocker": "Students may focus on what was whispered; the legal point is that the halakhic option was always available and the story does not displace it."
+    "ahaMoment": "Rashi explains the accepted whisper through the child: she accepted the whisper in that the fetus ceased its craving. The verse Rabbi reads is also about a child in the belly: 'Before I formed you in the belly I knew you'.",
+    "learningBlocker": "Learners may look for a reason why one whisper was accepted and the other was not. The lines of this amud report the two outcomes and state no reason.",
+    "memoryAnchor": "Before Rabbi the whisper was accepted, and Rabbi Yochanan came from her; before Rabbi Chanina it was not accepted."
    },
    "argumentFlow": [
     {
-     "id": "step-01",
+     "id": "yoma-082b-l06",
      "type": "narrative",
-     "label": "Rabbi Yehuda HaNasi calms a craving woman",
-     "speaker": "Gemara",
-     "text": "A pregnant woman craved food on Yom Kippur. Rabbi Yehuda HaNasi told the inquirers to whisper to her that it was Yom Kippur; the whisper settled her and she stopped craving. He applied 'before I formed you in the belly I knew you' (Jeremiah 1:5) to her unborn child.",
+     "label": "The first woman comes before Rabbi",
+     "text": "A certain pregnant woman smelled food, and they came before Rabbi. He said to them: go and whisper to her that it is Yom Kippur. Rashi: whisper in her ear that today is Yom Kippur; perhaps she will be able to restrain herself.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-082b-l06",
        "vilnaLine": 6
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 7
       }
      ]
     },
     {
-     "id": "step-02",
-     "type": "elaboration",
-     "label": "Rabbi Chanina's case ends differently",
-     "speaker": "Gemara",
-     "text": "In a parallel case before Rabbi Chanina, the woman was whispered to but did not accept it and kept craving; he too read a verse about her child, foreshadowing the child's later character.",
+     "id": "yoma-082b-l07",
+     "type": "narrative",
+     "label": "The whisper is accepted",
+     "text": "They whispered to her and the whisper was accepted. Rashi: she accepted the whisper, in that the fetus ceased its craving.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 8
+      }
+     ]
+    },
+    {
+     "id": "yoma-082b-l08",
+     "type": "narrative",
+     "label": "The verse, and Rabbi Yochanan",
+     "text": "Rabbi read about the child: 'Before I formed you in the belly I knew you' (Jeremiah 1:5). Rabbi Yochanan came from her.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 9
+      }
+     ]
+    },
+    {
+     "id": "yoma-082b-l09",
+     "type": "narrative",
+     "label": "The second woman: the whisper is not accepted",
+     "text": "A certain pregnant woman smelled food, and they came before Rabbi Chanina. He said to them: whisper to her. The whisper was not accepted. The amud ends at 'he read about him' (קרי עליה), and what he read continues on the next amud.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-082b-l09",
        "vilnaLine": 9
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l09",
+       "vilnaLine": 10
       }
      ]
     }
@@ -160,47 +308,111 @@
    "topicTags": [
     "pregnant-woman",
     "craving",
+    "whisper",
     "yom-kippur",
-    "rabbi-yehuda-hanasi",
+    "rabbi",
+    "rabbi-yochanan",
     "rabbi-chanina"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "A craving pregnant woman is immediately fed forbidden food on Yom Kippur.",
-     "correction": "One first tries the least invasive step, such as reminding her it is Yom Kippur; forbidden food is given only if her mind cannot be settled and danger remains."
+     "misconception": "The whisper was accepted in both stories.",
+     "correction": "In the story before Rabbi it was accepted (ואילחישא). In the story before Rabbi Chanina it was not (ולא אילחישא)."
+    },
+    {
+     "misconception": "Rabbi went and whispered to the woman himself.",
+     "correction": "He told those who came before him to do it: 'go and whisper to her that it is Yom Kippur'."
     }
    ],
    "relatedSugyot": [],
    "visualizableElements": [
     {
-     "item": "Two pregnant women's cravings on Yom Kippur: Rabbi Yehuda HaNasi's reminder succeeds, Rabbi Chanina's does not",
-     "type": "action"
+     "item": "Two stories side by side: before Rabbi, the whisper is accepted and Rabbi Yochanan comes from the woman; before Rabbi Chanina, the whisper is not accepted",
+     "type": "comparison"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Why did Rabbi Yehuda HaNasi instruct that the craving woman be whispered to that it is Yom Kippur?",
-     "answer": "If the reminder alone settles her mind, no prohibition need be violated; feeding her forbidden food is a last resort only if the craving persists and life is endangered."
+     "question": "What did Rabbi tell those who came before him to do for the pregnant woman who smelled food?",
+     "answer": "To go and whisper to her that it is Yom Kippur. Rashi: in her ear; perhaps she will be able to restrain herself.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 7
+      }
+     ]
     },
     {
-     "question": "What is the contrast between Rabbi Yehuda HaNasi's case and Rabbi Chanina's case?",
-     "answer": "In Rabbi Yehuda HaNasi's case the whisper settled the woman and the child became righteous; in Rabbi Chanina's case the whisper failed, foreshadowing a different character in the child."
+     "question": "Which verse did Rabbi read after the whisper was accepted, and who came from that woman?",
+     "answer": "'Before I formed you in the belly I knew you'. Rabbi Yochanan came from her.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 9
+      }
+     ]
+    },
+    {
+     "question": "How does the outcome of the whisper before Rabbi Chanina differ from the outcome before Rabbi?",
+     "answer": "Before Rabbi the whisper was accepted; before Rabbi Chanina it was not accepted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l06",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-082b-l09",
+       "vilnaLine": 10
+      }
+     ]
     }
    ],
-   "finalRuling": "A pregnant woman whose craving for food on Yom Kippur is not settled by a reminder that it is a fast day must be given food, since the reminder is only a first attempt and the underlying halakha remains in force when it fails.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [],
    "review": "draft",
-   "prerequisiteKnowledge": [
-    "Background knowledge of pregnant woman context",
-    "Understanding of Yom Kippur halachic framework"
-   ]
+   "prerequisiteKnowledge": []
   }
  ],
- "glossary": [],
+ "glossary": [
+  {
+   "he": "סְבָרָא",
+   "translit": "sevara",
+   "en": "Reasoning; the Gemara's answer to the question from where we know the law of the murderer himself."
+  },
+  {
+   "he": "מָרֵי דּוּרַאי",
+   "translit": "marei durai",
+   "en": "The lord of my village; Rashi: the ruler of a village where I live."
+  },
+  {
+   "he": "סוּמָּק טְפֵי",
+   "translit": "sumak tefei",
+   "en": "Redder; Rava asks the man what makes him think his own blood is redder."
+  },
+  {
+   "he": "עוּבָּרָה דְּאָרַחָא",
+   "translit": "ubara de'aracha",
+   "en": "A pregnant woman who smelled; Rashi: she smelled, and it was Yom Kippur."
+  },
+  {
+   "he": "אִילְּחִישָׁא",
+   "translit": "ilchisha",
+   "en": "The whisper was accepted; Rashi: she accepted the whisper, in that the fetus ceased its craving."
+  }
+ ],
  "rashiTranslations": [
   {
    "vilnaLine": 1,

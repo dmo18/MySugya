@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-41a-c6",
+ "daf": "41a",
+ "pageReading": "Lines 1-4: the anonymous Sifra is R. Yehuda; it teaches the lot, not the name, makes a sin-offering, so the lottery is indispensable and the contrary view is refuted. Lines 4-6: Rav Chisda: bird pairs are designated only at the owner's taking or the priest's performance. Lines 6-8: Rav Shimi bar Ashi derives it from 'and she shall take' / 'and he shall make'. Lines 8-15: objection from the baraita's a fortiori argument (name should sanctify at a time that is neither). Lines 15-22: Rava rereads it as naming at taking or performance; the verse rejects it. Lines 22-28: second objection, the poor person who defiled the Temple, set aside money, became rich, then named it; money for the chatat may be supplemented, not money for the olah. Lines 28-33: Rav Sheshet: a rich person does not fulfill with a poor offering (R. Elazar citing R. Hoshaya), so he must have named it while poor, and likewise at setting aside. Line 33: a question for R. Chagga in the name of R. Yoshiya, who says he fulfilled it, is cut off; line 34 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "Numbers are wrong through the topic: Rav Chisda names two moments, a pair has two birds, only two teachings are raised (lines 8 and 22), and the money is shown in two orders. The text says 'three teachings', 'three moments', 'three birds', 'between the three', 'the three times' and 'three orders'.",
+   "fix": "two teachings; two moments; the two birds of a pair; between the two; the two times; two orders"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הגרלה מעכבא תיובתא"
+   },
+   "problem": "The page says nothing about doubts or any such general rule; it only refutes the view that the lottery is not indispensable.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שכבר אמר מעניותו"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "תיובתא דמאן דאמר הגרלה"
+   },
+   "problem": "The lines state a refutation in an analytical discussion, not a halachic ruling; 'The halacha follows' is not on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב חסדא אין הקינין מתפרשות"
+   },
+   "problem": "The page states Rav Chisda's view and defends it against objections, with a further question left open at the end; it never says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that if the owner named the birds when he acquired them, the priest can no longer change them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אין הקינין מתפרשות אלא"
+   },
+   "problem": "The Gemara only says when bird pairs become designated; that the priest can no longer change them is Rashi's explanation.",
+   "fix": "Rashi states that if the owner named the birds when he acquired them, the priest can no longer change them."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "One who enters the Temple while pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "הנכנס למקדש טמא"
+   },
+   "problem": "The offering is owed for entering the Temple while impure, not pure.",
+   "fix": "One who enters the Temple while impure owes ..."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "And if he changed them, it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ואם שינה פסול"
+   },
+   "problem": "The Hebrew says pasul, invalid; the English says valid.",
+   "fix": "And if he changed them, it is invalid. And if, when he acquired them, he did not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "it is, yet it is taught that it became fixed. 'One who defiles the Sanctuary'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "שני בני יונה אחד לעולה ואחד"
+   },
+   "problem": "The English is that of line 22, not of this line.",
+   "fix": "two young pigeons, one for the olah and one"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "two young pigeons, one for the olah and one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "היא וקתני דקבע"
+   },
+   "problem": "The English is that of line 11, not of this line.",
+   "fix": "it is, yet it is taught that it became fixed. 'One who defiles the Sanctuary' -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed obligation",
+   "quote": "he is exempt for an offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "והוא בקרבן"
+   },
+   "problem": "Rashi says he is liable to an offering; the English says exempt.",
+   "fix": "one who enters the Sanctuary impure, and he is liable for an offering"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 317,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The gloss in segment l01 naming Rabbi Yohanan and the second version of the dispute: not shown on this page or the context lines.",
+  "Rashi line 2 reference to Sanhedrin 86a: not on the page.",
+  "relatedSugyot targets on 40b and 41b."
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-42b-c2",
+ "daf": "42b",
+ "pageReading": "L1-3: continuing from 42a, since 'for keeping, for water of sprinkling' is written, the exclusion is rather of casting cedar, hyssop and crimson thread, not the heifer itself. L3-5: slaughter by a non-priest: R. Ami valid, R. Yitzchak Nappacha invalid, Ulla both ways. L6-22: R. Yehoshua bar Abba raises a baraita in support of Rav: 'Torah' includes slaughter through casting as day only and men only, 'this' excludes ash gathering, filling water, sanctifying; all learned from sprinkling; excluded ones valid by women and at night. L22-26: what is the challenge, sprinkling disproves the link; Abaye: 'Elazar' excludes woman and non-priest alike. L26-28: Ulla on implications in the passage. L28-33: 'it' to Elazar, not in later generations; two versions, High Priest or ordinary; High Priest learned by statute/statute from Yom Kippur. L34-39: take out it alone; Mishnah: no black cow (they would say black slaughtered) nor red (would say two); Rabbi: from 'it'. L39-41: first tanna is R. Shimon who expounds the reason; difference between them, cut off; L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what differs between the three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "There are two views here, the first tanna and Rabbi; the Gemara asks what differs between them.",
+   "fix": "what differs between the two views"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "How does Abaye find in the Mishnah a challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מתיב ר' יהושע בר אבא"
+   },
+   "problem": "The challenge comes from the baraita raised by R. Yehoshua bar Abba, not from the Mishnah.",
+   "fix": "How does Abaye find in the baraita a challenge"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "היינו תיובתיה אשה מאי טעמא"
+   },
+   "problem": "The page says nothing about the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ר' אמי אמר כשרה ור' יצחק נפחא אמר פסולה"
+   },
+   "problem": "The page states no ruling; the dispute is left undecided, as the resolution field says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or layer",
+   "quote": "Mishna (cited by the Gemara)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "ומה ראית לרבות את אלו"
+   },
+   "problem": "These lines continue the baraita cited by R. Yehoshua bar Abba; they are not a Mishnah.",
+   "fix": "Baraita (cited by R. Yehoshua bar Abba)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Gemara, citing three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "איכא דאמרי לדורות בכהן גדול ואיכא דאמרי"
+   },
+   "problem": "Only two versions are given: a High Priest, or an ordinary priest.",
+   "fix": "Gemara, citing two versions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer, contradicts Rashi",
+   "quote": "since the Mishnah did not explicitly fix a deputy or a High Priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "דכיון דלא קבע לה קרא"
+   },
+   "problem": "Rashi says the verse (kra) did not fix a deputy or a High Priest, not the Mishnah.",
+   "fix": "since the verse did not explicitly fix a deputy or a High Priest"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].text",
+    "sugyot[0].quizSeeds[4].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "slaughtered three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "יאמרו שתים שחטו"
+   },
+   "problem": "The Mishnah's concern is that people will say two were slaughtered, not three.",
+   "fix": "that two were slaughtered"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rashi says that Rav holds slaughter of the heifer by a non-priest is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "דאמר פרה שחיטתה בזר פסולה"
+   },
+   "problem": "Rashi says Rav holds such slaughter invalid.",
+   "fix": "Rashi says that Rav holds slaughter of the heifer by a non-priest is invalid."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "invalid except by day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דלא יהיו כשרין אלא ביום"
+   },
+   "problem": "The Hebrew says valid; with line 6 the English now reads that they should not be invalid except by day, the opposite.",
+   "fix": "valid except by day, whereas regarding the matter of a woman"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text on the line",
+   "quote": "the tanna derives it from 'Elazar,' and just as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מפורש בו: שאין כשרים באשה"
+   },
+   "problem": "This English does not translate the line, which says it is explicit regarding it, that they are not valid by a woman.",
+   "fix": "is explicit regarding it. 'That they are not valid performed by a woman"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text on the line",
+   "quote": "is explicit regarding it. 'That they are not valid performed by a woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "מאלעזר דריש ליה תנא וכי היכי"
+   },
+   "problem": "This English does not translate the line, which says the tanna derives it from Elazar, and just as.",
+   "fix": "the tanna derives it from 'Elazar,' and just as"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 meaning reversed",
+   "quote": "the way they are invalid performed by a man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שאין כשרים באשה כבאיש"
+   },
+   "problem": "The line says as by a man, that is, unlike a man, by whom they are valid. The English says they are invalid when done by a man.",
+   "fix": "as [they are when performed] by a man"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-042b-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi's source",
+   "quote": "(Numbers 19:19). The use of the terms",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הוא יתחטא בו ביום השלישי"
+   },
+   "problem": "The added gloss derives the day and male requirement from Numbers 19:19, while Rashi derives day from 19:12.",
+   "fix": "Cite the source Rashi gives, or present the gloss as one reading.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Leviticus and Parah cross references were checked from memory only, not against a source in the packet."
+ ]
+}

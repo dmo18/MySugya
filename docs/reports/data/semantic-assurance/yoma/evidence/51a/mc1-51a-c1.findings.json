@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-51a-c1",
+ "daf": "51a",
+ "pageReading": "Lines 1-3: end of the proof begun earlier: a firstborn and an animal tithe also take effect on a permanently blemished animal and do not go out to be shorn and worked, so 'offering' is not taught as a category. Lines 3-4: why the difference? Substitute is one category; among offerings there are firstborn and tithe. Lines 4-8: Rav Sheshet, who chose Aaron's ram, could have chosen the Paschal offering, which overrides Shabbat and impurity and makes a substitute as an individual offering; he holds it is not slaughtered for an individual (Rashi: it involves partnership, so no substitute). Lines 8-9: then the second Pesach? Does it override impurity? Lines 9-14: Rav Huna son of Rav Yehoshua asks Rava why the tanna calls Pesach individual and chagigah communal, as both come in a gathering; answer: there is a second Pesach, which does not. Lines 14-16: if so it should override Shabbat and impurity; yes, like the one who says so. Lines 16-18: baraita: first tanna, Shabbat but not impurity; R. Yehuda, impurity too. Lines 18-20: first tanna's reason: impurity put him off, shall it be done in impurity? Lines 20-21: R. Yehuda: the verse 'according to all the statute of the Pesach', even in impurity; the Torah gave him another chance in purity, and failing that he does it in impurity. No decision. Line 22: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added fact)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אלא שם זבח לא קתני"
+   },
+   "problem": "The lines analyse the wording of a teaching. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added fact)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ואפילו בטומאה"
+   },
+   "problem": "The page gives a reason for each side and stops. It says nothing about accepted or later practice, and the topic's resolution says the dispute is left open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שם תמורה אחת היא"
+   },
+   "problem": "This topic is analysis of how a teaching is worded. No ruling is stated on its lines, so a halachic bottom line is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The dispute in the Mishnah between the first tanna and R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דתניא פסח שני דוחה את השבת"
+   },
+   "problem": "The dispute is introduced by דתניא, so it is a baraita, not a Mishnah. Other fields on the same screen call it a baraita.",
+   "fix": "The dispute in the baraita between the first tanna and R. Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר קרא ככל חקת הפסח יעשו אותו"
+   },
+   "problem": "R. Yehuda's source is a verse (אמר קרא), not a Mishnah.",
+   "fix": "the verse says"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A individual offering; what the tanna calls the chagigah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "חגיגה דקרי לה קרבן ציבור"
+   },
+   "problem": "קרבן ציבור is a communal offering; the definition gives its opposite.",
+   "fix": "A communal offering; what the tanna calls the chagigah."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which come in a gathering (the first three)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "איכא פסח שני דלא אתי בכנופיא"
+   },
+   "problem": "Three items are listed and the third, the second Pesach, does not come in a gathering. Only the first two do.",
+   "fix": "which come in a gathering (the first two)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "here: in regard to the community, in overriding Shabbat, in making",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שאין באותו זבח שאנו עסוקין כאן"
+   },
+   "problem": "The English translates Rashi line 11, not this line.",
+   "fix": "that is not in that sacrifice we are dealing with here."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that is not in that sacrifice we are dealing with here.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "הכא בציבור ובדחיית שבת ובעשיית"
+   },
+   "problem": "The English translates Rashi line 7, not this line.",
+   "fix": "here: in regard to the community, in overriding Shabbat, in making"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "regarding Rabbi Meir and Rabbi Yaakov, which [the Gemara] brought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "תמורה ובגיזה ובעבודה אבל זבח לא"
+   },
+   "problem": "The English translates Rashi line 24. This line names no sages.",
+   "fix": "a substitute, in shearing and in labor; but 'offering' he could not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "a substitute, in shearing and in labor; but 'offering' he could not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דגבי רבי מאיר ורבי יעקב דאייתי"
+   },
+   "problem": "The English translates Rashi line 12. This line names Rabbi Meir and Rabbi Yaakov.",
+   "fix": "regarding Rabbi Meir and Rabbi Yaakov, which [the Gemara] brought"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for an communal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אין שוחטין פסח על היחיד"
+   },
+   "problem": "היחיד is an individual; the English gives the opposite.",
+   "fix": "'he holds: we do not slaughter the Pesach-offering for an individual' -"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-051a-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "Brief step 6: added gloss that contradicts the Hebrew",
+   "quote": "that the second <i>Pesaḥ</i> is a communal offering,",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "פסח שני דלא אתי בכנופיא"
+   },
+   "problem": "The gloss explains 'if so' as meaning that the second Pesach is a communal offering. The answer just given says the reverse: it does not come in a gathering, and that is why the Paschal offering is called an individual offering.",
+   "fix": "If so, that the tanna calls the Paschal offering an individual offering because of the second Pesach, it should override Shabbat and ritual impurity.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-051a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "according to all opinions, it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "קסבר אין שוחטין הפסח על היחיד"
+   },
+   "problem": "The Hebrew says only 'since it is an individual offering'. The added 'according to all opinions' does not fit the reply that Rav Sheshet holds otherwise.",
+   "fix": "as it is the offering of an individual",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-051a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "which is eaten with the Paschal offering,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בכנופיא ברגלים"
+   },
+   "problem": "The Hebrew says only chagigah. Rashi explains the gathering as 'on the festivals', which points to the festival chagigah in general and not only the one eaten with the Paschal offering.",
+   "fix": "Drop the clause.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 26,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The citation of Pesachim 91a in Rashi 18 was not looked up; it was only compared with the printed Hebrew.",
+  "Verse texts and numbers were checked from memory, since no Bible text is in the packet.",
+  "Which chagigah the tanna means cannot be settled from this page (see the last finding)."
+ ]
+}

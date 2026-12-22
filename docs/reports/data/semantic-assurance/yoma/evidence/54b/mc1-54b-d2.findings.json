@@ -1,0 +1,975 @@
+{
+ "reviewId": "mc1-54b-d2",
+ "daf": "54b",
+ "pageReading": "Line 1: end of the answer begun on 54a (the cherubs like a man clinging to his partner). Lines 1-6: Reish Lakish: gentiles entering the Sanctuary saw the clinging cherubs, took them to the market, mocked Israel and scorned them (Lamentations 1:8). Lines 7-8: the stone was called shetiya, a tanna: the world was founded from it; the Mishnah follows the view that the world was created from Zion. Lines 8-11: baraita, R. Eliezer: from its center (Job 38:38); R. Yehoshua: from the sides (Job 37:6). Lines 11-13: R. Yitzchak (Nappaha): God cast a stone into the sea (Job 38:6). Lines 13-15: Sages: from Zion (Psalms 50). Lines 15-17: baraita, R. Eliezer the Great: heaven's products from heaven, earth's from earth (Genesis 2:4). Lines 17-19: Sages: both from Zion. Line 20: Mishnah quote, he took the blood from the stirrer; what is 'like one who whips'? Rav Yehuda demonstrates. Line 21: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The Mishna then describes the HP taking the goat blood from the stirrer and re-entering the Holy of Holies for the final inner atonement service. The goat blood atones for all Israel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "Line 20 only quotes the Mishnah's taking of the blood from the stirrer, which at this stage is the bull's blood (as the English shown says), not the goat's. Nothing here says a goat's blood atones for all Israel.",
+   "fix": "The Gemara then quotes the Mishnah that he took the (bull's) blood from the one stirring it, and asks what 'like one who whips' means; Rav Yehuda demonstrates."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "The section concludes with the livaya concept: the blood services form paired companions that together create complete atonement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כאיש המעורה בלוייה שלו"
+   },
+   "problem": "Livaya stands on line 1 and means the partner to whom a man clings, explaining the cherubs. It is not at the end of the page and has nothing to do with blood services.",
+   "fix": "Open with: the cherubs were like a man clinging to his partner, and Reish Lakish tells how gentiles brought them out of the Sanctuary."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute presented as decided",
+   "quote": "the world was created from Zion outward, with the even ha-shetiya as the primordial foundation point",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "עולם מאמצעיתו נברא"
+   },
+   "problem": "The page records a dispute (R. Eliezer: from the center; R. Yehoshua: from the sides; the Sages: from Zion), and the summary states one side as the tradition.",
+   "fix": "The Gemara records a dispute over how the world was created; the Mishnah's name shetiya follows the view that it was created from Zion."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.title",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "The world was created from Zion outward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בשעה שנכנסו נכרים להיכל"
+   },
+   "problem": "Topic 0 owns the segment on lines 1-6, which is the cherubs clinging to each other and Reish Lakish's account of the gentiles. The whole write-up is instead about the creation of the world, which is lines 7-19 (topic 1). Nothing on screen explains lines 1-6.",
+   "fix": "Rewrite topic 0 about the cherubs: they clung like a man to his partner; gentiles entering the Sanctuary paraded them in the market and scorned Israel (Lamentations 1:8)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Different opinions describe how the 'even ha-shetiya' is the primordial foundation from which creation radiated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "עולם מאמצעיתו נברא"
+   },
+   "problem": "The differing opinions dispute where the world was created from (center, sides, Zion, heaven and earth); they do not all describe creation radiating from the foundation stone.",
+   "fix": "The Sages dispute whether the world was created from its center, from its sides, or from Zion."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later authority, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנן כמאן דאמר מציון נברא"
+   },
+   "problem": "No ruling and no Rambam appear anywhere on the page or in Rashi.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the first solid ground to emerge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תנא שממנה הושתת העולם"
+   },
+   "problem": "The page says only that the world was founded from the stone. 'First solid ground to emerge from chaos', the navel image and 'ontological center' are not there.",
+   "fix": "The stone is called shetiya because the world was founded from it."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute presented as decided",
+   "quote": "Talmudic tradition holds that creation began at the Temple Mount",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "עולם מאמצעיתו נברא"
+   },
+   "problem": "R. Eliezer and R. Yehoshua reject creation from Zion (center; sides), so this is one side of an undecided dispute presented as the Talmud's position.",
+   "fix": "The Sages hold the world was created from Zion; R. Eliezer says from its center and R. Yehoshua from the sides."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The name 'shetiyah' (foundation/woven) reflects this: the world is woven together from this foundation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "תנא שממנה הושתת העולם"
+   },
+   "problem": "The page explains the name only as the world being founded from it; no weaving is mentioned.",
+   "fix": "The name shetiya reflects that the world was founded from it."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the Talmud is making a statement about metaphysical centrality, not physical coordinates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "אבן ירה הקב\"ה בים"
+   },
+   "problem": "The page speaks of a physical creation (a stone cast into the sea, clods joining); it never says the claim is only metaphysical.",
+   "fix": "Delete the metaphysical reading."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an aggadic, disputed topic",
+   "quote": "The world was created from Zion (the even ha-shetiya) outward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "עולם מאמצעיתו נברא"
+   },
+   "problem": "Aggadic cosmology with an open dispute has no ruling; it also lies outside topic 0's lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and content outside the range",
+   "quote": "The world was created from Zion outward. The even ha-shetiya is the primordial foundation point of creation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וחכמים אומרים מציון"
+   },
+   "problem": "Creation from Zion is the Sages' view in a baraita (lines 13-14), not an anonymous Gemara teaching, and it is not on this topic's lines, where Reish Lakish speaks.",
+   "fix": "Steps for lines 1-6: the continued explanation of Rabba bar Rav Sheila, then Reish Lakish on the gentiles and the cherubs."
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[0].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-054b-l01",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כאיש המעורה בלוייה שלו"
+   },
+   "problem": "The step about creation from Zion links to line 1, which is about the cherubs; the words are on lines 8-14.",
+   "fix": "Link creation steps to the segments on lines 7-17 and give topic 0 steps about the cherubs."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "tags are not slugs",
+   "quote": "world created from Zion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנן כמאן דאמר מציון נברא"
+   },
+   "problem": "Tags are display phrases about another topic's content and omit cherubs.",
+   "fix": "cherubs, reish-lakish, temple-destruction"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong object: bull's blood given as goat's",
+   "quote": "goat blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "The blood taken from the stirrer at this point is the bull's (the English shown says bull); the write-up says it is the goat's, even glossing it as the slaughtered partner of the scapegoat.",
+   "fix": "He takes the bull's blood from the one stirring it."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "The HP takes the blood of the goat from the stirrer and enters the Holy of Holies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ושתיה היתה נקראת"
+   },
+   "problem": "Topic 1 owns lines 7-17, which are about the foundation stone and how the world was created. Its whole write-up is about blood services, and the creation dispute is not described at all.",
+   "fix": "Rewrite topic 1: why the stone is called shetiya, and the dispute of R. Eliezer, R. Yehoshua, R. Yitzchak, the Sages and R. Eliezer the Great about creation."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "Nothing on the page speaks of later generations or an accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, beyond the page",
+   "quote": "The goat blood atones for all Israel; it follows the bull blood (which atones for the HP and his household).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "No Mishnah on this page says this; it is credited to the Mishna and placed on lines about the creation of the world.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, beyond the page",
+   "quote": "Bull blood first (inner, then outer), then goat blood (inner, then outer) - the sequence progresses from most personal to most communal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "No such statement or reason is on the page, and it is credited to the Mishna.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "The HP takes the blood of the goat from the stirrer and enters the Holy of Holies to sprinkle it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "The Mishnah quotation stands on line 20, in topic 2, not on lines 7-17.",
+   "fix": "Replace topic 1's steps with the creation baraitot; put the Mishnah quotation in topic 2."
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line and segment",
+   "quote": "yoma-054b-l01",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בשעה שנכנסו נכרים להיכל"
+   },
+   "problem": "The step links to line 2, which is in Reish Lakish's account of the cherubs, outside this topic.",
+   "fix": "Link to the words that support the step (the blood quotation is segment l20, line 20)."
+  },
+  {
+   "id": "F22",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line and segment",
+   "quote": "yoma-054b-l01",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בשעה שנכנסו נכרים להיכל"
+   },
+   "problem": "The step links to line 3, which is in Reish Lakish's account of the cherubs, outside this topic.",
+   "fix": "Link to the words that support the step (the blood quotation is segment l20, line 20)."
+  },
+  {
+   "id": "F23",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line and segment",
+   "quote": "yoma-054b-l01",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בשעה שנכנסו נכרים להיכל"
+   },
+   "problem": "The step links to line 4, which is in Reish Lakish's account of the cherubs, outside this topic.",
+   "fix": "Link to the words that support the step (the blood quotation is segment l20, line 20)."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 ruling beyond the page",
+   "quote": "inverting the order is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "The page states no order between bull and goat services, no Torah-sequence argument and no invalidity.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 reversed term, contradicts the topic's own screen",
+   "quote": "the goat (representing individual atonement)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "The goat is the communal offering, as this topic itself says elsewhere ('goat blood for all Israel').",
+   "fix": "the goat (representing communal atonement)",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "He sprinkles once upward and seven times downward.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מאי כמצליף מחוי רב יהודה"
+   },
+   "problem": "The count of sprinklings is not on this page's lines.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the Torah's explicit sequence (bull then goat) governs the order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נטל את הדם ממי שממרס בו"
+   },
+   "problem": "No verse or order of bull and goat is discussed on this page, and not on lines 7-17.",
+   "fix": "Replace with a misconception about the creation dispute."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.title",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: livaya applied to blood services",
+   "quote": "livaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כאיש המעורה בלוייה שלו"
+   },
+   "problem": "On the page livaya is the partner a man clings to, explaining the cherubs on line 1. No bull or goat services are paired or called livaya anywhere; line 20 asks what 'like one who whips' means.",
+   "fix": "Topic 2: the Gemara asks what 'like one who whips' means, and Rav Yehuda demonstrates."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: the topic's real content is missing",
+   "quote": "the blood services",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מאי כמצליף מחוי רב יהודה"
+   },
+   "problem": "Line 20's content (the question about כמצליף and Rav Yehuda's demonstration) is nowhere in the topic's write-up, which describes an invented unity of services.",
+   "fix": "State the question and that Rav Yehuda demonstrated the motion."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, contradicts the same screen",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כאיש המעורה בלוייה שלו"
+   },
+   "problem": "The topic names two services, bull and goat, yet calls them three separate acts.",
+   "fix": "two"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 garbled pair",
+   "quote": "personal and individual",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "כאיש המעורה בלוייה שלו"
+   },
+   "problem": "Personal and individual are the same; the pair elsewhere is personal and communal, and the whole pairing is not on the page.",
+   "fix": "Replace the answer with Rav Yehuda's demonstration.",
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false argument step",
+   "quote": "The concept of livaya (clinging companion) describes how the blood services are paired and complete each other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מאי כמצליף מחוי רב יהודה"
+   },
+   "problem": "The Gemara here asks what 'like one who whips' means and Rav Yehuda demonstrates; it states no concept of livaya about blood services, and Rav Yehuda's answer is missing.",
+   "fix": "Step 1 (Gemara): what does 'like one who whips' mean? Step 2 (Rav Yehuda): he demonstrated it."
+  },
+  {
+   "id": "F33",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line, outside the range",
+   "quote": "yoma-054b-l07",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ושתיה היתה נקראת"
+   },
+   "problem": "The step links to line 7, the foundation-stone passage, outside this topic (line 20).",
+   "fix": "Link to yoma-054b-l20, line 20."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the lines",
+   "quote": "The blood services are paired (livaya)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מאי כמצליף מחוי רב יהודה"
+   },
+   "problem": "Line 20 states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "earth; and from where does the heavy rain and the mighty rains come?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "קיפלום מן הכותל"
+   },
+   "problem": "The English is about earth and rain; the line is about peeling the cherubs off the wall and Zion being created first.",
+   "fix": "'They took them out to the market' - they peeled them off the wall. 'It was created from Zion' - Zion was created first"
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong English",
+   "quote": "Zion was created first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "וסביביה נדבקו רגבים"
+   },
+   "problem": "'Zion was created first' belongs to the previous printed line, not this one.",
+   "fix": "and around it clods stuck to the end of the world on every side. 'When the dust runs'",
+   "doubt": true
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "This is the correct reading: 'the generations of the heavens' means they were created from the heavens,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "מוצק אחד היה לו"
+   },
+   "problem": "The English is the generations-of-heaven comment; the line explains the single mass and opens 'from the sides'.",
+   "fix": "'into a mass' - it had one mass, and from there clods stuck around it. 'From the sides'"
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "earth. 'From Zion, the perfection of beauty' - this verse is written right after it, in the same psalm.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ארבע מוצקות היו לו"
+   },
+   "problem": "The English is about Psalm 50; the line says it was created with four masses and stretched.",
+   "fix": "was it created - it had four masses, and it stretched"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "from its own side until they joined together at the center.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "והלך מכל צד"
+   },
+   "problem": "The line is singular: it went on from every side until it joined at its middle; 'from its own side... they' is loose.",
+   "fix": "and went on from every side until it joined at its middle."
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "'They took them out to the market' - they peeled them off the wall. 'It was created from Zion' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "ארץ ומהיכן גשם מטר"
+   },
+   "problem": "The English is the cherubs comment; the line continues 'be earth' and asks from where: 'heavy rain and the showers of rain'.",
+   "fix": "earth. And from where? 'The shower of rain and the showers of'"
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "They were brought down from the four sides and made to rain, in order to become",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "מארבע צדדין הורידו והגשימו"
+   },
+   "problem": "The Hebrew has an active verb (He brought it down and rained it), given as 'They were brought down'.",
+   "fix": "From four sides He brought it down and rained it, to become",
+   "doubt": true
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "it had four separate masses, and each stretched inward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "מציון מכלל יופי"
+   },
+   "problem": "The English is about four masses; the line is 'earth', then 'Out of Zion, the perfection of beauty: written after it'.",
+   "fix": "earth. 'Out of Zion, the perfection of beauty' - written right after it:"
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "'into a mass' - it had one single mass, and from there clods attached themselves all around it. 'It was created from the sides' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "תולדות השמים משמים נבראו"
+   },
+   "problem": "The English is about the single mass; the line gives the correct reading 'the generations of heaven were created from heaven'.",
+   "fix": "This is the correct reading: the generations of the heaven were created from the heaven"
+  },
+  {
+   "id": "F44",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "'Like this, facing me'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "כמנגדנא"
+   },
+   "problem": "כמנגדנא means 'like one who lashes'; it does not mean 'like this, facing me'.",
+   "fix": "'Like one who lashes' (catchword of the next amud)"
+  },
+  {
+   "id": "F45",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S2",
+   "rule": "P1 catchword",
+   "quote": "the daf ends here, and the comment's own explanation is deferred to 55a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "כמנגדנא"
+   },
+   "problem": "The line is only the next amud's catchword (the previous Rashi line closes with a colon); there is no citation here and no explanation is said to be deferred.",
+   "fix": "Catchword of the next amud."
+  },
+  {
+   "id": "F46",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-054b-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "due to their great fear of God",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "ישראל הללו שברכתן ברכה"
+   },
+   "problem": "The reason is not in the Hebrew or Rashi.",
+   "fix": "Drop the added reason.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 70,
+  "rashiLinesChecked": 14,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Printed Hebrew letters against an outside edition",
+  "Whether Reish Lakish refers to the First or Second Temple (the gloss 'destroyed the Second Temple' cannot be decided from this packet alone)"
+ ]
+}

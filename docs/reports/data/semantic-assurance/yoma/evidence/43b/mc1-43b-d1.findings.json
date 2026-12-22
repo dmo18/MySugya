@@ -1,0 +1,709 @@
+{
+ "reviewId": "mc1-43b-d1",
+ "daf": "43b",
+ "pageReading": "Lines 1-3: the Gemara remarks that R. Yehuda does not disagree with the source ending 43a (who may sprinkle); Abaye: since the Master said that some verse implications exclude the previous one and some stand on their own, he does disagree. 3-5: 'the pure one shall sprinkle on the impure': 'pure' implies he had been impure, so a tevul yom is valid for the parah. 5-8: R. Asi: R. Yochanan and Reish Lakish got from the parah passage no more than a fox brings up from a plowed field; they said only that some implications exclude and some stand. 8-11: a tanna recited before R. Yochanan that all slaughter is valid by a non-priest except the parah; he rejected it. 11-16: he did not follow even his teacher R. Shimon ben Yehotzadak, who invalidates it. 16-21: why does only the second confession mention the children of Aaron? School of R. Yishmael: better an innocent one atone for the guilty. 21-27 Mishnah: he slaughtered it, received the blood, gave it to the stirrer on the fourth row, took a pan of coals and set it on the fourth row of the courtyard. 27-50: every day versus today: silver/gold pan; four kav into three versus three (R. Yosei: a se'a); heavy/light, short/long handle, greenish/red gold (R. Menachem); added handful; finer incense; ramp sides versus middle (R. Yehuda: High Priest always middle); laver versus gold flask (R. Yehuda: always flask); wood arrangements 4/5 R. Meir, 3/4 R. Yosei, 2/3 R. Yehuda. 50-51 Gemara: but no man may be in the Tent of Meeting? Rav Yehuda: teach 'of the Sanctuary'. 51-52: a baraita on that verse opens and is cut off; line 52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject of the dispute",
+   "quote": "the tevul yom",
+   "problem": "The question whether R. Yehuda disagrees (line 1) is about the ruling closing 43a on who may sprinkle (woman excluded, minor with understanding included). The tevul yom is a separate derivation from 'the pure one shall sprinkle' (lines 3 to 5), with no dispute of R. Yehuda attached.",
+   "fix": "Does R. Yehuda disagree with the ruling just cited about who may sprinkle the parah waters? Treat the tevul yom derivation separately.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     5
+    ],
+    "quote": "ולא פליג רבי יהודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling attribution; P3",
+   "quote": "R. Yehuda does disagree with this ruling",
+   "problem": "The tevul yom derivation is stated anonymously and undisputed. Abaye's 'he disagrees' refers to the earlier ruling on who may sprinkle, not to the tevul yom.",
+   "fix": "The Gemara derives from the verse that a tevul yom is valid for the parah rite. (Drop the R. Yehuda clause.)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "לימד על טבול יום שכשר בפרה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אמר אביי כיון דאמר מר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'The impure one shall sprinkle'",
+   "problem": "The verse says the pure one sprinkles on the impure one. The label reverses it and contradicts the step text.",
+   "fix": "'The pure one shall sprinkle'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "והזה הטהור על הטמא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the logical structure of the Mishnah conditions",
+   "problem": "The principle concerns what the verses of the parah passage imply, not conditions in the Mishnah.",
+   "fix": "the logical structure of the verse conditions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "משמע מוציא מיד משמע"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[3].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "lineId yoma-043b-l08, vilnaLine 8",
+   "problem": "R. Asi's report starts on line 5. The linked segment l08 is the tanna's baraita before R. Yochanan on slaughter by a non-priest.",
+   "fix": "lineId yoma-043b-l05, vilnaLine 5",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר ר' אסי כי הוו בה ר' יוחנן וריש"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].type",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 question presented as a ruling, answer and its speaker missing",
+   "quote": "the priestly tribe is included",
+   "problem": "Lines 16 to 18 are a question: why does only the second confession mention the children of Aaron? The school of R. Yishmael answers that the innocent should atone for the guilty. The step calls the question a ruling and gives its own explanation.",
+   "fix": "Question (Gemara): why is 'the children of Aaron' said only in the second confession? Answer (school of R. Yishmael): better that an innocent one atone for the guilty than a guilty one for the guilty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     21
+    ],
+    "quote": "תנא דבי ר' ישמעאל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "R. Yochanan and Reish Lakish found no consistent pattern",
+   "problem": "The unit on slaughter by a non-priest (lines 8 to 16: the tanna's baraita, R. Yochanan's rejection, his disagreement with R. Shimon ben Yehotzadak) appears nowhere in the write-up.",
+   "fix": "Add steps for lines 8 to 16.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     16
+    ],
+    "quote": "כל השחיטות כשירות בזר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "P16; name not in the Hebrew of this amud",
+   "quote": "Ulla's principle",
+   "problem": "The Hebrew here says only 'the Master said'. Ulla is named only in the shown English gloss.",
+   "fix": "the Master's principle (Ulla, as the shown English identifies him)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כיון דאמר מר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 field form",
+   "quote": "Abaye explains that Ulla's principle",
+   "problem": "The hint is a statement that gives the answer away, not a question.",
+   "fix": "Does R. Yehuda's unrecorded view mean that he agrees?"
+  },
+  {
+   "id": "F11",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 19",
+   "problem": "The school of R. Yishmael's teaching starts on line 19 and runs through line 20 to the start of line 21, while the range stops at 19 and the next topic starts at 21.",
+   "fix": "endVilnaLine 21 (shared line)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "מוטב יבא זכאי ויכפר על החייב"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong chapter",
+   "quote": "transitions to Mishna chapter 5",
+   "problem": "This Mishnah is in the fourth chapter of Yoma (Taraf BaKalpi). Chapter 5 starts later, at 47a. Nothing on the page marks a new chapter.",
+   "fix": "then moves to the next Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "מתני' שחטו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "incense ladle",
+   "problem": "The Mishnah says only that he scoops with the gold pan and brings the coals in with it. No ladle is taken in this Mishnah; only Rashi mentions the ladle, as a later stage. The summary also omits what most of the Mishnah is: a list of differences between every day and Yom Kippur.",
+   "fix": "On Yom Kippur he scoops with a gold pan and brings the coals in with that same pan; then the Mishnah lists further differences from every other day.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "והיום חותה בשל זהב ובה היה מכניס"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].he",
+    "glossary[2].translit",
+    "glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong word",
+   "quote": "bokher",
+   "problem": "The page has no such word. The one who stirs is called memares.",
+   "fix": "מְמָרֵס, memares: the one who stirs the blood so that it does not congeal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "ממרס בו על הרובד הרביעי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "glossary[2].en",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].finalRuling",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S3",
+   "rule": "S3 added detail",
+   "quote": "kohen",
+   "problem": "The Mishnah says only 'to the one who stirs it'; it does not say that he is a kohen.",
+   "fix": "the one who stirs it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ונותנו למי שהוא ממרס בו"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].topicTags[4]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (whole subject not on this amud)",
+   "quote": "Sadducee",
+   "problem": "No line of 43b mentions Sadducees or a dispute over placing the incense on the coals inside or outside, nor any reason about a protective cloud. The Mishnah is about stirring the blood, taking coals and the differences between every day and Yom Kippur, with disputes of R. Yosei, R. Menachem, R. Yehuda and R. Meir on those details.",
+   "fix": "Rewrite the topic around the stirring of the blood, the coal pan, the daily versus Yom Kippur contrasts and Rav Yehuda's reading 'of the Sanctuary'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "בכל יום היה חותה בשל כסף"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "Sages: incense placed on coals inside. Sadducees: incense prepared outside before entering.",
+   "problem": "The linked lines give the rule on ascending the ramp and R. Yehuda's dissent. No Sages versus Sadducees dispute stands there or anywhere on the amud.",
+   "fix": "Mishnah: every day priests ascend on the east of the ramp and descend on the west; today the High Priest goes in the middle. R. Yehuda: the High Priest always goes in the middle.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     43
+    ],
+    "quote": "בכל יום כהנים עולין במזרחו של כבש"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].type",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "incense must be placed on coals inside the Holy of Holies",
+   "problem": "Line 50 is the Gemara's objection from 'no man shall be in the Tent of Meeting', answered by Rav Yehuda: teach 'of the Sanctuary'. It is neither Mishnah nor a ruling on incense.",
+   "fix": "Gemara: but it is written that no man shall be in the Tent of Meeting! Rav Yehuda: teach 'of the Sanctuary'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אמר רב יהודה תני של היכל"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the topic's lines",
+   "quote": "The incense must be placed on coals inside the Holy of Holies, not prepared outside",
+   "problem": "No line of the topic states this ruling.",
+   "fix": "Leave empty, or give only the Mishnah's rule that the blood is stirred so that it does not congeal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "כדי שלא יקרוש"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page cites no later codifier and no such ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אמר רב יהודה תני של היכל"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Sages",
+   "problem": "The coal pan lines are the anonymous Mishnah. No 'Sages' speak on them.",
+   "fix": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "והיום חותה בשל זהב ובה היה מכניס"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "lineId yoma-043b-l27, vilnaLine 27",
+   "problem": "The stirring is on lines 22 to 24, in segment l21. Segment l27 is about the silver and gold coal pans.",
+   "fix": "lineId yoma-043b-l21, vilnaLine 23",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "ממרס בו על הרובד הרביעי"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "lineId yoma-043b-l29, vilnaLine 29",
+   "problem": "The gold pan is stated in segment l27 (lines 28 to 29). Segment l29 deals with the pan's capacity in kav.",
+   "fix": "lineId yoma-043b-l27, vilnaLine 28",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והיום חותה בשל זהב"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "P5 inference",
+   "quote": "if the blood congealed, the sprinkling would fail",
+   "problem": "The Mishnah gives only the aim that it not congeal; the consequence is the write-up's inference.",
+   "fix": "So that it would not congeal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כדי שלא יקרוש"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "'And the impure one shall sprinkle'",
+   "problem": "Rashi quotes 'the pure one shall sprinkle'.",
+   "fix": "'And the pure one shall sprinkle'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "והזה הטהור"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "'And today it is fine, of the finest' - this,",
+   "problem": "The English belongs to entry 35.",
+   "fix": "like what the fox brings up on its feet when it treads",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "כמה שמעלה השועל ברגליו כשדורס"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "like what the fox brings up on its feet when it treads",
+   "problem": "The English belongs to entry 9.",
+   "fix": "'And today it is fine, of the finest' - this,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "והיום דקה מן הדקה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "ascend by the eastern edge of the ramp, since the east is",
+   "problem": "The English belongs to entry 39.",
+   "fix": "the ladle, and afterward would bring the ladle and the censer inside.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "יכניס כף ומחתה לפנים"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the ladle, and afterward would bring the ladle and the censer inside.",
+   "problem": "The English belongs to entry 23.",
+   "fix": "ascend by the eastern edge of the ramp, since the east is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "עולים בשפת מזרחו של כבש"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong actor",
+   "quote": "then the people's bull and ram circle",
+   "problem": "ואילו is 'and his ram': the list is the blood of the daily and additional offerings, his ram and the people's ram. The one who circles is the High Priest, not the animals, and there is no bull in the line.",
+   "fix": "of the daily and additional offerings, and of his ram and the people's ram, he circles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "ואילו ואיל העם מקיף"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong object of the affection",
+   "quote": "the people of Israel's affection for him",
+   "problem": "The Hebrew has no 'for him'. The next words (he is their agent and acts like a member of the household) show it means how beloved Israel is, whose agent may act at home there.",
+   "fix": "displays his honor and the belovedness of Israel, since he is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "וחיבתן של ישראל שהוא שלוחן"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "from another directly",
+   "problem": "מיד here is 'from the hand of' (as in מוציא מיד משמע), not 'directly'.",
+   "fix": "from another, or all would stand, one after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "מיד זה"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 tag form",
+   "quote": "R. Yehuda's opinion",
+   "problem": "Tags are display labels, not lowercase hyphenated slugs.",
+   "fix": "Use slugs such as tevul-yom, parah-adumah."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 152,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Mishnah's chapter number cannot be shown from the packet; F12 rests on general knowledge and is marked doubtful.",
+  "The kind label 'gemara' on Mishnah segments l27 to l47: whether the app shows it to readers cannot be seen from the packet.",
+  "That 'the Master' is Ulla cannot be verified from the packet's Hebrew."
+ ]
+}

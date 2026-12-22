@@ -1,26 +1,36 @@
 {
  "daf": "31b",
  "canonicalRef": "Yoma 31b",
- "summary": "The Gemara analyzes the height of the immersion chamber above the Water Gate. A linen screen was spread for the High Priest's privacy during immersion. The Mishna then presents the High Priest's Yom Kippur service sequence: morning service in golden garments, first garment change to white, inner service, second change back to golden. The Gemara debates whether this sequence is according to the Rabbis or Rabbi Meir, and Rav Pappa reconciles the views.",
+ "summary": "The amud opens with an objection: there is also a cubit of ceiling and a cubit of plaster (Rashi: besides the three cubits of depth already reckoned). The Gemara answers that the Temple gates were of marble and so were made with a tiny thickness, and since that is not a cubit it is not counted. It then asks why the sheet was of fine linen, and answers as Rav Kahana said: so that he recognize that the service of the day is in garments of fine linen. The Mishnah follows: he undresses, immerses, dries himself, puts on the gold garments, sanctifies his hands and feet, and does the morning service, from the daily offering to the wine; for an old or delicate High Priest hot water is put into the cold. In the Gemara, the Rabbis before Rav Pappa (Rashi: his disciples) say this Mishnah is not like Rabbi Meir, who requires two sanctifications for donning. Rav Pappa says that for the Rabbis and Rabbi Meir alike there is one sanctification for removing sacred garments and one for donning, and that they differ on whether the first comes after he undresses or while he is still dressed. The Rabbis object from a baraita in which Rabbi Meir requires two sanctifications at this first change too, and Rav Pappa accepts it: if it was taught, it was taught. The last sentence, beginning 'granted, according to Rabbi Meir', continues on the next amud.",
  "review": {
   "status": "enriched",
   "version": "10.63"
  },
  "glossary": [
   {
+   "he": "מַעֲזִיבָה",
+   "translit": "ma'aziva",
+   "en": "Plaster; Rashi: of mortar and sand kneaded together, so that the water rests there."
+  },
+  {
+   "he": "בִּגְדֵי בוּץ",
+   "translit": "bigdei butz",
+   "en": "Garments of fine linen; the sheet was of fine linen so that he recognize that the service of the day is in such garments."
+  },
+  {
    "he": "בִּגְדֵי זָהָב",
    "translit": "bigdei zahav",
-   "en": "Golden garments; the elaborate eight-piece vestments worn by the High Priest for standard Temple service."
+   "en": "Gold garments; in this Mishnah he puts them on after immersing, before the daily offering is brought to him."
   },
   {
-   "he": "בִּגְדֵי לָבָן",
-   "translit": "bigdei lavan",
-   "en": "White garments; the four-piece linen vestments worn by the High Priest only for the Yom Kippur inner service."
+   "he": "קִידּוּשׁ יָדַיִם וְרַגְלַיִם",
+   "translit": "kiddush yadayim veraglayim",
+   "en": "Sanctification of the hands and feet; Rashi: from the basin, with one for undressing and one for dressing at every change of the day's garments."
   },
   {
-   "he": "קְדֻשַּׁת יָדַיִם וְרַגְלַיִם",
-   "translit": "kedushah yadayim veraglayim",
-   "en": "Sanctification of hands and feet; the priestly washing from the kiyor between each service segment."
+   "he": "אִיסְטְנִיס",
+   "translit": "istenis",
+   "en": "A delicate person; for a High Priest who is old or an istenis, hot water is heated and put into the cold to temper its chill."
   }
  ],
  "rashiTranslations": [
@@ -478,7 +488,7 @@
    "id": "yoma-031b-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 1
+    "endVilnaLine": 4
    },
    "lines": [
     {
@@ -490,45 +500,99 @@
     "Yoma.31b.1"
    ],
    "display": {
-    "whats": "The gate is twenty cubits high; the immersion chamber adds three more, totaling twenty-three cubits.",
-    "hint": "Architectural conclusion from the previous discussion.",
-    "title": "Closing the calculation: twenty-three cubits"
+    "whats": "The Gemara objects: but there is also a cubit of ceiling and a cubit of plaster! Rashi: the thickness of the ceiling over the space of the gate, and plaster of mortar and sand on which the water rests, besides the three cubits of depth already reckoned. It answers that the gates of the Temple, since they are of marble, were made with a tiny thickness (Rashi: their ceiling). It objects again: but there is that tiny amount! It answers: since it is not a cubit, it is not counted.",
+    "hint": "Why were the cubit of ceiling and the cubit of plaster left out of the reckoning?",
+    "title": "The ceiling and the plaster: why they are not counted"
    },
    "learning": {
-    "ahaMoment": "Talmudic architectural precision: every cubit matters for determining the spatial layout of Temple service.",
-    "memoryAnchor": "Gate 20 + chamber 3 = 23 cubits minimum.",
-    "learnerQuestion": "Exactly how high above the ground was the High Priest's immersion chamber?",
-    "coreTension": "Determining the chamber's minimum height requires combining two separately established figures - the Water Gate's height and the chamber's height above the gate - into one total.",
-    "coreMove": "The Gemara completes the calculation begun on 31a: the twenty-cubit gate plus the chamber's own minimum of three cubits yields a floor of twenty-three cubits above ground level for the immersion chamber.",
+    "learnerQuestion": "If there is a ceiling over the gate and plaster under the water, why does the reckoning not include them?",
+    "coreTension": "The reckoning leaves out the ceiling and the plaster, which the objection puts at a cubit each.",
+    "coreMove": "The Gemara answers in two steps. First, the Temple gates are of marble, so they were made with a tiny thickness and not a cubit (Rashi: this is said of their ceiling). Second, when it is objected that even a tiny thickness is something, the answer is that since it is not a cubit it is not counted.",
+    "resolution": "Both objections are answered on the page: the marble was made with a tiny thickness, and since that is not a cubit it is not counted.",
     "takeaway": {
-     "type": "derivation_principle",
-     "text": "Talmudic spatial derivations build cumulatively - each established measurement becomes a building block for the next, until a single combined figure for the structure emerges."
+     "type": "conceptual",
+     "text": "In this reckoning the tiny thickness is left out because it is not a cubit, not because it is not there."
     },
-    "learningBlocker": "It is easy to treat this number as a stray architectural detail rather than recognizing that the Gemara is laying groundwork, literally, for later discussions about the High Priest's path through the Temple during the Yom Kippur service."
+    "ahaMoment": "The second answer does not deny the tiny thickness. It says only that, since it is not a cubit, it is not counted.",
+    "learningBlocker": "Learners may stop at the first answer and think the ceiling adds nothing at all. The Gemara itself objects 'but there is that tiny amount', and answers only that it is not counted.",
+    "memoryAnchor": "Marble: a tiny thickness. Not a cubit: not counted."
    },
    "argumentFlow": [
     {
      "id": "yoma-031b-l01",
-     "type": "premise",
-     "label": "Immersion chamber height: 23 cubits",
-     "text": "The Water Gate was twenty cubits high; the immersion chamber added at least three more, placing it twenty-three cubits above the Temple floor.",
+     "type": "challenge",
+     "label": "Objection: a cubit of ceiling and a cubit of plaster",
+     "text": "But there is a cubit of ceiling and a cubit of plaster! Rashi: the ceiling is its thickness over the space of the gate; the plaster is of mortar and sand kneaded together so that the water rests there, besides the three cubits of depth that you reckoned.",
      "sourceRefs": [
-      "Yoma.31b.1"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 1
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l02",
+     "type": "answer",
+     "label": "Answer: the gates are of marble",
+     "text": "The gates of the Temple, since they are of marble, were made with a tiny thickness. Rashi: this refers to their ceiling.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 3
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l03",
+     "type": "challenge",
+     "label": "Objection: the tiny amount remains",
+     "text": "But there is that tiny amount!",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 3
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l03b",
+     "type": "answer",
+     "label": "Answer: less than a cubit is not counted here",
+     "text": "Since it is not a cubit, it is not counted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 4
+      }
      ]
     }
    ],
    "topicTags": [
-    "immersion chamber",
-    "Water Gate",
-    "Temple architecture",
-    "height"
+    "temple-gates",
+    "marble",
+    "ceiling",
+    "plaster",
+    "cubit"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The chamber's height is a minor detail.",
-     "correction": "It has legal significance for the privacy and access arrangements."
+     "misconception": "The ceiling over the gate was a cubit thick.",
+     "correction": "That is the objection. The answer is that the Temple gates, being of marble, were made with a tiny thickness."
+    },
+    {
+     "misconception": "The Gemara concludes that the marble had no thickness at all.",
+     "correction": "It had a tiny thickness. Since that is not a cubit, it is not counted."
     }
    ],
    "relatedSugyot": [
@@ -539,24 +603,51 @@
    ],
    "visualizableElements": [
     {
-     "item": "Twenty-three cubits above the Temple floor: Water Gate (20) + chamber (3+)",
-     "type": "place",
-     "label": "Immersion chamber elevation"
+     "item": "Rashi's picture: the space of the gate, the ceiling over it, the plaster of mortar and sand, and above it the water three cubits deep",
+     "type": "diagram",
+     "label": "Gate, ceiling, plaster and water"
     }
    ],
    "quizSeeds": [
     {
-     "question": "What was the total height of the Water Gate plus the immersion chamber?",
-     "answer": "At least twenty-three cubits: the gate was twenty cubits and the chamber added at least three more."
+     "question": "What two thicknesses does the opening objection raise?",
+     "answer": "A cubit of ceiling and a cubit of plaster.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 1
+      }
+     ]
+    },
+    {
+     "question": "How does the Gemara answer about the Temple gates, and what does it say when the tiny amount is raised?",
+     "answer": "Since the gates are of marble, they were made with a tiny thickness. And since that tiny amount is not a cubit, it is not counted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 3
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l01",
+       "vilnaLine": 4
+      }
+     ]
     }
    ],
-   "finalRuling": "The immersion chamber was at least twenty-three cubits above the Temple floor.",
+   "finalRuling": "",
    "difficulty": "intro",
    "alternateAngles": [],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "immersion chamber location",
-    "Water Gate height"
+    "Background from 31a: a baraita says the first immersion was on top of the Water Gate. Abaye infers that Ein Eitam is twenty-three cubits higher than the floor of the courtyard: the openings there, except that of the Entrance Hall, were twenty cubits high, and the water of the immersion pool is three cubits deep."
    ]
   },
   {
@@ -564,7 +655,7 @@
    "id": "yoma-031b-s02",
    "lineRange": {
     "startVilnaLine": 4,
-    "endVilnaLine": 4
+    "endVilnaLine": 8
    },
    "lines": [
     {
@@ -576,73 +667,137 @@
     "Yoma.31b.2"
    ],
    "display": {
-    "whats": "A linen sheet was spread between the High Priest and the people during immersion for privacy.",
-    "hint": "Privacy during immersion was a matter of dignity, not purity.",
-    "title": "A linen screen for the High Priest's privacy"
+    "whats": "The Gemara quotes the words 'they spread a sheet of fine linen' and asks: why of fine linen in particular? It answers with the reason Rav Kahana gave: so that he recognize that the service of the day is in garments of fine linen. Here too, the sheet was of fine linen so that he recognize this. Rashi: today he has a service in linen garments, and he is not accustomed to serve without the eight garments, some of which are of gold.",
+    "hint": "Why was the sheet made of fine linen and not of something else?",
+    "title": "Why the sheet was of fine linen"
    },
    "learning": {
-    "ahaMoment": "Even in the Temple, modesty and dignity matter. The linen screen was not for purity reasons but for human dignity.",
-    "memoryAnchor": "Linen screen = privacy screen. The High Priest immersed behind it while the people waited.",
-    "learnerQuestion": "Did anything shield the High Priest from public view while he undressed and immersed in front of the assembled people?",
-    "coreTension": "The High Priest immersed in a public setting before the watching nation, raising a question of basic dignity even within the otherwise highly choreographed, public nature of the Yom Kippur service.",
-    "coreMove": "The Mishna records that a linen sheet was spread between the High Priest and the people during each immersion, addressing the dignity concern directly rather than leaving it unaddressed.",
+    "learnerQuestion": "What did it matter that the sheet was of fine linen?",
+    "coreTension": "The words name the material of the sheet, and the Gemara asks what is different about fine linen.",
+    "coreMove": "The Gemara applies Rav Kahana's reason here: the fine linen is there so that he recognize that the service of the day is in garments of fine linen. Rashi explains why he needs this: he is not accustomed to serve without the eight garments, some of which are of gold.",
+    "resolution": "The question is answered on the page: the sheet was of fine linen so that he recognize that the service of the day is in garments of fine linen.",
     "takeaway": {
      "type": "conceptual",
-     "text": "Temple ritual, for all its public and formal structure, still accommodated basic human dignity - the linen screen shows that not every detail of the service was sacrificed to spectacle."
+     "text": "The fine linen of the sheet serves as a sign to him that the service of the day is in garments of fine linen."
     },
-    "learningBlocker": "A learner might assume that because the Yom Kippur service was meant to be witnessed by the people, every element of it - including the immersions - was fully public; the screen shows visibility had limits even here."
+    "ahaMoment": "The material of the sheet matches the material of the garments: linen, so that he recognize that the service of the day is in linen.",
+    "learningBlocker": "Learners may take the Gemara to be asking why a sheet was spread at all. It asks only why it was of fine linen.",
+    "memoryAnchor": "Linen sheet, linen garments: so that he recognize the service of the day."
    },
    "argumentFlow": [
     {
      "id": "yoma-031b-l04",
-     "type": "ruling",
-     "label": "Linen screen for privacy",
-     "text": "A linen sheet was spread between the High Priest and the assembled people during his Yom Kippur immersion.",
+     "type": "question",
+     "label": "Why of fine linen?",
+     "text": "'They spread a sheet of fine linen': what is different, that it was of fine linen?",
      "sourceRefs": [
-      "Yoma.31b.2"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 5
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l06",
+     "type": "answer",
+     "label": "Rav Kahana's reason applies here too",
+     "text": "As Rav Kahana said: so that he recognize that the service of the day is in garments of fine linen. Here too, so that he recognize that the service of the day is in garments of fine linen. Rashi: today he has a service in linen garments, and he is not accustomed to serve without the eight garments, some of them of gold, such as the forehead-plate, the breastplate, the ephod and the bells of the robe.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 6
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 8
+      }
      ]
     }
    ],
    "topicTags": [
-    "linen screen",
-    "privacy",
-    "High Priest",
-    "immersion",
-    "dignity"
+    "linen-sheet",
+    "fine-linen",
+    "rav-kahana",
+    "linen-garments"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The linen screen was for purity reasons.",
-     "correction": "It was for privacy and dignity."
+     "misconception": "The Gemara here is asking why a sheet was spread.",
+     "correction": "It asks why the sheet was of fine linen: 'what is different, that it was of fine linen?'"
+    },
+    {
+     "misconception": "The Gemara gives no reason for the material of the sheet.",
+     "correction": "It gives Rav Kahana's reason: so that he recognize that the service of the day is in garments of fine linen."
     }
    ],
    "relatedSugyot": [
     {
-     "daf": "31a",
-     "sugyaId": "yoma-031a-s02"
+     "daf": "31b",
+     "sugyaId": "yoma-031b-s03"
     }
    ],
    "visualizableElements": [
     {
-     "item": "Linen sheet spread between High Priest and assembled priests/people during immersion",
-     "type": "place",
-     "label": "Linen privacy screen"
+     "item": "A sheet of fine linen beside garments of fine linen: the first is there so that he recognize that the service of the day is in the second",
+     "type": "comparison",
+     "label": "Linen sheet and linen garments"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Why was a linen sheet spread during the High Priest's immersion on Yom Kippur?",
-     "answer": "For privacy and dignity - to separate the High Priest from the assembled people while he immersed."
+     "question": "What does the Gemara ask about the sheet?",
+     "answer": "Why it was of fine linen in particular.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 5
+      }
+     ]
+    },
+    {
+     "question": "What is the answer, and whose reason does it apply?",
+     "answer": "So that he recognize that the service of the day is in garments of fine linen, as Rav Kahana said.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 6
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l04",
+       "vilnaLine": 8
+      }
+     ]
     }
    ],
-   "finalRuling": "A linen screen was spread for the High Priest's privacy during immersion.",
+   "finalRuling": "",
    "difficulty": "intro",
    "alternateAngles": [],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "High Priest's immersion on Yom Kippur"
+    "Rashi here: he is accustomed to serve in eight garments, some of them of gold; today he has a service in garments of fine linen."
    ]
   },
   {
@@ -697,100 +852,318 @@
     "Yoma.31b.10"
    ],
    "display": {
-    "whats": "The Mishna presents the High Priest's full Yom Kippur garment sequence. The Sages say this mishna contradicts Rabbi Meir. Rav Pappa reconciles: both Rabbis and R. Meir agree on the number of immersions; they differ on whether immersion occurs before donning golden garments the first time.",
-    "hint": "The dispute is about whether immersion is required each time garments are changed or only when transitioning between the two garment types.",
-    "title": "The Yom Kippur garment cycle and the Rav Pappa reconciliation"
+    "whats": "The Mishnah: he undresses, immerses, dries himself, puts on the gold garments and sanctifies his hands and feet, then does the morning service, from the daily offering to the wine. It gives the times of the morning and afternoon incense, and says that for an old or delicate High Priest hot water is put into the cold. The Rabbis said before Rav Pappa that this is not like Rabbi Meir, who requires two sanctifications for donning. Rav Pappa answers that for the Rabbis and Rabbi Meir alike there is one for removing sacred garments and one for donning, and that the dispute is whether he sanctifies after undressing (Rabbi Meir) or while still dressed (the Rabbis). They object from a baraita in which Rabbi Meir has him sanctify twice at this first change, and Rav Pappa accepts it.",
+    "hint": "The Mishnah has him sanctify his hands and feet once at the first change of garments; can that fit Rabbi Meir?",
+    "title": "The first immersion and the morning service, and whether the Mishnah fits Rabbi Meir"
    },
    "learning": {
-    "ahaMoment": "The Yom Kippur service is a precisely choreographed alternation between two sets of garments, each representing a different mode of divine service: golden for regular Temple service, white for the unique inner Yom Kippur service that no one else could perform.",
-    "memoryAnchor": "Yom Kippur garment cycle: Gold - White - Gold - White - Gold. Five immersions punctuate each transition, with sanctifications at each step.",
-    "learnerQuestion": "Does the Mishna's garment sequence (gold-white-gold-white-gold) actually contradict Rabbi Meir's position on how many immersions are required?",
-    "coreTension": "The Sages read the Mishna's garment sequence as conflicting with Rabbi Meir's known position, which threatens to leave a basic structural element of the Yom Kippur service in unresolved dispute.",
-    "coreMove": "Rav Pappa reconciles the apparent conflict by relocating the disagreement: both the Sages and Rabbi Meir actually agree that five immersions occur across the sequence; they disagree only about whether the very first immersion, before donning the initial gold garments, is required at all.",
+    "learnerQuestion": "Does Rabbi Meir require one sanctification or two at the first change of garments?",
+    "coreTension": "The Mishnah has one sanctification at the first change, after he puts on the gold garments. The Rabbis before Rav Pappa say that Rabbi Meir, who requires two sanctifications for donning, would require two here as well.",
+    "coreMove": "Rav Pappa ties one sanctification to removing sacred garments and one to donning, for Rabbi Meir and the Rabbis alike. Rashi: here he removes ordinary garments, so that removal needs no sanctification. On this account the two sides differ only on what they learn from comparing removal to donning: for Rabbi Meir he removes and then sanctifies, for the Rabbis he sanctifies while still dressed. The baraita then shows Rabbi Meir requiring two sanctifications at the first change itself, and Rav Pappa accepts it.",
+    "resolution": "Rav Pappa's account of Rabbi Meir does not stand against the baraita: he accepts it, 'if it was taught, it was taught'. The Gemara then begins 'granted, according to Rabbi Meir, this is how you find it', and the sentence continues on the next amud.",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "What looks like a sweeping dispute about the entire structure of a ritual sequence sometimes turns out, on closer analysis, to be a narrow disagreement about a single step - identifying exactly where two opinions diverge is itself an interpretive achievement."
+     "type": "derivation_principle",
+     "text": "In Rav Pappa's account Rabbi Meir and the Rabbis both compare removal to donning: Rabbi Meir learns 'he removes and then sanctifies', and the Rabbis learn 'he sanctifies while he is dressed'."
     },
-    "learningBlocker": "Without Rav Pappa's reconciliation, a learner would conclude the Sages and Rabbi Meir disagree about the basic count of immersions throughout the day, when in fact their dispute is confined to the opening immersion alone."
+    "ahaMoment": "Both sides start from the same fact, that at donning he sanctifies once he is dressed. Rabbi Meir takes from it that the sanctification comes after the act; the Rabbis take from it that he is dressed when he sanctifies.",
+    "learningBlocker": "The word 'Rabbis' names two groups here. The Rabbis who speak before Rav Pappa are, Rashi says, his disciples; the Rabbis who differ with Rabbi Meir are the other side of the dispute.",
+    "memoryAnchor": "Rabbi Meir: undress, then sanctify. The Rabbis: sanctify while dressed. The baraita: Rabbi Meir has two even at the first change."
    },
    "argumentFlow": [
     {
      "id": "yoma-031b-l08",
      "type": "ruling",
-     "label": "Mishna: Yom Kippur garment sequence",
-     "text": "The High Priest performs the morning tamid in golden garments, changes to white for the inner service, back to gold for the musaf, then white and gold again for the afternoon service.",
+     "label": "Mishnah: the first immersion, the gold garments and the daily offering",
+     "text": "He undressed, went down and immersed, came up and dried himself. They brought him the gold garments; he put them on and sanctified his hands and feet. They brought him the daily offering; he made the cut, and another completed the slaughter on his behalf. He received the blood and threw it. Rashi: at this first immersion he removes ordinary garments, so he needed no sanctification for the undressing; another priest completes the slaughter because only the High Priest may receive the blood and he must hurry to receive it.",
      "sourceRefs": [
-      "Yoma.31b.3"
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l08",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l08",
+       "vilnaLine": 9
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l08",
+       "vilnaLine": 10
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l08",
+       "vilnaLine": 11
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l08",
+       "vilnaLine": 12
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l12",
+     "type": "ruling",
+     "label": "Mishnah: the rest of the morning service",
+     "text": "He went in to burn the morning incense and to tend the lamps, and to offer the head, the limbs, the griddle-cakes and the wine.",
+     "sourceRefs": [
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 13
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 14
+      }
      ]
     },
     {
      "id": "yoma-031b-l14",
-     "type": "premise",
-     "label": "Inner service description",
-     "text": "In white garments: burn incense in the Holy of Holies, clean the menorah wicks, sprinkle blood on the Kapporet (cover of the Ark) and in the Sanctuary.",
+     "type": "ruling",
+     "label": "Mishnah: when the incense is offered",
+     "text": "The morning incense was offered between the blood and the limbs, and that of the afternoon between the limbs and the libations.",
      "sourceRefs": [
-      "Yoma.31b.4"
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 14
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 15
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 16
+      }
      ]
     },
     {
-     "id": "yoma-031b-l24",
+     "id": "yoma-031b-l16",
+     "type": "ruling",
+     "label": "Mishnah: an old or delicate High Priest",
+     "text": "If the High Priest was old or delicate, they heat hot water for him and put it into the cold water to temper its chill. Rashi: they heat it from the eve of Yom Kippur and put it in on Yom Kippur, into the hollow of his place of immersion.",
+     "sourceRefs": [
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l16",
+       "vilnaLine": 16
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l16",
+       "vilnaLine": 17
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l16",
+       "vilnaLine": 18
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l18",
      "type": "claim",
-     "label": "Sages: mishna not per R. Meir",
-     "text": "The Sages say this mishna cannot follow Rabbi Meir's position, because R. Meir requires immersion before each donning of garments in a way that contradicts the mishna's sequence.",
+     "label": "The Rabbis before Rav Pappa: this is not like Rabbi Meir",
+     "text": "The Rabbis said before Rav Pappa: this is not like Rabbi Meir. For if it were Rabbi Meir, since he says that two sanctifications are done for donning, here too let him do two sanctifications for donning. Rashi: these Rabbis are Rav Pappa's disciples, and 'this' is our Mishnah, which does not teach two sanctifications at the first immersion.",
      "sourceRefs": [
-      "Yoma.31b.6"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l18",
+       "vilnaLine": 18
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l18",
+       "vilnaLine": 19
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l18",
+       "vilnaLine": 20
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l18",
+       "vilnaLine": 21
+      }
      ]
     },
     {
-     "id": "yoma-031b-l28",
-     "type": "resolution",
-     "label": "Rav Pappa: both agree on sequence",
-     "text": "Rav Pappa: the mishna is consistent with both Rabbis and R. Meir. Both agree on five immersions and ten sanctifications; they differ only on specific details of when the first immersion occurs.",
+     "id": "yoma-031b-l22",
+     "type": "answer",
+     "label": "Rav Pappa: one for removing sacred garments, one for donning",
+     "text": "Rav Pappa said to them: for the Rabbis and for Rabbi Meir alike, one is for removing sacred garments and one is for donning. Rashi: therefore here, where he removes ordinary garments, the removal needs no sanctification. They differ about this: 'and he shall remove and wash and put on'. Rashi: the verse places 'and he shall wash' between the removing and the putting on, and it is applied to both, which gives two sanctifications.",
      "sourceRefs": [
-      "Yoma.31b.7"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 23
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 24
+      }
      ]
     },
     {
-     "id": "yoma-031b-l32",
+     "id": "yoma-031b-l25",
+     "type": "explanation",
+     "label": "Rabbi Meir: he removes and then sanctifies",
+     "text": "Rabbi Meir holds that removal is compared to donning: just as at donning he dons and afterward sanctifies, so at removal he removes and afterward sanctifies.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 25
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 26
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 27
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l27",
+     "type": "explanation",
+     "label": "The Rabbis: he sanctifies while still dressed",
+     "text": "The Rabbis hold that removal is compared to donning: just as at donning he sanctifies when he is dressed, so at removal he sanctifies when he is dressed. Rashi: dressed in the garments he is about to remove; he sanctifies and afterward removes them.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l27",
+       "vilnaLine": 27
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l27",
+       "vilnaLine": 28
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l27",
+       "vilnaLine": 29
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l29",
+     "type": "challenge",
+     "label": "Objection from a baraita: Rabbi Meir has two at the first change",
+     "text": "The Rabbis said to Rav Pappa: can you say this? It was taught: they spread a sheet of fine linen between him and the people; he undressed, went down and immersed, came up and dried himself; they brought him the gold garments, he put them on and sanctified his hands and feet. Rabbi Meir says: he undressed and sanctified his hands and feet, went down and immersed, came up and dried himself; they brought him the gold garments, he put them on and sanctified his hands and feet.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 29
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 30
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 32
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 33
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 34
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 35
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 36
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l36",
+     "type": "answer",
+     "label": "Rav Pappa accepts the baraita",
+     "text": "He said to them: if it was taught, it was taught. Rashi: from the baraita one can infer that Rabbi Meir's reason is that both sanctifications are for donning; without it, that could not be learned from the dispute about the second immersion in our Mishnah, which can be explained otherwise.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 36
+      }
+     ]
+    },
+    {
+     "id": "yoma-031b-l37",
      "type": "premise",
-     "label": "Rabbis vs R. Meir on garment change",
-     "text": "The Rabbis: garment changes require adjacency (dress immediately after undressing); R. Meir: requires immersion between each garment change.",
+     "label": "A new sentence begins about Rabbi Meir",
+     "text": "Granted, according to Rabbi Meir, this is how you find it. The sentence is cut off at the foot of the amud and continues on the next amud.",
      "sourceRefs": [
-      "Yoma.31b.8"
-     ]
-    },
-    {
-     "id": "yoma-031b-l35",
-     "type": "objection",
-     "label": "How does R. Meir get five immersions?",
-     "text": "If R. Meir requires immersion between each garment change, how do we account for five immersions when some transitions happen outside the sacred area?",
-     "sourceRefs": [
-      "Yoma.31b.9",
-      "Yoma.31b.10"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l37",
+       "vilnaLine": 37
+      }
      ]
     }
    ],
    "topicTags": [
-    "Yom Kippur",
-    "golden garments",
-    "white garments",
-    "garment sequence",
-    "R. Meir",
-    "Rabbis",
-    "Rav Pappa",
-    "five immersions",
-    "High Priest"
+    "morning-service",
+    "gold-garments",
+    "first-immersion",
+    "hand-and-foot-sanctification",
+    "rabbi-meir",
+    "rav-pappa",
+    "incense",
+    "daily-offering"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The High Priest wore only white garments on Yom Kippur.",
-     "correction": "He alternated between white (for the inner Holy of Holies service) and golden (for all other Temple services)."
+     "misconception": "In Rav Pappa's account, Rabbi Meir and the Rabbis differ on whether removing sacred garments needs a sanctification.",
+     "correction": "He says that for both there is one for removing sacred garments and one for donning. They differ on whether the one for removal comes after he undresses or while he is still dressed."
     },
     {
-     "misconception": "Rabbi Meir and the Rabbis fundamentally disagree about the number of immersions.",
-     "correction": "Rav Pappa shows they agree on five; the dispute is about specific details."
+     "misconception": "Rav Pappa's account of Rabbi Meir stands at the end of the exchange.",
+     "correction": "The Rabbis bring a baraita in which Rabbi Meir has two sanctifications at the first change, and Rav Pappa says: if it was taught, it was taught."
     }
    ],
    "relatedSugyot": [
@@ -799,41 +1172,147 @@
      "sugyaId": "yoma-031a-s02"
     },
     {
+     "daf": "31b",
+     "sugyaId": "yoma-031b-s02"
+    },
+    {
      "daf": "32a",
      "sugyaId": "yoma-032a-s02"
+    },
+    {
+     "daf": "32b",
+     "sugyaId": "yoma-032b-s01"
     }
    ],
    "visualizableElements": [
     {
-     "item": "Gold - White - Gold - White - Gold, with immersion and sanctification at each transition",
+     "item": "The Mishnah's first change: he undresses, immerses, dries himself, puts on the gold garments, sanctifies his hands and feet",
      "type": "sequence",
-     "label": "Yom Kippur garment cycle"
+     "label": "The first change in the Mishnah"
     },
     {
-     "item": "Gold: 8 pieces, for standard Temple service. White: 4 pieces, only for the Yom Kippur inner Holy of Holies service",
+     "item": "Removing sacred garments in Rav Pappa's account. Rabbi Meir: remove, then sanctify. The Rabbis: sanctify while dressed, then remove (Rashi)",
      "type": "contrast",
-     "label": "Golden vs white garments"
+     "label": "Two orders of removal and sanctification"
+    },
+    {
+     "item": "The baraita on the first change. First view: one sanctification, after the gold garments. Rabbi Meir: one after undressing and one after the gold garments",
+     "type": "contrast",
+     "label": "One sanctification or two"
     }
    ],
    "quizSeeds": [
     {
-     "question": "What is the order of garment changes for the High Priest on Yom Kippur?",
-     "answer": "Golden - White - Golden - White - Golden: five garment sets, with immersions between each change and sanctifications (ten total)."
+     "question": "In the Mishnah, between which acts are the morning incense and the afternoon incense offered?",
+     "answer": "The morning incense between the blood and the limbs; the afternoon incense between the limbs and the libations.",
+     "sourceRefs": [
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 14
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 15
+      },
+      {
+       "sourceType": "mishnah",
+       "lineId": "yoma-031b-l12",
+       "vilnaLine": 16
+      }
+     ]
     },
     {
-     "question": "What does Rav Pappa say about whether the Yom Kippur mishna follows the Rabbis or Rabbi Meir?",
-     "answer": "Rav Pappa says the mishna is consistent with both positions - both agree on five immersions and ten sanctifications, differing only on specific details."
+     "question": "Why do the Rabbis before Rav Pappa say the Mishnah is not like Rabbi Meir?",
+     "answer": "Because Rabbi Meir says that two sanctifications are done for donning, so here too there should be two.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l18",
+       "vilnaLine": 19
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l18",
+       "vilnaLine": 20
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l18",
+       "vilnaLine": 21
+      }
+     ]
+    },
+    {
+     "question": "In Rav Pappa's account, what do Rabbi Meir and the Rabbis each learn from comparing removal to donning?",
+     "answer": "Rabbi Meir: just as he dons and then sanctifies, so he removes and then sanctifies. The Rabbis: just as he sanctifies when dressed at donning, so he sanctifies when dressed at removal.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 25
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 26
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l22",
+       "vilnaLine": 27
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l27",
+       "vilnaLine": 27
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l27",
+       "vilnaLine": 28
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l27",
+       "vilnaLine": 29
+      }
+     ]
+    },
+    {
+     "question": "What in the baraita goes against Rav Pappa's account, and how does he respond?",
+     "answer": "Rabbi Meir has him sanctify his hands and feet at the first change both after undressing and after putting on the gold garments. Rav Pappa says: if it was taught, it was taught.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 33
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 34
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 35
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-031b-l29",
+       "vilnaLine": 36
+      }
+     ]
     }
    ],
-   "finalRuling": "The High Priest changes garments five times on Yom Kippur (Gold-White-Gold-White-Gold), with five immersions and ten sanctifications. Rav Pappa reconciles the Rabbis and R. Meir.",
+   "finalRuling": "",
    "difficulty": "advanced",
    "alternateAngles": [],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "High Priest's Yom Kippur service",
-    "five immersions",
-    "golden vs white garments",
-    "Holy of Holies service"
+    "Rashi here: every change of the day's garments needs one sanctification for undressing and one for dressing; at this first immersion the garments he removes are ordinary ones."
    ]
   }
  ]

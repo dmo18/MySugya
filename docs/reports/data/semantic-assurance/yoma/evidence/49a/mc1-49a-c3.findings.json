@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-49a-c3",
+ "daf": "49a",
+ "pageReading": "1-3: a teaching disqualifies receiving, carrying and tossing by a non-priest, mourner, drunk or blemished priest, and sitting and left hand; refutation (of Rav Sheshet, who validated the left hand, per Rashi). 3-10: but Rav Sheshet used it himself against Rav Chisda, who validated carrying by a non-priest from a verse; he did so only after hearing it. 11-12: the verse's non-priests acted as a bench. 12-15: Rav Pappa: another scooped and filled his hands; two sides; teiku. 15-17: R. Yehoshua ben Levi: scooped and died, may another enter with it? R. Chanina: see the question of the early ones. 17-34: who was older; cress on Shabbat permitted by R. Chanina; grinding, danger, does it heal; expert in cures, mule wound; R. Chanina was older, so he meant 'like a question of the early ones'. 34-40: objection from R. Chanina's two statements (bull and not its blood; scooping before slaughter is void); he spoke by R. Yehoshua ben Levi's view. 41-45: Rav Pappa: if he scoops again inside, another may enter with it, if not, open; Rav Huna son of Rav Yehoshua reverses this. 46-48: does he scoop again? Proof from 'this was its measure' turned aside; a further come and hear begins, cut off. 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that the left hand is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "היכי טעי למיפשט דכשרה בשמאל"
+   },
+   "problem": "Rashi says Rav Sheshet had ruled that the left hand is valid. 'Invalid' reverses his ruling: the teaching disqualifies the left hand and so could not refute it. Every other field of the topic says valid.",
+   "fix": "that the left hand is valid"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בתר דשמעה הדר אותבה"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or a later ruling; the lines only explain when Rav Sheshet raised the objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מלא חפניו בעינן והא איכא או דילמא ולקח והביא בעינן"
+   },
+   "problem": "Rav Pappa's question has two sides, joined by one 'or perhaps'. The answer printed under this question also gives only two.",
+   "fix": "What are the two sides"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states, no other bull is needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "דאין צריך להביא פר אחר"
+   },
+   "problem": "The Gemara says only that he holds 'with a bull, and even with the blood of a bull'. That no other bull need be brought is Rashi's explanation.",
+   "fix": "as Rashi explains, no other bull is needed"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "R. Chanina forbidden me to drink cress on Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "לי התיר רבי חנינא לשתות שחליים"
+   },
+   "problem": "The Hebrew says R. Chanina permitted him (hittir), not forbade.",
+   "fix": "R. Chanina permitted me to drink cress on Shabbat"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מכל מקום שמע מינה דרבי חנינא קשיש"
+   },
+   "problem": "This inference and the reinterpretation of R. Chanina's words are the anonymous Gemara's. Rav Pappa enters this topic only on line 41.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "תיבעי לך דאיבעיא להו חופן חוזר וחופן או לא"
+   },
+   "problem": "No ruling is stated, and the topic is still open at the end of the amud, as the field itself and learning.resolution say. The bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "that scooping would turn out to have preceded the slaughter of the bull",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "אותבה איהו לרב חסדא"
+   },
+   "problem": "The English belongs to Rashi line 50. This line says that Rav Sheshet himself raised the objection against Rav Chisda, and opens the bench comment.",
+   "fix": "raised it himself against Rav Chisda. 'The bench"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "raised it himself against Rav Chisda. 'The bench",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "נמצאת חפינה זו קודם שחיטת פרו"
+   },
+   "problem": "The English belongs to Rashi line 10. This line says the scooping turns out to come before the slaughter of the bull (of the second priest).",
+   "fix": "that scooping would turn out to have preceded the slaughter of the bull"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "Rabbi Chanina forbidden' - and it was not the way of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "התיר רבי חנינא ולא היה דרך"
+   },
+   "problem": "Hittir means permitted; the English says the opposite.",
+   "fix": "Rabbi Chanina permitted' - and it was not the way of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "one scoops, goes back, and scoops again' - if our dilemma is resolved for us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "מדקא מבעיא ליה לרבי יהושע בן"
+   },
+   "problem": "The English belongs to Rashi line 61. This line says: from the fact that R. Yehoshua ben (Levi) raised the dilemma.",
+   "fix": "- from the fact that it was a genuine dilemma for Rabbi Yehoshua ben"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "from the fact that it was a genuine dilemma for Rabbi Yehoshua ben",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "חופן חוזר וחופן. אי מפשטא לן"
+   },
+   "problem": "The English belongs to Rashi line 52. This line quotes 'he scoops and scoops again' and begins 'if our dilemma is resolved for us'; it does not mention R. Yehoshua ben Levi.",
+   "fix": "one scoops, goes back, and scoops again' - if our dilemma is resolved for us"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "it is <b>disqualified.</b> This statement proves",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-049a-l08",
+    "quote": "וְכֵן יוֹשֵׁב"
+   },
+   "problem": "The Hebrew of this segment also has 'and so too sitting, and so too the left hand, is disqualified'. The English leaves these words out, though the left hand is the clause that touches Rav Sheshet's own ruling.",
+   "fix": "Add: And likewise if the priest was sitting, and likewise if he used his left hand, it is disqualified.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "bold marks translated words",
+   "quote": "<b>Rather, Rabbi Yehoshua ben Levi’s</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-049a-l22",
+    "quote": "אֶלָּא: לִשְׁחוֹק"
+   },
+   "problem": "The name is in bold as if translated, but the Hebrew has only 'Rather, to grind and to drink'. The attribution itself is right.",
+   "fix": "<b>Rather,</b> Rabbi Yehoshua ben Levi’s",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 438,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Segment l46 English glosses 'its measure' as the measure of the spoon; the Mishnah quoted is not on this page, so the gloss could not be checked.",
+  "Verse and Zevachim references were checked from memory only, not against a text."
+ ]
+}

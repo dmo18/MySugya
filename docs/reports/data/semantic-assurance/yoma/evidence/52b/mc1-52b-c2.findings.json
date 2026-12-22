@@ -1,0 +1,368 @@
+{
+ "reviewId": "mc1-52b-c2",
+ "daf": "52b",
+ "pageReading": "The amud opens (continued from 52a) with Isi ben Yehuda's list: se'et, meshukkadim, machar, arur, vekam (line 1). Lines 1-5: baraita identifying Yosef of Hutzal with Isi ben Yehuda, real name Isi ben Akiva. Lines 5-6: none (other) in the Torah, there are in the Prophets. Lines 6-10: objection from Rav Chisda's two readings of Exodus 24:5; answer: doubtful to Rav Chisda, clear to Isi ben Yehuda. Lines 11-20: Mishnah: route between the curtains to the Ark, pan between staves, incense, smoke, exit, short prayer. Lines 20-27: Gemara: First Temple had no curtains, Second no Ark; baraita on items hidden with the Ark. Lines 27-34: Josiah hid it (Deut 28:36; II Chron 35:3). Lines 34-36: R. Elazar's three verbal analogies. Lines 36-39: answer: Second Temple, place of the Ark, as if between the staves. Lines 39-44: piling; two baraitot (inward/outward); Abaye: tannaim, inward is reasonable, from a teaching cut off after 'be careful'; line 45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Five words that can be read three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שאת משוקדים מחר ארור וקם"
+   },
+   "problem": "Each of the five words has two readings (with what precedes or with what follows), not three. Same error in argumentFlow[0].text ('three readings of each'), quizSeeds[0].question ('three ways') and visualizableElements[0] ('three readings').",
+   "fix": "Five words that can be read two ways"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Exodus 24:5 read three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "פרים או דילמא אידי ואידי פרים"
+   },
+   "problem": "Rav Chisda raises only two readings of the verse.",
+   "fix": "Exodus 24:5 read two ways"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: the Gemara's 'none' means none other than the five",
+   "quote": "in the Torah there is none",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "בדנביאי איכא ובדאורייתא ליכא"
+   },
+   "problem": "Without saying 'no others besides the five', the sentence can read as if the Torah has no verse of undecided reading at all.",
+   "fix": "in the Torah there are no others besides these five; in the Prophets there are",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לרב חסדא מספקא ליה לאיסי בן יהודה פשיטא ליה"
+   },
+   "problem": "The page states no rule about treating doubts stringently and no source for one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "to Isi ben Yehuda the Mishnah was clear",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "לאיסי בן יהודה פשיטא ליה"
+   },
+   "problem": "What was clear to Isi ben Yehuda is how to read the Torah verse Exodus 24:5, not a Mishnah.",
+   "fix": "to Isi ben Yehuda the verse was clear"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לעולם במקדש שני ומאי"
+   },
+   "problem": "The topic is an analytical and narrative discussion; its lines state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the one in the Mishnah above (49b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "בברייתא דלעיל"
+   },
+   "problem": "Rashi says the Mishnah is like the one who says it in the baraita above (49b), not in a Mishnah above.",
+   "fix": "Rashi: the Mishnah follows the one who says in the baraita above (49b) that he piles it so that its smoke is slow in coming."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].glossary[1].en",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "תני חדא צוברה"
+   },
+   "problem": "There are two baraitot (one taught / another taught), not three; the same number appears as 'three views', 'three things' (Abaye says two) and 'three arrows' (two are described).",
+   "fix": "two baraitot; two views; two things; two arrows"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "ואמר אביי מסתברא כמאן דאמר פנימה"
+   },
+   "problem": "The page says only that Abaye finds one view reasonable; it states nothing about later accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the printed line",
+   "quote": "he exits backward, with his face toward the Ark",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "נצב והיום אי אתה צריך לתפלתי"
+   },
+   "problem": "This English belongs to Rashi line 41; it does not translate this line (the two are exchanged).",
+   "fix": "Use the translation now shown at rashi[41].en."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the printed line",
+   "quote": "will stand, and today you do not need my prayer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "יוצא דרך אחוריו ופניו לארון"
+   },
+   "problem": "This English belongs to Rashi line 5; it does not translate this line (the two are exchanged).",
+   "fix": "Use the translation now shown at rashi[5].en."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the printed line",
+   "quote": "and once he entered the chamber",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "מארור כנען או ארור אפם כי עז"
+   },
+   "problem": "This English belongs to Rashi line 24; it does not translate this line (the two are exchanged).",
+   "fix": "Use the translation now shown at rashi[24].en."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the printed line",
+   "quote": "descends from the cursed Canaan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לצפון. ומשנכנס לתוך החלל"
+   },
+   "problem": "This English belongs to Rashi line 8; it does not translate this line (the two are exchanged).",
+   "fix": "Use the translation now shown at rashi[8].en."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the printed line",
+   "quote": "of the coal-pan on the inner side",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "הפרוכת ראשן אחד למערב והשני"
+   },
+   "problem": "This English belongs to Rashi line 61; it does not translate this line (the two are exchanged).",
+   "fix": "Use the translation now shown at rashi[61].en."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the printed line",
+   "quote": "the curtain, their one end to the west and the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "המחתה של צד פנים"
+   },
+   "problem": "This English belongs to Rashi line 34; it does not translate this line (the two are exchanged).",
+   "fix": "Use the translation now shown at rashi[34].en."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-052b-l01d].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 verse misquoted",
+   "quote": "And in their anger they cut off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "וברצונם עקרו שור"
+   },
+   "problem": "The clause of Genesis 49:6 that precedes 'arur' says 'in their self-will' (uvirtzonam), not 'in their anger'.",
+   "fix": "And in their self-will they hamstrung cursed oxen"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-052b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi",
+   "quote": "There was only one curtain over the one-cubit partition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "אמה טרקסין הוה"
+   },
+   "problem": "Rashi answers 'were there curtains?' with the cubit partition itself; the gloss adds a curtain over it that the page does not mention.",
+   "fix": "There was the one-cubit partition wall instead.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Vilna line letters against a printed page",
+  "Contents of 49b and Bava Batra 99a cited by Rashi"
+ ]
+}

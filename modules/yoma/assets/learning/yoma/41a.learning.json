@@ -1,7 +1,7 @@
 {
  "daf": "41a",
  "canonicalRef": "Yoma 41a",
- "summary": "41a covers: the anonymous Sifra follows R. Yehuda (setam Sifra = R. Yehuda); Rav Chisda's ruling that kinnim (bird-pair offerings) are only designated at the moment of slaughter (first slaughtered = chatat); R. Yochanan's counter that explicit prior designation is also binding; multiple kinnim scenarios about what happens when birds die or are mixed up.",
+ "summary": "The Gemara identifies the anonymous Sifra as R. Yehuda, and since it teaches that the lottery makes a sin-offering and the name does not, concludes that the lottery is indispensable: the view that it is not is refuted. Rav Chisda then says that bird pairs are designated only at the owner's taking or at the priest's performance; Rav Shimi bar Ashi finds the reason in the verses' words 'and she shall take' and 'and he shall make'. Two sources are raised against Rav Chisda. The first is the lottery teaching, whose a fortiori argument seems to have the name take effect at the time of the lottery; Rava rereads it as speaking of naming at the time of taking and of performance. The second is the poor person who defiled the Temple, set aside money for his bird pair, became rich, and afterward named the money. Rav Sheshet answers from R. Elazar in the name of R. Hoshaya, that a rich person who brings a poor person's offering has not fulfilled his obligation: the naming must already have been done in his poverty, and so too it can be placed at the time of setting aside. The amud ends in the middle of a question according to R. Chagga in the name of R. Yoshiya, who says that he has fulfilled it.",
  "review": "reviewed",
  "sugyot": [
   {
@@ -9,7 +9,7 @@
    "id": "yoma-041a-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 1
+    "endVilnaLine": 4
    },
    "lines": [
     {
@@ -21,49 +21,77 @@
     "Yoma.41a.1"
    ],
    "display": {
-    "whats": "Anonymous Sifra = R. Yehuda; the goat going to Azazel belongs to this ruling.",
-    "hint": "The anonymous view in the Sifra is R. Yehuda; this affects rulings about the Azazel goat.",
-    "title": "The Anonymous Sifra Follows R. Yehuda"
+    "title": "The anonymous Sifra is R. Yehuda: the lottery is indispensable",
+    "whats": "Whose view is the anonymous Sifra? R. Yehuda's. And it teaches: the lot makes a sin-offering, and the name does not make a sin-offering. From this the Gemara infers that the lottery is indispensable, and concludes that the one who says the lottery is not indispensable is refuted.",
+    "hint": "If the anonymous Sifra is R. Yehuda, what does its teaching that the lot makes a sin-offering show about whether the lottery is indispensable?"
    },
    "learning": {
-    "ahaMoment": "When the Gemara says 'the Sifra' without naming an author, it always means R. Yehuda.",
-    "memoryAnchor": "Setam Sifra = R. Yehuda - the quiet author behind the Torat Kohanim.",
-    "learnerQuestion": "Why does it matter that an unattributed ruling in the Sifra is assumed to follow R. Yehuda?",
-    "coreTension": "A ruling stated without a named author could in principle follow any tanna's position, leaving its halachic weight and scope ambiguous until the author is identified.",
-    "coreMove": "The Gemara states the general attribution rule directly, then applies it to the goat-to-Azazel provisions, fixing their authorship and thereby their legal context.",
+    "learnerQuestion": "Is the lottery indispensable, or can the sin-offering be made without it?",
+    "coreTension": "One view holds that the lottery is not indispensable, yet the Sifra teaches that the lot makes a sin-offering and the name does not.",
+    "coreMove": "The Gemara first identifies the author: the anonymous Sifra is R. Yehuda. It then quotes the teaching that the lot, and not the name, makes a sin-offering, infers that the lottery is indispensable, and declares the opposite view refuted.",
+    "resolution": "The view that the lottery is not indispensable is refuted; the Gemara closes with the word 'refutation' (תיובתא).",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "When the Sifra states a ruling anonymously, the Gemara treats it as following R. Yehuda's position, a default attribution rule applied here to the goat-to-Azazel provisions."
+     "type": "conceptual",
+     "text": "The Gemara takes the anonymous Sifra as R. Yehuda, and from its teaching that the lot makes a sin-offering and the name does not, it infers that the lottery is indispensable."
     },
-    "learningBlocker": "Learners may assume anonymous rulings are authorless or universally agreed-upon, missing that the Gemara assigns them a specific, identifiable author by a fixed convention."
+    "ahaMoment": "Naming the author is only the first step. The refutation comes from what the Sifra teaches: the name does not make a sin-offering, so the lot is needed.",
+    "learningBlocker": "Learners may stop at 'the anonymous Sifra is R. Yehuda' and take that as the point. The Gemara uses it as a premise for refuting the one who says the lottery is not indispensable.",
+    "memoryAnchor": "The lot makes it, the name does not: so the lottery is indispensable."
    },
    "argumentFlow": [
     {
      "id": "yoma-041a-l01",
-     "type": "ruling",
-     "label": "Ruling: The anonymous Sifra is R. Yehuda; the",
+     "type": "proof",
+     "label": "The Sifra's teaching, by R. Yehuda",
+     "text": "Who is the author of the anonymous Sifra? R. Yehuda. And it teaches: the lot makes a sin-offering, and the name does not make a sin-offering. Rashi: the Sifra is Torat Kohanim.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l01",
        "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l01",
+       "vilnaLine": 2
       }
-     ],
-     "text": "The anonymous Sifra is R. Yehuda; the goat-to-Azazel rulings follow this attribution."
+     ]
+    },
+    {
+     "id": "yoma-041a-l01-b",
+     "type": "conclusion",
+     "label": "The opposite view is refuted",
+     "text": "From this the Gemara infers that the lottery is indispensable. The one who says that the lottery is not indispensable is refuted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l01",
+       "vilnaLine": 3
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l01",
+       "vilnaLine": 4
+      }
+     ]
     }
    ],
    "topicTags": [
-    "Sifra",
-    "R. Yehuda",
-    "Azazel"
+    "sifra",
+    "rabbi-yehuda",
+    "lottery",
+    "sin-offering"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Each mishnaic source must be attributed to a specific named tanna based on its content.",
-     "correction": "The Gemara uses the rule 'anonymous Sifra = R. Yehuda' as a shortcut attribution. Content analysis alone does not identify authorship; this rule applies specifically to the Sifra.",
-     "correctedByStepId": null
+     "misconception": "According to the Sifra, naming an animal a sin-offering can take the place of the lottery.",
+     "correction": "The Sifra says the opposite: the lot makes a sin-offering, and the name does not make a sin-offering (lines 1 to 2)."
+    },
+    {
+     "misconception": "The Gemara leaves open whether the lottery is indispensable.",
+     "correction": "It infers that the lottery is indispensable and declares the view that it is not refuted (lines 2 to 4)."
     }
    ],
    "relatedSugyot": [
@@ -74,25 +102,52 @@
    ],
    "visualizableElements": [
     {
-     "item": "Setam Sifra = R. Yehuda: the attribution key for all anonymous Torat Kohanim rulings",
-     "type": "text"
+     "item": "The lot makes a sin-offering; the name does not",
+     "type": "contrast"
     }
    ],
    "quizSeeds": [
     {
-     "type": "factual",
-     "question": "Whose view does the anonymous Sifra follow?",
-     "answer": "R. Yehuda."
+     "question": "Which teaching does the Gemara quote from the Sifra, and which view does it refute?",
+     "answer": "That the lot makes a sin-offering and the name does not. It refutes the one who says that the lottery is not indispensable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l01",
+       "vilnaLine": 3
+      }
+     ]
+    },
+    {
+     "question": "Whose view does the Gemara say the anonymous Sifra is, and what does Rashi say the Sifra is?",
+     "answer": "R. Yehuda's. Rashi says that the Sifra is Torat Kohanim, and that this teaching is there because its verse is written in the book of Leviticus.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l01",
+       "vilnaLine": 1
+      }
+     ]
     }
    ],
-   "finalRuling": "Anonymous Sifra = R. Yehuda.",
-   "difficulty": "intro",
+   "finalRuling": "",
+   "difficulty": "intermediate",
    "alternateAngles": [],
-   "glossary": [],
+   "glossary": [
+    {
+     "he": "תְּיוּבְתָּא",
+     "translit": "teyuvta",
+     "en": "Refutation: said here against the view that the lottery is not indispensable."
+    }
+   ],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "Sifra (Torat Kohanim)",
-    "tannaic attribution"
+    "40b discusses the lottery for the two goats of Yom Kippur and whether it is indispensable. At its end it quotes the teaching that the lot makes the goat a sin-offering and the name does not; the opening words of 41a identify the author of that teaching."
    ]
   },
   {
@@ -177,218 +232,324 @@
     "Yoma.41a.15"
    ],
    "display": {
-    "whats": "Rav Chisda: bird pairs (kinnim) are only designated at the moment of slaughter.",
-    "hint": "When a woman designates two birds for kinnim offerings, they become specific only when the first is slaughtered.",
-    "title": "Kinnim: Designated by Slaughter, Not by Intent"
+    "title": "When bird pairs are designated: at taking or at performance",
+    "whats": "Rav Chisda: bird pairs are designated only at the owner's taking or at the priest's performance. Rav Shimi bar Ashi gives the source: the verses write 'and she shall take' and 'and he shall make'. The Gemara objects from two teachings in which a name seems to take effect at some other time. In the first, about the lottery, Rava rereads the argument as speaking of naming at the time of taking and of performance. In the second, a poor person who defiled the Temple set aside money for his bird pair, became rich, and afterward named the money; Rav Sheshet answers that he must already have named it, in his poverty and at the time of setting aside. A question according to R. Chagga in the name of R. Yoshiya begins on the last line and is cut off.",
+    "hint": "If bird pairs are designated only at the owner's taking or the priest's performance, how can money named after it was set aside become fixed?"
    },
    "learning": {
-    "ahaMoment": "Bird pair designation is activated by the act of slaughter, not by prior intent - the event determines identity.",
-    "memoryAnchor": "Kinnim identity = determined at slaughter: which is cut first = that becomes the chatat; the survivor becomes the olah.",
-    "learnerQuestion": "When does a pair of birds (kinnim) become specifically designated as the chatat and the olah?",
-    "coreTension": "A woman bringing kinnim might intend from the outset which bird is which, yet Rav Chisda holds that intent alone does not fix their identity, raising the question of what actually does.",
-    "coreMove": "Rav Chisda rules that designation occurs only at the moment of slaughter, the first bird slaughtered for chatat becomes the chatat, while R. Yochanan counters that explicit prior naming is also binding even before slaughter, and the Gemara traces the practical fallout (replacement pairs, mixed-up scenarios) from each position.",
+    "learnerQuestion": "At what moments can the two birds of a pair be designated, one as a sin-offering and one as a burnt-offering?",
+    "coreTension": "Rav Chisda allows only two moments, the owner's taking and the priest's performance. Yet two teachings seem to have a name take effect when it is neither the time of taking nor the time of performance.",
+    "coreMove": "Each teaching is reread so that the naming falls at an allowed moment. Rava reads the lottery argument as speaking of a name given at the time of taking and at the time of performance. Rav Sheshet shows that the teaching about the poor person who became rich cannot be left as worded: by R. Hoshaya's rule a rich person does not fulfill his obligation with a poor person's offering, so naming the money once he is rich could not fix it. He must already have named it while poor, and it can equally be said that he named it when he set it aside. Rashi: setting aside money is like the time of taking the birds.",
+    "resolution": "Rava answers the first objection and Rav Sheshet the second. A further question, according to R. Chagga in the name of R. Yoshiya, is cut off at the end of the amud and continues on the next one.",
     "takeaway": {
      "type": "legal_principle",
-     "text": "Rav Chisda rules that kinnim are designated only at the moment of slaughter, the first bird slaughtered becomes the chatat and the second the olah; R. Yochanan holds that explicit prior designation is also binding, which determines what happens if a bird dies or the pair gets mixed up before slaughter."
+     "text": "Rav Chisda says that bird pairs are designated only at the owner's taking or at the priest's performance; Rashi adds that in between they are not. Rava and Rav Sheshet each reread a teaching that seemed to show otherwise."
     },
-    "learningBlocker": "Learners may assume verbal designation always fixes an offering's identity, missing Rav Chisda's distinct claim that for kinnim specifically, the act of slaughter, not stated intent, is what fixes it."
+    "ahaMoment": "Rav Sheshet's proof does not begin from bird pairs. By R. Hoshaya's rule a rich person does not fulfill his obligation with a poor person's offering, so money named after the man was rich could not become fixed. On this rule, the order of events in the teaching has to be read differently even apart from Rav Chisda.",
+    "learningBlocker": "Learners may think that Rav Chisda denies any force to the owner's words. Rashi explains that if the owner named the birds when he acquired them, the priest can no longer change them; it is a name given afterward that does not take effect.",
+    "memoryAnchor": "'She shall take', 'he shall make': at taking or at performance, but in between, no (Rashi)."
    },
    "argumentFlow": [
     {
      "id": "yoma-041a-l04",
      "type": "ruling",
-     "label": "Ruling: Rav Chisda: kinnim (bird pairs) are not",
+     "label": "Rav Chisda: only two moments",
+     "text": "Bird pairs are designated only at the owner's taking or at the priest's performance. Rashi: if the owner named the birds when he acquired them, the priest can no longer change them; if he did not specify then, a name given afterward does not take effect and the priest can change them.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l04",
        "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l04",
+       "vilnaLine": 5
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l04",
+       "vilnaLine": 6
       }
-     ],
-     "text": "Rav Chisda: kinnim (bird pairs) are not specifically designated until slaughter."
+     ]
     },
     {
      "id": "yoma-041a-l06",
-     "type": "elaboration",
-     "label": "Elaboration: The first bird slaughtered determines which is",
+     "type": "proof",
+     "label": "Rav Shimi bar Ashi: the reason from the verses",
+     "text": "What is Rav Chisda's reason? It is written 'and she shall take' and 'and he shall make': either at taking or at performance. Rashi: 'she shall take' is written of the woman after childbirth, and 'the priest shall make' of the zav.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l06",
        "vilnaLine": 6
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l06",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l06",
+       "vilnaLine": 8
       }
-     ],
-     "text": "The first bird slaughtered determines which is chatat and which is olah."
+     ]
     },
     {
      "id": "yoma-041a-l08",
-     "type": "question",
-     "label": "Question: What happens if one bird dies before",
+     "type": "objection",
+     "label": "Objection from the lottery teaching",
+     "text": "The Gemara objects from a teaching: 'And he shall make it a sin-offering': the lot makes a sin-offering, and the name does not make a sin-offering.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l08",
        "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l08",
+       "vilnaLine": 9
       }
-     ],
-     "text": "What happens if one bird dies before slaughter?"
+     ]
     },
     {
      "id": "yoma-041a-l10",
-     "type": "elaboration",
-     "label": "Elaboration: If one dies before slaughter, the surviving",
+     "type": "reasoning",
+     "label": "The teaching's a fortiori argument",
+     "text": "One might have argued: where the lot does not sanctify, the name does; where the lot does sanctify, is it not logical that the name should sanctify?",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l10",
        "vilnaLine": 10
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l10",
+       "vilnaLine": 11
       }
-     ],
-     "text": "If one dies before slaughter, the surviving bird is both chatat and olah in potential."
+     ]
     },
     {
      "id": "yoma-041a-l12",
-     "type": "elaboration",
-     "label": "Elaboration: A new pair must be brought.",
+     "type": "proof",
+     "label": "The verse rejects the argument",
+     "text": "Therefore the verse says 'And he shall make it a sin-offering': the lot makes a sin-offering, and the name does not.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l12",
        "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l12",
+       "vilnaLine": 13
       }
-     ],
-     "text": "A new pair must be brought."
+     ]
     },
     {
      "id": "yoma-041a-l13",
-     "type": "elaboration",
-     "label": "Elaboration: Various scenarios: both die, one flies away,",
+     "type": "objection",
+     "label": "The difficulty for Rav Chisda",
+     "text": "Here it is neither the time of taking nor the time of performance, and yet it teaches that it fixes. Rashi: the objector assumes that the argument speaks of the name sanctifying at the time when the lot sanctifies.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l13",
-       "vilnaLine": 13
+       "vilnaLine": 14
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l13",
+       "vilnaLine": 15
       }
-     ],
-     "text": "Various scenarios: both die, one flies away, buyer and seller disputes."
+     ]
     },
     {
      "id": "yoma-041a-l15",
-     "type": "elaboration",
-     "label": "Elaboration: Rav Chisda's principle extends to many kinnim",
+     "type": "answer",
+     "label": "Rava rereads the argument",
+     "text": "Rava: this is what it means. Where the lot does not sanctify, even at the time of taking and even at the time of performance, the name sanctifies at the time of taking and at the time of performance. Where the lot sanctifies outside those times, is it not logical that the name should sanctify at the time of taking and at the time of performance?",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l15",
        "vilnaLine": 15
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l15",
+       "vilnaLine": 18
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l15",
+       "vilnaLine": 20
       }
-     ],
-     "text": "Rav Chisda's principle extends to many kinnim scenarios."
+     ]
     },
     {
      "id": "yoma-041a-l21",
-     "type": "elaboration",
-     "label": "Elaboration: Different scenario: the woman specified which is",
+     "type": "proof",
+     "label": "The verse on Rava's reading",
+     "text": "On this reading too the verse rejects the argument: 'And he shall make it a sin-offering': the lot makes a sin-offering, and the name does not.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l21",
        "vilnaLine": 21
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l21",
+       "vilnaLine": 22
       }
-     ],
-     "text": "Different scenario: the woman specified which is which in advance."
+     ]
     },
     {
      "id": "yoma-041a-l22",
-     "type": "elaboration",
-     "label": "Elaboration: Even if specified, some say the designation",
+     "type": "objection",
+     "label": "Come and hear: the poor person who became rich",
+     "text": "A poor person who defiled the Temple set aside money for his bird pair and became rich, and afterward said: these are for his sin-offering and these for his burnt-offering. Rashi: he entered the Temple while impure, and now that he is rich he must bring the rich person's offering, an animal sin-offering with no burnt-offering.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l22",
        "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l22",
+       "vilnaLine": 23
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l22",
+       "vilnaLine": 24
       }
-     ],
-     "text": "Even if specified, some say the designation shifts at slaughter."
+     ]
     },
     {
      "id": "yoma-041a-l25",
-     "type": "elaboration",
-     "label": "Elaboration: R. Yochanan disagrees: prior explicit designation binds",
+     "type": "ruling",
+     "label": "What the teaching rules about the money",
+     "text": "He adds to the sin-offering money and brings his obligation from it, but he does not add to the burnt-offering money and bring his obligation from it. Rashi: money he named for a burnt-offering cannot be changed to buy a sin-offering.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l25",
        "vilnaLine": 25
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l25",
+       "vilnaLine": 26
       }
-     ],
-     "text": "R. Yochanan disagrees: prior explicit designation binds even before slaughter."
+     ]
     },
     {
      "id": "yoma-041a-l26",
-     "type": "elaboration",
-     "label": "Elaboration: The dispute has practical consequences for mixed-up",
+     "type": "objection",
+     "label": "The difficulty for Rav Chisda",
+     "text": "Here too it is neither the time of taking nor the time of performance, and yet it teaches that it fixes. Rashi: he specified only after he had set the money aside.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l26",
-       "vilnaLine": 26
+       "vilnaLine": 27
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l26",
+       "vilnaLine": 28
       }
-     ],
-     "text": "The dispute has practical consequences for mixed-up pairs."
+     ]
     },
     {
      "id": "yoma-041a-l28",
-     "type": "elaboration",
-     "label": "Elaboration: Further cases: what if the kinin were",
+     "type": "challenge",
+     "label": "Rav Sheshet: can it be read that way?",
+     "text": "Rav Sheshet: do you think so? R. Elazar said in the name of R. Hoshaya: a rich person who defiled the Temple and brought a poor person's offering has not fulfilled his obligation. Since he has not fulfilled it, how could it fix?",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l28",
        "vilnaLine": 28
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l28",
+       "vilnaLine": 30
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l28",
+       "vilnaLine": 31
       }
-     ],
-     "text": "Further cases: what if the kinin were mixed with other birds?"
+     ]
     },
     {
      "id": "yoma-041a-l31",
-     "type": "elaboration",
-     "label": "Elaboration: The entire tractate Kinnim deals with these",
+     "type": "answer",
+     "label": "Rav Sheshet: he had already named it",
+     "text": "Rather, what must you say? That he had already said it in his poverty. Here too: he had already said it at the time of setting aside. Rashi: setting aside money is like the time of taking the birds.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l31",
        "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l31",
+       "vilnaLine": 32
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l31",
+       "vilnaLine": 33
       }
-     ],
-     "text": "The entire tractate Kinnim deals with these complex scenarios."
+     ]
     },
     {
      "id": "yoma-041a-l33",
-     "type": "ruling",
-     "label": "Ruling: Rav Chisda's position: designation is by slaughter",
+     "type": "question",
+     "label": "According to R. Chagga in the name of R. Yoshiya",
+     "text": "But according to R. Chagga in the name of R. Yoshiya, who says that he has fulfilled his obligation... The sentence is cut off here and continues on the next amud. Rashi: on this view a poor person's offering is fit for the rich person after the fact, so the teaching is sound as worded and can say that it fixes.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-041a-l33",
        "vilnaLine": 33
       }
-     ],
-     "text": "Rav Chisda's position: designation is by slaughter order; prior explicit naming is also accepted."
+     ]
     }
    ],
    "topicTags": [
-    "kinnim",
-    "bird offerings",
-    "designation timing"
+    "bird-pairs",
+    "rav-chisda",
+    "designation-of-offerings",
+    "lottery",
+    "defiling-the-temple",
+    "sliding-scale-offering"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "A pair of kinnim birds becomes specifically designated the moment the woman says 'this one is the chatat.'",
-     "correction": "According to Rav Chisda, that statement alone does not fix the designation; the birds remain potentially either the chatat or the olah until the moment of slaughter, when the first one slaughtered becomes the chatat. R. Yochanan disagrees and holds explicit prior naming is binding even before slaughter, the two positions disagree precisely on whether the woman's statement is enough.",
-     "correctedByStepId": null
+     "misconception": "Naming the birds at any time fixes which is the sin-offering and which is the burnt-offering.",
+     "correction": "Rav Chisda limits it to the owner's taking or the priest's performance (lines 4 to 6). Rashi: a name given between the two does not take effect, and the priest can still change the birds."
+    },
+    {
+     "misconception": "Rava concludes that a name can make a sin-offering at the time of taking even where there is a lottery.",
+     "correction": "That is only the a fortiori argument as Rava rereads it, and the verse rejects it: there the lot makes a sin-offering, and the name does not (lines 21 to 22). For a pair of birds, where there is no lot, a name given at the time of taking does take effect (lines 4 to 6)."
+    },
+    {
+     "misconception": "Rav Sheshet accepts that the money was named only after the man became rich.",
+     "correction": "He argues that it cannot have been, since a rich person does not fulfill his obligation with a poor person's offering; the man must already have named it in his poverty (lines 28 to 33)."
     }
    ],
    "relatedSugyot": [
@@ -399,30 +560,134 @@
    ],
    "visualizableElements": [
     {
-     "item": "Bird pair: first slaughtered = chatat; second = olah; if one dies before, new pair needed",
+     "item": "Timeline of a bird pair: the owner's taking (can designate), in between (cannot, per Rashi), the priest's performance (can designate)",
      "type": "sequence"
+    },
+    {
+     "item": "The poor person's money in two orders: set aside, became rich, then named (as the teaching is worded); set aside and named while poor, then became rich (Rav Sheshet's reading, per Rashi)",
+     "type": "contrast"
     }
    ],
    "quizSeeds": [
     {
-     "type": "factual",
-     "question": "According to Rav Chisda, when are kinnim bird pairs specifically designated?",
-     "answer": "At the moment of slaughter; the first bird slaughtered becomes the chatat and the second the olah."
+     "question": "According to Rav Chisda, when are bird pairs designated, and from which words does Rav Shimi bar Ashi derive it?",
+     "answer": "At the owner's taking or at the priest's performance, from 'and she shall take' and 'and he shall make'.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l04",
+       "vilnaLine": 5
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l06",
+       "vilnaLine": 7
+      }
+     ]
+    },
+    {
+     "question": "How does Rava's reading of the a fortiori argument remove the objection to Rav Chisda?",
+     "answer": "He reads the name in the argument as given at the time of taking and at the time of performance, the two times Rav Chisda allows, and not at the time of the lottery.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l15",
+       "vilnaLine": 18
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l15",
+       "vilnaLine": 20
+      }
+     ]
+    },
+    {
+     "question": "In the teaching about the poor person who became rich, which money may he add to for his obligation, and which may he not?",
+     "answer": "He adds to the money for his sin-offering and brings his obligation from it. He may not do so with the money for his burnt-offering.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l25",
+       "vilnaLine": 25
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l25",
+       "vilnaLine": 26
+      }
+     ]
+    },
+    {
+     "question": "Why does Rav Sheshet say that the money could not have become fixed after the man was rich?",
+     "answer": "Because R. Elazar said in the name of R. Hoshaya that a rich person who brings a poor person's offering has not fulfilled his obligation; since he has not fulfilled it, how could it fix?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l28",
+       "vilnaLine": 30
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-041a-l28",
+       "vilnaLine": 31
+      }
+     ]
     }
    ],
-   "finalRuling": "Rav Chisda: kinnim are designated at slaughter; first slaughtered = chatat, second = olah; prior explicit naming may also bind.",
+   "finalRuling": "",
    "difficulty": "advanced",
    "alternateAngles": [],
-   "glossary": [],
+   "glossary": [
+    {
+     "he": "לְקִיחַת בְּעָלִים",
+     "translit": "lekichat be'alim",
+     "en": "The owner's taking of the birds; Rashi: when he acquires them."
+    },
+    {
+     "he": "עֲשִׂיַּית כֹּהֵן",
+     "translit": "asiyat kohen",
+     "en": "The priest's performance of the offering."
+    },
+    {
+     "he": "שְׁעַת הַפְרָשָׁה",
+     "translit": "she'at hafrasha",
+     "en": "The time of setting aside the money; Rashi: with money, it is like the time of taking the birds."
+    }
+   ],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "kinnim (bird-pair offerings)",
-    "chatat",
-    "olah"
+    "A bird pair has one bird for a burnt-offering and one for a sin-offering (Rashi).",
+    "One who enters the Temple while impure owes an offering that rises and falls with his wealth; the rich person's offering is an animal sin-offering with no burnt-offering (Rashi)."
    ]
   }
  ],
- "glossary": [],
+ "glossary": [
+  {
+   "he": "סִיפְרָא",
+   "translit": "Sifra",
+   "en": "A work of tannaitic teachings, which Rashi identifies as Torat Kohanim; the Gemara says its anonymous teachings are R. Yehuda's."
+  },
+  {
+   "he": "הַגְרָלָה",
+   "translit": "hagrala",
+   "en": "The lottery. The Sifra teaches that the lot makes a sin-offering and the name does not."
+  },
+  {
+   "he": "שֵׁם",
+   "translit": "shem",
+   "en": "Name: here, stating which offering a thing is to be, such as 'these for his sin-offering and these for his burnt-offering'."
+  },
+  {
+   "he": "קִינִּין",
+   "translit": "kinnin",
+   "en": "Bird pairs, one bird for a burnt-offering and one for a sin-offering (Rashi)."
+  },
+  {
+   "he": "מְטַמֵּא מִקְדָּשׁ",
+   "translit": "metamei mikdash",
+   "en": "One who defiles the Temple; Rashi: one who enters the Temple while impure and owes an offering that rises and falls with wealth and poverty."
+  }
+ ],
  "rashiTranslations": [
   {
    "vilnaLine": 1,

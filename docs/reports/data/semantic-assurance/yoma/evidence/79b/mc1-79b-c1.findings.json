@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-79b-c1",
+ "daf": "79b",
+ "pageReading": "Lines 1-4: an egg-bulk needs a sukka (inference from 79a). If the large date is more than an egg-bulk: two dates without pits are not an egg-bulk, so can one large date with its pit be more? 4-7: Rabbi Yirmeya: yes, both are so. 7-8: Rav Pappa: folk saying, two kav of dates hold a kav of pits and more (Rashi). 9-10: Rava: there the reason is that they were fruit, and fruit needs no sukka. 10-14: objection from Rabbi's report about figs and grapes with Rabbi Elazar ben Shamua: casual yes, fixed no. 14-17: two answers: like a casual meal; or fruit as a fixed meal with casual bread. 17-19: suggested support from 'completed with kinds of targima' (Rashi: 14 meals, Rabbi Eliezer; targima is relish). 19-21: set aside: it means fruit, or a place where fruit is scarce. 21-23: Rav Zevid: the large date is less than an egg-bulk, from Beit Shammai: leaven olive-bulk, chametz date-bulk. 23-28: their reason: chametz is forbidden in an olive-bulk, all the more so leaven; the separate mention teaches different measures. 28-31: proof: they sought a measure above an olive-bulk and would have said egg-bulk. 31-32: rejected: an ordinary date is like an egg-bulk, or both are equal and one was named. 32-36: rather from zimmun: Rabbi Meir olive-bulk, Rabbi Yehuda egg-bulk (eating with satisfaction). 36-38: an egg-bulk satisfies, would it not settle the mind? So the large date is less than an egg-bulk. 38: baraita, Rabbi says, continues on 80a. 39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rabbi Yirmeya rejects both facts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אין שתי כותבות בלא גרעינתן לא הוו כביצה"
+   },
+   "problem": "Rabbi Yirmeya answers 'yes' (אין) and affirms both facts: two dates without pits are not an egg-bulk and one large date with its pit is more. 'Rejects' reverses him.",
+   "fix": "Rabbi Yirmeya accepts both facts"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is permitted in an olive-bulk",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "שאין חמוצו קשה אסור בכזית"
+   },
+   "problem": "The Gemara says chametz is forbidden (אסור) in an olive-bulk; 'permitted' reverses it and breaks the kal vachomer.",
+   "fix": "is forbidden in an olive-bulk"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "'egg-bulk' is the more common term in the baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "שהוא שגור במשנה יותר מככותבת"
+   },
+   "problem": "Rashi says 'egg-bulk' is more familiar in the Mishnah, not in a baraita.",
+   "fix": "'egg-bulk' is the more common term in the Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שמע מינה כותבת הגסה שאמרו פחות מכביצה"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud mentions the Rambam or a later ruling; the page only has the Gemara's own conclusion.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שמע מינה כותבת הגסה שאמרו פחות מכביצה"
+   },
+   "problem": "The page draws an analytical conclusion about a measure (shema minah) and never states that the halacha follows it. The bottom line is the write-up's own ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[3].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states it as a term of excess",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "וסריח לשון עודף"
+   },
+   "problem": "The explanation that the word is a term of excess is Rashi's; the Gemara only quotes the saying.",
+   "fix": "Rashi explains it as a term of excess"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English does not translate the line",
+   "quote": "to be like the case it derives from, and he would be liable only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "סעודות שאדם חייב לאכול"
+   },
+   "problem": "The English belongs to Rashi line 16. This line is 'he completed: the fourteen meals that a person is obligated to eat'.",
+   "fix": "he completed' - the fourteen meals that a person is obligated to eat"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English does not translate the line",
+   "quote": "he completed' - the fourteen meals that a person is obligated to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "להיות כנדון ולא מיחייב עליה אלא"
+   },
+   "problem": "The English belongs to Rashi line 8. This line is about liability for leaven being only as in the case it derives from.",
+   "fix": "to be like the case it derives from, and he would be liable only"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English does not translate the line",
+   "quote": "Catchword: 'all' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שיעור חמץ טפי משל שאור שהוא"
+   },
+   "problem": "This is not a catchword line; it is the middle of the comment on Beit Shammai. The English belongs to Rashi line 35.",
+   "fix": "the measure of chametz to be greater than that of leaven, which is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, P1",
+   "quote": "the measure of chametz to be greater than that of leaven, which is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "כל"
+   },
+   "problem": "The line is only the catchword 'all'; the English belongs to Rashi line 24.",
+   "fix": "Catchword: 'all' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, added clarification that is wrong",
+   "quote": "[that he is exempt]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ליכא למימר דלא תהא ראיה חמורה מאכילה"
+   },
+   "problem": "Rashi says one could not say that leaven makes a person liable at less than an olive-bulk, because 'seeing' should not be more stringent than eating, which is in an olive-bulk. The bracket says the opposite: with 'exempt' the reason given does not follow.",
+   "fix": "one could not say [that he is liable], since 'seeing' [leaven] should not be more stringent"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-079b-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; shown English against Rashi",
+   "quote": "types of sweets",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "תרגימא ליפתן"
+   },
+   "problem": "The shown English gives targima as sweets, and explains the second answer by 'other sweet foods'; Rashi on the page explains it as liftan, a relish eaten with bread, which is also what the write-up says.",
+   "fix": "types of relish (foods eaten with bread)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 126,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; only the packet text was available.",
+  "Verses cited (Exodus 12:19, 13:7, 26:12, Deuteronomy 8:10) were checked from memory, since no Bible text is in the packet.",
+  "argumentFlow speaker fields: this page has none, so speakers were checked in the step labels and texts."
+ ]
+}

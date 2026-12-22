@@ -1,0 +1,324 @@
+{
+ "reviewId": "mc1-76b-c2",
+ "daf": "76b",
+ "pageReading": "L1 end of the baraita begun on 76a ('liable'); Gemara derives shekhar from the nazirite: wine. L2-4 is tirosh wine? baraita on vows. L4-7 two verses answered 'what comes from tirosh'. L7-10 third verse: all agree tirosh is wine, vows follow common speech. L10-13 why yayin and tirosh. L13-17 Rav Kahana (tirash/tirosh), Rava (yishamach/yesamach). L17-27 bathing and anointing as affliction: Daniel 10:3, Rav Yehuda son of Rav Shmuel bar Sheilat on pleasant bread, Daniel 10:12. L27-36 bathing: Rav Zutra b. R. Toviya from Psalms; objection from drinking, then from the mishnah; Rav Ashi: from Daniel's verse itself. L36-40 what is 'I came for your words': verses from Ezekiel, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda son of Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "רב יהודה בריה דרב שמואל בר שילת"
+   },
+   "problem": "The Hebrew names Rav Yehuda son of Rav Shmuel bar Sheilat, not son of Rav Ashi.",
+   "fix": "Rav Yehuda son of Rav Shmuel bar Shilat"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Shilat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמר רב אשי רחיצה מגופיה דקרא"
+   },
+   "problem": "Rav Ashi, not Rav Shmuel bar Shilat, derives bathing from the Daniel verse. The summary, glossary and finalRuling on the same page say Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One verse is used in three opposite directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "איפכא קא נסיב לה"
+   },
+   "problem": "The verse is used in two directions (water learned from oil, oil learned from water), as the next sentence and the visualizable item say.",
+   "fix": "One verse is used in two opposite directions."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "used for three different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "איפכא קא נסיב לה"
+   },
+   "problem": "Only two uses exist and only two are listed: bathing (Rav Zutra) and anointing being like drinking (the tanna).",
+   "fix": "is used for two different things"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רחיצה מגופיה דקרא שמיע ליה"
+   },
+   "problem": "The page states no halachic ruling here; it is a derivation of a source. The write-up adds that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "חמרא הוא והתניא הנודר מן התירוש"
+   },
+   "problem": "The question whether tirosh is wine and the baraita are the anonymous Gemara; Rav Kahana appears only at line 13.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and so he is forbidden wine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "לכך מותר ביין"
+   },
+   "problem": "Rashi says he is therefore permitted wine.",
+   "fix": "and so he is permitted wine"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah means something that comes from tirosh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דבר הבא מן התירוש"
+   },
+   "problem": "The two quotations are verses and the answer is the Gemara's; no Mishnah is involved.",
+   "fix": "the verse means something that comes from tirosh"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "זכה נעשה ראש לא זכה נעשה רש"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "I did not anoint,' when it could have written simply 'nor did I anoint.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אסור בכל מיני מתיקה"
+   },
+   "problem": "This English belongs to another line; the Hebrew speaks of drinking, being forbidden all sweet things, new fruits and apples.",
+   "fix": "except through drinking it. 'Forbidden all kinds of sweets' - with new fruits, with apples,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "except through drinking it. 'Forbidden with all kinds of sweets' - with new fruits, with apples,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "ומצי למכתב ולא סכתי"
+   },
+   "problem": "This English belongs to Rashi line 2; the Hebrew says it could have written \"and I did not anoint\".",
+   "fix": "I did not anoint,' when it could have written 'and I did not anoint.'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'But forbidden with wine'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "ומותר ביין"
+   },
+   "problem": "ומותר ביין means permitted wine.",
+   "fix": "'But permitted wine'"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "and it is oil that is derived from water; yet you derive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "והכתיב יין ותירוש יקח לב"
+   },
+   "problem": "This English belongs to Rashi line 34.",
+   "fix": "'But is it not written, wine and tirosh take away the heart' - and eating"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "'But is it not written, wine and tirosh take away the heart' - and eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ושמן הוא דיליף ממים"
+   },
+   "problem": "This English belongs to Rashi line 14.",
+   "fix": "and it is oil that is derived from water; yet you derive"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-076b-l27].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts the Hebrew",
+   "quote": "rather than smearing oil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ואימא כשתיה דומיא דשמן"
+   },
+   "problem": "The alternative is that the water means drinking rather than washing; the comparison to oil is then used to say it is external. The English says \"drinking rather than smearing oil\".",
+   "fix": "drinking rather than bathing"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Verse wording and chapter numbers checked from memory only; no outside text consulted."
+ ]
+}

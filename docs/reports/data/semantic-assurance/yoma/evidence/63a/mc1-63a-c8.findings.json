@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-63a-c8",
+ "daf": "63a",
+ "pageReading": "1-3: (continuing Ravina from 62b) slaughtered them outside before the Heichal doors opened: exempt, lacking the opening is like lacking an action. 3-9: Gemara asks whether Rav Chisda accepts 'hoil', given his Pesach ruling (for its own sake exempt, not for its own sake liable; so unspecified is exempt): why not 'since it is fit not for its own sake'? Answer: there uprooting is required, here not. 9-10: Rabbah bar Shimi taught them as Rabbah's, same difficulty and answer. 10-13: Rav Dimi: R. Yirmeya in R. Yochanan's name, exempt either way. 13-17: Rav Dimi asks, answer: uprooting outside is not uprooting. 17-20: Ravin: liable either way. 20-30: objection from mishnah on lacking time plus Rav Chilkiya bar Tovi; answer: there uprooting needed, Pesach at other times is a peace offering. 30-33: Rav Ashi teaches liable, Rav Yirmeya of Difti exempt (needs uprooting; outside is not uprooting), disagreeing with Rav Chilkiya. 33-35: the Master's statement: after lots liable for God's goat, exempt for Azazel's. 35-38: baraita quotes Lev. 17:3-4, continues; 39 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this one is the goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "התם בעי עקירה האי לא בעי"
+   },
+   "problem": "The Gemara says only 'this one'; identifying it as the goat, and the shared sin-offering reason, are Rashi's.",
+   "fix": "Rashi explains that this one is the goat, since the goat offered inside and the goat offered outside are both sin offerings."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda (cited by the Gemara)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "רבה בר שימי מתני להו בדרבה"
+   },
+   "problem": "This step is the Gemara's report of how Rabbah bar Shimi taught the statements; Rav Chisda does not speak here.",
+   "fix": "Gemara (reporting Rabbah bar Shimi)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for its own sake he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לשמו פטור שלא לשמו חייב"
+   },
+   "problem": "For its own sake he is exempt, not obligated.",
+   "fix": "He distinguishes: for its own sake he is exempt, not for its own sake he is liable."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "התם בעי עקירה האי לא בעי"
+   },
+   "problem": "The page states no ruling of halacha here; the topic is an analytical question and answer.",
+   "fix": ""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].argumentFlow[11].label",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].quizSeeds[2].question",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi of Difti",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רב אשי מתני חייב כדאמרינן רב ירמיה מדפתי מתני פטור"
+   },
+   "problem": "The names are exchanged: Rav Ashi teaches liable and Rav Yirmeya of Difti teaches exempt. The topic says Rav Yirmeya teaches liable and Rav Ashi of Difti exempt.",
+   "fix": "Rav Ashi teaches liable; Rav Yirmeya of Difti teaches exempt (and holds uprooting outside is not uprooting), in every listed field."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "פסח בשאר ימות השנה שלמים נינהו"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "חייב על של שם ופטור על של עזאזל"
+   },
+   "problem": "There are two Yom Kippur goats, one for God and one for Azazel, not three.",
+   "fix": "two goats"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'He is exempt' - regarding it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "חייב. עליו משום הואיל וראוי שלא"
+   },
+   "problem": "The Rashi lemma is 'liable', not 'exempt'.",
+   "fix": "'Liable' - for it, because of the hoil principle, since it is fit not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one is liable for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "מחוסר זמן. פטור על"
+   },
+   "problem": "Rashi says one is exempt, not liable.",
+   "fix": "'Lacking time' - one is exempt for"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "a peace-offering, he is liable, since something like it is fit inside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "שהקריבו. לפני הזמן חטאתן ואשמן"
+   },
+   "problem": "This English belongs to Rashi line 52; line 36 says 'Who offered' before the time their sin offering and guilt offering.",
+   "fix": "'Who offered' - before their time, their sin offering and guilt offering"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "'Who offered' - before their time, their sin-offering and guilt-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "שלמים חייב שכן ראוי לפנים כיוצא בו"
+   },
+   "problem": "This English belongs to Rashi line 36; line 52 says a peace offering, he is liable, since its like is fit inside.",
+   "fix": "a peace offering, he is liable, since something like it is fit inside, for all offerings slaughtered"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 359,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse reference Leviticus 17:3-4 checked from memory of the verse, not from a source in the folder",
+  "Printed Hebrew letters against a scan"
+ ]
+}

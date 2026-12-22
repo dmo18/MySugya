@@ -1,0 +1,263 @@
+{
+ "reviewId": "mc1-63a-c6",
+ "daf": "63a",
+ "pageReading": "L1-3 end of Ravina's inference: slaughtered outside before the Heichal doors open, exempt. L3-9 does Rav Chisda accept hoil, given his Pesach ruling (lishmo exempt, not lishmo liable); unspecified counts as lishmo; there uprooting is needed, this one not. L9-10 Rabbah bar Shimi teaches both in Rabbah's name. L10-17 Rav Dimi: exempt either way, outside uprooting is not uprooting. L17-20 Ravin: liable either way. L20-29 objection from mishnah on lacking time plus Rav Chilkiya bar Tovi; answer: Pesach during the year is shelamim. L30-33 Rav Ashi liable, Rav Yirmeya of Difti exempt, against Rav Chilkiya. L33-35 the Master's statement on the two goats after lots. L35-38 baraita quoting Lev 17:3-4, continues; L39 catchword. Dispute left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "'He is liable' - regarding it, because of the hoil principle, since it is fit not",
+   "problem": "The line says 'unless he uprooted the name of Pesach from it'. The English shown belongs to Rashi line 26.",
+   "fix": "unless he uprooted the designation of Pesach from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "אלא אם כן עקר שם פסח ממנו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "unless he uprooted the designation of Pesach from it",
+   "problem": "The line says 'He is liable - for it, because of hoil, since it is fit not'. The English shown belongs to Rashi line 8.",
+   "fix": "'He is liable' - for it, because of the hoil principle, since it is fit not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "עליו משום הואיל וראוי שלא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "their time has not yet arrived, and not voluntary, since a sin-offering",
+   "problem": "The line says 'in Rabbah's name, that Rabbah said them. A Pesach'. The English shown belongs to Rashi line 39.",
+   "fix": "in Rabbah's name, that Rabbah said them. 'A Pesach-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "בדרבה דרבה אמרינהו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "in Rabbah's name, that Rabbah said them. 'A Pesach-offering",
+   "problem": "The line says 'their time has not arrived, and not voluntary, since a sin-offering'. The English shown belongs to Rashi line 19.",
+   "fix": "their time has not yet arrived, and not voluntary, since a sin-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "דלא מטא זימנייהו ולנדבה שאין חטאת"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "'And this agrees with Rav Chilkiya'",
+   "problem": "ופליגא means 'and it disagrees', not 'agrees'.",
+   "fix": "'And this disagrees with that of Rav Chilkiya'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "ופליגא דרב חלקיה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 ruling reversed",
+   "quote": "unspecified, it is for its own sake and he is liable",
+   "problem": "An unspecified slaughter counts as for its own sake and he is exempt, not liable.",
+   "fix": "unspecified, it is for its own sake and he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "הא סתמא לשמו הוא ופטור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the amud or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ומשני כדשנינן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reports of R. Yochanan",
+   "problem": "There are two reports of R. Yochanan (Rav Dimi, Ravin), two versions in the later dispute, two men named Yirmeya and two points behind Rav Yirmeya of Difti; the fields say 'three' (and 'the three versions both stand').",
+   "fix": "two reports; the two versions both stand; the two people named Yirmeya; Which two points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כי אתא רבין אמר רבי ירמיה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "problem": "The explanation of Rav Yirmeya of Difti's view is the anonymous Gemara's, not Rav Dimi's.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "קסבר פסח בשאר ימות השנה בעי עקירה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Two points divide the views here",
+   "problem": "The dispute between Rav Ashi and Rav Yirmeya of Difti is left undecided, and the page states no halachic conclusion.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "רב אשי מתני חייב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In the Master's statement",
+   "problem": "The page only quotes the statement before a baraita that is cut off; it declares no halacha, and the topic's own resolution says it is not resolved on this amud.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר מר משהגריל עליהן"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "who, The Gemara states, says",
+   "problem": "Stray capital and garbled phrasing.",
+   "fix": "who, the Gemara states, says"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 strawman misconception",
+   "quote": "Rav Dimi and Ravin report three different sages.",
+   "problem": "A strange misconception with an odd number for two reporters.",
+   "fix": "Rav Dimi and Ravin report two different sages."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed-layout fidelity beyond the packet's lines",
+  "Leviticus wording checked from memory of the verse; no outside source opened"
+ ]
+}

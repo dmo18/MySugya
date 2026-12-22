@@ -1,0 +1,5 @@
+Ruled all 66 findings from the four reviews and both ledger defects; results are in /tmp/rv/mc1-47a-i1/rulings.json.
+Confirmed findings by severity: S1=2, S2=2, S3=14.
+The S1 and S2 confirmations are all on the version one packet (mc1-47a-d1 F90, F112; mc1-47a-d2 F8, F30); none is on version two.
+Limit: each finding was judged on what it describes, so other faults in the same version one fields were not ruled on.
+mc1-47a-i1: CONFIRMED=18 REJECTED=48 SPILLOVER=0 LEDGER S1=0 S2=0 S3=2 NONE=0

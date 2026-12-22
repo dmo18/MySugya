@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-68b-c3",
+ "daf": "68b",
+ "pageReading": "Lines 1-2: end of a teaching begun on 68a: burned north of Jerusalem, outside three camps; R. Yosei: at the ash place. 2-6: Rava identifies the disputant as R. Eliezer ben Yaakov from a baraita on Lev 4:12 (ash there / place slopes). 6-7: Abaye: perhaps they disagree only about the slope; left unanswered. 7-12: baraita: the one who burns, that is who assists at burning, makes garments impure, not the lighter or the arranger; not once they are ash. 12-13: R. Elazar son of R. Shimon: not once the flesh is dissolved; difference: charred. 13-20 Mishnah: report of the goat, dirka'ot and scarves; R. Yehuda: three mil to Beit Chadudo; R. Yishmael: crimson strip. 21-22: Abaye infers that Beit Chadudo is in the wilderness and that for R. Yehuda arrival completes the mitzvah. 23: chapter ends. 24-35 Mishnah: the reading, its garments, passing of the scroll, passages, count of eight blessings (nine listed), seeing the reading or the burning. 35-36: reading is not a service. 36-38: attempted proof that priestly garments may be benefited from, rejected as a need of the service; the question stated 38-39. 39-42: proof from eating, rejected by the baraita on Ex 29:33. 42: proof from walking; reply begins and is cut off. 43: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "outside four camps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וחוץ לשלש מחנות"
+   },
+   "problem": "The Hebrew says outside three camps, not four. The page summary itself says three.",
+   "fix": "outside three camps"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רבא מאן תנא דפליג עליה"
+   },
+   "problem": "Rava speaks on this step; R. Yosei is the one being disagreed with. The step's own label and text name Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "The page states no halacha between R. Yosei and R. Eliezer ben Yaakov or between the first tanna and R. Elazar son of R. Shimon. It only states the difference between them, and the topic's resolution says it does not decide. The field must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "who reads the Mishnah as requiring a sloping place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "דתניא אל שפך הדשן ישרף"
+   },
+   "problem": "R. Eliezer ben Yaakov, in a baraita, interprets the verse 'at the pouring place of the ash it shall be burned', not a Mishnah.",
+   "fix": "who reads the verse as requiring a sloping place"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר ר' יהודה והלא סימן גדול היה להם"
+   },
+   "problem": "The sign of the three mil to Beit Chadudo is stated in the Mishnah by R. Yehuda, not by the amora Abaye.",
+   "fix": "R. Yehuda, in every listed field"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר אביי ש\"מ בית חדודו במדבר קיימא והא קמ\"ל דקסבר רבי יהודה"
+   },
+   "problem": "Abaye draws the inference, and the view inferred is R. Yehuda's. The write-up reverses them ('R. Yehuda infers', 'Abaye holds').",
+   "fix": "Speaker and label: Abaye; text: 'this teaches us that R. Yehuda holds'; whats and coreMove: Abaye infers, for R. Yehuda the mitzvah is done"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "דאיבעיא לן בגדי כהונה ניתנו ליהנות בהן או לא"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the question is still open at the foot of the amud.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "This is not because one is not forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ולא מפני שאינו רשאי"
+   },
+   "problem": "The Hebrew says 'not because one is not permitted'. The text says the reverse.",
+   "fix": "This is not because one is not permitted"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Catchword: 'And the latter clause' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "משופך: השורף. המתעסק בצרכי"
+   },
+   "problem": "The English is that of the catchword entry (60). This line ends the comment on the sloping place and begins the comment on 'the one who burns'.",
+   "fix": "be sloped. The one who burns - the one occupied with the requirements of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "be sloped. The one who burns - the one occupied with the requirements of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "וסיפא"
+   },
+   "problem": "The line is only the catchword; the English belongs to Rashi entry 8.",
+   "fix": "Catchword: 'And the latter clause' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'And for the rest of the prayer' - explained in the Gemara. Gemara: 'They were given to benefit from'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ממלואים דאמרינן בפ\"ק"
+   },
+   "problem": "The English belongs to Rashi entry 59. This line says the reading is derived from the investiture, as stated in the first chapter.",
+   "fix": "from the investiture of the priests, as we say in the first chapter (daf"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from the investiture of the priests, as we say in the first chapter (daf",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "ועל שאר התפלה. מפרש בגמרא"
+   },
+   "problem": "The English belongs to Rashi entry 37. This line explains the rest of the prayer, 'given to benefit from' and why they did not sleep in the garments.",
+   "fix": "'And for the rest of the prayer' - explained in the Gemara. Gemara: 'They were given to benefit from' - permission was given to derive benefit from them outside the time of service. 'It is sleep that they did not do' - lest he pass gas."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite meaning",
+   "quote": "even the reading of the portion is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "מניין שאף מקרא פרשה מעכב"
+   },
+   "problem": "מעכב means that its omission prevents validity, so the reading is indispensable. The English says the opposite.",
+   "fix": "5b), from where do we know that even the reading of the portion is indispensable,"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-068b-l13b].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, gloss against Rashi",
+   "quote": "They would build platforms",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "דירכאות. בני אדם עומדים מירושלים"
+   },
+   "problem": "Rashi explains dirka'ot as people standing from Jerusalem to the cliff, not platforms; the write-up follows Rashi, so the screen shows two explanations. The Hebrew 'they would make dirka'ot' does not itself exclude platforms.",
+   "fix": "They would set up relay men [dirkaot]",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 440,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse citations were checked from knowledge, not against a text in the folder",
+  "The Rashi references to 5b and 66b, which are outside the packet"
+ ]
+}

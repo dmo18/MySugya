@@ -1,0 +1,354 @@
+{
+ "reviewId": "mc1-33b-c4",
+ "daf": "33b",
+ "pageReading": "L1: end of Rava's statement from 33a: on entering the Sanctuary one meets the altar first. L1-5: baraita: table north, menorah south, each 2.5 amot from the wall, altar centered and drawn slightly outward. L5-7: why not in line? The verse 'menorah opposite the table': they must see each other. L7-9: Rava: from Reish Lakish, passing over the arm phylactery for the head is forbidden; go from arm to head. L9-11: five lamps before the blood of the tamid, blood before two lamps. L11-20: Abaye casts the logs' doubled 'in the morning' one to five lamps (3 vs 2) and one to the blood (2 vs 2, atonement prevails). L20-25: Rav Pappa: cast to inner altar ash clearing and to the blood so blood precedes five lamps; reply: what then separates the tendings? L26-30: fine for Reish Lakish (to stir the courtyard), not for R. Yochanan (divide into two mornings). L30-34: Ravina asks Rav Ashi whether the logs' phrase is superfluous; answer from 'on it' and not its fellow. L35-38: why five first (majority); why not six (lamps are at least two). L39-40: two lamps before incense by verse order. L41-43: incense before limbs, baraita (twice vs once). L43-44: limbs before meal-offering, baraita's question, cut off; L45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: invented rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "עבורי דרעא אטוטפתא אסור"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubt or of a general stringency rule. Rava only derives that the arm phylactery may not be passed over for the head one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "answered from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כיון דכתיב ואת המנורה נכח השלחן"
+   },
+   "problem": "The Gemara answers the altar question from a verse (Exodus 26:35), not from a Mishnah.",
+   "fix": "The question about the altar's place is answered from the verse 'and the menorah opposite the table'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Mishnah explains the place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דתניא שלחן בצפון"
+   },
+   "problem": "The source for the altar's place is a baraita (דתניא), not a Mishnah.",
+   "fix": "The baraita explains the place"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "עבורי דרעא אטוטפתא אסור"
+   },
+   "problem": "Passing over the arm phylactery for the head one is forbidden (אסור), not permitted.",
+   "fix": "That passing over the arm phylactery for the head one is forbidden; he goes from the arm to the head."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[10].label",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three after it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ודם התמיד קודם להטבת שתי נרות"
+   },
+   "problem": "The second tending is of two lamps (שתי נרות); the topic says three lamps throughout (title, hint, order, steps, misconceptions, quiz).",
+   "fix": "Replace 'three' with 'two' for the second set of lamps (five lamps, blood, two lamps)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "בבקר בבקר דשני גזירי עצים"
+   },
+   "problem": "There are two logs (שני גזירי עצים), not three.",
+   "fix": "the two logs"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "here there are three and here three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "דהכא תלתא והכא תרי"
+   },
+   "problem": "The counts are three against two (and two against two after the second casting; Rav Pappa likewise: three against two, then two against two), not three against three.",
+   "fix": "Five lamps: three against the blood's two; blood against two lamps: two and two; same counts in Rav Pappa's proposal."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "divide it into three mornings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "חלקהו לשני בקרים"
+   },
+   "problem": "R. Yochanan divides it into two mornings; the tending is in two parts, and Rav Pappa casts two phrases, not three.",
+   "fix": "two mornings, two tendings, two parts, the two phrases"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are not fewer than three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "ואין נרות פחותות משתים"
+   },
+   "problem": "The Gemara says lamps means no fewer than two.",
+   "fix": "'lamps' are not fewer than two"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אם כן אפסוקי במאי מפסקת להו"
+   },
+   "problem": "The page states no halachic ruling; this bottom line is derived by the write-up, and the topic's resolution says it is open in part.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "from the arm to the head phylactery - from the arm he comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "לחוץ: מדריש לקיש. דאמר אין"
+   },
+   "problem": "The English belongs to Rashi line 18; this line reads 'outward: From Reish Lakish, who says one does not'.",
+   "fix": "outward. From Reish Lakish - who says one does not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "outward? From Reish Lakish - who says one does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "מדרעא לטוטפתא. מן הזרוע יבא"
+   },
+   "problem": "The English belongs to Rashi line 13; this line reads 'from the arm to the head phylactery, from the arm he comes'.",
+   "fix": "from the arm to the head phylactery - from the arm he comes"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "for the sake of the head phylactery is permitted, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "בשביל תפילין של ראש אסור"
+   },
+   "problem": "Rashi says forbidden (אסור).",
+   "fix": "for the sake of the head phylactery is forbidden, since"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "since you put the blood of the daily offering earlier, with what do you",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "תרי. הני מכפרי שהעולה מכפרת"
+   },
+   "problem": "The English belongs to Rashi line 34.",
+   "fix": "two - these are the atoning acts, since the burnt-offering atones"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "two - these are the atoning acts, since the burnt-offering atones",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "דמקדמת ליה לדם התמיד אפסוקיה"
+   },
+   "problem": "The English belongs to Rashi line 31.",
+   "fix": "since you put the blood of the daily offering earlier, with what do you"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Cited daf 36a and Abba Shaul's view are taken only as Rashi states them on this page.",
+  "Printed layout and Hebrew letters were not checked against a printed edition."
+ ]
+}

@@ -1,0 +1,809 @@
+{
+ "reviewId": "mc1-76a-d2",
+ "daf": "76a",
+ "pageReading": "Lines 1-4: (continuing 75b's baraita) 'man' is Joshua, for whom manna equal to all Israel fell; verbal analogy ish/ish, not ish/ha-ish (Moses). 5-16: students ask Rabbi Shimon ben Yochai why manna did not fall yearly; parable of king and son; Israel's daily worry turned hearts to heaven. 16-17: other reasons: eaten hot; no carrying. 18-23: Tarfon, Yishmael, elders study the manna passage; Elazar HaModa'i says it was 60 cubits high; Tarfon protests. 24-37: Elazar derives it: Flood water 15 cubits above mountains; good measure exceeds punishment; windows versus doors, 4+4=8 windows, so 60 cubits. 37-39: baraita, Isi ben Yehuda: manna rose until kings of east and west saw it (Ps 23:5); 39-40: Abaye: David's cup holds 221 log. 40-41: Gemara: not comparable (40 days vs one hour; all vs Israel); answer: opening/opening. 41-43: Mishnah lemma; five afflictions, Rav Chisda: five Torah mentions. 43-45: six in Mishnah; drinking is included in eating, Reish Lakish from tirosh; 45-46 rejected (anigron). 46-47: Rav Acha bar Yaakov from sheikhar; 47-48: anigron challenge, sheikhar is an intoxicant; maybe Keilah fig; baraita cut off; 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "through rain, the waters rose fifteen cubits, and from",
+   "problem": "Rashi 4 and Rashi 12 carry each other's English.",
+   "fix": "rashi[4]: 'from which we learn he was not with them, and there manna fell for him equal to all of Israel. How'; rashi[12]: 'through rain, the waters rose fifteen cubits, and from'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "למדנו שלא היה עמהם"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "'And regarding the good measure it says, the doors of heaven",
+   "problem": "Rashi 15 and Rashi 24 carry each other's English.",
+   "fix": "Exchange the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "רבה על חברתה מדה טובה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "the 'opening' stated regarding the Flood's windows",
+   "problem": "Rashi 17 and Rashi 34 carry each other's English.",
+   "fix": "Exchange the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "שבמדה טובה נאמר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "used in a verse to distinguish drinking from eating",
+   "problem": "The verse with sheikhar is brought to show that drinking is called eating, the opposite of distinguishing them.",
+   "fix": "Strong drink or intoxicating beverage; the verse is brought to show that drinking is included in eating.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "ובשכר שכר שתיה הוא וקרייה רחמנא ואכלת"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "(Yom Kippur, metzora, Egypt) which the Gemara interprets through verbal analogy",
+   "problem": "Nothing on this page mentions a metzora or Egypt, or interprets inuy by verbal analogy.",
+   "fix": "Affliction or self-denial; the Gemara counts five afflictions of Yom Kippur in the Torah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "ענויין שבתורה ובעשור ואך בעשור שבת שבתון"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page is aggadah and says nothing about the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "מפני מה לא ירד להם לישראל מן פעם אחת בשנה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on narrative topic",
+   "quote": "daily manna was designed to create daily prayer and constant divine dependence",
+   "problem": "An aggadic topic has a filled bottom line, and it picks one of three reasons the page gives.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "שהיו אוכלין אותו כשהוא חם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines; wrong source line (P2)",
+   "quote": "Rabbi Tarfon, Rabbi Yishmael, elders in discussion",
+   "problem": "The step reports lines 18-22, outside this topic (lines 1-16), and links to line 16, which holds the other reasons for daily manna. The scholars were also not debating an amount when gathered.",
+   "fix": "Remove the step from this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "וכבר היה רבי טרפון ורבי ישמעאל וזקנים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the manna fell proportionally",
+   "problem": "The page says manna fell for Joshua equal to all Israel, not 'proportionally'.",
+   "fix": "manna fell for him equal to that of all Israel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "מן כנגד כל ישראל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker and link loose",
+   "quote": "Gemara",
+   "problem": "The linked segment is still Rabbi Shimon ben Yochai's application of the parable; two of the three listed reasons are on lines 16-17, not in the linked segment.",
+   "fix": "Credit the daily prayer reason to Rabbi Shimon ben Yochai and also link the line 16 segment.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אף ישראל מי שיש"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15/S3 layer",
+   "quote": "Gemara",
+   "problem": "The page opens inside an 'another interpretation' of the baraita quoted on the previous amud, not an anonymous Gemara statement.",
+   "fix": "Baraita (continued from 75b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "זה יהושע שירד לו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "parable of anxious father",
+   "problem": "The parable is of a king and his son; the anxious father belongs to the application to Israel.",
+   "fix": "Daily manna: parable of the king and his son",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "למלך בשר ודם שיש"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "once a year for a gift",
+   "problem": "In the parable the yearly grant is the son's food, not a gift.",
+   "fix": "once a year when the food was given yearly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "פסק לו מזונותיו פעם אחת בשנה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "16",
+   "problem": "The last segment runs onto line 17, which neither this topic (1-16) nor the next (from 18) owns.",
+   "fix": "endVilnaLine 17",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Isi ben Yehuda's comparison with the Flood",
+   "problem": "Isi ben Yehuda makes no Flood comparison; the Flood derivation is Rabbi Elazar HaModa'i's.",
+   "fix": "Manna amount: Rabbi Elazar HaModa'i's comparison with the Flood, and Isi ben Yehuda's account of its height",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מן שירד להם לישראל היה מתגבר ועולה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Tarfon's challenge that the analogy is internally inconsistent",
+   "problem": "Rabbi Tarfon only protests the sixty cubit claim before any verse is cited. The objection that the Flood is not comparable is the anonymous Gemara's (lines 40-41).",
+   "fix": "Credit the 'this is not similar' objection to the Gemara, and say it is answered by 'opening, opening'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מודעי עד מתי אתה מגבב דברים"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the standard for a invalid derivation by analogy",
+   "problem": "The discussion is about what makes a derivation valid, not invalid.",
+   "fix": "the standard for a valid derivation by analogy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "פתיחה פתיחה גמר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "a demonstrated inconsistency in the analogy defeats the derivation",
+   "problem": "The page does not let the objection defeat the derivation: it answers that Rabbi Elazar derives 'opening' from 'opening'. No such rule is stated.",
+   "fix": "Rabbi Elazar HaModa'i's figure stands on the verbal analogy of 'opening' and 'opening', despite the differences the Gemara raises.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "המודעי פתיחה פתיחה גמר"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content and number",
+   "quote": "Four by four windows plus frame = many openings",
+   "problem": "There is no frame and no four by four: each of two doors counts as four windows, eight in all, giving sixty cubits.",
+   "fix": "Four windows for each of two doors makes eight, so the manna stood sixty cubits high",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ארבע ארבע הרי כאן שמונה"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and claim",
+   "quote": "More miraculous than the Flood which took forty days",
+   "problem": "Isi ben Yehuda says the manna piled up until the kings of east and west saw it. Nothing about one hour or a greater miracle than the Flood is his.",
+   "fix": "Speaker Isi ben Yehuda: the manna piled so high that all the kings of east and west could see it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מן שירד להם לישראל היה מתגבר ועולה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "problem": "The objection is the anonymous Gemara's, raised against Rabbi Elazar, not by him.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "הא לא דמיא התם בארבעין יומין"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and claim",
+   "quote": "Why does Isi ben Yehuda consider the manna a greater miracle than the Flood?",
+   "problem": "Isi ben Yehuda says no such thing; the one hour and forty days contrast is part of the Gemara's objection to Rabbi Elazar.",
+   "fix": "How high does Isi ben Yehuda say the manna rose? Until all the kings of east and west could see it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מן שירד להם לישראל היה מתגבר ועולה"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on narrative topic",
+   "quote": "manna's hourly miracle surpasses the Flood's forty-day event",
+   "problem": "An aggadic topic has a bottom line, and it states a conclusion the page never draws.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "התם בארבעין יומין הכא חדא שעתא"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer",
+   "quote": "Goodness exceeds punishment 500 to 1",
+   "problem": "The figure 500 is Rashi's, not in the Gemara step it is credited to.",
+   "fix": "The measure of goodness is greater than the measure of punishment (Rashi: 500 times)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מדה טובה או מדת פורענות"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "40",
+   "problem": "The topic's last segment runs through most of line 41, which the range does not include.",
+   "fix": "endVilnaLine 41",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and content",
+   "quote": "Isi ben Yehuda: manna in one hour",
+   "problem": "This topic (from line 41) is about the Yom Kippur afflictions; and Isi ben Yehuda never said the manna fell in one hour.",
+   "fix": "The five Yom Kippur afflictions and drinking as part of eating",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "אסור באכילה"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "שתיה בכלל אכילה היא"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 title describes another topic",
+   "quote": "Manna Greater Than the Flood",
+   "problem": "The topic is the five afflictions and drinking, not manna and the Flood.",
+   "fix": "Five Afflictions and Drinking as Eating",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "הני חמשה ענויין כנגד מי"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why does the mishna list only five afflictions when six are forbidden?",
+   "problem": "The Gemara says the Mishnah teaches six; it does not list only five.",
+   "fix": "The Gemara counts five afflictions, but the Mishnah lists six: is drinking included in eating?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "ואנן שיתא תנן"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Yom Kippur prohibitions",
+   "problem": "Only two acts, eating and drinking, are merged; nothing on the page derives three prohibitions from one verse.",
+   "fix": "Eating includes drinking, so the six prohibitions count as five afflictions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "שתיה בכלל אכילה היא"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "eating and drinking share the same oral mechanism",
+   "problem": "The page proves that drinking is eating from verses (tithe, then money spent on wine and strong drink), not from bodily mechanism or physical pleasure.",
+   "fix": "The Gemara proves from verses that the Torah calls drinking eating.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מנין לשתיה שהיא"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "a single verse about eating on Yom Kippur",
+   "problem": "No Yom Kippur eating verse is used; the proofs come from verses about tithe and tithe money.",
+   "fix": "How do we know that drinking is included in the Yom Kippur prohibition of eating?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ואכלת לפני ה' אלהיך מעשר דגנך"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Each of the five YK afflictions has its own Torah verse",
+   "problem": "Rav Chisda's statement is on lines 41-42 (segment l41), but the step links to line 43.",
+   "fix": "sourceRefs to yoma-076a-l41, line 41",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר רב חסדא כנגד ה' ענויין"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "The mishna lists six but five is the category count",
+   "problem": "The six versus five question and answer are on line 43 (segment l43), but the step links to the line 45 anigron segment.",
+   "fix": "sourceRefs to yoma-076a-l43, line 43",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "ואנן שיתא תנן שתיה בכלל אכילה היא"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "problem": "The challenges after Rav Acha's proof are the Gemara's, not his.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "ממאי ודילמא הכא נמי דאכליה"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction and layer",
+   "quote": "'Sheikhar' in the Mishnah separates drink from food",
+   "problem": "Sheikhar is in the Torah verse, not the Mishnah, and it does not separate drink from food: it is cited to rule out the anigron objection, then it is asked whether it means Keilah figs.",
+   "fix": "Gemara asks whether it was eaten via anigron; answers that sheikhar means an intoxicant; then asks if it could be Keilah figs (left open on this amud)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "שכר כתב מידי דמשכר"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Food and drink listed together under one category",
+   "problem": "The proof is that the Torah calls consuming a drink 'you shall eat', not merely that they are listed together.",
+   "fix": "The verse calls consuming strong drink 'you shall eat'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "ובשכר שכר שתיה הוא וקרייה רחמנא ואכלת"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 omission and emphasis",
+   "quote": "and that drinking is subsumed under eating",
+   "problem": "The summary omits the manna height discussion and does not say the proof for drinking being eating is still under challenge at the foot of the page.",
+   "fix": "Add the sixty cubit discussion and that the proof is still being challenged.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ודילמא דבילה קעילית"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].type",
+    "sugyot[1].argumentFlow[0].type",
+    "sugyot[1].argumentFlow[4].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "ruling",
+   "problem": "Aggadic statements are typed as rulings.",
+   "fix": "statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מן שירד להן לישראל היה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers were checked from knowledge of the text, not against a source file.",
+  "Source-line rows within segments beyond the Vilna line list and segment start lines."
+ ]
+}

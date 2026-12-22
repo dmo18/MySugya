@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-45b-c1",
+ "daf": "45b",
+ "pageReading": "Lines 1-4: the end of a baraita begun on 45a: they are arranged on the altar, or if it cannot hold them on the ramp or ledge until the great arrangement is made; source 'asher tochal ha-esh'. Lines 4-9: R. Meir uses that verse for returning consumed pieces of a burnt-offering but not of incense, as R. Chananya bar Minyomi taught in the school of R. Eliezer ben Yaakov. Lines 9-12: the Gemara: all agree that an arrangement is added on that day, from 've-ha-esh'; even one who does not expound vav expounds vav-heh. Lines 12-16: what is 'esh tamid' for? A baraita: the second arrangement, of incense, is only on the outer altar. Lines 16-22: the baraita asks about fire for the coal pan and menorah: compared to incense, either from the outer altar or from the altar near it. Lines 22-23: 'esh tamid' decides for the menorah. Lines 23-27: the coal pan is compared to the menorah (outer) or to the incense (near it). Lines 27-29: Leviticus 16:12 decides: the altar partly before the Lord is the outer one. Lines 29-31: the Gemara explains why both 'from upon the altar' and 'from before the Lord' are needed; the second half is cut off. Line 32: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "A Mishnah: it teaches that the second arrangement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "מבעי ליה לכדתניא אש תמיד"
+   },
+   "problem": "The teaching is introduced by לכדתניא, so it is a baraita, not a Mishnah. The summary and the argument step also call it a baraita.",
+   "fix": "A baraita: it teaches that the second arrangement"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be drawn in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "או כלך לדרך זו"
+   },
+   "problem": "The baraita draws the comparison in two ways only: 'on the outer altar' or 'near it'. The field itself then lists only two.",
+   "fix": "can be drawn in two ways"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לא תהא אלא בראשו של מזבח החיצון"
+   },
+   "problem": "Nothing on the page speaks of doubts or stringency. The verses decide where the fire is taken from.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "דכולי עלמא מיהת מוסיפין בו ביום אית להו מנא להו נפקא להו מוהאש"
+   },
+   "problem": "This is the Gemara's own Aramaic discussion of what all the tannaim hold and its source. No baraita is cited on these lines.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for R. Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "תלמוד לומר ולקח מלא המחתה גחלי אש"
+   },
+   "problem": "This is the baraita's own answer to its counter-argument (או כלך לדרך זו ... תלמוד לומר). R. Meir has no part in it.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "Had the Mishnah said only 'from upon the altar'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דאי כתב רחמנא מעל המזבח"
+   },
+   "problem": "The Hebrew says 'had the Merciful One written', about the wording of the Torah verse, not a Mishnah.",
+   "fix": "Had the Torah written only 'from upon the altar'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הוי אומר זה מזבח החיצון"
+   },
+   "problem": "The page contains no statement that the halacha follows this. It is a baraita's derivation from verses, and the write-up supplies the ruling itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Specifically from before the Lord - directly opposite the entrance.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אש דיוה\"כ דלפני ולפנים ואש דמנורה"
+   },
+   "problem": "The English belongs to another Rashi line (28). This line identifies the two fires: that of Yom Kippur for the innermost chamber and that of the lampstand.",
+   "fix": "the fire of the Day of Atonement for the innermost chamber, and the fire of the lampstand"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the fire of the Day of Atonement for the innermost chamber, and the fire of the lampstand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דוקא מלפני ה'. כנגד הפתח ממש"
+   },
+   "problem": "The English belongs to another Rashi line (7). This line explains 'specifically from before the Lord' as directly opposite the entrance.",
+   "fix": "Specifically from before the Lord - directly opposite the entrance."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "It says fire regarding the incense - the ordinary daily incense. And he shall take",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "החיצון הסמוך לפנימי שעליו הקטורת"
+   },
+   "problem": "The English belongs to another Rashi line (19). This line says the outer altar is near the inner one, on which the incense is burned.",
+   "fix": "that is outer, which is near the inner altar upon which the incense"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that is outer, which is near the inner altar upon which the incense",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "נאמר אש בקטורת. של כל יום: ולקח"
+   },
+   "problem": "The English belongs to another Rashi line (13). This line says the incense meant is the daily incense and opens the next comment.",
+   "fix": "It says fire regarding the incense - the ordinary daily incense. And he shall take"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "as to which part of it is before the Lord, so that Scripture needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "גרסינן איזהו מזבח שמקצתו לפני ה'"
+   },
+   "problem": "The English belongs to another Rashi line (25). This line gives the reading 'which altar is partly before the Lord'.",
+   "fix": "the reading: 'Which altar is partly before the Lord"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the reading: 'Which altar is partly before the Lord",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בו מה ממנו לפני ה' שהוזקק הכתוב"
+   },
+   "problem": "The English belongs to another Rashi line (22). This line says the altar can be divided as to what part is before the Lord, so that Scripture had to specify.",
+   "fix": "as to which part of it is before the Lord, so that Scripture needed"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 94,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The related topic link to 45a (yoma-045a-s01): its write-up is not in the packet.",
+  "The Hebrew letters against a printed Vilna edition.",
+  "Verse numbers and wording were checked from knowledge only, with no Bible text in the packet."
+ ]
+}

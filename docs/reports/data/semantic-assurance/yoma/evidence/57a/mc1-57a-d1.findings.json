@@ -1,0 +1,1034 @@
+{
+ "reviewId": "mc1-57a-d1",
+ "daf": "57a",
+ "pageReading": "Lines 1-4: the heretic (speaking since 56b) tells Rabbi Hanina that Israel is now certainly impure (Lam. 1:9); he replies from Lev. 16:16 that the Presence rests among them even when impure. Lines 4-10: can something learned by juxtaposition teach by juxtaposition (bull and goat counts, then the curtain from the inner sprinklings)? Answers: it is 'from it and something else' and not a juxtaposition (good for one opinion only); it is places that learn from each other; or outside is learned from inside all at once. Lines 10-14: baraita, he sprinkles opposite the curtain, not on it; Rabbi Elazar son of Rabbi Yosei saw on it in Rome drops of the Yom Kippur bull and goat. Lines 14-18: perhaps they were from the communal error bull and idolatry goats? He saw them in order; and a Mishnah on that bull says that if drops touched, they touched. Lines 18-22: a second version, he saw drops of the communal error bull and idolatry goats, known because they were not in order. Lines 22-30: bloods mixed (Rashi: before any sprinkling). Rava: one above and seven below counts for both. Rabbi Yirmeya mocks this: the goat's above comes before the bull's below, against 'and he shall finish atoning'. Lines 30-32: he rules a full set for the bull, then a full set for the goat. Lines 33-36: mixed at the last sprinklings (Rashi: after the bull's one above). Rav Pappa: seven below for both, then one above for the goat. Lines 36-40: Rava rejects it, since the goat's below comes before its above. Line 41: catchword; Rava's own ruling is not on this amud. The golden altar is nowhere on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "you are certainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ודאי טמאים אתון"
+   },
+   "problem": "Rashi says 'you are certainly impure'; the English says pure, the opposite.",
+   "fix": "'Now, certainly' - you are definitely impure, and the Divine Presence does not dwell among you in impurity."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line (P7)",
+   "quote": "Israel, and he found them and tore them up, and there he",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "לאהל מועד כאשר כפר על הקודש"
+   },
+   "problem": "The English translates line 50 (the tearing of the decrees). This line quotes the verse of the second juxtaposition.",
+   "fix": "'for the Tent of Meeting,' as he atoned for the Holy [the inner sanctum] -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line (P7)",
+   "quote": "'for the Tent of Meeting, as he atoned for the Sanctuary' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "על ישראל ומצאם וקרעם ושם ראה"
+   },
+   "problem": "The English translates line 28. This line says he found the decrees against Israel and tore them up, and there he saw.",
+   "fix": "Israel, and he found them and tore them up, and there he"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line (P7)",
+   "quote": "Talmiyon had entered. They brought him into the king's treasury to take whatever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "במתנות הקודש: ואי בעית אימא חוץ"
+   },
+   "problem": "The English translates line 47. This line ends the comment about the Holy sprinklings and opens the lemma 'If you wish, say: outside'.",
+   "fix": "regarding the sprinklings in the Holy. 'And if you wish, say: outside'"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line (P7)",
+   "quote": "regarding the sprinklings in the Sanctuary. 'And if you wish, say instead: the outer service'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "תלמיון והכניסוהו לאוצר המלך ליטול כל"
+   },
+   "problem": "The English translates line 31. This line says they brought him into the king's treasury to take all.",
+   "fix": "Talmiyon had entered. They brought him into the king's treasury to take whatever"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S2",
+   "rule": "P1 catchword; states what the next amud says",
+   "quote": "the comment's own explanation is deferred to 57b, introducing a new case where the Kohen Gadol can no longer distinguish which cup holds the bull's blood and which holds the goat's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "כוסות"
+   },
+   "problem": "The line is only the one word catchword; the previous comment is complete. The English adds the content of the next amud's comment.",
+   "fix": "'Cups' [catchword: the first word of the next page]"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[47].en",
+    "rashi[50].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "the Sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "והקודש לא למד כלום"
+   },
+   "problem": "Here הקודש is the inner sanctum (the source of the comparison), while the English beside it uses 'Sanctuary' for the outer hall, the place being derived. The rendering blurs which place teaches which.",
+   "fix": "Use 'the Holy [of Holies]' or 'the inner sanctum'.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "we hold that since the inner service learned by analogy, it can",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דפנים בהיקש למד יכול לחזור וללמוד"
+   },
+   "problem": "'Since' turns a concession into a reason: Rashi means that the inner service, though it learned by juxtaposition, can still teach the Heichal all at once.",
+   "fix": "we hold that the inner service, which learned by analogy, can",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 detail left out",
+   "quote": "from there the decrees written against",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "איגרות שכתבו גזירות שגזרו"
+   },
+   "problem": "The documents (letters in which the decrees were written) are left out.",
+   "fix": "from there the letters in which they had written the decrees they decreed against"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 content contradicted by the page",
+   "quote": "Since the parochet service was derived by analogy from the inner service, the golden altar cannot in turn be derived by analogy from the parochet - a direct verse is required.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     10
+    ],
+    "quote": "וכי דבר הלמד בהיקש חוזר ומלמד בהיקש"
+   },
+   "problem": "The golden altar is nowhere on this amud. The question is how the curtain sprinklings can be learned by juxtaposition from the inner sprinklings, whose counts were themselves learned by juxtaposition between bull and goat (Rashi 2 to 4). The Gemara answers and upholds the derivation.",
+   "fix": "The Gemara asks how the curtain sprinklings can be learned by juxtaposition from inner sprinklings that were themselves learned by juxtaposition, and gives several answers."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 content contradicted by the page",
+   "quote": "the HP sprinkles on the four corners from individual bull and goat blood (kept separate at this stage), then mixes both bloods and sprinkles seven times on the altar's top surface",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     36
+    ],
+    "quote": "נתערבו לו דמים בדמים אמר רבא נותן אחת למעלה ושבע למטה"
+   },
+   "problem": "Lines 10 to 40 discuss sprinkling opposite the curtain, Rabbi Elazar's sighting in Rome, and blood that became mixed by accident. No corners, top surface or deliberate mixing appear.",
+   "fix": "The second part covers sprinkling opposite the curtain, Rabbi Elazar son of Rabbi Yosei's testimony from Rome, and what to do if the bull's and goat's bloods became mixed."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].display.hint",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 verse applied to the wrong thing",
+   "quote": "'as you shall do to the Tent of Meeting'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מתנות שבפנים על מתנות הפרוכת בהיקש דוכן יעשה לאהל מועד"
+   },
+   "problem": "This verse is the juxtaposition that teaches the curtain sprinklings from the inner ones, not a direct verse for the golden altar. It is also misquoted: it reads 'and so shall he do', third person.",
+   "fix": "Say that 'and so shall he do for the Tent of Meeting' is the juxtaposition from which the curtain sprinklings are learned."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     9
+    ],
+    "quote": "הלמד בהיקש חוזר ומלמד בהיקש"
+   },
+   "problem": "Nothing on these lines speaks of doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].topicTags[2]",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject and wrong direction",
+   "quote": "golden altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     10
+    ],
+    "quote": "מקומות הוא דגמרי מהדדי"
+   },
+   "problem": "The topic's lines never mention the golden altar. The thing being learned is the outer (curtain) sprinkling from the inner one, and the answers let it be learned. The write-up says a derivation of the altar from the curtain is asked about and rejected.",
+   "fix": "Restate as: can the curtain sprinklings be learned by juxtaposition from inner sprinklings that were learned by juxtaposition? Answers: it is not a full juxtaposition; places learn from places; or all is learned at once."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P3 bottom line filled in",
+   "quote": "the golden altar requires its own explicit biblical verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     10
+    ],
+    "quote": "הימנו ודבר אחר הוא ולא הוי היקש"
+   },
+   "problem": "No line rules this. The passage is analytical and ends by defending the derivation, so there is no bottom line to state.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].type"
+   ],
+   "severity": "S2",
+   "rule": "S2 a question presented as a conclusion",
+   "quote": "No - hekkesh mi-hekkesh (analogy from analogy)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "וכי דבר הלמד בהיקש חוזר ומלמד בהיקש"
+   },
+   "problem": "Lines 4 and 5 are the Gemara's challenge, not an answer 'No'. The step omits that the Gemara then removes the challenge.",
+   "fix": "Challenge: can something learned by juxtaposition go on to teach by juxtaposition?"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "may not be a impure analogy",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     10
+    ],
+    "quote": "היקש הראשון לאו היקש הוא"
+   },
+   "problem": "The point is that the bull and goat comparison is not a pure (full) juxtaposition, because up and down are written for both. 'Impure' reverses it.",
+   "fix": "The bull and goat comparison is not a pure juxtaposition, since both have explicit texts and only the count is learned."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S2",
+   "rule": "S2 main answers left out, screen misstates the outcome",
+   "quote": "only the count is analogized",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     10
+    ],
+    "quote": "הניחא למאן דאמר לא הוי היקש אלא למאן דאמר הוי היקש מאי איכא למימר"
+   },
+   "problem": "The first answer works only for one opinion. The Gemara asks about the other opinion and gives two more answers (places learn from each other; outside is learned from inside all at once). None of this is in the flow, so the learner takes a one-opinion answer as the end.",
+   "fix": "Add steps for lines 6 to 8 (follow-up question), 8 to 9 (places) and 9 to 10 (all at once)."
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-057a-l01",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "השתא ברי טמאים אתון"
+   },
+   "problem": "The step about derivation by analogy links to the heretic's exchange with Rabbi Hanina about impurity. The question stands on lines 4 and 5.",
+   "fix": "Link the question to yoma-057a-l04, line 4."
+  },
+  {
+   "id": "F20",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-057a-l08",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הימנו ודבר אחר הוא ולא הוי היקש"
+   },
+   "problem": "The claim that only the count is learned explains lines 5 and 6 (Rashi 7 to 12). Line 8 is a different answer, that the places learn from each other.",
+   "fix": "Link to yoma-057a-l05, line 5."
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 link does not support the step",
+   "quote": "yoma-057a-l05",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "האי הימנו ודבר אחר הוא"
+   },
+   "problem": "The linked line quotes no verse and gives no direct source for the altar. It answers that the first derivation is 'from it and something else'.",
+   "fix": "Rewrite the step to state the answer on these lines."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 opening exchange missing, speaker wrong for the linked lines",
+   "quote": "Can the golden altar service be derived by analogy from the parochet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "אמר ליה תא חזי מה כתיב בהו השוכן אתם בתוך טומאתם"
+   },
+   "problem": "Lines 1 to 4 are the heretic's claim and Rabbi Hanina's reply that the Divine Presence rests on Israel even when impure. No field of the topic mentions it, and the step on those lines is credited to the Gemara.",
+   "fix": "Add a step for the heretic (continued from 56b) and one for Rabbi Hanina's reply from Leviticus 16:16."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 limited rule turned into a general one",
+   "quote": "halachic law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דאין למדים בקדשים היקש מן ההיקש"
+   },
+   "problem": "Rashi limits the rule to sacred (sacrificial) matters. The write-up applies it to all halachic law, and its own flow and bottom line say sacrificial law.",
+   "fix": "Say 'in sacrificial law'."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 undisputed rule where the page upholds the chain",
+   "quote": "Each link in the chain needs its own explicit ground. ... every link needs its own anchor, not just a connection to the previous link",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "מקומות הוא דגמרי מהדדי אי בעית אימא חוץ מבפנים בחדא זימנא גמר"
+   },
+   "problem": "The page's result is that the curtain service is validly learned from the inner service without its own explicit counts. The takeaway drawn is the challenge, not the outcome.",
+   "fix": "Say that the Gemara explains why this derivation is not a forbidden juxtaposition from a juxtaposition."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "its status and precise details may be weaker than if it has a direct verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "וכי דבר הלמד בהיקש חוזר ומלמד בהיקש"
+   },
+   "problem": "The page never suggests that a service learned by juxtaposition has weaker status. The tension is whether something learned by juxtaposition can teach by juxtaposition.",
+   "fix": "State the actual tension from lines 4 and 5."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "explicitly describes the inner sprinkling ... it does not have the same independent explicit source as the inner kapporet service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "כתיב מעלה ומטה ולא הוצרכו ללמוד זה מזה אלא את המנין"
+   },
+   "problem": "The inner counts are themselves partly learned by juxtaposition (one above for the bull, seven below for the goat). Presenting the inner service as fully explicit hides the very problem the Gemara raises.",
+   "fix": "Say that part of the inner service's count is itself learned by comparing bull and goat.",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 field form",
+   "quote": "A key hermeneutic principle: a law derived by analogy ... The HP sprinkles on the golden altar's four corners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "וכי דבר הלמד"
+   },
+   "problem": "The hint should be a question, not a descriptive paragraph.",
+   "fix": "Write one question per topic drawn from its lines."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     32
+    ],
+    "quote": "אלא אמר רבי ירמיה נותן אחת"
+   },
+   "problem": "The Rambam is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].topicTags",
+    "sugyot[1].visualizableElements",
+    "sugyot[1].prerequisiteKnowledge"
+   ],
+   "severity": "S1",
+   "rule": "S1 whole topic describes another passage",
+   "quote": "golden altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     13
+    ],
+    "quote": "כשהוא מזה אינו מזה על הפרוכת אלא כנגד הפרוכת"
+   },
+   "problem": "The lines are about sprinkling opposite the curtain, the blood drops Rabbi Elazar saw in Rome, and bloods that became mixed. The golden altar, its corners and its top are nowhere in the range.",
+   "fix": "Rewrite the topic from lines 10 to 40."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P3 ruling not on the lines",
+   "quote": "then mixes both bloods and sprinkles seven times on the top surface",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "נותן אחת למעלה ושבע למטה לשם הפר וחוזר ונותן אחת למעלה ושבע למטה לשם השעיר"
+   },
+   "problem": "The topic's lines state no such ruling. The only mixing is accidental, and Rabbi Yirmeya's remedy is two full sets, one for the bull and one for the goat.",
+   "fix": "Leave empty, or give Rabbi Yirmeya's ruling in his name for bloods mixed before any sprinkling."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 baraita misreported",
+   "quote": "HP sprinkles on the four corners of",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אינו מזה על הפרוכת אלא כנגד הפרוכת"
+   },
+   "problem": "The baraita says he sprinkles not on the curtain but opposite it.",
+   "fix": "Baraita: when he sprinkles, he does not sprinkle on the curtain but opposite the curtain."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step contradicted by its lines",
+   "quote": "After corner sprinkles: he mixes both bloods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ודילמא דפר העלם דבר של צבור ושעירי"
+   },
+   "problem": "These lines ask whether the drops came from the communal error bull and the idolatry goats. Nothing is mixed.",
+   "fix": "Challenge: perhaps the drops were from the bull for a communal error and the goats for idolatry?"
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ודילמא דפר העלם דבר של צבור"
+   },
+   "problem": "The linked lines are the Gemara's challenge to Rabbi Elazar son of Rabbi Yosei, not a Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 step contradicted by its lines",
+   "quote": "What is the source for mixing the",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "נתערבו לו דמים בדמים אמר רבא נותן אחת למעלה ושבע למטה"
+   },
+   "problem": "The lines give Rava's ruling for bloods that became mixed by accident. No one asks for a source for mixing.",
+   "fix": "Rava: if the bloods became mixed, he gives one above and seven below, and it counts for both."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר רבא נותן אחת למעלה"
+   },
+   "problem": "The statement on the linked lines is Rava's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "אלא אמר רבי ירמיה נותן אחת"
+   },
+   "problem": "The linked lines are Rabbi Yirmeya's own ruling, not a Mishnah.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented source",
+   "quote": "Derived from the verse structure - mixing follows the individual corner services.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "והתורה אמרה וכלה מכפר את הקדש כלה דם הפר ואחר כך כלה דם השעיר"
+   },
+   "problem": "No verse here teaches mixing. The verse cited shows the reverse: the bull's blood must be finished before the goat's.",
+   "fix": "Rabbi Yirmeya: he gives one above and seven below for the bull, then again one above and seven below for the goat."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, screen contradicts itself",
+   "quote": "Derived from the Mishnah structure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "אמר רבי ירמיה נותן אחת למעלה"
+   },
+   "problem": "The label credits the structure of the Mishnah while the text says the verse. The lines are neither; they are Rabbi Yirmeya's statement.",
+   "fix": "Label: Rabbi Yirmeya: two full sets"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "the golden altar synthesis is the only point where both bloods combine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "נתערבו לו דמים בדמים"
+   },
+   "problem": "The altar is not on the page, and the page's own case is bloods that became mixed before or during the inner sprinklings, treated as a problem.",
+   "fix": "Base the insight on the order: the bull's blood must be finished before the goat's, and above comes before below."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three atonement streams ... mixing the three bloods for the top service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "של פר ושעיר של יום הכפורים"
+   },
+   "problem": "Only two bloods, bull and goat, are discussed. Three is wrong and contradicts 'both bloods' elsewhere on the same screen.",
+   "fix": "Two bloods, of the bull and the goat."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].display.title",
+    "sugyot[1].topicTags[4]"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradicts itself",
+   "quote": "three distinct sub-services ... The Talmud distinguishes three sub-services ... three distinct blood services",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "אינו מזה על הפרוכת אלא כנגד הפרוכת"
+   },
+   "problem": "The title and tag say two sub-services, these fields say three and then list only two. The page states neither number.",
+   "fix": "Remove the count together with the golden altar content."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 the range's content is missing",
+   "quote": "each derived separately and forming distinct components",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     40
+    ],
+    "quote": "סבר רב פפא קמיה דרבא למימר נותן שבע למטה לשם פר ולשם שעיר"
+   },
+   "problem": "Nothing in the topic reports Rabbi Elazar son of Rabbi Yosei's two sightings, Rabbi Yirmeya's rebuttal of Rava, or Rav Pappa's proposal and Rava's rejection. The learner gets no account of these lines.",
+   "fix": "Add steps for lines 11 to 22, 24 to 30, 33 to 36 and 36 to 40; say the amud ends before Rava's own ruling."
+  },
+  {
+   "id": "F43",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs",
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 links do not support the steps",
+   "quote": "yoma-057a-l10, yoma-057a-l14, yoma-057a-l22, yoma-057a-l30",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     14
+    ],
+    "quote": "אני ראיתיה ברומי והיו עליה כמה טיפי דמים"
+   },
+   "problem": "None of the four linked segments contains the altar service the steps describe.",
+   "fix": "Rewrite the steps to the content of the linked lines."
+  },
+  {
+   "id": "F44",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 last words past the declared line",
+   "quote": "endVilnaLine 9; endVilnaLine 36",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     40
+    ],
+    "quote": "והתורה אמרה תן למעלה ואחר כך למטה"
+   },
+   "problem": "Topic 1's last two words stand on line 10, and topic 2's last segment begins on line 36 but runs to line 40.",
+   "fix": "End topic 1 at line 10 and topic 2 at line 40 if the range convention allows."
+  },
+  {
+   "id": "F45",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l08].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "of the blood of the bull was not derived from that of the goat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "שהרי בהיקש הראשון למדו בהמות זו מזו"
+   },
+   "problem": "Rashi says the animals did learn from each other in the first juxtaposition; the point is that the second one compares places, not animals. The added gloss denies the first derivation.",
+   "fix": "The first juxtaposition derives the bull and goat from each other; the second derives one location from the other.",
+   "doubt": true
+  },
+  {
+   "id": "F46",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l22].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "before he finished all the sprinklings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "של פר ושל שעיר קודם שנתן בפנים כלום"
+   },
+   "problem": "Rashi sets this case before any blood was placed inside. The gloss widens it to any point before the end, which also blurs the separate case on line 33.",
+   "fix": "before he had sprinkled any of it inside",
+   "doubt": true
+  },
+  {
+   "id": "F47",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added detail",
+   "quote": "that he performs in the Sanctuary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "במתנות אחרונות. אחר שנתן אחת למעלה מן הפר"
+   },
+   "problem": "Rashi defines the final presentations as those after the bull's one upward sprinkling. The gloss instead places them in the Sanctuary, which the lines do not say.",
+   "fix": "during the final presentations, after he had sprinkled once upward from the bull's blood",
+   "doubt": true
+  },
+  {
+   "id": "F48",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss",
+   "quote": "one could simply repeat Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "קא יהיב מטה דשעיר מקמי מעלה דשעיר"
+   },
+   "problem": "Rabbi Yirmeya objected that the goat's upward came before the bull's downward. Rava's objection here is different: the goat's downward comes before its own upward.",
+   "fix": "A similar objection applies, not the same argument repeated."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 123,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Line 41 (catchword) has no segment in the packet, so the Rashi catchword (entry 57) shows under yoma-057a-l36; whether a catchword row should exist is a layout question I did not rule on",
+  "Zevachim and Me'ilah references in Rashi against those tractates",
+  "Whether the fields describe a passage on a later amud correctly"
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-49a-c1",
+ "daf": "49a",
+ "pageReading": "Lines 1-3: an objection from a teaching: non-priest, mourner, drunk, blemished, in receiving, carrying, tossing: invalid, also sitting and left hand; teyuvta (against Rav Sheshet, who on 48b allowed the left hand; Rashi 4). Lines 3-10: but Rav Sheshet himself raised it: he had Rav Chisda's interpreter ask about carrying by a non-priest, Rav Chisda said valid from a verse, and Rav Sheshet objected from this teaching. Line 10: the Gemara answers that he objected after he heard it. Lines 11-12: Rav Chisda cited a verse; answer: they acted as a bench. Lines 12-15: Rav Pappa: another scooped and put it in his hands; 'his full handfuls' is met, 'he shall take and bring' is not; teiku. Lines 15-17: R. Yehoshua ben Levi: scooped and died, may another enter with it; R. Chanina: see the question of the early ones. Lines 17-32: who was older; cress on Shabbat, grinding it, danger and whether it heals; R. Chanina expert in cures; white mule wound; red mules with white leg tops. Lines 32-34: R. Chanina was older; their question is like that of the early ones. Lines 34-37: two statements of R. Chanina as objection. Lines 38-40: he spoke by R. Yehoshua ben Levi's view. Lines 41-43: Rav Pappa: if there is a second scooping another may enter, if not it is a question. Lines 43-45: Rav Huna son of Rav Yehoshua: the reverse for the first case. Lines 46-48: is there a second scooping; proof from 'this was its measure' turned aside; a second 'come and hear' opens. Line 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וכן שמאל פסול תיובתא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The page only calls the teaching a refutation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בתר דשמעה הדר אותבה"
+   },
+   "problem": "The answer is the Gemara's own explanation about Rav Sheshet, in the third person. Rav Sheshet does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "what Rav Sheshet had ruled invalid was the left hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "והיכי טעי למיפשט דכשרה בשמאל"
+   },
+   "problem": "Rashi says Rav Sheshet ruled the left hand valid (kesherah). The correction says the opposite and contradicts the rest of the topic.",
+   "fix": "Rashi says that what Rav Sheshet had ruled valid was the left hand."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "two phrases of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מלא חפניו בעינן"
+   },
+   "problem": "'His full handfuls', 'and he shall take' and 'and he shall bring' are words of the Torah verse (Leviticus 16:12), not of the Mishnah. The topic's own hint says 'words of the verse'.",
+   "fix": "Rav Pappa sets two phrases of the verse against each other."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Pappa's question turns on which words are required here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ליכא תיקו"
+   },
+   "problem": "The topic ends in teiku, so there is no ruling or conclusion for the halacha to follow. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "by his own three statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ואמר רבי חנינא קטורת שחפנה"
+   },
+   "problem": "The Gemara brings two statements of R. Chanina here: 'with a bull and not with its blood', and incense scooped before the slaughter. There is no third.",
+   "fix": "by his own two statements"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "והא קא חזינן דחיי אימא וחיית"
+   },
+   "problem": "This exchange about the mules is the anonymous Gemara. Rav Pappa first speaks in this topic on line 41.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 English of another line",
+   "quote": "the elder, since he called him 'Rabbi,' for he said, 'to me",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "וכן יושב. דבעי לעמוד לשרת"
+   },
+   "problem": "The English is not a translation of this line. The Hebrew cites Zevachim chapter 2 and explains 'and so too sitting'. The English belongs to Rashi 27.",
+   "fix": "in the second chapter of tractate Zevachim (16a). 'And so too one who is sitting' - since he must stand to serve (Deuteronomy 18). 'But was it not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 English of another line",
+   "quote": "in the second chapter of tractate Zevachim (16a). 'And so too one who is sitting' - since he must stand to serve (Deuteronomy 18). 'But was it not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "הוה קשיש מדקרי ליה רבי"
+   },
+   "problem": "The English is not a translation of this line, which says he was not the elder, since he called him 'Rabbi'. The English belongs to Rashi 2.",
+   "fix": "the elder, since he called him 'Rabbi,' for he said, 'to me"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 English of another line",
+   "quote": "as well, it is impossible that he did not slaughter his own bull first,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אמלא חפניו קאי: מהו שיכנס אחר"
+   },
+   "problem": "The Hebrew says that 'he shall take' refers to 'his full handfuls', then opens the next comment. Nothing here is about slaughtering a bull. The English belongs to Rashi 47.",
+   "fix": "refers to 'his full handfuls.' 'What is the law that another may enter'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 English of another line",
+   "quote": "refers to 'his full handfuls.' 'What is the law that another may enter'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "נמי אי אפשר שלא שחט פרו תחילה"
+   },
+   "problem": "The Hebrew says that here too he must have slaughtered his bull first. The English belongs to Rashi 16.",
+   "fix": "as well, it is impossible that he did not slaughter his own bull first,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 reversed word",
+   "quote": "Rabbi Chanina forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "התיר רבי חנינא"
+   },
+   "problem": "The Hebrew says R. Chanina permitted. The English says the opposite.",
+   "fix": "Rabbi Chanina permitted' - and it was not the way of"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "Rather, Rabbi Yehoshua ben Levi’s",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-049a-l22",
+    "quote": "לִשְׁחוֹק וְלִשְׁתּוֹת שַׁחֲלַיִים"
+   },
+   "problem": "Bold marks translated words, but the Hebrew after 'Rather' names no one. The person meant is right in context.",
+   "fix": "Take the name out of the bold: <b>Rather,</b> Rabbi Yehoshua ben Levi's question was",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-049a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "it is <b>disqualified.</b> This statement proves that carrying cannot be performed by a non-priest.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-049a-l08",
+    "quote": "וְכֵן שְׂמֹאל — פָּסוּל"
+   },
+   "problem": "The Hebrew repeats 'and likewise sitting, and likewise the left hand, is disqualified', but the English leaves these words out.",
+   "fix": "Add: <b>And likewise</b> if he was <b>sitting, and likewise</b> with his <b>left</b> hand, it is <b>disqualified.</b>"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 388,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: no print image in the packet",
+  "Verse citations were checked from memory, since no Bible text is in the packet"
+ ]
+}

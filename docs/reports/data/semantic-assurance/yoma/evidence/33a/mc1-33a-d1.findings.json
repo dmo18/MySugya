@@ -1,0 +1,1018 @@
+{
+ "reviewId": "mc1-33a-d1",
+ "daf": "33a",
+ "pageReading": "Lines 1-3: end of Reish Lakish's statement from the previous amud: therefore we learned a majority of one organ in a bird and of two in an animal. If there is not even a rabbinic invalidation, why finish the cut? It is a mitzva to finish (Rashi: to bring out the blood well).\nLines 3-17: Abaye arranges the order in the name of the tradition and following Abba Shaul: large arrangement, second arrangement for incense, two logs, inner altar ash removal, five lamps, blood of the tamid, two lamps, incense, limbs, meal-offering, griddle-cakes, libations, additional offerings, vessels, afternoon tamid. Source for the last: upon it complete all the offerings.\nLines 17-27: large before second. Baraita: two verses for two arrangements. Reverse them? The large has greater atonement. The second has coals taken inside? Even so, greater atonement wins; or, if wood is lacking for the second, one brings from the large.\nLines 27-32: second before the two logs: upon it and not upon its counterpart, so the counterpart is already there; upon it is written twice.\nLines 32-40: two logs before inner altar ash removal: both have in the morning in the morning, but a facilitator takes precedence. The logs go to the large arrangement? Rabbi Yirmeya: the category of wood. Ravina: having begun the arrangement he finishes. Rav Ashi: if wood is lacking for the second one brings from the large.\nLines 41-44: inner altar before the five lamps. Why? Abaye: a tradition, the reason I do not know. Rava: as Reish Lakish said, one does not pass over mitzvot. Line 45 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the most complete statement of the Temple morning service sequence in the Talmud.",
+   "problem": "Nothing on the page compares this list with any other in the Talmud.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אביי מסדר מערכה משמיה דגמרא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the most comprehensive listing of Temple morning service order in the Talmud",
+   "problem": "The page makes no such comparison. It also says each step is justified, while Abaye says he does not know the reason for one of them.",
+   "fix": "What order did Abaye give for the daily Temple services, and which steps does the Gemara explain?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אביי מסדר מערכה משמיה דגמרא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 added fact",
+   "quote": "maintained at all times",
+   "problem": "The page does not say that the arrangement is maintained at all times, and there are two arrangements here, not one pile.",
+   "fix": "Arrangement; a wood pile on the outer altar. The page lists a large one and a second one for incense coals.",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of order",
+   "quote": "two after incense",
+   "problem": "The page says the two lamps are tended before the incense, not after it.",
+   "fix": "five lamps were tended before the blood of the daily offering, two after it and before the incense.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והטבת שתי נרות קודם לקטורת"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 same-screen contradiction",
+   "quote": "majority of one organ (trachea) in a bird",
+   "problem": "The Mishnah says a majority of one, without naming which. The gloss makes it the trachea only, against the topic's own quiz answer (either one organ).",
+   "fix": "majority of one organ (either one) in a bird",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "רוב אחד בעוף"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The lines say nothing about doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לכך שנינו רוב אחד בעוף ורוב שנים בבהמה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later ruling not on the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The Rambam is not mentioned on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לכך שנינו רוב אחד בעוף ורוב שנים בבהמה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later ruling not on the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The Rambam is not mentioned on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לכך שנינו רוב אחד בעוף ורוב שנים בבהמה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "a bird's shechita is invalid with a majority cut through just one of its two organs",
+   "problem": "A majority of one organ is enough in a bird, so the slaughter is valid, not invalid.",
+   "fix": "a bird's shechita is valid with a majority cut through just one of its two organs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "רוב אחד בעוף"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "P15 / secondary detail",
+   "quote": "The Gemara closes the discussion by distinguishing the two cases",
+   "problem": "Therefore we learned is the end of the statement of Reish Lakish begun on 32b, but no field names him, and the topic credits the Gemara. The hint is also not a question.",
+   "fix": "Name the speaker as Reish Lakish (continued from 32b) and write the hint as a question.",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "Conclusion of the rov simanim discussion",
+   "problem": "The question and answer that fill lines 2 and 3 are missing: if there is not even a rabbinic invalidation, why finish the cut? It is a mitzva to finish (Rashi: to bring out the blood well).",
+   "fix": "Add a question step and an answer step: finishing is not needed for validity, but it is a mitzva.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 source not named",
+   "quote": "Beast shechita requires majority of both organs; bird shechita requires majority of one.",
+   "problem": "The ruling is right but is not named as the ruling of the Mishnah quoted here.",
+   "fix": "The Mishnah quoted here: a majority of one organ in a bird and a majority of two in an animal."
+  },
+  {
+   "id": "F13",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "1-1 and 3-41",
+   "problem": "Topic 1 has words on lines 1 to 3 and declares only line 1, so line 2 belongs to no topic. Topic 2 runs through line 44 and declares 41. The segments begin inside the ranges.",
+   "fix": "Topic 1: lines 1 to 3. Topic 2: lines 3 to 44."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags",
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "rov simanim ... Temple service sequence",
+   "problem": "Tags are display labels, not lowercase hyphenated slugs.",
+   "fix": "rov-simanim, temple-service-sequence, and so on."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three logs ... Second arrangement precedes three logs ... the three sustaining logs ... The three logs must be placed ... 'three log' obligation ... three-log placement ... place three logs on the altar fire",
+   "problem": "The page speaks of two logs throughout. The label of step 7 (Two logs) also contradicts these fields.",
+   "fix": "two logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "וסידור שני גזירי עצים"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three remaining lamp ashes ... Inner altar ash before remaining three lamps ... the remaining three menorah lamps ... three lamps cleaned only after the inner altar ... three are cleaned only after the inner altar ash removal ... the remaining three are cleaned",
+   "problem": "Two lamps remain after the five, not three. Five and three would make eight lamps.",
+   "fix": "two remaining lamps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "קודם להטבת שתי נרות והטבת שתי נרות קודם לקטורת"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a precedence relationship between three specific tasks",
+   "problem": "Each precedence statement on the page relates two tasks, one before the other, not three.",
+   "fix": "a precedence relationship between two specific tasks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מערכה גדולה קודמת למערכה שניה של קטורת"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order",
+   "quote": "incense - three logs - inner altar ash removal - three remaining lamp ashes",
+   "problem": "The logs and the inner altar come before the five lamps, and the last lamps come before the incense. The field puts all of them after the incense.",
+   "fix": "large arrangement - second arrangement for incense - two logs - inner altar ash removal - five lamps - blood of the tamid - two lamps - incense - limbs - meal-offering - griddle-cakes - libations - additional offerings - vessels of frankincense - afternoon tamid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     12
+    ],
+    "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי ודישון מזבח הפנימי קודם להטבת חמש נרות והטבת חמש נרות קודם לדם התמיד ודם התמיד קודם להטבת שתי נרות והטבת שתי נרות קודם לקטורת"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order",
+   "quote": "5 Lamps - Tamid slaughter/blood - Inner altar ash - 2 logs - 2 Lamps ... Lamps (5), Tamid, Inner altar, Incense",
+   "problem": "The two logs and then the inner altar ash removal come before the five lamps and the tamid, not after them.",
+   "fix": "Wood (large) - Wood (incense) - 2 logs - Inner altar ash - 5 lamps - Tamid blood - 2 lamps - Incense - Limbs - Meal-offering - Griddle-cakes - Libations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     10
+    ],
+    "quote": "וסידור שני גזירי עצים קודם לדישון מזבח הפנימי ודישון מזבח הפנימי קודם להטבת חמש נרות והטבת חמש נרות קודם לדם התמיד"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading order",
+   "quote": "Step 2: Five-lamp ash removal before tamid ... Steps 3-4: Tamid, then libations before musaf",
+   "problem": "The step numbers present the five lamps as second and libations as next after the tamid. In the list three items stand between the large arrangement and the five lamps, and two lamps, incense, limbs, meal-offering and griddle-cakes stand between the blood and the libations.",
+   "fix": "Drop the step numbers or follow the order of the list.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "מערכה גדולה קודמת למערכה שניה של קטורת מערכה שניה של קטורת קודמת לסידור שני גזירי עצים וסידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].finalRuling",
+    "sugyot[1].misconceptions[0].correction",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "Each item's precedence is derived from scripture or logic ... every item's position is derived from textual analysis ... Each stage has its biblical anchor ... the order is derived rather than assumed ... reconstructed entirely from a handful of textual cues ... each step with its biblical or logical source ... precise biblically-derived sequence ... deriving from scripture or logic",
+   "problem": "Abaye gives the order as a tradition and says of one step that he has the tradition but knows no reason. Other steps are explained by reasoning (greater atonement, facilitator), and the derivations are the Gemara's, not Abaye's.",
+   "fix": "Abaye reports the order by tradition, following Abba Shaul; the Gemara then looks for a verse or a reason for several steps, and for one of them Abaye knows only the tradition.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר אביי גמרא גמירנא סברא לא ידענא"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "It is easy to read Abaye's sequence as simply a traditional or practical ordering, when in fact nearly every step's position is defended with a specific textual derivation",
+   "problem": "The field calls it a mistake to read the order as traditional, but the page introduces it as arranged in the name of the tradition.",
+   "fix": "It is easy to think Abaye derived the order himself; he reports it as a tradition following Abba Shaul, and the Gemara then asks for sources.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing in this topic speaks of doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong argument",
+   "quote": "most notably the doubled phrase 'in the morning, in the morning,' which he reads as teaching that one task must precede another ... the doubled phrase teaches that one 'morning' applies to the wood arrangement and one to the lamp ash removal, establishing their sequence ... establishes the order of wood arrangement vs lamp ash removal",
+   "problem": "The doubled phrase is written of both the two logs and the inner altar, so it does not decide the order. The order is decided because a facilitator comes first.",
+   "fix": "The doubled phrase is written of both the two logs and the inner altar ash removal; even so the logs come first, because what facilitates takes precedence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אע\"ג דהכא כתיב בבקר בבקר והכא כתיב בבקר בבקר אפי' הכי מכשיר עדיף"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Yoma.33a.5",
+   "problem": "The step is about the doubled morning, which stands on lines 33 and 34 (Yoma.33a.10). The link goes to the baraita about the two arrangements (lines 17 to 22).",
+   "fix": "Yoma.33a.10",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דהכא כתיב בבקר בבקר והכא כתיב בבקר בבקר"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "it must be burning before anything can be offered",
+   "problem": "The page gives no such reason. It gives greater atonement, and that wood for the second may be taken from the large one.",
+   "fix": "The large wood arrangement comes before the second arrangement, for incense.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מערכה גדולה קודמת למערכה שניה של קטורת"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong argument",
+   "quote": "apply to lamps first, then wood? No - the second arrangement (for ketoret) takes precedence over reversing the lamp order.",
+   "problem": "The objection is to reverse the large and the second arrangements, not lamps and wood. The answer is that the large one takes precedence, because its atonement is greater.",
+   "fix": "Perhaps reverse the large and second arrangements? No: the large one takes precedence, since its atonement is greater, and if wood is lacking for the second, one brings from the large.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואיפוך אנא מסתברא מערכה גדולה עדיפא שכן כפרתה מרובה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "the Mishnah's doubled phrase",
+   "problem": "The doubled phrase is a verse of the Torah, not of the Mishnah.",
+   "fix": "the verse's doubled phrase",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "דכתיב ובער עליה הכהן עצים בבקר בבקר"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Yoma.33a.7",
+   "problem": "The rule stands on lines 27 and 28 (Yoma.33a.8). The link goes to the argument over which arrangement comes first.",
+   "fix": "Yoma.33a.8",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מערכה שניה של קטורת קודמת לסידור שני גזירי עצים"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[6].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Yoma.33a.9",
+   "problem": "The rule begins in Yoma.33a.10. The link goes to the exchange about the word upon it.",
+   "fix": "Yoma.33a.10",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "סידור שני גזירי עצים קודם לדישון מזבח הפנימי"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[7].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Yoma.33a.10",
+   "problem": "Rabbi Yirmeya speaks in Yoma.33a.11, not in Yoma.33a.10.",
+   "fix": "Yoma.33a.11",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רבי ירמיה שום עצים"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[8].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Yoma.33a.11",
+   "problem": "The rule about the inner altar and the lamps stands in Yoma.33a.12.",
+   "fix": "Yoma.33a.12",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong meaning of a statement",
+   "quote": "even logs that do not actually burn still count for the ... Even logs that do not actually burn still fulfill the obligation",
+   "problem": "Rabbi Yirmeya answers how the two logs, which go to the large arrangement, count as a facilitator of the incense: they are in the category of wood. He says nothing of logs that do not burn or of fulfilling an obligation.",
+   "fix": "The two logs go to the large arrangement, but they belong to the category of wood, and wood facilitates the incense, so they come first.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "אף על גב דהני לאו לקטורת אזלי שם עצים מכשירי קטורת הן"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong object",
+   "quote": "Ash removal from the inner altar precedes ash removal from the remaining ... Inner altar ash before remaining",
+   "problem": "The page says the inner altar comes before the five lamps, not before the remaining lamps.",
+   "fix": "Ash removal from the inner altar precedes the tending of the five lamps.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong order",
+   "quote": "are cleaned only after the inner altar ash removal",
+   "problem": "The inner altar ash removal comes before the five lamps too. What separates the last lamps from the five is the blood of the daily offering.",
+   "fix": "Five are tended before the blood of the daily offering, and the remaining two after it, before the incense.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות והטבת חמש נרות קודם לדם התמיד ודם התמיד קודם להטבת שתי נרות"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].argumentFlow[9].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong question put in the Gemara's mouth",
+   "quote": "The Gemara asks: why are five lamps cleaned before the tamid ... why not all seven at once? ... Why split lamp cleaning 5+2?",
+   "problem": "The Gemara asks why the inner altar precedes the five lamps. It does not ask here why the lamps are split.",
+   "fix": "The Gemara asks why the inner altar ash removal comes before the five lamps. Abaye: a tradition whose reason he does not know. Rava: as Reish Lakish said, one does not pass over mitzvot.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "ודישון מזבח הפנימי קודם להטבת חמש נרות מאי טעמא אמר אביי גמרא גמירנא"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "Why split lamp cleaning 5+2?",
+   "problem": "The flow leaves out Abaye's answer, Rava's answer from Reish Lakish, the answers of Ravina and Rav Ashi, the double upon it, the greater atonement argument and the source for the afternoon offering coming last. Several step ids also name lines where no segment begins.",
+   "fix": "Add these steps.",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail left out",
+   "quote": "the morning Temple service",
+   "problem": "The list runs to the additional offerings, the vessels of frankincense and the afternoon daily offering. The fields call it only a morning order and leave out that Abaye follows Abba Shaul.",
+   "fix": "the order of the daily services, following Abba Shaul, through the afternoon offering",
+   "doubt": true
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Abaye's sequence of the morning Temple service is the definitive ordering",
+   "problem": "The page does not call the order definitive. It says it follows one view, that of Abba Shaul, and the topic is an analysis of sources.",
+   "fix": "Leave empty, or state only: Abaye reports this order by tradition, according to Abba Shaul.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "takes precedence - what facilitates and prepares this",
+   "problem": "This is the English of Rashi 54. The line says that Reish Lakish holds the slaughter mishnah was taught to explain this one in the order of the day.",
+   "fix": "Reish Lakish says that it was to explain this one, of the order of the day, that the one about non-sacred slaughter was taught, learn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "דלפרושה הך דסדר יומא תנן לה דשחיטת חולין"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "Reish Lakish says that this mishnah of the order of the day is taught to explain it",
+   "problem": "This is the English meant for Rashi 2. The line explains that a facilitator takes precedence.",
+   "fix": "takes precedence - what facilitates and prepares this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "המכשיר ומתקן את הדבר"
+   }
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong sense",
+   "quote": "too has its 'keratzo' here meant as a majority of two",
+   "problem": "Rashi learns from the slaughter mishnah that keratzo here, of the tamid in Yoma, means a majority of two. The English makes keratzo a term about non-sacred slaughter.",
+   "fix": "from it that 'keratzo' here means with a majority of two.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שמע מינה קרצו דהכא ברוב שנים"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F43",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "the lamps he shall burn it' (Exodus 30) - meant",
+   "problem": "This is the English of Rashi 50. The line says the logs are set on the large arrangement and that all the reasons are explained.",
+   "fix": "the large arrangement; all these reasons he explains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "מערכה גדולה וכולהו טעמי מפרש"
+   }
+  },
+  {
+   "id": "F44",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "the large arrangement; all these reasons he explains",
+   "problem": "This is the English of Rashi 19. The line quotes the verse about the lamps and the incense.",
+   "fix": "the lamps he shall burn it' (Exodus 30) - meant",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "הנרות יקטירנה"
+   }
+  },
+  {
+   "id": "F45",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "Its atonement is great - since upon it they burn",
+   "problem": "This is the English of Rashi 42. The line says that the second arrangement is on the outer altar and coals are brought in from there.",
+   "fix": "that it must be on the outer altar, and from there they bring in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "שתהא על מזבח החיצון ומשם יכניסו"
+   }
+  },
+  {
+   "id": "F46",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "that it must be on the outer altar, and from there they bring in",
+   "problem": "This is the English of Rashi 38. The line explains why the atonement of the large arrangement is great.",
+   "fix": "Its atonement is great - since upon it they burn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "כפרתה מרובה שעליה מקטירים"
+   }
+  },
+  {
+   "id": "F47",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[33].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong sense",
+   "quote": "the afternoon offering did he teach about the daily-offering of the",
+   "problem": "Rashi has two clauses: all offerings are completed after the morning one and not after the afternoon one; this teaches that the afternoon offering is last. The English runs the negative into the second clause, so it denies what Rashi concludes.",
+   "fix": "and not after that of the afternoon; this teaches about the daily-offering of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ולא על שבין הערבים למד על תמיד של בין הערבים שהוא אחרון"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F48",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "But since",
+   "problem": "The catchword begins the next amud's sentence about entering the Sanctuary, where the word means and when. But since is the sense of a different phrase, on line 2 of this amud.",
+   "fix": "Catchword: 'And when'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "וכי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F49",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "since the whole",
+   "problem": "The word means of the whole session: Rashi defines the tradition as that of the whole study hall. Since leaves a clause with no verb.",
+   "fix": "of the whole"
+  },
+  {
+   "id": "F50",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en",
+    "rashi[41].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "the incense arrangement's own place ... since it refers to 'kept burning all night.'",
+   "problem": "Rashi says to advance the incense arrangement while the verse stays in its order, since it speaks of the burning of the offering all night. The English adds own place and puts kept burning in a quotation the line does not have.",
+   "fix": "the incense arrangement; and the verse / stays in its order, since it speaks of burning all night.",
+   "doubt": true
+  },
+  {
+   "id": "F51",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "it says 'and he shall arrange upon it wood,' meaning two logs",
+   "problem": "The verse says he shall arrange the burnt-offering upon it; the word wood belongs to the next explanation (wood: two logs). The English makes one verse of both.",
+   "fix": "it says 'and he shall arrange upon it.' 'Wood' - two logs.",
+   "doubt": true
+  },
+  {
+   "id": "F52",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-033a-l22].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss against Rashi",
+   "quote": "say that the first verse refers to the arrangement of wood for the incense, and the second verse refers to the large arrangement of wood",
+   "problem": "Rashi says the reversal is only of which arrangement comes first; the verses keep their meaning, since the first speaks of burning all night. The gloss has the verses change meaning.",
+   "fix": "And perhaps I should reverse them and put the arrangement for the incense first.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "להקדים מערכה של קטורת א] [וקרא] כסידורה דהא בהקטר כל הלילה קאי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 145,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The content of topics named in relatedSugyot, which are on other amudim.",
+  "The Hebrew letters against a printed Vilna.",
+  "Verses were compared from memory, since no Bible text is in the packet."
+ ]
+}

@@ -1,26 +1,36 @@
 {
  "daf": "32a",
  "canonicalRef": "Yoma 32a",
- "summary": "The Gemara asks how R. Meir arrives at exactly five immersions and ten sanctifications. Then an extensive discussion presents multiple tannaitic and amoraic derivations for the five immersions: Rav Hisda's tradition, Rabbi Yehuda's biblical derivation, Rabbi Yehuda HaNasi's alternative, Rabbi Elazar son of Rabbi Shimon's kal vachomer. Each Sage derives the same five-immersion rule from different biblical sources.",
+ "summary": "The amud opens on the count of ten sanctifications and objects that according to the Rabbis there are only nine. They answer that the last one is done when he removes the sacred garments and puts on ordinary ones. A baraita then explains that in 'And Aaron shall come into the Tent of Meeting' he comes only to take out the ladle and the fire-pan, and that the whole passage is stated in order except for this verse. Rav Chisda gives the reason: there is a tradition of five immersions and ten sanctifications, and in the written order there would be only three immersions and six sanctifications. R. Yehuda and Rabbi each learn from a verse that whoever changes from one service to another requires immersion, and the five services are listed with their garments. That each immersion requires two sanctifications is learned from 'and he shall remove and wash, and wash and put on'. R. Elazar son of R. Shimon learns sanctification by a kal vachomer, and from 'which he put on' that removing requires it as donning does. R. Yehuda's derivation is then stated again, and the Gemara notes that it gives immersion for a change from white garments to golden ones and asks for the source for a change from golden to white. The question is still open at the foot of the amud.",
  "review": {
   "status": "enriched",
   "version": "10.63"
  },
  "glossary": [
   {
-   "he": "קַל וָחֹמֶר",
+   "he": "קִידּוּשׁ",
+   "translit": "kiddush",
+   "en": "Sanctification of the hands and feet. The amud speaks of ten of them for the High Priest on this day."
+  },
+  {
+   "he": "גְּמִירִי",
+   "translit": "gemiri",
+   "en": "We have it as a tradition; Rav Chisda's word for the five immersions and ten sanctifications. Rashi: a halakha given to Moses at Sinai."
+  },
+  {
+   "he": "כַּף וּמַחְתָּה",
+   "translit": "kaf umachta",
+   "en": "The ladle and the fire-pan. The baraita says Aaron comes into the Tent of Meeting only to take them out; it is done in white garments."
+  },
+  {
+   "he": "קַל וָחוֹמֶר",
    "translit": "kal vachomer",
-   "en": "A fortiori inference; if X is true in a less severe case, it must be true in a more severe one."
+   "en": "An a fortiori argument. R. Elazar son of R. Shimon: where immersion is not required sanctification is required, so where immersion is required, surely sanctification is required."
   },
   {
-   "he": "גְּזֵרָה שָׁוָה",
-   "translit": "gezera shava",
-   "en": "Verbal analogy; a biblical derivation based on shared language between two passages."
-  },
-  {
-   "he": "סָנְהֶדְרִין",
-   "translit": "Sanhedrin",
-   "en": "The high court; here mentioned because ordinary courts required immersion before entry."
+   "he": "לְהַקִּישׁ",
+   "translit": "lehakish",
+   "en": "To compare one thing to another. 'Which he put on' comes to compare removing garments to donning them: as donning requires sanctification, so does removing."
   }
  ],
  "rashiTranslations": [
@@ -472,7 +482,7 @@
    "id": "yoma-032a-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 1
+    "endVilnaLine": 3
    },
    "lines": [
     {
@@ -484,46 +494,78 @@
     "Yoma.32a.1"
    ],
    "display": {
-    "whats": "How does R. Meir derive exactly ten sanctifications from five immersions?",
-    "hint": "Each immersion is bracketed by two sanctifications: one before undressing and one after dressing.",
-    "title": "Bracketing each change: how five immersions yield ten sanctifications"
+    "title": "Where the Rabbis find the tenth sanctification",
+    "whats": "The count is ten sanctifications, but according to the Rabbis there are only nine. Rashi: the first immersion is one sanctification short. The Rabbis can answer: the last sanctification, when he removes the sacred garments and puts on ordinary garments, he does there. Rashi: this is when he has finished the whole day's service, and it is the tenth sanctification that was missing.",
+    "hint": "If the Rabbis are one sanctification short of ten, at what point in the day do they place the missing one?"
    },
    "learning": {
-    "ahaMoment": "The sanctification brackets each garment change: a closing sanctification at the end of one service, an opening sanctification at the start of the next. The immersion sits between them.",
-    "memoryAnchor": "Sanctify - undress - immerse - dress - sanctify. x5 = 10 sanctifications.",
-    "learnerQuestion": "Mechanically, where do the ten sanctifications fall relative to the five immersions?",
-    "coreTension": "The Mishna states the totals (five immersions, ten sanctifications) but does not by itself make clear how the sanctifications are distributed around each immersion.",
-    "coreMove": "The Gemara confirms that every one of the five immersions is bracketed by two sanctifications - one immediately before undressing for the change, and one immediately after dressing in the new garments - which is what produces the total of ten.",
+    "learnerQuestion": "How do the Rabbis reach ten sanctifications?",
+    "coreTension": "The count is ten sanctifications, yet according to the Rabbis there are nine. Rashi: ten are needed for five immersions, and the first immersion is one short.",
+    "coreMove": "The Rabbis answer that the last sanctification is done when he removes the sacred garments and puts on ordinary garments. Rashi explains their view: one sanctification is for removing garments and one is for donning them. According to R. Meir, Rashi adds, he does not sanctify at that point at all, since he is not coming to put on sacred garments.",
+    "resolution": "Answered on the page: the Rabbis place the last sanctification at the removal of the sacred garments for ordinary ones, which completes the ten.",
     "takeaway": {
-     "type": "derivation_principle",
-     "text": "A single repeated micro-structure (sanctify-undress-immerse-dress-sanctify), applied five times, accounts for the Mishna's full numerical totals - complex totals can rest on one simple repeated unit."
+     "type": "conceptual",
+     "text": "For the Rabbis the count of ten is complete once the last sanctification is included, the one done when he removes the sacred garments and puts on ordinary ones."
     },
-    "learningBlocker": "It's easy to picture the ten sanctifications as occurring all together or at fixed points in the day, rather than understanding that they are paired bookends around each individual immersion and garment change."
+    "ahaMoment": "The sanctification missing at the beginning turns up at the end. Rashi: the first immersion is one short, and the tenth is done when he has finished the whole day's service.",
+    "learningBlocker": "Learners stop at 'nine' and think the Rabbis hold a different total. The Rabbis' answer supplies the missing one: the last sanctification, done when he removes the sacred garments.",
+    "memoryAnchor": "Nine for the Rabbis? The last one: sacred garments off, ordinary garments on."
    },
    "argumentFlow": [
     {
      "id": "yoma-032a-l01",
-     "type": "premise",
-     "label": "R. Meir's ten sanctification count",
-     "text": "According to R. Meir, each of the five immersions is paired with two sanctifications (before and after the garment change), giving ten total.",
+     "type": "objection",
+     "label": "For the Rabbis there are only nine",
+     "text": "The amud opens on 'ten sanctifications' (Rashi: for five immersions) and objects: but according to the Rabbis there are nine! Rashi: the first immersion is one sanctification short.",
      "sourceRefs": [
-      "Yoma.32a.1"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l01",
+       "vilnaLine": 1
+      }
+     ]
+    },
+    {
+     "id": "yoma-032a-l02",
+     "type": "answer",
+     "label": "The Rabbis: the last one is when he removes the sacred garments",
+     "text": "The Rabbis can say to you: the last sanctification, when he removes the sacred garments and puts on ordinary garments, he does there. Rashi: he does it when he comes to remove the sacred garments, because they hold that one sanctification is for removing and one for donning; according to R. Meir he does not sanctify then, since he is not coming to put on sacred garments.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l01",
+       "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l01",
+       "vilnaLine": 3
+      }
      ]
     }
    ],
    "topicTags": [
-    "ten sanctifications",
-    "five immersions",
-    "R. Meir",
-    "garment change sequence",
-    "Yom Kippur"
+    "ten-sanctifications",
+    "kiddush-yadayim-veraglayim",
+    "rabbanan",
+    "removing-sacred-garments",
+    "yom-kippur"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "R. Meir requires ten separate immersions.",
-     "correction": "He requires five immersions with two sanctifications each = ten sanctifications."
+     "misconception": "According to the Rabbis there are only nine sanctifications in all.",
+     "correction": "Nine is the objection. The Rabbis answer that the last sanctification is done when he removes the sacred garments and puts on ordinary ones; Rashi calls it the tenth that was missing."
+    },
+    {
+     "misconception": "All agree that he sanctifies when he takes off the sacred garments at the end of the day.",
+     "correction": "Rashi: according to R. Meir he does not sanctify at that point at all, since he is not coming to put on sacred garments."
     }
    ],
    "relatedSugyot": [
@@ -534,24 +576,52 @@
    ],
    "visualizableElements": [
     {
-     "item": "Sanctify - undress - immerse - dress - sanctify: five cycles = ten sanctifications",
+     "item": "A row of ten places for the sanctifications: the first immersion is one short (Rashi), and the tenth is filled at the end, when he removes the sacred garments and puts on ordinary ones",
      "type": "sequence",
-     "label": "Immersion-sanctification cycle"
+     "label": "The Rabbis' tenth sanctification"
     }
    ],
    "quizSeeds": [
     {
-     "question": "How does R. Meir arrive at exactly ten sanctifications from five immersions?",
-     "answer": "Each of the five immersions requires two sanctifications: one before undressing (closing the previous service) and one after dressing (opening the next service). Five times two equals ten."
+     "question": "What is the difficulty for the Rabbis, and how do they answer it?",
+     "answer": "According to them there seem to be only nine sanctifications rather than ten. They answer that the last sanctification is done when he removes the sacred garments and puts on ordinary garments.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l01",
+       "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l01",
+       "vilnaLine": 2
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l01",
+       "vilnaLine": 3
+      }
+     ]
+    },
+    {
+     "question": "According to Rashi, why does R. Meir not count a sanctification at that last change of garments?",
+     "answer": "Because he is not coming to put on sacred garments, so he does not sanctify then at all.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l01",
+       "vilnaLine": 3
+      }
+     ]
     }
    ],
-   "finalRuling": "Ten sanctifications from five immersions: two per garment-change cycle.",
+   "finalRuling": "",
    "difficulty": "intro",
    "alternateAngles": [],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "five immersions",
-    "kiddush yadayim veraglayim"
+    "Background from 31b: a baraita says that after the linen sheet is spread between him and the people, the High Priest removes his garments, goes down and immerses, comes up and dries himself, puts on golden garments and sanctifies his hands and feet. R. Meir says he also sanctifies his hands and feet after removing his garments, before he goes down to immerse.",
+    "Background from 31b: the sentence that ends at the top of 32a begins there: 'It is well for R. Meir, that is how you find ten'."
    ]
   },
   {
@@ -559,7 +629,7 @@
    "id": "yoma-032a-s02",
    "lineRange": {
     "startVilnaLine": 3,
-    "endVilnaLine": 37
+    "endVilnaLine": 43
    },
    "lines": [
     {
@@ -611,126 +681,394 @@
     "Yoma.32a.10"
    ],
    "display": {
-    "whats": "Multiple sages offer different biblical derivations for the five immersions and ten sanctifications. Rav Hisda presents the tradition, R. Yehuda derives from verses, R. Yehuda HaNasi offers an alternative, and R. Elazar son of R. Shimon uses a kal vachomer from ordinary courts.",
-    "hint": "When multiple sages derive the same rule from different sources, it reinforces the rule's validity even when any single derivation can be challenged.",
-    "title": "Four sages, four routes to the same five immersions"
+    "title": "Five immersions and ten sanctifications: the verse out of order and the sources",
+    "whats": "A baraita: 'And Aaron shall come into the Tent of Meeting' is only to take out the ladle and the fire-pan, and the whole passage is in order except for this verse. Rav Chisda gives the reason: the tradition is five immersions and ten sanctifications, and in the written order there would be only three and six. R. Yehuda learns from Leviticus 16:23-24, and Rabbi from Leviticus 16:4, that whoever changes from service to service requires immersion. The five services are listed, and two sanctifications for each immersion are learned from 'and he shall remove and wash, and wash and put on'. R. Elazar son of R. Shimon learns sanctification by a kal vachomer and from 'which he put on'. R. Yehuda's derivation is then stated again, and the Gemara asks: we have found immersion from white garments to golden ones; from golden to white, from where?",
+    "hint": "Which change of garments does R. Yehuda's verse cover, and which change is still left without a source at the foot of the amud?"
    },
    "learning": {
-    "ahaMoment": "The multiple independent derivations (tradition, verse derivation, kal vachomer) all converging on 'five immersions, ten sanctifications' demonstrates this as a firmly established rule - no single derivation is vulnerable to challenge because the others provide backup.",
-    "memoryAnchor": "Five derivations for five immersions: Rav Hisda (tradition), R. Yehuda (verses), R. Yehuda HaNasi (garment changes), R. Elazar son of R. Shimon (kal vachomer from Sanhedrin), and R. Yehuda's actual verse derivation.",
-    "learnerQuestion": "Is the rule of five immersions and ten sanctifications a received tradition, or can it be derived from the biblical text itself?",
-    "coreTension": "A rule this detailed and numerically specific needs some textual or traditional anchor; if it rested on only one fragile derivation, a single successful challenge could undermine it entirely.",
-    "coreMove": "The Gemara stacks several independent routes to the same conclusion - Rav Hisda's oral tradition, R. Yehuda's verse-based derivation, R. Yehuda HaNasi's count of garment changes in Leviticus 16, and R. Elazar son of R. Shimon's kal vachomer from an ordinary Sanhedrin member - so that the rule does not depend on any single line of reasoning surviving challenge.",
+    "learnerQuestion": "Why is the verse about Aaron's coming into the Tent of Meeting out of order, and from where are the five immersions and ten sanctifications learned?",
+    "coreTension": "In the order in which the verses are written there would be only three immersions and six sanctifications, but the tradition Rav Chisda cites is five and ten.",
+    "coreMove": "Rav Chisda uses the tradition to explain why the verse is out of order. R. Yehuda and Rabbi each derive from a verse that a change of service requires immersion; Rabbi adds from 'they are sacred garments' that all the garments are compared to one another. Two sanctifications for each immersion are learned from 'and he shall remove and wash, and wash and put on'. R. Elazar son of R. Shimon reaches sanctification by a kal vachomer; to the objection that this gives only one, he answers that 'which he put on' compares removing to donning. The Gemara then limits what R. Yehuda's verse shows: only a change from white to golden garments.",
+    "resolution": "Partly open on this amud: the reason for the verse's place is given, and the objection to the kal vachomer is answered, but the question from where immersion is learned for a change from golden to white garments is not answered here. It continues on the next amud.",
     "takeaway": {
-     "type": "logical_principle",
-     "text": "When the Gemara offers multiple independent derivations for the same rule, the redundancy itself is the point: even if one derivation is later challenged or rejected, the rule still stands on the others."
+     "type": "derivation_principle",
+     "text": "The statements do different work: Rav Chisda's tradition explains the order of the verses, R. Yehuda and Rabbi derive immersion at a change of service, and R. Elazar son of R. Shimon derives sanctification. At the foot of the amud the source for a change from golden to white garments is still being asked."
     },
-    "learningBlocker": "A learner can mistake the parade of derivations for the Gemara being indecisive about the source, when the multiplicity is actually a sign of how well-established and secure the underlying rule is."
+    "ahaMoment": "Moving one act changes the count. Rashi: when his ram and the people's ram come between the day's service and the taking out of the ladle and fire-pan, and the taking out comes between those rams and the afternoon daily offering, there are five.",
+    "learningBlocker": "Learners take the kal vachomer as a source for the immersions. It takes the immersions as given: because this is a place that requires immersion, it surely requires sanctification.",
+    "memoryAnchor": "In written order: three and six. By tradition: five and ten. Gold, white, gold, white, gold."
    },
    "argumentFlow": [
     {
      "id": "yoma-032a-l03",
-     "type": "question",
-     "label": "Baraita: verse about Aaron's entry",
-     "text": "A baraita analyzes the verse 'And Aaron shall come into the Tent of Meeting' to derive requirements for the High Priest's entry on Yom Kippur.",
+     "type": "explanation",
+     "label": "Baraita: he comes only to take out the ladle and fire-pan",
+     "text": "The Sages taught: 'And Aaron shall come into the Tent of Meeting', why does he come? He comes only to take out the ladle and the fire-pan, for the whole passage is stated in order except for this verse. Rashi: the verse should have been written after 'and he shall go out and perform his burnt-offering'.",
      "sourceRefs": [
-      "Yoma.32a.2"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l03",
+       "vilnaLine": 3
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l03",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l03",
+       "vilnaLine": 5
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l03",
+       "vilnaLine": 6
+      }
+     ]
+    },
+    {
+     "id": "yoma-032a-l07a",
+     "type": "question",
+     "label": "What is the reason?",
+     "text": "The Gemara asks: what is the reason? Rashi: why must he interrupt with his ram and the people's ram between the day's service and the taking out of the ladle and fire-pan?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l03",
+       "vilnaLine": 7
+      }
      ]
     },
     {
      "id": "yoma-032a-l07",
-     "type": "claim",
-     "label": "Rav Hisda: tradition",
-     "text": "Rav Hisda: the five immersions and ten sanctifications are an established oral tradition passed down from Sinai.",
+     "type": "answer",
+     "label": "Rav Chisda: a tradition of five and ten",
+     "text": "Rav Chisda: there is a tradition that the High Priest immerses five times and sanctifies ten times on that day, and if the verses are in order you find only three immersions and six sanctifications.",
      "sourceRefs": [
-      "Yoma.32a.3"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l07",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l07",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l07",
+       "vilnaLine": 9
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l07",
+       "vilnaLine": 10
+      }
      ]
     },
     {
      "id": "yoma-032a-l10",
-     "type": "proof",
-     "label": "R. Yehuda: three Leviticus passages",
-     "text": "Rabbi Yehuda derives the obligation from three passages in Leviticus, each establishing one or two of the immersions biblically.",
+     "type": "derivation",
+     "label": "R. Yehuda: from 'And Aaron shall come'",
+     "text": "It was taught: R. Yehuda said, from where are the five immersions and ten sanctifications of that day? The verse says 'And Aaron shall come into the Tent of Meeting and he shall remove the linen garments, and he shall wash his flesh in water in a holy place and put on his garments, and he shall go out and perform' (Leviticus 16:23-24). From this you learn that whoever changes from service to service requires immersion. Rashi: from an inner service to an outer one, and the same applies from outer to inner.",
      "sourceRefs": [
-      "Yoma.32a.4"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l10",
+       "vilnaLine": 10
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l10",
+       "vilnaLine": 11
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l10",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l10",
+       "vilnaLine": 13
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l10",
+       "vilnaLine": 14
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l10",
+       "vilnaLine": 15
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l10",
+       "vilnaLine": 16
+      }
      ]
     },
     {
-     "id": "yoma-032a-l14",
-     "type": "proof",
-     "label": "R. Yehuda HaNasi: five garment changes",
-     "text": "R. Yehuda HaNasi: Leviticus 16 describes five distinct garment-donning events, each requiring a prior immersion.",
+     "id": "yoma-032a-l16",
+     "type": "derivation",
+     "label": "Rabbi: from 'he shall wash his flesh and put them on'",
+     "text": "Rabbi (R. Yehuda HaNasi) said: from where are the five immersions and ten sanctifications of that day? As it is said, 'He shall wear a holy linen tunic... they are sacred garments, and he shall wash his flesh in water and put them on' (Leviticus 16:4). From this you learn that whoever changes from service to service requires immersion. Rashi: here he changes from the daily offering to begin the day's service, which is an inner service.",
      "sourceRefs": [
-      "Yoma.32a.5"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l16",
+       "vilnaLine": 16
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l16",
+       "vilnaLine": 18
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l16",
+       "vilnaLine": 21
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l16",
+       "vilnaLine": 22
+      }
      ]
     },
     {
-     "id": "yoma-032a-l18",
+     "id": "yoma-032a-l22",
+     "type": "derivation",
+     "label": "Rabbi: 'they are sacred garments' compares all the garments",
+     "text": "And it says 'they are sacred garments': all the garments are compared to one another.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l16",
+       "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l16",
+       "vilnaLine": 23
+      }
+     ]
+    },
+    {
+     "id": "yoma-032a-l24",
      "type": "premise",
-     "label": "Five services enumerated",
-     "text": "The five services are: morning tamid in gold, Yom Kippur inner service in white, musaf in gold, additional inner service in white, afternoon tamid in gold.",
+     "label": "The five services and their garments",
+     "text": "And they are five services: the morning daily offering in golden garments; the day's service in white garments; his ram and the people's ram in golden garments; the ladle and fire-pan in white garments; the afternoon daily offering in golden garments. Rashi: this fits both Rabbi and R. Yehuda.",
      "sourceRefs": [
-      "Yoma.32a.6"
-     ]
-    },
-    {
-     "id": "yoma-032a-l23",
-     "type": "question",
-     "label": "Source for two sanctifications per immersion",
-     "text": "The Gemara asks: what is the biblical source for requiring two sanctifications per immersion (not just one)?",
-     "sourceRefs": [
-      "Yoma.32a.7"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l24",
+       "vilnaLine": 24
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l24",
+       "vilnaLine": 25
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l24",
+       "vilnaLine": 26
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l24",
+       "vilnaLine": 27
+      }
      ]
     },
     {
      "id": "yoma-032a-l27",
-     "type": "proof",
-     "label": "R. Elazar son of R. Shimon: kal vachomer from Sanhedrin",
-     "text": "R. Elazar son of R. Shimon: if a Sanhedrin member (ordinary priest) required immersion before service, the High Priest on Yom Kippur certainly requires it.",
+     "type": "derivation",
+     "label": "Two sanctifications for each immersion",
+     "text": "And from where is it that each immersion requires two sanctifications? The verse says 'and he shall remove and wash', 'and wash and put on'. Rashi: Rabbi says this; 'and wash' stands between 'and he shall remove' and 'and put on', to give a washing to the removing and a washing to the donning.",
      "sourceRefs": [
-      "Yoma.32a.8"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l27",
+       "vilnaLine": 27
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l27",
+       "vilnaLine": 28
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l27",
+       "vilnaLine": 29
+      }
+     ]
+    },
+    {
+     "id": "yoma-032a-l29",
+     "type": "derivation",
+     "label": "R. Elazar son of R. Shimon: a kal vachomer for sanctification",
+     "text": "R. Elazar son of R. Shimon says: a kal vachomer. If in a place where immersion is not required sanctification is required, then in a place where immersion is required, is it not right that sanctification is required? Rashi: the first is one who comes to serve during the year, who needs no immersion by Torah law; the second is Yom Kippur, for every change of garments.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l29",
+       "vilnaLine": 29
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l29",
+       "vilnaLine": 30
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l29",
+       "vilnaLine": 31
+      }
      ]
     },
     {
      "id": "yoma-032a-l31",
      "type": "objection",
-     "label": "Kal vachomer can be refuted",
-     "text": "The inference can be challenged: Sanhedrin entry might have different stringency than High Priest's Yom Kippur inner service.",
+     "label": "Then only one sanctification",
+     "text": "If so, just as there one sanctification, so here one sanctification!",
      "sourceRefs": [
-      "Yoma.32a.9"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 32
+      }
+     ]
+    },
+    {
+     "id": "yoma-032a-l32",
+     "type": "answer",
+     "label": "'Which he put on' compares removing to donning",
+     "text": "The verse says 'And Aaron shall come into the Tent of Meeting and he shall remove the linen garments which he put on'. Why say 'which he put on'? Does a person remove anything but what he put on? Rather, it comes to compare removing to donning: as donning requires sanctification, so removing requires sanctification.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 32
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 34
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 35
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 36
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 37
+      }
      ]
     },
     {
      "id": "yoma-032a-l37",
-     "type": "proof",
-     "label": "R. Yehuda's actual verse derivation",
-     "text": "R. Yehuda derives from the garment-donning verse (Leviticus 16:4) that immersion must precede each garment donning.",
+     "type": "derivation",
+     "label": "R. Yehuda's derivation stated again",
+     "text": "R. Yehuda said: from where are the five immersions and ten sanctifications of that day? The verse says 'And Aaron shall come into the Tent of Meeting... and he shall wash his flesh in water in a holy place'. From this you learn that whoever changes from service to service requires immersion.",
      "sourceRefs": [
-      "Yoma.32a.10"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 37
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 38
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 39
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 40
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 41
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 42
+      }
+     ]
+    },
+    {
+     "id": "yoma-032a-l42",
+     "type": "question",
+     "label": "From golden to white, from where?",
+     "text": "The Gemara: we have found it for a change from white garments to golden garments; from golden garments to white garments, from where? The question is not answered on this amud; the discussion continues on the next amud.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 42
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 43
+      }
      ]
     }
    ],
    "topicTags": [
-    "five immersions",
-    "ten sanctifications",
-    "R. Yehuda",
-    "R. Yehuda HaNasi",
-    "R. Elazar ben R. Shimon",
-    "Rav Hisda",
-    "kal vachomer",
-    "biblical derivation",
-    "tradition (kabbalah)"
+    "five-immersions",
+    "ten-sanctifications",
+    "rav-chisda",
+    "rabbi-yehuda",
+    "rabbi-yehuda-hanasi",
+    "rabbi-elazar-son-of-rabbi-shimon",
+    "kal-vachomer",
+    "hekesh",
+    "ladle-and-fire-pan",
+    "golden-and-white-garments"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Only one derivation exists for the five immersions.",
-     "correction": "Multiple independent tannaitic and amoraic authorities provide different biblical sources for the same rule."
+     "misconception": "R. Elazar son of R. Shimon's kal vachomer proves that the High Priest must immerse.",
+     "correction": "It derives sanctification, not immersion: where immersion is not required sanctification is required, so where immersion is required sanctification surely is."
     },
     {
-     "misconception": "The kal vachomer from Sanhedrin is the primary source.",
-     "correction": "It is actually challenged; R. Yehuda's verse derivation is more central."
+     "misconception": "The objection 'here too one sanctification' refutes R. Elazar son of R. Shimon.",
+     "correction": "It is answered at once: 'which he put on' compares removing to donning, so removing requires sanctification just as donning does."
+    },
+    {
+     "misconception": "Rav Chisda learns the five immersions and ten sanctifications from the order of the verses.",
+     "correction": "He cites them as a tradition, and uses them to explain why the verse is out of order: in order there would be only three immersions and six sanctifications."
+    },
+    {
+     "misconception": "R. Yehuda's verse is accepted on this amud as covering every change of garments.",
+     "correction": "The Gemara says it has found only a change from white garments to golden ones, and asks from where a change from golden to white is learned. That is left open on this amud."
     }
    ],
    "relatedSugyot": [
@@ -739,42 +1077,152 @@
      "sugyaId": "yoma-031a-s02"
     },
     {
+     "daf": "32a",
+     "sugyaId": "yoma-032a-s01"
+    },
+    {
      "daf": "32b",
      "sugyaId": "yoma-032b-s01"
     }
    ],
    "visualizableElements": [
     {
-     "item": "Rav Hisda (tradition), R. Yehuda (verses), R. Yehuda HaNasi (garment changes), R. Elazar (kal vachomer) - all reaching the same conclusion",
-     "type": "relationship",
-     "label": "Four derivations for five immersions"
+     "item": "The five services in a row: morning daily offering (gold), the day's service (white), his ram and the people's ram (gold), ladle and fire-pan (white), afternoon daily offering (gold)",
+     "type": "sequence",
+     "label": "Five services and their garments"
     },
     {
-     "item": "Morning gold, inner white, musaf gold, additional white, afternoon gold",
-     "type": "sequence",
-     "label": "Five services requiring garment changes"
+     "item": "Two columns: the verses in written order give three immersions and six sanctifications; the tradition gives five and ten",
+     "type": "contrast",
+     "label": "Written order and tradition"
+    },
+    {
+     "item": "What each source gives: R. Yehuda (Leviticus 16:23-24) and Rabbi (Leviticus 16:4) immersion at a change of service; 'and he shall remove and wash, and wash and put on' two sanctifications for each immersion; R. Elazar son of R. Shimon (kal vachomer and 'which he put on') sanctification",
+     "type": "comparison",
+     "label": "Which source teaches what"
     }
    ],
    "quizSeeds": [
     {
-     "question": "What are two different ways the Gemara derives the five immersions and ten sanctifications of the High Priest on Yom Kippur?",
-     "answer": "Rav Hisda says it is an established oral tradition; Rabbi Yehuda HaNasi derives it from the five distinct garment-donning events described in Leviticus 16."
+     "question": "Why, according to Rav Chisda, is the verse 'And Aaron shall come' out of order?",
+     "answer": "Because the tradition is five immersions and ten sanctifications on that day, and in the written order you would find only three immersions and six sanctifications.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l07",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l07",
+       "vilnaLine": 8
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l07",
+       "vilnaLine": 9
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l07",
+       "vilnaLine": 10
+      }
+     ]
     },
     {
-     "question": "What kal vachomer does R. Elazar son of R. Shimon use to derive the immersion requirement?",
-     "answer": "If an ordinary Sanhedrin member required immersion before service, certainly the High Priest performing the unique Yom Kippur inner service requires immersion."
+     "question": "What are the five services, and in which garments is each done?",
+     "answer": "The morning daily offering in gold, the day's service in white, his ram and the people's ram in gold, the ladle and fire-pan in white, and the afternoon daily offering in gold.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l24",
+       "vilnaLine": 24
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l24",
+       "vilnaLine": 25
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l24",
+       "vilnaLine": 26
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l24",
+       "vilnaLine": 27
+      }
+     ]
+    },
+    {
+     "question": "What does R. Elazar son of R. Shimon's kal vachomer derive, and how is the objection to it answered?",
+     "answer": "It derives sanctification: if it is required where immersion is not, it is surely required where immersion is. To the objection that this gives only one sanctification, the answer is that 'which he put on' compares removing to donning, so removing too requires sanctification.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l29",
+       "vilnaLine": 29
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l29",
+       "vilnaLine": 30
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l29",
+       "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 32
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 34
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 35
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 36
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l31",
+       "vilnaLine": 37
+      }
+     ]
+    },
+    {
+     "question": "What is still being asked about R. Yehuda's derivation at the foot of the amud?",
+     "answer": "From where immersion is learned when he changes from golden garments to white garments; his verse was found to give only a change from white to golden.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 42
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-032a-l37",
+       "vilnaLine": 43
+      }
+     ]
     }
    ],
-   "finalRuling": "The five immersions and ten sanctifications are multiply derived: from tradition, from specific verses (Leviticus 16), from the five garment changes, and by kal vachomer from Sanhedrin entry requirements.",
+   "finalRuling": "",
    "difficulty": "advanced",
    "alternateAngles": [],
    "review": "reviewed",
-   "prerequisiteKnowledge": [
-    "five immersions",
-    "kal vachomer (a fortiori)",
-    "Leviticus 16",
-    "Sanhedrin entry requirements"
-   ]
+   "prerequisiteKnowledge": []
   }
  ]
 }

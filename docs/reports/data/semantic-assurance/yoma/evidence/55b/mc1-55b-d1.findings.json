@@ -1,0 +1,932 @@
+{
+ "reviewId": "mc1-55b-d1",
+ "daf": "55b",
+ "pageReading": "Lines 1-5 (continuing Abaye's exchange with Rav Yosef from 55a): Rabbi Yehuda does not accept writing; proof: he says there was only one stand, since two would be exchanged, and labelling them was not an answer for him. Lines 5-13: objection from thirteen inscribed horns (new shekels, old shekels, nests, young birds for burnt-offerings, wood, frankincense, gold for the kapporet, six for voluntary offerings), explained by Rabbi Yehuda, all the birds being burnt-offerings; so he does accept writing. Lines 13-15: Rav Dimi reports from the West: a decree because of a sin-offering whose owners died. Lines 15-17: are we concerned? A sin-offering sent from overseas is offered on the presumption that the owner is alive. Lines 17-18: rather, owners who certainly died. Lines 18-19: pick out four zuz, throw them in the water, and the rest are permitted? Rabbi Yehuda does not accept bereira. Lines 19-22: from where do we know this? If from the source on one who buys wine from Samaritans on Friday at nightfall, who says two log that I will separate are teruma; the citation is cut off. Line 23: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew (wrong number, reversed argument)",
+   "quote": "two stands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "The page states Rabbi Yehuda's view that there was only ONE stand, and says two were not made because they would be exchanged. The write-up says there were two stands and that having two prevents the confusion, the reverse of the argument. The two-stand view is not stated on this amud.",
+   "fix": "Rabbi Yehuda says there was only one stand. Two were not made because they could be exchanged, and he does not accept relying on a written label."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].display.hint",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi on these lines",
+   "quote": "He never holds both bowls simultaneously",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לא מנח האי עד דשקיל האי"
+   },
+   "problem": "Rashi says that with a single stand he does not set this basin down until he has picked up the other, so for a moment he does hold both. The write-up says he never holds both and sets one down before picking up the other, the opposite order.",
+   "fix": "With only one stand, he does not put down the one basin until he has taken up the other (Rashi), so the two are not exchanged."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Passover",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     10
+    ],
+    "quote": "שלש עשרה שופרות היו במקדש"
+   },
+   "problem": "No Passover registration parallel exists on this amud. Lines 5 to 13 are an objection from the thirteen inscribed collection horns in the Temple. (Rashi mentions Passover only as a date for withdrawing shekels from the chamber.)",
+   "fix": "Replace with the objection: the thirteen horns were inscribed, and the source is Rabbi Yehuda's, so he does accept writing."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: the page is presented as being about something else, and Rabbi Yehuda is never named",
+   "quote": "bowl",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     19
+    ],
+    "quote": "גזירה משום חטאת שמתו בעליה"
+   },
+   "problem": "The write-up presents the page as a bowl-handling procedure. The stand is only the proof (lines 1 to 5) that Rabbi Yehuda does not accept writing. The real subject is why he had no horns for obligatory bird offerings: the objection from the inscribed horns, Rav Dimi's report of a decree over a sin-offering whose owners died, the overseas sin-offering objection, the four zuz proposal, his rejection of bereira, and the opening of the Samaritan wine source. None of that appears, nor is Rabbi Yehuda credited.",
+   "fix": "Rewrite title, summary and fields around Rabbi Yehuda, writing, the inscribed horns, the sin-offering whose owners died, and bereira."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "service order",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "שעיר אחר פר בפנים ושל פר אחריה בהיכל"
+   },
+   "problem": "The order bull inside, goat inside, bull in the Heichal, goat in the Heichal is given on this page only by Rashi. The summary and the step credit it to the Gemara.",
+   "fix": "Credit Rashi, or replace the step with the Gemara's own move on those lines (certainly dead owner, four zuz, no bereira)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 misstates the reason on the page",
+   "quote": "two blood bowls in the Heichal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "תרי מאי טעמא לא משום דמחלפי"
+   },
+   "problem": "The Gemara asks why there were not two STANDS, and answers that they would be exchanged. The step and the quiz turn this into a problem of having two bowls, which the stand system then solves.",
+   "fix": "Why did Rabbi Yehuda not have two stands? Because they could be exchanged; and labels are no answer, since he does not accept writing."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "setting one down without a designated stand risks confusion or impurity ... set on the floor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "טעמא לא משום דמחלפי"
+   },
+   "problem": "Impurity and setting bowls on the floor are not mentioned in the Gemara or Rashi here. The only concern on the page is exchange.",
+   "fix": "Core tension: why not make two and label them? Core move: Rabbi Yehuda does not rely on writing, tested against the inscribed horns."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "it prevents the worst possible error on the holiest day. Physical arrangement serves spiritual integrity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   },
+   "problem": "The page says nothing about the worst possible error or spiritual integrity. The insight the lines yield is that Rabbi Yehuda does not rely on labels.",
+   "fix": "The single stand is used as evidence for a wider point: Rabbi Yehuda does not rely on writing to keep things apart."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "No ruling of the Rambam is on the page, in the Gemara or in Rashi.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "מקריבין אותה בחזקת שהוא קיים"
+   },
+   "problem": "The page states no such rule. It even cites a source that a sin-offering sent from overseas is offered on the presumption that the owner is alive, which does not treat the doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The two-stand system in the Heichal ensures the HP handles one blood bowl at a time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מנא לן אילימא מהא דתנן"
+   },
+   "problem": "No such ruling is stated on the topic's lines, and the discussion is still open at the foot of the amud. The bottom line is the write-up's own construction.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts the page",
+   "quote": "Knowing the Heichal contains stands for holding the bowls",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "Stands in the plural, given as plain background, conflicts with Rabbi Yehuda's single stand, which is this topic's starting point.",
+   "fix": "Knowing that the blood basins were set down on a stand in the Heichal; Rabbi Yehuda says there was only one.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-055b-l05",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מיתיבי שלש עשרה שופרות"
+   },
+   "problem": "The bowl-handling step links to the objection from the thirteen horns, which says nothing about bowls.",
+   "fix": "Link to yoma-055b-l01, or rewrite the step to the horns objection."
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-055b-l09",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תקלין חדתין אלו שקלים"
+   },
+   "problem": "The Passover step links to the explanation of the new and old shekels, which has no Passover parallel.",
+   "fix": "Rewrite the step to the explanation of the inscriptions and Rabbi Yehuda's statement."
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-055b-l17",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "אלא משום חטאת שמתו בעליה ודאי"
+   },
+   "problem": "The service-order step links to the lines on a sin-offering whose owner certainly died and the four zuz. The order rests on Rashi to yoma-055b-l01.",
+   "fix": "Rewrite the step to the content of lines 17 to 19."
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "and since there are sin-offerings among them, that money becomes the money of a sin-offering whose owner died,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אי עביד תרי מניח מזרק השעיר"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 45.",
+   "fix": "the writing. 'Because they get switched' - if he made two stands, he would set the goat's basin on one and"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "the writing. 'Because they get switched' - if he made two stands, he would set the goat's basin on one and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "דיש בהן חטאות הוה להו מעות חטאת"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 2.",
+   "fix": "and since there are sin-offerings among them, that money becomes the money of a sin-offering whose owner died,"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "for the kapporet on the seventh; and six had",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "וכשבא לקחת את דם הפר"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 12.",
+   "fix": "the bull's on the other, and when he comes to take the bull's blood, sometimes it gets switched on him"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "the bull's on the other, and when he comes to take the bull's blood, sometimes it gets switched on him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "לכפורת על השביעי וששה"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 3.",
+   "fix": "for the kapporet on the seventh; and six had"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "and that is why it is because of the mixing. 'Whose owner has certainly died' - meaning we know of him that he died",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ונמצאו העבודות כסדרן"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 47.",
+   "fix": "the other, and so the services come out in their proper order:"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "the other, and so the services come out in their proper order:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "שמתו בעליה ודאי"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 5.",
+   "fix": "and that is why it is because of the mixing. 'Whose owner has certainly died' - meaning we know of him that he died"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "and he has no vessels into which to separate the terumah and tithes. 'They shall be terumah' - remaining inside it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "גוזלי עולה על הרביעי"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 53.",
+   "fix": "young burnt-offering birds on the fourth; wood on"
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "young burnt-offering birds on the fourth; wood on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "ואין לו כלים להפריש לתוכן"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 10.",
+   "fix": "and he has no vessels into which to separate the terumah and tithes. 'They shall be terumah' - remaining inside it."
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "half a Tyrian dinar, which is four provincial zuz. 'He does not hold by the principle of retroactive designation' - we do not rely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "חובה ועצים ולבונה וזהב לכפורת"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 51.",
+   "fix": "obligatory bird-offerings. And wood, frankincense, and gold for the kapporet:"
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different Rashi line",
+   "quote": "it is explained in tractate Shekalim (chapter 6, mishnah 6):",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "חצי דינר צורי שהוא ארבעה זוזי מדינה"
+   },
+   "problem": "The English does not translate this line. It belongs to the Rashi at entry 29.",
+   "fix": "half a Tyrian dinar, which is four provincial zuz. 'He does not hold by the principle of retroactive designation' - we do not rely"
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "mixed with the invalid coins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "מעורבות עם הכשרות ופוסלות אותן"
+   },
+   "problem": "The Hebrew says the forbidden coins are mixed with the fit (valid) ones and disqualify them. The English says invalid.",
+   "fix": "which must go to the Dead Sea, and they would be found mixed with the valid coins and disqualify them,"
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added and wrong",
+   "quote": "before they were decreed pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "קודם שגזרו עליהם"
+   },
+   "problem": "The Hebrew says only 'before they decreed about them', a restrictive decree against the Samaritans. 'Pure' is not in the line and reverses the sense.",
+   "fix": "'One who buys wine from the Samaritans' - before the Sages issued their decree against them,"
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "And he waits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "ומיחל"
+   },
+   "problem": "Here the word means that he redeems (makes non-sacred) the second tithe on money, as the first Rashi line of the next amud in the context shows. It does not mean he waits.",
+   "fix": "'And he redeems' - the first word of the next amud's Rashi, printed here as a catchword."
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S2",
+   "rule": "P1 catchword",
+   "quote": "the daf ends here, and the comment's own explanation is deferred to 56a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "הרי הן תרומה בתוכו ומיחל"
+   },
+   "problem": "The previous Rashi ends with a closing colon and this row is only the catchword. The English presents it as a comment cut off here with its explanation deferred.",
+   "fix": "Catchword: the first word of the next amud's Rashi."
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[16].en",
+    "rashi[17].en",
+    "rashi[18].en",
+    "rashi[19].en",
+    "rashi[20].en",
+    "rashi[21].en",
+    "rashi[22].en",
+    "rashi[23].en",
+    "rashi[24].en",
+    "rashi[25].en",
+    "rashi[26].en",
+    "rashi[27].en",
+    "rashi[28].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 English does not translate its printed line",
+   "quote": "in Adar may bring it whenever he wishes,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "להביא שקלי שנה זו שלא הביאן"
+   },
+   "problem": "From here the helper English runs one printed line ahead of the Hebrew: each entry gives the content of the following Rashi line, not its own. ",
+   "fix": "Move each piece of English down to the printed line it translates. For example 15: 'to bring this year's shekels, who did not bring them'; 16: 'in Adar, may bring them whenever he wishes'; 19: 'and from them they withdraw the three baskets before'; 24: 'from which they build the city wall and its towers'."
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[31].en",
+    "rashi[32].en",
+    "rashi[33].en",
+    "rashi[34].en",
+    "rashi[35].en",
+    "rashi[36].en",
+    "rashi[37].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 English does not translate its printed line",
+   "quote": "one who donates wood puts money into that box, no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "עצים נותן מעות לאותו שופר"
+   },
+   "problem": "From here the helper English runs one printed line ahead of the Hebrew: each entry gives the content of the following Rashi line, not its own. ",
+   "fix": "Move each piece of English down to the printed line it translates. For example 30: 'it is explained in tractate Shekalim (chapter 6, mishnah 6): one who donates'; 31: 'wood puts money into that box, and no'; 34: 'them as a voluntary offering on the outer altar; gold for the kapporet: one who donates gold gives money'."
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[40].en",
+    "rashi[41].en",
+    "rashi[42].en",
+    "rashi[43].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 English does not translate its printed line",
+   "quote": "and in the last chapter of Menachot,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "וכל אחד ואחד מכיר את של יומו"
+   },
+   "problem": "From here the helper English runs one printed line ahead of the Hebrew: each entry gives the content of the following Rashi line, not its own. Entry 38 leaves out most of its line and entry 39 also holds entry 40's words.",
+   "fix": "Move each piece of English down to the printed line it translates. 38: 'as we learned about them: it grazes until blemished, is sold, and its proceeds go to the voluntary fund; and in the last chapter of Menachot'; 40: 'and each one recognizes his own day's; and if the altar was idle on his day'; 41: 'because no one brought offerings, the members of the ancestral house take their box's money'; 42: 'and buy burnt-offerings with it, and that is the altar's dessert. Learn from this in any case that R. Yehuda'; 43: 'does accept writing, since it teaches: and it was written on them. A decree on account of a sin-offering'."
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "money collected from all the shepherds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מעות שלוקחין מכל הרועות של מותר אשמות וחטאת"
+   },
+   "problem": "The feminine word means the animals left to graze (surplus guilt-offerings and sin-offerings, 'it shall graze and be sold'), not shepherds. No money is collected from shepherds.",
+   "fix": "money obtained from all the animals left to graze, those of the surplus of guilt-offerings"
+  },
+  {
+   "id": "F35",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[30].links",
+    "rashi[31].links",
+    "rashi[32].links",
+    "rashi[33].links",
+    "rashi[34].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-055b-l09",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     34
+    ],
+    "quote": "המתנדב עצים נותן מעות לאותו שופר"
+   },
+   "problem": "These lines explain the horns for wood, frankincense and gold for the kapporet, words that stand in yoma-055b-l05 (lines 8 and 9). They are shown only under yoma-055b-l09, which mentions none of them.",
+   "fix": "Link entries 30 to 34 to yoma-055b-l05."
+  },
+  {
+   "id": "F36",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[29].links",
+    "rashi[35].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-055b-l09",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "ועצים ולבונה וזהב לכפורת"
+   },
+   "problem": "Entry 29 opens the comment on wood, frankincense and gold, words of yoma-055b-l05, but is linked only to l09. Entry 35, on the gold vessels, is linked to l09 although it explains only l05.",
+   "fix": "Entry 29: l09 and l05. Entry 35: l05 only."
+  },
+  {
+   "id": "F37",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l05].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts the Hebrew and Rashi",
+   "quote": "for obligatory offerings consisting of pairs of pigeons or turtledoves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "קינין הן תורין גוזלי עולה הן בני יונה וכולן עולות"
+   },
+   "problem": "The source explains 'nests' as turtledoves only, all voluntary burnt-offerings, in Rabbi Yehuda's view; Rashi says he had no horns for obligatory nests. The added gloss says the horn was for obligatory pairs of either bird.",
+   "fix": "<b>Nests,</b> for turtledoves brought as burnt-offerings;"
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The HP holds only one blood bowl at a time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "The hint is a descriptive paragraph, not a question.",
+   "fix": "Why did Rabbi Yehuda have only one stand and no horns for obligatory birds, if labels could have prevented mix-ups?"
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "blood bowl stands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "Tags are display phrases, not slugs, and miss the page's subjects.",
+   "fix": "rabbi-yehuda, relying-on-writing, collection-horns, bereira"
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0]",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The HP simply held one bowl in each hand alternately",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "A strawman misconception, with a question and blocker about bowl logistics rather than the page's argument.",
+   "fix": "Misconception: Rabbi Yehuda's concern is unknown deaths. Correction: the Gemara rejects that and says the owner certainly died."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "systematic sequentia...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "The label is cut in the middle of a word; the other labels also break off mid sentence.",
+   "fix": "Write short complete labels."
+  },
+  {
+   "id": "F42",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "set aside the three collection-boxes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "ותורמין מהם שלש הקופות"
+   },
+   "problem": "These are the three baskets filled in the withdrawal from the chamber, not collection-boxes; it can be confused with the horns.",
+   "fix": "and from them they withdraw the three baskets before"
+  },
+  {
+   "id": "F43",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 19",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היה שם אלא כן אחד בלבד"
+   },
+   "problem": "The topic's last segment starts on line 19 and runs to line 22; the range stops at 19. P11 counts segment starts, so this is only logged.",
+   "fix": "End the range at 22 if the tool permits.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 59,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "The full Shekalim, Keritot and Menachot sources cited by Rashi, which are not in the packet"
+ ]
+}

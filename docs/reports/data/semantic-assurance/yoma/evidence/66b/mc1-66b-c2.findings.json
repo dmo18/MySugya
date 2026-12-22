@@ -1,0 +1,338 @@
+{
+ "reviewId": "mc1-66b-c2",
+ "daf": "66b",
+ "pageReading": "Lines 1-3: end of baraita on 'iti' (designated, even on Shabbat and in impurity) and 'man' (non-priest, needed because 'atonement' is written). Lines 3-7: Rav Sheshet: on Shabbat a sick goat is carried on the shoulder; asked whether this is against Rabbi Natan (a living being carries itself), answered that a sick one differs. 8-9: Rafram: eruv and carrying out apply to Shabbat, not Yom Kippur. 10-12: Rav Sheshet: an impure sender enters the courtyard and sends it. 12-20: Rabbi Eliezer deflects three questions; the Sages answer them. 20-29: further deflected questions and the reason (only what he heard from his teacher). 29-33: wise woman on the calf deaths. 33-37: Rav and Levi, two accounts. 37-41: Rav Yehuda on Levi, objection by sons of Rav Pappa bar Abba to Ravina, reply. 41-45: ramp; Alexandrians (Rabba bar bar Chana; baraita of Rabbi Yehuda with Rabbi Yosei); 'Take and go' teaching. 45-46: Mishnah, escort to first booth, ten booths to the cliff; 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan says that if the goat was sick, he carries it on his shoulder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "אמר רב ששת לומר"
+   },
+   "problem": "Rav Sheshet and Rabbi Natan are exchanged throughout the topic. Rav Sheshet gives the sick-goat and impure-sender cases; Rabbi Natan is the one who says a living being carries itself.",
+   "fix": "Attribute both 'for what halacha' answers to Rav Sheshet, and 'a living being carries itself' to Rabbi Natan, in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מה שהי צפירא"
+   },
+   "problem": "Nothing on the page or in Rashi states or derives a rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah brings the same identification from Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "תניא רבי יהודה אומר"
+   },
+   "problem": "Rabbi Yehuda's statement is a baraita (תניא), not a Mishnah.",
+   "fix": "A baraita brings the same identification from Rabbi Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "לא בבליים היו אלא אלכסנדריים"
+   },
+   "problem": "A narrative identification is presented as a halachic ruling; the page states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "a decree on account of carrying from a private",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "את עצמו הוא ואין בו אלא משום"
+   },
+   "problem": "The English does not translate this line (it appears to be line 22's English).",
+   "fix": "itself, and the prohibition involved is only"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "itself, and the prohibition involved is only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "גזירה משום הוצאה מרשות היחיד"
+   },
+   "problem": "The English does not translate this line (it appears to be line 8's English).",
+   "fix": "a decree on account of carrying from a private"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "death by dropsy, as it is written, 'and he scattered it'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "הוצאה שגזרו מרשות לרשות"
+   },
+   "problem": "The line is about carrying between domains, not about death by hidrokan (its English is exchanged with line 55).",
+   "fix": "on carrying that they decreed from one domain to another,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "on carrying that they decreed from one domain to another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "מיתת הדרוקן דכתיב ויזר"
+   },
+   "problem": "The line is about death by hidrokan and the verse 'and he scattered', not carrying (its English is exchanged with line 21).",
+   "fix": "(Exodus 32); death by hidrokan, as it is written, 'and he scattered it'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for which one is exempt to death for idol worship",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "שחייבין עליהן לע"
+   },
+   "problem": "חייבין means liable, not exempt.",
+   "fix": "of service for which one is liable to death for idol worship"
+  },
+  {
+   "id": "F10",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].quizSeeds[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "19",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "ירד אחריו וימיתנו"
+   },
+   "problem": "The Sages' 'goes down after it and kills it' stands on line 20, not 19.",
+   "fix": "vilnaLine 20 (or as far as the checker allows)"
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "4",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "שאם היה חולה מרכיבו"
+   },
+   "problem": "The answer's words stand on line 5.",
+   "fix": "vilnaLine 5 (or as far as the checker allows)"
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].quizSeeds[2].sourceRefs[0].vilnaLine",
+    "sugyot[1].argumentFlow[8].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "36",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "לא עדים ולא התראה"
+   },
+   "problem": "The hidrokan clause stands on line 37.",
+   "fix": "vilnaLine 37 (or as far as the checker allows)"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].quizSeeds[1].sourceRefs[0].vilnaLine",
+    "sugyot[2].argumentFlow[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "43",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "תנוח דעתך"
+   },
+   "problem": "Rabbi Yosei's reply stands on line 44.",
+   "fix": "add line 44"
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "source link",
+   "quote": "26",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "מהו לסוד את קברו"
+   },
+   "problem": "The step's last question, plastering a grave, stands on line 27, which the step does not link.",
+   "fix": "add line 27"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-066b-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "brief: speaker the Hebrew does not name",
+   "quote": "Ravina answered them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "אבי אמו מישראל"
+   },
+   "problem": "The Hebrew names no speaker for the reply.",
+   "fix": "The Gemara answers:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 220,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Cross-references to Shabbat 94a, Sanhedrin 56a/60b and Avodah Zarah 44a were not verified beyond what Rashi on the page shows.",
+  "Verse chapter and verse numbers checked from memory only."
+ ]
+}

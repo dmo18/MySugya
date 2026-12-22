@@ -1,0 +1,753 @@
+{
+ "reviewId": "mc1-87a-d1",
+ "daf": "87a",
+ "pageReading": "Lines 1-5: continues a judge's self-admonition (Rava, named on 86b): he goes out willingly to death, neglects his house, returns empty, may his return be as his going out; seeing a crowd behind him he recites Job 20. 5-8: Rav Zutra, carried on shoulders, recites Prov 27:24. 8-12: Prov 18:5, favor is not good for the wicked (Ahab). 12-17: lack of favor is good for the righteous (Moses). 17-21: the righteous earn merit for descendants (Aaron's sons spared burning). 21-26: the wicked bring liability on descendants (Canaan, Tavi). 26-31: one who brings merit to, or causes sin in, the public. 31-33: why the Mishnah doubles 'I will sin and repent': Rav Huna in Rav's name, repeated sin becomes as if permitted. 33-35: sinning in reliance on Yom Kippur; reconciled even with Rabbi. 35-38: Rav Yosef bar Chavu asks Rabbi Abbahu from I Sam 2:25; first answer judge, then reread as appeasement, with repentance and good deeds for sins against God. 38-41: Rabbi Yitzchak, even verbal anger needs appeasement. 41-42: Rav Chisda, three rows of three. 42-44: Rabbi Yosei bar Chanina, no more than three requests; ten people at the grave. 44-47: Rabbi Yirmeya and Rabbi Abba. 47-48: Rabbi Zeira. 48-51: Rav and the butcher. 51: Rav reciting a portion before Rabbi, someone enters, cut off; 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "21) - the judge shall rule between them. 'if so' -",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "זה לא יעשה צורכי ביתו ולא ישתכר כלום בדבר"
+   },
+   "problem": "The English belongs to Rashi line 30. Line 3 explains that he does not do his household needs and earns nothing.",
+   "fix": "of this he does not tend to the needs of his household, nor does he profit anything in the matter. 'and would that there be'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of this he does not tend to the needs of his household, nor does he profit anything in the matter.",
+   "hebrew": {
+    "src": "r",
+    "lines": 30,
+    "quote": "הדיין ישפוט ביניהם"
+   },
+   "problem": "The English belongs to Rashi line 3. Line 30 finishes the verse reference (Exodus 21) and says the judge judges between them.",
+   "fix": "21) - the judge shall rule between them. 'if so' -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "cause to complain against Rabbi Yirmiyah, who had sinned against him. Rabbi Yirmiyah went,",
+   "hebrew": {
+    "src": "r",
+    "lines": 52,
+    "quote": "אנא שא נא ועתה שא נא"
+   },
+   "problem": "The English belongs to Rashi line 55. Line 52 quotes the verse and begins the comment that na is only a term of request.",
+   "fix": "'please lift up now, and now lift up' - na is nothing"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "'please lift up now, and now lift up' - na is nothing",
+   "hebrew": {
+    "src": "r",
+    "lines": 55,
+    "quote": "להתרעם על ר' ירמיה שחטא לו"
+   },
+   "problem": "The English belongs to Rashi line 52. Line 55 says Rabbi Abba had cause to complain against Rabbi Yirmiyah, who had wronged him.",
+   "fix": "cause to complain against Rabbi Yirmiyah, who had sinned against him. Rabbi Yirmiyah went,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "'oppressed through the blood of a life' - exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מחויב בנפש שאבדה על ידו"
+   },
+   "problem": "The Hebrew says liable, the English says exempt.",
+   "fix": "'oppressed through the blood of a life' - liable"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opposite dangers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     8
+    ],
+    "quote": "וכי הוי חזי אמבוהא אבתריה"
+   },
+   "problem": "The topic has two dangers, erring in judgment and arrogance from honor, and the sentence itself lists only two.",
+   "fix": "two opposite dangers"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Abbahu challenged Rav Yosef bar Chavu ... Rav Yosef bar Chavu answered ... Rav Yosef bar Chavu reread the whole verse",
+   "hebrew": {
+    "src": "g",
+    "lines": 35,
+    "quote": "רמי ליה רב יוסף בר חבו לרבי אבהו"
+   },
+   "problem": "Rav Yosef bar Chavu raises the contradiction and Rabbi Abbahu answers. The topic reverses them throughout, and so contradicts the page summary and the shown English.",
+   "fix": "Exchange the two names everywhere in the topic: Rav Yosef bar Chavu asks and presses, Rabbi Abbahu answers and rereads. Speakers: step-01 Rav Yosef bar Chavu, step-02 Rabbi Abbahu."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1, contradicts Rashi and the topic's own step-02",
+   "quote": "The same Hebrew root can mean 'judge' in one half of a verse and 'forgive through prayer' in the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "הכי נמי דפילול דקרא לשון פיוס הוא"
+   },
+   "problem": "The resolution does not split the root between the two clauses. The first reading takes the root as judgment in both, and the final reading takes it as appeasement in both (Rashi). Step-02 itself says the root here means forgiveness, not judgment.",
+   "fix": "Say that the root was first read as judgment, that this reading failed on the second clause, and that Rabbi Abbahu then reread the root in the whole verse as appeasement."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2, added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כל המקניט את חבירו אפילו בדברים צריך לפייסו"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2, added later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כל המקניט את חבירו אפילו בדברים צריך לפייסו"
+   },
+   "problem": "The page does not mention the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "where the Mishnah mentions sin three times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "שנאמר ישור על אנשים ויאמר חטאתי וישר העויתי ולא שוה לי"
+   },
+   "problem": "The three expressions of sin are in the verse in Job, not in a Mishnah.",
+   "fix": "where the verse mentions sin three times"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": 47,
+    "quote": "ר' זירא כי הוה ליה מילתא בהדי איניש הוה חליף ותני לקמיה"
+   },
+   "problem": "The Gemara narrates what Rabbi Zeira used to do. Rabbi Yitzchak speaks only on lines 38 to 41.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1, contradicted by Rashi",
+   "quote": "Rav was reciting the Torah portion before Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "פרשת מקרא של נביאים או של כתובים"
+   },
+   "problem": "Rashi explains sidra as a portion of the Prophets or the Writings, not a Torah portion.",
+   "fix": "Rav was reciting a Scripture portion (of the Prophets or the Writings, per Rashi) before Rabbi"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-087a-l51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, gloss contradicts Rashi",
+   "quote": "Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "פרשת מקרא של נביאים או של כתובים"
+   },
+   "problem": "The added word Torah in \"reciting the Torah portion\" contradicts Rashi, who says it was a portion of the Prophets or the Writings.",
+   "fix": "reciting the portion [of the Prophets or Writings] before Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "P1, content of the next amud",
+   "quote": "setting up the long account of Rav repeatedly restarting the reading out of respect for arriving scholars",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "רב הוה פסיק סידרא קמיה דרבי עייל"
+   },
+   "problem": "This page ends as someone enters. The restarts and their reason stand only on 87b.",
+   "fix": "End with: the account is cut off here and continues on the next amud."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, added rule put in the source's mouth",
+   "quote": "After three the offended must relent.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אל יבקש ממנו יותר משלש פעמים"
+   },
+   "problem": "Rabbi Yosei bar Chanina limits the one who asks. He does not say the offended party must relent after three requests.",
+   "fix": "Delete the claim; say only that one should not ask more than three times."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[4].display.whats",
+    "sugyot[4].display.hint",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, beyond the page",
+   "quote": "requires direct appeasement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואם לאו הרבה עליו ריעים"
+   },
+   "problem": "The page says he must appease him, and explains that for a verbal wrong he sends many friends (Rashi: to seek forgiveness from him). The insistence on direct appeasement is not stated and sits badly with that instruction and with step-01.",
+   "fix": "must appease him; for a verbal wrong, by sending many friends to ask forgiveness"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2, added comparison",
+   "quote": "just as physical harm does",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כל המקניט את חבירו אפילו בדברים צריך לפייסו"
+   },
+   "problem": "The page never mentions physical harm or equates insult with it; the other case in the exposition is money owed. The ahaMoment also credits the Torah, while the statement is Rabbi Yitzchak's from Proverbs.",
+   "fix": "Rabbi Yitzchak: angering another even only with words requires appeasement."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2, wrong layer and added claim",
+   "quote": "The Gemara rules explicitly: even verbal harm to another person requires direct appeasement. Words that insult or hurt another person create a real interpersonal rupture that no internal repentance or YK ritual can repair",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר ר' יצחק כל המקניט את חבירו אפילו בדברים"
+   },
+   "problem": "This is Rabbi Yitzchak's statement, not a ruling of the Gemara, and he says nothing about repentance or Yom Kippur failing to repair it. The rest of the topic (three rows, three requests, graveside, stories) is not represented.",
+   "fix": "Rabbi Yitzchak derives from Proverbs that even verbal anger needs appeasement; Rav Chisda and Rabbi Yosei bar Chanina set out how, and stories of sages follow."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P15 and P16, speaker known only from the previous amud",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "בצבו נפשיה לקטלא נפיק"
+   },
+   "problem": "Rava is named only at the foot of 86b. No name for this speaker stands on 87a, and neither the speaker label nor a background item marks the statement as continued.",
+   "fix": "Speaker: \"Rava (continued from 86b)\", with a background item saying the statement opens on 86b."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "P16, content of the previous amud",
+   "quote": "Rav's and Rava's self-statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "בצבו נפשיה לקטלא נפיק"
+   },
+   "problem": "Rav's parallel statement is only on 86b. This page has one judge's statement, continued from there as Rava's.",
+   "fix": "Rava's self-statement; He approached the role"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, narrative topic",
+   "quote": "Before judging, Rava reminds himself of the gravity and personal risk of the task",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "וכי הוי חזי אמבוהא אבתריה אמר"
+   },
+   "problem": "The topic is narrative about sages' personal practice and states no ruling. The bottom line must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2, question not about this page",
+   "quote": "whether a person goes to their death willingly or is forced against their will",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לישא עונש חטא שמא ישגה בדין"
+   },
+   "problem": "The topic has nothing about willing or forced death. The words describe a judge risking punishment for error, and the topic's own learningBlocker says so.",
+   "fix": "Why does Rava speak of going to his death when he sets out to judge?"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2, rests on lines outside the topic",
+   "quote": "Why does Yom Kippur not atone for interpersonal sins unless the wronged person is directly appeased?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לא טוב להם לרשעים שנושאין להם פנים בעולם הזה"
+   },
+   "problem": "This topic says nothing about Yom Kippur or interpersonal sins; those are on lines 35 to 38.",
+   "fix": "Why is it bad for the wicked, and good for the righteous, when favor is or is not shown them in this world?"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, added reason",
+   "quote": "he thereby lost his share in the World to Come",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     17
+    ],
+    "quote": "לא טוב לו לאחאב שנשאו לו פנים"
+   },
+   "problem": "Neither the Gemara nor Rashi says here that Ahab lost the World to Come, that Moses kept his, or that punishment here settles an account. The page says only that favor in this world was not good for Ahab and that its absence was good for Moses.",
+   "fix": "Remove the World to Come and accounting explanation, or mark it clearly as an outside explanation not stated on the page."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2, beyond the page",
+   "quote": "whose barring from the land settled his account early",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "האמנתם בי עדיין לא הגיע זמנם ליפטר מן העולם"
+   },
+   "problem": "The page speaks of Moses' time to leave the world, not of being barred from the land. Likewise \"deferred but did not cancel\" Ahab's punishment is not said here.",
+   "fix": "Moses, of whom it says that had he believed, his time to leave the world would not yet have come"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2, added result",
+   "quote": "Aaron's sons kept the priesthood on his merit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "שראויין לישרף כנדב ואביהוא"
+   },
+   "problem": "The page (and Rashi 11 and 12) says the father's merit saved them from being burned. It does not say the merit kept them in the priesthood.",
+   "fix": "Aaron's sons, fit to be burned, were spared by his merit"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, aggadic topic",
+   "quote": "This-worldly honor is bad for the wicked, since it forfeits their World to Come",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     14
+    ],
+    "quote": "לא טוב להם לרשעים שנושאין להם פנים"
+   },
+   "problem": "The topic is aggadic exposition with no halachic ruling, and the text adds a reason not on the page.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, case turned into a general rule",
+   "quote": "Repentance and Yom Kippur's atonement are both forfeited specifically when a person plans in advance to rely on them as a license to sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "דכיון דחטא תרי זימני שוב אין מספיקין בידו"
+   },
+   "problem": "The reliance reason is given only for Yom Kippur (line 35, Rashi 24 and 25). For \"I will sin and repent\" the reason is repetition: having sinned twice it seems permitted, so he is not given the opportunity to repent. The page does not say repentance is void because it was planned.",
+   "fix": "Keep the two cases apart: repeated sin seems permitted, so he is not given the chance to repent; relying on Yom Kippur to sin means Yom Kippur does not atone."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2, added claim put in the speaker's mouth",
+   "quote": "forgiveness comes only after the court adjudicates the wronged party's claim",
+   "hebrew": {
+    "src": "g",
+    "lines": 36,
+    "quote": "מאן אלהים דיינא"
+   },
+   "problem": "The answer says only that Elohim is a judge; Rashi adds that the judge judges between them. Neither says forgiveness follows a court ruling.",
+   "fix": "Elohim here means a judge, and ufilelo means that he judges between them; the clause does not speak of forgiveness."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling",
+    "sugyot[3].quizSeeds[1].answer",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "P3 and P5",
+   "quote": "A sin against a person is not forgiven through prayer alone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "תשובה ומעשים טובים"
+   },
+   "problem": "The bottom line is a derived reading of a verse rather than a stated ruling; the quiz says repentance and good deeds \"suffice\", and the misconception mixes in the abandoned court reading.",
+   "fix": "Leave the bottom line empty or give only the quoted Mishnah rule; drop \"suffice\" and \"or a court ruling\".",
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "had he not been held accountable, his time to leave the world would not yet have come",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "הא אילו האמנתם בי"
+   },
+   "problem": "The condition on the page is \"had you believed in Me\", not \"had he not been held accountable\".",
+   "fix": "had he believed, his time to leave the world would not yet have come",
+   "doubt": true
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; P3 attribution",
+   "quote": "three attempts each made before three witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "שלש פעמים יפייסוהו בשלשה אנשים"
+   },
+   "problem": "The three people are a row, not witnesses, and the rulings of Rav Chisda and Rabbi Yosei bar Chanina are merged without their names.",
+   "fix": "Name each source: Rav Chisda, three rows of three people; Rabbi Yosei bar Chanina, no more than three requests, and ten people at the grave.",
+   "doubt": true
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[2].answer"
+   ],
+   "severity": "S3",
+   "rule": "P5 inference",
+   "quote": "It also shows the grave danger of refusing to be appeased",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "אזיל אבא למיקטל נפשא"
+   },
+   "problem": "The page draws no such lesson; the butcher is the offender, so he refused to make peace rather than refused to be appeased.",
+   "fix": "the butcher dismissed Rav and was then killed, as Rav Huna had said",
+   "doubt": true
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.hint",
+    "sugyot[4].prerequisiteKnowledge[0]",
+    "sugyot[4].prerequisiteKnowledge[1]",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 form",
+   "quote": "Background knowledge of verbal harm context",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אפילו בדברים"
+   },
+   "problem": "The hint is a statement, not a question; the background items are stubs; the visual item is cut mid word (\"must app\").",
+   "fix": "Write a question, real background or none, and a complete item."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 258,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna edition",
+  "Verse citations were checked from memory, with no text to look them up in"
+ ]
+}

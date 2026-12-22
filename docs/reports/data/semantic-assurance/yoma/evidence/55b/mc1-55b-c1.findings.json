@@ -1,0 +1,334 @@
+{
+ "reviewId": "mc1-55b-c1",
+ "daf": "55b",
+ "pageReading": "Lines 1-5: completes the reply begun on 55a: R. Yehuda does not accept writing, shown from the mishnah where he says there was only one stand; two were not made because they get exchanged, yet they could have been labelled, so he does not accept writing. Lines 5-9: objection from thirteen inscribed horns. Lines 9-13: the inscriptions explained; nests are turtledoves, young birds are pigeons, all burnt-offerings, words of R. Yehuda (Rashi 42-43: so he accepts writing). Lines 13-15: Rav Dimi reports from the West: a decree because of a sin-offering whose owners died (Rashi 44-47: its money mixes with valid money and invalidates it; this is 'because of the mixtures'). Lines 15-17: do we worry about that? A mishnah offers a sin-offering sent from overseas on the presumption that the owner is alive. Lines 17-18: rather, owners who certainly died. Lines 18-19: pick out four zuz, throw them in water, and the rest are permitted? R. Yehuda does not accept bereira. Lines 19-22: from where do we know this? Perhaps from the mishnah of one who buys wine from Samaritans at nightfall on Shabbat eve: two log I will separate are teruma. The quotation is cut off; line 23 is the catchword. The source of the bereira view is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "are explained in tractate Shekalim (chapter 6, mishnah 6): one who donates",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "גוזלי עולה על הרביעי עצים על"
+   },
+   "problem": "The English is that of Rashi line 30. Line 10 lists the fourth horn (young burnt-offering birds) and begins the fifth (wood).",
+   "fix": "young burnt-offering birds on the fourth; wood on"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "young burnt-offering birds on the fourth; wood on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "מפרש במס' שקלים"
+   },
+   "problem": "The English is that of Rashi line 10. Line 30 refers to tractate Shekalim and begins 'one who donates'.",
+   "fix": "are explained in tractate Shekalim (chapter 6, mishnah 6): one who donates"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: reversed meaning",
+   "quote": "one who is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "מי שעליו להביא"
+   },
+   "problem": "Rashi speaks of one on whom it is incumbent to bring this year's shekels, the opposite of exempt.",
+   "fix": "the shekels of each and every year' - one who is obligated"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "after he put the money in the shofar-box, and the offering had not yet been brought. 'And let us pick out four zuz' - the price of the sin-offering,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "להביא שקלי שנה זו שלא הביאן"
+   },
+   "problem": "The English is that of Rashi line 48. Line 15 is about this year's shekels that were not brought.",
+   "fix": "to bring this year's shekels, who did not bring them"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "to bring this year's shekels, who did not bring them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "משנתן מעות לשופר ועדיין לא קרבן"
+   },
+   "problem": "The English is that of Rashi line 15. Line 48 says he died after giving the money, before the offering was brought, and opens the comment on four zuz.",
+   "fix": "after he put the money in the shofar-box, and the offering had not yet been brought. 'And let us pick out four zuz' - the price of the sin-offering,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מנא לן אילימא מהא דתנן"
+   },
+   "problem": "Nothing on the amud speaks of later practice. The amud ends while the source of R. Yehuda's view is still being sought.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: single case made a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   },
+   "problem": "The amud states no general rule about doubts. It even offers a sin-offering on the presumption that its owner is alive (lines 15 to 17).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states it, the money of an owner who died lies among valid money and invalidates it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ונמצאו מעורבות עם הכשרות ופוסלות אותן"
+   },
+   "problem": "The explanation that the money is mixed with valid money and invalidates it is Rashi's. The Gemara says only that it is a decree because of a sin-offering whose owners died.",
+   "fix": "as Rashi explains it, the money of an owner who died lies among valid money and invalidates it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "we do not rely on bereira to permit something permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "לא סמכינן אברירה למשרי איסורא"
+   },
+   "problem": "Rashi says bereira is not relied on to permit something forbidden (issura).",
+   "fix": "we do not rely on bereira to permit something forbidden"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so that the rest will be forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והנך נישתרו"
+   },
+   "problem": "The suggestion is that the remaining coins become permitted.",
+   "fix": "so that the rest will be permitted"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara ascribes two positions to R. Yehuda here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מנא לן אילימא מהא דתנן"
+   },
+   "problem": "The amud states no halachic ruling, and the topic's resolution field says the discussion is left open. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it would be mixed with invalid money and invalidate it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "מעורבות עם הכשרות ופוסלות אותן"
+   },
+   "problem": "Rashi says it is mixed with the valid coins and invalidates them. The page glossary has it correctly.",
+   "fix": "it would be mixed with valid money and invalidate it"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l05].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Hebrew and Rashi; P10",
+   "quote": "for obligatory offerings consisting of pairs of pigeons or turtledoves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לא היו שופרות לקיני חובה"
+   },
+   "problem": "The gloss says the nests horn was for obligatory pairs. The source itself explains nests as turtledoves, all burnt-offerings, in R. Yehuda's words (lines 12 to 13), and Rashi says he holds there were no horns for obligatory nests. It also contradicts the next segment and the write-up's first misconception.",
+   "fix": "<b>Nests,</b> for turtledoves brought as voluntary burnt-offerings;"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 rendering differs from Rashi",
+   "quote": "gold for the Ark cover",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ולוקחין מהן זהב לכלי שרת והן המזרקות"
+   },
+   "problem": "Rashi explains this gold as used for service vessels, the basins called kaporei zahav, not the Ark cover. The bold rendering is the ordinary sense of the word, so filed low.",
+   "fix": "gold for the kapporet, that is, for sacred basins (Rashi)",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "has no time to separate the tithe before Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ואין לו כלים להפריש לתוכן"
+   },
+   "problem": "The gloss gives lack of time as the reason. Rashi gives lack of vessels into which to separate.",
+   "fix": "has no vessels into which to separate the teruma and tithes",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[30].links",
+    "rashi[31].links",
+    "rashi[32].links",
+    "rashi[33].links",
+    "rashi[34].links",
+    "rashi[35].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 extra link",
+   "quote": "yoma-055b-l09",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ונותן לתוך שופר לבונה"
+   },
+   "problem": "These lines explain wood, frankincense and gold, words that stand only in segment l05. They also show under l09, which has none of those words. They do continue Rashi's comment on l09 and tell where the items it leaves out are explained, so filed low.",
+   "fix": "Link rashi 30 to 35 to yoma-055b-l05 only.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 83,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "The content of works Rashi cites (Shekalim, Menachot, Keritot, Ezra, Chronicles) beyond what the page shows; chapter references were not verified outside the packet.",
+  "Hebrew letters against a printed Vilna."
+ ]
+}

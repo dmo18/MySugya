@@ -1,0 +1,337 @@
+{
+ "reviewId": "mc1-39b-c1",
+ "daf": "39b",
+ "pageReading": "L1: end of the sentence from 39a, chamtzan until the day of his death. L1-3 Rabba bar Sheila: Ps 71:4; L3-5 Rava: Isa 1:17, strengthen the robbed, not the robber. L5-13 baraita: Shimon HaTzaddik foretells his death by the old man in black who entered and did not leave; ill seven days after the festival, died; the priests stopped blessing with the Name. L13-21 baraita: forty years before the destruction, lot not in the right, strip not white, western lamp not burning, doors opening until Rabban Yochanan ben Zakkai rebuked them with Zech 11:1. L21-23 R. Yitzchak ben Tavlai: Lebanon, whitens sins. L23-26 Rav Zutra bar Toviya: Forest, blooms. L26-32 Rav Hoshaya: Solomon's golden trees, withered when gentiles entered, will be restored. L32-35 on 'he placed them on the two goats', baraita: ten mentions of the Name, 3+3+3+1. L35-36 voice heard in Jericho, ten parasangs (Rabba bar bar Chana). L36-39 hinge at eight Shabbat limits, incense in Jericho and Jerusalem. L39-40 R. Yosei ben Dolgai, goats in Michmar. L40-42 R. Chiyya bar Avin from R. Yehoshua ben Korcha, Shiloh. L42-43 R. Yannai: coming up of the lot indispensable, placing not; R. Yochanan: neither. L43-46 first version: by R. Yehuda all agree not indispensable, dispute is within R. Nechemya (a lottery is not a service). L47-49 second version: by R. Nechemya all agree indispensable, dispute is within R. Yehuda ('which came up' twice). L50-51 objection: if he did not draw lots it is valid; fits the first version as R. Yehuda. Left open; L52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hoshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רבי יצחק בן טבלאי למה נקרא שמו לבנון"
+   },
+   "problem": "The explanation of the name Lebanon (it whitens Israel's sins) is said by R. Yitzchak ben Tavlai, not Rav Hoshaya. It also contradicts the page summary.",
+   "fix": "R. Yitzchak ben Tavlai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak ben Tavlai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "דאמר רב הושעיא בשעה שבנה שלמה"
+   },
+   "problem": "The report of Solomon's golden trees is said by Rav Hoshaya, not R. Yitzchak ben Tavlai. It also contradicts the page summary.",
+   "fix": "Rav Hoshaya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "on the three goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "נתנן על שני השעירים"
+   },
+   "problem": "The quoted words say two goats, not three.",
+   "fix": "on the two goats"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three in each of the three confessions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "בוידוי ראשון ושלשה בוידוי שני"
+   },
+   "problem": "The baraita counts two confessions (first and second), three mentions in each, then three with the goat sent away and one with the lots. Three confessions would make the total thirteen.",
+   "fix": "three in each of the two confessions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "שלשה בוידוי ראשון. של פר אנא השם חטאתי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; Rashi only lists the three mentions.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "מיתיבי מצוה להגריל ואם לא הגריל כשר"
+   },
+   "problem": "The amud says nothing about later practice, and the dispute is still open at its end.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "R. Yannai holds that the lot's coming up from the urn is dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "עליית גורל מתוך קלפי מעכבת"
+   },
+   "problem": "R. Yannai says the coming up of the lot is indispensable. The word is reversed, and it contradicts the rest of the topic.",
+   "fix": "R. Yannai holds that the lot's coming up from the urn is indispensable"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ורבי יוחנן אמר אף עלייה אינה מעכבת"
+   },
+   "problem": "The page states no ruling, the dispute is undecided and the topic's own resolution says it is unresolved on this amud, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states 'strengthen the chamotz' as upholding the one who was robbed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אשרו חמוץ. החזיקו הנגזל"
+   },
+   "problem": "The explanation 'uphold the one who was robbed' is Rashi's. The Gemara only says to strengthen the chamotz and not the chometz.",
+   "fix": "Rashi explains 'strengthen the chamotz' as upholding the one who was robbed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מתוך קלפי מעכבת"
+   },
+   "problem": "Rashi's heading says the coming up of the lot is indispensable. The English says the opposite.",
+   "fix": "from within the urn is indispensable"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "dispensable, since the statute",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מעכב דחוקה דכתיבא"
+   },
+   "problem": "R. Nechemya says the order of services is indispensable because 'statute' is written about it. The English says dispensable.",
+   "fix": "indispensable, since the statute"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "since indispensability is not written regarding them. When",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "בין מבחוץ כגון בהיכל או בעזרה"
+   },
+   "problem": "The Hebrew says 'or outside, such as in the Sanctuary or the courtyard'. The English belongs to Rashi line 45 and makes R. Nechemya say the opposite of his view.",
+   "fix": "or outside, such as in the Sanctuary or the courtyard, is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "or outside, such as in the Sanctuary or the courtyard, is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "דהא לא כתיב בהו עיכובא"
+   },
+   "problem": "The Hebrew says 'since indispensability is not written regarding them. When'. The English belongs to Rashi line 35.",
+   "fix": "since indispensability is not written regarding them. When"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "for the service, since the goats",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "עבודה שאין השעירים מתפרשין"
+   },
+   "problem": "The Hebrew describes the lot as a service in which the goats are designated only by the lot; 'for the service, since' blurs this.",
+   "fix": "a service, in that the goats",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-039b-l01b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 name form",
+   "quote": "Rabba bar bar Sheila",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "רבה בר (בר) שילא"
+   },
+   "problem": "The print brackets the second 'bar' as a word to omit, so the name is Rabba bar Sheila, as the write-up has it.",
+   "fix": "Rabba bar Sheila",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-039b-l47c].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 line break",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "דמעכבא כי פליגי אליבא דר"
+   },
+   "problem": "The segment is marked as starting on line 47 with a break after its first two words, but in the print those words stand on line 48 together with the words after them.",
+   "fix": "Start the segment on line 48 and remove the break after its first two words.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Content of the related topics on 37a, 39a, 40a and 40b: not in the packet beyond the context lines.",
+  "Verse citations were checked from memory, without opening a Bible text.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

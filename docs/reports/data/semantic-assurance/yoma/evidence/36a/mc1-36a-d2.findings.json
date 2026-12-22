@@ -1,0 +1,732 @@
+{
+ "reviewId": "mc1-36a-d2",
+ "daf": "36a",
+ "pageReading": "L1-2: whose view is it that between vestibule and altar is north? R. Elazar b'R. Shimon. L2-9 baraita: north is from the altar's north wall to the courtyard wall and opposite the altar (R. Yosei b'R. Yehuda); R. Elazar b'R. Shimon adds vestibule to altar; Rebbi adds the priests' and Israelites' areas; all agree inward of the knife chambers is invalid. L9-12: is the Mishnah R. Elazar and not Rebbi? No, Rebbi surely agrees. L12-17: if Rebbi, why not anywhere; if R. Elazar, why not between altar and wall; rather the Kohen Gadol's weakness, for Rebbi too. L17-20: head south, face west: Rav, it bends its head; why not straight: Abaye, decree lest it excrete. L20-27: baraita on leaning and confession, R. Yosei HaGelili's text for the burnt offering. L27-29: R. Akiva: burnt offering only for a positive command and a prohibition converted to positive. L29: what do they disagree about? R. Yirmeya said (open). L30 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "which tanna holds the bull stands between the vestibule and altar (R. Yehuda)",
+   "problem": "The Gemara attributes the view that this area is north to R. Elazar son of R. Shimon, then shows the Mishnah can also be Rebbi. R. Yehuda is not the answer.",
+   "fix": "Which tanna counts the area between the vestibule and the altar as north (R. Elazar son of R. Shimon, and Rebbi agrees).",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, invented position",
+   "quote": "Only R. Yehuda; the Rabbis place the confession at the east of the Azarah",
+   "problem": "No R. Yehuda or Rabbis dispute about the confession site is on the page; the baraita has R. Yosei b'R. Yehuda, R. Elazar b'R. Shimon and Rebbi on what counts as north.",
+   "fix": "R. Elazar son of R. Shimon (and Rebbi) count that area as north.",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, invented dispute",
+   "quote": "R. Yehuda = vestibule-altar gap; Rabbis = eastern Azarah",
+   "problem": "The dispute described does not exist on the page.",
+   "fix": "R. Yosei b'R. Yehuda: opposite the altar; R. Elazar b'R. Shimon adds vestibule to altar; Rebbi adds the priests' and Israelites' areas.",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, invented dispute",
+   "quote": "between vestibule and altar (R. Yehuda) vs east of the Azarah (Rabbis)",
+   "problem": "Invents an R. Yehuda versus Rabbis dispute about the bull's location.",
+   "fix": "The dispute is over how far the north extends, among R. Yosei b'R. Yehuda, R. Elazar b'R. Shimon and Rebbi.",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented position",
+   "quote": "since the Rabbis are known to hold a different position",
+   "problem": "No Rabbis holding a different position appear; the question is whose definition of north the Mishnah follows.",
+   "fix": "The Mishnah assumes this area is north, so the Gemara asks whose view that is.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבי אלעזר ברבי שמעון היא ולא רבי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and invented argument",
+   "quote": "identifies R. Yehuda as the source of the Mishna's ruling, linking the confession's location to where the bull's blood is later sprinkled",
+   "problem": "The source named is R. Elazar b'R. Shimon (or Rebbi); blood sprinkling is never mentioned. The reason given for the location is the Kohen Gadol's weakness.",
+   "fix": "The Gemara attributes it to R. Elazar b'R. Shimon, shows Rebbi agrees, and explains the exact spot by the Kohen Gadol's weakness.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "חולשא דכהן גדול"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and invented reason",
+   "quote": "follows one specific tanna, R. Yehuda, whose view ties the confession site to the blood-sprinkling site",
+   "problem": "Neither R. Yehuda nor a link to blood sprinkling is on the page, and the Mishnah can follow R. Elazar b'R. Shimon or Rebbi.",
+   "fix": "The spot fits R. Elazar b'R. Shimon and also Rebbi; it was chosen because of the Kohen Gadol's weakness.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "לרבי נמי משום חולשא דכהן גדול"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "it silently follows R. Yehuda against the Rabbis' dissenting view",
+   "problem": "The page does not say this.",
+   "fix": "It can follow R. Elazar b'R. Shimon or Rebbi.",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda holds this; the Rabbis disagree",
+   "problem": "The answer on line 2 is R. Elazar son of R. Shimon.",
+   "fix": "It is R. Elazar son of R. Shimon, as taught in the baraita on what counts as north.",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated step",
+   "quote": "The blood of the bull is sprinkled between the vestibule and the altar",
+   "problem": "Lines 9-12 ask whether the Mishnah is only R. Elazar b'R. Shimon and not Rebbi, and answer that Rebbi would surely agree. Nothing about blood.",
+   "fix": "Suggestion: the Mishnah is R. Elazar b'R. Shimon and not Rebbi. Rejected: Rebbi adds to his view too.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לימא רבי אלעזר ברבי שמעון היא ולא רבי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated step",
+   "quote": "R. Yehuda: the confession location matches the blood sprinkling location",
+   "problem": "Lines 12-15 object: if Rebbi, place the bull anywhere in the courtyard; if R. Elazar b'R. Shimon, place it between the altar and the wall.",
+   "fix": "If Rebbi, place it anywhere in the courtyard; if R. Elazar b'R. Shimon, place it between the altar and the wall.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אי רבי היא נוקמיה בכולה עזרה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Mishna follows R. Yehuda",
+   "problem": "The conclusion is that the spot is due to the Kohen Gadol's weakness, for Rebbi too; R. Yehuda is not named.",
+   "fix": "The spot is due to the Kohen Gadol's weakness, and so the Mishnah can be Rebbi as well.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "חולשא דכהן גדול לרבי נמי"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, invented position",
+   "quote": "This location is R. Yehuda's position; the Rabbis held that the confession took place further east",
+   "problem": "Invented attribution and invented opposing position.",
+   "fix": "R. Elazar b'R. Shimon and Rebbi count this area as north; R. Yosei b'R. Yehuda does not include it.",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda.",
+   "problem": "The answer on the page is R. Elazar son of R. Shimon (Rebbi agrees).",
+   "fix": "R. Elazar son of R. Shimon (and Rebbi).",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P3",
+   "quote": "R. Yehuda holds the bull stands between vestibule and altar; the Rabbis disagree on placement",
+   "problem": "False attribution, and a tannaitic dispute is not a bottom line.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "רבי אלעזר ברבי שמעון היא"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 question changed",
+   "quote": "holds the bull stands between",
+   "problem": "The Gemara asks who holds that the area between vestibule and altar is north, not who holds the bull stands there; the word north is dropped.",
+   "fix": "Who holds that the area between the vestibule and the altar counts as north?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דאמר בין האולם ולמזבח צפון"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the page speaks of doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בין האולם ולמזבח צפון"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the page speaks of doubt or stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ראשו לדרום ופניו למערב"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": 17,
+    "quote": "דכהן גדול"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "אמר רב בעוקם את ראשו"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "its body runs east-west with head turned",
+   "problem": "Body east-west is the straight stance the Gemara rejects (lest it excrete toward the altar); Rav's case has the body north-south.",
+   "fix": "The bull's body stands north to south (tail north, head end south) and it bends its head so its face is to the west.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "להיות זנבו לצפון וראשו לדרום"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "body aligned east-west",
+   "problem": "The body is north-south; only the head is turned west. East-west is what Abaye's decree forbids.",
+   "fix": "The bull's body stands north to south (tail north, head end south) and it bends its head so its face is to the west.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "להיות זנבו לצפון וראשו לדרום"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The bull stands east-west",
+   "problem": "The body is north-south with the head bent; an east-west stance is rejected on lines 19-20.",
+   "fix": "The bull's body stands north to south (tail north, head end south) and it bends its head so its face is to the west.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "להיות זנבו לצפון וראשו לדרום"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-036a-l20",
+   "problem": "The resolution (Rav) stands on line 18 in segment l17; the link goes to line 20, the start of the baraita on leaning.",
+   "fix": "Link to yoma-036a-l17, line 18.",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "אמר רב בעוקם את ראשו"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-036a-l27",
+   "problem": "The step about where the one leaning stands rests on lines 20-23; the link goes to line 27, R. Akiva's opinion.",
+   "fix": "Link to yoma-036a-l20, line 21.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "והסומך עומד במזרח"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 general rule made a single case",
+   "quote": "The KG stands east of the bull",
+   "problem": "The baraita speaks of anyone laying hands on an offering, not of the Kohen Gadol and his bull.",
+   "fix": "The baraita: whoever lays hands stands to the east of the offering facing west.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "כיצד סומך הזבח"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].type"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated step; P4",
+   "quote": "This positioning allows the KG to lean forward on the bull while facing the Heichal",
+   "problem": "Line 29 asks what R. Yosei HaGelili and R. Akiva disagree about and opens R. Yirmeya's answer; it is no ruling on positioning.",
+   "fix": "Question: what do they disagree about? R. Yirmeya begins to answer (continues on the next amud).",
+   "hebrew": {
+    "src": "g",
+    "lines": 29,
+    "quote": "במאי קא מיפלגי אמר ר' ירמיה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "The Gemara resolves this by orienting the bull's body",
+   "problem": "The write-up omits Abaye's reason, the confession texts, and the dispute of R. Yosei HaGelili and R. Akiva, which fill lines 19-29 of this topic.",
+   "fix": "Add steps for them."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "face face west",
+   "problem": "Garbled doubled word.",
+   "fix": "How can its head face south and its face west?"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 strawman, wrong number",
+   "quote": "three different directions",
+   "problem": "Only two directions are at issue.",
+   "fix": "two different directions"
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "he comes to his second bull",
+   "problem": "Means he comes to his bull a second time; there is no second bull.",
+   "fix": "he comes to his bull a second time",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "בא לו אצל פרו שניה"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong line's English",
+   "quote": "so that his tail is not opposite the altar",
+   "problem": "The English belongs to Rashi line 48, not this line.",
+   "fix": "etc., slaughtered it and received it in a basin, etc. And opposite",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "שחטו וקיבל במזרק"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong line's English",
+   "quote": "etc., slaughtered it and received it in a basin",
+   "problem": "The English belongs to Rashi line 5, not this line.",
+   "fix": "so that its tail is not opposite the altar, since he does not draw it southward the whole length of the bull, but only part of its body is between the vestibule and the altar. How does one lean - all",
+   "hebrew": {
+    "src": "r",
+    "lines": 48,
+    "quote": "נמצא זנבו שלא כנגד המזבח"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong line's English",
+   "quote": "Rebbi. Now, Rebbi against Rabbi Yosei adds",
+   "problem": "The English belongs to Rashi line 35.",
+   "fix": "the sacred knives, and a knife is called chalif",
+   "hebrew": {
+    "src": "r",
+    "lines": 27,
+    "quote": "וסכין קרוי חילוף"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong line's English",
+   "quote": "the sacred knives, and a knife is called chalif",
+   "problem": "The English belongs to Rashi line 27.",
+   "fix": "Rebbi. Now, Rebbi adds to Rabbi Yosei's",
+   "hebrew": {
+    "src": "r",
+    "lines": 35,
+    "quote": "השתא ר' אדרבי יוסי מוסיף"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction of argument",
+   "quote": "one could say that the further point",
+   "problem": "Rashi asks rhetorically whether one could possibly say so; the English asserts that one could.",
+   "fix": "can one say such a thing, that the farther point",
+   "hebrew": {
+    "src": "r",
+    "lines": 40,
+    "quote": "אפשר לומר כן המרוחק"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "this that the mishnah says 'let us say' it is not like Rebbi",
+   "problem": "It is the Gemara that said 'let us say the Mishnah is not like Rebbi'; the Mishnah says no such thing.",
+   "fix": "and as for our saying 'let us say the Mishnah is not like Rebbi'",
+   "hebrew": {
+    "src": "r",
+    "lines": 42,
+    "quote": "והאי דקא אמרי מתני' לימא דלא כרבי"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the whole courtyard is invalid in its own north",
+   "problem": "The Hebrew says valid.",
+   "fix": "even though the whole courtyard is valid on its north side",
+   "hebrew": {
+    "src": "r",
+    "lines": 46,
+    "quote": "דכל עזרה כשירה בצפון"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Let us place it explicitly",
+   "problem": "להדיא here means straight, not explicitly.",
+   "fix": "Let us stand it straight - its back to the altar"
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "He stands in the north",
+   "problem": "The one standing here is the animal, not a person.",
+   "fix": "It (the offering) stands in the north"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 50,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Cross references to 35b sugya ids and Rashi's citations of 41b and the Tosefta: not on the page."
+ ]
+}

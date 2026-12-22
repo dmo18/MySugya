@@ -1,0 +1,1426 @@
+{
+ "reviewId": "mc1-73b-d1",
+ "daf": "73b",
+ "pageReading": "Lines 1-13: continuing the baraita of 73a. David asked out of order, was answered in order, then asked again in order (1-4). If urgent, two questions get two answers, as at Ziklag (4-7). A prophet's decree can be reversed, the Urim's cannot, from 'judgment' (7-8). Names: they light up and complete their words (8-10). Gibeah: the first times the outcome was not clarified; the last time it was, and they agreed (10-13). Lines 13-14: Rabbi Yochanan, letters protrude; Reish Lakish, they join. Tzadi is missing: Rav Shmuel bar Yitzchak, Patriarchs' names; tet is missing: Rav Acha bar Yaakov, Shivtei Yeshurun (14-16). Objection from a baraita: only a priest with the Holy Spirit is asked (Zadok, Ebiathar); answer: he assists, per Rashi the priest together with the Urim (16-19). Lines 19-22: Mishnah quote, only for a king; Rabbi Abbahu derives king, priest anointed for war and Sanhedrin from Numbers 27:21. Line 23 hadran for chapter Ba Lo. Lines 24-28 Mishnah: Yom Kippur prohibitions; Rabbi Eliezer permits king and bride to wash the face and a woman after childbirth to wear a sandal, Sages forbid; measures and combining. Lines 28-30: 'forbidden'? it is karet! Rabbi Ila or Rabbi Yirmeya: for a half-measure. 30-34: fits Rabbi Yochanan (Torah prohibition); Reish Lakish concedes a rabbinic one. 34-36: then no oath-offering should apply, yet a Mishnah obligates one who swore not to eat and ate carcasses; Rabbi Shimon exempts. 36-38: he is already sworn from Sinai; Rav, Shmuel and Rabbi Yochanan: he included permitted with forbidden; Reish Lakish: he specified a half-measure per the Rabbis, or unspecified and ... cut off (38-39).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "him to be attractive, as it is stated (Isaiah 33), 'your eyes shall see the king",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "משלימין את דבריהן"
+   },
+   "problem": "This English belongs to Rashi line 36 (the king's beauty). Line 3 explains Urim and Tummim and 'they did not complete'.",
+   "fix": "'That they illuminate their words' - they explain their words. 'That they complete their words' - as we have said, their decree is not reversed. 'They did not complete' - for they were told on the first two"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'That they illuminate their words' - they explain their words.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "להיות נאה שנאמר"
+   },
+   "problem": "This English belongs to Rashi line 3 (Urim and Tummim). Line 36 says the king should look attractive, citing Isaiah 33.",
+   "fix": "to be attractive, as it is stated (Isaiah 33), 'the king"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for the Divine Presence to rest upon him, the letters would protrude",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "מפני אבשלום"
+   },
+   "problem": "This English belongs to Rashi line 24. Line 14 says 'from Avshalom: as it is stated, and Evyatar went up'.",
+   "fix": "from Avshalom. 'As it is stated, and Evyatar went up"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "from Avshalom. 'As it is stated, and Evyatar went up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לשרות שכינה עליו"
+   },
+   "problem": "This English belongs to Rashi line 14. Line 24 says the Divine Presence rests on him and the letters protrude.",
+   "fix": "for the Divine Presence to rest upon him, the letters would protrude"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "it is at least permitted rabbinically",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "אסור מיהא מדרבנן"
+   },
+   "problem": "Rashi says a half-measure is at least FORBIDDEN rabbinically according to Reish Lakish; the English says permitted.",
+   "fix": "it is at least forbidden rabbinically"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the beginning of the next chapter, 'The High Priest Comes.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "הדרן עלך בא לו"
+   },
+   "problem": "'Ba Lo' is the chapter that has just ended; the hadran closes it. The next chapter opens with Yom HaKippurim (line 24).",
+   "fix": "'We shall return to you, [chapter] Ba Lo' - the closing formula of the chapter just completed."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added qualifier",
+   "quote": "do not simply protrude nor merely join on their own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לא בולטות ולא מצטרפות"
+   },
+   "problem": "Rashi states the objection flatly: this shows the letters neither protruded nor joined. 'Simply', 'merely' and 'on their own' are unbracketed additions that anticipate the answer.",
+   "fix": "that the letters neither protruded nor joined, for if",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 omission",
+   "quote": "he should have asked, 'will Saul come down,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "הירד שאול היסגירוני"
+   },
+   "problem": "Rashi gives both questions in their proper order; the second, 'will they deliver me', is dropped.",
+   "fix": "he should have asked, 'Will Saul come down? Will they deliver me?'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 text placed on the wrong printed line",
+   "quote": "a commandment already binding from Sinai. 'By inclusion' - an oath, 'I will not eat,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "לקיים את המצוה: בכולל"
+   },
+   "problem": "The end of one comment and the opening of the next stand on printed line 53, but their English is given on line 54, so line 53 stops short.",
+   "fix": "Move these words to line 53; begin line 54 with 'of a carcass, since it takes effect ...'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "false-utterance oath-offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "שבועת ביטוי"
+   },
+   "problem": "Shevuat bitui is an oath of utterance; 'false' is not in the term.",
+   "fix": "an oath-of-utterance offering"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[46].links",
+    "rashi[47].links",
+    "rashi[48].links",
+    "rashi[49].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "yoma-073b-l28",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "חצי שיעור. כלומר פחות מכשיעור אסור מן התורה"
+   },
+   "problem": "The comment 'half a measure, meaning less than the measure is forbidden by the Torah' explains 'the one who says a half-measure is forbidden by Torah law' (segment l30, line 30). It is shown under l28, Rabbi Ila's answer, and nothing is shown under l30.",
+   "fix": "Link 47 and 48 to yoma-073b-l30; link 46 to l28 and l30; link 49 to l30 and l31."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[4].links"
+   ],
+   "severity": "S3",
+   "rule": "secondary link missing",
+   "quote": "yoma-073b-l10b",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ימים הראשונים עלו אליו ונפלו"
+   },
+   "problem": "The opening words finish the comment on 'why did they not complete' (l10a), but the line is linked only to l10b.",
+   "fix": "Add yoma-073b-l10a."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan/Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "הם שלא ביחנו"
+   },
+   "problem": "The Gibeah question and answer are anonymous. Rabbi Yochanan and Reish Lakish speak only from line 13, on how the letters work.",
+   "fix": "Baraita (continued from 73a), or the anonymous text"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Hebrew and Rashi",
+   "quote": "first two times not consulted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אורים ותומים לא פירשו להם בשני ימים הראשונים"
+   },
+   "problem": "The oracle was consulted the first two times and said 'go up'. What was missing was clarity whether they would win or be defeated; Rashi says the Urim VeTummim did not specify. The label denies the consultation, and the text puts the fault in improper consultation.",
+   "fix": "Label: 'Gibeah: outcome not clarified the first two times'. Text: 'The first two times it was not clarified whether they would win or lose; the last time it was, and the promise was fulfilled.'"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "יוחנן אומר בולטות ריש לקיש אומר מצטרפות"
+   },
+   "problem": "The dispute protrude / join is between Rabbi Yochanan and Reish Lakish, not Rav Shmuel bar Yitzchak.",
+   "fix": "Rabbi Yochanan / Reish Lakish"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "The Patriarchs' names were inscribed on the stones to supply any missing letters.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "והא לא כתיב טי\"ת אמר רב אחא בר יעקב שבטי ישורון כתיב שם"
+   },
+   "problem": "After the Patriarchs' names are added the Gemara objects that tet is still missing, and Rav Acha bar Yaakov adds 'Shivtei Yeshurun'. The Patriarchs' names do not supply all or any missing letters.",
+   "fix": "The Patriarchs' names supply the tzadi (Rav Shmuel bar Yitzchak); 'Shivtei Yeshurun' supplies the tet (Rav Acha bar Yaakov)."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Abraham etc. inscribed on the stones supply all letters of the alphabet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "והא לא כתיב טי\"ת אמר רב אחא בר יעקב שבטי ישורון כתיב שם"
+   },
+   "problem": "The Gemara says the tet is still missing after the Patriarchs' names; Rav Acha bar Yaakov answers that 'Shivtei Yeshurun' was also written. That objection, answer and speaker are left out and denied.",
+   "fix": "Rav Shmuel bar Yitzchak: the Patriarchs' names supply the tzadi. Add a step: Rav Acha bar Yaakov: 'Shivtei Yeshurun' supplies the tet."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and beyond the page",
+   "quote": "Shechinah assists",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     19
+    ],
+    "quote": "מדבר ברוח הקודש ושכינה שורה עליו אין שואלין בו"
+   },
+   "problem": "The baraita says only which priest may be consulted. 'Assists' is the Gemara's answer on line 19, not the baraita, and the label 'Only Holy Spirit can read it' is not said: the baraita does not speak of reading letters. The point of the objection (why need the Holy Spirit if the letters protrude or join?) is missing.",
+   "fix": "Label: 'Priest must have the Holy Spirit'. Text: 'A priest without the Holy Spirit and Divine Presence is not consulted (Zadok was answered, Ebiathar was not). If the letters form the answer, why is that needed?'"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts Rashi on who assists",
+   "quote": "Shechinah assists the HP",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "כהן בהדי אורים ותומים"
+   },
+   "problem": "Rashi explains that the priest assists along with the Urim VeTummim: if he is worthy, the letters protrude or join through him. The write-up has the Shechinah assisting the priest.",
+   "fix": "Label: 'The priest assists the Urim VeTummim'. Text: 'A worthy priest helps: the letters protrude or join through him.'",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "repentance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שגזירת נביא חוזרת גזירת אורים ותומים אינה חוזרת"
+   },
+   "problem": "The page says a prophet's decree may be reversed and the Urim's may not, from the word 'judgment'. It never says repentance is the cause or that prophecy is 'conditional on human response'; Rashi only names Jonah as an example.",
+   "fix": "Drop repentance: 'a prophet's decree can be reversed (Rashi: as with Jonah); the decree of the Urim VeTummim cannot, as it is called judgment.'"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "it imposes its own structure, further demonstrating its higher reliability",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שלא כסדר והחזירו לו כסדר"
+   },
+   "problem": "The page says David was answered in order and then asked again in order. It never uses this as evidence of reliability; finality is derived from the verse 'by the judgment of the Urim' alone.",
+   "fix": "Delete the sentence, or say only: 'Asked out of order, it answered the question that should have come first, and David asked again in order.'"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "unsupported slogan",
+   "quote": "Divine law vs. divine speech.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "שנאמר במשפט האורים"
+   },
+   "problem": "The contrast 'law vs speech' is not made on the page.",
+   "fix": "Delete, or 'called judgment, so it is final'."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Urim VeTummim is infallible; unlike prophecy, its answers are not subject to reversal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "גזירת אורים ותומים אינה חוזרת"
+   },
+   "problem": "The topic is explanatory and narrative, with no halachic ruling, so the bottom line must be empty. 'Infallible' also goes beyond 'its decree is not reversed'.",
+   "fix": "Empty string",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שלא כסדר והחזירו לו כסדר"
+   },
+   "problem": "Lines 1 to 13 continue the baraita that opens on 73a line 32 (Tanu Rabbanan), with no new speaker formula between; the steps credit the Gemara.",
+   "fix": "Baraita (continued from 73a)",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "scope label",
+   "quote": "and who may consult it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואין שואלין אלא למלך: מנא הני מילי"
+   },
+   "problem": "Who may consult is the subject of the next topic (from line 19b), not of this one.",
+   "fix": "Urim VeTummim: order of questions, reliability, mechanism, and which priest may be asked"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואין שואלין אלא למלך: מנא הני מילי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "only a king could consult it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הוא זה מלך וכל [בני] ישראל אתו זה משוח מלחמה וכל העדה זו סנהדרין"
+   },
+   "problem": "Rabbi Abbahu derives three cases from the verse: the king, the priest anointed for war, and the Sanhedrin. The write-up says kings only and never mentions the other two.",
+   "fix": "The Urim VeTummim is consulted for a king, the priest anointed for war, or the Sanhedrin (not for a private person)."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Kings Only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הוא זה מלך וכל [בני] ישראל אתו זה משוח מלחמה וכל העדה זו סנהדרין"
+   },
+   "problem": "Rabbi Abbahu derives three cases from the verse: the king, the priest anointed for war, and the Sanhedrin. The write-up says kings only and never mentions the other two.",
+   "fix": "The Urim VeTummim is consulted for a king, the priest anointed for war, or the Sanhedrin (not for a private person)."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Only kings may consult the Urim VeTummim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הוא זה מלך וכל [בני] ישראל אתו זה משוח מלחמה וכל העדה זו סנהדרין"
+   },
+   "problem": "Rabbi Abbahu derives three cases from the verse: the king, the priest anointed for war, and the Sanhedrin. The write-up says kings only and never mentions the other two.",
+   "fix": "The Urim VeTummim is consulted for a king, the priest anointed for war, or the Sanhedrin (not for a private person)."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Rabbi Abbahu rules only a king may consult the Urim VeTummim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הוא זה מלך וכל [בני] ישראל אתו זה משוח מלחמה וכל העדה זו סנהדרין"
+   },
+   "problem": "Rabbi Abbahu derives three cases from the verse: the king, the priest anointed for war, and the Sanhedrin. The write-up says kings only and never mentions the other two.",
+   "fix": "The Urim VeTummim is consulted for a king, the priest anointed for war, or the Sanhedrin (not for a private person)."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Only kings may consult Urim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הוא זה מלך וכל [בני] ישראל אתו זה משוח מלחמה וכל העדה זו סנהדרין"
+   },
+   "problem": "Rabbi Abbahu derives three cases from the verse: the king, the priest anointed for war, and the Sanhedrin. The write-up says kings only and never mentions the other two.",
+   "fix": "The Urim VeTummim is consulted for a king, the priest anointed for war, or the Sanhedrin (not for a private person)."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Urim VeTummim is for kings only.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הוא זה מלך וכל [בני] ישראל אתו זה משוח מלחמה וכל העדה זו סנהדרין"
+   },
+   "problem": "Rabbi Abbahu derives three cases from the verse: the king, the priest anointed for war, and the Sanhedrin. The write-up says kings only and never mentions the other two.",
+   "fix": "The Urim VeTummim is consulted for a king, the priest anointed for war, or the Sanhedrin (not for a private person)."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Derived from the Pinchas-Yehoshua verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "ולפני אלעזר הכהן יעמד ושאל לו"
+   },
+   "problem": "The verse (Numbers 27:21) has Joshua stand before Elazar the priest. Pinchas is in the Gibeah verse of the previous topic.",
+   "fix": "Derived from Numbers 27:21 (Joshua before Elazar): 'he' is the king, 'all Israel with him' the priest anointed for war, 'all the congregation' the Sanhedrin"
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The oracle and its interpretation were three separate acts.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "כהן בהדי אורים ותומים הלכך אם כהן כשר היה"
+   },
+   "problem": "The sentence names two things and calls them three. No count of acts is on the page, and Rashi describes the priest and the Urim VeTummim acting together.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by Rashi",
+   "quote": "read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     26
+    ],
+    "quote": "ואם לאו לא בולטות ולא מצטרפות"
+   },
+   "problem": "Rashi: with a worthy priest the letters protrude or join through him, and otherwise they do not protrude or join at all. The Holy Spirit is needed for the letters to act, not as a skill for reading letters already lit.",
+   "fix": "If the priest was worthy of the Divine Presence, the letters protruded or joined through him; if not, they did neither. (This belongs to topic 1.)"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "Does the Urim VeTummim answer by having letters protrude from the breastplate or by having them combine?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בולטות ריש לקיש אומר מצטרפות"
+   },
+   "problem": "This question is discussed on lines 13 to 14 in topic 1, not on this topic's lines 19 to 23.",
+   "fix": "For whom may the Urim VeTummim be consulted, and which verse teaches it?"
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "How was the answer read, and was the oracle truly self-interpreting?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כיצד נעשית רבי יוחנן אומר בולטות"
+   },
+   "problem": "The topic's lines (19b to 23) only derive from a verse who may consult. The tension, like the second half of the learner question and core move, rests on lines 13 to 19 of topic 1.",
+   "fix": "The Mishnah limits who may consult the Urim VeTummim. What verse shows it, and whom does it include?"
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "How was the letter tzadi represented in the Urim VeTummim when no tribal name contains it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "והא לא כתיב בהו צד\"י אמר רב שמואל בר יצחק"
+   },
+   "problem": "The quiz tests lines 14 to 15, in topic 1.",
+   "fix": "Ask which three parties Rabbi Abbahu finds in Numbers 27:21."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 and outside the topic's range",
+   "quote": "The Urim works through protruding or joining letters, read only by a prophet-like HP with divine assistance.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בולטות ריש לקיש אומר מצטרפות"
+   },
+   "problem": "The bottom line states no rule of lines 19 to 23. It summarises an undecided dispute of topic 1 and adds a 'prophet-like' reader.",
+   "fix": "As the Mishnah rules: the Urim VeTummim is consulted only for a king (and, per the verse, the priest anointed for war and the Sanhedrin); or leave empty."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואין שואלין אלא למלך: מנא הני מילי אמר רבי אבהו"
+   },
+   "problem": "The restriction is the Mishnah's rule, quoted before 'from where are these matters?'. Rabbi Abbahu only supplies the verse. The step labels the ruling as his (as does the core move, 'Rabbi Abbahu rules').",
+   "fix": "Split: Mishnah (quoted) for the rule; Rabbi Abbahu for the derivation.",
+   "doubt": true
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "it is reserved for national questions, not private use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ואין שואלין אלא למלך"
+   },
+   "problem": "This is the write-up's inference; the lines give no reason and do not mention private use.",
+   "fix": "Delete or mark as an inference."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "New baraita Ch.8",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "הכפורים אסור באכילה ובשתיה"
+   },
+   "problem": "The chapter opens with a Mishnah (the segment is headed Matnitin, and Gemara begins on line 28), not a baraita.",
+   "fix": "New Mishnah, Ch. 8"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "Who has the right to ask the Urim VeTummim, and what is the topic of the new chapter?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואין שואלין אלא למלך: מנא הני מילי"
+   },
+   "problem": "The Urim VeTummim is not in lines 24 to 38.",
+   "fix": "If eating on Yom Kippur is punished with karet, why does the Mishnah only say 'forbidden'?"
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 outside the topic's range",
+   "quote": "Who may consult the Urim VeTummim?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואין שואלין אלא למלך: מנא הני מילי"
+   },
+   "problem": "The quiz tests the previous topic; nothing in lines 24 to 38 answers it.",
+   "fix": "Ask what 'forbidden' in the Mishnah refers to according to Rabbi Ila (a half-measure)."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].topicTags[0]"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "Urim-VeTummim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "הכפורים אסור באכילה ובשתיה"
+   },
+   "problem": "The tag does not belong to this topic.",
+   "fix": "Replace with half-measure and oaths"
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "הכפורים אסור באכילה ובשתיה"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Mishnah derives five specific Yom Kippur afflictions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הכפורים אסור באכילה ובשתיה וברחיצה ובסיכה ובנעילת הסנדל ובתשמיש המטה"
+   },
+   "problem": "The Mishnah lists prohibitions. It derives nothing, cites no verse and does not use the word affliction; Rashi only says the Gemara will explain that these are called affliction.",
+   "fix": "The Mishnah lists what is forbidden on Yom Kippur: eating and drinking, bathing, anointing, wearing sandals, marital relations. (Rashi: these are the five afflictions, drinking being included in eating.)"
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "not temperature exposure or other suffering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "וברחיצה ובסיכה ובנעילת הסנדל ובתשמיש המטה"
+   },
+   "problem": "No line on this amud discusses or excludes heat, cold or other suffering.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the Sages derive them as five specific, active deprivations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "הכפורים אסור באכילה ובשתיה וברחיצה ובסיכה"
+   },
+   "problem": "No derivation from a verse is on the page.",
+   "fix": "The Mishnah lists them side by side; the Gemara then asks why it says 'forbidden' when eating carries karet."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Torah's language is precise, and the Sages derive the exact scope from the text.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "גמ' אסור ענוש כרת הוא"
+   },
+   "problem": "No scope is derived from the Torah's words here. The Gemara's discussion on these lines is about half-measures and oaths, which the takeaway leaves out.",
+   "fix": "'Forbidden' in the Mishnah covers even less than the full measure, which has no karet: by Torah law for Rabbi Yochanan, by rabbinic law for Reish Lakish."
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Gemara limits 'ta'anu' to the specific five active deprivations - other forms of discomfort do not substitute for the required afflictions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "לא נצרכה אלא לחצי שיעור"
+   },
+   "problem": "The Gemara on this page says nothing of the kind; it discusses the half-measure.",
+   "fix": "Students may think that where there is no karet eating is allowed; the Gemara says a half-measure is still forbidden."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "What 'Afflict Yourselves' Specifically Requires",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "גמ' אסור"
+   },
+   "problem": "These fields present the page as working out what the verse 'afflict yourselves' requires and why exactly five. Neither the verse nor that question is on the amud. The actual subject after the Mishnah (half-measure and oath) is absent from all of them.",
+   "fix": "Build these fields on the half-measure question: why 'forbidden', and does that fit Reish Lakish?"
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "why are the five identified afflictions the complete list?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "גמ' אסור"
+   },
+   "problem": "These fields present the page as working out what the verse 'afflict yourselves' requires and why exactly five. Neither the verse nor that question is on the amud. The actual subject after the Mishnah (half-measure and oath) is absent from all of them.",
+   "fix": "Build these fields on the half-measure question: why 'forbidden', and does that fit Reish Lakish?"
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "and why these five specifically?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "גמ' אסור"
+   },
+   "problem": "These fields present the page as working out what the verse 'afflict yourselves' requires and why exactly five. Neither the verse nor that question is on the amud. The actual subject after the Mishnah (half-measure and oath) is absent from all of them.",
+   "fix": "Build these fields on the half-measure question: why 'forbidden', and does that fit Reish Lakish?"
+  },
+  {
+   "id": "F55",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "'Afflict yourselves' becomes a precise, closed list, not open-ended suffering.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "גמ' אסור"
+   },
+   "problem": "These fields present the page as working out what the verse 'afflict yourselves' requires and why exactly five. Neither the verse nor that question is on the amud. The actual subject after the Mishnah (half-measure and oath) is absent from all of them.",
+   "fix": "Build these fields on the half-measure question: why 'forbidden', and does that fit Reish Lakish?"
+  },
+  {
+   "id": "F56",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker (the Hebrew names the sage)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר רבי אילא ואיתימא רבי ירמיה לא נצרכה אלא לחצי שיעור"
+   },
+   "problem": "That the Mishnah refers to less than the measure is Rabbi Ila's answer (some say Rabbi Yirmeya's); only the question is the Gemara's.",
+   "fix": "Gemara asks; Rabbi Ila (some say Rabbi Yirmeya) answers",
+   "doubt": true
+  },
+  {
+   "id": "F57",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Torah: permitted because the thing is there; Rabbinic: full amount required",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "רבי יוחנן אמר אסור מן התורה ריש לקיש אמר מותר מן התורה"
+   },
+   "problem": "The text garbles both positions. Rabbi Yochanan: a half-measure is FORBIDDEN by Torah law. Reish Lakish: permitted by Torah law, and he concedes it is forbidden rabbinically. The reasons given are not on the page.",
+   "fix": "Rabbi Yochanan: forbidden by Torah law. Reish Lakish: permitted by Torah law, but forbidden rabbinically."
+  },
+  {
+   "id": "F58",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-073b-l28",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "דאיתמר חצי שיעור רבי יוחנן אמר אסור מן התורה"
+   },
+   "problem": "The dispute stands on lines 31 to 32 (segment l31), not in segment l28 at line 28.",
+   "fix": "lineId yoma-073b-l31, vilnaLine 31"
+  },
+  {
+   "id": "F59",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-073b-l30",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אי הכי לא ניחייב עליה קרבן שבועה"
+   },
+   "problem": "The oath question starts on line 34 (segment l34), not line 30.",
+   "fix": "lineId yoma-073b-l34, vilnaLine 34"
+  },
+  {
+   "id": "F60",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-073b-l31",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמאי חייב מושבע ועומד מהר סיני הוא"
+   },
+   "problem": "The 'already sworn at Sinai' question is on line 36 (segment l36), not line 31.",
+   "fix": "lineId yoma-073b-l36, vilnaLine 36"
+  },
+  {
+   "id": "F61",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "Oath on YK eating",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "שבועה שלא אוכל ואכל נבילות וטריפות שקצים ורמשים חייב"
+   },
+   "problem": "The oath case is one who swore not to eat and ate carcasses, tereifot and creeping things. It is not about eating on Yom Kippur.",
+   "fix": "Objection from the oath not to eat"
+  },
+  {
+   "id": "F62",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misstates the argument",
+   "quote": "does an oath create a new prohibition?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אי הכי לא ניחייב עליה קרבן שבועה אלמא תנן"
+   },
+   "problem": "It is an objection to Reish Lakish, not an open question: if a half-measure is at least rabbinically forbidden, an oath about it should not bring an offering, yet a Mishnah says one who swore not to eat and ate forbidden foods is liable.",
+   "fix": "If a half-measure is forbidden rabbinically, there should be no oath-offering for it; yet the Mishnah obligates one who swore not to eat and ate carcasses.",
+   "doubt": true
+  },
+  {
+   "id": "F63",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "The oath case works only if he explicitly vowed about the half-measure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אלא במפרש חצי שיעור ואליבא דרבנן או בסתם"
+   },
+   "problem": "Reish Lakish gives two cases: he specified a half-measure (per the Rabbis), OR he swore without specifying. The write-up gives the first as the only one.",
+   "fix": "Either he specified a half-measure (per the Rabbis), or he swore without specifying (that clause is cut off at the end of the amud)."
+  },
+  {
+   "id": "F64",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "specified half-measure only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אלא במפרש חצי שיעור ואליבא דרבנן או בסתם"
+   },
+   "problem": "Reish Lakish gives two cases: he specified a half-measure (per the Rabbis), OR he swore without specifying. The write-up gives the first as the only one.",
+   "fix": "Either he specified a half-measure (per the Rabbis), or he swore without specifying (that clause is cut off at the end of the amud)."
+  },
+  {
+   "id": "F65",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail left out",
+   "quote": "He was already under the Sinai oath",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רב ושמואל ורבי יוחנן דאמרי בכולל דברים המותרים"
+   },
+   "problem": "The answer of Rav, Shmuel and Rabbi Yochanan (the oath included permitted foods along with forbidden ones) has no step, so the question looks answered only by Reish Lakish.",
+   "fix": "Add a step: Rav, Shmuel and Rabbi Yochanan: he included permitted things with forbidden things."
+  },
+  {
+   "id": "F66",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "secondary detail left out",
+   "quote": "Yom Kippur prohibitions and the chatzi shi'ur dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "והמלך והכלה ירחצו את פניהם"
+   },
+   "problem": "No field mentions the Mishnah's dispute of Rabbi Eliezer and the Sages on king, bride and woman after childbirth, or its measures (large date, cheekful) and combining rules.",
+   "fix": "Add a Mishnah step for the dispute and the measures."
+  },
+  {
+   "id": "F67",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading definition",
+   "quote": "Half the minimum measure required for liability",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "כלומר פחות מכשיעור"
+   },
+   "problem": "Rashi defines the term as any amount less than the full measure, not exactly half.",
+   "fix": "Any amount less than the minimum measure for liability; debated whether it is forbidden by Torah law or only rabbinically."
+  },
+  {
+   "id": "F68",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].he"
+   ],
+   "severity": "S3",
+   "rule": "vocalization",
+   "quote": "שִׁבּוּעָה",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-073b-l34",
+    "quote": "שְׁבוּעָה שֶׁלֹּא אוֹכַל"
+   },
+   "problem": "The word is pointed shevuah on the page, not shibbuah.",
+   "fix": "שְׁבוּעָה"
+  },
+  {
+   "id": "F69",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-073b-l34].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicts Rashi",
+   "quote": "an oath</b> to eat a half-measure of forbidden foods",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "הנשבע שלא יאכל חצי שיעור מדבר אסור ואכל"
+   },
+   "problem": "The gloss speaks of an oath TO eat a half-measure. Rashi explains an oath NOT to eat one, which he then broke by eating.",
+   "fix": "for breaking an oath not to eat a half-measure of forbidden food"
+  },
+  {
+   "id": "F70",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-073b-l10b].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi",
+   "quote": "they did not check</b> with the <i>Urim VeTummim</i>",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אורים ותומים לא פירשו להם בשני ימים הראשונים"
+   },
+   "problem": "Rashi makes the Urim VeTummim the subject: they did not clarify the outcome. The English makes the people the ones who failed to check. The Gemara's words alone allow either.",
+   "fix": "they [the Urim VeTummim] did not make clear whether they would win or be defeated",
+   "doubt": true
+  },
+  {
+   "id": "F71",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-073b-l19a].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi",
+   "quote": "The Divine Spirit <b>assisted the</b> <i>Urim VeTummim</i>",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כהן בהדי אורים ותומים"
+   },
+   "problem": "Rashi names the priest as the one who assists together with the Urim VeTummim.",
+   "fix": "The priest assisted along with the Urim VeTummim",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cited verses were checked from memory, not against a Bible text",
+  "Shevuot and Seder Olam citations in Rashi were not looked up"
+ ]
+}

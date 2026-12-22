@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-77a-c1",
+ "daf": "77a",
+ "pageReading": "Lines 1-9: end of Ezekiel 8:3, then Ezekiel 8:16; the extra words 'their backs to the Sanctuary' teach that they uncovered and relieved themselves downward. 9-12: God tells Michael his nation sinned; he pleads for the good; God will burn the good too. 12-18: the man in linen (Rashi: Gabriel) is sent for coals and the cherub hands them to him. 18-22: Rav Chana bar Bizna in the name of Rabbi Shimon Chasida: had the coals not cooled, no survivor would remain. 22-28: he reports back; Rabbi Yochanan: Gabriel was taken out from behind the curtain and struck sixty fiery lashes, for not doing as commanded and for reporting on ruin. 29-35: Dubiel of Persia serves in his place 21 days and gets 21 kings and the harbor. 35-39: Israel and the Sages are written down for the tax; Gabriel's plea from Psalms 127 (Rabbi Yitzchak: wives of scholars) is ignored. 39-43: his plea about Daniel is heard and he is let in. 43-46: the letter is swallowed; two versions on whether it was signed; so some in Persia pay and some do not. 46-47: the prince of Greece comes, he cries out, nobody heeds. 47-52: washing: Ebiathar and David's 'weary'; objection, perhaps a sandal. 52-53: Rabbi Yitzchak, 'cold water on a weary soul'; perhaps drink; no, 'on' and not 'in'. 53-55: sandal: David barefoot; perhaps of horse and whip. 55-59: Rav Nachman bar Yitzchak, Isaiah; perhaps patched shoes, as 'naked' means worn clothes. 59-61: Rav Nachman bar Yitzchak, 'keep your foot from being barefoot', final source, not rejected. 61-62: marital relations: 'if you afflict my daughters', unexplained when the amud ends. 63: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan Chasida",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר ר' שמעון חסידא"
+   },
+   "problem": "The teaching about the cooled coals is by Rav Chana bar Bizna in the name of Rabbi Shimon Chasida, not Rabbi Yochanan. The page summary and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Rabbi Shimon Chasida in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "א\"ר יוחנן באותה שעה"
+   },
+   "problem": "The statement that Gabriel was taken out from behind the curtain and struck is by Rabbi Yochanan, not Rabbi Shimon.",
+   "fix": "Rabbi Yochanan in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אלא אמר ר' יצחק מהכא"
+   },
+   "problem": "This step is the statement of the named sage Rabbi Yitzchak, as its own label and text say; the speaker is given as the Gemara.",
+   "fix": "Rabbi Yitzchak"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the first three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55,
+     59
+    ],
+    "quote": "אלא אמר רב נחמן בר יצחק מהכא מנעי רגלך מיחף"
+   },
+   "problem": "Only two verses (David and Isaiah) are met with another reading. The third verse, \"keep your foot from being barefoot\", is the final source and is not rejected.",
+   "fix": "\"each of the first two verses\" and \"the first two are met with another reading\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "אלא בבגדים בלויים הכא נמי במנעלים המטולאים"
+   },
+   "problem": "Nothing on the page derives or mentions a general rule about treating doubts stringently; the lines only suggest reading \"barefoot\" as patched shoes.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     59,
+     61
+    ],
+    "quote": "מנעי עצמך מן החטא כדי שלא יבא רגלך לידי יחוף"
+   },
+   "problem": "The page states no halacha here. The lines bring a verse as a source and explain it as a warning against sin and idle talk; no ruling is given.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "דכתיב אם תענה את בנותי"
+   },
+   "problem": "The verse is quoted only as the source that refraining from marital relations is called affliction. No rule about doubts is on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah for marital relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "דכתיב אם תענה את בנותי"
+   },
+   "problem": "\"If you afflict my daughters\" is a Torah verse (Genesis 31:50) quoted by the Gemara as its source, not a Mishnah.",
+   "fix": "\"the verse for marital relations, quoted at the foot of the amud.\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English belongs to another Rashi line",
+   "quote": "upon a weary soul' - so we see that for [lack of] washing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "לומר דוחה הוא את הדבר אולי ישוב"
+   },
+   "problem": "The English does not translate Rashi line 3; it belongs to a different line of this page.",
+   "fix": "to say that he is delaying the matter, hoping perhaps God will relent from His wrath and be appeased for them."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English belongs to another Rashi line",
+   "quote": "to say that he is delaying the matter, hoping perhaps God will relent from His wrath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "על נפש עיפה אלמא מרחיצה"
+   },
+   "problem": "The English does not translate Rashi line 34; it belongs to a different line of this page.",
+   "fix": "upon a weary soul' - so we see that for [lack of] washing"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English belongs to another Rashi line",
+   "quote": "to a chariot of horses, and his 'barefoot' is about the wearing of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "לחם בעצב וביגיעה כן יתן הזן את"
+   },
+   "problem": "The English does not translate Rashi line 17; it belongs to a different line of this page.",
+   "fix": "bread in sorrow and toil. 'So He gives' - He who feeds"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English belongs to another Rashi line",
+   "quote": "bread in sorrow and toil. 'So He gives' - He who feeds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "במרכבת סוסים ויחף דידיה בנעילת"
+   },
+   "problem": "The English does not translate Rashi line 39; it belongs to a different line of this page.",
+   "fix": "to a chariot of horses, and his 'barefoot' is about the wearing of"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English belongs to another Rashi line",
+   "quote": "it an affliction, as it is written, 'in all in which was afflicted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "בדבריך על שדברתי בך אשכחיה"
+   },
+   "problem": "The English does not translate Rashi line 20; it belongs to a different line of this page.",
+   "fix": "because of your words' - because I spoke of you. 'he found'"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English belongs to another Rashi line",
+   "quote": "because of your words' - because I spoke of you. 'he found'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "ליה עינוי דכתיב בכל אשר התענה"
+   },
+   "problem": "The English does not translate Rashi line 36; it belongs to a different line of this page.",
+   "fix": "it an affliction, as it is written, 'in all in which was afflicted"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 279,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; only the packet text was available.",
+  "Verse citations in the shown English were checked from memory, not against a Bible text.",
+  "Content of 76b and 77b beyond the context lines in the packet."
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-52a-c3",
+ "daf": "52a",
+ "pageReading": "Lines 1-2: the end of the statement begun on 51b, 'to enter directly', then R. Yosei's reply: Israel are beloved, since Scripture did not require them to use an agent. Lines 2-3: the Gemara asks why, for R. Yehuda, he should not enter between the menorah and the wall; his garments would be blackened. Lines 4-5: R. Natan says the Sages did not decide whether the amah traksin is like inside or outside. Lines 5-13: Ravina asks why; if because the verses give 60, 40 and 20 and we do not know to which the cubit belongs, lines 13-16: perhaps to neither, since space is counted and walls are not, and wherever walls are counted it is counted for itself. Lines 16-20: the mishnah's list (5, 11, 6, 40, 1, 20, 6, 6, 5). Lines 20-21: rather, its sanctity is in doubt. Lines 21-24: this is what R. Yochanan said, that Yosef of Hutzal asked about I Kings 6:19. Lines 24-26: two phrasings; Rashi: in the first the devir itself lacks the inside's sanctity, in the second its place was of the inside. Lines 26-28: objection, was he in doubt, when Isi ben Yehuda taught that five verses in the Torah have no resolution. Left open; line 29 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added claim about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "קדושתיה אי כלפנים אי כלחוץ"
+   },
+   "problem": "The page states only what the doubt about the cubit is about. No line speaks of a practice or of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (general rule not on the page)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לא הכריעו בו חכמים אי כלפנים אי כלחוץ"
+   },
+   "problem": "The page says only that the Sages did not decide about the cubit. It states no rule about how doubts are treated and is not presented as the source of one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for Scripture)",
+   "quote": "for the Mishnah did not require them to use an agent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חביבין ישראל שלא הצריכן הכתוב לשליח"
+   },
+   "problem": "The Hebrew says the verse (Scripture) did not require an agent, and Rashi cites I Kings 8. It is not the Mishnah. The summary and the topic overview say 'the verse', so the screen also contradicts itself.",
+   "fix": "for the verse did not require them to use an agent"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Sages' doubt about the one-cubit partition is explained here as a doubt about its sanctity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אלא קדושתיה אי כלפנים אי כלחוץ"
+   },
+   "problem": "No halachic ruling is stated in these lines. The topic is analytical and its own resolution says the doubt is not resolved, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: R. Yochanan's report ties the doubt about the partition's sanctity to a question about how one verse is read",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "ומי מספקא ליה והתניא איסי בן יהודה אומר חמש מקראות בתורה אין להן הכרע"
+   },
+   "problem": "No ruling is stated. The question is left open and the amud ends inside an objection, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Mishnah there speaks of three curtains with a cubit between them",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "שתי הפרוכת המבדילות בין הקדש ובין קדש הקדשים וביניהן אמה"
+   },
+   "problem": "The Mishnah on 51b speaks of two curtains, and the Gemara there says the Rabbis made two curtains (51b line 23, ועבוד שתי פרוכת). The item says three in both places ('and so made three curtains').",
+   "fix": "the Mishnah there speaks of two curtains with a cubit between them ... and so made two curtains"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara for Rashi)",
+   "quote": "(as The Gemara states it)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דמקום הדביר גופיה משל פנים הוה"
+   },
+   "problem": "That the partition's own place was of the inside is Rashi's explanation of the second reading. The Gemara gives only the two ways of reading the words and states no consequence. Every other field of the topic credits this to Rashi.",
+   "fix": "(as Rashi explains it)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "on the inside' - that the place of the devir [the partition] itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "פירותיהן דרך טרקסמון כדי לחייבם"
+   },
+   "problem": "This English does not translate this line; it translates Rashi entry 33. The English of entries 12 and 33 has been exchanged.",
+   "fix": "their produce by way of the traksmon [the front entrance], in order to obligate them"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "their produce by way of the traksmon [the front entrance], in order to obligate them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "דמקום הדביר גופיה"
+   },
+   "problem": "This English does not translate this line; it translates Rashi entry 12. The English of entries 12 and 33 has been exchanged.",
+   "fix": "on the inside' - that the place of the devir [the partition] itself"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "of the Holy of Holies, which is on the inside of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "במעשר ברכות דף לה למדנו"
+   },
+   "problem": "This English does not translate this line; it translates Rashi entry 16. The English of entries 13 and 16 has been exchanged.",
+   "fix": "in tithes (Berachot 35b) - we learn from this"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in tithes (Berachot 35b) - we learn from this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "קדשי הקדשים שהוא לפנים מן"
+   },
+   "problem": "This English does not translate this line; it translates Rashi entry 13. The English of entries 13 and 16 has been exchanged.",
+   "fix": "of the Holy of Holies, which is on the inside of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "resolution for them' - to know where they lean.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "הבית מחיצה עשה שמפסקת בתוך"
+   },
+   "problem": "This English does not translate this line; it translates Rashi entry 36. The English of entries 27 and 36 has been exchanged.",
+   "fix": "the house' - he made a partition that divides within"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the house' - he made a partition that divides within",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "להם הכרע לדעת היכן הן נוטין"
+   },
+   "problem": "This English does not translate this line; it translates Rashi entry 27. The English of entries 27 and 36 has been exchanged.",
+   "fix": "resolution for them' - to know where they lean."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-052a-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "With regard to <b>what</b> case <b>is</b> the verse <b>speaking?</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-052a-l21",
+    "quote": "הֵיכִי קָאָמַר קְרָא"
+   },
+   "problem": "The words ask how the verse is to be read (what it is saying), not what case it deals with. The next lines and Rashi treat it as a question of phrasing. The following segment's English makes this clear, so the harm is small.",
+   "fix": "How is the verse speaking? (that is, how should it be read)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 78,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or any outside edition.",
+  "Rashi's citations of the Jerusalem Talmud and Berachot 35b, beyond the words on this page.",
+  "No argumentFlow step carries a speaker field, so speakers were checked in the step labels and texts only."
+ ]
+}

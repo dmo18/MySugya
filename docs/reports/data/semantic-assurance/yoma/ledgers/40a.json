@@ -1,0 +1,3164 @@
+{
+ "module": "yoma",
+ "daf": "40a",
+ "candidateFingerprint": "0ab83c14c3e25c7875f00b8b351c81395cea653cb548ebdebdaab02dc9147bd2",
+ "topics": [
+  {
+   "sugyaId": "yoma-040a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 31
+   },
+   "dafEndState": "MID_PROOF",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "39b",
+    "startVilnaLine": 42,
+    "endVilnaLine": 51,
+    "justification": "40a opens with 'but according to that version', continuing the dispute of R. Yannai and R. Yochanan and the objection begun on 39b lines 42-51."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked every label, text and learning field against lines 1-31 and Rashi 1-64; no leftover false claim found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked R. Yehuda, R. Shimon, R. Yannai (Rashi) and the Rabbis in every field."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared attributions across summary, whats, flow, quiz and misconceptions."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared hint, coreMove, resolution, takeaway, ahaMoment and memoryAnchor with lines 28-31."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says both challenges are answered and the dispute is not decided."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Line 31 is described as cut off; no content of the following teaching is stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each semantic field has a quote; only prerequisiteKnowledge rests on 39b and says so."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked all three quiz pairs against lines 7-15 and 28-31."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the amud states no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary and whats follow the order of the amud."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked all learning fields against the two challenges and their answers."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both corrections match lines 6-7 and 29-31."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Only a bare id for 39b is listed, with no descriptive prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked three elements against lines 12-27 and Rashi 43-48."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz source lines were compared with the Vilna lines they name; all fall on the cited words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All source lines fall within 1-31; line 32 is only the catchword."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The drawing of the lots. Rashi: the lot's rising from the urn is the actual drawing.",
+     "claims": [
+      {
+       "claim": "hagrala is the drawing of the lots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אי הגרלה הגרלה ממש"
+       }
+      },
+      {
+       "claim": "Rashi: the lot's rising is the actual drawing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "היינו בעלייה דהוא הגרלה ממש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "הַגְרָלָה",
+     "claims": [
+      {
+       "claim": "the term for drawing stands on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הגרלה מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "hagrala",
+     "claims": [
+      {
+       "claim": "hagrala transliterates the word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אי הגרלה הגרלה ממש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The placing of the lots, distinguished on this amud from the actual drawing.",
+     "claims": [
+      {
+       "claim": "placing is distinguished from actual drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "הגרלה ממש קא אמריתו פליגנא עלייכו בחדא אי הגרלה דקאמריתו היינו הנחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "הַנָּחָה",
+     "claims": [
+      {
+       "claim": "the noun for placing stands on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "היינו הנחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "hanacha",
+     "claims": [
+      {
+       "claim": "hanacha transliterates the word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "היינו הנחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Indispensable. Said here of the drawing of the lots, and of the bull in relation to the goat (Rashi: a service of the goat done before the service of the bull that should come first is disqualified).",
+     "claims": [
+      {
+       "claim": "indispensable is said of the drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "teaching: the bull is indispensable to the goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פר מעכב את השעיר"
+       }
+      },
+      {
+       "claim": "Rashi: a goat service done before the bull's preceding service is disqualified",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         41
+        ],
+        "quote": "אם הקדים אחת מן העבודות של שעיר המאוחרות לשל פר ועשאה קודם לפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מְעַכֵּב",
+     "claims": [
+      {
+       "claim": "the word me'akev stands on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פר מעכב את השעיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "me'akev",
+     "claims": [
+      {
+       "claim": "me'akev transliterates the word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פר מעכב את השעיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud asks whether drawing the lots for the goats is indispensable. By the version in which the dispute is about R. Yehuda's view (so Rashi), one side says it is not indispensable, and the teaching under discussion fits R. Yehuda; for the side that says it is indispensable, the teaching is changed to 'it is a mitzva to place'. A challenge follows: 'it is a mitzva to draw the lots and to confess; if he did not draw the lots and did not confess, it is valid.' Changing this too to 'place' runs into R. Shimon's words in the latter clause, 'if he did not draw the lots it is valid, if he did not confess it is invalid', since it was taught that when one of the goats died, R. Shimon has a partner goat brought without a drawing. The Gemara answers that R. Shimon did not know which act the Rabbis meant, and replied to both possibilities. A second challenge comes from a teaching that the bull is indispensable to the goat but the goat is not indispensable to the bull, in the applications inside. The Gemara looks for the case, suggests that the bull's inner applications were done before the lots were drawn, and infers that the drawing is not indispensable. It answers that the teaching is R. Shimon's, or that it is R. Yehuda's and only the order is not indispensable, while the drawing itself is. The amud ends 'and they follow their own reasoning, as it was taught', and the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the amud asks whether the drawing is indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דאמר הגרלה לא מעכבא"
+       }
+      },
+      {
+       "claim": "version in which the dispute is about R. Yehuda (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אליבא דרבי יהודה פליגי ואמר רבי ינאי מעכבא"
+       }
+      },
+      {
+       "claim": "for the side holding not indispensable, the teaching is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         3
+        ],
+        "quote": "למאן דאמר לא מעכבא הא מני ר' יהודה היא"
+       }
+      },
+      {
+       "claim": "for the side holding indispensable, teach 'a mitzva to place'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "למ\"ד מעכבא הא מני תני מצוה להניח"
+       }
+      },
+      {
+       "claim": "teaching: mitzva to draw and confess; without either it is valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מצוה להגריל ולהתודות לא הגריל ולא התודה כשר"
+       }
+      },
+      {
+       "claim": "changing to 'place' meets the latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "וכי תימא הכי נמי להניח אימא סיפא רבי שמעון אומר לא הגריל כשר"
+       }
+      },
+      {
+       "claim": "R. Shimon: if one goat died, a partner is brought without a drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מת אחד מהן מביא חבירו שלא בהגרלה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "R. Shimon did not know what the Rabbis meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' שמעון לא ידע מאי קאמרי רבנן והכי קאמר להו"
+       }
+      },
+      {
+       "claim": "teaching: the bull is indispensable to the goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פר מעכב את השעיר"
+       }
+      },
+      {
+       "claim": "the goat is not indispensable to the bull, in the inner applications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ושעיר אין מעכב את הפר במתנות שבפנים"
+       }
+      },
+      {
+       "claim": "the Gemara asks what the case is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אלא שעיר אין מעכב את הפר מאי ניהו"
+       }
+      },
+      {
+       "claim": "suggested case: bull's inner applications before the drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אלא לאו דאקדים מתנות דפר בפנים מקמי הגרלה"
+       }
+      },
+      {
+       "claim": "order not indispensable, so the drawing is not either (challenge)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא עיקרא הגרלה נמי לא מעכבא"
+       }
+      },
+      {
+       "claim": "answer: it is R. Shimon's, who holds the drawing not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "רבי שמעון היא דאמר הגרלה לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      },
+      {
+       "claim": "amud ends 'they follow their own reasoning, as it was taught', cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ואזדו לטעמייהו דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l01].label",
+     "class": "SEMANTIC",
+     "value": "For the side that says 'not indispensable': the teaching is R. Yehuda's",
+     "claims": [
+      {
+       "claim": "for the side holding not indispensable, the teaching is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         3
+        ],
+        "quote": "למאן דאמר לא מעכבא הא מני ר' יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l01].text",
+     "class": "SEMANTIC",
+     "value": "According to the version in which they disagree (Rashi: about R. Yehuda's view), it is well for the one who says the drawing is not indispensable: whose view is this teaching? It is R. Yehuda's.",
+     "claims": [
+      {
+       "claim": "according to the version in which they disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "להך לישנא דאמרת פליגי"
+       }
+      },
+      {
+       "claim": "Rashi: they disagree about R. Yehuda's view",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אליבא דרבי יהודה פליגי ואמר רבי ינאי מעכבא"
+       }
+      },
+      {
+       "claim": "for the side holding not indispensable, the teaching is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         3
+        ],
+        "quote": "למאן דאמר לא מעכבא הא מני ר' יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l01].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines explain which tanna the teaching follows for the side that denies indispensability, so it is an explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l03].label",
+     "class": "SEMANTIC",
+     "value": "For the side that says 'indispensable': teach 'a mitzva to place'",
+     "claims": [
+      {
+       "claim": "for the side holding indispensable, teach 'a mitzva to place'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "למ\"ד מעכבא הא מני תני מצוה להניח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l03].text",
+     "class": "SEMANTIC",
+     "value": "But for the one who says it is indispensable, whose view is this? Teach: it is a mitzva to place. Rashi: and if he did not place, it is valid; on this all agree, because the verse states the placing only once, while it repeats the rising of the lot.",
+     "claims": [
+      {
+       "claim": "for the side holding indispensable, teach 'a mitzva to place'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "למ\"ד מעכבא הא מני תני מצוה להניח"
+       }
+      },
+      {
+       "claim": "Rashi: not placing is valid and all agree",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "תני מצוה להניח. ואם לא הניח כשר ובהא כולי עלמא מודו"
+       }
+      },
+      {
+       "claim": "Rashi: placing is stated once",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "לא תנא בה קרא אלא חדא זימנא הוא דכתיב ונתן אהרן"
+       }
+      },
+      {
+       "claim": "Rashi: the rising is repeated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         8
+        ],
+        "quote": "אבל בעלייה תנא בה קרא דכתיב והקריב אהרן את השעיר אשר עלה עליו וגו' וכתיב והשעיר אשר עלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words 'teach: it is a mitzva to place' resolve the question of whose teaching it is, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l04].label",
+     "class": "SEMANTIC",
+     "value": "Come and hear: without drawing or confession it is valid",
+     "claims": [
+      {
+       "claim": "teaching: mitzva to draw and confess; without either it is valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מצוה להגריל ולהתודות לא הגריל ולא התודה כשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l04].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: it is a mitzva to draw the lots and to confess (Rashi: over the goat that is sent away); if he did not draw the lots and did not confess, it is valid.",
+     "claims": [
+      {
+       "claim": "teaching: mitzva to draw and confess; without either it is valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מצוה להגריל ולהתודות לא הגריל ולא התודה כשר"
+       }
+      },
+      {
+       "claim": "Rashi: the confession is over the goat sent away",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ולהתודות. על שעיר המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l04].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The come-and-hear teaching says not drawing is valid, which challenges the view that drawing is indispensable."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l05].label",
+     "class": "SEMANTIC",
+     "value": "Reading 'place' here too meets R. Shimon's latter clause",
+     "claims": [
+      {
+       "claim": "reading 'place' here meets the latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "וכי תימא הכי נמי להניח אימא סיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l05].text",
+     "class": "SEMANTIC",
+     "value": "If you say that here too it means 'to place', say the latter clause: R. Shimon says, if he did not draw the lots it is valid; if he did not confess it is invalid.",
+     "claims": [
+      {
+       "claim": "if you say it means 'place' here too, say the latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "וכי תימא הכי נמי להניח אימא סיפא"
+       }
+      },
+      {
+       "claim": "R. Shimon: no drawing is valid, no confession invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי שמעון אומר לא הגריל כשר לא התודה פסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l05].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The latter clause rules out the proposed reading 'to place', so the step rejects that way out."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l07].label",
+     "class": "SEMANTIC",
+     "value": "'Did not place' would make R. Shimon hold the drawing indispensable, against his own words",
+     "claims": [
+      {
+       "claim": "reading 'did not place' would make R. Shimon hold the drawing indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אילימא לא הניח מכלל דרבי שמעון סבר הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "R. Shimon: if one goat died, a partner is brought without a drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מת אחד מהן מביא חבירו שלא בהגרלה דברי רבי שמעון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l07].text",
+     "class": "SEMANTIC",
+     "value": "What is 'did not draw'? If it means 'did not place', it follows that R. Shimon holds the drawing is indispensable. But it was taught: if one of them died, he brings a partner goat without a drawing; these are the words of R. Shimon. Rashi: it died after the drawing, and he brings one from the market in its place, to be the partner of the one still standing.",
+     "claims": [
+      {
+       "claim": "asks what 'did not draw' means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מאי לא הגריל"
+       }
+      },
+      {
+       "claim": "reading 'did not place' would make R. Shimon hold the drawing indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אילימא לא הניח מכלל דרבי שמעון סבר הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "R. Shimon: if one goat died, a partner is brought without a drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מת אחד מהן מביא חבירו שלא בהגרלה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "Rashi: it died after the drawing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מת אחד מהן. לאחר הגרלה"
+       }
+      },
+      {
+       "claim": "Rashi: one from the market partners the survivor",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מביא אחד מן השוק תחת זה שמת ויהא חבירו של זה העומד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l07].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines press that R. Shimon cannot mean placing given the partner-goat ruling, which keeps the challenge standing."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l10].label",
+     "class": "SEMANTIC",
+     "value": "R. Shimon did not know what the Rabbis meant",
+     "claims": [
+      {
+       "claim": "R. Shimon did not know what the Rabbis meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' שמעון לא ידע מאי קאמרי רבנן והכי קאמר להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l10].text",
+     "class": "SEMANTIC",
+     "value": "R. Shimon did not know what the Rabbis were saying, and this is what he says to them: if by 'drawing' you mean the actual drawing, I disagree with you on one point; if the 'drawing' you speak of is the placing, I disagree with you on two. Rashi: the one point is 'he did not confess'; the two are that for R. Shimon the drawing is not indispensable at all, and the confession is.",
+     "claims": [
+      {
+       "claim": "R. Shimon did not know what the Rabbis meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' שמעון לא ידע מאי קאמרי רבנן והכי קאמר להו"
+       }
+      },
+      {
+       "claim": "if actual drawing is meant, he disagrees on one point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי הגרלה הגרלה ממש קא אמריתו פליגנא עלייכו בחדא"
+       }
+      },
+      {
+       "claim": "if the placing is meant, he disagrees on two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה פליגנא עלייכו בתרתי"
+       }
+      },
+      {
+       "claim": "Rashi: the one point is that he did not confess",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "פליגנא עלייכו בחדא בלא התודה"
+       }
+      },
+      {
+       "claim": "Rashi: the two are that the drawing is not indispensable and confession is",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "בתרתי דלדידי הגרלה לא מעכבא כלל והוידוי מעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l10].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Shimon's not knowing the Rabbis' meaning resolves the difficulty from the latter clause."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l15a].label",
+     "class": "SEMANTIC",
+     "value": "Come and hear: the bull is indispensable to the goat",
+     "claims": [
+      {
+       "claim": "come and hear: bull indispensable to goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ת\"ש פר מעכב את השעיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l15a].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: the bull is indispensable to the goat. Rashi: if he did one of the goat's services before a service of the bull that should come first, it is disqualified, and he must do it again after the bull.",
+     "claims": [
+      {
+       "claim": "come and hear: bull indispensable to goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ת\"ש פר מעכב את השעיר"
+       }
+      },
+      {
+       "claim": "Rashi: a goat service done before the bull's preceding service is disqualified",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         41
+        ],
+        "quote": "אם הקדים אחת מן העבודות של שעיר המאוחרות לשל פר ועשאה קודם לפר"
+       }
+      },
+      {
+       "claim": "Rashi: it must be redone after the bull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         42
+        ],
+        "quote": "מעכבא ופוסלה ואינה עולה לו וצריך לחזור ולעשותה לאחר הפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l15a].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The bull teaching is introduced with come-and-hear as the start of a second challenge."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l15b].label",
+     "class": "SEMANTIC",
+     "value": "But the goat is not indispensable to the bull",
+     "claims": [
+      {
+       "claim": "the goat is not indispensable to the bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ושעיר אין מעכב את הפר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l15b].text",
+     "class": "SEMANTIC",
+     "value": "And the goat is not indispensable to the bull, in the applications inside. Rashi: if he did a service of the bull before a service of the goat that should come first, the bull's service is not disqualified.",
+     "claims": [
+      {
+       "claim": "the goat is not indispensable to the bull, in the inner applications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ושעיר אין מעכב את הפר במתנות שבפנים"
+       }
+      },
+      {
+       "claim": "Rashi: a bull service advanced before the goat's is not disqualified",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         50
+        ],
+        "quote": "אם הקדים עבודת הפר והוא מן המאוחרות לשל שעיר ועשאה לפני שעיר אין השעיר שהיה ראוי ליקדם לה פוסלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l15b].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The goat clause is the half of the quoted teaching that the challenge turns on."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l16].label",
+     "class": "SEMANTIC",
+     "value": "The first clause is clear; what is the case of the second?",
+     "claims": [
+      {
+       "claim": "first clause is clear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בשלמא פר מעכב את השעיר"
+       }
+      },
+      {
+       "claim": "asks the case of the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אלא שעיר אין מעכב את הפר מאי ניהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l16].text",
+     "class": "SEMANTIC",
+     "value": "It is well that the bull is indispensable to the goat: if he did the goat before the bull, he has done nothing. But 'the goat is not indispensable to the bull', what is the case?",
+     "claims": [
+      {
+       "claim": "goat done before bull counts for nothing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "בשלמא פר מעכב את השעיר דאי אקדמיה לשעיר מקמי פר לא עבד ולא כלום"
+       }
+      },
+      {
+       "claim": "asks the case of the second clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אלא שעיר אין מעכב את הפר מאי ניהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l16].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines ask what case the second clause describes, ending with a direct question."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l19].label",
+     "class": "SEMANTIC",
+     "value": "Not the bull's Sanctuary applications before the goat's inner ones",
+     "claims": [
+      {
+       "claim": "proposed case: bull's Sanctuary applications before the goat's inner ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         21
+        ],
+        "quote": "דאי אקדים מתנות דפר בהיכל מקמי מתנות דשעיר בפנים"
+       }
+      },
+      {
+       "claim": "'statute' is written about them, so that case is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "חוקה כתיב בהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l19].text",
+     "class": "SEMANTIC",
+     "value": "If you say he did the bull's applications in the Sanctuary (Rashi: on the curtain) before the goat's applications inside, 'statute' is written about them. Rashi: even R. Yehuda agrees that 'statute' is written about matters done inside, and here he changed the order of an inner service.",
+     "claims": [
+      {
+       "claim": "proposed case: bull's Sanctuary applications before the goat's inner ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         21
+        ],
+        "quote": "דאי אקדים מתנות דפר בהיכל מקמי מתנות דשעיר בפנים"
+       }
+      },
+      {
+       "claim": "'statute' is written about them, so that case is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "חוקה כתיב בהו"
+       }
+      },
+      {
+       "claim": "Rashi: Sanctuary means on the curtain",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "בהיכל. על הפרוכת"
+       }
+      },
+      {
+       "claim": "Rashi: even R. Yehuda agrees statute covers inner matters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         57
+        ],
+        "quote": "אפילו רבי יהודה מודה דאדברים הנעשין בפנים כתיב חוקה"
+       }
+      },
+      {
+       "claim": "Rashi: here an inner service's order was changed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         58
+        ],
+        "quote": "והרי שינה זה בעבודות פנים שהרי הקדים לה את של חוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l19].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Sanctuary case is proposed and dismissed because statute is written about the inner applications."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l21].label",
+     "class": "SEMANTIC",
+     "value": "Rather, the bull's inner applications before the drawing; so the drawing is not indispensable",
+     "claims": [
+      {
+       "claim": "suggested case: bull's inner applications before the drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אלא לאו דאקדים מתנות דפר בפנים מקמי הגרלה"
+       }
+      },
+      {
+       "claim": "order not indispensable, so the drawing is not either (challenge)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא עיקרא הגרלה נמי לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l21].text",
+     "class": "SEMANTIC",
+     "value": "Rather, is it not that he did the bull's applications inside before the drawing of the lots? And since the order is not indispensable, the drawing itself is also not indispensable. Rashi: the drawing is the only service of the goat that comes before the bull's inner applications.",
+     "claims": [
+      {
+       "claim": "suggested case: bull's inner applications before the drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אלא לאו דאקדים מתנות דפר בפנים מקמי הגרלה"
+       }
+      },
+      {
+       "claim": "order not indispensable, so the drawing is not either (challenge)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא עיקרא הגרלה נמי לא מעכבא"
+       }
+      },
+      {
+       "claim": "Rashi: only the drawing precedes the bull's inner applications",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         60
+        ],
+        "quote": "אינך מוצא עבודות שעיר קודם מתנות דפר בפנים אלא זו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l21].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The case before the drawing yields an inference that the drawing is not indispensable, which challenges that view."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l23].label",
+     "class": "SEMANTIC",
+     "value": "No: the bull's altar applications before the goat's in the Sanctuary, following R. Yehuda",
+     "claims": [
+      {
+       "claim": "alternative: bull's altar applications before goat's in the Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאקדים מתנות דפר במזבח מקמי מתנות דשעיר בהיכל"
+       }
+      },
+      {
+       "claim": "this follows R. Yehuda: white-garment services outside are not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "ורבי יהודה היא דאמר דברים הנעשין בבגדי לבן בחוץ לא מעכבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l23].text",
+     "class": "SEMANTIC",
+     "value": "No: he did the bull's applications on the altar (Rashi: the inner altar) before the goat's applications in the Sanctuary, and it is R. Yehuda's view, who says that matters done in white garments outside are not indispensable.",
+     "claims": [
+      {
+       "claim": "alternative: bull's altar applications before goat's in the Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאקדים מתנות דפר במזבח מקמי מתנות דשעיר בהיכל"
+       }
+      },
+      {
+       "claim": "Rashi: the inner altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         62
+        ],
+        "quote": "דאקדים מתנות דפר. על מזבח הפנימי"
+       }
+      },
+      {
+       "claim": "this follows R. Yehuda: white-garment services outside are not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "ורבי יהודה היא דאמר דברים הנעשין בבגדי לבן בחוץ לא מעכבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l23].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Opening with 'no', the altar case answers the inference by offering another reading."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l27].label",
+     "class": "SEMANTIC",
+     "value": "But it is taught about the applications inside",
+     "claims": [
+      {
+       "claim": "rejected because the teaching says 'inside'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והא במתנות שבפנים קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l27].text",
+     "class": "SEMANTIC",
+     "value": "But it teaches 'in the applications inside', which does not fit applications on the altar.",
+     "claims": [
+      {
+       "claim": "rejected because the teaching says 'inside'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והא במתנות שבפנים קתני"
+       }
+      },
+      {
+       "claim": "the proposal concerned the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מתנות דפר במזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l27].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The wording 'inside' is used to dismiss the altar reading."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l28].label",
+     "class": "SEMANTIC",
+     "value": "Rather, it is R. Shimon's view",
+     "claims": [
+      {
+       "claim": "rather it is R. Shimon's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אלא הא מני רבי שמעון היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l28].text",
+     "class": "SEMANTIC",
+     "value": "Rather, whose view is this? It is R. Shimon's, who says the drawing of the lots is not indispensable.",
+     "claims": [
+      {
+       "claim": "whose view: R. Shimon's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא מני רבי שמעון היא"
+       }
+      },
+      {
+       "claim": "answer: it is R. Shimon's, who holds the drawing not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "רבי שמעון היא דאמר הגרלה לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l28].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Attributing the teaching to R. Shimon resolves the challenge."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l29].label",
+     "class": "SEMANTIC",
+     "value": "Or it is R. Yehuda's: the order is not indispensable, the drawing is",
+     "claims": [
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l29].text",
+     "class": "SEMANTIC",
+     "value": "And if you wish, say: it is indeed R. Yehuda's; granted that the order is not indispensable, the drawing nevertheless is. Rashi: for R. Yehuda 'statute' is not written about matters done outside, but leaving the drawing out entirely does disqualify, because the verse repeats it.",
+     "claims": [
+      {
+       "claim": "alternatively it is indeed R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ואיבעית אימא לעולם רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      },
+      {
+       "claim": "Rashi: statute not written about outer matters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         63
+        ],
+        "quote": "לרבי יהודה לא כתיבה חוקה אדברים הנעשים בחוץ"
+       }
+      },
+      {
+       "claim": "Rashi: omitting it entirely disqualifies as the verse repeats it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         63,
+         64
+        ],
+        "quote": "כי עקר לה לגמרי מעכבא דתנא בה קרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l29].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The if-you-wish alternative is a second resolution of the same challenge."
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l31].label",
+     "class": "SEMANTIC",
+     "value": "They follow their own reasoning, as it was taught",
+     "claims": [
+      {
+       "claim": "amud ends 'they follow their own reasoning, as it was taught', cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ואזדו לטעמייהו דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l31].text",
+     "class": "SEMANTIC",
+     "value": "And they follow their own reasoning, as it was taught. Rashi: this refers to the dispute about one who did not confess, and the text reads it before 'come and hear: the bull is indispensable to the goat'. The sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "amud ends 'they follow their own reasoning, as it was taught', cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ואזדו לטעמייהו דתניא"
+       }
+      },
+      {
+       "claim": "Rashi: refers to the dispute over not confessing, read before the bull teaching",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         64,
+         64
+        ],
+        "quote": "אפלוגתא דלא התודה קאי ומיקמי תא שמע פר מעכב את השעיר גרסינן ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-040a-l31].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The closing words introduce the teaching that will explain the two sides' reasoning."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two stacked challenges with emendation, rejected cases and alternative answers make the amud advanced."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the order of the drawing is not indispensable, does it follow that the drawing itself is not indispensable either?",
+     "claims": [
+      {
+       "claim": "order not indispensable, so the drawing is not either (challenge)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא עיקרא הגרלה נמי לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Is drawing the lots indispensable? Two challenges and their answers",
+     "claims": [
+      {
+       "claim": "question whether the drawing is indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "הגרלה לא מעכבא"
+       }
+      },
+      {
+       "claim": "first challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש מצוה להגריל"
+       }
+      },
+      {
+       "claim": "second challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ת\"ש פר מעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "One side says drawing the lots is not indispensable, the other says it is (Rashi: R. Yannai, even according to R. Yehuda). For the first side, the teaching under discussion is R. Yehuda's; for the second, it is changed to 'it is a mitzva to place'. First challenge: a teaching says it is a mitzva to draw the lots and to confess, and if he did not draw and did not confess it is valid; R. Shimon says that without the drawing it is valid, without the confession invalid. If 'did not draw' there means 'did not place', R. Shimon would hold the drawing indispensable, but he says that when one goat dies, a partner goat is brought without a drawing. Answer: R. Shimon did not know whether the Rabbis meant the actual drawing or the placing, and answered them on both. Second challenge: the bull is indispensable to the goat, but the goat is not indispensable to the bull, in the applications inside. The Gemara suggests this means that the bull's inner applications were done before the lots were drawn, and infers that the drawing is not indispensable. A case involving the altar is proposed instead and rejected, because the teaching says 'inside'. Two answers remain: the teaching is R. Shimon's, who says the drawing is not indispensable; or it is R. Yehuda's, and only the order is not indispensable, but the drawing is.",
+     "claims": [
+      {
+       "claim": "Rashi: R. Yannai holds indispensable even per R. Yehuda",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אליבא דרבי יהודה פליגי ואמר רבי ינאי מעכבא"
+       }
+      },
+      {
+       "claim": "for the side holding not indispensable, the teaching is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         3
+        ],
+        "quote": "למאן דאמר לא מעכבא הא מני ר' יהודה היא"
+       }
+      },
+      {
+       "claim": "for the side holding indispensable, teach 'a mitzva to place'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "למ\"ד מעכבא הא מני תני מצוה להניח"
+       }
+      },
+      {
+       "claim": "teaching: mitzva to draw and confess; without either it is valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מצוה להגריל ולהתודות לא הגריל ולא התודה כשר"
+       }
+      },
+      {
+       "claim": "R. Shimon: no drawing is valid, no confession invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי שמעון אומר לא הגריל כשר לא התודה פסול"
+       }
+      },
+      {
+       "claim": "reading 'did not place' would make R. Shimon hold the drawing indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אילימא לא הניח מכלל דרבי שמעון סבר הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "R. Shimon: if one goat died, a partner is brought without a drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מת אחד מהן מביא חבירו שלא בהגרלה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "R. Shimon did not know what the Rabbis meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' שמעון לא ידע מאי קאמרי רבנן והכי קאמר להו"
+       }
+      },
+      {
+       "claim": "if the placing is meant, he disagrees on two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה פליגנא עלייכו בתרתי"
+       }
+      },
+      {
+       "claim": "teaching: the bull is indispensable to the goat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פר מעכב את השעיר"
+       }
+      },
+      {
+       "claim": "the goat is not indispensable to the bull, in the inner applications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ושעיר אין מעכב את הפר במתנות שבפנים"
+       }
+      },
+      {
+       "claim": "suggested case: bull's inner applications before the drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אלא לאו דאקדים מתנות דפר בפנים מקמי הגרלה"
+       }
+      },
+      {
+       "claim": "order not indispensable, so the drawing is not either (challenge)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא עיקרא הגרלה נמי לא מעכבא"
+       }
+      },
+      {
+       "claim": "alternative: bull's altar applications before goat's in the Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאקדים מתנות דפר במזבח מקמי מתנות דשעיר בהיכל"
+       }
+      },
+      {
+       "claim": "rejected because the teaching says 'inside'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והא במתנות שבפנים קתני"
+       }
+      },
+      {
+       "claim": "answer: it is R. Shimon's, who holds the drawing not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "רבי שמעון היא דאמר הגרלה לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The blood applications inside, as distinct from those in the Sanctuary (Rashi: on the curtain) and on the altar.",
+     "claims": [
+      {
+       "claim": "applications inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "במתנות שבפנים"
+       }
+      },
+      {
+       "claim": "proposed case: bull's Sanctuary applications before the goat's inner ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         21
+        ],
+        "quote": "דאי אקדים מתנות דפר בהיכל מקמי מתנות דשעיר בפנים"
+       }
+      },
+      {
+       "claim": "Rashi: Sanctuary means on the curtain",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "בהיכל. על הפרוכת"
+       }
+      },
+      {
+       "claim": "altar applications are distinct",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מתנות דפר במזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מַתָּנוֹת שֶׁבִּפְנִים",
+     "claims": [
+      {
+       "claim": "the phrase stands on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "במתנות שבפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "matanot shebifnim",
+     "claims": [
+      {
+       "claim": "transliterates the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "במתנות שבפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "'Statute'; the Gemara says it is written about them, and so rejects the case of the bull's Sanctuary applications coming before the goat's inner ones.",
+     "claims": [
+      {
+       "claim": "'statute' is written about them, so that case is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "חוקה כתיב בהו"
+       }
+      },
+      {
+       "claim": "proposed case: bull's Sanctuary applications before the goat's inner ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         21
+        ],
+        "quote": "דאי אקדים מתנות דפר בהיכל מקמי מתנות דשעיר בפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "חוּקָּה",
+     "claims": [
+      {
+       "claim": "'statute' is written about them, so that case is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "חוקה כתיב בהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "chukah",
+     "claims": [
+      {
+       "claim": "'statute' is written about them, so that case is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "חוקה כתיב בהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The order of the services, which the last answer separates from the drawing itself.",
+     "claims": [
+      {
+       "claim": "sidra is the order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "סִדְרָא",
+     "claims": [
+      {
+       "claim": "the word for order stands on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ונהי דבסדרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "sidra",
+     "claims": [
+      {
+       "claim": "sidra transliterates the word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ונהי דבסדרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Gemara first infers from the order to the act: since the order is not indispensable, the drawing is not either. Its last answer rejects exactly that step: granted the order is not indispensable, the drawing still is.",
+     "claims": [
+      {
+       "claim": "order not indispensable, so the drawing is not either (challenge)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא עיקרא הגרלה נמי לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "In the first challenge, the Rabbis' 'did not draw' can mean 'did not place', and R. Shimon, not knowing which they meant, answered both possibilities. In the second challenge, the teaching is R. Shimon's, who says the drawing is not indispensable; or it is R. Yehuda's, and the order is not indispensable while the drawing itself is.",
+     "claims": [
+      {
+       "claim": "if the placing is meant, he disagrees on two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה פליגנא עלייכו בתרתי"
+       }
+      },
+      {
+       "claim": "R. Shimon did not know what the Rabbis meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' שמעון לא ידע מאי קאמרי רבנן והכי קאמר להו"
+       }
+      },
+      {
+       "claim": "answer: it is R. Shimon's, who holds the drawing not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "רבי שמעון היא דאמר הגרלה לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "One side holds that drawing the lots is indispensable (Rashi: even according to R. Yehuda), yet one teaching says that if he did not draw the lots it is valid, and another seems to count the bull's inner applications as valid when done before the drawing.",
+     "claims": [
+      {
+       "claim": "indispensable even per R. Yehuda (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אליבא דרבי יהודה פליגי ואמר רבי ינאי מעכבא"
+       }
+      },
+      {
+       "claim": "teaching: mitzva to draw and confess; without either it is valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מצוה להגריל ולהתודות לא הגריל ולא התודה כשר"
+       }
+      },
+      {
+       "claim": "suggested case: bull's inner applications before the drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אלא לאו דאקדים מתנות דפר בפנים מקמי הגרלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How can the one who says drawing the lots is indispensable explain teachings that seem to validate the service without it?",
+     "claims": [
+      {
+       "claim": "for the side holding indispensable, teach 'a mitzva to place'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "למ\"ד מעכבא הא מני תני מצוה להניח"
+       }
+      },
+      {
+       "claim": "teaching: mitzva to draw and confess; without either it is valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מצוה להגריל ולהתודות לא הגריל ולא התודה כשר"
+       }
+      },
+      {
+       "claim": "suggested case: bull's inner applications before the drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אלא לאו דאקדים מתנות דפר בפנים מקמי הגרלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners run together drawing the lots and placing them. The first answer depends on keeping them apart: if the Rabbis meant the actual drawing, R. Shimon disagrees with them on one point; if they meant the placing, on two.",
+     "claims": [
+      {
+       "claim": "drawing and placing are kept apart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה"
+       }
+      },
+      {
+       "claim": "if actual drawing is meant, he disagrees on one point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי הגרלה הגרלה ממש קא אמריתו פליגנא עלייכו בחדא"
+       }
+      },
+      {
+       "claim": "if the placing is meant, he disagrees on two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה פליגנא עלייכו בתרתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Actual drawing: R. Shimon disagrees on one. Placing: he disagrees on two. Last answer: order no, drawing yes.",
+     "claims": [
+      {
+       "claim": "if actual drawing is meant, he disagrees on one point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי הגרלה הגרלה ממש קא אמריתו פליגנא עלייכו בחדא"
+       }
+      },
+      {
+       "claim": "if the placing is meant, he disagrees on two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה פליגנא עלייכו בתרתי"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Both challenges are answered, the second in two ways, so the view that drawing the lots is indispensable is not refuted here. The amud does not decide between that view and the view that it is not indispensable.",
+     "claims": [
+      {
+       "claim": "R. Shimon did not know what the Rabbis meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ר' שמעון לא ידע מאי קאמרי רבנן והכי קאמר להו"
+       }
+      },
+      {
+       "claim": "answer: it is R. Shimon's, who holds the drawing not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "רבי שמעון היא דאמר הגרלה לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      },
+      {
+       "claim": "the other view is only granted its own teaching, no decision",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "לא מעכבא הא מני ר' יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In the last answer the Gemara separates two questions: whether the lots must be drawn in their place in the order, and whether they must be drawn at all. For R. Yehuda, on that answer, the order is not indispensable but the drawing is.",
+     "claims": [
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lesson is a distinction between order and the act itself, which is conceptual."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "That inference is part of the challenge. The last answer rejects it for R. Yehuda: granted that the order is not indispensable, the drawing nevertheless is.",
+     "claims": [
+      {
+       "claim": "order not indispensable, so the drawing is not either (challenge)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא עיקרא הגרלה נמי לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "If the order of the drawing is not indispensable, the Gemara concludes that the drawing is not indispensable either.",
+     "claims": [
+      {
+       "claim": "order not indispensable, so the drawing is not either (challenge)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ומדסדרא לא מעכבא עיקרא הגרלה נמי לא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "R. Shimon says that if he did not draw the lots it is valid, but if he did not confess it is invalid.",
+     "claims": [
+      {
+       "claim": "R. Shimon: no drawing is valid, no confession invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי שמעון אומר לא הגריל כשר לא התודה פסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Shimon holds that both the drawing of the lots and the confession can be left out.",
+     "claims": [
+      {
+       "claim": "R. Shimon: no drawing is valid, no confession invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי שמעון אומר לא הגריל כשר לא התודה פסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 39b: R. Yannai says the lot's rising from the urn is indispensable and the placing is not; R. Yochanan says the rising is not indispensable either. In the second version of their dispute, all agree that for R. Nechemya the drawing is indispensable, and they disagree about R. Yehuda, who says that matters done in white garments outside are not indispensable. The one who says it is indispensable explains that here it is different, because the verse says 'which came up' twice.",
+     "claims": [
+      {
+       "claim": "R. Yannai: rising indispensable, placing not",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר ר' ינאי עליית גורל מתוך קלפי מעכבת הנחה אינה מעכבת"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "R. Yochanan: rising not indispensable either",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ורבי יוחנן אמר אף עלייה אינה מעכבת"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "second version: all agree for R. Nechemya it is indispensable",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "אליבא דרבי נחמיה דאמר מעכבא כולי עלמא לא פליגי דמעכבא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "they disagree about R. Yehuda",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "כי פליגי אליבא דר' יהודה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "R. Yehuda: white-garment matters outside not indispensable",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "יהודה דאמר דברים הנעשין בבגדי לבן מבחוץ לא מעכבא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "indispensable side: here it differs as the verse repeats 'which came up'",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "שאני הכא דתנא ביה קרא אשר עלה אשר עלה תרי זימני"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background from 39b: the Gemara objects from a teaching, 'it is a mitzva to draw the lots, and if he did not draw them it is valid', and explains it by the first version of the dispute as R. Yehuda's view. 40a opens with the same question for the second version.",
+     "claims": [
+      {
+       "claim": "objection from the teaching on drawing",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "מיתיבי מצוה להגריל ואם לא הגריל כשר"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "explained by the first version as R. Yehuda's",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         51
+        ],
+        "quote": "בשלמא להך לישנא דאמרת אליבא דרבי יהודה כולי עלמא לא פליגי דלא מעכבא הא מני רבי יהודה היא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "40a opens with the question for the second version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא להך לישנא דאמרת פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "It would follow that R. Shimon holds the drawing indispensable, but it was taught that if one of them died, he brings a partner goat without a drawing, and these are R. Shimon's words.",
+     "claims": [
+      {
+       "claim": "reading 'did not place' would make R. Shimon hold the drawing indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אילימא לא הניח מכלל דרבי שמעון סבר הגרלה מעכבא"
+       }
+      },
+      {
+       "claim": "R. Shimon: if one goat died, a partner is brought without a drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מת אחד מהן מביא חבירו שלא בהגרלה דברי רבי שמעון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why can 'he did not draw the lots' in R. Shimon's statement not mean 'he did not place them'?",
+     "claims": [
+      {
+       "claim": "the question concerns 'did not draw' meaning 'did not place'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מאי לא הגריל אילימא לא הניח"
+       }
+      },
+      {
+       "claim": "R. Shimon: no drawing is valid, no confession invalid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי שמעון אומר לא הגריל כשר לא התודה פסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "If they mean the actual drawing, on one point (Rashi: 'he did not confess'). If they mean the placing, on two (Rashi: for him the drawing is not indispensable and the confession is).",
+     "claims": [
+      {
+       "claim": "if actual drawing is meant, he disagrees on one point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי הגרלה הגרלה ממש קא אמריתו פליגנא עלייכו בחדא"
+       }
+      },
+      {
+       "claim": "if the placing is meant, he disagrees on two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה פליגנא עלייכו בתרתי"
+       }
+      },
+      {
+       "claim": "Rashi: the one point is that he did not confess",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "פליגנא עלייכו בחדא בלא התודה"
+       }
+      },
+      {
+       "claim": "Rashi: the two are that the drawing is not indispensable and confession is",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "בתרתי דלדידי הגרלה לא מעכבא כלל והוידוי מעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "On which points does R. Shimon disagree with the Rabbis if they mean the actual drawing, and if they mean the placing?",
+     "claims": [
+      {
+       "claim": "if actual drawing is meant, he disagrees on one point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי הגרלה הגרלה ממש קא אמריתו פליגנא עלייכו בחדא"
+       }
+      },
+      {
+       "claim": "if the placing is meant, he disagrees on two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה פליגנא עלייכו בתרתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "It is R. Shimon's, who says the drawing is not indispensable; or it is R. Yehuda's, and the order is not indispensable but the drawing is.",
+     "claims": [
+      {
+       "claim": "answer: it is R. Shimon's, who holds the drawing not indispensable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "רבי שמעון היא דאמר הגרלה לא מעכבא"
+       }
+      },
+      {
+       "claim": "or R. Yehuda's: order not indispensable but the drawing is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "לעולם רבי יהודה היא ונהי דבסדרא לא מעכבא הגרלה מיהא מעכבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What two answers does the Gemara give at the end about whose view 'the goat is not indispensable to the bull' is?",
+     "claims": [
+      {
+       "claim": "the goat is not indispensable to the bull, in the inner applications",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ושעיר אין מעכב את הפר במתנות שבפנים"
+       }
+      },
+      {
+       "claim": "first closing answer asks whose view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אלא הא מני רבי שמעון היא"
+       }
+      },
+      {
+       "claim": "second closing answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ואיבעית אימא לעולם רבי יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "R. Shimon's two-part reply: if the Rabbis mean the actual drawing, he disagrees on one point (Rashi: the confession); if they mean the placing, on two (Rashi: the drawing and the confession)",
+     "claims": [
+      {
+       "claim": "if actual drawing is meant, he disagrees on one point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי הגרלה הגרלה ממש קא אמריתו פליגנא עלייכו בחדא"
+       }
+      },
+      {
+       "claim": "if the placing is meant, he disagrees on two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אי הגרלה דקאמריתו היינו הנחה פליגנא עלייכו בתרתי"
+       }
+      },
+      {
+       "claim": "Rashi: the one point is that he did not confess",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "פליגנא עלייכו בחדא בלא התודה"
+       }
+      },
+      {
+       "claim": "Rashi: the two are that the drawing is not indispensable and confession is",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "בתרתי דלדידי הגרלה לא מעכבא כלל והוידוי מעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets one point of disagreement against two, which is a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Three cases proposed for 'the goat is not indispensable to the bull': bull in the Sanctuary before goat inside; bull inside before the drawing of the lots; bull on the altar before goat in the Sanctuary",
+     "claims": [
+      {
+       "claim": "proposed case: bull's Sanctuary applications before the goat's inner ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         21
+        ],
+        "quote": "דאי אקדים מתנות דפר בהיכל מקמי מתנות דשעיר בפנים"
+       }
+      },
+      {
+       "claim": "suggested case: bull's inner applications before the drawing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אלא לאו דאקדים מתנות דפר בפנים מקמי הגרלה"
+       }
+      },
+      {
+       "claim": "alternative: bull's altar applications before goat's in the Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאקדים מתנות דפר במזבח מקמי מתנות דשעיר בהיכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets three candidate cases side by side, which is a comparison."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Order of services as Rashi lists it: first confession over the bull, drawing of the lots, second confession and slaughter of the bull, incense, bull's blood on the ark-cover, slaughter of the goat and its blood on the ark-cover, bull's blood on the curtain, goat's blood on the curtain, mixed blood on the inner altar",
+     "claims": [
+      {
+       "claim": "first confession then drawing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בתחילה מתודה על הפר וידוי ראשון ואח\"כ מגריל על"
+       }
+      },
+      {
+       "claim": "second confession, slaughter of bull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ואחר כך מתודה על הפר וידוי שני ושחטו"
+       }
+      },
+      {
+       "claim": "incense",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ונותן את הקטורת על האש"
+       }
+      },
+      {
+       "claim": "bull blood on ark-cover, goat slaughtered and placed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "ונותן מדם הפר על הכפורת ואחר כך שוחט את השעיר ונותן ממנו על הכפורת"
+       }
+      },
+      {
+       "claim": "bull then goat blood on curtain",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "נותן מדם הפר על הפרוכת ואחר כך מדם השעיר"
+       }
+      },
+      {
+       "claim": "mixed blood on inner altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "מערב דמים ונותן על מזבח הפנימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rashi gives the services in order with 'and afterwards', which is a sequence."
+    }
+   ]
+  }
+ ]
+}

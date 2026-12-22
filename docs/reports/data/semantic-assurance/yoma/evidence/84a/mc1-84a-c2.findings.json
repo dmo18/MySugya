@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-84a-c2",
+ "daf": "84a",
+ "pageReading": "Lines 1-8: end of the answer on the Rav/Shmuel difference (kill with a thrown object); baraita like Shmuel; rubbing endangers, bite kills; remedy for rubbing: strip and run (Rav Huna b. Rav Yehoshua). Lines 8-17: Abaye's remedy for a bite. Lines 17-23: R. Matya lemma; R. Yochanan's tzefidna, the matron, oath, two objections answered. Lines 23-27: R. Acha b. R. Ami, R. Yeimar, R. Ashi on the remedy; Abaye tried all, cured by an Arab's. Lines 27-30: cause and sign; R. Yochanan did it on Shabbat; R. Nachman b. Yitzchak. Lines 30-32: R. Chiyya b. Abba and R. Yochanan. Lines 32-40: what 'in these' excludes; baraita of R. Yishmael b. R. Yosei; last two or first two; left open. Line 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong person",
+   "quote": "Abaye had tzefidna",
+   "problem": "Rabbi Yochanan and Abaye are exchanged through the topic. The one who had tzefidna, went to the matron, swore and taught publicly is Rabbi Yochanan; the one who says he tried all the remedies and was cured by the Arab's is Abaye (line 25, אמר אביי).",
+   "fix": "Swap the two names: Rabbi Yochanan had tzefidna and swore the oath; Abaye says he tried all of them and was cured only by the Arab's remedy.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "ר' יוחנן חש בצפידנא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[2].question",
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the last three",
+   "problem": "The Gemara reads 'in these' as said of the last two or the first two of the three items, not three; three of three would exclude nothing. The quiz also asks for three ways and gives two.",
+   "fix": "Say 'the last two' and 'the first two', and ask for the two ways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אתרתי בתרייתא ולמעוטי דרישא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the amud or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ולקברינהו בי קברי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "This is a narrative about an oath; the page states no halachic ruling here.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "לאלהא דישראל לא מגלינא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic's own resolution says it is not settled on this amud, yet a halachic conclusion is declared.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא אתרתי דרישא קמייתא ולמעוטי דסיפא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The amud states no such rule and does not present itself as its source.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא אתרתי דרישא קמייתא ולמעוטי דסיפא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "as The Gemara states Rabbi Yochanan's words",
+   "problem": "The sentence is garbled and does not say who holds what.",
+   "fix": "'...the Sages agree about it, as Rabbi Yochanan says.'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "a desecration of God's name' - since she thought he violated",
+   "problem": "The English of Rashi lines 3 and 13 is exchanged.",
+   "fix": "rashi[3]: the current English of 13; rashi[13]: the current English of 3.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "חלול השם. שהיא סבורה שעבר על"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "complete enough to override a Torah prohibition on their account,",
+   "problem": "The English of Rashi lines 25 and 43 is exchanged.",
+   "fix": "Exchange the two English texts back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "גמורה לעבור עליהן דבר תורה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "ben Azariah said in the name of Rabbi Matya ben Charash:",
+   "problem": "The English of Rashi lines 41 and 52 is exchanged.",
+   "fix": "Exchange the two English texts back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "בן עזריה משום ר' מתיא בן חרש"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[2].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside the named segment",
+   "quote": "",
+   "problem": "The link gives Vilna line 15, but the reason the answer quotes (lest he see the reflection of the demon) stands on line 16.",
+   "fix": "vilnaLine 16."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084a-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "of the <b>first</b> <i>baraita</i>",
+   "problem": "The Gemara is reading the items of the baraita just quoted (Rabbi Yishmael son of Rabbi Yosei's); the gloss sends the 'first two' to the first baraita.",
+   "fix": "'the first two items, those at the beginning'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 140,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Rashi's French glosses beyond what the page shows",
+  "Sefaria segment text against any other edition"
+ ]
+}

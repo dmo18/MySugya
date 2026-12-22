@@ -1,0 +1,1111 @@
+{
+ "reviewId": "mc1-69b-d2",
+ "daf": "69b",
+ "pageReading": "Lines 1-4: only Davidic kings sit in the Azarah; per Rav Chisda the case was in the women's courtyard. 4-8: where Rav Chisda said it (baraita on where the reading was; Rabbi Eliezer ben Yaakov: Temple Mount). 8-16: Ezra's 'great God' (Rav Yosef citing Rav; Rav Giddel; Abaye and Rav Dimi; emergency ruling). 16-33: the outcry, the note 'truth', the idolatry inclination sealed in lead; then the inclination for sin held three days, blinded and released. 33-42: Rav Giddel and Rav Mattana; Rabbi Yehoshua ben Levi on the Great Assembly; Jeremiah, Daniel; Rabbi Elazar. 43-50: Mishnah lemma on Lev. 16 and 23; contradiction with no skipping in the Torah; answer by translator gap, refuted; Abaye: one topic versus two; baraita; ends mid-sentence.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that the translator does not pause. And that which is taught,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "שאיב קלא. נכנס"
+   },
+   "problem": "The English does not translate this printed Rashi line; it belongs to a different line.",
+   "fix": "'It absorbs sound' - the sound enters into"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "'It absorbed the sound' - the sound entered into",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "שלא יפסיק התורגמן"
+   },
+   "problem": "The English does not translate this printed Rashi line; it belongs to a different line.",
+   "fix": "that the translator does not pause. And that which is taught,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "the day of the destruction you can learn His awesome deeds, for all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "התרנגולת כבר אינן"
+   },
+   "problem": "The English does not translate this printed Rashi line; it belongs to a different line.",
+   "fix": "hen, no longer finish forming in her innards."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "had already conceived would no longer develop inside her.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "יום החורבן אתה"
+   },
+   "problem": "The English does not translate this printed Rashi line; it belongs to a different line.",
+   "fix": "the day of the destruction you can learn His awesome deeds, for all"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that is distant from this one, since before he rolls the Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "הגבור והנורא. אשר"
+   },
+   "problem": "The English does not translate this printed Rashi line; it belongs to a different line.",
+   "fix": "mighty, and awesome' - who shows no favoritism."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "mighty, and awesome God' - who shows no favoritism.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "הרחוקה מזה שקודם"
+   },
+   "problem": "The English does not translate this printed Rashi line; it belongs to a different line.",
+   "fix": "that is distant from this one, since before he rolls the Torah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction of the argument reversed",
+   "quote": "The HP stood throughout the Torah reading ceremony.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הכא נמי בעזרת נשים"
+   },
+   "problem": "The amud answers that the reading was in the women's courtyard, so the High Priest could sit there; the write-up says he stood throughout.",
+   "fix": "The reading took place in the women's courtyard, where the High Priest was permitted to sit."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "The HP is no exception.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הכא נמי בעזרת נשים"
+   },
+   "problem": "These fields conclude that the High Priest may not sit and must stand, and drop the page's answer: the sitting was in the women's courtyard, where the prohibition does not apply.",
+   "fix": "Sitting in the Azarah is only for Davidic kings; the High Priest could sit because this was in the women's courtyard."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].finalRuling",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the page",
+   "quote": "even the HP must stand throughout the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הכא נמי בעזרת נשים"
+   },
+   "problem": "Says the High Priest had to stand; the page's point is that he could sit because he was in the women's courtyard.",
+   "fix": "The High Priest could sit here, since the reading was in the women's courtyard."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "from the Mishnah 'to stand to serve' (Deut. 18)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שנאמר ויבא המלך דוד"
+   },
+   "problem": "'To stand to serve' is a verse (Deut. 18) cited by Rashi, not a Mishnah; the Gemara's only proof is David's verse.",
+   "fix": "Derived from David sitting before the Lord; Rashi cites Deut. 18 'to stand to minister'."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi given as the Gemara)",
+   "quote": "the verse says 'to stand to serve.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אין ישיבה בעזרה"
+   },
+   "problem": "The step, labelled Gemara, cites 'to stand to serve', which only Rashi brings; it also omits the women's courtyard answer.",
+   "fix": "The Gemara proves the exception from David; Rashi adds 'to stand to minister'."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement",
+   "quote": "who is the only person forbidden to sit in the Temple Azarah?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא למלכי בית דוד"
+   },
+   "problem": "It is not one person who is forbidden: everyone is forbidden except Davidic kings.",
+   "fix": "who alone is permitted to sit in the Azarah?"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "the king's sitting before God is itself a form of reverence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא למלכי בית דוד"
+   },
+   "problem": "The page gives no reason such as anointed status or reverence for the royal exception.",
+   "fix": "Remove the added reason."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud / beyond the page",
+   "quote": "HP reads standing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הכא נמי בעזרת נשים"
+   },
+   "problem": "Nothing on this amud says the High Priest reads standing; the amud discusses why he could sit.",
+   "fix": "Delete; say the reading was in the women's courtyard, where he could sit."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 / claim outside the topic's lines",
+   "quote": "skipping in Torah reading is permitted only within the same topic",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כאן בענין אחד"
+   },
+   "problem": "An aggadic topic (lines 4-42) has a bottom line, including a skipping rule that stands on lines 43-48, outside its range.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-069b-l04",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "שהחזירו עטרה ליושנה"
+   },
+   "problem": "The source link points to line 4 (Rav Chisda's statement), which does not hold this step's words.",
+   "fix": "Link to lines 35-36 (yoma-069b-l35)."
+  },
+  {
+   "id": "F17",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-069b-l08",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אתא ירמיה ואמר"
+   },
+   "problem": "The source link points to line 8 (Ezra's blessing), which does not hold this step's words.",
+   "fix": "Link to lines 37-38 (yoma-069b-l35)."
+  },
+  {
+   "id": "F18",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-069b-l14",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "זו היא"
+   },
+   "problem": "The source link points to line 14 (the explicit name), which does not hold this step's words.",
+   "fix": "Link to lines 39-40 (yoma-069b-l39)."
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[4].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-069b-l16",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "היאך אומה אחת"
+   },
+   "problem": "The source link points to line 16 (the outcry), which does not hold this step's words.",
+   "fix": "Link to lines 40-42 (yoma-069b-l39)."
+  },
+  {
+   "id": "F20",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-069b-l19",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שדיוהו בדודא דאברא"
+   },
+   "problem": "The source link points to line 19 (the note from heaven), which does not hold this step's words.",
+   "fix": "Link to lines 21-28 (yoma-069b-l21 to l24)."
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[7].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-069b-l21",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "כחלינהו לעיניה ושבקוהו"
+   },
+   "problem": "The source link points to line 21 (the three-day fast), which does not hold this step's words.",
+   "fix": "Link to lines 32-33 (yoma-069b-l29)."
+  },
+  {
+   "id": "F22",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[9].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-069b-l28",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כאן בענין אחד"
+   },
+   "problem": "The source link points to line 28 (the second prayer), which does not hold this step's words.",
+   "fix": "Link to line 47 (yoma-069b-l47)."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "דאמר רבי יהושע"
+   },
+   "problem": "The restoration teaching is Rabbi Yehoshua ben Levi's, not an unnamed Gemara statement.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 garbled argument / Rashi given as Great Assembly",
+   "quote": "all nations would have gathered to destroy Israel but they survived",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "היאך אומה אחת יכולה להתקיים"
+   },
+   "problem": "The Great Assembly asks how one nation could survive among the nations without God's awe; the gathering of the nations is Rashi's wording, and the sentence as written does not hold together.",
+   "fix": "Were it not for God's awe, how could one nation survive among the nations?"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi)",
+   "quote": "extends patience for all the decrees against His children",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שנותן ארך אפים לרשעים"
+   },
+   "problem": "The Gemara says He is patient with the wicked; 'the decrees against His children' is Rashi, put in the Great Assembly's mouth.",
+   "fix": "He is long-suffering toward the wicked."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 two different inclinations merged",
+   "quote": "but the world could not function without the reproductive drive, so they had to release it partially",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "רחמי איצרא דעבירה"
+   },
+   "problem": "The idolatry inclination was sealed in the lead pot and never released; the one released was the inclination for sin, seized by a second prayer.",
+   "fix": "They sealed the idolatry inclination in lead; they then seized the inclination for sin, and that one they blinded and released."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 which inclination is left out",
+   "quote": "When the inclination was imprisoned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "רחמי איצרא דעבירה"
+   },
+   "problem": "Following the idolatry step, this reads as the idolatry inclination; it was the inclination for sin that was held three days.",
+   "fix": "When the inclination for sin was imprisoned"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling / outcome",
+   "quote": "They released it at half strength - it would still drive a man toward his wife but not toward another's wife.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "פלגא ברקיעא לא יהבי"
+   },
+   "problem": "Heaven does not grant half; they blinded it with kohl and released it, with the effect that a man is not aroused to his close relative. The wife/another's wife case is Rashi's account of the half that was not requested.",
+   "fix": "Since Heaven gives no halves, they blinded it and released it; it no longer incites a man toward his relatives."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "The HP read the Torah standing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אשתמיט ביניתא ממזייא"
+   },
+   "problem": "Nothing on this amud states this; the linked line 24 is about the captured inclination's hair.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker unnamed",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "אמר אביי"
+   },
+   "problem": "The same-topic answer is Abaye's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].argumentFlow[10].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed rule (scope dropped)",
+   "quote": "Between different topics one may not skip at all",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "בשני ענינין"
+   },
+   "problem": "The baraita expressly permits skipping between two topics in the Prophets; only in the Torah is it limited to one topic.",
+   "fix": "In the Torah one may not skip between topics; in the Prophets one may."
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi given as Gemara)",
+   "quote": "because Torah words (warnings, punishments, commandments) require focused listening",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "כאן וכאן בכדי שלא יפסיק התורגמן"
+   },
+   "problem": "The Gemara gives no reason; this is Rashi's.",
+   "fix": "Attribute the reason to Rashi."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[11].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on this amud",
+   "quote": "The burning of the bull and goat happens while the HP still wears white linen vestments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "Nothing on this amud says anything about this; the page's last section is about skipping in the Torah reading.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].argumentFlow[12].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on this amud",
+   "quote": "The eimurim (sacrificial parts) of the sin offering are burned at the third immersion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "Nothing on this amud says anything about this; the page's last section is about skipping in the Torah reading.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[13].text",
+    "sugyot[1].argumentFlow[13].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on this amud",
+   "quote": "The sequence of the Yom Kippur service follows the order in Leviticus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "Nothing on this amud says anything about this; the page's last section is about skipping in the Torah reading.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[14].text",
+    "sugyot[1].argumentFlow[14].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on this amud",
+   "quote": "The verse about 'the one who dispatches the goat' is positioned after the eimurim text",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "Nothing on this amud says anything about this; the page's last section is about skipping in the Torah reading.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אתו אינהו ואמרו"
+   },
+   "problem": "The page says nothing about later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement",
+   "quote": "The Leviticus 23 passage was read by heart (not from the scroll) because it was close to the Leviticus 16 portion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "Both Lev. 16 and Lev. 23 are read from the scroll; the Gemara asks how he may skip between them. Nothing here is read by heart, and no nine blessings are listed.",
+   "fix": "The Gemara asks how the High Priest may skip from Lev. 16 to Lev. 23 when one may not skip in the Torah."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 false premise",
+   "quote": "no Torah scroll was brought out for the Leviticus 23 reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מדלגין בנביא ואין מדלגין בתורה"
+   },
+   "problem": "The page concerns skipping within the scroll, not a reading without a scroll.",
+   "fix": "Why could the High Priest skip from Lev. 16 to Lev. 23?"
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement; also S2 later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "כאן בענין אחד"
+   },
+   "problem": "The by-heart explanation and the later-practice sentence are not on this amud.",
+   "fix": "Skipping is allowed because both portions share one topic and the translator need not stop."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement",
+   "quote": "Reading by heart avoided this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "כאן בכדי שיפסיק התורגמן"
+   },
+   "problem": "The Gemara never says he read Lev. 23 by heart; it explains that the skip is short and on one topic.",
+   "fix": "The skip is permitted because it is short enough and within one topic (Abaye)."
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].finalRuling",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement",
+   "quote": "Lev. 16 from scroll, Lev. 23 by heart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "States that Lev. 23 was recited by heart and adds a declaration and blessings not on this amud.",
+   "fix": "He reads Lev. 16 and Lev. 23 from the scroll, skipping between them."
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement",
+   "quote": "the HP was permitted to read Leviticus 23 by heart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "Lev. 23 is not read by heart.",
+   "fix": "Replace with a correction about skipping in the Torah."
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 false and self-contradicting",
+   "quote": "reading it by heart was forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "The answer says he recited Lev. 23 by heart and also that doing so was forbidden; neither is on the page.",
+   "fix": "Replace the quiz with the skipping question."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement, wrong layer",
+   "quote": "The HP read the Leviticus 23 (Emor) passage by heart, not from the scroll",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "The Mishnah lemma on this amud has him read Lev. 23; by-heart reading is not said.",
+   "fix": "He reads Lev. 16 and Lev. 23; the Gemara asks about the skip."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "they might think that passage is missing from the scroll",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מדלגין בנביא ואין מדלגין בתורה"
+   },
+   "problem": "This belongs to the next amud; the linked line 44 is about the contradiction from the rule of skipping.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 same-screen contradiction",
+   "quote": "Eight blessings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "The label says eight blessings while the step text says nine; neither is on this amud.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on another amud",
+   "quote": "After the readings, the HP recited nine blessings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "The blessings are not on this amud; the link goes to 70a.",
+   "fix": "Delete the step."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 not on this amud",
+   "quote": "may You be pleased with Your people Israel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אחרי מות ואך בעשור"
+   },
+   "problem": "Neither the wording of the blessings nor the added prayer appears on this amud.",
+   "fix": "Delete both steps."
+  },
+  {
+   "id": "F50",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording (P7)",
+   "quote": "within the time it takes the translator to pause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "בכדי שיפסיק התורגמן"
+   },
+   "problem": "The sense is a gap long enough that the translator stops (and waits), which 'within the time' blurs.",
+   "fix": "'Here, where the gap is long enough that the translator will stop.'",
+   "doubt": true
+  },
+  {
+   "id": "F51",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 shown English",
+   "quote": "Zechariah the prophet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "אמר להו חזו"
+   },
+   "problem": "The Hebrew names no speaker here; it may well be the inclination itself that speaks.",
+   "fix": "[It / he] said to them",
+   "doubt": true
+  },
+  {
+   "id": "F52",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 shown English",
+   "quote": "gouged",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "כחלינהו לעיניה"
+   },
+   "problem": "The Hebrew (and Rashi) say its eyes were blinded with kohl, not gouged out.",
+   "fix": "They blinded its eyes with kohl",
+   "doubt": true
+  },
+  {
+   "id": "F53",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l45].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 shown English",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "והא עלה"
+   },
+   "problem": "The English calls the source the continuation of the Megilla mishna and then a baraita.",
+   "fix": "Use one name for the source.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the baraita 'where did they read it' concerns the Hakhel reading, as the shown English says: the Hebrew of this amud does not name the occasion.",
+  "Verse texts were checked from memory, not against a Tanakh file.",
+  "The next amud beyond the context lines."
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-65a-c4",
+ "daf": "65a",
+ "pageReading": "Lines 1-2: end of R. Abba in Rav's name: all agree that if atonement came through the one not lost, the lost one dies. 2-5: Gemara asks on Rav: this is like two sin-offerings as a guarantee, where R. Oshaya says one atones and the other grazes. 5-7: Rava said Rav holds like R. Yosei (mitzvah with the first), so the second is from the outset like one set aside for loss. 7-14: R. Yehuda's 'it shall die' fits R. Yochanan; for Rav, the answer is that R. Yehuda means the second of the first pair. 14-19: another version from 'and furthermore': fine for Rav, difficult for R. Yochanan. 19-23: Gemara asks why the blood is spilled if the scapegoat died. 23-26: house of R. Yannai: from the verse, alive until the fellow's blood is applied. 26-33: Mishnah of Shekalim on lost or stolen shekels, R. Yehuda says recovered ones count next year. 33-35: Rava: this year's obligations are offered next year. 35-41: Abaye objects from a teaching: R. Yehuda says the lost animals die, R. Eliezer and R. Shimon say they graze. 41-42: 'he said to him' and catchword; the reply is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda said Rav holds like R. Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דאמר רבא רב סבר לה"
+   },
+   "problem": "Throughout topic 1 Rava and R. Yehuda are exchanged: it is Rava who says Rav holds like R. Yosei (lines 5-6), and R. Yehuda who says 'it shall die' and 'and furthermore' (lines 7, 15). The summary and shown English say so.",
+   "fix": "Rava said Rav holds like R. Yosei; R. Yehuda says 'it shall die' and 'and furthermore' (swap the names back in every listed field)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; Rashi 2",
+   "quote": "why, then, should an communal's animal in such a case die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "הא דיחיד תמות"
+   },
+   "problem": "Rashi asks why an individual's animal should die, not a communal one.",
+   "fix": "why, then, should an individual's animal in such a case die"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מאי ועוד קשיא"
+   },
+   "problem": "The page states no halachic ruling; the passage is analytical and ends unresolved ('it is difficult').",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Yehuda's three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "נשפך הדם ימות המשתלח מת המשתלח ישפך הדם"
+   },
+   "problem": "The number is wrong: R. Yehuda's further statement has two cases (spilled blood, dead scapegoat), the question has two halves, the contrast lists two cases, and the pair is two goats (one's blood applied, one sent away).",
+   "fix": "two cases; two halves; The Yom Kippur service has two goats."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמרי דבי ר' ינאי"
+   },
+   "problem": "Nothing on the page or in its Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer / source",
+   "quote": "learn from the Mishnah that the scapegoat must be alive",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "אמר קרא יעמד חי"
+   },
+   "problem": "The house of R. Yannai derive this from the verse (Leviticus 16:10), not from a Mishnah.",
+   "fix": "The house of R. Yannai learn from the verse that the scapegoat must be alive until the blood of its fellow is applied."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Eliezer and R. Shimon, in the teaching Abaye cites",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "נשבעין לבני העיר ובני העיר שוקלין"
+   },
+   "problem": "This step is the continuation of the Mishnah in Shekalim on the townspeople's shekels; R. Eliezer and R. Shimon do not say it.",
+   "fix": "Mishnah, cited by the Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "dispensable about it is the lottery alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "המעכב בו אינו אלא הגרלה בלבד"
+   },
+   "problem": "המעכב means indispensable; the English says the lottery alone is dispensable.",
+   "fix": "indispensable about it is only the lottery"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation (English of another line)",
+   "quote": "the time of its counterpart's blood being placed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "לאיבוד: כיון. דמצוה בראשון"
+   },
+   "problem": "The English shown for this line translates a different Rashi line.",
+   "fix": "for loss. 'Since' the mitzvah is with the first -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation (English of another line)",
+   "quote": "for a loss. 'Since' the mitzvah is with the first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "שעת מתן דמו של"
+   },
+   "problem": "The English shown for this line translates a different Rashi line.",
+   "fix": "the time of its counterpart's blood being placed; for if it dies before that, the atonement of the blood is nothing."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation (English of another line)",
+   "quote": "and not regarding acts performed by the designated man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "אומר תמות. קס\"ד בההיא"
+   },
+   "problem": "The English shown for this line translates a different Rashi line.",
+   "fix": "says it shall die' - it might enter your mind that regarding the very one of which"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation (English of another line)",
+   "quote": "it might enter your mind that regarding the very one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "ולא על דברים הנעשים"
+   },
+   "problem": "The English shown for this line translates a different Rashi line.",
+   "fix": "and not regarding acts performed by the designated man. 'To remain alive' - meaning it must not die before"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 73,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Lev 16:10 wording and Shekalim 2:1 were not checked against an outside text (only the packet)."
+ ]
+}

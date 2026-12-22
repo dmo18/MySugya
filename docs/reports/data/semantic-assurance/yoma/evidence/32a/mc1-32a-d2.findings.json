@@ -1,0 +1,562 @@
+{
+ "reviewId": "mc1-32a-d2",
+ "daf": "32a",
+ "pageReading": "L1-3: after ten sanctifications (from 31b), the Rabbis have only nine; answer: the last is done on removing sacred garments for weekday clothes. L3-7: baraita on Lev 16:23, he comes only to remove spoon and pan; all the passage is in order except this verse. L7-10: why? Rav Hisda: tradition of five immersions and ten sanctifications; in order only three and six. L10-16: baraita, R. Yehuda from Lev 16:23-24: change of service needs immersion. L16-23: Rebbi from Lev 16:4; 'sacred garments' equates all. L24-27: five services and their garments. L27-29: two sanctifications per immersion from 'removes...washes, washes...dons'. L29-31: R. Elazar b. R. Shimon a fortiori for sanctification. L31-37: objection (only one?) answered from 'that he wore'. L37-43: R. Yehuda's source gives white to gold; gold to white is asked and left open. L44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "צריכה שני קידושין"
+   },
+   "problem": "Each immersion has two sanctifications, not three; three times five would be fifteen.",
+   "fix": "two sanctifications for each of the five immersions"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "R. Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אלא לרבנן תשעה הוו"
+   },
+   "problem": "The amud does not ask how R. Meir reaches ten; it asks that on the Rabbis' view there are only nine, and answers that the last one is done when he removes the sacred garments and dons weekday clothes. The write-up never gives that difficulty or answer.",
+   "fix": "The Gemara asks: for the Rabbis there are only nine; they answer that the tenth is done at the end, when he removes the sacred garments and dons weekday clothes."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong attribution of the order",
+   "quote": "one before undressing and one after dressing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ולר' מאיר לא מקדש מידי"
+   },
+   "problem": "The before-undressing sanctification is the Rabbis' arrangement (Rashi), but the topic presents it as how R. Meir reaches ten; also in coreMove, memoryAnchor, argumentFlow and the quiz answer.",
+   "fix": "State it as the Rabbis' arrangement, with the tenth done at the final removal of the sacred garments.",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (communal/individual)",
+   "quote": "communal immersion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "טובל כהן גדול"
+   },
+   "problem": "These are the High Priest's own immersions, not communal ones.",
+   "fix": "each of the High Priest's immersions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "גמירי חמש טבילות ועשרה קידושין"
+   },
+   "problem": "Nothing on the page speaks of later generations or accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אשכחן מבגדי לבן לבגדי זהב"
+   },
+   "problem": "The page says nothing about doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah analyzes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ת\"ר ובא"
+   },
+   "problem": "The source is a baraita (tanu rabanan), not a Mishnah.",
+   "fix": "A baraita analyzes"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 role of Rav Hisda's statement",
+   "quote": "Rav Hisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "ואי כסדרן לא משכחת להו"
+   },
+   "problem": "Rav Hisda answers why the verse is out of order (in order there would be only three immersions and six sanctifications); the write-up presents him only as an independent derivation of the rule and drops that answer.",
+   "fix": "Rav Hisda: the verse is out of order because tradition has five immersions and ten sanctifications, and in order there would be only three and six."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number / source of the derivation",
+   "quote": "three passages in Leviticus, each establishing one or three of the immersions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אהרן אל אהל מועד ופשט את בגדי הבד"
+   },
+   "problem": "R. Yehuda cites one passage (Lev. 16:23-24) and draws one principle: moving from service to service requires immersion.",
+   "fix": "Rabbi Yehuda derives from Leviticus 16:23-24 that whoever moves from one service to another needs immersion."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of the derivation",
+   "quote": "five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     22
+    ],
+    "quote": "ורחץ במים את בשרו ולבשם הא למדת שכל"
+   },
+   "problem": "Rebbi does not count five garment-donning events; he learns from Lev. 16:4 that any change of service needs immersion, and from 'they are sacred garments' that all the garments are equated.",
+   "fix": "Rebbi: Lev. 16:4 teaches that a change of service needs immersion, and 'they are sacred garments' equates all the garments."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sanctifications per immersion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "וטבילה צריכה שני קידושין"
+   },
+   "problem": "The Gemara asks for the source of two sanctifications per immersion.",
+   "fix": "two sanctifications per immersion"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 argument stated wrongly",
+   "quote": "Sanhedrin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "במקום שאין טעון טבילה טעון קידוש"
+   },
+   "problem": "The a fortiori is: where no immersion is required sanctification is, so where immersion is required sanctification surely is. It derives sanctification, not immersion, and involves no Sanhedrin or ordinary court.",
+   "fix": "Where immersion is not required sanctification is required; where immersion is required, all the more so."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false statement about the page",
+   "quote": "here mentioned because ordinary courts required immersion before entry",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ומה במקום שאין טעון טבילה"
+   },
+   "problem": "The Sanhedrin and courts are nowhere on the page.",
+   "fix": "Delete the Sanhedrin glossary entry."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[3]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Sanhedrin entry requirements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ומה במקום שאין טעון טבילה"
+   },
+   "problem": "No Sanhedrin requirement is needed or mentioned.",
+   "fix": "Delete the item."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong objection, answer dropped",
+   "quote": "Sanhedrin entry might have different stringency",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אי מה להלן קידוש אחד אף כאן קידוש אחד"
+   },
+   "problem": "The objection is that as there, only one sanctification should be needed here; a verse ('that he wore') answers it by equating removal to donning. The inference is not refuted as described.",
+   "fix": "If so, just one sanctification here too? The verse equates removing to donning, so each requires sanctification."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong verse and conclusion",
+   "quote": "R. Yehuda derives from the garment-donning verse (Leviticus 16:4) that immersion must precede each garment donning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     43
+    ],
+    "quote": "מבגדי זהב לבגדי לבן מנין"
+   },
+   "problem": "He cites 'And Aaron shall come... and wash his flesh' (Lev. 16:23-24), which covers only white to gold; the Gemara then asks the source for gold to white, left open at the foot of the amud.",
+   "fix": "R. Yehuda learns immersion from white to gold from Lev. 16:23-24; the Gemara asks for the source for gold to white."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.title",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "צריכה שני קידושין"
+   },
+   "problem": "R. Elazar son of R. Shimon derives sanctification, not the five immersions, and Rav Hisda explains a verse's order; they are not four routes to the same five immersions.",
+   "fix": "Describe each statement by what it actually derives."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reasoning beyond the page",
+   "quote": "even",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לבגדי זהב מבגדי זהב לבגדי לבן מנין"
+   },
+   "problem": "The claim that multiple derivations back each other up so no challenge can undermine the rule is stated nowhere; the page ends with an open question about part of the derivation.",
+   "fix": "Remove the redundancy thesis."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "It is actually challenged; R. Yehuda's verse derivation is more central.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אף כאן קידוש אחד ת\"ל"
+   },
+   "problem": "The challenge is answered from a verse, and nothing ranks R. Yehuda's derivation as more central (it concerns immersion, not sanctification).",
+   "fix": "The a fortiori derives sanctification; the challenge to it is answered from 'that he wore'."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The five immersions and ten sanctifications are multiply derived",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "לבגדי לבן מנין"
+   },
+   "problem": "An analytic topic whose discussion is cut off with an open question may not carry a bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "and fire-pan. Rav Chisda said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "עשרה קידושין. לחמש טבילות"
+   },
+   "problem": "The English of rashi 1 and rashi 29 is exchanged; neither translates its own line.",
+   "fix": "Swap back: rashi[1] 'Ten sanctifications - for five immersions. There would be nine - since he lacks'; rashi[29] 'and fire-pan. Rav Chisda said, it is a tradition -'"
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "the daily-offering to begin the day's service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ועשה המוספין ותמיד של בין הערבים"
+   },
+   "problem": "The English of rashi 26 and rashi 54 is exchanged; neither translates its own line.",
+   "fix": "Swap back the two English lines"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "immersions. 'A sacred linen tunic",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לתמיד של בין הערבים הרי חמש"
+   },
+   "problem": "The English of rashi 41 and rashi 52 is exchanged; neither translates its own line.",
+   "fix": "Swap back the two English lines"
+  },
+  {
+   "id": "F24",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-032a-l24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong offering",
+   "quote": "guilt-offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אילו ואיל העם"
+   },
+   "problem": "His ram is a burnt-offering (Lev. 16:3, 24; Rashi's quoted 'olato'), not a guilt-offering; the Hebrew names no guilt-offering.",
+   "fix": "his ram and the ram of the people (burnt-offerings)"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "musaf in gold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אילו ואיל העם בבגדי זהב"
+   },
+   "problem": "The Hebrew names his ram and the people's ram, and the removal of the spoon and pan, not 'musaf' and an 'additional inner service'.",
+   "fix": "his ram and the people's ram in gold, removal of spoon and pan in white"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose glossary item",
+   "quote": "Verbal analogy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אלא להקיש"
+   },
+   "problem": "The page uses a juxtaposition (hekesh), not a gezera shava.",
+   "fix": "Replace with hekesh."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "Rashi verse citations beyond the text in the packet"
+ ]
+}

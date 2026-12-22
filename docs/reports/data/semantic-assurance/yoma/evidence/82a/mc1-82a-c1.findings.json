@@ -1,0 +1,350 @@
+{
+ "reviewId": "mc1-82a-c1",
+ "daf": "82a",
+ "pageReading": "Lines 1-3 Mishnah: children are not afflicted on Yom Kippur but are trained before a year and before two. 3-5 the Gemara asks why a year is needed after two; Rav Chisda: sick child and healthy child. 6-8 Rav Huna, for a girl: 8 and 9 hours, 10 and 11 rabbinic completion, 12 Torah. 8-11 Rav Nachman, for a boy: 9 and 10, 11 and 12, 13. 11-13 Rabbi Yochanan: no rabbinic completion; 10 and 11 hours, 12 Torah. 13-17 the Mishnah suits Rav Huna and Rav Nachman, counted before their words. 17-19 difficult for Rabbi Yochanan, who says it means close to maturity. 19-21 Rabba bar Shmuel's teaching suits Rabbi Yochanan and is difficult for Rav Huna and Rav Nachman; the Rabbis answer that training there is completion. 22-24 objection from a baraita on moving the meal by an hour; Rava bar Ulla: two trainings. 24-26 Mishnah: pregnant woman who smelled food; sick person by experts or by himself. 26-30 baraita: spindle in gravy, gravy, fat; nothing stands before saving a life except three. 30-33 idolatry from Rabbi Eliezer: two phrases for two kinds of people. 33-37 forbidden relations and bloodshed from Rabbi: from the betrothed girl to the murderer, saving at the cost of the attacker's life; from the murderer to the girl's case, be killed and not transgress. 38 catchword; the source for the murderer himself is not given on this page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the baraita and three lists of ages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מתני' התינוקות אין מענין אותן"
+   },
+   "problem": "The text on children is the Mishnah, not a baraita; there is no baraita in this topic.",
+   "fix": "Training children for the Yom Kippur fast: the Mishnah and three lists of ages"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ור' יוחנן אמר השלמה דרבנן ליכא"
+   },
+   "problem": "Nothing on the page speaks of later practice; the lines only set out the views, and Rabbi Yochanan denies the rabbinic stage.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, sides exchanged",
+   "quote": "This suits Rav Huna and Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     18
+    ],
+    "quote": "בשלמא לרב הונא ורב נחמן"
+   },
+   "problem": "Rabbi Yochanan and Rav Nachman are exchanged through the whole topic. The Mishnah suits Rav Huna and Rav Nachman and is difficult for Rabbi Yochanan (lines 15 to 18), who answers close to their maturity; Rabba bar Shmuel suits Rabbi Yochanan and is difficult for Rav Huna and Rav Nachman (lines 20 and 21).",
+   "fix": "Exchange the two names everywhere in the topic: This suits Rav Huna and Rav Nachman ... but it is a difficulty for Rabbi Yochanan; and so in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר רבא בר עולא תרי חנוכי הוו"
+   },
+   "problem": "The lines state no halacha; Rava bar Ulla only answers an objection, and the topic itself says the lines do not decide between the views.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita: the pregnant woman who smelled food",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "מתני' עוברה שהריחה מאכילין אותה"
+   },
+   "problem": "Line 24 is the Mishnah, not a baraita. The baraita starts on line 26.",
+   "fix": "Mishnah: the pregnant woman who smelled food"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "if three doctors say he is in danger",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "אם יאמרו שני רופאים שהוא מסוכן"
+   },
+   "problem": "Rashi says two doctors, not three; the glossary also says two.",
+   "fix": "if two doctors say he is in danger if he does not eat"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "יש לך אדם שגופו חביב עליו מממונו"
+   },
+   "problem": "Rabbi Eliezer has two phrases and two kinds of people (body dearer, money dearer), not three; the fields themselves list only two.",
+   "fix": "two kinds of people; two phrases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the rescuer is forbidden to save her at the cost of the attacker",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ניתן רשות למציל להצילה מבעילת זו"
+   },
+   "problem": "Rashi says permission is given to the rescuer; forbidden reverses it and contradicts the rest of the step.",
+   "fix": "the rescuer is given permission to save her at the cost of the attacker's life"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "we are not exempt to withhold food from them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אין חייבין למנוע מהן מאכל"
+   },
+   "problem": "The Hebrew says we are not obligated to withhold food; not exempt says the opposite.",
+   "fix": "we are not obligated to withhold food from them"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "regarding the betrothed girl' - that just as the law of the murderer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "לר' יוחנן קשיא לדידיה לא מיתוקמא"
+   },
+   "problem": "This is the English of Rashi line 57, on the betrothed girl. Line 44 is on the difficulty for Rabbi Yochanan.",
+   "fix": "for Rabbi Yochanan it is difficult' - according to him, the Mishnah cannot be established"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "for Rabbi Yochanan it is difficult' - according to him, the Mishnah cannot be established",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שהוא כמשפט הרוצח כן משפט הדבר הזה"
+   },
+   "problem": "This is the English of Rashi line 44. Line 57 is on the betrothed girl and the permission given to the rescuer.",
+   "fix": "regarding the betrothed girl' - that just as the law of the murderer, so is the law of this matter. 'just as a betrothed girl, permission was given' - to the rescuer, to save her from this intercourse, at the cost of the life of the one who violates"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "meat, and she sucks it. 'why is it stated with all your might, etc.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "חולה שמחנכין אותה בעשירית וברייתא קתני"
+   },
+   "problem": "This is the English of Rashi line 56. Line 53 is on the sick girl trained in the tenth year and on training meaning completion.",
+   "fix": "who is sick, that we train her in the tenth year, while the baraita teaches the maximum training is two years. 'what is the training that is taught? Completion' - of their rabbinic words, and for us too, completion"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "who is sick, that we train her in the tenth year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "בשר ומוצצתו למה נאמר בכל מאודך"
+   },
+   "problem": "This is the English of Rashi line 53. Line 56 is on sucking the gravy, with all your might, and the verse of the betrothed girl.",
+   "fix": "meat, and she sucks it. 'why is it stated with all your might, etc.' - let the more beloved of them be stated, and all the more so the one that is not beloved. 'for as when [a man] rises' - is written regarding the betrothed girl. 'what do we learn from a murderer"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].sourceRefs",
+    "sugyot[2].quizSeeds[2].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2, incomplete links inside the right segment",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אותה שומן עצמו"
+   },
+   "problem": "The answers also rest on line 29 (the fat itself) and line 26 (until he says enough), which the links leave out; the segment named is right.",
+   "fix": "Add line 29 to quiz 1 and line 26 to quiz 3."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-082a-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi",
+   "quote": "A feeble child is obligated to complete the fast on Yom Kippur in the <b>year before</b> reaching maturity <b>by rabbinic</b> law",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "מצי לתרוצ למתני כולה בחולה"
+   },
+   "problem": "The added gloss reads the Mishnah as completing the fast, feeble and healthy. Rashi sets it all on a sick child trained for hours before the rabbinic completion, as the write-up says. The gloss is openly credited to the Vilna Gaon, so S3.",
+   "fix": "Give the reading of Rashi, or say that Rashi explains otherwise.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-082a-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "wording differs from Rashi",
+   "quote": "thin reed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "כוש פלך תוחבין לה כוש ברוטב"
+   },
+   "problem": "Rashi explains the word as a spindle; the shown English says a thin reed, while the write-up says spindle. The act is the same.",
+   "fix": "a spindle",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 397,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Hebrew letters and printed line breaks against a scan of the Vilna page: no scan in the packet.",
+  "The Vilna Gaon reading cited in the shown English of line 13: his text is not in the packet."
+ ]
+}

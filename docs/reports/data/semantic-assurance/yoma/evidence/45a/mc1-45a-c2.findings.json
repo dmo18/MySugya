@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-45a-c2",
+ "daf": "45a",
+ "pageReading": "L1-3 continuation of 44b gold names (Rav Chisda): paz, shachut, sagur, parvayim. L3-5 Rav Ashi: five, each gold and good gold; L5-7 baraita on parvayim. L7-11 Mishnah lines on peras and fine grinding; baraita: finest of the fine. L11-13 priests up east side of ramp, turns to the right. L13-15 today middle, honor of High Priest. L15-18 hands and feet from laver, same reason. L18 Mishnah four arrangements; L19-30 baraita: R. Yehuda 2/3, R. Yosei 3/4, R. Meir 4/5. L30-34 verses for two agreed; L34-39 R. Yosei's upkeep verse, R. Yehuda uses it for kindling chips; L39-45 R. Yosei learns top of altar as R. Shimon, R. Yehuda needs that verse for priest; L45-47 R. Meir from 'and fire'; L47-48 Rabbis return to large arrangement; baraita cut off. L49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "count of six",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רב אשי אמר חמשה הן"
+   },
+   "problem": "Rav Ashi says there are five golds, not six. The topic says six throughout (the page summary and finalRuling say five).",
+   "fix": "Five golds, each with gold and good gold."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated by the lines",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "וכל חד וחד אית ביה זהב וזהב טוב"
+   },
+   "problem": "An explanation of gold names is analytical; the page states no halachic ruling, yet a halacha is asserted.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].argumentFlow[1].speaker",
+    "sugyot[5].argumentFlow[2].speaker",
+    "sugyot[5].argumentFlow[2].label",
+    "sugyot[5].argumentFlow[1].label",
+    "sugyot[5].argumentFlow[5].speaker",
+    "sugyot[5].argumentFlow[5].text",
+    "sugyot[5].argumentFlow[5].label",
+    "sugyot[5].argumentFlow[6].speaker",
+    "sugyot[5].argumentFlow[6].text",
+    "sugyot[5].argumentFlow[6].label",
+    "sugyot[5].argumentFlow[7].speaker",
+    "sugyot[5].argumentFlow[7].text",
+    "sugyot[5].argumentFlow[7].label",
+    "sugyot[5].argumentFlow[8].speaker",
+    "sugyot[5].argumentFlow[8].text",
+    "sugyot[5].argumentFlow[8].label",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].misconceptions[1].misconception",
+    "sugyot[5].quizSeeds[0].answer",
+    "sugyot[5].quizSeeds[1].question",
+    "sugyot[5].quizSeeds[1].answer",
+    "sugyot[5].quizSeeds[2].question",
+    "sugyot[5].visualizableElements[0].item",
+    "sugyot[5].visualizableElements[2].item",
+    "sugyot[5].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yosei: two every day and three today. Rabbi Yehuda: three and four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     23
+    ],
+    "quote": "דברי רבי יהודה רבי יוסי אומר"
+   },
+   "problem": "Rabbi Yehuda and Rabbi Yosei are exchanged through the topic. On the page Yehuda counts two and three and Yosei three and four; Yosei counts the upkeep of the fire; Yehuda uses that verse for kindling the chips and needs the sons of Aaron verse for a priest; Yosei learns the top of the altar from where Rabbi Shimon does. The summary and memoryAnchor have it right.",
+   "fix": "Exchange Rabbi Yehuda and Rabbi Yosei in these fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דכולי עלמא מיהת תרתי אית להו"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any ruling; 'this view' also names no one of the three.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the ramp is in the south.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "הכבש בדרום לכך עולה"
+   },
+   "problem": "The Gemara on this amud does not say the ramp is in the south; Rashi says it.",
+   "fix": "Rashi states that the ramp is in the south."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "באמצע (ויורדין) באמצע"
+   },
+   "problem": "This line is the Mishnah's, quoted by the Gemara, as the topic's own display and finalRuling say.",
+   "fix": "Mishnah (quoted by the Gemara)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "משום כבודו של כהן"
+   },
+   "problem": "Nothing on the page says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "we would not hear from it that it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "לא שמעינן דפסולה בזר"
+   },
+   "problem": "פסולה means invalid: the verse does not teach that kindling by a non-priest is disqualified. The English says the opposite.",
+   "fix": "at the top of the altar, we would not hear that it is invalid"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "etc. - even though we hear from it that the kindling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "להצתת האליתא. להצית בהן אור"
+   },
+   "problem": "The English of Rashi lines 18 and 39 is exchanged.",
+   "fix": "18: 'For kindling the alita' - to kindle with them the flame of. 39: etc. - even though we hear from it that the kindling"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "about the kindling of the alita that it may only be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "בלבוש בגדי כהונה"
+   },
+   "problem": "The English of Rashi lines 24 and 32 is exchanged.",
+   "fix": "24: clothed in the priestly garments. 'And could it enter. 32: about the kindling of the alita that it may only be"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 488,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers checked from memory only; the packet holds no Bible text.",
+  "Rashi link placement judged from the packet's segment text, not a printed scan."
+ ]
+}

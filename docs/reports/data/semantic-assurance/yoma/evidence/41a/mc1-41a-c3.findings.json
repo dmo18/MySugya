@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-41a-c3",
+ "daf": "41a",
+ "pageReading": "Lines 1-4: the anonymous Sifra is R. Yehuda and teaches that the lot, not the name, makes a sin-offering; so the lottery is indispensable and the contrary view is refuted. Lines 4-6: Rav Chisda: bird pairs are designated only at the owner's taking or the priest's performance. Lines 6-8: Rav Shimi bar Ashi derives this from 'she shall take' and 'he shall make'. Lines 8-15: objection from the lottery baraita, whose a fortiori argument (rejected by the verse) seems to have a name take effect at neither time. Lines 15-22: Rava rereads the argument as naming at taking and at performance; the verse still rejects it. Lines 22-28: second objection, the poor man who defiled the Temple, set aside money, became rich and then named it; the burnt-offering money is fixed. Lines 28-33: Rav Sheshet: R. Elazar in the name of R. Hoshaya says a rich man does not fulfill his obligation with a poor man's offering, so it could not fix; he must have named it in his poverty, and so too at the time of setting aside. Line 33: according to R. Chagga in the name of R. Yoshiya, who says he fulfilled it, a question opens and is cut off. Line 34: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "one who defiles the Sanctuary, rich, and brought a poor person's offering, fulfilled his obligation - and on this account it is not corrupt, and it is sound as worded; and since this offering is fit for him post-facto, it can teach that it became fixed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אם כשקנאן אמר זה אני לוקח לעולה"
+   },
+   "problem": "This is the English of Rashi entry 55 (R. Chagga: a rich man who brought a poor person's offering fulfilled his obligation). Entry 4 is about the owner naming the birds when he acquires them.",
+   "fix": "the owner, etc. If, when he acquired them, he said: this one I take for the olah, and this one for the chatat,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "the owner, etc. If, when he acquired them, he said: this one I take for the olah, and this one for the chatat,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "מטמא מקדש עשיר והביא קרבן עני יצא"
+   },
+   "problem": "This is the English of Rashi entry 4 (naming the birds at acquisition). Entry 55 explains R. Chagga: the rich man fulfilled his obligation, so the teaching is sound as worded.",
+   "fix": "one who defiles the Sanctuary, rich, and brought a poor person's offering, fulfilled his obligation - and on this account it is not corrupt, and it is sound as worded; and since this offering is fit for him post-facto, it can teach that it became fixed."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "And if he changed them, it is valid.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ואם שינה פסול"
+   },
+   "problem": "Rashi says that if the priest changed them it is invalid (פסול); the English says valid.",
+   "fix": "And if he changed them, it is invalid. And if, when he acquired them, he did not"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "his olah, since he cannot change them, the monies",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דלאו שעת לקיחה ולאו שעת עשייה"
+   },
+   "problem": "This is the English of Rashi entry 42 (the burnt-offering money). Entry 21 says it is neither the time of taking nor the time of performance.",
+   "fix": "that it is neither the time of taking nor the time of performance"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that it is neither the time of taking nor the time of performance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "עולתו שאין יכול לשנותן למעות"
+   },
+   "problem": "This is the English of Rashi entry 21. Entry 42 says he cannot change the burnt-offering money.",
+   "fix": "his olah, since he cannot change them, the monies"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אלא או בלקיחת בעלים או בעשיית כהן"
+   },
+   "problem": "The count is wrong throughout the topic. Rav Chisda allows two moments (taking, performance), a pair has two birds, two teachings are raised in objection (מיתיבי line 8, ת\"ש line 22), and two orders of the money are listed. The text contradicts itself and the page summary (\"Two sources\").",
+   "fix": "two (in each place)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The verse accepts the argument",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ת\"ל ועשהו חטאת הגורל עושה חטאת ואין השם עושה חטאת"
+   },
+   "problem": "The verse rejects the a fortiori argument: the name does not make a sin-offering.",
+   "fix": "The verse rejects the argument"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that if the owner named the birds when he acquired them, the priest can no longer change them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "שוב אין הכהן יכול לשנותן בעשייתן"
+   },
+   "problem": "This is Rashi's explanation, not a statement of the Gemara.",
+   "fix": "Rashi states that if the owner named the birds when he acquired them, the priest can no longer change them"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אין הקינין מתפרשות אלא או בלקיחת בעלים"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אלמא הגרלה מעכבא תיובתא דמאן דאמר הגרלה לא מעכבא תיובתא"
+   },
+   "problem": "The Gemara infers the point and refutes the other view; it never says the halacha follows it. The ruling is the write-up's own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ולר' חגא א\"ר יאשיה דאמר יצא"
+   },
+   "problem": "No halachic decision is stated on the page, and the topic's own resolution says a further question is cut off on this amud, so finalRuling must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 128,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Contents of the related topics on 40b and 41b, which are not in the packet beyond the context lines",
+  "Hebrew letters against a printed Vilna page"
+ ]
+}

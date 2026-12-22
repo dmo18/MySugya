@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-69b-c3",
+ "daf": "69b",
+ "pageReading": "Lines 1-4: the objection continued from 69a: no sitting in the courtyard except for kings of the House of David (David sat before the Lord); answer from Rav Chisda: women's courtyard, here too. Lines 4-8: his statement was made on a baraita on where they read: courtyard, or R. Eliezer ben Yaakov, Temple Mount (Neh 8); Rav Chisda: women's courtyard. Lines 8-12: 'the great God': Rav Yosef in Rav's name, the Explicit Name; Rav Giddel, 'Blessed ... from world to world'. Lines 12-15: Abaye to Rav Dimi: perhaps the Explicit Name? Rav Dimi: not said in the gevulin. Objection from Ezra and Rav Giddel; a ruling for that hour. Lines 16-28: Rav or R. Yochanan: the cry against the inclination for idolatry; note 'Truth'; Rav Chanina: God's seal; three day fast; fiery lion cub; the prophet (Rashi: Zechariah); lead pot. Lines 28-33: the inclination for sin, held three days, no fresh egg, no halves from heaven, blinded and released. Lines 33-35: the West: Rav Giddel the Explicit Name, Rav Mattana 'great, mighty, awesome'. Lines 35-42: R. Yehoshua ben Levi: Jeremiah omitted awesome, Daniel mighty, the Great Assembly restored them. Lines 42-43: how could they uproot Moses' enactment? R. Elazar: they knew He is truthful. Lines 43-49: Acharei Mot and Ach BeAsor against 'one does not skip in the Torah'; first answer (translator pauses or not) refuted; Abaye: one topic or two; a baraita supports, with the translator limit for both; not from prophet to prophet, but within the Twelve one skips; the sentence is cut off, line 50 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[14].speaker",
+    "sugyot[1].argumentFlow[14].text",
+    "sugyot[1].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Elazar tells Abaye that the Explicit Name is not said in the gevulin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר ליה אביי לרב דימי"
+   },
+   "problem": "The two sages are exchanged through the topic. Abaye speaks to Rav Dimi, who gives the gevulin answer (lines 12 to 14); R. Elazar gives the truthfulness answer about Jeremiah and Daniel (lines 42 to 43, אמר רבי אלעזר). The page summary and glossary name them correctly, so the screen also contradicts itself.",
+   "fix": "Rav Dimi answers Abaye about the gevulin; R. Elazar explains the omissions by truthfulness. Exchange the names back in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].glossary[0].en",
+    "sugyot[2].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one topic or three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כאן בענין אחד כאן בשני ענינין"
+   },
+   "problem": "Abaye and the baraita speak of one topic against two (שני ענינין), and the passages here are two (Acharei Mot and Ach BeAsor; Rashi 51: ששתי הפרשיות). The topic says three throughout.",
+   "fix": "Replace three with two in every listed field: one topic or two; the two passages; between two topics."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ורמינהי מדלגין בנביא"
+   },
+   "problem": "The contradiction is raised by the anonymous Gemara. Abaye speaks only on line 47, with the second answer.",
+   "fix": "Gemara, citing the Mishnah and a contrary teaching"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "The Mishnah adds that both in the Torah and in the Prophets",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "והתניא מדלגין בתורה בענין אחד"
+   },
+   "problem": "The limit for both Torah and Prophets is stated in the baraita (והתניא ... כאן וכאן), not in the Mishnah.",
+   "fix": "The baraita adds that both in the Torah and in the Prophets ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 false paraphrase of Rashi",
+   "quote": "translating the Mishnah just read (Rashi)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "התורגמן המתרגם פסוק שקרא"
+   },
+   "problem": "Rashi says the translator translates the verse the reader has read, not a Mishnah.",
+   "fix": "while the translator is still translating the verse just read (Rashi)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "והתניא מדלגין בתורה בענין אחד"
+   },
+   "problem": "No line on the page says that the halacha follows this. Only the baraita's own rule may be stated.",
+   "fix": "Delete the opening clause; begin with: According to the baraita, one skips ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הכא נמי בעזרת נשים"
+   },
+   "problem": "Nothing in the Gemara or Rashi speaks of later practice; the lines only place the case in the women's courtyard.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate the line",
+   "quote": "that which is taught, 'one may not skip,' speaks of a passage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "וישלך אותה אל תוך האיפה"
+   },
+   "problem": "The English of Rashi 11 and 43 is exchanged. Line 11 quotes the verse of the wickedness and the ephah; line 43 says that the rule against skipping speaks of a (distant) passage.",
+   "fix": "Rashi 11: the wickedness' - 'and he cast it into the ephah. Rashi 43: that which is taught, 'one may not skip,' speaks of a passage."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate the line",
+   "quote": "the mighty, the Lord of Hosts is His name' (Jeremiah 32).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שאיב קלא נכנס הקול לתוך"
+   },
+   "problem": "The English of Rashi 13 and 30 is exchanged. Line 13 explains how lead absorbs sound; line 30 ends the quotation from Jeremiah 32.",
+   "fix": "Rashi 13: 'It absorbs the sound' - the sound enters into. Rashi 30: the mighty, the Lord of Hosts is His name' (Jeremiah 32)."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate the line",
+   "quote": "during which they were enslaved, and extends His patience regarding all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הנולדה בו ביום לפי שפסק החימום"
+   },
+   "problem": "The English of Rashi 17 and 35 is exchanged. Line 17 is about the egg laid that day and the heat that stopped; line 35 is about the years of enslavement and God's patience.",
+   "fix": "Rashi 17: laid that very day, since once the heat stopped. Rashi 35: during which they were enslaved, and extends His patience regarding all."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss with a reason other than Rashi's",
+   "quote": "therefore the listeners will be unaware that sections were skipped",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58,
+     59
+    ],
+    "quote": "וכשאדם יוצא משיטה לשיטה אחרת אינו נוח להתבונן"
+   },
+   "problem": "The gloss gives a reason that is not in the Hebrew. Rashi's reason is different: moving from one subject to another makes it hard for listeners to take the words in.",
+   "fix": "Drop the added reason, or give Rashi's: the listeners can still follow.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-069b-l45].en"
+   ],
+   "severity": "S3",
+   "rule": "inconsistent source label",
+   "quote": "The <i>baraita</i> implies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "והא עלה קתני"
+   },
+   "problem": "The same segment calls the source \"that mishna\" and then \"the baraita\". It is one teaching, the one cited at line 44.",
+   "fix": "The mishna implies"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 395,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse references were checked from memory, since no Bible text is in the packet",
+  "The Megilla source and the baraita outside this page"
+ ]
+}

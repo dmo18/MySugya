@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-32b-c2",
+ "daf": "32b",
+ "pageReading": "L1-6: school of R. Yishmael infers immersion for white from golden garments; refuted (golden atonement is greater); derived from Rebbi. L6-11: Rebbi derives the five immersions and ten sanctifications from 'a sacred linen tunic he shall wear'; found golden to white, asks white to golden. L11-17: school of R. Yishmael's reverse inference, refuted (white enter innermost); source is 'they are sacred garments'. L17-20: five services. L20-27: two sanctifications per immersion from 'remove and wash', 'wash and put on'; immersion in a sacred place like sanctification. L27-28: R. Yehuda's source for sanctification is R. Elazar b'R. Shimon. L28-34: Rav Chisda: Rebbi departs from the Rabbis and R. Meir on timing. L34-38: Rav Acha bar Yaakov: all agree he dresses before the second. L38-42: Rav Acha son of Rava: neither holds with the other, else fifteen. L42-46: keratzo means killing; verse and Rav Yosef's translation. L46-47: Ulla, R. Yochanan: majority of two. L47-50: Reish Lakish; objection from service by another; answer: rabbinically invalid; continues on 33a (L51 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "school of R. Meir",
+   "problem": "Both a fortiori inferences are taught by the school of R. Yishmael, not of R. Meir.",
+   "fix": "school of R. Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "תנא דבי רבי ישמעאל"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yishmael",
+   "problem": "Rav Chisda says Rebbi's view departs from R. Meir (and the Rabbis); it is R. Meir who has him sanctify when dressed at the last sanctification. R. Yishmael is not named.",
+   "fix": "R. Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ומפקא מדר' מאיר דאילו ר\"מ"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "majority of three",
+   "problem": "The measure is the majority of two (the two organs), not three; the page summary and the shown English say two. Includes Rashi's 'two is like two' rendered as 'three is like three' and the misconception's 'one of the three'.",
+   "fix": "majority of two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "ברוב שנים וכן אמר ר' יוחנן ברוב שנים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "thought that slaughter that was not completed is valid",
+   "problem": "The thought the Gemara objects to is that uncompleted slaughter is invalid, not valid.",
+   "fix": "the thought that slaughter that was not completed is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "יכול לא מירק יהא פסול"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah hangs the reason for immersion",
+   "problem": "Rashi says the verse (hakatuv) hung the reason for immersion on their being sacred garments, not the Mishnah.",
+   "fix": "the verse hangs the reason for immersion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "תלה הכתוב טעם"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the amud or in its Rashi says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אם אינו ענין לטבילה דנפקא ליה מבגדי קדש הם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The amud states no rule about doubts and derives none from these inferences.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "איכא למפרך מה לבגדי לבן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud states no halachic ruling here; the topic is a derivation with an open difference on timing, so finalRuling must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "לא רב חסדא אית ליה דרב אחא ולא רב אחא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "two sanctifications while he is naked. For if so -",
+   "problem": "This is the English of another line (entry 43). Line 3 reads: in Shevuot (7b); 'he derives it from Rebbi', 'a sacred linen tunic he shall wear', and bathe.",
+   "fix": "in Shevuot (7b). He derives it from Rebbi - 'a sacred linen tunic he shall wear, and bathe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "נפקא ליה מדרבי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "in Shevuot (7b). He derives it from Rebbi",
+   "problem": "This is the English of entry 3. Line 43 is about two sanctifications while he is naked.",
+   "fix": "two sanctifications while he is naked. For if so -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "שני קידושין כשהוא ערום"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "is for the blood, it is invalid; and when we learned",
+   "problem": "This is the English of entry 53. Line 46 reads: and one when he is [dressed]. 'By the majority of two' -",
+   "fix": "and one while [dressed]. 'By the majority of two' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ואחד כשהוא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and one while dressed. By the majority of two -",
+   "problem": "This is the English of entry 46. Line 53 is about needing him for the blood, so it is invalid.",
+   "fix": "is for the blood, it is invalid; and when we learned 'the majority",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "לדם הוא צריך פסול"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "valid by rabbinic law",
+   "problem": "The Hebrew says pasul (invalid) by rabbinic law.",
+   "fix": "invalid by rabbinic law - since his whole need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "פסול מדרבנן"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-032b-l49].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "it was taught in a <i>baraita</i>",
+   "problem": "The Gemara cites this with u-tnan, the formula for a Mishnah, not a baraita.",
+   "fix": "we learned in a mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "(ותנן) כל עבודות יום הכפורים"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-032b-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "is minimal",
+   "problem": "The Hebrew says the white garments' atonement is not extensive, not that it is minimal.",
+   "fix": "is not extensive",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "שאין כפרתן מרובה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 343,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse references and Rashi's Shevuot 7b reference were checked from memory only, not against a Tanakh or Talmud text"
+ ]
+}

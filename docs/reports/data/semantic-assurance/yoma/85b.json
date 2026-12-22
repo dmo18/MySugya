@@ -1,0 +1,164 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "yoma",
+ "daf": "85b",
+ "candidateFingerprint": "66a3bd5ad8aea44f62b91de242ced267406c8b3b09197814aeb9e737834f9c6b",
+ "layerFingerprints": {
+  "writeup": "6b8b5a2c5d1f2db2e3e0b825ec10a0a059f4cb791243eb9e6bfc7343086ec0d5",
+  "rashiEn": "f3ee15a41310a26af7607bc51d44540c0382a97a8ad33e691aed8e0dbee76dd1",
+  "rashiLink": "eb62717f53d0203f8e300e11993bee6685a97ebd6f8ce389d90e432b48a390d5",
+  "segmentEn": "bdb056651232bfa868a70c2e32c94ea9ada8852fe53def521a8e3460425b1ec3",
+  "layout": "e0813df1d204de26f016c672c874ed2cd6236621d4ab0cc7f4608423ebeafe98",
+  "rashiHe": "e36ac50f755d48d1da8836203e3eb32b5f27d5cf3836697ced6945fd120a4903"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-85b-d1",
+   "contextId": "ad44fc65c5623dc67",
+   "role": "discovery",
+   "candidateFingerprint": "782521ef7145572942d63271a835550e8196fcaaccd71a24b10b165bb72c7b2e",
+   "reviewerModel": "opus",
+   "agentId": "ad44fc65c5623dc67",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 3,
+    "S2": 21,
+    "S3": 12
+   },
+   "evidence": {
+    "findings": "9a02365291453819012dc5360f6e314086d048fb6b2570958417efd4d2a45b76",
+    "handback": "aa04c2374054547fe709bc56cbeea95541cba5415e8ea57d93e9eedaa436b300",
+    "key": "91a4b317c43e7a42ad13e7b18eed74710318f19dc582b0de9c70359a5170c4fc"
+   }
+  },
+  {
+   "reviewId": "mc1-85b-d2",
+   "contextId": "a0dfab837b7913485",
+   "role": "discovery",
+   "candidateFingerprint": "782521ef7145572942d63271a835550e8196fcaaccd71a24b10b165bb72c7b2e",
+   "reviewerModel": "sonnet",
+   "agentId": "a0dfab837b7913485",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 6,
+    "S2": 11,
+    "S3": 7
+   },
+   "evidence": {
+    "findings": "029d46951feecd212d01141006bd57a499850ca3a79466050c8eb9414fb25ff3",
+    "handback": "c7d0c16aa0471e685c934703a8d7e75ff26b3dae3de473a35393b4200530dadb",
+    "key": "f24748eebd75f5e7fa3c5e92be4efbde3b9a933368ed24937e9cae1784e3f408"
+   }
+  },
+  {
+   "reviewId": "mc1-85b-c1",
+   "contextId": "aabda02cdf2b1b352",
+   "role": "confirmation",
+   "candidateFingerprint": "66a3bd5ad8aea44f62b91de242ced267406c8b3b09197814aeb9e737834f9c6b",
+   "reviewerModel": "opus",
+   "agentId": "aabda02cdf2b1b352",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "d661e5c4d8a723cfbd37488a16abe0d382bfdb6d55ed70cbe86058dc47801280",
+    "handback": "3aac65c32b48500c387934ff389f78ac963fc0f572e8411eea0b42ac62110745",
+    "key": "0a90f257bf93fcbe5f6b8b29c64ccdc7ee859366f560a9a271d55783f866f842"
+   }
+  },
+  {
+   "reviewId": "mc1-85b-c2",
+   "contextId": "a0dca432e03d0e0e5",
+   "role": "confirmation",
+   "candidateFingerprint": "66a3bd5ad8aea44f62b91de242ced267406c8b3b09197814aeb9e737834f9c6b",
+   "reviewerModel": "sonnet",
+   "agentId": "a0dca432e03d0e0e5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F17"
+    ]
+   },
+   "evidence": {
+    "findings": "89e9aa3c91097c6bcff7885105952f3995896a9fb108f509863b5a41c725fab0",
+    "handback": "129e8962e875b43f654c2cf9a4d9d7715d323a08f02758312aea970336e72eca",
+    "key": "595a2572457884166d641dfa5112edf9a434f8776ec955d892cd06e6eb491e08"
+   }
+  },
+  {
+   "reviewId": "mc1-85b-l1",
+   "contextId": "adfcf74d6eb29a988",
+   "role": "ledger",
+   "candidateFingerprint": "66a3bd5ad8aea44f62b91de242ced267406c8b3b09197814aeb9e737834f9c6b",
+   "reviewerModel": "sonnet",
+   "agentId": "adfcf74d6eb29a988",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "4ea40f976947ad44d051eaf484b9e4d3078f7c34ce2f76ee2aaf3beb1c9e013e",
+    "handback": "c37cb8a171e2a53f17aa6a239dfa98dcc470a0b5a9bd8187f4fc15328e074a77"
+   },
+   "ledgerEntries": 254,
+   "ledgerClaims": 472,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "efa7dbae91e7930c0a788390e3bc59908e6c35c1fc64fb8921883a0729835dcc",
+ "independentRulingsSha256": "a0c3db8bb414f9541f6db83fce9173afee558cb70fb8d477b0ab5e235aa225ce",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerFlaggedFindings": [
+  "mc1-85b-c1 F15",
+  "mc1-85b-c2 F17"
+ ],
+ "ownerLayerFlags": [
+  "mc1-85b-c1 F15: segments[yoma-085b-l36].en: The unbolded gloss adds denying God as a separate, fourth exception. The baraita lists three, and Rashi (54 to 55) explains throwing off the yoke itself as denying the Holy One. The topic's own misconception 2 calls this reading a mistake, so the screen contradicts itself. Outside-source research ruled this line minor; left as is.",
+  "mc1-85b-c2 F17: segments[yoma-085b-l36].en: The shown English lists denying God as a separate exception; the Hebrew lists three, and Rashi explains denying the Holy One as the meaning of throwing off the yoke. Outside-source research ruled this line minor; left as is."
+ ],
+ "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The Rashi helper English of this page was corrected in a batch pull request for 81a to 88a (222 lines, 36 placements; docs/reports/rashi-step6-batch-measured-81a-88a-report.md); every review of a repaired version read that English.",
+  "The shown Sefaria English of 81a to 88a was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-81a-88a-2026-12-22.md).",
+  "A Rashi grammar sweep on two models ran over all 15 pages; the lead alone ruled on its findings."
+ ]
+}

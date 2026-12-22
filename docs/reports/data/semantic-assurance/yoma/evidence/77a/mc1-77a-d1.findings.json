@@ -1,0 +1,906 @@
+{
+ "reviewId": "mc1-77a-d1",
+ "daf": "77a",
+ "pageReading": "Lines 1-9: the amud opens inside a citation of Ezekiel 8 (seat of the image of jealousy; 25 men, backs to the Temple, bowing east to the sun). 'Their backs to the Temple' is extra and teaches that they uncovered and relieved themselves downward. 9-18: God tells Michael his nation has sinned; he asks that the good among them suffice; God says He burns them and the good among them, with no reason given; the man in linen (Rashi: Gabriel) is told to take coals, and the cherub hands them to him. 18-22: Rav Chana bar Bizna in the name of Rabbi Shimon Chasida: had the coals not cooled between the cherub's hand and Gabriel's, no remnant would have survived. 22-28: 'I have done as You commanded'; Rabbi Yochanan: Gabriel was put out from behind the curtain and struck sixty fiery blows, on two charges: not done as commanded, and moreover one does not bring back word about destruction. 29-35: Dubiel of Persia serves in his place 21 days and is given 21 kings and the harbor of Mashhig. 35-39: he has head tax written for Israel and for the Sages; at the sealing Gabriel cites Psalms 127:2; Rabbi Yitzchak: the wives of scholars who forgo sleep; he is not heeded. 39-43: Gabriel pleads Daniel's merit and is brought in. 43-47: Dubiel swallows the letter; unsigned, or signed and erased; so in Persia some pay and some do not; the prince of Greece comes and Gabriel's cry is not heeded. 47-52: alternatively, the source that lack of bathing is called affliction: Evyatar and David's flight, hungry, weary, thirsty; perhaps weary is from lack of shoes. 52-53: Rabbi Yitzchak: cold water on a weary soul; perhaps from drinking; it says 'on', not 'in'. 53-55: shoes: David barefoot; perhaps without horse and whip. 55-59: Rav Nachman bar Yitzchak: Isaiah; perhaps patched shoes, as naked means ragged clothes. 59-61: Rav Nachman bar Yitzchak: Jeremiah 2:25. 61-62: conjugal relations: 'if you afflict my daughters and if you take wives'; its exposition is not on this amud. 63: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "impure aggada",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "סרחה אומתך"
+   },
+   "problem": "The story is called \"impure\" aggada. Nothing on the page calls it impure; the sentence needs \"pure aggada\" (only aggada).",
+   "fix": "Students may treat the angelic narrative as pure aggada with no argumentative payoff"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; also two parts of the screen disagree",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     28
+    ],
+    "quote": "אין משיבין על הקלקלה"
+   },
+   "problem": "Both sentences announce three lessons but list only two (the cooled coals, and not reporting back about destruction), and the bottom line of the same topic says two.",
+   "fix": "two lessons / two independent lessons"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer credited",
+   "quote": "the Mishnah using a euphemism for their conduct",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מה ת\"ל אחוריהם אל היכל"
+   },
+   "problem": "No Mishnah is involved. The words expounded are the verse in Ezekiel 8:16; the euphemism is the verse's.",
+   "fix": "the verse using a euphemism for their conduct"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "אין משיבין על הקלקלה"
+   },
+   "problem": "The topic is narrative aggada and states no halachic conclusion. A bottom line is filled in, presented as halacha.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by the Hebrew",
+   "quote": "Not for failing, but for reporting back in full detail",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "אי עבדת אמאי לא עבדת כדפקדוך"
+   },
+   "problem": "The first charge against Gabriel is exactly that he did not do it as he was commanded (Rashi 4-5: he was to take the coals himself and asked the cherub). The report is only the second charge (\"and moreover\"). The answer, and the anchor \"not for doing too little\", deny the first charge.",
+   "fix": "Gabriel was struck on two charges: he did not carry out the order as commanded (he had the cherub hand him the coals), and moreover he reported back about destruction."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: one of two charges given as the whole reason",
+   "quote": "Gabriel is punished for a full report ... Gabriel's own punishment for ... punishes Gabriel himself for reporting the destruction too fully",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לא עבדת כדפקדוך ועוד"
+   },
+   "problem": "Throughout the topic the punishment is credited only to the report. The page gives first the charge of not acting as commanded, and the report as an additional one.",
+   "fix": "Name both charges: not acting as commanded, and reporting back about destruction",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "should only hint at",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "אין משיבין על הקלקלה"
+   },
+   "problem": "The Hebrew says only that one does not bring back word about destruction. That the agent should hint at the outcome, and that only a detailed report is wrong, is an explanatory gloss of the English edition, not stated in the Gemara or Rashi.",
+   "fix": "one does not bring back a report about destruction"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "since they failed to rebuke the wicked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אני שורף אותם ולטובים שבהם"
+   },
+   "problem": "God gives no reason on this page for burning the good with the others. The reason is a gloss of the English edition placed here in God's response.",
+   "fix": "Delete the clause: \"God responds that He will burn them and the good among them.\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "God tempering deserved punishment ... God tempers punishment even when it is deserved ... the punishment was deliberately tempered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "לא נצטננו גחלים מידו של כרוב"
+   },
+   "problem": "The Gemara says only that the coals cooled in passing from the cherub to Gabriel and that this left a remnant. It does not say God deliberately tempered the decree; the next lines blame Gabriel for departing from the command.",
+   "fix": "The coals cooled as they passed from hand to hand, and because of that a remnant survived.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker label contradicts the step text (P8, P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רב חנא בר ביזנא אמר ר' שמעון חסידא"
+   },
+   "problem": "The statement belongs to a named sage, as the step text itself says, but the speaker is given as the Gemara.",
+   "fix": "Rav Chana bar Bizna in the name of Rabbi Shimon Chasida"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary content left out",
+   "quote": "Why the coals cooled in transit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     47
+    ],
+    "quote": "הוציאו לגבריאל מאחורי הפרגוד"
+   },
+   "problem": "The steps stop at line 21. Gabriel's punishment, Dubiel, the tax decree, the plea about Daniel and the prince of Greece (lines 22-47) have no step although other fields rely on them.",
+   "fix": "Add steps for lines 22-28, 29-35, 35-42 and 43-47"
+  },
+  {
+   "id": "F12",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "43",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     47
+    ],
+    "quote": "עוי עוי וליכא דאשגח ביה"
+   },
+   "problem": "The range ends at 43 while the last segment of the topic runs through line 47. It begins inside the range, so this is a coordinate point.",
+   "fix": "endVilnaLine 47"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "מים קרים על נפש עיפה"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, invented principle",
+   "quote": "only genuine needs generate genuine inui when withheld ... Inui requires real need ... deprivation of something the body genuinely requires ... an abstention must deprive the body of a genuine need, not just a comfort ... deprivations of genuine bodily needs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     53
+    ],
+    "quote": "רחיצה דאיקרי ענוי מנא לן"
+   },
+   "problem": "The Gemara asks only which verse shows that lack of bathing is called affliction, and tests what \"weary\" refers to. It never ranks needs, contrasts need with comfort or luxury, or sets a \"genuine need\" test.",
+   "fix": "The Gemara looks for a verse where lack of bathing is called affliction: \"weary\" in David's flight could mean lack of shoes, but \"cold water on a weary soul\" points to bathing."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rav Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אלא אמר ר' יצחק מהכא"
+   },
+   "problem": "The Hebrew names Rabbi Yitzchak (pointed text: רבי יצחק), not Rav Yitzchak.",
+   "fix": "Rabbi Yitzchak"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker label contradicts the step text (P8, P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אמר ר' יצחק מהכא"
+   },
+   "problem": "The proof is Rabbi Yitzchak's, as the step text says, but the speaker is given as the Gemara.",
+   "fix": "Rabbi Yitzchak"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "establishing that abstaining from bathing is the affliction the Torah requires on Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     53
+    ],
+    "quote": "רחיצה דאיקרי ענוי מנא לן"
+   },
+   "problem": "The page shows from Proverbs that lack of bathing is called affliction. It does not state a ruling, nor that this is \"the\" affliction the Torah requires.",
+   "fix": "Leave empty, or say only that lack of bathing is called affliction",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "It cites that David's men were 'hungry, weary, and thirsty'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "בכל אשר התענה אבי"
+   },
+   "problem": "The first half of the proof, the words to Evyatar that call David's flight affliction, is left out; without it the verse about weariness does not show affliction (Rashi 30-32).",
+   "fix": "Add: Solomon tells Evyatar he was afflicted in all that David was afflicted, and of David's flight it is written ..."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "The Gemara already assumes bathing is a comfort",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "רחיצה דאיקרי ענוי"
+   },
+   "problem": "The Gemara states no such assumption.",
+   "fix": "The Gemara is looking for a verse that calls going unwashed affliction."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Gemara asks whether refraining from bathing constitutes inui",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "מנא לן"
+   },
+   "problem": "The hint is a statement and not a question, and the Gemara asks from where this is known, not whether.",
+   "fix": "From which verse does the Gemara learn that going without bathing is called affliction?"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 cut-off text",
+   "quote": "Whether refraining from bathing constitutes inui (",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "רחיצה דאיקרי ענוי"
+   },
+   "problem": "The item is cut off after an open bracket.",
+   "fix": "Cold water on a weary soul"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Background knowledge of inui context",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "רחיצה דאיקרי ענוי"
+   },
+   "problem": "Placeholder items that tell the learner nothing.",
+   "fix": "State the actual background or remove"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 content not on the page",
+   "quote": "Prohibition on anointing; Na'aman's anointing; ple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "ונעילת הסנדל מנא לן"
+   },
+   "problem": "This topic is about going without shoes. Anointing and Na'aman are not in it or anywhere on the amud, and the text is cut off.",
+   "fix": "David climbing the Mount of Olives barefoot; Isaiah walking barefoot; Jeremiah's warning"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker label contradicts the step text (P8, P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55,
+     59
+    ],
+    "quote": "אלא אמר רב נחמן בר יצחק מהכא"
+   },
+   "problem": "Both proofs are given by Rav Nachman bar Yitzchak, as the step texts say, but the speaker is given as the Gemara.",
+   "fix": "Rav Nachman bar Yitzchak (with the Gemara's objection in step 2)"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "counts as a Yom Kippur affliction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     62
+    ],
+    "quote": "דאיקרי ענוי מנא לן"
+   },
+   "problem": "These units are scriptural derivations of why the practice is called affliction, not rulings stated in so many words.",
+   "fix": "Leave empty",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "תשמיש המטה דאיקרי ענוי מנא לן"
+   },
+   "problem": "The Aramaic question and its answer are the Gemara's, as the step text says, not a Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "תשמיש המטה דאיקרי ענוי"
+   },
+   "problem": "The Rambam is not on the page and no view is ruled on here.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; contradicts another field",
+   "quote": "every one of the six afflictions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "תשמיש המטה דאיקרי ענוי מנא לן"
+   },
+   "problem": "The page gives no count of six, and the bathing topic on the same screen speaks of five Yom Kippur afflictions.",
+   "fix": "the same verse-based method the Gemara applies to bathing and to shoes on this amud (if a count is kept: five)"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misreads the verse",
+   "quote": "taking other wives would 'afflict' Leah and Rachel by withholding relations from them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "אם תענה את בנותי ואם תקח נשים"
+   },
+   "problem": "The verse has two separate conditions: if you afflict my daughters, and if you take wives. The derivation rests on the first; the takeaway makes taking wives the affliction.",
+   "fix": "derived from Laban's words \"if you shall afflict my daughters\", where the affliction is withholding relations",
+   "doubt": true
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic",
+   "quote": "Sandals: prohibition on wearing sandals on Yom Kip",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "תשמיש המטה דאיקרי ענוי"
+   },
+   "problem": "The topic is conjugal relations. Sandals belong to the previous topic, and the text is cut off.",
+   "fix": "Laban's charge to Jacob about his daughters"
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "called 'port.' 'demashhig' - a matter of kingship",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "של אור: אי לא עבדת"
+   },
+   "problem": "The English belongs to Rashi 8. This line says: of fire; if you did not do it at all, you did not do it, and we would justify you.",
+   "fix": "of fire. 'If you did not do it' - at all, 'you did not do it' - and we would justify you"
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of fire. 'if you did not do it' - entirely.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "שקורין פורט: דמשמהיג"
+   },
+   "problem": "The English belongs to Rashi 2. This line says: that is called port; of Mashmahig, a matter of kingship.",
+   "fix": "called 'port.' 'demashmahig' - a matter of kingship"
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Catchword: 'If' - printed at the foot of the page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "על נפש עיפה. אלמא מרחיצה"
+   },
+   "problem": "This is a full comment line on 'on a weary soul', not the catchword. The English belongs to entry 43.",
+   "fix": "'on a weary soul' - so we see that from lack of washing"
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "upon a weary soul' - so this shows that washing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "אם"
+   },
+   "problem": "The Hebrew is only the page-end catchword. The English belongs to entry 34.",
+   "fix": "Catchword: 'If' - the first word of the next amud"
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that his too was merely the absence of wearing a sandal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "ליה עינוי דכתיב בכל אשר התענה"
+   },
+   "problem": "The English belongs to Rashi 41. This line says that it is called affliction, as it is written 'in all that he was afflicted'.",
+   "fix": "it an affliction, as it is written, 'in all that he was afflicted'"
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it an affliction, as it is written, 'in all that he was afflicted'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "נמי דמנעילת הסנדל הוא"
+   },
+   "problem": "The English belongs to Rashi 36. This line says that David's barefootedness too was lack of a sandal, and begins the comment on 'so that your foot should not come'.",
+   "fix": "too, that it was from lack of wearing a sandal. 'so that your foot should not come'"
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslated verse word",
+   "quote": "to His beloved, as it is said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לידידו שנא"
+   },
+   "problem": "שנא is the verse's word for sleep (Psalms 127:2, pointed שֵׁנָא in the Gemara), which Rashi explains in the next line as one who drove away sleep for His sake. It is not 'as it is said'.",
+   "fix": "'to His beloved, sleep' - / to one who drove sleep away for His sake",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "because I spoke in your favor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "בדבריך. על שדברתי בך"
+   },
+   "problem": "The Hebrew says 'because I spoke of you' (Gabriel invoked Daniel); 'in your favor' is an interpretation.",
+   "fix": "because I spoke of you"
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "was going out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "יוצא והנה שר יון בא"
+   },
+   "problem": "Rashi explains the verse of the future (I will go out against my will).",
+   "fix": "'go out, and behold the prince of Greece comes' - and when arrives",
+   "doubt": true
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "and not the wearing of a sandal, yet it calls",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מיקרי עיף ולא מנעילת הסנדל וקרי"
+   },
+   "problem": "The line means weary from lack of washing and not from lack of a sandal, 'and it calls it' affliction. 'yet' suggests a contrast that is not there.",
+   "fix": "is one called weary, and not from [lack of] wearing a sandal, and it calls"
+  },
+  {
+   "id": "F41",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077a-l35].en"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rav Yitzḥak said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "א\"ר יצחק אלו נשותיהן"
+   },
+   "problem": "The Hebrew names Rabbi Yitzchak (pointed: רבי יצחק), not Rav Yitzchak, for the statement about wives of Torah scholars.",
+   "fix": "Rabbi Yitzḥak said"
+  },
+  {
+   "id": "F42",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077a-l52].en"
+   ],
+   "severity": "S1",
+   "rule": "P8",
+   "quote": "Rav Yitzḥak said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אמר ר' יצחק מהכא"
+   },
+   "problem": "The Hebrew names Rabbi Yitzchak (pointed: רבי יצחק), not Rav Yitzchak, for the statement about cold water on a weary soul.",
+   "fix": "Rabbi Yitzḥak said"
+  },
+  {
+   "id": "F43",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-077a-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "<b>God</b> then <b>said</b> to the other angels: <b>Let him ascend. They brought him up.</b>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר להו ליעול אעיילוהו"
+   },
+   "problem": "ליעול and אעיילוהו mean let him enter and they brought him in, not ascend. \"God\" is in bold though the Hebrew has only \"He said to them\".",
+   "fix": "God then <b>said to them: Let him enter. They brought him in.</b>"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 174,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna: no outside source in the folder",
+  "Verse references were checked from memory only; no Bible text was in the folder",
+  "The exposition of Genesis 31:50 on 77b, beyond the few context lines given"
+ ]
+}

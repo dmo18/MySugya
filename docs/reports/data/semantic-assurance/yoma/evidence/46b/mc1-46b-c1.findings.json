@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-46b-c1",
+ "daf": "46b",
+ "pageReading": "Lines 1-3: Rava, continuing his reply to Abaye from the foot of 46a: the end is like the beginning. The beginning can override impurity, so the end does too; the beginning cannot override Shabbat, so the end does not. Rashi: impurity when there is no pure priest to sprinkle; the Friday daily offering is slaughtered in the afternoon and its blood is disqualified at sunset.\nLines 3-8: Rav Chisda also has no difficulty: he does not hold that the end is like the beginning. Shabbat is permitted for the community, so the end overrides it. Impurity is only overridden, so the beginning, the essential atonement, overrides and the end does not. Rashi: permitted with difficulty, and we seek pure ones where possible.\nLines 8-9: one who extinguishes the fire of the fire-pan or lampstand: Abaye liable, Rava exempt.\nLines 10-13: first version: on top of the altar all agree liable; on the ground they dispute (fire of the altar / once detached, detached).\nLines 13-17: Rav Nachman in the name of Rabba bar Avuh: one who takes a coal down and extinguishes it is liable. Like Abaye? Even like Rava: there not detached for its mitzvah, here detached for its mitzvah.\nLines 17-19: some say: on the ground all agree exempt; on top of the altar they dispute.\nLines 20-22: then Rav Nachman fits neither; the same distinction answers.\nLine 23: end of the chapter. Neither dispute is decided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7 (reversed term)",
+   "quote": "who is impure to sprinkle its blood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "טהור לזרוק דמו"
+   },
+   "problem": "Rashi says there is no PURE priest to sprinkle the blood; the English says impure, the opposite.",
+   "fix": "who is pure to sprinkle its blood. 'Shabbat, whose beginning' -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7 (English of another line)",
+   "quote": "'for the community' - it was permitted only with difficulty, and as much",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דתמיד דערב שבת לאו בר מידחא"
+   },
+   "problem": "The English belongs to Rashi line 7. This line says that the beginning of the daily offering of Shabbat eve cannot override.",
+   "fix": "that of the daily offering of Shabbat eve, is not capable of overriding"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7 (English of another line)",
+   "quote": "that of the daily offering of Shabbat eve, is not capable of overriding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "בציבור. בקושי הותרה וכל כמה"
+   },
+   "problem": "The English belongs to Rashi line 4. This line explains \"for the community\": it was permitted with difficulty, and as much as.",
+   "fix": "'for the community' - it was permitted only with difficulty, and as much"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7 (reversed term)",
+   "quote": "as is possible we seek out impure ones",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דאפשר מהדרינן אטהורין"
+   },
+   "problem": "Rashi says we seek out PURE ones; the English says impure. The glossary and step 3 of the same screen correctly say pure.",
+   "fix": "as is possible we seek out pure ones. 'One who extinguishes'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "התם לא אינתיק למצותה הכא אינתיק למצותה"
+   },
+   "problem": "The page and Rashi mention no Rambam and no later ruling. The unit ends with the distinction and then the end of the chapter.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אביי אמר חייב אש המזבח הוא רבא אמר פטור"
+   },
+   "problem": "The page states no halacha. It decides neither between Rava and Rav Chisda nor between Abaye and Rava, and learning.resolution says so. This field presents one undecided side (Rav Chisda) as the ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Gemara (some say)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "נמי דחי טומאה דדחויה היא בציבור"
+   },
+   "problem": "These words continue the explanation of Rav Chisda that Rava began at the foot of 46a (the steps before it are labelled so). No \"some say\" stands here; איכא דאמרי first appears on line 17, in the other discussion.",
+   "fix": "Rava (continued from 46a)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "איכא דאמרי דאחתיה אארעא"
+   },
+   "problem": "The page gives two versions of the dispute: lines 10 to 13, and the one \"some say\" gives from line 17. The same fields go on to describe only two (\"in both\").",
+   "fix": "two versions"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Chisda's three terms give three results here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "שבת דהותרה היא בציבור סופו נמי דחי טומאה דדחויה היא בציבור"
+   },
+   "problem": "There are two terms, hutrah (Shabbat) and dechuyah (impurity), with two results, as the rest of the sentence lists.",
+   "fix": "Rav Chisda's two terms give two results here"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לרב חסדא לא קשיא סופו כתחילתו"
+   },
+   "problem": "The page explains two views of the end of the offering: the end follows the beginning (Rava), and Rav Chisda, who does not hold that. No third view is given.",
+   "fix": "two views"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 false (reversed term)",
+   "quote": "Shabbat forbidden, yes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "שבת דהותרה היא בציבור"
+   },
+   "problem": "For Rav Chisda, Shabbat is PERMITTED for the community, and that is why the end overrides it. \"Forbidden\" reverses his reason.",
+   "fix": "Shabbat permitted, yes"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 false (reversed ruling)",
+   "quote": "all agree that one who extinguishes it on the ground is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "וכבייה דכולי עלמא לא פליגי דפטור"
+   },
+   "problem": "In the second version all agree that he is EXEMPT on the ground. The correction says liable, against the Hebrew and against the other fields of the topic.",
+   "fix": "all agree that one who extinguishes it on the ground is exempt"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor (loose speaker label)",
+   "quote": "Abaye and Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דכולי עלמא לא פליגי דחייב כי פליגי דאחתיה אארעא"
+   },
+   "problem": "The framing of the case (what all agree on, where they dispute) is the anonymous Gemara; only the two rulings inside it are of Abaye and Rava. The parallel step for the second version is labelled as the Gemara.",
+   "fix": "Gemara (first version), citing Abaye and Rava",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor (narrow gloss)",
+   "quote": "You can even say that his ruling is in accordance with the opinion of Rava by making the following distinction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "לא כאביי ולא כרבא התם לא אינתיק למצותה"
+   },
+   "problem": "The question here was that the ruling fits neither Abaye nor Rava, and the Hebrew answer names neither. The unbolded gloss names only Rava, although the distinction answers for both.",
+   "fix": "The Gemara explains the ruling by making the following distinction:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 99,
+  "rashiLinesChecked": 16,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The printed Hebrew against an outside edition: not possible from the packet.",
+  "The full argument of 46a beyond the context lines, and Rashi on 46a: not in the packet."
+ ]
+}

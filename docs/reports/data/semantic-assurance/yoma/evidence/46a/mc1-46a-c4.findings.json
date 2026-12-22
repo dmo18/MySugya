@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-46a-c4",
+ "daf": "46a",
+ "pageReading": "L1-2: end of a 'tzericha' begun on 45b: from this side or that side one might have said no. L2-5: R. Elazar in bar Kappara's name: R. Meir would say leftover olah limbs get their own arrangement, even on Shabbat. L5-7: the Gemara: we learned 'every day four arrangements'; R. Avin: needed only for disqualified limbs. L7-10: only if the fire took hold; others: valid and disqualified alike need it. L10-11: 'even on Shabbat' was learned from 'today five'. L11-15: Rav Acha bar Yaakov: needed so as not to limit to Yom Kippur after Shabbat. L15-16: Rava: we learned 'every day'; difficult. L16-19: it disagrees with Rav Huna: tamid's beginning overrides, end does not. L19-22: Rav Chisda: overrides Shabbat, not impurity; Rava: impurity, not Shabbat. L22-26: Abaye to Rava: both are difficult from 'bemo'ado'. L26-27: reply: neither is difficult; on mine, its end is like its beginning, cut off. L28: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[12].speaker",
+    "sugyot[0].argumentFlow[12].label",
+    "sugyot[0].argumentFlow[13].speaker",
+    "sugyot[0].argumentFlow[13].label",
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye disagrees with this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ופליגא דרב הונא"
+   },
+   "problem": "Rav Huna and Abaye are exchanged through the topic. The page gives 'its beginning overrides, its end does not' to Rav Huna (lines 16 to 19), and it is Abaye who objects from 'in its season' (lines 22 to 26).",
+   "fix": "Rav Huna for the statement about the beginning and the end; Abaye for the objection to Rava and Rav Chisda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Some say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "א\"ר אלעזר משום בר קפרא אומר היה רבי מאיר"
+   },
+   "problem": "The statement is R. Elazar's in the name of bar Kappara, quoting R. Meir. It is not an anonymous 'some say' version.",
+   "fix": "R. Elazar in the name of bar Kappara (quoting R. Meir)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "ואפילו בשבת תנינא והיום"
+   },
+   "problem": "The question on 'even on Shabbat' is the anonymous Gemara's. R. Avin only answered the earlier question (line 6).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Both invalid and disqualified limbs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אחד כשירין ואחד פסולין"
+   },
+   "problem": "The Hebrew says both valid and disqualified limbs, not invalid and disqualified.",
+   "fix": "Both valid and disqualified limbs: if the fire has taken hold of them, yes; if not, no."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     31
+    ],
+    "quote": "והראשון נראה בעיני"
+   },
+   "problem": "Rashi gives two explanations (the first and 'another version'), not three. The same wrong number appears as 'three views' where two are listed, and 'one of the three' where only Shabbat and impurity are at issue.",
+   "fix": "Rashi gives two explanations; the two views; each says that it overrides one of the two."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "לדידי לא קשיא סופו כתחילתו"
+   },
+   "problem": "The page states no ruling. The dispute is still open and cut off, yet a halachic bottom line is asserted.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "And Rav Huna's view agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "ופליגא דרב הונא"
+   },
+   "problem": "ופליגא means disagrees, not agrees.",
+   "fix": "And Rav Huna's view disagrees - with bar Kappara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (exchanged lines)",
+   "quote": "impurity for the burning of the fats and the sacrificial portions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "הנך דאם עלו לא ירדו"
+   },
+   "problem": "The English belongs to line 27. This line says these are the ones that, if they went up, do not come down.",
+   "fix": "those which, if they went up [onto the altar], do not come down. Once the fire took hold of"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (exchanged lines)",
+   "quote": "those which, if they went up [onto the altar], do not come down",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "את הטומאה הקטר חלבים ואימורין"
+   },
+   "problem": "The English belongs to line 10. This line says: impurity, for the burning of the fats and sacrificial portions.",
+   "fix": "impurity for the burning of the fats and the sacrificial portions,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (exchanged lines)",
+   "quote": "is the version I heard, but the first one seems more correct to me.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "והרי יוה\"כ כשבת וקתני דאיברי"
+   },
+   "problem": "The English belongs to line 31. This line says Yom Kippur is like Shabbat and it teaches about the limbs.",
+   "fix": "and Yom Kippur is like Shabbat, and it teaches that for the limbs of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (exchanged lines)",
+   "quote": "and Yom Kippur is like Shabbat, and it teaches that for the limbs of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "שמעתי והראשון נראה בעיני"
+   },
+   "problem": "The English belongs to line 13. This line says: I heard, and the first seems right to me.",
+   "fix": "is the version I heard, but the first one seems more correct to me."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-046a-l19].en",
+    "segments[yoma-046a-l22].en",
+    "segments[yoma-046a-l26].en"
+   ],
+   "severity": "S2",
+   "rule": "P8 names as the Hebrew names them",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "(ורבא) אמר דוחה את הטומאה"
+   },
+   "problem": "The page prints Rava (in parentheses) at lines 21 and 23, but the shown English names Rabba, a different amora. The parentheses may mark a doubtful reading that the English resolves.",
+   "fix": "Rava (or note that the reading Rabba is preferred over the printed one).",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "45b background checked only against the context lines in the packet",
+  "The Mishnah that the Gemara quotes (and its attribution to R. Meir in the English) is not on this page"
+ ]
+}

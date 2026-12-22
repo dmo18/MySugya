@@ -1,0 +1,1396 @@
+{
+ "reviewId": "mc1-60a-d1",
+ "daf": "60a",
+ "pageReading": "Lines 1-3: the Gemara completes the answer opened at the foot of 59b: the removed ashes and the priestly garments are two verses that come as one, and such verses do not teach. 3-6: this suits the Rabbis (the garments need interment), but what of Rabbi Dosa (fit for a common priest)? 6-9: then the pair is the ashes and the broken-necked heifer. 9-11: and for the one who says such verses do teach? Two exclusions are written, ושמו and הערופה. 11-13: why three verses for blood? To exclude it from notar, misuse and impurity. 13-16: piggul needs no verse, as a Mishnah says that whatever has permitters is subject to piggul, and blood is itself a permitter. 17-19: Mishnah: the Yom Kippur service is in order; an act done before its place counts for nothing. 19-22: goat blood before bull blood is sprinkled again after it; if blood spills before the inner sprinklings are complete, he brings other blood and restarts them. 22-25: likewise in the Sanctuary and the golden altar, each its own atonement; Rabbi Elazar and Rabbi Shimon: he resumes where he stopped. 25-30: baraita: same rule; Rabbi Yehuda limits it to white garments inside, but outside what he did is done. 30-33: Rabbi Nehemya: all white-garment acts inside or outside, but gold-garment acts outside are done. 33-35: Rabbi Yohanan: both derived it from one verse (Leviticus 16:34). How each reads it is left for the next amud; line 36 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "five full immersions and ten hand-and-foot washings, one immersion for each transition between white linen and golden garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אם הקדים מעשה לחבירו לא עשה כלום"
+   },
+   "problem": "The amud never mentions immersions or washings. It finishes the discussion of misuse (me'ila) of blood and then gives the Mishnah and baraita on the order of the Yom Kippur service.",
+   "fix": "The amud completes the discussion of why verses that come as one do not teach and why three verses are needed for blood; the Mishnah then rules that the Yom Kippur service must follow its order and discusses blood that spills midway; Rabbi Yehuda and Rabbi Nehemya dispute where the order is indispensable."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "A tannaitic dispute addresses whether these immersions require the Temple's holy water (kiyor) or whether a regular mikveh is sufficient.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     33
+    ],
+    "quote": "אימתי בדברים הנעשין בבגדי לבן מבפנים"
+   },
+   "problem": "The tannaitic disputes on this amud are about resuming after the blood spilled and about which services must be in order. There is none about a kiyor or a mikveh.",
+   "fix": "Rabbi Yehuda limits the indispensable order to acts in white garments inside; Rabbi Nehemya applies it to all acts in white garments, inside and outside."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Five Immersions and Ten Washings on Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תרומת הדשן ובגדי כהונה שני כתובין הבאין כאחד"
+   },
+   "problem": "The topic's lines deal with verses that come as one and the exclusion of blood from notar, misuse, impurity and piggul, not with immersions.",
+   "fix": "Two Verses That Come as One, and the Three Verses About Blood"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "HP immerses five times and washes hands and feet ten times on Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "והני תלתי קראי בדם ל\"ל"
+   },
+   "problem": "Nothing in lines 1 to 16 states this.",
+   "fix": "Why misuse after a mitzva is done is not learned from the ashes and the vestments, and what each of the three verses about blood excludes."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "וכל שני כתובין הבאין כאחד אין מלמדין"
+   },
+   "problem": "The Hebrew and Rashi on this page name no Rambam and no later ruling. The sentence is an added claim.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Every change between white and golden garments requires immersion and hand-and-foot washing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "לרבי דוסא דאמר בגדי כהונה ראוין הן לכהן הדיוט"
+   },
+   "problem": "Garments appear here only for whether they need interment or may be used by a common priest. No garment change, immersion or washing is discussed (the hint is also not a question).",
+   "fix": "Why can we not learn from the ashes and the priestly garments that misuse applies even after a mitzva is completed?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the HP's body is reset five times across the day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תרי מיעוטי כתיבי ושמו הערופה"
+   },
+   "problem": "The page says nothing of this; its key point is that two cases stated together, or two exclusions, stop the law from spreading to other cases.",
+   "fix": "When the Torah states the same exception twice, or adds limiting words, the exception stays with those cases."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the HP's body is purified five times, matching the five major transitions of his Yom Kippur day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "תרומת הדשן ועגלה ערופה שני כתובין הבאין כאחד"
+   },
+   "problem": "Not on these lines.",
+   "fix": "Ashes plus garments, or ashes plus heifer: two that come as one do not teach."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Does the High Priest need a separate immersion for each garment change",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והני תלתי קראי בדם ל\"ל"
+   },
+   "problem": "The topic never raises this question. Its questions are what Rabbi Dosa and the view that such verses do teach will say, and why three verses are needed for blood.",
+   "fix": "If misuse still applies to the ashes after their mitzva, why is that not a model for other cases, and why are three verses needed for blood?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the question is whether immersion remedies impurity that has occurred or marks a phase boundary regardless of current purity status",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הניחא למ\"ד אין מלמדין אלא למ\"ד מלמדין מאי איכא למימר"
+   },
+   "problem": "This question is not on the page. The tension is whether the explanation holds for every opinion.",
+   "fix": "The explanation must work for Rabbi Dosa and for the one who holds that two verses that come as one do teach."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the immersion is not a remediation of impurity but a ritual demarcation between phases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "משום דהוי תרומת הדשן ועגלה ערופה שני כתובין הבאין כאחד"
+   },
+   "problem": "The Gemara makes no such move. It replaces the garments with the heifer as the second verse, then cites two exclusions.",
+   "fix": "The Gemara replaces the garments with the broken-necked heifer for Rabbi Dosa, then points to two exclusions (ושמו, הערופה) for the view that such verses do teach."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Each garment change on Yom Kippur requires a separate immersion and hand-and-foot washing regardless of the HP's current purity status",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "חד למעוטי מנותר וחד למעוטי ממעילה וחד למעוטי מטומאה"
+   },
+   "problem": "No such principle is stated on these lines.",
+   "fix": "Two verses that come as one do not teach; the three verses about blood exclude it from notar, misuse and impurity, and piggul needs no verse because blood is itself a permitter."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "on Yom Kippur, immersion functions as a consecration marker at each phase transition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "כל שיש לו מתירין בין לאדם בין למזבח חייבין עליו משום פיגול"
+   },
+   "problem": "The claim about immersion is not on the page.",
+   "fix": "Students may expect a verse for piggul too, and miss that blood is itself the permitter, so piggul never applied to it."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "משום דהוי תרומת הדשן ובגדי כהונה שני כתובין"
+   },
+   "problem": "Line 1 is the Gemara's answer, continuing the sentence opened at the foot of the previous amud. The Mishnah begins only on line 17.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "HP immerses five times and washes hands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "תרומת הדשן ובגדי כהונה שני כתובין הבאין כאחד"
+   },
+   "problem": "The linked line says that the ashes and the priestly garments are two verses that come as one and do not teach.",
+   "fix": "The ashes and the priestly garments are two verses that come as one, and such verses do not teach about other cases."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Every change between white and golden garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הניחא לרבנן דאמרי והניחם שם מלמד שטעונין גניזה"
+   },
+   "problem": "The linked line says the answer suits the Rabbis, who hold that the garments require interment. It is a difficulty, not a reason for immersion.",
+   "fix": "This is fine for the Rabbis, who say the garments must be interred; but what of Rabbi Dosa, who says a common priest may use them?"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The immersions mark clean transitions between phases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "תרומת הדשן ועגלה ערופה שני כתובין הבאין כאחד"
+   },
+   "problem": "The linked line answers for Rabbi Dosa with the ashes and the broken-necked heifer; immersions are absent.",
+   "fix": "For Rabbi Dosa, the two verses are the ashes and the broken-necked heifer."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content, reversed term",
+   "quote": "The HP's purity standard on Yom Kippur is the most lenient in Temple law.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     14
+    ],
+    "quote": "והני תלתי קראי בדם ל\"ל"
+   },
+   "problem": "The linked line asks why three verses are needed for blood. It says nothing of a purity standard, and calling it the most lenient also clashes with the rest of the topic's demand for repeated immersion.",
+   "fix": "Why are three verses needed for blood? One excludes it from notar, one from misuse and one from impurity."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Detail: The HP's purity standard on Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "והני תלתי קראי בדם ל\"ל"
+   },
+   "problem": "The label names a subject that is not on the linked line.",
+   "fix": "Question: Why three verses about blood?"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Yom Kippur requires five immersions and ten hand-and-foot washings regardless of impurity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וכל שני כתובין הבאין כאחד אין מלמדין"
+   },
+   "problem": "The correction teaches a rule that is not on this amud. The misconception it answers is equally foreign to the topic.",
+   "fix": "Misconception: a law stated in two places is a stronger model for others. Correction: two verses that come as one do not teach."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "one initial immersion would suffice for the whole day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וכל שני כתובין הבאין כאחד אין מלמדין"
+   },
+   "problem": "A learner error about immersion does not arise from these lines.",
+   "fix": "Replace with an error about two verses that come as one."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "five immersions across the Yom Kippur day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "תרומת הדשן ועגלה ערופה"
+   },
+   "problem": "Neither pictured action appears on the page.",
+   "fix": "removal of the ashes placed beside the altar; the broken-necked heifer"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Five times - once for each transition between white and golden garments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "חד למעוטי מנותר וחד למעוטי ממעילה"
+   },
+   "problem": "Question and answer cannot be answered from this amud.",
+   "fix": "Q: What does each of the three verses about blood exclude? A: Notar, misuse and impurity."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The HP immerses five times and washes hands and feet ten times on Yom Kippur, once per garment change between white and golden vestments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הניחא למ\"ד אין מלמדין אלא למ\"ד מלמדין"
+   },
+   "problem": "No line of the topic states this ruling, and the topic is an analytical discussion of derivations.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Knowing regular priests only wash once before morning service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "לכהן הדיוט מאי איכא למימר"
+   },
+   "problem": "Washing by regular priests has no place in this topic; the common priest appears only as someone who may use the garments.",
+   "fix": "Background: the amud continues the previous amud's question about misuse of the removed ashes after their mitzva is done."
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 irrelevant background",
+   "quote": "Knowing there are multiple garment changes throughout the day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ובגדי כהונה שני כתובין"
+   },
+   "problem": "Not needed for this topic.",
+   "fix": "Replace with background on misuse of consecrated property."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "garment change purification",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "תרומת הדשן ובגדי כהונה"
+   },
+   "problem": "All tags name subjects absent from the page, and they are not in slug form.",
+   "fix": "two-verses-as-one, meilah, notar, piggul, blood"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Which Immersions Require the Kiyor?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כל מעשה יוה\"כ האמור על הסדר"
+   },
+   "problem": "Lines 17 to 35 are about the order of the Yom Kippur service. Kiyor and immersion do not occur.",
+   "fix": "The Order of the Yom Kippur Service"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "must immersions be in holy water (kiyor) or is a regular mikveh sufficient?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבי אלעזר ור\"ש אומרים ממקום שפסק משם הוא מתחיל"
+   },
+   "problem": "No such dispute is here.",
+   "fix": "The service must follow its order; what if the blood spills midway, and for which acts is the order indispensable?"
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אם הקדים מעשה לחבירו לא עשה כלום"
+   },
+   "problem": "No rule about doubt appears anywhere on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "A dispute arises whether the HP's Yom Kippur immersions must be in the Temple's holy water basin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     33
+    ],
+    "quote": "רבי נחמיה אומר בד\"א בדברים הנעשים בבגדי לבן"
+   },
+   "problem": "The dispute on the page is about which acts must be done in order (the hint is also not a question).",
+   "fix": "If the High Priest performs one part of the service before another, does it count?"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "does the HP's Yom Kippur immersion require special sanctified water, or is any kosher mikveh water sufficient?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ושניהם מקרא אחד דרשו"
+   },
+   "problem": "The dispute on the page is about order, and Rabbi Yohanan derives both opinions from one verse.",
+   "fix": "Rabbi Yehuda and Rabbi Nehemya reach different scopes for the order from the very same verse."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "does the HP's immersion require Temple-specific sanctification, or just halachic purity?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "בבגדי לבן מבפנים אבל דברים הנעשין בבגדי לבן מבחוץ"
+   },
+   "problem": "Not on these lines.",
+   "fix": "White inside: all agree. White outside: Rabbi Yehuda and Rabbi Nehemya differ. Gold outside: what he did is done."
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and content",
+   "quote": "When the baraita prescribes immersion for each garment change",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ת\"ר כל מעשה יוה\"כ האמור על הסדר"
+   },
+   "problem": "The baraita here prescribes the order of the service, not immersion.",
+   "fix": "When the baraita says an act done out of order counts for nothing, to which acts does that apply?"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the kiyor's limited capacity creates a practical constraint on the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     25
+    ],
+    "quote": "שכולן כפרה בפני עצמן"
+   },
+   "problem": "Kiyor capacity is not on the page.",
+   "fix": "Is each set of blood sprinklings one unit that must be restarted, or does he resume from where he stopped?"
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara distinguishes between immersions requiring water sanctified in a holy vessel (adjacent to Temple service acts) and those satisfied by an ordinary mikveh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     30
+    ],
+    "quote": "אימתי בדברים הנעשין בבגדי לבן מבפנים"
+   },
+   "problem": "The distinctions drawn are white or gold garments and inside or outside, drawn by Rabbi Yehuda and Rabbi Nehemya, not by the Gemara and not about water.",
+   "fix": "Rabbi Yehuda limits the indispensable order to white garments inside; Rabbi Nehemya extends it to white garments outside; Rabbi Yohanan says both read one verse."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content, and it contradicts topic 1",
+   "quote": "Not all six HP immersions on Yom Kippur require the kiyor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "כל מעשה יוה\"כ האמור על הסדר אם הקדים מעשה לחבירו לא עשה כלום"
+   },
+   "problem": "No immersions are counted or discussed here; the number six also contradicts the summary and the first topic, which say five.",
+   "fix": "Service done out of order counts for nothing; the tannaim dispute whether this covers all white-garment acts or only those inside."
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "the Gemara differentiates between immersions requiring water sanctified in a holy vessel and those satisfied by an ordinary mikveh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     33
+    ],
+    "quote": "בדברים הנעשים בבגדי לבן בין מבפנים בין מבחוץ"
+   },
+   "problem": "The Gemara makes no such differentiation; the page differentiates acts by garment and place.",
+   "fix": "See the preceding fix."
+  },
+  {
+   "id": "F39",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Students assume the kiyor is the relevant vessel for all Temple purification",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "ואם עד שלא גמר את המתנות שבפנים נשפך הדם"
+   },
+   "problem": "The page never discusses the kiyor.",
+   "fix": "Students assume spilled blood means restarting the whole day; the Mishnah says each area is its own atonement."
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ben Measha vs. Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מתני' כל מעשה יוה\"כ האמור על הסדר"
+   },
+   "problem": "The line opens the Mishnah's anonymous ruling. Neither Ben Measha nor a dispute with Sages is there.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ben Measha vs. Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבי אלעזר ור\"ש אומרים ממקום שפסק"
+   },
+   "problem": "The segment's speakers are the anonymous Mishnah and Rabbi Elazar and Rabbi Shimon. Ben Measha is not on the page.",
+   "fix": "Mishnah; Rabbi Elazar and Rabbi Shimon disagree"
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ben Measha vs. Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "א\"ר יהודה אימתי בדברים הנעשין"
+   },
+   "problem": "The segment's speakers are the baraita and Rabbi Yehuda. Ben Measha is not on the page.",
+   "fix": "Baraita, with Rabbi Yehuda"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     34
+    ],
+    "quote": "רבי נחמיה אומר בד\"א"
+   },
+   "problem": "The linked segment is Rabbi Nehemya's statement in the baraita, followed by Rabbi Yohanan's statement.",
+   "fix": "Rabbi Nehemya, then Rabbi Yohanan"
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The immersions require holy water (kiyor). OR:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "אם הקדים מעשה לחבירו לא עשה כלום"
+   },
+   "problem": "The linked Mishnah line rules on order, and on goat blood sprinkled before bull blood.",
+   "fix": "The service must follow its order; an act done early counts for nothing. If blood spills before the inner sprinklings are complete, he brings other blood and restarts them."
+  },
+  {
+   "id": "F45",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Working through which immersions require what type",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     25
+    ],
+    "quote": "וכן בהיכל וכן במזבח הזהב שכולן כפרה בפני עצמן"
+   },
+   "problem": "The linked lines treat blood spilled in the Sanctuary or at the golden altar.",
+   "fix": "The same holds in the Sanctuary and at the golden altar, each its own atonement; Rabbi Elazar and Rabbi Shimon say he resumes where he stopped."
+  },
+  {
+   "id": "F46",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content, P4 claims a resolution",
+   "quote": "The halachic ruling on which type of",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     30
+    ],
+    "quote": "אבל דברים הנעשין בבגדי לבן מבחוץ אם הקדים מעשה לחבירו מה שעשה עשוי"
+   },
+   "problem": "The linked lines hold a baraita and Rabbi Yehuda's limit on it. There is no ruling about water, and the dispute is not decided.",
+   "fix": "The baraita repeats the rule; Rabbi Yehuda limits it to white-garment acts inside, while outside what he did is done."
+  },
+  {
+   "id": "F47",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Practical implications for the HP's Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     35
+    ],
+    "quote": "ושניהם מקרא אחד דרשו והיתה זאת לכם לחוקת עולם אחת בשנה"
+   },
+   "problem": "The linked lines give Rabbi Nehemya's view and Rabbi Yohanan's verse, not a practical application.",
+   "fix": "Rabbi Nehemya applies the order to all white-garment acts, inside and outside, but not to gold-garment acts outside. Rabbi Yohanan: both derive it from one verse."
+  },
+  {
+   "id": "F48",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "The Gemara distinguishes between immersions requiring the kiyor or water sanctified in a holy vessel and those satisfied by an ordinary mikveh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "יביא דם אחר ויחזור בתחילה מבפנים"
+   },
+   "problem": "The Gemara draws no such distinction here.",
+   "fix": "Misconception: spilled blood restarts the whole day. Correction: only the unfinished set is restarted, since each is its own atonement."
+  },
+  {
+   "id": "F49",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "All of the HP's immersions on Yom Kippur must use the kiyor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וכן בהיכל וכן במזבח הזהב"
+   },
+   "problem": "Not an error that these lines could raise.",
+   "fix": "Replace as in the preceding fix."
+  },
+  {
+   "id": "F50",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "kiyor vs. regular mikveh for HP's immersion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וכן בהיכל וכן במזבח הזהב"
+   },
+   "problem": "Neither item is on the page.",
+   "fix": "blood sprinkled inside, in the Sanctuary, and on the golden altar; white and gold garments contrasted"
+  },
+  {
+   "id": "F51",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Whether the HP must immerse specifically in the Temple's kiyor or sanctified water",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     33
+    ],
+    "quote": "רבי נחמיה אומר בד\"א בדברים הנעשים בבגדי לבן בין מבפנים בין מבחוץ"
+   },
+   "problem": "No such dispute exists on the page.",
+   "fix": "Q: What do Rabbi Yehuda and Rabbi Nehemya dispute? A: Whether the order is indispensable for white-garment acts performed outside."
+  },
+  {
+   "id": "F52",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "A dispute exists whether the HP's Yom Kippur immersions require Temple-sanctified water (kiyor) or whether a regular mikveh suffices.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כל מעשה יוה\"כ האמור על הסדר"
+   },
+   "problem": "It is not a ruling and not on the page.",
+   "fix": "Leave empty, or state only the Mishnah's rule: an act done before its place in the order counts for nothing."
+  },
+  {
+   "id": "F53",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Knowing what the kiyor is (the laver in the Temple court)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "בבגדי לבן מבפנים"
+   },
+   "problem": "Presents the kiyor and types of water as needed for this topic; neither appears.",
+   "fix": "Knowing which services are done in white garments and which in gold, and what is done inside."
+  },
+  {
+   "id": "F54",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "immersion type",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כל מעשה יוה\"כ האמור על הסדר"
+   },
+   "problem": "Tags other than the generic 'dispute' name absent subjects, and several are not in slug form.",
+   "fix": "order-of-service, spilled-blood, white-garments, golden-garments"
+  },
+  {
+   "id": "F55",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "it is permitted to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "שלא נזרק אסור באכילה"
+   },
+   "problem": "Rashi says the meat is forbidden to eat until the blood is tossed.",
+   "fix": "since as long as the blood has not been tossed it is forbidden to eat,"
+  },
+  {
+   "id": "F56",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line English",
+   "quote": "for the altar, as it is written (Leviticus 17), 'and shall dash'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "כדכתיב ודם זבחיך ישפך"
+   },
+   "problem": "The Hebrew line quotes Deuteronomy 12, 'and the blood of your sacrifices shall be poured out'. The English belongs to entry 23.",
+   "fix": "as it is written, 'and the blood of your sacrifices shall be poured out' (Deuteronomy 12),"
+  },
+  {
+   "id": "F57",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line English",
+   "quote": "as it is written, 'and the blood of your sacrifices shall be poured out' (Deuteronomy 12),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "למזבח כדכתיב (ויקרא יז) וזרק"
+   },
+   "problem": "The Hebrew line quotes Leviticus 17, 'and shall dash'. The English belongs to entry 20.",
+   "fix": "for the altar, as it is written (Leviticus 17), 'and shall dash'"
+  },
+  {
+   "id": "F58",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line English",
+   "quote": "But regarding the slaughtering and the scooping of the incense, he concedes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "ואפילו לא נגמרה אותה כפרה אין"
+   },
+   "problem": "The Hebrew line explains resuming where he stopped even if that atonement was not completed. The English belongs to entry 48.",
+   "fix": "meaning even if that atonement was not completed, he does not need"
+  },
+  {
+   "id": "F59",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line English",
+   "quote": "meaning even if that atonement was not completed, he does not need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "אבל בשחיטה ובחפינה מודה הוא דצורך פנים כפנים דמי"
+   },
+   "problem": "The Hebrew line says that he concedes in the case of slaughtering and scooping, because a need of the inside is like the inside. The English belongs to entry 42.",
+   "fix": "But regarding the slaughtering and the scooping of the incense, he concedes that a requirement of the inside is treated like the inside itself."
+  },
+  {
+   "id": "F60",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "such as this ram and the people's ram",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "כגון אילו ואיל העם"
+   },
+   "problem": "אילו paired with איל העם means 'his ram', the High Priest's own ram, not 'this ram'. The English loses whose ram it is.",
+   "fix": "such as his own ram and the people's ram, if he performed",
+   "doubt": true
+  },
+  {
+   "id": "F61",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "that piggul applies specifically to peace-offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "דגמרי' משלמים דפיגול בשלמים כתיב"
+   },
+   "problem": "Rashi says we learn other offerings from peace-offerings, because piggul is written about peace-offerings. The English makes the conclusion that piggul applies only to peace-offerings, which defeats the derivation.",
+   "fix": "for we derive it from peace-offerings, since piggul is written regarding peace-offerings,",
+   "doubt": true
+  },
+  {
+   "id": "F62",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 actor reversed",
+   "quote": "or items that permit for the altar,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "או מתירין למזבח כגון אימורין שזריקת הדם מכשרתן"
+   },
+   "problem": "The subject carries over from entry 16 (others permit them). The sacrificial portions are what is permitted for the altar, by the blood; the English calls them the items that permit, the opposite category in Rashi's rule (entries 29 to 30).",
+   "fix": "or items that others permit for the altar,",
+   "doubt": true
+  },
+  {
+   "id": "F63",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[8].en",
+    "rashi[9].en",
+    "rashi[10].en",
+    "rashi[11].en",
+    "rashi[12].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 line drift",
+   "quote": "one is liable for only one sin,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     12
+    ],
+    "quote": "אינו חייב אלא אחת משום דם"
+   },
+   "problem": "The English runs ahead of the printed lines, so several entries translate words of the next line. The content of the whole comment is right.",
+   "fix": "Realign each English line to its printed Hebrew line."
+  },
+  {
+   "id": "F64",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[33].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "items permitting the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יש להן מתירין למזבח ומתירין לאדם"
+   },
+   "problem": "It reads as if the altar or the person is permitted; the meaning is factors that permit the offering for the altar and for a person.",
+   "fix": "since peace-offerings have factors that permit them for the altar / and factors that permit them for a person, for the blood permits"
+  },
+  {
+   "id": "F65",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-060a-l25].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicts Rashi",
+   "quote": "inside</b> the Sanctuary, e.g., burning the incense and sprinkling the blood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     47
+    ],
+    "quote": "לבן מבחוץ. כגון הגרלה וידוי ושפיכת שירים וכל מתנות הפרוכת"
+   },
+   "problem": "Rashi explains 'inside' as the Holy of Holies and counts the sprinklings on the curtain and the golden altar, which stand in the Sanctuary, as 'outside'. The gloss 'inside the Sanctuary' puts them on the wrong side.",
+   "fix": "performed in white garments inside the Holy of Holies"
+  },
+  {
+   "id": "F66",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-060a-l30].en"
+   ],
+   "severity": "S3",
+   "rule": "same gloss as above",
+   "quote": "whether inside or outside</b> the Sanctuary",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "בין מבפנים בין מבחוץ"
+   },
+   "problem": "Same gloss of 'inside' as the Sanctuary; here both sides are included, so the ruling is unaffected.",
+   "fix": "whether inside the Holy of Holies or outside it"
+  },
+  {
+   "id": "F67",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-060a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words not in the Hebrew",
+   "quote": "but according to the one who says that two verses that come as one</b> do <b>teach</b>",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אלא למ\"ד מלמדין"
+   },
+   "problem": "'that two verses that come as one' is bold but is not in the Hebrew. It is a correct explanation.",
+   "fix": "Unbold those words."
+  },
+  {
+   "id": "F68",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-060a-l25].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 punctuation",
+   "quote": "תָּנוּ: רַבָּנַן",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-060a-l25",
+    "quote": "תנו רבנן כל מעשה"
+   },
+   "problem": "The colon stands inside the formula תנו רבנן instead of after it.",
+   "fix": "תָּנוּ רַבָּנַן: כׇּל מַעֲשֵׂה"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 122,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether the write-up's immersion and kiyor statements are true on some other amud: only this packet was used.",
+  "Verse references were checked from memory, with no Bible text opened.",
+  "Hebrew letters were not compared with a printed Vilna edition.",
+  "The source links give valid segment and line numbers, and the line ranges and Rashi links raised no finding; the links' failure to support their steps is reported in the step text findings."
+ ]
+}

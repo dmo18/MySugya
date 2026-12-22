@@ -1,0 +1,332 @@
+{
+ "reviewId": "mc1-53a-c2",
+ "daf": "53a",
+ "pageReading": "Lines 1: end of the instruction cited on 52b, not to begin in front of yourself lest you be burned. 1-12: baraita, 'and he shall put the incense on the fire before the Lord' forbids preparing outside (against the Sadducees, who read 'for I will appear in a cloud'); the Sages: that verse teaches a smoke-raiser, from 'and the cloud of incense shall cover'; omitting it or any spice incurs death. 12-19: why not liable for empty entry? Rav Sheshet: unwitting entry, deliberate burning; Rav Ashi: two portions, one complete, one lacking. 19-31: a verse for a verse? Rav Yosef (root added), Abaye objects from a baraita and reverses (leaf added), Rav Sheshet (Shiloh and Temple), rejected from Lev 16:16 and restated (rest of year), Rav Ashi (mitzva/indispensable), Rava (punishment/warning). 31-38: R. Eliezer: punishment and warning; warning before the death of the two sons, punishment after; Rava: had not yet appeared; they died for ruling before Moses, expounding Lev 1:7. 38-49: source for leaving as he entered: Solomon at Gibeon; priests, Levites, Israelites, student; R. Elazar from R. Yochanan; Rava from Rav Yosef, until his legs were bruised and the threshold bloodied. 50: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "he would be exempt to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "מיחייב מיתה"
+   },
+   "problem": "Rashi says he would be liable to death; the English says exempt.",
+   "fix": "he would be liable to death"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "standing and keeping watch over your offering. 'Until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לו עוד מקום ממשמש ויורד"
+   },
+   "problem": "The English belongs to line 56; this line says the smoke has no more room and feels its way down.",
+   "fix": "more room, it feels its way and descends along"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "more room, it feels its way and descends along",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "עומדים ומשמרים על קרבנכם"
+   },
+   "problem": "The English belongs to line 24; this line says they stand and keep watch over your offering.",
+   "fix": "standing and keeping watch over your offering. 'Until"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "'from Jerusalem to Gibeon' - and the verse means this:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "אלא אביאה ריקנית"
+   },
+   "problem": "The English belongs to line 49; this line says 'but about an empty entry', then opens a baraita.",
+   "fix": "but about an empty entry. 'It was taught: R. Elazar [the Gemara reads: R. Eliezer]"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "but about an empty entry. 'It was taught: R. Elazar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "מירושלים לגבעון. והכי משמע קרא"
+   },
+   "problem": "The English belongs to line 31; this line says 'from Jerusalem to Gibeon, and the verse means this'.",
+   "fix": "'from Jerusalem to Gibeon' - and the verse means this:"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[5].label",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].argumentFlow[6].label",
+    "sugyot[4].argumentFlow[6].text",
+    "sugyot[4].argumentFlow[7].label",
+    "sugyot[4].argumentFlow[7].text",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].misconceptions[1].correction",
+    "sugyot[4].visualizableElements[1].item",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person (two sages exchanged)",
+   "quote": "how Rava took leave of R. Yochanan, and R. Elazar of Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     49
+    ],
+    "quote": "אלעזר כד הוה מיפטר מיניה דר' יוחנן"
+   },
+   "problem": "Rava and R. Elazar are exchanged: R. Elazar took leave of R. Yochanan (bowing in place, then walking backward), and Rava took leave of Rav Yosef (walking backward until the threshold was bloodied).",
+   "fix": "R. Elazar took leave of R. Yochanan; Rava took leave of Rav Yosef."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Let it be derived that he is exempt because he makes an empty entry",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ותיפוק ליה דקא מעייל ביאה ריקנית"
+   },
+   "problem": "The Gemara asks why he is not liable anyway for an empty entry; 'exempt' reverses it.",
+   "fix": "Let it be derived that he is liable because he makes an empty entry."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "after the death of the three sons of Aaron",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אחרי מות שני בני אהרן"
+   },
+   "problem": "The verse and the baraita say two sons of Aaron, not three (coreMove's 'divides the three' is also wrong).",
+   "fix": "after the death of the two sons of Aaron"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rav Yosef's explanation is met by a contrary Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "והא איפכא תניא דתניא"
+   },
+   "problem": "Abaye cites a baraita (tanya), not a Mishnah.",
+   "fix": "met by a contrary baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "חד למצוה וחד לעכב"
+   },
+   "problem": "The bottom line states a halachic ruling the page never gives; this is an analytical topic with several answers.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "או שחיסר אחת מכל סמניה חייב מיתה"
+   },
+   "problem": "Nothing on the page states or derives any rule about doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לא מתו בני אהרן אלא על שהורו"
+   },
+   "problem": "Neither the page nor Rashi mentions the Rambam or any ruling following this view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-053a-l31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong verse; contradicts Rashi",
+   "quote": "that he not die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "ימות דאל יבא לאו אחסרון ענן כתיב"
+   },
+   "problem": "The English takes 'and he shall not die', the punishment for omitting the smoke-raiser, from Leviticus 16:2. Rashi says it is the one in 16:13, and that 16:2's is not about a missing cloud but about an empty entry.",
+   "fix": "“And the cloud of the incense shall cover... that he not die” (Leviticus 16:13)."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-053a-l35].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "as the Tabernacle had not been built",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "עדיין לא נראה ואי לאחר מיתתן"
+   },
+   "problem": "An added reason that neither the Gemara nor Rashi gives; Rashi only says God had not yet appeared, which happened on the day of the deaths.",
+   "fix": "Delete the clause.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-053a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "led them to enter the sacred place with fire",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-053a-l36",
+    "quote": "ונתנו בני אהרן הכהן אש על המזבח"
+   },
+   "problem": "The added gloss says they entered the sacred place; the exposition quoted is only about bringing fire to the altar.",
+   "fix": "What did they interpret that led them to bring their own fire?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 327,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Printed layout against a scan; verse wording checked from memory, not from a Tanakh text"
+ ]
+}

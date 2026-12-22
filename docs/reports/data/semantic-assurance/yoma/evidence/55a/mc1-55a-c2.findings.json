@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-55a-c2",
+ "daf": "55a",
+ "pageReading": "Lines 1-4: end of Rav Yehuda's demonstration (kimnagdana), then a tanna: he sprinkles against the thickness of the kapporet, hand tilted down for upward and up for downward. Lines 4-19: R. Acha bar Yaakov in R. Zeira's name derives it by juxtaposing 'on' to 'before'; the reverse is raised and rejected. Lines 19-37: baraita deriving the goat's seven below and the bull's one above, settled by 'as he did'. Lines 37-45: R. Meir and R. Yehuda's counts (not a dispute, each as in his place); why the first is counted with each: R. Elazar (not err), R. Yochanan (verse); difference: did not count and did not err. Lines 45-48: the golden stand; R. Yehuda: no boxes for obligatory bird offerings because of mixtures; Rav Yosef: obligatory with voluntary; Abaye: make two and mark them; cut off at 'Rabbi Yehuda'. Line 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye: obligatory mixed with voluntary. Rav Yosef asks him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר רב יוסף מפני תערובת חובה בנדבה"
+   },
+   "problem": "The two sages are exchanged: Rav Yosef explains the mixtures and Abaye asks him why not make two boxes.",
+   "fix": "Rav Yosef explains: obligatory mixed with voluntary. Abaye asks him why not make two and write on them."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ונעביד תרי ונכתוב עלייהו"
+   },
+   "problem": "A halachic bottom line is asserted for an explanation and an open question; the page rules nothing and the topic's resolution says it is left open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It weighs three comparisons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "או כלך לדרך זו"
+   },
+   "problem": "Each round weighs two comparisons, there are two unknown numbers and two services (bull and goat), not three.",
+   "fix": "two comparisons; the two unknown numbers; the two services"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah sets out both ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "תנו רבנן והזה אותו על הכפורת"
+   },
+   "problem": "This derivation is a baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "The baraita sets out both ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / P16",
+   "quote": "If the Mishnah says 'on the kapporet'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "והזה אותו על הכפורת ולפני הכפורת"
+   },
+   "problem": "'On the kapporet' on this amud is the verse's wording; no Mishnah on the page says it.",
+   "fix": "If the verse says 'on the kapporet', how can the baraita say that he does not sprinkle on it?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "זה בנה אב כל מקום שנאמר פני"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency; the only general rule stated is about the word 'face' meaning east.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "which makes it dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "וכתיבא חוקה לעיכובא"
+   },
+   "problem": "Rashi says 'statute' makes it indispensable (le'ikuva), the opposite.",
+   "fix": "which makes it indispensable"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "indicating that it is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "וכתיבא חוקה לעיכובא"
+   },
+   "problem": "לעיכובא means it is indispensable.",
+   "fix": "indicating that it is indispensable."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "to focus his attention on the count, so that he not err. 'It taught'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "מאיר מונין מנין כלל תחילה ואחר"
+   },
+   "problem": "This English belongs to Rashi line 52; line 47 says that in R. Meir's place they count the general number first and then.",
+   "fix": "Meir's [place] they count the general number first and then"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "they count the general number first and then",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "לתת לבו למנין שלא יטעה"
+   },
+   "problem": "This English belongs to Rashi line 47.",
+   "fix": "to set his mind on the count, so that he not err. 'It taught'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "the obligatory box's coins as a voluntary offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "הימנה וכולן נופלות לארץ"
+   },
+   "problem": "This English belongs to Rashi line 62; line 6 says they all fall to the ground, then quotes 'From where are these'.",
+   "fix": "than it, and all of them fall to the ground. 'From where are these"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "than it, and all of them fall to the ground",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "שופר החובה נדבה או משל נדבה חובה"
+   },
+   "problem": "This English belongs to Rashi line 6; line 62 speaks of offering the obligatory box's money as voluntary or the reverse.",
+   "fix": "the obligatory box's money as a voluntary offering, or the voluntary as obligatory, and it becomes invalid ..."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicting Rashi",
+   "quote": "stated with regard to the goat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "לאקושי לפני לעל מה על"
+   },
+   "problem": "Rashi (lines 35) says the bull's 'before' is juxtaposed to the bull's own 'on', not the goat's; the gloss also has the goat's blood touching.",
+   "fix": "to 'upon the Ark cover' stated with regard to the bull; ... the blood of the bull should touch the thickness."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 confusing gloss",
+   "quote": "the High Priest simply turns his hand upward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מזה למעלה מצדד ידו למטה"
+   },
+   "problem": "For the 'on' (upward) sprinkling the baraita and Rashi say he tilts his hand downward.",
+   "fix": "turns the back of his hand downward",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 594,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Shekalim 6:6 citation number in the English of l45b (not verifiable from the packet)."
+ ]
+}

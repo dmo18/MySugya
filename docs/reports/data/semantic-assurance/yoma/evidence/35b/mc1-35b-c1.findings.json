@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-35b-c1",
+ "daf": "35b",
+ "pageReading": "Lines 1-3: continuing the objection opened at the foot of 35a, the Gemara cites Ezekiel 44:19; 'other' is taken as more distinguished, and the answer is lesser. Lines 3-7: Rav Huna bar Yehuda, or Rav Shmuel bar Yehuda, teaches that after the public service a priest may do an individual's service in a tunic his mother made, provided he hands it to the public. Lines 7-9: obvious? One might fear he will not hand it over properly. Lines 9-12: R. Yishmael ben Pabi's tunic of 100 maneh. Lines 12-16: R. Elazar ben Charsum's tunic of twenty thousand, disallowed because he looked naked; objection from six-ply thread; Abaye answers like wine in a glass. Lines 16-49: baraita on the poor, rich and wicked at judgment. Hillel 20-32, R. Elazar ben Charsum 32-39, Joseph 39-48, conclusion 48-49. Lines 49-52: Mishnah: the bull between the Entrance Hall and the altar, head south and face west, priest in the east facing west, two hands, confession for himself and his household, plea with Leviticus 16:30, and the response. Line 53 is the catchword; nothing in the Mishnah is discussed on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[2].misconception",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "It is said of Abaye that his mother made him a tunic worth twenty thousand ... It was said of Abaye that his mother made him a tunic ... Abaye's tunic ... Abaye's, twenty thousand ... kept Abaye from wearing his tunic ... how could Abaye look naked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמרו עליו על ר' אלעזר בן חרסום שעשתה לו אמו כתונת"
+   },
+   "problem": "The tunic worth twenty thousand, which the fellow priests did not allow, belonged to R. Elazar ben Charsum, not Abaye. Abaye is only the amora who explains how he could be seen. The page summary has it right.",
+   "fix": "Replace Abaye with R. Elazar ben Charsum as the owner of the tunic in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].misconceptions[2].correction",
+    "sugyot[0].quizSeeds[2].answer",
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar ben Charsum: like wine in a glass ... R. Elazar ben Charsum said: like wine in a glass ... R. Elazar ben Charsum explains: like wine in a glass ... R. Elazar ben Charsum's picture of how he was seen through the tunic",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "אמר אביי כחמרא במזגא"
+   },
+   "problem": "The answer 'like wine in a glass' is said by Abaye, not by R. Elazar ben Charsum, who is the one who wore the tunic.",
+   "fix": "Abaye: like wine in a glass (in every listed field)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "it was thought that the Mishnah means that when he returns",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ולבשו בגדים אחרים וקא סלקא דעתיך דהכי קאמר וכשיחזור ויכנס שם"
+   },
+   "problem": "Rashi is explaining what the verse in Ezekiel was thought to mean, not the Mishnah.",
+   "fix": "Rashi: it was thought that the verse means that when he returns and enters there in the afternoon he wears other linen garments, not the first ones."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (individual / communal)",
+   "quote": "may a priest perform an communal's service in a tunic",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ועובד בה עבודת יחיד"
+   },
+   "problem": "The teaching allows an individual's service, after the communal service is finished. The question says the opposite.",
+   "fix": "After the public service, on what condition may a priest perform an individual's service in a tunic his mother made?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim the page does not make",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "נמצא הלל מחייב את העניים"
+   },
+   "problem": "Nothing in the story of the poor, the rich and the wicked speaks about doubt or stringency. The sentence adds a general rule that is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim the page does not make",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "וסומך שתי ידיו עליו ומתודה"
+   },
+   "problem": "Nothing in the Mishnah of the bull and the confession speaks about doubt or stringency. The sentence adds a general rule that is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "נמצא הלל מחייב את העניים רבי אלעזר בן חרסום מחייב את העשירים יוסף מחייב את הרשעים"
+   },
+   "problem": "The passage is narrative and states no halacha; no line says that the halacha follows anything. Under P3 the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah gives the bull three directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "ראשו לדרום ופניו למערב"
+   },
+   "problem": "The Mishnah gives the bull two directions, head south and face west, as the same sentence goes on to list.",
+   "fix": "The Mishnah gives the bull two directions, its head to the south and its face to the west."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "have heard that 'an individual's service' means he reads the Torah portion,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בין הערבים ולבש בגדי בד אחרים"
+   },
+   "problem": "The Hebrew says that in the afternoon he wears other linen garments. The English is the translation of a different line (entry 27).",
+   "fix": "in the afternoon, he shall wear other linen garments,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in the afternoon, he shall wear other linen garments,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שמעתי עבודת יחיד מקרא פרשה"
+   },
+   "problem": "The Hebrew says Rashi heard that 'an individual's service' is the reading of the Torah portion. The English is the translation of a different line (entry 7).",
+   "fix": "have heard that 'an individual's service' means he reads the Torah portion,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'to the south, and its face to the west' - the Gemara explains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "שימסרנה לציבור דסוף סוף מעבודת"
+   },
+   "problem": "The Hebrew explains 'provided that he hands it over to the public'. The English is the translation of a different line (entry 53), about the bull.",
+   "fix": "that he gives it over to the community - since ultimately it is from"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that he gives it over to the community - since ultimately it is from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "לדרום ופניו למערב מפרש בגמרא"
+   },
+   "problem": "The Hebrew is about the bull's head to the south and face to the west, which the Gemara explains. The English is the translation of a different line (entry 25).",
+   "fix": "'to the south, and its face to the west' - the Gemara explains"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (individual / communal), P7",
+   "quote": "An communal's service - taking out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "עבודת יחיד"
+   },
+   "problem": "The heading is 'an individual's service'; the English says the opposite, and contradicts entry 24.",
+   "fix": "to lesser ones. An individual's service - taking out"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-035b-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "P10; gloss against Rashi",
+   "quote": "obligates the poor</b> to study Torah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     43
+    ],
+    "quote": "לחייב עניים"
+   },
+   "problem": "Rashi explains that the heavenly court condemns the poor through Hillel. The shown English takes the word as obligating them, with the gloss 'to study Torah', while the write-up says 'condemns'. Both senses of the word are possible, so this is minor.",
+   "fix": "Hillel condemns the poor (leaves them without an excuse), and likewise for the other two.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 546,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the related topics on 35a, 36a and 36b exist and fit: they are outside the packet.",
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's cross references (Ketubot 64a, Yoma 68b and 71b) were compared with the Hebrew line only, not looked up."
+ ]
+}

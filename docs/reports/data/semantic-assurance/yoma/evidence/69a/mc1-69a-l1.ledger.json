@@ -1,0 +1,6856 @@
+{
+ "module": "yoma",
+ "daf": "69a",
+ "candidateFingerprint": "d1b254a1773ee56f9d11a446cf8f279db90fe7b85ae3a568ebd872ab27ac29f4",
+ "topics": [
+  {
+   "sugyaId": "yoma-069a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 27
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "68b",
+    "startVilnaLine": 38,
+    "endVilnaLine": 43,
+    "justification": "The amud opens inside the discussion begun on 68b; the background item summarizes those lines."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared each field with lines 1 to 27; no leftover earlier error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every speaker field against the names on lines 1 to 27."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary, quiz and glossary for lines 1 to 27; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read takeaway, memory anchor, resolution and quiz against the main account; no superseded conclusion."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and takeaway for closure beyond lines 1 to 27; open points stay open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared with the first lines of 69b; no field states what only 69b shows."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked claims against Gemara and Rashi for lines 1 to 27; only any recorded S3 entries are loose."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against lines 1 to 27."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty for this topic, which matches the lines."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and display text against lines 1 to 27."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read every learning field against lines 1 to 27."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction against lines 1 to 27."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty, so there is no description to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizable element prose against lines 1 to 27."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line numbers against the Vilna lines 1 to 27."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that referenced lines fall in lines 1 to 27."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Priestly vestments. The teaching on lines 25 to 26 permits them in the Temple even outside service time, because they were given to benefit from, and forbids going out in them to the country.",
+     "claims": [
+      {
+       "claim": "permitted in Temple outside service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר"
+       }
+      },
+      {
+       "claim": "because given to benefit from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "forbids going out to country",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "בִּגְדֵי כְּהוּנָּה",
+     "claims": [
+      {
+       "claim": "term on page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "bigdei kehuna",
+     "claims": [
+      {
+       "claim": "transliterates bigdei kehuna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A forbidden mixture in cloth (shatnez in the Rashi English). The Gemara says the vestments include it because of the belt.",
+     "claims": [
+      {
+       "claim": "vestments include kilayim via belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      },
+      {
+       "claim": "kilayim named as the problem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תחת ראשיהן ותיפוק לי משום כלאים"
+       }
+      },
+      {
+       "claim": "Rashi on kilayim in ordinary belt",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דשל הדיוט כל השנה של כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "כִּלְאַיִם",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תחת ראשיהן ותיפוק לי משום כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "kilayim",
+     "claims": [
+      {
+       "claim": "transliterates kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תחת ראשיהן ותיפוק לי משום כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The country; on this amud, the area outside the Temple, contrasted with 'in the Temple'.",
+     "claims": [
+      {
+       "claim": "country contrasted with Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+       }
+      },
+      {
+       "claim": "in the Temple permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מְדִינָה",
+     "claims": [
+      {
+       "claim": "term medinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "medinah",
+     "claims": [
+      {
+       "claim": "transliterates medinah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The Samaritans. In the baraita they ask Alexander for the Temple in order to destroy it; Rashi: Mount Gerizim was their dwelling place.",
+     "claims": [
+      {
+       "claim": "Kutim ask Alexander for the Temple to destroy it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו"
+       }
+      },
+      {
+       "claim": "Mount Gerizim was their dwelling",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מושבן של כותים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "כּוּתִיִּים",
+     "claims": [
+      {
+       "claim": "term Kutim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "Kutim",
+     "claims": [
+      {
+       "claim": "transliterates Kutim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "'It is time to act for the Lord, they have voided Your Torah': the verse in the Gemara's second answer about Shimon HaTzaddik. Rashi: when a time comes to do something for the sake of God, it is permitted to override the Torah.",
+     "claims": [
+      {
+       "claim": "verse in second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      },
+      {
+       "claim": "Rashi: may override Torah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כשבא עת לעשות דבר לשמו של מקום"
+       }
+      },
+      {
+       "claim": "Rashi: permitted to void",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מותר להפר בו תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "עֵת לַעֲשׂוֹת לַה׳",
+     "claims": [
+      {
+       "claim": "verse words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "עת לעשות לה'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "et la'asot laHashem",
+     "claims": [
+      {
+       "claim": "transliterates verse words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "עת לעשות לה'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The Gemara tries to learn that benefit may be derived from priestly vestments from a clause that says 'they take them off and fold them and place them under their heads'. Rav Pappa reads 'beside their heads', and from that Rav Mesharshiyya learns that tefillin may be placed at the side. The Gemara supports the reading 'beside' from the kilayim in the belt; Rav Ashi keeps 'under', because priestly vestments are stiff. The proof then comes from a teaching: going out to the country in them is forbidden, but in the Temple they are permitted even outside service time, because priestly vestments were given to benefit from. Against the ban in the country the Gemara cites a baraita on the day of Mount Gerizim: Shimon HaTzaddik put on priestly vestments and came before Alexander of Macedon, who bowed to him and handed over the Kutim who had asked to destroy the Temple. Two answers are given: the garments were fit to be priestly vestments, or 'it is time to act for the Lord'. From the synagogue attendant's taking the Torah scroll the Gemara wants to learn that a student is honored in his teacher's presence; Abaye answers that it is all for the honor of the High Priest. Last, 'the High Priest stands' implies that he had been sitting, and an objection from a mishnah begins as the amud ends.",
+     "claims": [
+      {
+       "claim": "tries to learn benefit from folding clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "Rav Pappa reads beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "Mesharshiyya tefillin at side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אמר רב משרשיא שמעת מינה תפילין מן הצד"
+       }
+      },
+      {
+       "claim": "support from kilayim in belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      },
+      {
+       "claim": "Rav Ashi keeps under since stiff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "בגדי כהונה קשין הן"
+       }
+      },
+      {
+       "claim": "teaching: country forbidden, Temple permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר"
+       }
+      },
+      {
+       "claim": "given to benefit from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "baraita of Mount Gerizim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בעשרים וחמשה [בטבת] יום הר גרזים"
+       }
+      },
+      {
+       "claim": "Shimon wore vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה"
+       }
+      },
+      {
+       "claim": "Alexander bowed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ירד ממרכבתו והשתחוה לפניו"
+       }
+      },
+      {
+       "claim": "handed over the Kutim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "הרי הם מסורין בידיכם"
+       }
+      },
+      {
+       "claim": "fit to be vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "time to act",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "עת לעשות לה' הפרו תורתך"
+       }
+      },
+      {
+       "claim": "learn student honored",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Abaye: all for High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      },
+      {
+       "claim": "stands implies sitting; objection begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מכלל שהוא יושב והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l01].label",
+     "class": "SEMANTIC",
+     "value": "The latter clause needed it",
+     "claims": [
+      {
+       "claim": "latter clause needed it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וסיפא איצטריכא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וסיפא איצטריכא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l01].text",
+     "class": "SEMANTIC",
+     "value": "The wording was needed for the latter clause: 'they take them off and fold them and place them under their heads'. Rashi: sleep is mentioned because it wants to teach that they may put the vestments under their heads.",
+     "claims": [
+      {
+       "claim": "wording needed for latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וסיפא איצטריכא ליה"
+       }
+      },
+      {
+       "claim": "quotes the clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פושטין ומקפלין ומניחין תחת ראשיהם"
+       }
+      },
+      {
+       "claim": "Rashi: sleep mentioned to teach placing under heads",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שינה דנקט משום דבעי לאשמועינן שמותר"
+       }
+      },
+      {
+       "claim": "Rashi: may place under heads",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ליתנן תחת ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l01].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines explain why the sleeping clause was worded as it was, which is an explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l02].label",
+     "class": "SEMANTIC",
+     "value": "Attempted proof: benefit is permitted",
+     "claims": [
+      {
+       "claim": "attempted proof of benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שמעת מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l02].text",
+     "class": "SEMANTIC",
+     "value": "They take them off, fold them and place them under their heads. Learn from this that priestly vestments were given to benefit from.",
+     "claims": [
+      {
+       "claim": "quotes clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "פושטין ומקפלין ומניחין אותן תחת ראשיהן"
+       }
+      },
+      {
+       "claim": "learn given to benefit from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l02].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara draws a proof from the clause with shemat mina that benefit is permitted."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l04].label",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: beside their heads",
+     "claims": [
+      {
+       "claim": "Rav Pappa beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אמר רב פפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l04].text",
+     "class": "SEMANTIC",
+     "value": "Do not say 'under their heads'; say 'beside their heads'. Rashi: next to their heads.",
+     "claims": [
+      {
+       "claim": "do not say under, say beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "Rashi: near heads",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כנגד ראשיהן. אצל ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Pappa answers the attempted proof by rereading the clause."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l05].label",
+     "class": "SEMANTIC",
+     "value": "Rav Mesharshiyya: tefillin at the side",
+     "claims": [
+      {
+       "claim": "Mesharshiyya tefillin at side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אמר רב משרשיא שמעת מינה תפילין מן הצד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Mesharshiyya",
+     "claims": [
+      {
+       "claim": "Rav Mesharshiyya named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אמר רב משרשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l05].text",
+     "class": "SEMANTIC",
+     "value": "Learn from this that tefillin placed at the side are fine. Rashi: one may put them near him when he sleeps; since these may be put near him, there is no concern that he may pass wind.",
+     "claims": [
+      {
+       "claim": "tefillin at side are fine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "תפילין מן הצד שפיר דמי"
+       }
+      },
+      {
+       "claim": "Rashi: place near him while sleeping",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "להניחן אצלו כשהוא ישן"
+       }
+      },
+      {
+       "claim": "Rashi: permitted to place near, no concern of passing wind",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מדמותר להניחן אצלו"
+       }
+      },
+      {
+       "claim": "Rashi: no concern",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא חייש לשמא יפיח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: In 'since these may be put near him' the word 'these' reads as the tefillin, while Rashi's reason rests on the permission to place the vestments there, so the sentence sounds circular.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Confirmed as a minor wording or link point that leaves the meaning of the page right; logged, not repaired alone."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l05].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Mesharshiyya derives a new rule about tefillin from the reading with shemat mina."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l07].label",
+     "class": "SEMANTIC",
+     "value": "Support for 'beside': the belt's kilayim",
+     "claims": [
+      {
+       "claim": "support for beside from belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הכי נמי מסתברא דכנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "belt kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הכי נמי מסתברא דכנגד ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l07].text",
+     "class": "SEMANTIC",
+     "value": "It is reasonable that it means beside their heads. If it meant under, it should be forbidden because of kilayim, since there is the belt; and even if priestly vestments were given to benefit from, they would be benefiting from kilayim.",
+     "claims": [
+      {
+       "claim": "reasonable it means beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הכי נמי מסתברא דכנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "under would be forbidden by kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תחת ראשיהן ותיפוק לי משום כלאים"
+       }
+      },
+      {
+       "claim": "there is the belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      },
+      {
+       "claim": "even if benefit given, benefits from kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ונהי נמי דניתנו ליהנות בהן הא מתהני מכלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l07].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words hakhi nami mistabra introduce support for the reading beside."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l11].label",
+     "class": "SEMANTIC",
+     "value": "It depends on the ordinary priest's belt",
+     "claims": [
+      {
+       "claim": "depends on ordinary priest belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אלא למאן דאמר אבנטו של כ\"ג לא זה הוא אבנטו של כהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l11].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "הניחא למ\"ד אבנטו של כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l11].text",
+     "class": "SEMANTIC",
+     "value": "'Under' works well for the one who says the High Priest's belt is the same as an ordinary priest's. Rashi: the High Priest's belt on Yom Kippur is linen, so an ordinary priest's garments have no kilayim. But for the one who says it is not the same, what can be said? Rashi: an ordinary priest's belt all year is of kilayim.",
+     "claims": [
+      {
+       "claim": "works for those who say same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "הניחא למ\"ד אבנטו של כהן גדול"
+       }
+      },
+      {
+       "claim": "Rashi: Yom Kippur belt is linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הכפורים שהוא של בוץ זהו אבנטו"
+       }
+      },
+      {
+       "claim": "Rashi: no kilayim in ordinary garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "של הדיוט כל ימות השנה ואין כלאים"
+       }
+      },
+      {
+       "claim": "not same: what to say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אלא למאן דאמר אבנטו של כ\"ג לא זה הוא אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "nothing to say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Rashi: ordinary belt all year is kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דשל הדיוט כל השנה של כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l11].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines limit the force of the kilayim argument to one side of the belt dispute."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l15].label",
+     "class": "SEMANTIC",
+     "value": "Spreading beneath oneself is no way out",
+     "claims": [
+      {
+       "claim": "spreading is no way out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אמרו חכמים אסור לעשות כן שמא תיכרך נימא אחת על בשרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l15].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "Gemara quotes a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "בהצעה שרי והתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l15].text",
+     "class": "SEMANTIC",
+     "value": "If you say kilayim is forbidden only in wearing and in placing on oneself, but spreading it out is permitted: it was taught, 'it shall not come up upon you', but you may spread it beneath you; but the Sages said it is forbidden to do so, lest a thread wrap on his flesh.",
+     "claims": [
+      {
+       "claim": "only wearing and placing forbidden, spreading permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כלאים בלבישה והעלאה הוא דאסור בהצעה שרי"
+       }
+      },
+      {
+       "claim": "taught verse allows spreading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "לא יעלה עליך אבל אתה מותר להציעו תחתיך"
+       }
+      },
+      {
+       "claim": "Sages forbade lest thread wrap",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אמרו חכמים אסור לעשות כן שמא תיכרך נימא אחת על בשרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l15].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The proposed way out by spreading is raised and refuted, continuing the challenge to reading under."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l19].label",
+     "class": "SEMANTIC",
+     "value": "A separation is no way out; so it is 'beside'",
+     "claims": [
+      {
+       "claim": "separation is no way out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכ\"ת דמפסיק ליה מידי ביני ביני"
+       }
+      },
+      {
+       "claim": "conclude beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אלא לאו שמע מינה כנגד ראשיהן שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l19].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing R. Shimon ben Pazi",
+     "claims": [
+      {
+       "claim": "R. Shimon ben Pazi cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ר\"ש בן פזי אמר ר' יהושע בן לוי אמר רבי משום קהלא קדישא שבירושלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l19].text",
+     "class": "SEMANTIC",
+     "value": "If you say something separates between them: R. Shimon ben Pazi said that R. Yehoshua ben Levi said that Rabbi said in the name of the holy congregation in Jerusalem that even with ten mattresses one on top of another and kilayim beneath them, it is forbidden to sleep on them. The Gemara concludes: beside their heads.",
+     "claims": [
+      {
+       "claim": "if something separates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וכ\"ת דמפסיק ליה מידי ביני ביני"
+       }
+      },
+      {
+       "claim": "chain of tradition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ר\"ש בן פזי אמר ר' יהושע בן לוי אמר רבי משום קהלא קדישא שבירושלים"
+       }
+      },
+      {
+       "claim": "ten mattresses with kilayim beneath forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "עשר מצעות זו על גב זו וכלאים תחתיהן אסור לישן עליהן"
+       }
+      },
+      {
+       "claim": "Gemara concludes beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אלא לאו שמע מינה כנגד ראשיהן שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l19].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The separation defense is rejected from a tradition, closing the challenge to reading under."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l22].label",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi: under their heads, for they are stiff",
+     "claims": [
+      {
+       "claim": "Rav Ashi under, stiff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אשי אמר לעולם תחת ראשיהן"
+       }
+      },
+      {
+       "claim": "vestments stiff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "בגדי כהונה קשין הן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l22].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi",
+     "claims": [
+      {
+       "claim": "Rav Ashi named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אשי אמר לעולם תחת ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l22].text",
+     "class": "SEMANTIC",
+     "value": "Really it is under their heads. As for benefiting from kilayim, priestly vestments are stiff, as Rav Huna son of R. Yehoshua said: this stiff felt of Neresh is permitted. Rashi: stiff ones do not warm, and placing on oneself is forbidden only when it is like wearing, with the benefit of warmth.",
+     "claims": [
+      {
+       "claim": "really under heads",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אשי אמר לעולם תחת ראשיהן"
+       }
+      },
+      {
+       "claim": "vestments are stiff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "בגדי כהונה קשין הן"
+       }
+      },
+      {
+       "claim": "Rav Huna: stiff felt of Neresh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב הונא בריה דר' יהושע"
+       }
+      },
+      {
+       "claim": "that felt is permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "האי נמטא גמדא דנרש שריא"
+       }
+      },
+      {
+       "claim": "Rashi: stiff do not warm",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "קשים הם. ואינן מחממין"
+       }
+      },
+      {
+       "claim": "Rashi: placing like wearing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אין בו משום כלאים דהעלאה דומיא"
+       }
+      },
+      {
+       "claim": "Rashi: wearing has benefit of warmth",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דלבישה דאית בה הנאת חימום הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l22].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Ashi answers the kilayim difficulty and keeps the reading under."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l25].label",
+     "class": "SEMANTIC",
+     "value": "Come and hear: they were given to benefit from",
+     "claims": [
+      {
+       "claim": "come and hear, given to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ש בגדי כהונה"
+       }
+      },
+      {
+       "claim": "given to benefit from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l25].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a teaching",
+     "claims": [
+      {
+       "claim": "teaching cited with ta shema",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ש בגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l25].text",
+     "class": "SEMANTIC",
+     "value": "Going out to the country in priestly vestments is forbidden; in the Temple, during service or outside service, it is permitted, because priestly vestments were given to benefit from. The Gemara accepts it: learn from this. Rashi on the country: he behaves there in a mundane way.",
+     "claims": [
+      {
+       "claim": "going out forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+       }
+      },
+      {
+       "claim": "in Temple permitted at any time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר"
+       }
+      },
+      {
+       "claim": "because given to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "learn from this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ניתנו ליהנות בהן ש\"מ"
+       }
+      },
+      {
+       "claim": "Rashi: behaves in a mundane way",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בה דרך חול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l25].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A ta shema teaching is brought as proof that benefit is permitted."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A chain of answers and defenses about kilayim and the belt dispute makes this intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If folded vestments lie under the priests' heads, what does that show about benefiting from them, and what about the kilayim in the belt?",
+     "claims": [
+      {
+       "claim": "vestments under heads",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "פושטין ומקפלין ומניחין אותן תחת ראשיהן"
+       }
+      },
+      {
+       "claim": "benefit question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "kilayim in belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Under their heads or beside them: benefiting from priestly vestments",
+     "claims": [
+      {
+       "claim": "under or beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "benefit from vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A clause says 'they take them off and fold them and place them under their heads', and the Gemara wants to learn from it that benefit may be derived from priestly vestments. Rav Pappa: do not say 'under their heads' but 'beside their heads'. Rav Mesharshiyya: from this, tefillin may be placed at the side. The Gemara supports 'beside': under their heads, they would be benefiting from the kilayim in the belt. That is no problem for the one who says the High Priest's belt is the same as an ordinary priest's (Rashi: on Yom Kippur it is linen), but it is for the one who says it is not. Two ways out fail: spreading kilayim beneath oneself was forbidden by the Sages, and even ten mattresses in between do not help. So 'beside' is concluded. Rav Ashi says it is really 'under', since priestly vestments are stiff. Finally a teaching permits the vestments in the Temple during and outside service, 'because priestly vestments were given to benefit from'.",
+     "claims": [
+      {
+       "claim": "clause and wish to learn benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "Rav Pappa beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "Mesharshiyya tefillin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אמר רב משרשיא שמעת מינה תפילין מן הצד"
+       }
+      },
+      {
+       "claim": "under would benefit from belt kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ונהי נמי דניתנו ליהנות בהן הא מתהני מכלאים"
+       }
+      },
+      {
+       "claim": "no problem if belts same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "הניחא למ\"ד אבנטו של כהן גדול"
+       }
+      },
+      {
+       "claim": "Rashi: Yom Kippur linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הכפורים שהוא של בוץ"
+       }
+      },
+      {
+       "claim": "problem if not same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אלא למאן דאמר אבנטו של כ\"ג לא זה הוא אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "spreading forbidden by Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אמרו חכמים אסור לעשות כן שמא תיכרך נימא אחת על בשרו"
+       }
+      },
+      {
+       "claim": "ten mattresses do not help",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "עשר מצעות זו על גב זו וכלאים תחתיהן אסור לישן עליהן"
+       }
+      },
+      {
+       "claim": "beside concluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אלא לאו שמע מינה כנגד ראשיהן שמע מינה"
+       }
+      },
+      {
+       "claim": "Rav Ashi under since stiff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "בגדי כהונה קשין הן"
+       }
+      },
+      {
+       "claim": "teaching permits in and outside service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר"
+       }
+      },
+      {
+       "claim": "because given to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The priest's belt. Rashi: the High Priest's belt on Yom Kippur is linen; whether an ordinary priest's belt is the same is disputed, and on the view that it is not, it is of kilayim.",
+     "claims": [
+      {
+       "claim": "belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      },
+      {
+       "claim": "Rashi: YK belt linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הכפורים שהוא של בוץ"
+       }
+      },
+      {
+       "claim": "disputed whether same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אלא למאן דאמר אבנטו של כ\"ג לא זה הוא אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "if not, ordinary is kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דשל הדיוט כל השנה של כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "אַבְנֵט",
+     "claims": [
+      {
+       "claim": "term avnet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "avnet",
+     "claims": [
+      {
+       "claim": "transliterates avnet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Spreading a cloth out beneath oneself, as opposed to wearing it or placing it on oneself.",
+     "claims": [
+      {
+       "claim": "spreading beneath as opposed to wearing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כלאים בלבישה והעלאה הוא דאסור בהצעה שרי"
+       }
+      },
+      {
+       "claim": "spread beneath you",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "לא יעלה עליך אבל אתה מותר להציעו תחתיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "הַצָּעָה",
+     "claims": [
+      {
+       "claim": "term hatzaah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כלאים בלבישה והעלאה הוא דאסור בהצעה שרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "hatza'ah",
+     "claims": [
+      {
+       "claim": "transliterates hatzaah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כלאים בלבישה והעלאה הוא דאסור בהצעה שרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Stiff felt. Rav Huna son of R. Yehoshua says that of Neresh is permitted; Rashi: it has no kilayim problem.",
+     "claims": [
+      {
+       "claim": "Rav Huna: Neresh felt permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "האי נמטא גמדא דנרש שריא"
+       }
+      },
+      {
+       "claim": "speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב הונא בריה דר' יהושע"
+       }
+      },
+      {
+       "claim": "Rashi: no kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בהן משום כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "נַמְטָא גַּמְדָּא",
+     "claims": [
+      {
+       "claim": "term namta gamda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "האי נמטא גמדא דנרש שריא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "namta gamda",
+     "claims": [
+      {
+       "claim": "transliterates namta gamda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "האי נמטא גמדא דנרש שריא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "There are two separate questions here. Even if benefit from priestly vestments is permitted, the Gemara says, the belt still raises the question of kilayim.",
+     "claims": [
+      {
+       "claim": "benefit question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "even so belt raises kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ונהי נמי דניתנו ליהנות בהן הא מתהני מכלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa removes the proof by reading 'beside their heads'. The Gemara finds this reasonable because of the kilayim in the belt, at least for the one who says the High Priest's belt is not the same as an ordinary priest's. It rejects two defenses of 'under': spreading beneath oneself, which the verse permits, was forbidden by the Sages lest a thread wrap on one's flesh; and a separation does not help, since even ten mattresses with kilayim beneath them may not be slept on. Rav Ashi still keeps 'under', because priestly vestments are stiff, like the stiff felt of Neresh, which Rav Huna son of R. Yehoshua said is permitted. The proof that benefit is permitted then comes from a different teaching, which says so in so many words.",
+     "claims": [
+      {
+       "claim": "Rav Pappa beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "reasonable because of belt kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      },
+      {
+       "claim": "at least for not-same view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אלא למאן דאמר אבנטו של כ\"ג לא זה הוא אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "same view works for under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "הניחא למ\"ד אבנטו של כהן גדול"
+       }
+      },
+      {
+       "claim": "spreading forbidden by Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אמרו חכמים אסור לעשות כן שמא תיכרך נימא אחת על בשרו"
+       }
+      },
+      {
+       "claim": "verse permits spreading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "לא יעלה עליך אבל אתה מותר להציעו תחתיך"
+       }
+      },
+      {
+       "claim": "ten mattresses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "עשר מצעות זו על גב זו וכלאים תחתיהן אסור לישן עליהן"
+       }
+      },
+      {
+       "claim": "Rav Ashi under since stiff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "בגדי כהונה קשין הן"
+       }
+      },
+      {
+       "claim": "like Neresh felt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "האי נמטא גמדא דנרש שריא"
+       }
+      },
+      {
+       "claim": "Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב הונא בריה דר' יהושע"
+       }
+      },
+      {
+       "claim": "different teaching states it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: 'at least for the one who says ... not the same' suggests the kilayim support may also hold on the other view, but the Gemara says that view has no such difficulty (הניחא).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Confirmed as a minor wording or link point that leaves the meaning of the page right; logged, not repaired alone."
+     }
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Vestments placed under the head seem to show that benefit from them is permitted. But the vestments include the belt, and even if benefit from priestly vestments is permitted, lying on them would be benefiting from kilayim.",
+     "claims": [
+      {
+       "claim": "under seems to show benefit permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "vestments include belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      },
+      {
+       "claim": "even if permitted, benefits from kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ונהי נמי דניתנו ליהנות בהן הא מתהני מכלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Can it be learned from 'they place them under their heads' that benefit may be derived from priestly vestments?",
+     "claims": [
+      {
+       "claim": "can clause teach benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "the clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "פושטין ומקפלין ומניחין אותן תחת ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think the kilayim argument shows that benefit from priestly vestments is forbidden. The Gemara argues 'even if they were given to benefit from': kilayim is a separate problem, and it supports only the reading 'beside their heads'.",
+     "claims": [
+      {
+       "claim": "Gemara argues even if given to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ונהי נמי דניתנו ליהנות בהן הא מתהני מכלאים"
+       }
+      },
+      {
+       "claim": "supports only beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הכי נמי מסתברא דכנגד ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa: beside. Rav Ashi: under, for they are stiff. The proof: permitted in the Temple even outside service.",
+     "claims": [
+      {
+       "claim": "Pappa beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "Ashi under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אשי אמר לעולם תחת ראשיהן"
+       }
+      },
+      {
+       "claim": "stiff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "בגדי כהונה קשין הן"
+       }
+      },
+      {
+       "claim": "proof: permitted in Temple outside service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes from the teaching on lines 25 to 26 that priestly vestments were given to benefit from. Whether the earlier clause means 'under' or 'beside' is not decided between Rav Ashi and the reading of Rav Pappa.",
+     "claims": [
+      {
+       "claim": "concludes given to benefit from the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      },
+      {
+       "claim": "learn from this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ניתנו ליהנות בהן ש\"מ"
+       }
+      },
+      {
+       "claim": "Pappa reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "Ashi reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אשי אמר לעולם תחת ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The clause about folding the vestments can be read as 'beside their heads' and so does not settle the matter. What the Gemara accepts as proof is the teaching that they are permitted in the Temple even outside service time, 'because priestly vestments were given to benefit from'.",
+     "claims": [
+      {
+       "claim": "clause can read beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "permitted in Temple outside service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר"
+       }
+      },
+      {
+       "claim": "because given to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lesson is how benefit is derived: the clause fails as a source and the teaching serves instead."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "That proof is put off by Rav Pappa's reading 'beside their heads'. The proof the Gemara accepts is the later teaching (lines 25 to 26), which says 'because priestly vestments were given to benefit from'.",
+     "claims": [
+      {
+       "claim": "Pappa reading puts off proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "accepted teaching says given to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara proves that benefit is permitted from the clause 'they place them under their heads'.",
+     "claims": [
+      {
+       "claim": "clause proof attempted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita does read the verse that way, but adds that the Sages forbade it, lest a thread wrap on his flesh. R. Shimon ben Pazi's report forbids sleeping even on ten mattresses with kilayim beneath them.",
+     "claims": [
+      {
+       "claim": "baraita reads verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "לא יעלה עליך אבל אתה מותר להציעו תחתיך"
+       }
+      },
+      {
+       "claim": "Sages forbade",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אמרו חכמים אסור לעשות כן שמא תיכרך נימא אחת על בשרו"
+       }
+      },
+      {
+       "claim": "ten mattresses report",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "עשר מצעות זו על גב זו וכלאים תחתיהן אסור לישן עליהן"
+       }
+      },
+      {
+       "claim": "R. Shimon ben Pazi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ר\"ש בן פזי אמר ר' יהושע בן לוי אמר רבי משום קהלא קדישא שבירושלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Kilayim may be spread out to lie on, because the verse says only 'it shall not come up upon you'.",
+     "claims": [
+      {
+       "claim": "verse allows spreading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "לא יעלה עליך אבל אתה מותר להציעו תחתיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "On 68b the Gemara asks whether or not priestly vestments were given to benefit from, and quotes 'they did not sleep in the sacred vestments'. It suggests that only sleeping is forbidden but walking in them is permitted, and answers that walking too is forbidden; the word 'and the latter clause' at the foot of 68b begins the sentence that opens this amud.",
+     "claims": [
+      {
+       "claim": "Gemara asks whether benefit permitted",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "בגדי כהונה ניתנו ליהנות בהן או לא ניתנו ליהנות בהן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "quotes did not sleep",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לא היו ישנים בבגדי קודש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "only sleeping forbidden, walking permitted suggestion",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שינה הוא דלא הא הלוכי מהלכי"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "walking too forbidden",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בדין הוא דהלוכי נמי לא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "latter clause at foot begins sentence",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "וסיפא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Kilayim in clothing is a forbidden mixture of wool and linen.",
+     "claims": [
+      {
+       "claim": "kilayim in the belt garment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "General background definition of kilayim; wool and linen is not spelled out on this amud."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because the vestments include the belt. If they were under the priests' heads, then even if benefit from priestly vestments is permitted, the priests would be benefiting from kilayim.",
+     "claims": [
+      {
+       "claim": "vestments include belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דהא איכא אבנט"
+       }
+      },
+      {
+       "claim": "under would be benefit from kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ונהי נמי דניתנו ליהנות בהן הא מתהני מכלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara find Rav Pappa's reading, 'beside their heads', reasonable?",
+     "claims": [
+      {
+       "claim": "reasonable beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "הכי נמי מסתברא דכנגד ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "He says priestly vestments are stiff, like the stiff felt of Neresh, which Rav Huna son of R. Yehoshua said is permitted. Rashi: they do not warm, so there is no kilayim problem in them.",
+     "claims": [
+      {
+       "claim": "vestments stiff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "בגדי כהונה קשין הן"
+       }
+      },
+      {
+       "claim": "like Neresh felt permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "האי נמטא גמדא דנרש שריא"
+       }
+      },
+      {
+       "claim": "Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר רב הונא בריה דר' יהושע"
+       }
+      },
+      {
+       "claim": "Rashi: no warming, no kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואינן מחממין לפיכך אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Rav Ashi keep the reading 'under their heads' in spite of the kilayim?",
+     "claims": [
+      {
+       "claim": "Rav Ashi keeps under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אשי אמר לעולם תחת ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "The one that forbids going out to the country in them but permits them in the Temple, during service or outside service, 'because priestly vestments were given to benefit from'.",
+     "claims": [
+      {
+       "claim": "forbids country",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגדי כהונה היוצא בהן למדינה אסור"
+       }
+      },
+      {
+       "claim": "permits in Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר"
+       }
+      },
+      {
+       "claim": "because",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מפני שבגדי כהונה ניתנו ליהנות בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Which teaching does the Gemara accept as showing that priestly vestments were given to benefit from?",
+     "claims": [
+      {
+       "claim": "accepted teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ש בגדי כהונה"
+       }
+      },
+      {
+       "claim": "learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ניתנו ליהנות בהן ש\"מ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two readings of the clause: folded vestments beside the priests' heads (Rav Pappa) and folded vestments under their heads (Rav Ashi)",
+     "claims": [
+      {
+       "claim": "Pappa beside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן"
+       }
+      },
+      {
+       "claim": "Ashi under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אשי אמר לעולם תחת ראשיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The two readings of the clause stand against each other, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Ten mattresses one on top of another with kilayim beneath them, on which it is forbidden to sleep",
+     "claims": [
+      {
+       "claim": "ten mattresses with kilayim beneath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "עשר מצעות זו על גב זו וכלאים תחתיהן אסור לישן עליהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "relationship",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item shows how the layers of mattresses relate to the kilayim below, a relationship."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-069a-s02",
+   "lineRange": {
+    "startVilnaLine": 27,
+    "endVilnaLine": 42
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared each field with lines 27 to 42; no leftover earlier error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every speaker field against the names on lines 27 to 42."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary, quiz and glossary for lines 27 to 42; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read takeaway, memory anchor, resolution and quiz against the main account; no superseded conclusion."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and takeaway for closure beyond lines 27 to 42; open points stay open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared with the first lines of 69b; no field states what only 69b shows."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked claims against Gemara and Rashi for lines 27 to 42; only any recorded S3 entries are loose."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against lines 27 to 42."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty for this topic, which matches the lines."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and display text against lines 27 to 42."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read every learning field against lines 27 to 42."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction against lines 27 to 42."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty, so there is no description to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizable element prose against lines 27 to 42."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line numbers against the Vilna lines 27 to 42."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that referenced lines fall in lines 27 to 42."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-069a-l27].label",
+     "class": "SEMANTIC",
+     "value": "Objection: not in the country?",
+     "claims": [
+      {
+       "claim": "not in country objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l27].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "Gemara citing baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l27].text",
+     "class": "SEMANTIC",
+     "value": "And in the country, not? But it was taught: the twenty-fifth of Tevet is the day of Mount Gerizim, on which one does not eulogize.",
+     "claims": [
+      {
+       "claim": "and in country not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "25 Tevet Mount Gerizim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בעשרים וחמשה [בטבת] יום הר גרזים"
+       }
+      },
+      {
+       "claim": "no eulogy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דלא למספד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l27].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The question and in the country not challenges the ban with a baraita."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l28].label",
+     "class": "SEMANTIC",
+     "value": "The Kutim's request; Shimon HaTzaddik puts on vestments",
+     "claims": [
+      {
+       "claim": "Kutim request",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו"
+       }
+      },
+      {
+       "claim": "Shimon puts on vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l28].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "baraita narrates the story",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l28].text",
+     "class": "SEMANTIC",
+     "value": "The Kutim asked Alexander of Macedon for the House of our God, to destroy it, and he gave it to them. Shimon HaTzaddik was told. He put on priestly vestments and wrapped himself in them, with distinguished people of Israel beside him and torches of fire in their hands; all night these walked on this side and those walked on that side, until dawn.",
+     "claims": [
+      {
+       "claim": "Kutim asked Alexander to destroy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו"
+       }
+      },
+      {
+       "claim": "he gave it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ונתנו להם"
+       }
+      },
+      {
+       "claim": "Shimon told",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "באו והודיעו את שמעון הצדיק"
+       }
+      },
+      {
+       "claim": "put on vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      },
+      {
+       "claim": "distinguished with torches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומיקירי ישראל עמו ואבוקות של אור בידיהן"
+       }
+      },
+      {
+       "claim": "walked all night till dawn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "וכל הלילה הללו הולכים מצד זה והללו הולכים מצד זה עד שעלה עמוד השחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l28].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "These lines tell the events of the day, so they are narrative."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l32].label",
+     "class": "SEMANTIC",
+     "value": "Alexander bows",
+     "claims": [
+      {
+       "claim": "Alexander bows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כיון שראה לשמעון הצדיק ירד ממרכבתו והשתחוה לפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l32].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "baraita narrative continues",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "אמר להם מי הללו אמרו לו יהודים שמרדו בך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l32].text",
+     "class": "SEMANTIC",
+     "value": "At dawn Alexander asked who these were and was told: Jews who rebelled against you. At Antipatris the sun shone and they met. When he saw Shimon HaTzaddik he got down from his chariot and bowed to him. Asked how a great king like him could bow to this Jew, he said: the image of this man's likeness wins before me in my battles.",
+     "claims": [
+      {
+       "claim": "asked who, Jews rebelled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "אמר להם מי הללו אמרו לו יהודים שמרדו בך"
+       }
+      },
+      {
+       "claim": "Antipatris sun shone, met",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיון שהגיע לאנטיפטרס זרחה חמה ופגעו זה בזה"
+       }
+      },
+      {
+       "claim": "got down and bowed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כיון שראה לשמעון הצדיק ירד ממרכבתו והשתחוה לפניו"
+       }
+      },
+      {
+       "claim": "asked how great king bows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מלך גדול כמותך ישתחוה ליהודי זה"
+       }
+      },
+      {
+       "claim": "image wins in battles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמות דיוקנו של זה מנצחת לפני בבית מלחמתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l32].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines continue the story of the meeting."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l35].label",
+     "class": "SEMANTIC",
+     "value": "The plea for the Temple",
+     "claims": [
+      {
+       "claim": "plea for Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אפשר בית שמתפללים בו עליך ועל מלכותך שלא תחרב יתעוך עובדי כוכבים להחריבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l35].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "baraita narrative",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר להם למה באתם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l35].text",
+     "class": "SEMANTIC",
+     "value": "He asked why they had come. They said: is it possible that gentiles should mislead you into destroying the house in which we pray for you and for your kingdom, that it not be destroyed? He asked who these were; they said: these Kutim who stand before you. He said: they are handed over to you.",
+     "claims": [
+      {
+       "claim": "asked why come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר להם למה באתם"
+       }
+      },
+      {
+       "claim": "plea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אפשר בית שמתפללים בו עליך ועל מלכותך שלא תחרב יתעוך עובדי כוכבים להחריבו"
+       }
+      },
+      {
+       "claim": "asked who, Kutim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר להם מי הללו אמרו לו כותיים הללו שעומדים לפניך"
+       }
+      },
+      {
+       "claim": "handed over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "הרי הם מסורין בידיכם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l35].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The dialogue about the Temple is part of the story."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l38].label",
+     "class": "SEMANTIC",
+     "value": "Mount Gerizim plowed, and a festival",
+     "claims": [
+      {
+       "claim": "Gerizim plowed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חרשוהו וזרעוהו כרשינין"
+       }
+      },
+      {
+       "claim": "festival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ואותו היום עשאוהו יו\"ט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l38].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "baraita narrative",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מיד נקבום בעקביהם ותלאום בזנבי סוסיהם והיו מגררין אותן על הקוצים ועל הברקנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l38].text",
+     "class": "SEMANTIC",
+     "value": "At once they pierced the Kutim's heels, hung them from their horses' tails and dragged them over thorns and briars to Mount Gerizim. They plowed it and sowed it with vetch, as the Kutim had sought to do to the House of our God, and they made that day a festival.",
+     "claims": [
+      {
+       "claim": "pierced heels, dragged",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מיד נקבום בעקביהם ותלאום בזנבי סוסיהם והיו מגררין אותן על הקוצים ועל הברקנים"
+       }
+      },
+      {
+       "claim": "to Mount Gerizim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "עד שהגיעו להר גרזים"
+       }
+      },
+      {
+       "claim": "plowed and sowed vetch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חרשוהו וזרעוהו כרשינין"
+       }
+      },
+      {
+       "claim": "as sought to do",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "כדרך שבקשו לעשות לבית אלהינו"
+       }
+      },
+      {
+       "claim": "festival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ואותו היום עשאוהו יו\"ט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l38].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines end the story with the punishment and the festival."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l41].label",
+     "class": "SEMANTIC",
+     "value": "Two answers",
+     "claims": [
+      {
+       "claim": "two answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l41].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l41].text",
+     "class": "SEMANTIC",
+     "value": "If you wish, say: the garments were fit to be priestly vestments. And if you wish, say: 'It is time to act for the Lord, they have voided Your Torah.' Rashi: when a time comes to do something for the sake of God, it is permitted to override the Torah for it.",
+     "claims": [
+      {
+       "claim": "fit to be vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "time to act",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      },
+      {
+       "claim": "Rashi: time to act for God",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כשבא עת לעשות דבר לשמו של מקום"
+       }
+      },
+      {
+       "claim": "Rashi: may override Torah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מותר להפר בו תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l41].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The two if you wish say clauses answer the objection from the baraita."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A long narrative with an objection and two answers is intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If going out to the country in priestly vestments is forbidden, how could Shimon HaTzaddik wear them to meet Alexander?",
+     "claims": [
+      {
+       "claim": "ban on going out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "Shimon wore them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Shimon HaTzaddik before Alexander: priestly vestments outside the Temple",
+     "claims": [
+      {
+       "claim": "Shimon before Alexander",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כיון שראה לשמעון הצדיק ירד ממרכבתו והשתחוה לפניו"
+       }
+      },
+      {
+       "claim": "vestments outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "May priestly vestments really not be worn in the country? A baraita says the twenty-fifth of Tevet is the day of Mount Gerizim, on which one does not eulogize. On that day the Kutim asked Alexander of Macedon for the House of our God, to destroy it, and he gave it to them. Shimon HaTzaddik put on priestly vestments and went with distinguished people of Israel, torches in their hands, all night. At Antipatris, at sunrise, Alexander got down from his chariot and bowed to him: 'the image of this man's likeness wins before me in my battles'. The Jews asked whether gentiles could mislead him into destroying the house where they pray for him and his kingdom. He handed the Kutim over to them; they dragged them to Mount Gerizim, plowed it and sowed it with vetch, and made the day a festival. Two answers explain the vestments: they were fit to be priestly vestments, or 'it is time to act for the Lord'.",
+     "claims": [
+      {
+       "claim": "not in country objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "25 Tevet, no eulogy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דלא למספד"
+       }
+      },
+      {
+       "claim": "Kutim asked and were given",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו"
+       }
+      },
+      {
+       "claim": "gave it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ונתנו להם"
+       }
+      },
+      {
+       "claim": "vestments, distinguished men, torches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      },
+      {
+       "claim": "all night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "וכל הלילה הללו הולכים מצד זה והללו הולכים מצד זה עד שעלה עמוד השחר"
+       }
+      },
+      {
+       "claim": "Antipatris sunrise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיון שהגיע לאנטיפטרס זרחה חמה ופגעו זה בזה"
+       }
+      },
+      {
+       "claim": "bowed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כיון שראה לשמעון הצדיק ירד ממרכבתו והשתחוה לפניו"
+       }
+      },
+      {
+       "claim": "image wins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמות דיוקנו של זה מנצחת לפני בבית מלחמתי"
+       }
+      },
+      {
+       "claim": "Jews ask about gentiles misleading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אפשר בית שמתפללים בו עליך ועל מלכותך שלא תחרב יתעוך עובדי כוכבים להחריבו"
+       }
+      },
+      {
+       "claim": "handed over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "הרי הם מסורין בידיכם"
+       }
+      },
+      {
+       "claim": "dragged",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מיד נקבום בעקביהם ותלאום בזנבי סוסיהם והיו מגררין אותן על הקוצים ועל הברקנים"
+       }
+      },
+      {
+       "claim": "plowed and sown",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חרשוהו וזרעוהו כרשינין"
+       }
+      },
+      {
+       "claim": "festival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ואותו היום עשאוהו יו\"ט"
+       }
+      },
+      {
+       "claim": "fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "time to act",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Torches; the distinguished people of Israel with Shimon HaTzaddik carried them through the night.",
+     "claims": [
+      {
+       "claim": "torches carried by distinguished men",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומיקירי ישראל עמו ואבוקות של אור בידיהן"
+       }
+      },
+      {
+       "claim": "through the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "וכל הלילה הללו הולכים מצד זה והללו הולכים מצד זה עד שעלה עמוד השחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "אַבּוּקוֹת",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומיקירי ישראל עמו ואבוקות של אור בידיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "avukot",
+     "claims": [
+      {
+       "claim": "transliterates avukot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומיקירי ישראל עמו ואבוקות של אור בידיהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Vetch, the plant sown on Mount Gerizim after it was plowed.",
+     "claims": [
+      {
+       "claim": "vetch sown after plowing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חרשוהו וזרעוהו כרשינין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "כַּרְשִׁינִין",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חרשוהו וזרעוהו כרשינין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "karshinin",
+     "claims": [
+      {
+       "claim": "transliterates karshinin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חרשוהו וזרעוהו כרשינין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The image of his likeness; Alexander says that this man's image wins before him in his battles.",
+     "claims": [
+      {
+       "claim": "image wins in battles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמות דיוקנו של זה מנצחת לפני בבית מלחמתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "דְּמוּת דְּיוֹקְנוֹ",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמות דיוקנו של זה מנצחת לפני בבית מלחמתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "demut deyokno",
+     "claims": [
+      {
+       "claim": "transliterates demut deyokno",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמות דיוקנו של זה מנצחת לפני בבית מלחמתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The story is brought as an objection about clothing: the words that matter for the Gemara's question are 'he put on priestly vestments'.",
+     "claims": [
+      {
+       "claim": "brought as objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "put on vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara quotes the baraita as an objection and tells the whole story: the Kutim's request, Shimon HaTzaddik in priestly vestments, the night's journey, Alexander's bow and his reason for it, the Jews' plea, and the end of the Kutim at Mount Gerizim. It then gives two answers: the garments were fit to be priestly vestments, or the verse applies, 'it is time to act for the Lord, they have voided Your Torah'. Rashi explains the verse: when a time comes to do something for the sake of God, it is permitted to override the Torah.",
+     "claims": [
+      {
+       "claim": "objection from baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "Kutim request",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו"
+       }
+      },
+      {
+       "claim": "vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      },
+      {
+       "claim": "night journey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "וכל הלילה הללו הולכים מצד זה והללו הולכים מצד זה עד שעלה עמוד השחר"
+       }
+      },
+      {
+       "claim": "bow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כיון שראה לשמעון הצדיק ירד ממרכבתו והשתחוה לפניו"
+       }
+      },
+      {
+       "claim": "reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמות דיוקנו של זה מנצחת לפני בבית מלחמתי"
+       }
+      },
+      {
+       "claim": "plea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אפשר בית שמתפללים בו עליך ועל מלכותך שלא תחרב יתעוך עובדי כוכבים להחריבו"
+       }
+      },
+      {
+       "claim": "end at Gerizim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חרשוהו וזרעוהו כרשינין"
+       }
+      },
+      {
+       "claim": "fit answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "time answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      },
+      {
+       "claim": "Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כשבא עת לעשות דבר לשמו של מקום"
+       }
+      },
+      {
+       "claim": "Rashi override",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מותר להפר בו תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Gemara has the rule that priestly vestments may not be worn in the country, yet a baraita tells that Shimon HaTzaddik put on priestly vestments and met Alexander at Antipatris.",
+     "claims": [
+      {
+       "claim": "ban on country",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "Shimon wore them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      },
+      {
+       "claim": "met at Antipatris",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיון שהגיע לאנטיפטרס זרחה חמה ופגעו זה בזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How does the baraita about Shimon HaTzaddik fit with the ban on priestly vestments in the country?",
+     "claims": [
+      {
+       "claim": "baraita against ban",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take the story as showing that priestly vestments may be worn anywhere. The Gemara raises that as an objection and answers it in two ways.",
+     "claims": [
+      {
+       "claim": "raised as objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "two answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The twenty-fifth of Tevet, the day of Mount Gerizim: fit to be priestly vestments, or a time to act for the Lord.",
+     "claims": [
+      {
+       "claim": "date and name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בעשרים וחמשה [בטבת] יום הר גרזים"
+       }
+      },
+      {
+       "claim": "fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The objection is answered in two ways, each introduced by 'if you wish, say', and the Gemara does not choose between them.",
+     "claims": [
+      {
+       "claim": "first answer introduced by i baeit eima",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "second, no choice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara explains Shimon HaTzaddik's garments in two ways: they were fit to be priestly vestments, or it was 'time to act for the Lord'.",
+     "claims": [
+      {
+       "claim": "fit to be vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "time to act",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states two conceptual explanations of the garments."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Alexander gives his own reason: 'the image of this man's likeness wins before me in my battles' (דמות דיוקנו של זה מנצחת לפני בבית מלחמתי).",
+     "claims": [
+      {
+       "claim": "own reason: image",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמות דיוקנו של זה מנצחת לפני בבית מלחמתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Alexander bowed to Shimon HaTzaddik because of the priestly vestments he wore.",
+     "claims": [
+      {
+       "claim": "bow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כיון שראה לשמעון הצדיק ירד ממרכבתו והשתחוה לפניו"
+       }
+      },
+      {
+       "claim": "reason given is the image",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמות דיוקנו של זה מנצחת לפני בבית מלחמתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "It cites the story as an objection and answers it: the garments were fit to be priestly vestments, or it was a time to act for the Lord.",
+     "claims": [
+      {
+       "claim": "objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes from the story that priestly vestments may be worn in the country.",
+     "claims": [
+      {
+       "claim": "story raised as objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Shimon HaTzaddik put on priestly vestments and met Alexander at Antipatris, not in the Temple.",
+     "claims": [
+      {
+       "claim": "put on vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      },
+      {
+       "claim": "met at Antipatris",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיון שהגיע לאנטיפטרס זרחה חמה ופגעו זה בזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What in the baraita about the day of Mount Gerizim is hard for the ban on priestly vestments in the country?",
+     "claims": [
+      {
+       "claim": "hard for the ban",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ובמדינה לא והתניא"
+       }
+      },
+      {
+       "claim": "baraita of Gerizim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בעשרים וחמשה [בטבת] יום הר גרזים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "They were fit to be priestly vestments; or, 'it is time to act for the Lord, they have voided Your Torah'. Rashi: when a time comes to do something for the sake of God, it is permitted to override the Torah.",
+     "claims": [
+      {
+       "claim": "fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      },
+      {
+       "claim": "Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כשבא עת לעשות דבר לשמו של מקום"
+       }
+      },
+      {
+       "claim": "Rashi override",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מותר להפר בו תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What two answers does the Gemara give for Shimon HaTzaddik's garments?",
+     "claims": [
+      {
+       "claim": "two answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "אי בעית אימא ראויין לבגדי כהונה"
+       }
+      },
+      {
+       "claim": "second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ואי בעית אימא עת לעשות לה' הפרו תורתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "Is it possible that gentiles should mislead you into destroying the house in which we pray for you and for your kingdom?",
+     "claims": [
+      {
+       "claim": "plea",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אפשר בית שמתפללים בו עליך ועל מלכותך שלא תחרב יתעוך עובדי כוכבים להחריבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What do the Jews say to Alexander when he asks why they came?",
+     "claims": [
+      {
+       "claim": "asked why come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אמר להם למה באתם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Alexander getting down from his chariot at Antipatris at sunrise and bowing to Shimon HaTzaddik, who wears priestly vestments",
+     "claims": [
+      {
+       "claim": "Antipatris sunrise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיון שהגיע לאנטיפטרס זרחה חמה ופגעו זה בזה"
+       }
+      },
+      {
+       "claim": "got down and bowed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "כיון שראה לשמעון הצדיק ירד ממרכבתו והשתחוה לפניו"
+       }
+      },
+      {
+       "claim": "wears vestments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לבש בגדי כהונה ונתעטף בבגדי כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It depicts a single act of bowing, so action fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The night walk with torches, the meeting at Antipatris, and the end at Mount Gerizim, plowed and sown with vetch",
+     "claims": [
+      {
+       "claim": "night walk",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "וכל הלילה הללו הולכים מצד זה והללו הולכים מצד זה עד שעלה עמוד השחר"
+       }
+      },
+      {
+       "claim": "meeting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיון שהגיע לאנטיפטרס זרחה חמה ופגעו זה בזה"
+       }
+      },
+      {
+       "claim": "end plowed and sown",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חרשוהו וזרעוהו כרשינין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three events in order form a sequence."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-069a-s03",
+   "lineRange": {
+    "startVilnaLine": 42,
+    "endVilnaLine": 44
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared each field with lines 42 to 44; no leftover earlier error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every speaker field against the names on lines 42 to 44."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary, quiz and glossary for lines 42 to 44; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read takeaway, memory anchor, resolution and quiz against the main account; no superseded conclusion."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and takeaway for closure beyond lines 42 to 44; open points stay open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared with the first lines of 69b; no field states what only 69b shows."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked claims against Gemara and Rashi for lines 42 to 44; only any recorded S3 entries are loose."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against lines 42 to 44."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty for this topic, which matches the lines."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and display text against lines 42 to 44."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read every learning field against lines 42 to 44."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction against lines 42 to 44."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty, so there is no description to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizable element prose against lines 42 to 44."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line numbers against the Vilna lines 42 to 44."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that referenced lines fall in lines 42 to 44."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-069a-l42].label",
+     "class": "SEMANTIC",
+     "value": "Proposed proof: a student is honored before his teacher",
+     "claims": [
+      {
+       "claim": "proposed proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l42].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l42].text",
+     "class": "SEMANTIC",
+     "value": "'The synagogue attendant takes a Torah scroll': learn from this that honor is given to a student in his teacher's presence. Rashi: to the head of the synagogue and to the deputy in the presence of the High Priest, and this is not like diminishing the teacher's honor.",
+     "claims": [
+      {
+       "claim": "quotes attendant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      },
+      {
+       "claim": "learn honor to student",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Rashi: head and deputy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לראש הכנסת ולסגן"
+       }
+      },
+      {
+       "claim": "Rashi: in front of HP, not diminishing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בפני כהן גדול ואינו כממעט כבוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l42].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A shemat mina inference from the mishnah is offered as proof."
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l43].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: it is all for the High Priest's honor",
+     "claims": [
+      {
+       "claim": "Abaye: all for HP",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l43].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "Abaye named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "אמר אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l43].text",
+     "class": "SEMANTIC",
+     "value": "All of it is for the honor of the High Priest. Rashi: he is shown that there are many offices beneath him, but ordinarily such honor is not given.",
+     "claims": [
+      {
+       "claim": "all for HP honor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      },
+      {
+       "claim": "Rashi: many offices beneath",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מראין אותו שיש שררות הרבה למטה"
+       }
+      },
+      {
+       "claim": "Rashi: ordinarily not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ממנו אבל בעלמא אין חולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l43].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye answers the inference and rejects it."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One inference and one short answer make this introductory."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When the head of the synagogue and the deputy are honored in front of the High Priest, whose honor is it?",
+     "claims": [
+      {
+       "claim": "head and deputy honored before HP",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לראש הכנסת ולסגן"
+       }
+      },
+      {
+       "claim": "whose honor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Honoring a student in his teacher's presence: Abaye on the Torah scroll",
+     "claims": [
+      {
+       "claim": "student honor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Abaye on the scroll",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "On the words 'the synagogue attendant takes a Torah scroll' the Gemara says: learn from this that honor is given to a student in his teacher's presence. Rashi: the students are the head of the synagogue and the deputy, honored in the presence of the High Priest. Abaye answers that all of it is for the honor of the High Priest. Rashi: he is shown that there are many offices beneath him, but ordinarily such honor is not given.",
+     "claims": [
+      {
+       "claim": "quotes attendant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      },
+      {
+       "claim": "learn student honor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Rashi students",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לראש הכנסת ולסגן"
+       }
+      },
+      {
+       "claim": "before HP",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בפני כהן גדול ואינו כממעט כבוד"
+       }
+      },
+      {
+       "claim": "Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      },
+      {
+       "claim": "offices beneath",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מראין אותו שיש שררות הרבה למטה"
+       }
+      },
+      {
+       "claim": "not ordinarily",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ממנו אבל בעלמא אין חולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The synagogue attendant, who takes the Torah scroll.",
+     "claims": [
+      {
+       "claim": "attendant takes scroll",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "חַזַּן הַכְּנֶסֶת",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "chazan hakneset",
+     "claims": [
+      {
+       "claim": "transliterates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Giving honor; here, to a student in his teacher's presence.",
+     "claims": [
+      {
+       "claim": "giving honor to student",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "חוֹלְקִין כָּבוֹד",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "cholkin kavod",
+     "claims": [
+      {
+       "claim": "transliterates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "On Abaye's reading, what looks like honor for the head of the synagogue and the deputy (Rashi) is honor for the High Priest. Rashi: it shows him how many offices are beneath him.",
+     "claims": [
+      {
+       "claim": "honor for head and deputy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לראש הכנסת ולסגן"
+       }
+      },
+      {
+       "claim": "is honor for HP",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      },
+      {
+       "claim": "offices beneath",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מראין אותו שיש שררות הרבה למטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara proposes the inference: honor is given to a student in his teacher's presence. Abaye rejects it: all of it is for the honor of the High Priest. Rashi explains that he is being shown how many offices there are beneath him, while ordinarily such honor is not given.",
+     "claims": [
+      {
+       "claim": "inference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Abaye rejects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      },
+      {
+       "claim": "Rashi offices",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מראין אותו שיש שררות הרבה למטה"
+       }
+      },
+      {
+       "claim": "not ordinarily",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ממנו אבל בעלמא אין חולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Honor is given to others in the High Priest's presence. Rashi: to the head of the synagogue and to the deputy. That seems to show that a student may be honored in front of his teacher.",
+     "claims": [
+      {
+       "claim": "honor given to others before HP",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לראש הכנסת ולסגן"
+       }
+      },
+      {
+       "claim": "before HP",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בפני כהן גדול ואינו כממעט כבוד"
+       }
+      },
+      {
+       "claim": "seems to show student honor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does the way the Torah scroll is brought show that a student may be honored in his teacher's presence?",
+     "claims": [
+      {
+       "claim": "scroll procedure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      },
+      {
+       "claim": "student honor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think the Gemara's 'learn from this' is its conclusion. Abaye answers it at once: all of it is for the High Priest's honor.",
+     "claims": [
+      {
+       "claim": "learn from this is proposal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Abaye answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Abaye: all of it is for the honor of the High Priest.",
+     "claims": [
+      {
+       "claim": "Abaye line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Abaye answers the inference: this case is all for the High Priest's own honor, so it does not show that a student is honored in his teacher's presence.",
+     "claims": [
+      {
+       "claim": "Abaye answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      },
+      {
+       "claim": "inference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "According to Abaye, all of the procedure with the Torah scroll is for the honor of the High Priest. Rashi: it shows him that there are many offices beneath him.",
+     "claims": [
+      {
+       "claim": "Abaye all for HP",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      },
+      {
+       "claim": "Rashi offices",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מראין אותו שיש שררות הרבה למטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It states an idea about whose honor the procedure serves."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Abaye answers that inference: all of it is for the honor of the High Priest (כולה משום כבודו דכהן גדול היא). Rashi adds that ordinarily such honor is not given.",
+     "claims": [
+      {
+       "claim": "Abaye answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      },
+      {
+       "claim": "not ordinarily",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ממנו אבל בעלמא אין חולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Abaye agrees that the scroll procedure shows that a student may be honored in his teacher's presence.",
+     "claims": [
+      {
+       "claim": "inference Abaye rejects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "It wants to learn that honor is given to a student in his teacher's presence. Abaye answers that all of it is for the honor of the High Priest.",
+     "claims": [
+      {
+       "claim": "learn student honor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does the Gemara want to learn from the synagogue attendant's taking the Torah scroll, and how does Abaye answer?",
+     "claims": [
+      {
+       "claim": "attendant takes scroll",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "חזן הכנסת נוטל ספר תורה"
+       }
+      },
+      {
+       "claim": "Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The student is the head of the synagogue and the deputy; the teacher is the High Priest, in whose presence they are honored.",
+     "claims": [
+      {
+       "claim": "head and deputy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לראש הכנסת ולסגן"
+       }
+      },
+      {
+       "claim": "in presence of HP",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בפני כהן גדול ואינו כממעט כבוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rashi, who are the 'student' and the 'teacher' here?",
+     "claims": [
+      {
+       "claim": "student and teacher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Rashi identifies them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לראש הכנסת ולסגן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two readings of the honor given in the High Priest's presence: honor for a student before his teacher (the proposed inference) and honor for the High Priest himself (Abaye)",
+     "claims": [
+      {
+       "claim": "student honor inference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ש\"מ חולקין כבוד לתלמיד במקום הרב"
+       }
+      },
+      {
+       "claim": "Abaye HP",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "אמר אביי כולה משום כבודו דכ\"ג היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two readings of the same honor are set against each other."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-069a-s04",
+   "lineRange": {
+    "startVilnaLine": 44,
+    "endVilnaLine": 44
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared each field with lines 44 to 44; no leftover earlier error seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every speaker field against the names on lines 44 to 44."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary, quiz and glossary for lines 44 to 44; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read takeaway, memory anchor, resolution and quiz against the main account; no superseded conclusion."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and takeaway for closure beyond lines 44 to 44; open points stay open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared with the first lines of 69b; no field states what only 69b shows."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked claims against Gemara and Rashi for lines 44 to 44; only any recorded S3 entries are loose."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read each quiz question and answer against lines 44 to 44."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty for this topic, which matches the lines."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and display text against lines 44 to 44."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read every learning field against lines 44 to 44."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction against lines 44 to 44."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty, so there is no description to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizable element prose against lines 44 to 44."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source line numbers against the Vilna lines 44 to 44."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked that referenced lines fall in lines 44 to 44."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-069a-l44].label",
+     "class": "SEMANTIC",
+     "value": "'Stands' implies he was sitting; an objection begins",
+     "claims": [
+      {
+       "claim": "stands implies sitting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מכלל שהוא יושב"
+       }
+      },
+      {
+       "claim": "objection begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l44].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l44].text",
+     "class": "SEMANTIC",
+     "value": "'And the High Priest stands': it follows that he was sitting. 'But we learned in a mishnah': the quotation begins here and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "HP stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד"
+       }
+      },
+      {
+       "claim": "implies sitting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מכלל שהוא יושב"
+       }
+      },
+      {
+       "claim": "quotation begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-069a-l44].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words and did we not learn open an objection to the inference."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A single inference and an unfinished objection are introductory."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the text says that the High Priest stands, what was he doing before?",
+     "claims": [
+      {
+       "claim": "HP stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד"
+       }
+      },
+      {
+       "claim": "was sitting before",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד: מכלל שהוא יושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "'The High Priest stands': was he sitting before?",
+     "claims": [
+      {
+       "claim": "stands and was he sitting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד: מכלל שהוא יושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "On the words 'and the High Priest stands' the Gemara infers that until then he was sitting, and objects: 'but we learned in a mishnah'. The amud ends as that quotation begins, and it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "HP stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד"
+       }
+      },
+      {
+       "claim": "infers sitting and objects from mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מכלל שהוא יושב והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "'It follows'; introduces an inference, here from 'stands' to 'he was sitting'.",
+     "claims": [
+      {
+       "claim": "introduces inference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "עומד: מכלל שהוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מִכְּלָל",
+     "claims": [
+      {
+       "claim": "term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "עומד: מכלל שהוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "miklal",
+     "claims": [
+      {
+       "claim": "transliterates miklal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "עומד: מכלל שהוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "One word, 'stands', leads the Gemara to ask about what came before it: he had been sitting.",
+     "claims": [
+      {
+       "claim": "stands leads to sitting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד: מכלל שהוא יושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara draws an inference from the word 'stands': it follows that he was sitting. It then opens an objection with 'but we learned in a mishnah', and the quotation is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "inference then cut off objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד: מכלל שהוא יושב והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "'Stands' implies that he had been sitting, and the Gemara finds this hard in light of a mishnah that it begins to quote.",
+     "claims": [
+      {
+       "claim": "stands implies sitting, hard given mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מכלל שהוא יושב והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does the Gemara infer from the words 'and the High Priest stands'?",
+     "claims": [
+      {
+       "claim": "HP stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take 'he was sitting' as the Gemara's settled view. It is an inference, and the next words, 'but we learned', begin an objection.",
+     "claims": [
+      {
+       "claim": "inference then objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "שהוא יושב והא אנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "He stands, so he was sitting; 'but we learned...'",
+     "claims": [
+      {
+       "claim": "stands, sitting, but we learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד: מכלל שהוא יושב והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Not resolved on this amud: the quotation has only begun, and it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "quotation only begun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "From 'the High Priest stands' the Gemara infers that he had been sitting, and it begins an objection to this from a mishnah.",
+     "claims": [
+      {
+       "claim": "infers sitting, objection begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד: מכלל שהוא יושב והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It records how the inference is drawn and challenged, a conceptual point."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The words quoted are 'and the High Priest stands'. That he was sitting is the Gemara's inference (מכלל שהוא יושב), and it objects to it at once.",
+     "claims": [
+      {
+       "claim": "quoted words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד"
+       }
+      },
+      {
+       "claim": "inference then objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מכלל שהוא יושב והא אנן תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The text says outright that the High Priest was sitting.",
+     "claims": [
+      {
+       "claim": "sitting is only inferred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "עומד: מכלל שהוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "It infers that he had been sitting, and it begins an objection, 'but we learned in a mishnah', which is cut off at the end of the amud.",
+     "claims": [
+      {
+       "claim": "inferred sitting, objection begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "שהוא יושב והא אנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does the Gemara infer from 'and the High Priest stands', and what does it do next?",
+     "claims": [
+      {
+       "claim": "HP stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The High Priest sitting and then standing, as the Gemara infers from the word 'stands'",
+     "claims": [
+      {
+       "claim": "stands and sitting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וכהן גדול עומד: מכלל שהוא יושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Sitting followed by standing is a sequence."
+    }
+   ]
+  }
+ ]
+}

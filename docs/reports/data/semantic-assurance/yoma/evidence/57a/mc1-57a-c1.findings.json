@@ -1,0 +1,461 @@
+{
+ "reviewId": "mc1-57a-c1",
+ "daf": "57a",
+ "pageReading": "Lines 1-4: the Sadducee's words begun at the foot of 56b: now you are certainly impure (Lam 1:9); Rabbi Hanina answers from 'who dwells with them in the midst of their impurity' that the Shechina rests among them even when impure. Lines 4-5: Gemara asks whether what is learned by hekkesh teaches by hekkesh. Lines 5-6: first answer, 'from it and something else', not a hekkesh. Lines 6-8: that suits only one opinion. Lines 8-9: second answer, places are learned from each other. Lines 9-10: third answer, outside from inside at one time. Lines 10-11: taught, he sprinkles opposite the curtain, not on it. Lines 11-15: Rabbi Elazar son of Rabbi Yosei saw Yom Kippur drops in Rome; perhaps communal bull and idolatry goats; he saw them in order. Lines 15-18: a Mishnah alike on the communal bull, if they touched they touched. Lines 18-22: his parallel report on the communal bull and idolatry goats; not in order. Lines 22-24: mixed bloods, Rava: one above and seven below count for both. Lines 24-30: Rabbi Yirmeya objects from the Torah that the bull must be finished before the goat. Lines 30-32: he requires a full set for each. Lines 33-36: mixed in the last sprinklings, Rav Pappa: seven below for both, then one above for the goat. Lines 36-40: Rava objects, above comes before below. Line 41: catchword; the case is left open on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so it adds three more answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקומות הוא דגמרי מהדדי אי בעית אימא"
+   },
+   "problem": "After the first answer the Gemara gives only two more: the places (line 8) and 'if you wish, say' (line 9). The text says three and then lists two, and contradicts 'Two further answers follow' in the same topic.",
+   "fix": "so it adds two more answers"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the other three are given for the one who says it is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקומות הוא דגמרי מהדדי אי בעית אימא"
+   },
+   "problem": "After the first answer the Gemara gives only two more: the places (line 8) and 'if you wish, say' (line 9). The text says three and then lists two, and contradicts 'Two further answers follow' in the same topic.",
+   "fix": "the other two are given for the one who says it is"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it gives three other answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקומות הוא דגמרי מהדדי אי בעית אימא"
+   },
+   "problem": "After the first answer the Gemara gives only two more: the places (line 8) and 'if you wish, say' (line 9). The text says three and then lists two, and contradicts 'Two further answers follow' in the same topic.",
+   "fix": "it gives two other answers"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three answers does the Gemara give for the one who says it is a hekkesh?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקומות הוא דגמרי מהדדי אי בעית אימא"
+   },
+   "problem": "After the first answer the Gemara gives only two more: the places (line 8) and 'if you wish, say' (line 9). The text says three and then lists two, and contradicts 'Two further answers follow' in the same topic.",
+   "fix": "What two answers does the Gemara give for the one who says it is a hekkesh?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi's three steps",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "חוזרין ומלמדין מתנות שבפנים על מתנות הפרוכת בהיקש"
+   },
+   "problem": "Rashi sets out two steps: bull and goat learn from each other inside, then the inner sprinklings teach those of the curtain. The item says three and lists two.",
+   "fix": "Rashi's two steps"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "וכי דבר הלמד בהיקש חוזר ומלמד בהיקש"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks about doubts or stringency. The lines deal only with whether a matter learned by hekkesh can teach by hekkesh.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "וכי דבר הלמד בהיקש חוזר ומלמד בהיקש"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks about doubts or stringency. The lines deal only with whether a matter learned by hekkesh can teach by hekkesh.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara explains why outside can be learned from inside here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "הניחא למאן דאמר לא הוי היקש"
+   },
+   "problem": "The topic is an analytical discussion of derivation; its lines state no halachic ruling, and the Gemara does not decide among its answers.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "Rabbi Yirmeya objects from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והתורה אמרה וכלה מכפר את הקדש"
+   },
+   "problem": "Rabbi Yirmeya objects from a verse of the Torah, not from the Mishnah.",
+   "fix": "Rabbi Yirmeya objects from the Torah's words"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rabbi Yirmeya accepts Rava's single set",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "הא קא יהיב למעלה דשעיר מקמי מטה דפר"
+   },
+   "problem": "Rabbi Yirmeya rejects Rava's single set, calls it a darkened teaching, and replaces it with two sets.",
+   "fix": "Rabbi Yirmeya rejects Rava's single set"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Learners may merge the three cases of mixed blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "נתערבו לו דמים בדמים במתנות האחרונות"
+   },
+   "problem": "This amud has two cases of mixed blood (lines 22 and 33), and the sentence itself goes on to describe only a first and a second.",
+   "fix": "Learners may merge the two cases of mixed blood"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "you are certainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ודאי טמאים אתון"
+   },
+   "problem": "Rashi says certainly impure; the English says pure.",
+   "fix": "you are certainly impure"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's translation",
+   "quote": "And what would a genuine analogy that cannot itself teach further",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "מתנות שבפנים על מתנות הפרוכת בהיקש"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi 13 (והיכי דמי היקש שאין חוזר ומלמד); the two were exchanged.",
+   "fix": "the inner sprinklings to the parochet sprinklings, by the analogy of 'and so shall he do for the Tent of Meeting' [Leviticus 16:16]?"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's translation",
+   "quote": "the inner sprinklings to the parochet sprinklings, by the analogy of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "והיכי דמי היקש שאין חוזר ומלמד"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi 4; the two were exchanged.",
+   "fix": "And what would a genuine analogy that cannot itself teach further"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's translation",
+   "quote": "'It is the locations that are derived from one another' - this is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "מסייעו במקצת ואין זה למד בהיקש"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi 20; the two were exchanged.",
+   "fix": "helps it with part, and this is not one that learns by analogy."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's translation",
+   "quote": "helps it with part, and this is not one that learns by analogy.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "מקומות הוא דגמרי מהדדי אין זה"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi 12; the two were exchanged.",
+   "fix": "'It is the locations that are derived from one another' - this is not"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S3",
+   "rule": "P1, P7 wording",
+   "quote": "the first word of the next page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "כוסות"
+   },
+   "problem": "The next amud's Gemara opens with אלא; this is the first word of the next amud's Rashi, not of the page.",
+   "fix": "'Cups' [catchword: the first word of Rashi on the next page]."
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l08].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "was not derived from that of the goat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שהרי בהיקש הראשון למדו בהמות זו מזו"
+   },
+   "problem": "The gloss says the bull's law was not derived from the goat's. Rashi says that in the first hekkesh the animals learned from each other, and that the bull was juxtaposed to the goat (lines 21 to 22 and 30). What was not learned by hekkesh is the place.",
+   "fix": "In the first juxtaposition the bull and the goat were derived from one another; in the second only the locations were juxtaposed, and the inner location had not itself learned anything by juxtaposition.",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that does not fit Rashi",
+   "quote": "There are not two comparisons here, one derived from the other, but a single, complex juxtaposition.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דפנים בהיקש למד יכול לחזור וללמוד על ההיכל בבת אחת"
+   },
+   "problem": "Rashi keeps two stages: the inside did learn by hekkesh, and it may then teach the Heichal because it teaches its explicit and its derived law together.",
+   "fix": "The inside teaches the outside all at once both what is written of it explicitly and what it learned by juxtaposition.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added conclusion",
+   "quote": "This shows that the blood was actually sprinkled on the curtain.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     18
+    ],
+    "quote": "אינו מזה על הפרוכת אלא כנגד הפרוכת"
+   },
+   "problem": "The Hebrew reports only drops on the curtain and draws no such conclusion. The amud teaches that he does not sprinkle on it, and allows that drops may touch it (ואם נגעו נגעו, line 18).",
+   "fix": "Delete the sentence, or say only that some drops had reached the curtain.",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l22].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "before he finished all the sprinklings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "של פר ושל שעיר קודם שנתן בפנים כלום"
+   },
+   "problem": "Rashi says this case is before he had placed any of the blood inside. The gloss also covers mixing midway, which is the separate case on line 33.",
+   "fix": "before he had placed any of it",
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "a proper inference by verbal analogy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ולא הוי היקש"
+   },
+   "problem": "The word is hekkesh, juxtaposition; 'verbal analogy' is the usual name of a different method of derivation.",
+   "fix": "a proper inference by juxtaposition"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 338,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The argument steps in this packet carry no speaker field, so speakers were checked in the labels and texts instead.",
+  "The Gemara catchword on Vilna line 41 has no segment in the packet; I could not tell whether that is intended.",
+  "Rashi's references to Zevachim and Me'ilah and the Hebrew letters themselves were not checked against outside sources."
+ ]
+}

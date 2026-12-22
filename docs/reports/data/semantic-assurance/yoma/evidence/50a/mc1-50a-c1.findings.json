@@ -1,0 +1,354 @@
+{
+ "reviewId": "mc1-50a-c1",
+ "daf": "50a",
+ "pageReading": "Lines 1-2: R. Yitzchak Nappacha objects to R. Ami from 'he shall take out the entire bull'; answer: he takes out all of it. Lines 2-6: a second verse is raised, and Rav Pappa limits the dispute to blood; hide, flesh and dung are agreed. Lines 6-11: Rav Ashi supports the view that blood is called bull from Leviticus 16:3; the other view reads the verse as what qualifies Aaron to enter; undecided. Lines 11-15: let it be derived from a sin-offering whose owners died; Ravin bar Rav Adda tells Rava that his students report Rav Amram: it is a communal sin-offering and does not die. Lines 15-19: proof from R. Meir's words in a mishna. Lines 19-34: rejected by the parallel of R. Yaakov's words; both answer the first tanna. Lines 34-38: the rule is fixed time. Lines 38-45: Abaye objects from the lost bull and goat (R. Yehuda: all die; R. Eliezer and R. Shimon: graze, since a communal sin-offering does not die). Lines 45-47: the bull is that of a communal error and 'of Yom Kippur' is on the goat. Lines 47-52: a baraita names the bull of Yom Kippur. Lines 52-55: read 'of partners'; the difference is that priests bring no bull for a ruling. Line 55: 'come and hear' opens with a question of R. Eliezer, left open; line 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak Nappacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "The statement that hide, flesh and dung are undisputed and only blood is disputed is Rav Pappa's, as the step's own label says.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "the Mishnah calls it 'bull'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "דכתיב בזאת"
+   },
+   "problem": "Rav Ashi's proof is from a verse (Leviticus 16:3); it is Scripture that calls the blood 'bull', not a Mishnah.",
+   "fix": "the verse calls it 'bull'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "About the hide, flesh and dung nobody agrees.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "דכולי עלמא לא פליגי"
+   },
+   "problem": "Rav Pappa says everyone agrees about hide, flesh and dung. The answer says the opposite.",
+   "fix": "About the hide, flesh and dung nobody disagrees."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואידך במה הוכשר אהרן"
+   },
+   "problem": "The lines state no ruling: the topic leaves both views standing and its own resolution says they do not decide. The bottom line must be empty.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravin bar Rava tells Rav Adda that his students say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רבין בר רב אדא לרבא"
+   },
+   "problem": "The names are exchanged: Ravin bar Rav Adda speaks to Rava, and the students are Rava's.",
+   "fix": "Ravin bar Rav Adda tells Rava that his students say"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravin bar Rava, citing Rav Amram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רבין בר רב אדא לרבא"
+   },
+   "problem": "The speaker is Ravin bar Rav Adda, not Ravin bar Rava.",
+   "fix": "Ravin bar Rav Adda, citing Rav Amram"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravin bar Rava said to Rav Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רבין בר רב אדא לרבא"
+   },
+   "problem": "The speaker and the person addressed are exchanged.",
+   "fix": "Ravin bar Rav Adda said to Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "נקוט האי כללא בידך"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three halves of one rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "קרבן צבור"
+   },
+   "problem": "The first tanna's rule has two halves, communal offerings override and individual ones do not. R. Meir attacks one and R. Yaakov the other.",
+   "fix": "the two halves of one rule"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that there is one who says it is communal' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "חטאת שמתו בעליה היא"
+   },
+   "problem": "The Hebrew says it is a sin-offering whose owners have died. The English belongs to Rashi line 21.",
+   "fix": "it is a sin-offering whose owners have died. 'a communal"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is a sin-offering whose owners have died. 'a communal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "מכלל דאיכא למאן דאמר דצבור"
+   },
+   "problem": "The Hebrew says that there is one who says it is communal. The English belongs to Rashi line 15.",
+   "fix": "that there is one who says it is communal' -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "regarding our question we certainly agree that it is answered, whether",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לאו מכלל דשמעיה לתנא קמא דאמר"
+   },
+   "problem": "The Hebrew asks whether this implies that he heard the first tanna say it. The English belongs to Rashi line 58.",
+   "fix": "does this not imply that he [Rabbi Meir] heard the first Tanna say"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "does this not imply that he [Rabbi Meir] heard the first Tanna say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "בבעיין ודאי מודינן דמתרצי בין"
+   },
+   "problem": "The Hebrew says that regarding our question we certainly agree it is answered either way. The English belongs to Rashi line 22.",
+   "fix": "regarding our question we certainly agree that it is answered, whether"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "a bull for an unwitting individual sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     66
+    ],
+    "quote": "פר העלם דבר כאחד מכל השבטים"
+   },
+   "problem": "This is the bull for a communal error, brought by a tribe because it is called a congregation; it is not for an individual's sin.",
+   "fix": "a bull for an unwitting communal sin"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050a-l38].en",
+    "segments[yoma-050a-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, name differs from the Hebrew shown",
+   "quote": "Rabbi Elazar and Rabbi Shimon say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי (אליעזר)"
+   },
+   "problem": "The Hebrew shown has R. Eliezer, in parentheses, and the write-up says R. Eliezer, while the English beside it says Rabbi Elazar. The parentheses may mark a doubted reading, so the page does not settle which is right. The same difference stands in segment l55.",
+   "fix": "Make the English and the Hebrew shown agree, or note the doubted reading.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050a-l52].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss differs from Rashi",
+   "quote": "Since some of the partners are still alive, the sin-offering is not left to die.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "חמש חטאות המתות"
+   },
+   "problem": "The gloss gives a reason that is not in the Hebrew. Rashi gives another: the five sin-offerings that die were taught together, and since substitution does not apply to partners none of the five applies to them.",
+   "fix": "Replace the gloss with Rashi's reason or drop it.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-050a-l38].en",
+    "segments[yoma-050a-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss narrows the Hebrew",
+   "quote": "of the second set",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "כולם ימותו"
+   },
+   "problem": "The Hebrew says all of them die. The gloss limits this to the replacements, while Rashi's reason, that the owners have gained atonement, also fits the lost animals found later.",
+   "fix": "all of them shall be left to die",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 215,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether R. Eliezer or R. Elazar is the right reading in lines 42, 50 and 55: the page only shows the name in parentheses.",
+  "The wording of the mishna in Temurah and the passages in Horayot that Rashi cites: not in the packet."
+ ]
+}

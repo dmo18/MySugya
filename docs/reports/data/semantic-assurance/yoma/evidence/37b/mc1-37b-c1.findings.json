@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-37b-c1",
+ "daf": "37b",
+ "pageReading": "Lines 1-4: Abaye (answering a question from the foot of 37a) says: knife handles. Objection: 'he also made bases, grips and handles of vessels and handles of the knives of Yom Kippur of gold'; Rashi: knives and vessels are both listed. Abaye interprets: handles of axes and hatchets (Rashi: axes and sickles).\nLines 4-11: Helene's golden chandelier. Taught: at sunrise sparks came out and all knew the time for Shema had come. Objection: one who recites with the watch and the ma'amad has not fulfilled the obligation, since the watch are early and the ma'amad late. Abaye: for the rest of the people in Jerusalem (Rashi: those who come to the courtyard).\nLines 12-19: She also made a tablet. Inference: one may write a scroll for a child to learn from (Rashi: a dispute in Gittin). Reish Lakish in the name of R. Yannai: with alef-bet (Rashi: initial letters). First objection, 'what is written on the tablet', answered by reading 'like what is written'. Second objection quotes the words on the tablet. The answer opens with 'there' and is left open. Line 20 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this printed line",
+   "quote": "priestly watch - since the priests, upon whom the service falls,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ומגלות: ניצוצות. זהרורית שהחמה זורחת מן המזרח ונטה על פתח"
+   },
+   "problem": "This English translates Rashi line 8, not line 4; the English of lines 4 and 8 has been exchanged, so the learner reads a comment on a different phrase.",
+   "fix": "and sickles. Sparks - a glow, when the sun rises from the east and slants toward the entrance"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this printed line",
+   "quote": "and sickles. Sparks - a glow, when the sun rises from the east and slants toward the entrance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "משמר. שהכהנים שהעבודה מוטלת"
+   },
+   "problem": "This English translates Rashi line 4, not line 8; the English of lines 8 and 4 has been exchanged, so the learner reads a comment on a different phrase.",
+   "fix": "priestly watch - since the priests, upon whom the service falls,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this printed line",
+   "quote": "that begin the words. When he writes - the priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מצותה עם הנץ החמה: שאנשי"
+   },
+   "problem": "This English translates Rashi line 22, not line 7; the English of lines 7 and 22 has been exchanged, so the learner reads a comment on a different phrase.",
+   "fix": "its mitzvah is with sunrise. That the men of the"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this printed line",
+   "quote": "its mitzvah is with sunrise. That the men of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ראשי התיבות: כשהוא כותב. כהן"
+   },
+   "problem": "This English translates Rashi line 7, not line 22; the English of lines 22 and 7 has been exchanged, so the learner reads a comment on a different phrase.",
+   "fix": "that begin the words. When he writes - the priest"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this printed line",
+   "quote": "who writes the scroll in order to give her to drink. Like what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "עבודת התמיד: לשאר עמא. הבאים"
+   },
+   "problem": "This English translates Rashi line 23, not line 17; the English of lines 17 and 23 has been exchanged, so the learner reads a comment on a different phrase.",
+   "fix": "the service of the daily offering. For the rest of the people - those who come"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this printed line",
+   "quote": "the service of the daily offering. For the rest of the people - those who come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הכותב את המגילה להשקותה: כמה"
+   },
+   "problem": "This English translates Rashi line 17, not line 23; the English of lines 23 and 17 has been exchanged, so the learner reads a comment on a different phrase.",
+   "fix": "who writes the scroll in order to give her to drink. Like what"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states these as the handles of axes and sickles.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ידות הקרדומות ומגלות"
+   },
+   "problem": "'Axes and sickles' is Rashi's explanation; the Gemara says only בקתתא דנרגי וחציני.",
+   "fix": "Rashi explains these as the handles of axes and sickles."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אמר אביי לשאר עמא דבירושלים"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any ruling; the unit ends with Abaye's answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Abaye explains the sparks as a sign for the rest of the people in Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אמר אביי לשאר עמא דבירושלים"
+   },
+   "problem": "Abaye only explains for whom the sparks were a sign. The lines state no halachic ruling and never say the halacha follows him.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three teachings are raised in objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     17
+    ],
+    "quote": "מיתיבי כשהוא כותב רואה וכותב"
+   },
+   "problem": "The page has two objections (מיתיבי on line 14 and again on line 17), not three; the topic's other fields also count two.",
+   "fix": "two teachings are raised in objection"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שמעת מינה כותבין מגילה לתינוק להתלמד בה"
+   },
+   "problem": "Nothing on the page speaks of later practice; Rashi says the matter is a dispute in Gittin.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states it as the initial letters of the words.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אותיות של ראשי התיבות"
+   },
+   "problem": "The Gemara says only באלף בית; that this means the initial letters of the words is Rashi's explanation, as the other fields say.",
+   "fix": "Rashi explains it as the initial letters of the words."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara infers from the tablet that one may write a scroll for a child to learn from.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ופלוגתא היא במסכת גיטין"
+   },
+   "problem": "The page never says the halacha follows this. Rashi says it is a dispute, and learning.resolution says the topic is unresolved on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 107,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Statements about 38a and the target topics of related links on 37a and 38a were checked only against the context lines in the packet.",
+  "The Hebrew letters were not checked against a printed Vilna page."
+ ]
+}

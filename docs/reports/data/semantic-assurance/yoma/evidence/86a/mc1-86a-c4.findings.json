@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-86a-c4",
+ "daf": "86a",
+ "pageReading": "Lines 1-4: 'except lo tisa' answered as lo tisa and all like it; R. Yehuda (below lo tisa repentance atones, above it suspends and Yom Kippur atones) gets the same answer. Lines 5-8: a source on venakeh said at Horeb: God does not clear His name but clears others liable for lavin; answered at 8-12 as a tannaitic dispute via a baraita (aseh and lav hanitak atoned by repentance; karet, court death and full lav suspended until Yom Kippur). Lines 12-17: source of Horeb, R. Elazar: clears penitents, not the impenitent. Lines 17-31: R. Matya b. Charash asks R. Elazar b. Azarya in Rome about four divisions; answer three with repentance in each: aseh, lav, karet/death (suffering), chilul Hashem (death). Lines 31-47: what is chilul Hashem: Rav (butcher), Abaye limits, Ravina Mata Mechasya, Abaye with two partners, R. Yochanan, Yitzchak of R. Yannai, R. Nachman b. Yitzchak, Abaye's baraita with good and bad talmid. Lines 47-53: R. Chama b. Chanina healing; his contradiction (love/fear); Rav Yehuda (love or fear/suffering); R. Levi Throne of Glory. Line 54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "does clear the others exempt for prohibitions",
+   "problem": "The Hebrew says those LIABLE for other prohibitions (חייבי לאוין); 'exempt' reverses it.",
+   "fix": "does clear the others liable for prohibitions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אבל מנקה שאר חייבי לאוין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah says 'He will not clear'",
+   "problem": "'He will not clear' is brought as a verse (ת\"ל), not from a Mishnah.",
+   "fix": "the verse says 'He will not clear'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ת\"ל לא ינקה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says any view became accepted practice; the Gemara leaves it as a dispute of tannaim.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "תנאי היא דתניא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar ben Azarya asked R. Matya ben Charash in Rome",
+   "problem": "The two sages are exchanged throughout the topic: R. Matya ben Charash asked, and R. Elazar ben Azarya answered 'three' and gave the cases. The page summary and glossary have it correctly, so the screen contradicts itself.",
+   "fix": "R. Matya ben Charash asks; R. Elazar ben Azarya answers and gives the cases, in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שאל ר' מתיא בן חרש את ר' אלעזר בן עזריה ברומי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three partners",
+   "problem": "The Hebrew says TWO partners (תרי), with one zuz to each; the topic says three partners, 'the three' brought together, and also 'three learned people' for the baraita, which contrasts two.",
+   "fix": "two partners; the two brought together; the baraita's two learned people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "מתרי שותפי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi says Mishnah)",
+   "quote": "'repeat' is baraita",
+   "problem": "Rashi explains ושונה as Mishnah, not baraita.",
+   "fix": "Rashi: 'read' is Scripture and 'repeat' is Mishnah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "ושונה. משנה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is a list of illustrations; no line states a halachic ruling, and the write-up's own resolution says the Gemara does not choose between them.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רבי יוחנן אמר כגון אנא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "the stringent mechanism applies to the lenient sin",
+   "problem": "Rashi says the light (mechanism) goes to the light sin (הקל לקלה); the English reverses it.",
+   "fix": "the lenient mechanism applies to the lenient sin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "הקל לקלה והחמור לחמורה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines",
+   "quote": "'here, through suffering' - who did not return until",
+   "problem": "The English of Rashi 20 and Rashi 63 is exchanged: line 20 quotes Isaiah 'atoned until you die; we learn there is', line 63 says 'here through suffering, who did not return until'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "יכופר העון עד תמותון למדנו שיש"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines",
+   "quote": "repentance, it is accounted for you as though",
+   "problem": "The English of Rashi 30 and Rashi 53 is exchanged: line 30 is 'his partner know that I gave it to him, and there is desecration', line 53 is 'repentance, it is accounted for you as though'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "ידע חבירו שנתתיו לו ויש כאן חילול"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l05].en"
+   ],
+   "severity": "S2",
+   "rule": "Wrong verse number (method step 6)",
+   "quote": "(Exodus 20:6)",
+   "problem": "'Will not absolve' (לא ינקה) is in Exodus 20:7, as the same page's first segment cites it, not 20:6. The same sentence also reads 'the verses states'.",
+   "fix": "(Exodus 20:7); 'the verse states'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ת\"ל לא ינקה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Horeb: 'His name', but not the others.",
+   "problem": "The verbless phrase does not say what happens to whom and can be read either way.",
+   "fix": "Horeb: 'His name' is not cleared, but the others are.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-086a-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "to see whether he received his change",
+   "problem": "The Hebrew says only that he made the accounting; Rashi says they then give him meat against what they took, not change.",
+   "fix": "Drop the gloss or follow Rashi.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 271,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse numbering was judged from the page's own citation and standard knowledge of Exodus 20, without an outside text."
+ ]
+}

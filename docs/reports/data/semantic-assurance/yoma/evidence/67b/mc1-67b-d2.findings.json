@@ -1,0 +1,763 @@
+{
+ "reviewId": "mc1-67b-d2",
+ "daf": "67b",
+ "pageReading": "Lines 1-2: end of the dispute on benefit from the dead goat's limbs: permitted (from 'bamidbar'), prohibited (from 'gezeira'). Lines 2-5: the prohibiting view uses the three 'wilderness' words to include Nov, Givon, Shiloh and the Temple. Lines 5-10: the other uses 'gezeira' for cut cliff, limb-severing, and a decree not to be questioned. Lines 10-12: Rava favours permitted. Lines 12-17: baraitot: Azazel is hard, in wilderness, at a cliff; hardest mountain; school of R. Yishmael: atones for Uzza and Azael. Lines 17-25: baraita on ordinances versus statutes the Satan challenges, including the goat. Lines 26-35: when the sender renders garments impure: baraita, R. Yehuda, R. Yosei, R. Shimon. Lines 35-40: Mishnah on bull and goat: tear, portions to tray and altar, braid, take out; impurity from the courtyard wall, R. Shimon from the fire. Lines 41-47: Gemara: 'to burn them'; R. Yohanan like a braid; skin on flesh; Rabbi's verbal analogy, cut off at 'just as'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "that is a service vessel",
+   "problem": "The English of Rashi 1 and Rashi 42 is exchanged: entry 1 (in the wilderness) reads about a service vessel, and entry 42 (service vessel) reads about 'as it is written: in the wilderness'.",
+   "fix": "Entry 1: 'As it is written: in the wilderness': 'and he shall send the goat in the wilderness' (Lev. 16), and the extra verse. Entry 42: of a service vessel; 'and he burned them', as it is written (Lev.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דכתיב במדבר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else (P7)",
+   "quote": "their sacrificial portions, as taught in the Gemara",
+   "problem": "The English of Rashi 16 and Rashi 52 is exchanged.",
+   "fix": "Entry 16: Naamah the sister of Tubal-Cain, and of them it is said. Entry 52: their sacrificial portions, as taught in the Gemara, that he takes them out.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "נעמה אחות תובל קין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en",
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "From when do they render",
+   "problem": "Rashi says the garments are rendered impure; the English says 'render garments pure'.",
+   "fix": "From when do they render garments impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "מאימתי מטמאים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[35].links",
+    "rashi[36].links",
+    "rashi[37].links",
+    "rashi[38].links",
+    "rashi[39].links",
+    "rashi[40].links",
+    "rashi[41].links",
+    "rashi[42].links",
+    "rashi[43].links",
+    "rashi[44].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi line shown under a Gemara line it does not explain",
+   "quote": "",
+   "problem": "Rashi 35 to 44 comment on the Mishnah (he came to the bull and goat, the portions, the tray) but are shown under Rabbi Shimon's baraita segment l31; the Mishnah segment l35 has no Rashi.",
+   "fix": "Link to yoma-067b-l35.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "בא לו אצל פר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented dispute",
+   "quote": "tannaitic dispute on whether the goat fell face-first or backward",
+   "problem": "No dispute about how the goat fell is on the page; the dispute is from what point the man who sends the goat renders his garments impure.",
+   "fix": "a tannaitic dispute on when the man sending the goat renders his garments impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אימתי מטמא בגדים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation of the derivation",
+   "quote": "three wilderness requirements from the triple midbar repetition",
+   "problem": "The triple wilderness expression includes Nov, Givon, Shiloh and the eternal Temple; it does not set three requirements.",
+   "fix": "the triple 'wilderness' includes Nov, Givon, Shiloh and the Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "המדברה במדבר לרבות נוב וגבעון שילה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; wrong chapter",
+   "quote": "Mishnah Ch. 7",
+   "problem": "This Mishnah is the continuation of chapter 6 (mid-sequence), not the opening of chapter 7.",
+   "fix": "a Mishnah on the bull and goat that are burned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בא לו אצל פר ושעיר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].display.title",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range; P3",
+   "quote": "Azazel etymology",
+   "problem": "Topic lines 1-11 are about whether the goat's limbs are permitted for benefit and the uses of 'midbar' and 'gezeira'. The etymology of Azazel, Uzza and Azael, and the Satan/chok passage are on lines 12-25. The topic never states its own dispute or Rava's ruling.",
+   "fix": "Rewrite the topic about the permitted/prohibited dispute, the two baraitot and Rava's ruling that the limbs are permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מעשה עוזא ועזאל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "the Satan cannot refute",
+   "problem": "The baraita says the statutes are exactly what the Satan does challenge; the write-up says the Satan challenges rational laws and cannot argue against a chok.",
+   "fix": "The statutes are matters the Satan challenges; therefore the verse says 'I am the Lord': you have no right to question them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "דברים שהשטן משיב עליהן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "the label is itself a protective move",
+   "problem": "The page gives no theory that the label chok is a protective or immunizing move.",
+   "fix": "God decreed it and one has no right to question it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ואין לך רשות להרהר בהן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "looks like the surrounding nations' practices",
+   "problem": "The page raises no comparison with other nations' practices, idolatry or paganism, only that the act might seem empty.",
+   "fix": "One might say it is a meaningless act.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שמא תאמר מעשה תהו הוא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[0].sourceRefs",
+    "sugyot[0].argumentFlow[1].sourceRefs",
+    "sugyot[0].argumentFlow[2].sourceRefs",
+    "sugyot[0].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link on the wrong line (P2)",
+   "quote": "",
+   "problem": "Step 1 links line 1 (the Azazel meaning is on lines 12-16), step 2 links line 2 (the cliff text is on lines 6-8), step 3 links line 5 (the meaningless-act question is on lines 8-9), step 4 links line 8 (the Satan text is on lines 21-25).",
+   "fix": "Link each step to the lines that hold its words.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "גזירה אין גזירה אלא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "problem": "These statements are baraitot (the last from the school of Rabbi Yishmael), not the anonymous Gemara.",
+   "fix": "baraita; school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "תנא דבי ר' ישמעאל"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated derivation",
+   "quote": "wilderness",
+   "problem": "The page does not derive desolate, ownerless or actual-wilderness requirements from the three expressions; they include Nov, Givon, Shiloh and the Temple. Lines 12-25 instead teach Azazel is hard, in the wilderness, at a cliff, atones for Uzza and Azael, and is a statute.",
+   "fix": "Rewrite the topic from lines 12-25.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לרבות נוב וגבעון שילה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].finalRuling",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "problem": "There are three wilderness expressions, not four forms or four repetitions, and no four requirements (the lists given name only three).",
+   "fix": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "המדברה המדברה במדבר"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later authority",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שיהא עז וקשה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs",
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link on the wrong line",
+   "quote": "",
+   "problem": "The wilderness expressions are on lines 3-4; the steps link lines 12, 16, 1 and 20 (Uzza, the permitted dispute, the statutes).",
+   "fix": "Link to yoma-067b-l02, in the topic that owns it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "המדברה במדבר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].finalRuling",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented dispute and speakers",
+   "quote": "face-first",
+   "problem": "No dispute on whether the goat fell backward or face-first, and no Ben Azzai or Tanna Kamma, is on the page. The dispute of Rabbi Yehuda, Rabbi Yosei and Rabbi Shimon is about when the garments become impure.",
+   "fix": "Rabbi Yehuda: from when he leaves the wall of Jerusalem; Rabbi Yosei: when he reaches the cliff; Rabbi Shimon: when he throws it headlong.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ר' שמעון אומר"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 question changed",
+   "quote": "The service is complete with the act",
+   "problem": "The page does not ask what the operative act of the service is or say it is complete at dispatch; it asks from what point the sender's garments become impure.",
+   "fix": "The topic is when the man who sends the goat renders his garments impure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "תלמוד לומר והמשלח"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "doubt is always treated stringently",
+   "problem": "No rule about doubts is on the page.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "המשלח מטמא בגדים"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added verse",
+   "quote": "to utter wilderness",
+   "problem": "No such verse or inference about a journey of no return is on the page.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "עד שהגיע לצוק"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The words about throwing it headlong are Rabbi Shimon's, about when the garments become impure.",
+   "fix": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "זורקו בבת ראש ומטמא"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "ritually pure",
+   "problem": "The Mishnah asks when the garments become impure, not pure.",
+   "fix": "ritually impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מטמאין בגדים"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong object",
+   "quote": "placed them on a tray, and sent them to be burned outside Jerusalem",
+   "problem": "The sacrificial parts placed on the tray are burned on the altar; it is the bull and goat carcasses that go outside to be burned.",
+   "fix": "placed the parts on a tray to burn on the altar; the carcasses were taken out to be burned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "נתנן במגיס והקטירן"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong object",
+   "quote": "Bull and goat on a service tray",
+   "problem": "Only the sacrificial portions go on the tray, not the bull and goat.",
+   "fix": "The portions of the bull and goat on a tray",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "נתנן במגיס"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita",
+   "problem": "This step is the Mishnah, not a baraita.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "מתני' בא לו אצל פר"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "problem": "The rule about when the garments become impure is in the Mishnah.",
+   "fix": "Mishnah (first opinion)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ומאימתי מטמאין בגדים"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 one side of a dispute as decided (P3)",
+   "quote": "leave",
+   "problem": "Only the first opinion is given; Rabbi Shimon says the garments become impure when the fire takes hold of most of them.",
+   "fix": "Add that this is the first opinion and that Rabbi Shimon disagrees.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "משיצית האור ברובן"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].finalRuling",
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the Azazel",
+   "problem": "The Mishnah and Rashi place this after the goat was handed to the man who leads it, not after it was dispatched at the cliff or the goat service was complete.",
+   "fix": "after he handed the goat to the man who leads it away",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בא לו אצל פר ושעיר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F30",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong Vilna line",
+   "quote": "",
+   "problem": "The braiding and carrying out are on lines 37-38; the link is to line 41, the Gemara's question about burning.",
+   "fix": "yoma-067b-l37, line 37",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "במקלעות והוציאן לבית השריפה"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 right line, neighbouring segment",
+   "quote": "",
+   "problem": "The tray words are in segment l35; the link names segment l37.",
+   "fix": "yoma-067b-l35, line 36"
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S2 layer, Rashi detail under Mishnah label",
+   "quote": "outside Jerusalem in a braided formation on poles",
+   "problem": "Outside Jerusalem and the poles come from Rashi, but the step is labelled Mishnah.",
+   "fix": "Mark those details as Rashi's."
+  },
+  {
+   "id": "F33",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[14].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 partial link",
+   "quote": "",
+   "problem": "Rashi 14 opens with the comment on 'gezeira' of line 14 (segment l12) but shows only under l16.",
+   "fix": "Add l12."
+  },
+  {
+   "id": "F34",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange",
+    "sugyot[3].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "",
+   "problem": "Topic 2 ends at line 24 although its statutes passage ends on line 25; topic 4 ends at line 45 although its last segment runs to line 46.",
+   "fix": "End at 25 and 46."
+  },
+  {
+   "id": "F35",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-067b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "and the nations of the world",
+   "problem": "The Hebrew names only the Satan.",
+   "fix": "Satan challenges"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse numbers checked from memory only; no external text consulted.",
+  "The printed chapter number of the Mishnah is not shown in the packet."
+ ]
+}

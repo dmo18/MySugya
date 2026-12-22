@@ -1,0 +1,870 @@
+{
+ "reviewId": "mc1-84b-d2",
+ "daf": "84b",
+ "pageReading": "Lines 1-9: baraita of Rabba bar Shmuel (craving pregnant woman, mad-dog bite, mouth pain on Shabbat; R. Elazar b. R. Yosei for R. Matya b. Charash); Sages: in this and no other; the Gemara shows 'this' is the medicine. 9-14: Rav Ashi proves the same from the Mishnah's arrangement. 14-17: why add that doubtful danger overrides Shabbat? Rav Yehuda in Rav's name: even a doubt about another Shabbat. 17-19: eight-day treatment beginning on Shabbat, do not wait to spare two Shabbatot. 19-24: baraita on heating water, act at once; acts not done by gentiles or Samaritans but by great Israelites; not on the word of women or Samaritans, but they combine with another view. 24-32: baraita: save a life without court permission: sea, pit, locked door, fire. 32-34: Gemara why each is needed. 34-35: fire clause teaches even for another courtyard. 35-41: Rav Yosef/Rav Yehuda/Shmuel: majority not followed in saving life; only meaningful where they moved to another courtyard. 41-43: challenge from R. Yochanan, answered: all moved vs some moved. 43-45: challenge from the foundling mishnah with Rav's limitation (to sustain, not lineage); left open. 46: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].topicTags",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].prerequisiteKnowledge"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling; wrong subject",
+   "quote": "medicine placed inside the mouth, not swallowed - not eating",
+   "problem": "The page has no rule about not swallowing, no eating prohibition and no minimizing of violation. The medicine is for Shabbat, and topic 1 is about doubtful danger overriding even another Shabbat.",
+   "fix": "Rewrite topic 1 around: doubtful danger to life overrides Shabbat, even a doubt about a later Shabbat (eight-day treatment), act at once; remove Yom Kippur and swallowing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ספק שבת אחרת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Shabbatot",
+   "problem": "The Hebrew says two Shabbatot.",
+   "fix": "two Shabbatot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "עליה תרי שבתא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].finalRuling",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 merges two separate rules",
+   "quote": "not delegated to gentiles, women, or Samaritans",
+   "problem": "Who performs the acts (not gentiles or Samaritans) and whose word is relied on (not women or Samaritans) are separate rules. Women are not barred from performing, gentiles are not named in the reliance rule, no reason is given for using great Israelites, and these are acts, not decisions.",
+   "fix": "Acts are not done through gentiles or Samaritans but through great Israelites; separately, one does not act on the word of women or Samaritans alone, though their view combines with another.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "ולא ע\"י כותיים אלא ע\"י גדולי ישראל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer label",
+   "quote": "Gemara",
+   "problem": "Both steps are the baraita opened by תניא נמי הכי, not the Gemara's own voice.",
+   "fix": "Baraita",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label",
+   "quote": "Gemara",
+   "problem": "The answer is Rav Yehuda in the name of Rav.",
+   "fix": "Rav Yehuda in the name of Rav",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four cases",
+   "problem": "The baraita on this page has three cases: pregnant woman, mad-dog bite, mouth pain.",
+   "fix": "Baraita listing three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ומי שנשכו כלב שוטה מאכילין אותו מחצר כבד שלו והחושש בפיו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "all four of Rabbi Matya ben Charash's rulings",
+   "problem": "This page attributes three cases to Rabbi Matya in the baraita; four is not shown.",
+   "fix": "The Rabbis reject all of Rabbi Matya ben Charash's rulings.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "בזו ולא באחרת"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source of proof",
+   "quote": "the baraita's wording proves it",
+   "problem": "Rav Ashi argues from the Mishnah (מתניתין נמי דיקא), not from the baraita.",
+   "fix": "Rav Ashi: the Mishnah's wording proves it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב אשי אמר מתני' נמי דיקא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 screen contradicts itself on speaker",
+   "quote": "Gemara",
+   "problem": "The step is Rav Ashi's statement and the label and text say so.",
+   "fix": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "רב אשי אמר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "tzefardea is a genuinely life-threatening condition",
+   "problem": "Nothing on this page mentions tzefardea or evidence that it is life threatening.",
+   "fix": "How does Rav Ashi show from the Mishnah that the Rabbis do not dispute the mouth-medicine ruling?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ולא פליגי רבנן עליה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Between the Mishnah's version, where the Rabbis limit their agreement to 'this case and no other,'",
+   "problem": "\"In this case and no other\" is in the baraita, not the Mishnah.",
+   "fix": "Between the baraita, where the Rabbis say 'in this case and no other,' and the Mishnah...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וחכמים אומרים בזו ולא באחרת"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason, rests on previous amud",
+   "quote": "ineffective",
+   "problem": "This page gives no reason for the Rabbis' rejection and never says they regard the liver as ineffective; that rests on 84a.",
+   "fix": "Drop the reason; say only that the Rabbis concede the medicine and no other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וחכמים אומרים בזו ולא באחרת"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five",
+   "problem": "The baraita has four cases (sea, pit, locked door, fire). The other courtyard is the Gemara's explanation of the fire case, not a fifth case.",
+   "fix": "four rescue cases (sea, pit, locked door, fire)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "ראה שננעלה דלת בפני תינוק"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page says nothing about the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "מפקחין פקוח נפש בשבת"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong source and day",
+   "quote": "What does the Tosefta teach about performing life-preserving activities on Yom Kippur?",
+   "problem": "The source is a baraita about Shabbat, not a Tosefta about Yom Kippur.",
+   "fix": "What does the baraita teach about saving a life on Shabbat?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ת\"ר מפקחין פקוח נפש בשבת"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "baraita",
+   "problem": "The explanation of why each case is necessary (וצריכא) is the Gemara's, not the baraita's.",
+   "fix": "The Gemara explains why each case is necessary.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "וצריכא דאי אשמועינן ים"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "problem": "The necessity argument and the למה לי question with its answer are the Gemara speaking.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "וצריכא דאי אשמועינן ים"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the purpose of the fire rule",
+   "quote": "incidental non-lifesaving purpose such as catching fish or protecting an adjacent courtyard",
+   "problem": "Acting for another courtyard is not incidental: it is itself the life saving (Rashi: lives in the other courtyard), taught by the Gemara as permitted.",
+   "fix": "even when it also catches fish; and even when the fire endangers those in another courtyard.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ונפשות בחצר אחרת"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "delay to obtain permission is itself a failing",
+   "problem": "The page says only that one need not take permission and that the quick one is praiseworthy.",
+   "fix": "Delete the clause.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "ואין צריך ליטול רשות מב\"ד"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong segment",
+   "quote": "yoma-084b-l29",
+   "problem": "The sea and pit cases are in segment l24 (lines 25-29); l29 is the door and fire.",
+   "fix": "yoma-084b-l24, line 25",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "תינוק שנפל לים פורש מצודה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong line and segment",
+   "quote": "yoma-084b-l32",
+   "problem": "The door and fire cases are in segment l29 (lines 29-32); l32 is the necessity argument.",
+   "fix": "yoma-084b-l29, line 29",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "ראה שננעלה דלת בפני תינוק"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page rules doubtful danger leniently, and states no general rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ספק נפשות להקל"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].topicTags",
+    "sugyot[3].prerequisiteKnowledge"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong subject",
+   "quote": "YK",
+   "problem": "Shmuel's rule is about clearing debris (pikuach nefesh and not following the majority), not about Yom Kippur or when to violate the fast.",
+   "fix": "Rulings on saving a life: the majority is not followed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "דלא הלכו בפקוח נפש אחר הרוב"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "The chain of attribution signals that these rulings carry special authority",
+   "problem": "The page draws no significance from the chain of names; this is invented.",
+   "fix": "Teach the content: in saving a life the majority is not followed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יוסף אמר רב יהודה אמר"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "problem": "Rav Yosef only reports Shmuel's rule. The case analysis, the challenge from Rabbi Yochanan and the challenge from the foundling are the Gemara.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "איני והאמר ר' אסי"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 changes the case",
+   "quote": "nine Jews and one gentile are buried",
+   "problem": "The group is not buried; the case is a group among whom the debris falls on one person.",
+   "fix": "If there are nine Jews and one gentile and debris fell on one of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "תשעה ישראל וכותי אחד בינייהו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 individual/communal reversed",
+   "quote": "an communal separated",
+   "problem": "The case is about a person separating, not a communal one.",
+   "fix": "Where people separated from a gentile-majority group",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דפרוש לחצר אחרת"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the conclusion",
+   "quote": "someone who left a gentile-majority group for another courtyard",
+   "problem": "The Gemara's answer is that one clears only when all of them left; when only some left (which covers a lone person leaving) one does not clear. The finalRuling says to clear for a lone leaver and then says the whole group must have moved.",
+   "fix": "Debris is cleared in the other courtyard when the whole group moved there; if only some left, it is not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "כולהו הא דפרוש מקצתייהו"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction; undecided presented as decided",
+   "quote": "not for overriding danger to life",
+   "problem": "Rav says the majority rule for the foundling is exactly for keeping him alive (להחיותו), not for lineage, so majority does bear on saving life here. The amud ends on that challenge; Rav gives no reconciliation with Shmuel.",
+   "fix": "Rav: the mishnah was taught only for sustaining him, not for lineage. This challenges Shmuel; the amud ends before an answer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "לא שנו אלא להחיותו אבל לייחסו לא"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved challenge",
+   "quote": "majority still governs a found child's status for sustenance",
+   "problem": "The last challenge to Shmuel is unanswered on this amud, so no bottom line should be given.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ומי אמר שמואל הכי והתנן"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "And did Rabbi Matya state the case of a pregnant woman who smelled as an unqualified",
+   "problem": "Rashi asks: is it Rabbi Matya who teaches the pregnant-woman case? It is an anonymous (undisputed) teaching. The English says he did state it, as an unqualified ruling.",
+   "fix": "And did Rabbi Matya teach the case of the pregnant woman? It is an anonymous",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ר' מתיא קתני לה סתמא היא"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "'even though he traps fish' - along with all these,",
+   "problem": "The Hebrew says: this one, but even where the doubt is not about this Shabbat.",
+   "fix": "this [Shabbat], but even where the doubt is not about this Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "זו אלא אפילו אין הספק לשבת זו"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "but even where there is no doubt at all regarding this Shabbat,",
+   "problem": "The Hebrew is the lemma 'even though he traps fish' followed by 'with it all these'.",
+   "fix": "'even though he traps fish' - along with it, all these",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ואע\"ג דצייד כוורי"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "and there the rockslide fell on the one who separated. For in every",
+   "problem": "The Hebrew says: does he teach here? He already taught \"and one who is quick\".",
+   "fix": "did it need to teach this here, since it already taught, and one who is quick",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "דתני הכא הא תני ליה והזריז"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text",
+   "quote": "did it need to teach this here, since it already taught, and 'one who is quick'",
+   "problem": "The Hebrew says: and there debris fell on the one; for in every.",
+   "fix": "and there debris fell on one of them; for in every",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "ושם נפלה על האחד מפולת דבכל"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted/forbidden reversed",
+   "quote": "a convert is permitted to the priesthood",
+   "problem": "Rashi says a convert woman is forbidden to the priesthood.",
+   "fix": "a convert is forbidden to the priesthood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "וגיורת אסורה לכהונה"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "even though the majority of Israel is an improvement in matters of lineage",
+   "problem": "Rashi says: even though most are Israelites, they set a higher standard for lineage, requiring two majorities.",
+   "fix": "and even though most are Israelites, they made a higher standard in lineage, requiring two majorities",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "ואע\"ג דרוב ישראל מעלה עשו ביוחסין"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 added word",
+   "quote": "cut off fuel",
+   "problem": "Rashi describes a barrier of water-filled vessels; no fuel is mentioned.",
+   "fix": "'and they interpose against the fire' - with vessels of",
+   "doubt": true
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "Their words stand",
+   "problem": "קיימי אסם means they are referring to the medicine.",
+   "fix": "they are referring [to the medicine]"
+  },
+  {
+   "id": "F40",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 shared line",
+   "quote": "yoma-084b-l38",
+   "problem": "The nine-Jews and half-half cases are segment l35 (lines 36-38).",
+   "fix": "yoma-084b-l35"
+  },
+  {
+   "id": "F41",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-084b-l41].en"
+   ],
+   "severity": "S2",
+   "rule": "P10 gloss contradicts Rashi",
+   "quote": "Consequently, the principle of being in a fixed location still applies",
+   "problem": "Rashi explains the clearing by the Israelite having been established in the courtyard, even though they were moving.",
+   "fix": "Since a Jew was established among them, the majority is not followed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "ואיתחזק ישראל בהאי חצר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F42",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "P10 gloss contradicts Rashi",
+   "quote": "the fixed-location principle applies",
+   "problem": "Rashi bases the clearing on the Israelite having been established in the courtyard, though they were moving.",
+   "fix": "so a Jew is established among them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "ואיתחזק ישראל בהאי חצר"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Meaning of the vernacular gloss in Rashi 20 and of the Kiddushin sign terms in Rashi 62 cannot be verified from the packet."
+ ]
+}

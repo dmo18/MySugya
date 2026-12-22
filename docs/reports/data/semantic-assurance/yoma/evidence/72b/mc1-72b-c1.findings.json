@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-72b-c1",
+ "daf": "72b",
+ "pageReading": "Lines 1-2: end of R. Chama bar Chanina's statement from 72a: without the priestly garments no remnant of Israel would be left. 2-5: R. Shmuel bar Nachmani, school of R. Shimon: garments cut from the loom in finished form with something left over; Reish Lakish: needlework. 6-7: objection from a baraita: weaver's work, not needlework. 8-11: Abaye: only for the sleeve, with a baraita. 11-13: Rachava in the name of Rav Yehuda: three arks, wood nine, inner gold eight, outer ten and a bit. 14-16: baraita has eleven and a bit; the Gemara answers by two views on the thickness; the bit is a crown (anonymous Gemara). 16-21: R. Yochanan: three crowns, altar (Aaron), table (David), ark (still there), and it is not lesser. 21-22: R. Yochanan, zar/zeir. 23-26: R. Yochanan, townspeople do the scholar's work. 26-28: Rava, inside like outside. 28-30: Abaye or Rabba bar Ulla: loathsome. 30-34: R. Shmuel bar Nachmani in the name of R. Yonatan: Torah without fear of Heaven. 34-36: R. Yannai: gate without courtyard. 36-37: Rava: do not inherit two Gehennas. 37-41: R. Yehoshua ben Levi: potion of life or death, and Rava's like saying. 41-43: R. Yonatan: gladdens or refines; Reish Lakish: from the verse itself. 44-45: R. Chanina: fear of the Lord is pure, marries and then learns. 45: R. Chiyya bar Abba: faithful to testify. 46: R. Elazar: embroider where they design. 46-47: in the name of R. Nechemya: needlework one face, weaving two faces. 47-49: Mishnah heading; Rav Dimi: the priest anointed for war serves in the High Priest's garments, from Exodus 29:29. 49-50: Rav Adda bar Ahava, or unnamed, objects from a baraita about that priest's son; cut off. 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לא נצרכה אלא לבית יד שלהם"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling; the lines hold only Abaye's answer.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "ומאי משהו זיר א\"ר יוחנן"
+   },
+   "problem": "The question and answer \"what is the bit? a crown\" are the anonymous Gemara's. R. Yochanan starts speaking only afterward, with \"there are three crowns\".",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi given as Gemara)",
+   "quote": "The Gemara states this of the gold base.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "יש בעובי שולי הזהב טפח"
+   },
+   "problem": "The Gemara says only \"its thickness\"; that this is the thickness of the gold base is Rashi's explanation, as other fields of this topic say.",
+   "fix": "Rashi explains this of the gold base."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[14].label",
+    "sugyot[2].argumentFlow[14].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].misconceptions[2].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[2].answer",
+    "sugyot[2].quizSeeds[3].answer",
+    "sugyot[2].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three faces",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "שני פרצופות"
+   },
+   "problem": "Throughout this topic \"two\" is given as \"three\". The Hebrew has two Gehennas (תרתי גיהנם), two faces (שני פרצופות; Rashi: two sides with two designs), two outcomes (merits / does not merit), two contrasted verses, one word written one way and read another, and two kinds of work.",
+   "fix": "Read \"two\" in place of \"three\" in every listed field: two kinds of work, two Gehennas, two ways, two sides, two outcomes, two verses, two faces."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The fear of the Lord is impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "יראת ה' טהורה עומדת לעד"
+   },
+   "problem": "The verse says the fear of the Lord is pure (tehorah); the text says the opposite.",
+   "fix": "'The fear of the Lord is pure, it stands forever'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On these lines R. Yochanan, R. Yehoshua ben Levi, R. Yonatan and Reish Lakish each describe two outcomes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "זכה נעשית לו סם חיים לא זכה נעשית לו סם מיתה"
+   },
+   "problem": "These are aggadic readings of verses. No line states a halacha or that the halacha follows anyone.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "when Rav Adda bar Ahava came he said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "כי אתא רב דימי אמר בגדים שכהן גדול משמש בהן"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Dimi came and said that the priest anointed for war serves in the High Priest's garments; Rav Adda bar Ahava raised the objection (line 49, מתיב רב אדא בר אהבה). The page summary and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Rav Dimi makes the statement and derives it from the verse; Rav Adda bar Ahava, and some say without a name, raises the objection."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[100].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English does not translate its Hebrew line",
+   "quote": "Catchword: 'The verse teaches' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שרד: מאי היא. אותו שיור"
+   },
+   "problem": "The English of Rashi 7 and Rashi 100 is exchanged: each shows the translation of the other line, so neither says what its own Hebrew says.",
+   "fix": "Rashi 7: \"'serad' (remnant). 'What is it' - that remnant. 'These are\" Rashi 100: \"Catchword: 'The verse teaches' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English does not translate its Hebrew line",
+   "quote": "and toiling over Torah in this world, and yet not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "זהב וחזר ונתן של זהב שני בתוך של"
+   },
+   "problem": "The English of Rashi 12 and Rashi 57 is exchanged: each shows the translation of the other line, so neither says what its own Hebrew says.",
+   "fix": "Rashi 12: \"gold one, then placed a second gold one inside the\" Rashi 57: \"and toiling over Torah in this world, and yet not\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English does not translate its Hebrew line",
+   "quote": "while in your lifetime you had no enjoyment in your world either.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "על משה ואח\"כ הטילו על הציבור"
+   },
+   "problem": "The English of Rashi 52 and Rashi 59 is exchanged: each shows the translation of the other line, so neither says what its own Hebrew says.",
+   "fix": "Rashi 52: \"upon Moses, and afterward placed it upon the community; and even though the verses are not written in this order,\" Rashi 59: \"while in your lifetime you had no enjoyment in your world either.\""
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-072b-l45].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss that contradicts Rashi",
+   "quote": "about those who study it</b> and those who do not.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "להעיד בלומדיה. מי קיים ומי לא קיים"
+   },
+   "problem": "The Hebrew says the Torah testifies about those who learn it. Rashi explains the testimony as who among them fulfilled it and who did not. The gloss turns this into testimony about people who do not study.",
+   "fix": "\"about those who study it\", [who fulfilled it and who did not]."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker label fits loosely",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "באלו נשאלין באורים ותומים"
+   },
+   "problem": "The words \"In these one is consulted\" are the Mishnah's words quoted as a heading, as the English shown beside them says; the label \"Gemara\" does not show this.",
+   "fix": "Mishnah (quoted by the Gemara)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 (line inside the right segment)",
+   "quote": "which is woven by itself and attached to the garment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בפני עצמה ונדבקת עם הבגד"
+   },
+   "problem": "The answer rests partly on line 10 (\"by itself and attached to the garment\"), but the links stop at line 9. The segment is the right one.",
+   "fix": "Add a link to yoma-072b-l06, line 10."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 324,
+  "rashiLinesChecked": 100,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Hebrew letters were not compared with a printed Vilna page.",
+  "Verse references were checked from memory of the verses, not against a text, because only the folder could be opened."
+ ]
+}
