@@ -31,7 +31,7 @@ LEARN_DIR = ROOT / "assets" / "learning" / "kiddushin"
 DATA_JS = ROOT / "learning_data.js"
 ALLOWLIST = Path(__file__).parent / "allowlists" / "rashi_links_allowlist.json"
 
-GEMARA_ID_RE = re.compile(r'id:\s*"(kiddushin-[0-9]+[ab]-l[0-9]+[a-z]?)"')
+GEMARA_ID_RE = re.compile(r'id:\s*"(kiddushin-[0-9]+[ab]-l[0-9]+[ab]?)"')
 DAF_BLOCK_RE = re.compile(r'// KIDDUSHIN (\S+)')
 
 
