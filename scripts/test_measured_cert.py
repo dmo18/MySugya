@@ -1131,6 +1131,15 @@ def test_owner_layer() -> None:
             confirmed = saved_conf
             p = packet()
             check(mc.owner_layer_finding(seg, p), "a finding on Sefaria's shown English is owner-only")
+            # Yoma 30a (2026-12-22): Rashi's comment on the segment may be
+            # the Hebrew evidence, only when it is linked to that segment.
+            viar = dict(seg, hebrew={"src": "r", "lines": [1, 2], "quote": "אין צריך לחזר"})
+            check(mc.owner_layer_finding(viar, p), "Hebrew from a Rashi line linked to the segment is accepted")
+            p2 = copy.deepcopy(p)
+            p2["rashi"][1]["linkedGemaraLineIds"] = ["demo-002a-l02"]
+            check(not mc.owner_layer_finding(viar, p2), "Hebrew from a Rashi line linked elsewhere is refused")
+            check(not mc.owner_layer_finding(dict(seg, hebrew={"src": "r", "lines": [], "quote": "x"}), p),
+                  "a Rashi quote without lines is refused")
             p["segments"][0]["enIsProjectCorrection"] = True
             check(not mc.owner_layer_finding(seg, p), "a project-authored English correction is not owner-only")
             check(not mc.owner_layer_finding(seg, None), "without the reviewed packet nothing is owner-only")

@@ -1212,6 +1212,16 @@ def owner_layer_finding(f: Dict[str, Any], packet: Dict[str, Any] | None) -> boo
         return False
     if heb.get("src") == "s":
         return heb.get("lines") in ids
+    if heb.get("src") == "r":
+        # Rashi's comment on the segment is evidence for what the segment's
+        # Hebrew means (Yoma 30a line 33, 2026-12-22): accepted only when every
+        # cited Rashi line is linked to a cited segment. The English quote
+        # test above already keeps a Rashi English error out of this class.
+        lines = heb.get("lines")
+        lines = lines if isinstance(lines, list) else [lines]
+        linked = {r.get("n"): set(r.get("linkedGemaraLineIds") or []) for r in packet.get("rashi") or []
+                  if isinstance(r, dict)}
+        return bool(lines) and all(isinstance(n, int) and linked.get(n, set()) & set(ids) for n in lines)
     if heb.get("src") == "g":
         lines = heb.get("lines")
         lines = lines if isinstance(lines, list) else [lines]

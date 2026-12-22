@@ -54,7 +54,7 @@ S2, only when its layer is `segmentEn`, every path is `segments[<id>].en` of a
 segment on the reviewed packet whose English is Sefaria's own (not a project
 correction), the English it quotes is in that segment's shown English and
 nowhere in the write-up or the Rashi English, its Hebrew is quoted from that
-segment, the reviewer filed it as S1 or S2 (a lead cannot raise an S3 into
+segment or from a Rashi line linked to it (Yoma 30a, 2026-12-22), the reviewer filed it as S1 or S2 (a lead cannot raise an S3 into
 this class; a reviewer S3 that the lead left at S3 and the independent
 adjudicator raised to S1 or S2 with `"ownerLayer": true` is in the class,
 Yoma 30a, 2026-12-22), and an independent adjudicator on another model confirmed it
