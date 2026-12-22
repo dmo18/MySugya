@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-27a-c1",
+ "daf": "27a",
+ "pageReading": "L1: the Gemara objects to Hizkiya (26b) that the fire verse (ונתנו) is needed for itself. L1-2: Rav Shimi bar Ashi found Abaye explaining to his son (Rashi: Hizkiya's teaching) from a baraita (Torat Kohanim): L3 'ושחט' slaughter by a zar is valid; L3-6 one might think otherwise from 'ואתה ובניך אתך תשמרו את כהונתכם'; L6-9 'ושחט... והקריבו בני אהרן הכהנים את הדם': from receiving onward is priestly; 'וסמך ידו ושחט' teaches slaughter is valid by a zar. L9-11: since from receiving onward is priestly, why 'ונתנו בני אהרן'? To exclude flaying and cutting. L11-14: still needed, since it is not a service that holds back atonement (Rashi: atonement only through blood). L14-17: rather from 'וערכו בני אהרן הכהנים את הנתחים', superfluous, excludes flaying and cutting. L17-19: say it excludes arranging the two logs (Rashi: of the afternoon); more reasonable it excludes something of the offering like itself; on the contrary arranging is like it. L20-24: no, as the Master said 'והקריב הכהן את הכל המזבחה' is carrying limbs to the ramp; carrying wood needs no priest, so arranging two logs does. L24-25: why 'וערכו'? to exclude flaying; but say it too is for itself. L25-27: rather 'והקטיר הכהן את הכל' excludes flaying and cutting. L27-31: 'והקריב' is carrying limbs (as above), 'ונתנו' for itself, 'וערכו' two, 'בני אהרן' two, 'הכהנים' two: a lamb requires six (Rashi: flesh by five, innards by one). L33-36: Rav Hamnuna: Rabbi Elazar found it difficult, this is written of a young bull which needs 24; he resolved from 'על העצים אשר על האש אשר על המזבח', which thing has wood, fire and altar said of it; L37 catchword הוי, answer on 27b. Nothing is ruled halachically; the amud is a derivation chain.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid / invalid)",
+   "quote": "slaughter by a non-priest is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "שחיטה בזר כשירה"
+   },
+   "problem": "The baraita says slaughter by a non-priest is valid (כשירה), not invalid.",
+   "fix": "slaughter by a non-priest is valid"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+   "quote": "slaughtering is invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שחיטה בזר כשירה"
+   },
+   "problem": "Rashi quotes Torat Kohanim that slaughter by a zar is valid; the English says invalid.",
+   "fix": "slaughtering by a non-priest is valid"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines (P7)",
+   "quote": "that these six priests were required for a matter concerning which fire, wood, and altar are all stated, and which",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "למעוטי הפשט וניתוח"
+   },
+   "problem": "The English of Rashi 17 is that of Rashi 51 (see F4). Rashi 17 Hebrew says 'to exclude flaying and cutting, for priest is not written regarding it'; the English shown speaks of six priests and fire, wood and altar.",
+   "fix": "To exclude flaying and dismemberment - for priesthood is not written"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines (P7); same swap as F3, quoted at the second path",
+   "quote": "To exclude flaying and dismemberment - for priesthood is not written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דהני ו' כהנים הוצרכו לדבר"
+   },
+   "problem": "Rashi 51 Hebrew speaks of the six priests needed for a matter with fire, wood and altar; the English given is that of Rashi 17 about flaying and cutting.",
+   "fix": "that these six priests were required for a matter concerning which fire, wood, and altar are all stated, and which"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[42].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P7, English that the line does not contain (lines exchanged)",
+   "quote": "from the receiving onward. Since it does not hold back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "כיון דלא מיעכבא כפרה לא תיבעי"
+   },
+   "problem": "The English of Rashi 22 and Rashi 42 appear exchanged. Rashi 22 Hebrew is 'כהונה מקבלה ואילך: דלא מעכבא' (priesthood from receiving onward. That does not hold back) but its English is 'since it does not hold back atonement, it would not require'; Rashi 42 Hebrew is 'since it does not hold back atonement, it would not require' but its English is 'from the receiving onward. Since it does not hold back'.",
+   "fix": "rashi[22].en: 'from the receiving onward. That does not hold back'; rashi[42].en: 'since it does not hold back atonement, it would not require'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled on an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "למאי אתא למעוטי"
+   },
+   "problem": "The topic is a derivation chain; no line states a halachic ruling, and the resolution says the discussion is cut off on this amud. finalRuling must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later codification added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "והקטיר הכהן את הכל"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ונתנו בני אהרן למה"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (baraita given as Mishnah)",
+   "quote": "Why does the Mishnah need a verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "וכי מאין באת"
+   },
+   "problem": "The teaching is a baraita (Torat Kohanim, Rashi 3), not the Mishnah.",
+   "fix": "Why does the baraita need a verse"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (verse given as Mishnah)",
+   "quote": "Why is the Mishnah on placing fire not free",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ונתנו בני אהרן"
+   },
+   "problem": "The text on placing fire is a Torah verse (Leviticus 1:7), not a Mishnah.",
+   "fix": "Why is the verse on placing fire not free"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-027a-l01].en",
+    "segments[yoma-027a-l11].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "added gloss that does not match Rashi",
+   "quote": "to teach that the wood must be brought by a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "והך נתינת אש"
+   },
+   "problem": "The verse in question is placing fire (ונתנו... אש, Rashi 15 נתינת אש); the gloss in l01 and 'the verse about the placement of wood by priests' in l11 speak of wood. Arranging wood is a separate clause (וערכו עצים, Rashi 49).",
+   "fix": "to teach that the fire must be placed by a priest; the verse about placing fire by priests"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 62,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Whether the pointed reading רבי אלעזר for ר\"א on line 33 is right (rather than Rabbi Eliezer); not decidable from the page.",
+  "Verse numbers checked from memory of Leviticus 1 and Numbers 18:7 only."
+ ]
+}

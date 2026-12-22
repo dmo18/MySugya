@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-27a-c2",
+ "daf": "27a",
+ "pageReading": "Lines 1-11: Rav Shimi bar Ashi found Abaye explaining to his son a baraita: 'and he shall slaughter' teaches slaughter by a non-priest is valid (from receiving onward is priestly); so 'ונתנו' is superfluous and excludes flaying and cutting. Lines 11-13: still needed, fire does not hold back atonement. 14-19: 'וערכו' excludes flaying/cutting; or the arranging of two logs; on the contrary. 20-24: carrying limbs requires priest, carrying wood not, so arranging the two logs does. 24-31: 'וערכו' maybe for itself, so 'והקטיר' excludes flaying and cutting; each verse has its lesson; two plus two plus two gives six for a lamb. 33-37: Rav Hamnuna: R. Elazar found it hard (bull, 24) and resolved it from 'על העצים אשר על האש'; cut off, catchword הוי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].misconceptions[2].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "סידור שני גזירי עצים"
+   },
+   "problem": "The Hebrew says two logs (שני גזירי עצים); the write-up says three logs (the summary and glossary say two).",
+   "fix": "Change 'three logs' to 'two logs'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].label",
+    "sugyot[0].argumentFlow[12].text",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שנים בני אהרן שנים"
+   },
+   "problem": "Each plural gives two (2+2+2=6); the write-up says three, three, three (which would be nine) while concluding six.",
+   "fix": "Use two, two, two; label 'Two, two, two'; 'two each'."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "slaughtering is invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שחיטה בזר כשירה"
+   },
+   "problem": "Rashi says valid (כשירה); English says invalid.",
+   "fix": "'slaughtering by a non-priest is valid'."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "teaches that the slaughtering is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לימד על השחיטה שכשירה"
+   },
+   "problem": "Hebrew: teaches that slaughter is valid (שכשירה); English says invalid.",
+   "fix": "'teaches about slaughter that it is valid by a non-priest'."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to say it is valid,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לומר פסולה שנזקקת"
+   },
+   "problem": "Hebrew: 'to say it is invalid (פסולה)', that you needed a verse to validate it; English says valid, which makes the sentence incoherent.",
+   "fix": "'to say it is invalid'."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "the wood; by inference, their arranging does require a priest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אביי לבריה הא דחזקיה הכי"
+   },
+   "problem": "English of entries 13 and 33 are exchanged: entry 13 (Abaye to his son, Hizkiya's teaching) shows the English about wood and arranging; entry 33 (the wood, their arranging requires a priest) shows 'to his son Chizkiya's teaching, thus. Now'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[12].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 exchanged English",
+   "quote": "by a non-priest - end of the mishnah's wording; and from it Abaye was explaining",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "עכ\"ל משנה ומינה הוה מסבר"
+   },
+   "problem": "English of entries 9 and 12 are exchanged: entry 12 (end of the quoted wording, from it Abaye explained) carries the English about 'receiving ... not written regarding slaughtering', and entry 9 carries the English for entry 12.",
+   "fix": "Swap the two English lines.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[19].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 exchanged English",
+   "quote": "And were it not for 'and they shall put,' I would have said that this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "למדנו כאן דמקבלה ואילך מצות"
+   },
+   "problem": "English of entries 14 and 19 are exchanged: entry 14 (we learned that from receiving onward is a mitzva of priesthood) shows 'were it not for and they shall put, I would have said', which translates entry 19.",
+   "fix": "Swap the two English lines.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P3/beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "איזהו דבר שנאמר בו עצים אש"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "סלקא דעתך אמינא כיון דלאו"
+   },
+   "problem": "The page says nothing about a general rule on doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אשר על המזבח איזהו דבר"
+   },
+   "problem": "The topic is analytical and its last argument is cut off and unresolved; the page states no ruling, so finalRuling must be empty. The text is a copy of the takeaway.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Whether pointed-text quotes of verses match Masoretic wording beyond the cited verse numbers"
+ ]
+}

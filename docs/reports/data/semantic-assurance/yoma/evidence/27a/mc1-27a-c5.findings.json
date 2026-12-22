@@ -1,0 +1,131 @@
+{
+  "reviewId": "mc1-27a-c5",
+  "daf": "27a",
+  "pageReading": "L1: the Gemara objects that 'ונתנו' (Hizkiya's source from 26b) is needed for its own sake. L1-3: Rav Shimi bar Ashi found Abaye explaining it to his son from a baraita (Rashi: Torat Kohanim): 'ושחט' teaches slaughter by a zar is valid; why think otherwise? from 'ואתה ובניך אתך תשמרו את כהונתכם' one would include slaughter; the verse says 'ושחט... והקריבו בני אהרן הכהנים את הדם', so from kabbalah onward is priestly; 'וסמך ידו ושחט' teaches slaughter is valid by a zar (L3-9). L9-11: (Abaye) since from kabbalah onward is priestly, 'ונתנו בני אהרן' is superfluous and excludes flaying and cutting. L11-14: objection: still needed, since placing fire does not hold back atonement one might think it needs no priest. L14-17: rather from 'וערכו בני אהרן הכהנים את הנתחים', superfluous, excludes flaying and cutting. L17-19: say it excludes arranging the two logs; more reasonable it excludes a service like itself (of the animal); on the contrary, arranging is like it. L20-24: no, as the Master said 'והקריב הכהן את הכל המזבחה' is carrying limbs to the ramp: that needs priesthood, carrying wood does not, so arranging the two logs does. L24-25: then 'וערכו' excludes flaying and cutting; but say it too is for itself. L25-27: rather 'והקטיר הכהן את הכל' excludes flaying and cutting. L27-31: 'והקריב' is carrying limbs; 'ונתנו' for itself; 'וערכו' two, 'בני אהרן' two, 'הכהנים' two: a lamb needs six (Rashi: flesh five, innards one). L33-36: Rav Hamnuna: Rabbi Elazar found it hard, the verse is of a bull which needs 24; he resolved it from 'על העצים אשר על האש אשר על המזבח', which thing has wood, fire and altar... L37 catchword הוי; the answer is on 27b.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats", "sugyot[0].learning.coreMove", "sugyot[0].argumentFlow[6].label", "sugyot[0].argumentFlow[6].text", "sugyot[0].argumentFlow[8].text", "sugyot[0].argumentFlow[11].text", "sugyot[0].misconceptions[2].correction", "sugyot[0].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three logs",
+      "hebrew": {"src": "g", "lines": [18], "quote": "סידור שני גזירי עצים"},
+      "problem": "The Hebrew speaks of the two logs (שני גזירי עצים) throughout; the write-up says three logs. The summary and glossary say two, so the screen also contradicts itself.",
+      "fix": "two logs"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[12].label", "sugyot[0].argumentFlow[12].text", "sugyot[0].quizSeeds[3].answer", "sugyot[0].visualizableElements[2].item"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three",
+      "hebrew": {"src": "g", "lines": [31, 32], "quote": "וערכו שנים בני אהרן שנים"},
+      "problem": "Each plural counts two (שנים, שנים, שנים), giving six. The write-up gives three for each word (or two, three, three), which does not add up to six and contradicts the Hebrew.",
+      "fix": "'And they shall arrange': two; 'the sons of Aaron': two; 'the priests': two (label: Two, two, two; visual: two each)"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[2].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term (valid / invalid)",
+      "quote": "slaughter by a non-priest is invalid",
+      "hebrew": {"src": "g", "lines": [3], "quote": "שחיטה בזר כשירה"},
+      "problem": "The baraita says slaughter by a non-priest is valid (כשירה); the step says invalid, contradicting its own label and the rest of the step.",
+      "fix": "slaughter by a non-priest is valid"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[3].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "slaughtering is invalid by a non-priest",
+      "hebrew": {"src": "r", "lines": [3], "quote": "שחיטה בזר כשירה"},
+      "problem": "Rashi quotes the Torat Kohanim: slaughter by a non-priest is valid (כשירה). The English says invalid.",
+      "fix": "slaughtering is valid by a non-priest"
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[11].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "teaches that the slaughtering is invalid",
+      "hebrew": {"src": "r", "lines": [11], "quote": "לימד על השחיטה שכשירה"},
+      "problem": "שכשירה means that it is valid (completed by בזר on the next line); the English says invalid.",
+      "fix": "teaches that the slaughtering is valid"
+    },
+    {
+      "id": "F6",
+      "layer": "rashiEn",
+      "paths": ["rashi[12].en", "rashi[24].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "Rather, from here: 'and the sons of Aaron",
+      "hebrew": {"src": "r", "lines": [12], "quote": "בזר עכ\"ל משנה ומינה הוה מסבר"},
+      "problem": "The English of Rashi 12 and Rashi 24 are exchanged. Rashi 12 says 'by a non-priest; end of the mishnah's wording, and from it Abaye was explaining'; Rashi 24 says 'Rather from here: and the sons of Aaron'. Each line shows the other's English.",
+      "fix": "rashi[12].en: by a non-priest - end of the mishnah's wording; and from it Abaye was explaining. rashi[24].en: Rather, from here: 'and the sons of Aaron"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 added claim beyond the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [26, 27], "quote": "למעוטי הפשט וניתוח"},
+      "problem": "Nothing on the amud concerns doubts or stringency; the page is about which verse excludes flaying and cutting from the priesthood requirement. The sentence is invented.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 added claim beyond the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [9, 10], "quote": "ונתנו בני אהרן למה"},
+      "problem": "The page derives an exclusion from a superfluous mention of priests; it says nothing about doubts being treated stringently.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [33, 34], "quote": "קשיא ליה לר\"א"},
+      "problem": "The topic is analytical (a search for a source verse) and ends with Rabbi Elazar's difficulty and an answer cut off at the foot of the amud; no ruling is stated in so many words. The field turns a description of the derivation method into a halacha.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.learningBlocker"],
+      "severity": "S2",
+      "rule": "S2 wrong source credited",
+      "quote": "without the Mishnah one would think",
+      "hebrew": {"src": "r", "lines": [19], "quote": "ואי לא ונתנו"},
+      "problem": "Rashi says that without the verse 'ונתנו' one would think priest is missing for flaying and cutting only because it was not needed. The Mishnah plays no role here.",
+      "fix": "without 'and they shall put' one would think"
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[0].quizSeeds[0].question"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "Why does the Mishnah need a verse",
+      "hebrew": {"src": "g", "lines": [3, 4], "quote": "וכי מאין באת"},
+      "problem": "The teaching is a baraita (Rashi: Torat Kohanim), as every other field and the shown English say; a learner would take 'the Mishnah' as the Mishnah of the tractate. Rashi 4 does call its wording לישנא דמתני', so this is a doubtful level.",
+      "fix": "Why does the baraita need a verse",
+      "doubt": true
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 62, "rashiLinesChecked": 53, "segmentsChecked": 13},
+  "notChecked": ["relatedSugyot target yoma-026b-s03 cannot be checked from the packet.", "Whether ר\"א on line 33 is Rabbi Elazar or Rabbi Eliezer is taken from the pointed segment; not checkable further from the page."]
+}
