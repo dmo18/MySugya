@@ -1,0 +1,164 @@
+{
+  "reviewId": "mc1-21b-c3",
+  "daf": "21b",
+  "pageReading": "Lines 1-6: the end of Resh Lakish's exposition begun on 21a (the pure table): a wooden vessel made to rest is not susceptible to impurity and interposes; rather it teaches that they lift the table to show the pilgrims the bread, warm at removal as at arrangement (I Sam 21:7). Line 6: are there no more miracles? Lines 7-14: Rav Oshaya: Solomon planted golden fruit trees that bore in season and dropped fruit in the wind (Ps 72:16), withered when gentiles entered the Heikhal (Nahum 1:4), and God will restore them (Isa 35:2). Line 14: permanent miracles are not counted; now that you have come to this, Ark and cherubs too are permanent miracles. Lines 15-17: the Master said 'smoke of the arrangement'; was there smoke? A baraita (והתניא) lists five things of the arrangement fire incl. no smoke. Lines 18-19: the smoke is of the ordinary fire, baraita on Lev 1:7: a mitzva to bring from the ordinary although fire descends from heaven. Lines 19-21: lion vs dog (R. Chanina segan hakohanim): First vs Second Temple. Lines 21-25: was there fire in the Second Temple? Rav Shmuel bar Inya: ואכבד missing heh = five things lacking (Ark/kapporet/cherubs, fire, Shechina, ruach hakodesh, Urim veTumim); answer: it was there but did not assist. Lines 25-31: baraita of six fires and their identification (ours, the sick, Elijah, the arrangement, Gabriel, the Shechina; the Master: He put His finger among them). Lines 31-37: no wind moves the smoke? R. Yitzchak bar Avdimi: after the last festival day of Sukkot all watch the smoke: north poor glad, south householders glad, east all glad, west all sad; answer: it swayed like a palm but did not scatter. Lines 37-41: the Master said east/west; contradiction from a baraita on winds (east always good, west always bad, north good for wheat bad for olives, south the reverse); Rav Yosef or Mar Zutra's mnemonic table north menorah south; answer: this for us, that for them (Rashi: Babylonia vs Eretz Yisrael). Line 42: end of chapter Shivat Yamim. Rashi 46 entries, all placed under the right segments.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].learning.coreTension", "sugyot[2].argumentFlow[0].label", "sugyot[2].argumentFlow[0].text", "sugyot[2].argumentFlow[3].label", "sugyot[2].argumentFlow[3].text", "sugyot[2].quizSeeds[2].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8): two sages exchanged through the topic",
+      "quote": "Rav Yosef said",
+      "hebrew": {"src": "g", "lines": [32, 33], "quote": "והאמר ר' יצחק בר אבדימי במוצאי יו\"ט האחרון של חג"},
+      "problem": "The report about watching the smoke after the Chag is R. Yitzchak bar Avdimi's (line 32), and the table/menorah mnemonic is Rav Yosef's or Mar Zutra's (lines 40-41, ואמר רב יוסף ואיתימא מר זוטרא). The topic exchanges the two names in every field that names them.",
+      "fix": "Credit the smoke report to R. Yitzchak bar Avdimi and the mnemonic to Rav Yosef, and some say Mar Zutra, in all listed fields."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].quizSeeds[0].question"],
+      "severity": "S1",
+      "rule": "S1 reversed term (impure/pure)",
+      "quote": "which cannot become pure",
+      "hebrew": {"src": "g", "lines": [2], "quote": "אינו מקבל טומאה"},
+      "problem": "The Gemara says a wooden vessel made to rest is not susceptible to impurity; the question says it cannot become pure.",
+      "fix": "which cannot become impure"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on a narrative/aggadic topic",
+      "quote": "The halacha follows this conclusion: On this amud the table is lifted to show the pilgrims that its bread stays warm from arrangement to removal",
+      "hebrew": {"src": "g", "lines": [14], "quote": "ניסי דקביעי לא קא חשיב"},
+      "problem": "The topic is aggadic analysis of which miracles a list counts; the page states no halachic ruling, so finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: later practice (Rambam) added",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [14], "quote": "ניסי דקביעי לא קא חשיב"},
+      "problem": "Nothing on the page mentions the Rambam or any later ruling; the sentence adds a claim beyond the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: later practice (Rambam) added",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [41], "quote": "לא קשיא הא לן והא להו"},
+      "problem": "Nothing on the page mentions the Rambam or a ruling on this aggadic discussion of smoke and winds.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (baraita, not Mishnah)",
+      "quote": "A Mishnah lists five things said of the fire of the arrangement",
+      "hebrew": {"src": "g", "lines": [16], "quote": "והתניא חמשה דברים נאמרו באש של מערכה"},
+      "problem": "The source is introduced with והתניא, a baraita, not a Mishnah; other fields of the topic correctly say baraita.",
+      "fix": "A baraita lists five things said of the fire of the arrangement"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].visualizableElements[1].item"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1/S2 wrong number",
+      "quote": "Rav Oshaya's four stages of the golden trees",
+      "hebrew": {"src": "g", "lines": [9, 12], "quote": "ועתיד הקב\"ה להחזירן"},
+      "problem": "Rav Oshaya's account has three stages (bearing fruit in season, withering when gentiles entered, restoration in the future), and the item itself lists three; 'four' is wrong.",
+      "fix": "Rav Oshaya's three stages of the golden trees"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[2].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English belongs to another line (exchanged with rashi 21)",
+      "quote": "the furnace from within and heated it from without, to burn",
+      "hebrew": {"src": "r", "lines": [2], "quote": "מיטלטל מלא וריקן אף כלי עץ"},
+      "problem": "The Hebrew of Rashi 2 is about a sack moved full and empty and the table's gold overlay being nullified; the English is that of Rashi 21 (Gabriel and the furnace).",
+      "fix": "is moved about full and empty, so too a wooden vessel is moved about full and empty; and even though the table was overlaid with gold, the overlay is nullified relative to it, as we say at the end of Chagigah: different is"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English belongs to another line (exchanged with rashi 2)",
+      "quote": "is moved about full and empty, so too a wooden vessel is moved about full and empty",
+      "hebrew": {"src": "r", "lines": [21], "quote": "הכבשן מבפנים והקדיח מבחוץ"},
+      "problem": "The Hebrew of Rashi 21 says Gabriel cooled the furnace inside and heated it outside to burn; the English is that of Rashi 2.",
+      "fix": "the furnace from within and heated it from without, to burn"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English belongs to another line (exchanged with rashi 12)",
+      "quote": "the letter heh; it is written in the prophecy of Chaggai (1), and of the",
+      "hebrew": {"src": "r", "lines": [5], "quote": "רבוצה כארי. גחלת שנפלה"},
+      "problem": "Rashi 5 says 'in their place. Crouched like a lion - an ember that fell'; the English shown is Rashi 12's.",
+      "fix": "in their place. Crouched like a lion - an ember that fell"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[12].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English belongs to another line (exchanged with rashi 5)",
+      "quote": "in their place. Crouched like a lion - an ember that fell",
+      "hebrew": {"src": "r", "lines": [12], "quote": "בנבואת חגי"},
+      "problem": "Rashi 12 says the heh is lacking, written in Haggai's prophecy (1), and of the Second Temple; the English shown is Rashi 5's.",
+      "fix": "the letter heh; it is written in the prophecy of Chaggai (1), and of the"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[15].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English belongs to another line (exchanged with rashi 37)",
+      "quote": "in the world. All are grieved - for it is the wind",
+      "hebrew": {"src": "r", "lines": [15], "quote": "לא שרתה בו ורוח הקודש לא היתה"},
+      "problem": "Rashi 15 says the Shechina did not rest in it and the holy spirit was not; the English shown is Rashi 37's.",
+      "fix": "did not rest in it, and the holy spirit was not"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[37].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English belongs to another line (exchanged with rashi 15)",
+      "quote": "did not rest in it, and the holy spirit was not",
+      "hebrew": {"src": "r", "lines": [37], "quote": "הכל עצבים. שהוא רוח"},
+      "problem": "Rashi 37 says 'in the world. All are grieved - for it is the wind'; the English shown is Rashi 15's.",
+      "fix": "in the world. All are grieved - for it is the wind"
+    },
+    {
+      "id": "F14",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-021b-l31].en"],
+      "severity": "S3",
+      "rule": "segmentEn bold words the Hebrew does not have",
+      "quote": "come and blow it",
+      "hebrew": {"src": "g", "lines": [31, 32], "quote": "אפילו כל הרוחות שבעולם אין מזיזות"},
+      "problem": "The bold English includes 'come and blow it' (באות ומנשבות, the 21a wording), which the Hebrew of 21b lines 31-32 does not have.",
+      "fix": "even if all the winds in the world do not move it from its place (unbolded or dropped 'come and blow it')"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 46, "segmentsChecked": 15},
+  "notChecked": ["Hebrew letters against a printed Vilna edition (outside this packet).", "Verse references in the Sefaria English (Ps 72:16, Nahum 1:4, Isa 35:2, Hag 1:8, I Kings 18:38, Lev 1:7, I Sam 21:7) were checked from memory only, no text available in the packet; none looked wrong."]
+}

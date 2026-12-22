@@ -1,0 +1,120 @@
+{
+  "reviewId": "mc1-21b-c1",
+  "daf": "21b",
+  "pageReading": "L1-6: Resh Lakish's exposition of 'the pure table' (begun 21a) continues: it is a wooden vessel made to rest, which is not susceptible to impurity and interposes against impurity; rather the verse teaches that they lifted it before the pilgrims and said: see your belovedness before the Omnipresent, its removal like its arrangement (I Sam 21:7). L6-14: Gemara: are there no more miracles? Rav Oshaya: Solomon planted golden fruit trees in the Temple that bore fruit in season and dropped it in the wind (Ps 72:16), withered when gentiles entered the Heichal (Nahum 1:4), and God will restore them (Isa 35:2). L14-15: permanent miracles are not counted; so too Ark and cherubim. L15-17: The Master said 'smoke of the arrangement': a baraita lists five things of the arrangement fire, including that it raised no smoke. L18-19: the smoke is of the ordinary fire, which is a mitzva to bring (Lev 1:7). L19-21: lion vs R. Chanina segan hakohanim's dog: First vs Second Temple. L21-25: was there fire in the Second Temple? Rav Shmuel bar Inya: ve'ikaved lacks heh for five things missing; answer: it was there but did not assist. L25-31: baraita of six fires and the Gemara's identification (ours, the sick, Elijah, the arrangement, Gabriel, the Shechina). L31-37: R. Yitzchak bar Avdimi: after the last festival day of Sukkot all watch the smoke's lean (north: poor glad; south: owners glad; east: all glad; west: all sad); answer: it sways like a palm but does not scatter. L37-41: contradiction from a teaching on winds; Rav Yosef or Mar Zutra's mnemonic table north menorah south; answer: this for us (Babylonia), that for them (Rashi). L42: end of chapter Shivat Yamim.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].learning.coreTension", "sugyot[2].argumentFlow[0].label", "sugyot[2].argumentFlow[0].text", "sugyot[2].argumentFlow[3].label", "sugyot[2].argumentFlow[3].text", "sugyot[2].quizSeeds[2].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Rav Yosef said that at the conclusion of the last festival day of the Chag",
+      "hebrew": {"src": "g", "lines": [32], "quote": "והאמר ר' יצחק בר אבדימי"},
+      "problem": "The report about watching the smoke is by R. Yitzchak bar Avdimi (line 32) and the mnemonic is by Rav Yosef or Mar Zutra (lines 40-41); the topic exchanges the two names throughout (whats, coreTension, steps 0 and 3, quiz 2).",
+      "fix": "Attribute the smoke report to R. Yitzchak bar Avdimi and the mnemonic to Rav Yosef, and some say Mar Zutra."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [37], "quote": "דאזיל ואתי כדיקלי"},
+      "problem": "The topic is aggadic/analytical; no halachic ruling is stated on its lines, yet finalRuling presents the takeaway as halacha.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [27], "quote": "יש אש דוחה אש"},
+      "problem": "Nothing on the page mentions the Rambam or any ruling; the sentence adds a later codification not on the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].quizSeeds[0].question"],
+      "severity": "S1",
+      "rule": "S1 reversed term (pure/impure)",
+      "quote": "which cannot become pure",
+      "hebrew": {"src": "g", "lines": [2], "quote": "אינו מקבל טומאה"},
+      "problem": "A wooden vessel made to rest cannot become impure (אינו מקבל טומאה), not 'cannot become pure'.",
+      "fix": "which cannot become impure"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "the Mishnah teaches that the table was lifted for the pilgrims",
+      "hebrew": {"src": "g", "lines": [3], "quote": "אלא מלמד שמגביהין אותו"},
+      "problem": "What teaches it is the verse 'the pure table' as expounded by Resh Lakish; no Mishnah is involved on these lines.",
+      "fix": "the verse teaches that the table was lifted for the pilgrims"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.learningBlocker"],
+      "severity": "S2",
+      "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+      "quote": "The Gemara states that householders cannot store the fruit and sell it cheaply",
+      "hebrew": {"src": "r", "lines": [32], "quote": "ואינן יכולין לאוצרן ופותחין ומוכרין"},
+      "problem": "The Gemara (lines 34-35) says only that the fruits rot; that they cannot be stored and are sold cheaply is Rashi's explanation.",
+      "fix": "Rashi explains that householders cannot store the fruit and sell it cheaply."
+    },
+    {
+      "id": "F7",
+      "layer": "rashiEn",
+      "paths": ["rashi[11].en", "rashi[28].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "the Chag - for yesterday their sentence was sealed regarding",
+      "hebrew": {"src": "r", "lines": [11], "quote": "מביאין אצלה: וארצה בו ואכבד"},
+      "problem": "The English of Rashi 11 and 28 are exchanged: 11 says 'they would bring beside it. And I will be pleased with it and be glorified - it lacks'; 28 says 'the Chag - for yesterday their sentence was sealed regarding'.",
+      "fix": "rashi[11].en: 'bring beside it. And I will be pleased with it and be glorified - it lacks'; rashi[28].en: 'the Chag - for yesterday their sentence was sealed regarding'."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en", "rashi[19].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "from its place, further away. Of Gabriel - who came down",
+      "hebrew": {"src": "r", "lines": [13], "quote": "שני משתעי קרא"},
+      "problem": "The English of Rashi 13 and 19 are exchanged: 13 is 'Second Temple the verse speaks. Ark, Ark-cover'; 19 is 'from its place, further away. Of Gabriel - who came down'.",
+      "fix": "Swap the two English lines back."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[23].en", "rashi[40].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "loosens in the handle of a hoe. This one increases -",
+      "hebrew": {"src": "r", "lines": [23], "quote": "פסחים (דף קיח.): הושיט אצבעו"},
+      "problem": "The English of Rashi 23 and 40 are exchanged: 23 is 'Pesachim (118a). He extended his finger -'; 40 is 'loosens in the handle of a hoe. This one increases -'.",
+      "fix": "Swap the two English lines back."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[0].visualizableElements[1].item"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1/S2 wrong number; item contradicts itself",
+      "quote": "Rav Oshaya's four stages of the golden trees",
+      "hebrew": {"src": "g", "lines": [11], "quote": "וכשנכנסו נכרים להיכל יבש"},
+      "problem": "The item says four stages but lists three (bearing fruit, withering, restoration), matching Rav Oshaya's three verse-backed stages.",
+      "fix": "Rav Oshaya's three stages of the golden trees"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 46, "segmentsChecked": 15},
+  "notChecked": ["Verse lookups were from memory of the verses quoted on the page; no external text consulted."]
+}

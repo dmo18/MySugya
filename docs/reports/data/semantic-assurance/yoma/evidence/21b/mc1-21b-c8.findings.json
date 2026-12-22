@@ -1,0 +1,319 @@
+{
+ "reviewId": "mc1-21b-c8",
+ "daf": "21b",
+ "pageReading": "L1-5: the difficulty continued from 21a (the table is a wooden vessel made to rest, not susceptible); rather, it was lifted to show pilgrims the warm bread. L6-14: are there no more miracles? Rav Oshaya's golden trees; permanent miracles are not counted, nor (L15) Ark and cherubs. L15-19: the Master's smoke of the arrangement vs a baraita of five things (no smoke); smoke is of the ordinary fire, a mitzva to bring. L19-21: lion vs dog (R. Chanina deputy of priests); First vs Second Temple. L21-25: Rav Shmuel bar Inya's missing heh, five things; fire was there but did not assist. L25-31: baraita of six fires, identified. L31-37: smoke unmoved vs R. Yitzchak bar Avdimi's report of leans; it sways like a palm but does not scatter. L37-41: east/west vs baraita on winds; Rav Yosef or Mar Zutra's mnemonic; this for us, that for them. L42: end of chapter.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "והאמר ר' יצחק בר אבדימי"
+   },
+   "problem": "The report about watching the smoke after the Chag is said by R. Yitzchak bar Avdimi, not Rav Yosef.",
+   "fix": "R. Yitzchak bar Avdimi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak bar Avdimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The mnemonic is said by Rav Yosef, and some say Mar Zutra, not R. Yitzchak bar Avdimi.",
+   "fix": "Rav Yosef, and some say Mar Zutra"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].glossary[2].en",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Inya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה"
+   },
+   "problem": "The deputy of the priests who saw the fire crouching like a dog is R. Chanina, not Rav Shmuel bar Inya (also misconceptions[1].correction).",
+   "fix": "R. Chanina, deputy of the priests"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רב שמואל בר איניא מאי דכתיב"
+   },
+   "problem": "The missing heh teaching and the list of five things are Rav Shmuel bar Inya's, not R. Chanina's.",
+   "fix": "Rav Shmuel bar Inya"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שמגביהין אותו לעולי רגלים"
+   },
+   "problem": "The page says nothing about later generations or an accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ניסי דקביעי לא קא חשיב"
+   },
+   "problem": "The topic is analytical and states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the screen contradict",
+   "quote": "four stages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "והיו מוציאין פירותיהן בזמנן וכשהרוח"
+   },
+   "problem": "The item announces four stages but lists three (fruit in season, withering, restoration).",
+   "fix": "three stages",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara) and wrong count",
+   "quote": "The Gemara states three of the leans",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כלפי מזרח הכל שמחין כלפי"
+   },
+   "problem": "The Gemara states four leans (north, south, east, west) and never names the winds; the wind identifications are Rashi's.",
+   "fix": "The Gemara states four leans; Rashi identifies the winds behind north, east and west."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "the year's rains, as we learned: on the Chag they are judged regarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בלבנון ולבנון הוא בית המקדש"
+   },
+   "problem": "The English belongs to a different Rashi line (exchanged with 29).",
+   "fix": "in Lebanon, and Lebanon is the Temple; and what is the rustling? When the wind blows they knock together and their sound is heard. That are fixed: fixed and standing always"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "in Lebanon, and Lebanon is the Temple",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "גשמי שנה כדתנן"
+   },
+   "problem": "The English belongs to a different Rashi line (exchanged with 4).",
+   "fix": "the year's rains, as we learned: on the Chag they are judged regarding"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "for the table. This is for us and that is for them - the east wind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "את זורקיהן לתוכו"
+   },
+   "problem": "The English belongs to a different Rashi line (exchanged with 42).",
+   "fix": "those who threw them into it, as we say in Arvei"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "those who threw them into it, as we say in Arvei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לשלחן: הא לן"
+   },
+   "problem": "The English belongs to a different Rashi line (exchanged with 22).",
+   "fix": "for the table. This is for us and that is for them: the east wind"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "its own: the north wind increases what is fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "בעולם: הכל עצבים"
+   },
+   "problem": "The English belongs to a different Rashi line (exchanged with 41).",
+   "fix": "in the world. All are grieved: for it is the wind"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "in the world. All are grieved - for it is the wind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "דידיה. צפונית מגדלת הראויין"
+   },
+   "problem": "The English belongs to a different Rashi line (exchanged with 37).",
+   "fix": "its own: the north wind grows what is fit"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-021b-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "mistranslation, minor",
+   "quote": "when they are ripening",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בזמן שהן חונטין"
+   },
+   "problem": "חונטין is the stage of forming fruit, not ripening.",
+   "fix": "when they are setting fruit",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Cited verse numbers checked from memory only; no outside text consulted."
+ ]
+}

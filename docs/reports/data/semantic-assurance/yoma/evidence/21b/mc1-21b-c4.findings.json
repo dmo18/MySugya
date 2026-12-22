@@ -1,0 +1,196 @@
+{
+ "reviewId": "mc1-21b-c4",
+ "daf": "21b",
+ "pageReading": "Lines 1-5: Resh Lakish's drash continued from 21a: a wooden vessel made to rest is not susceptible to impurity; rather the table is lifted to show pilgrims the hot bread. 6-14: 'And no more?' Rav Oshaya's golden trees; answer: permanent miracles not counted, so Ark and cherubs too. 15-17: the Master listed smoke of the arrangement; baraita says no smoke. 18-19: smoke is of the ordinary fire (baraita on Lev 1:7). 19-21: lion vs dog (R. Chanina segan hakohanim): First vs Second Temple. 21-25: Rav Shmuel bar Inya, missing heh, five things; fire: it was there but did not assist. 25-31: baraita six fires, each identified. 31-36: R. Yitzchak bar Avdimi: smoke leaning after Sukkot; answer it sways like a palm but does not scatter. 37-41: baraita on winds; Rav Yosef/Mar Zutra mnemonic table north, menorah south; for us and for them. 42: Hadran.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "והאמר ר' יצחק בר אבדימי"
+   },
+   "problem": "The report about watching the smoke at the end of the last festival day is R. Yitzchak bar Avdimi's, not Rav Yosef's (Rav Yosef gives the mnemonic, line 40). The summary names them correctly.",
+   "fix": "R. Yitzchak bar Avdimi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yitzchak bar Avdimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The mnemonic of the table in the north and menorah in the south is Rav Yosef's (some say Mar Zutra), not R. Yitzchak bar Avdimi's.",
+   "fix": "Rav Yosef, and some say Mar Zutra"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לא קשיא הא לן והא להו"
+   },
+   "problem": "finalRuling is filled with a ruling not stated in so many words; this is an aggadic/analytical topic and must be empty.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "לעולי רגלים ואומרים להם"
+   },
+   "problem": "Claims later practice that nothing on the page states.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi: the Mishnah is in Haggai's prophecy",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בנבואת חגי"
+   },
+   "problem": "Rashi says the verse (ואכבד) is written in Haggai's prophecy about the Second Temple; it is a verse, not a Mishnah.",
+   "fix": "Rashi: the verse is in Haggai's prophecy about the Second Temple"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other text",
+   "quote": "smoke, we say it of the ordinary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מיטלטל מלא וריקן"
+   },
+   "problem": "English of Rashi 2 and Rashi 10 are exchanged: Rashi 2 (moved about full and empty, gold overlay) carries the English of 'smoke, we say it of the ordinary', and Rashi 10 carries the sack English.",
+   "fix": "Swap the two English lines"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other text",
+   "quote": "upon the prophets from the second year of Darius onward.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בלבנון ולבנון הוא בית המקדש"
+   },
+   "problem": "English of Rashi 4 and Rashi 16 are exchanged.",
+   "fix": "Swap the two English lines"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other text",
+   "quote": "those who threw them into it, as we say in Arvei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "וארצה בו ואכבד"
+   },
+   "problem": "English of Rashi 11 and Rashi 22 are exchanged.",
+   "fix": "Swap the two English lines"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "Rav Oshaya's four stages of the golden trees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מנשבת בהן נושרין"
+   },
+   "problem": "The item lists three stages (bearing fruit, withering, restoration) but says four.",
+   "fix": "Make the count agree with the list",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi 2,4,10,11,16,22 English were checked against shifted Hebrew; the rest were read in order"
+ ]
+}

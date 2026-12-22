@@ -1,0 +1,7166 @@
+{
+ "module": "yoma",
+ "daf": "21b",
+ "candidateFingerprint": "c8acf4e2ba4335e5926b0289c11bd920ac644b968be8bf794450f57c3ad01263",
+ "topics": [
+  {
+   "sugyaId": "yoma-021b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 14
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "21a",
+    "startVilnaLine": 13,
+    "endVilnaLine": 36,
+    "justification": "The amud opens mid-exposition begun at the foot of 21a (the catchword 'כלי'); the background prerequisites rest on 21a's discussion of the counted miracles."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked all fields against lines for carried-over wrong facts."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked named speakers and layer attributions against the lines and Rashi."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker labels across step labels, texts and quizzes."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared takeaway, aha and anchor with the resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and takeaway claim no more than the lines answer."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared fields with the 22a opening lines about the lottery; none appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": true,
+     "note": "'the pure table' in summary, whats and coreTension is on 21a only (P16)."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": true,
+     "note": "quizSeeds[0] stem asserts the table cannot become impure, against this topic's own misconception."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic states no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared title, whats, hint and summary with the steps."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read both misconceptions and corrections."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related topics carry ids only, no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read both visualizable items against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each step and quiz source line holds its claim."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked refs and claims against the range and shared-line segments."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A wooden vessel made to rest in place; not susceptible to impurity, as line 1 states.",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the rule that such a vessel is not susceptible to impurity is on line 2 (line 1 ends at 'וכל כלי [עץ]'), so crediting it to line 1 is loose.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed: line 1 ends at וכל כלי [עץ] and the rule אינו מקבל טומאה stands on line 2; the citation is one line off and the meaning is unchanged. Fixed in the next version."
+     }
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "כְּלִי עֵץ הֶעָשׂוּי לְנַחַת",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kli etz he'asui lenachat",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Permanent miracles; not counted in the list, such as the golden trees and the Ark and cherubs.",
+     "claims": [
+      {
+       "claim": "glossary: fixed miracles left off the count",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "נִיסֵּי דִּקְבִיעִי",
+     "claims": [
+      {
+       "claim": "the term for permanent miracles on line 14",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "nisei dikvi'ei",
+     "claims": [
+      {
+       "claim": "transliteration of the permanent-miracles term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Ordinary; the ordinary fire the priests brought, whose smoke is meant.",
+     "claims": [
+      {
+       "claim": "the smoke meant is that of the ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "Rashi: the ordinary fire they brought beside it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "באש הדיוט שהיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הֶדְיוֹט",
+     "claims": [
+      {
+       "claim": "the smoke meant is that of the ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "hedyot",
+     "claims": [
+      {
+       "claim": "the smoke meant is that of the ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The Divine Presence; one of the five things Rav Shmuel bar Inya lists as differing between the First and Second Temples.",
+     "claims": [
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      },
+      {
+       "claim": "five things differed between First and Second Temples",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אלו חמשה דברים שהיו בין מקדש ראשון למקדש שני"
+       }
+      },
+      {
+       "claim": "Rav Shmuel bar Inya: written without the heh that is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וארצה בו ואכבד וקרינן ואכבדה מאי שנא דמחוסר ה\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "שְׁכִינָה",
+     "claims": [
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "Shechina",
+     "claims": [
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "One of the five things Rav Shmuel bar Inya lists as differing between the First and Second Temples.",
+     "claims": [
+      {
+       "claim": "and the Urim veTumim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ורוח הקודש ואורים ותומים"
+       }
+      },
+      {
+       "claim": "five things differed between First and Second Temples",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אלו חמשה דברים שהיו בין מקדש ראשון למקדש שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "אוּרִים וְתוּמִּים",
+     "claims": [
+      {
+       "claim": "and the Urim veTumim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ורוח הקודש ואורים ותומים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "Urim veTumim",
+     "claims": [
+      {
+       "claim": "and the Urim veTumim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ורוח הקודש ואורים ותומים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "The smoke of the altar's wood arrangement; it sways like a palm tree but does not scatter, and its lean after the Chag signals the year's rains.",
+     "claims": [
+      {
+       "claim": "is it so that no wind in the world moves the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אפילו כל הרוחות שבעולם אין מזיזות אותו ממקומו"
+       }
+      },
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      },
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "עֲשַׁן הַמַּעֲרָכָה",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "ashan hama'aracha",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens inside an exposition of 'the pure table' and concludes it: a wooden vessel made to rest is not susceptible to impurity; rather, the verse teaches that the table was lifted to show the pilgrims how beloved they are before the Omnipresent, its bread as warm at its removal as at its arrangement. The Gemara asks whether there were no more miracles, citing Rav Oshaya's golden trees in Solomon's Temple, which bore fruit in season, withered when gentiles entered the Heichal and will be restored; it answers that permanent miracles are not counted, and so too the Ark and the cherubs. On the smoke of the arrangement: a baraita says the altar fire raised no smoke, so the smoke is that of the ordinary fire the priests brought, which is a mitzva even though fire descends from heaven. The fire crouched like a lion in the First Temple and like a dog in the Second (R. Chanina, deputy of the priests); Rav Shmuel bar Inya's missing heh lists five things the Second Temple lacked, fire among them, and the Gemara answers that the fire was there but did not assist. A baraita lists six kinds of fire, and the Gemara identifies each. Finally, R. Yitzchak bar Avdimi's report that after the last festival day of the Chag all watched which way the smoke leaned, as a sign of the year's rains, is reconciled with 'no wind moves it': it swayed like a palm tree but did not scatter. The contradiction between 'east: all rejoice' and a baraita calling the west wind always harsh (with Rav Yosef's or Mar Zutra's mnemonic of the table in the north and the menorah in the south) is settled: this is for us, that is for them. The chapter Shivat Yamim ends.",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "rather, the verse teaches that it is lifted for the festival pilgrims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "they are told how beloved they are before the Omnipresent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ראו חיבתכם לפני המקום"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      },
+      {
+       "claim": "are there no more miracles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותו ליכא"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "they bore fruit in season and dropped it in the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מוציאין פירותיהן בזמנן וכשהרוח מנשבת בהן נושרין"
+       }
+      },
+      {
+       "claim": "they withered when gentiles entered the Heichal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "וכשנכנסו נכרים להיכל יבש"
+       }
+      },
+      {
+       "claim": "the Holy One will restore them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ועתיד הקב\"ה להחזירן שנאמר פרוח תפרח"
+       }
+      },
+      {
+       "claim": "summary: the answer to Rav Oshaya's trees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      },
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      },
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "the smoke meant is that of the ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "fire descends from heaven, yet it is a mitzva to bring ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאש יורדת מן השמים מצוה להביא מן ההדיוט"
+       }
+      },
+      {
+       "claim": "crouched like a lion, clear as the sun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רבוצה כארי וברה כחמה"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      },
+      {
+       "claim": "Rav Shmuel bar Inya: written without the heh that is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וארצה בו ואכבד וקרינן ואכבדה מאי שנא דמחוסר ה\"א"
+       }
+      },
+      {
+       "claim": "five things differed between First and Second Temples",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אלו חמשה דברים שהיו בין מקדש ראשון למקדש שני"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      },
+      {
+       "claim": "baraita: six fires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ר שש אשות הן"
+       }
+      },
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Gabriel's and the Shechina's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "יש אש דוחה אש דגבריאל ויש אש אוכלת אש דשכינה"
+       }
+      },
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      },
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "contradiction raised: east always good, west always harsh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "ורמינהו מזרחית לעולם יפה מערבית לעולם קשה"
+       }
+      },
+      {
+       "claim": "Rav Yosef, and some say Mar Zutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ואמר רב יוסף ואיתימא מר זוטרא"
+       }
+      },
+      {
+       "claim": "mnemonic: table north, menorah south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וסימניך שלחן בצפון ומנורה בדרום"
+       }
+      },
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      },
+      {
+       "claim": "the chapter Shivat Yamim ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הדרן עלך שבעת ימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: P16: 'the pure table' (the verse being expounded) appears only on 21a; no line or Rashi on 21b says it, and this field is not a background prerequisite or a continued-speaker label.",
+     "leadRuling": {
+      "severity": "S2",
+      "ruling": "Agreed: no line or Rashi on 21b says השלחן הטהור; naming the verse outside the background item rests on 21a. Reworded in the next version to the exposition on this amud (אלא מלמד)."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l01].label",
+     "class": "SEMANTIC",
+     "value": "Resh Lakish (continued from 21a): a wooden vessel made to rest",
+     "claims": [
+      {
+       "claim": "the continued statement (Resh Lakish, named at the foot of 21a) speaks of a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l01].text",
+     "class": "SEMANTIC",
+     "value": "It is a wooden vessel made to rest, and every wooden vessel made to rest is not susceptible to impurity and serves as a barrier against impurity. Rashi: a wooden vessel is compared to a sack (Leviticus 11), which is moved about full and empty; the table's gold overlay is nullified to it, and the table is called wood.",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "Rashi: a wooden vessel is compared to a sack",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ לענין טומאה הוקש לשק"
+       }
+      },
+      {
+       "claim": "Rashi: moved about full and empty",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מיטלטל מלא וריקן"
+       }
+      },
+      {
+       "claim": "Rashi: the table's gold overlay is nullified to it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "בטל ציפוי לגביה"
+       }
+      },
+      {
+       "claim": "Rashi: the vessel is the table, which the Torah calls wood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שלחן דקרייא רחמנא עץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1-2 raise the difficulty that a resting wooden vessel is not susceptible to impurity, so objection fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l03].label",
+     "class": "SEMANTIC",
+     "value": "Rather: it was lifted for the pilgrims",
+     "claims": [
+      {
+       "claim": "label: the answer is that it was lifted for the pilgrims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l03].text",
+     "class": "SEMANTIC",
+     "value": "Rather, it teaches that they lift it for the festival pilgrims and say to them: see how beloved you are before the Omnipresent, its removal is like its arrangement, as it says 'to put hot bread on the day it is taken away'. Rashi: they would show it outside.",
+     "claims": [
+      {
+       "claim": "step text: they lift it for those going up for the festival",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "they are told how beloved they are before the Omnipresent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ראו חיבתכם לפני המקום"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      },
+      {
+       "claim": "Rashi: they showed it outside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומראין אותו לחוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3-6 resolve that difficulty with 'rather', so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l06].label",
+     "class": "SEMANTIC",
+     "value": "Are there no more? Rav Oshaya's golden trees",
+     "claims": [
+      {
+       "claim": "are there no more miracles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותו ליכא"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l06].text",
+     "class": "SEMANTIC",
+     "value": "Rav Oshaya: when Solomon built the Temple he planted in it all kinds of golden fruit trees, which bore their fruit in its season and dropped it when the wind blew on them ('his fruit shall rustle like Lebanon'); when gentiles entered the Heichal they withered ('the blossom of Lebanon withers'); and the Holy One will restore them ('it shall blossom abundantly... the glory of Lebanon is given to it'). Rashi: Lebanon is the Temple, and the rustling is the fruits knocking together in the wind.",
+     "claims": [
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "they bore fruit in season and dropped it in the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מוציאין פירותיהן בזמנן וכשהרוח מנשבת בהן נושרין"
+       }
+      },
+      {
+       "claim": "they withered when gentiles entered the Heichal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "וכשנכנסו נכרים להיכל יבש"
+       }
+      },
+      {
+       "claim": "the Holy One will restore them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ועתיד הקב\"ה להחזירן שנאמר פרוח תפרח"
+       }
+      },
+      {
+       "claim": "Rashi: Lebanon is the Temple; rustling is fruits knocking in the wind",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בלבנון ולבנון הוא בית המקדש ומהו הרעש כשהרוח נושבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l06].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 6-13 ask 'are there no more' and cite Rav Oshaya against the list, so challenge fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l14].label",
+     "class": "SEMANTIC",
+     "value": "Permanent miracles are not counted",
+     "claims": [
+      {
+       "claim": "label of the final answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l14].text",
+     "class": "SEMANTIC",
+     "value": "Permanent miracles are not counted. Now that we have come to this, the Ark and the cherubs too are permanent miracles. Rashi: fixed and standing always in their place.",
+     "claims": [
+      {
+       "claim": "step text: fixed miracles are not listed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      },
+      {
+       "claim": "Rashi: fixed and standing always in their place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קבועים ועומדים תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l14].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 14 replies that permanent miracles are not counted, so answer fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A short objection and answer followed by a challenge from an aggadic report is reasonably intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the table is a wooden vessel made to rest, which is not susceptible to impurity, what does the exposition say the verse teaches instead, and why are Rav Oshaya's golden trees not on the list of miracles?",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "hint asks what is taught instead, answered by the lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "hint asks why the trees are unlisted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The table lifted for the pilgrims, Rav Oshaya's golden trees, and miracles not counted",
+     "claims": [
+      {
+       "claim": "title names the table lifted for the pilgrims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "title: miracles not counted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens inside an exposition of 'the pure table': the table (Rashi) is a wooden vessel made to rest, and such a vessel is not susceptible to impurity (Rashi: a wooden vessel is compared to a sack, which is moved about full and empty; the table's gold overlay is nullified to it). Rather, the verse teaches that they would lift it for the festival pilgrims and say: see how beloved you are before the Omnipresent, its removal is like its arrangement, as it says 'to put hot bread on the day it is taken away'. The Gemara asks: are there no more miracles? Rav Oshaya said that when Solomon built the Temple he planted all kinds of golden fruit trees, which bore fruit in their season and dropped it when the wind blew ('his fruit shall rustle like Lebanon'); when gentiles entered the Heichal they withered ('the blossom of Lebanon withers'), and the Holy One will restore them ('it shall blossom abundantly... the glory of Lebanon is given to it'). The answer: permanent miracles are not counted; and now that we have come to this, the Ark and the cherubs too are permanent miracles.",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "Rashi: the vessel is the table, which the Torah calls wood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שלחן דקרייא רחמנא עץ"
+       }
+      },
+      {
+       "claim": "Rashi: a wooden vessel is compared to a sack",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ לענין טומאה הוקש לשק"
+       }
+      },
+      {
+       "claim": "Rashi: moved about full and empty",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מיטלטל מלא וריקן"
+       }
+      },
+      {
+       "claim": "Rashi: the table's gold overlay is nullified to it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "בטל ציפוי לגביה"
+       }
+      },
+      {
+       "claim": "overview: the lifting for the festival pilgrims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "they are told how beloved they are before the Omnipresent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ראו חיבתכם לפני המקום"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      },
+      {
+       "claim": "are there no more miracles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ותו ליכא"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "they bore fruit in season and dropped it in the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מוציאין פירותיהן בזמנן וכשהרוח מנשבת בהן נושרין"
+       }
+      },
+      {
+       "claim": "they withered when gentiles entered the Heichal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "וכשנכנסו נכרים להיכל יבש"
+       }
+      },
+      {
+       "claim": "the Holy One will restore them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ועתיד הקב\"ה להחזירן שנאמר פרוח תפרח"
+       }
+      },
+      {
+       "claim": "overview: the answer about fixed miracles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: P16: 'the pure table' (the verse being expounded) appears only on 21a; no line or Rashi on 21b says it, and this field is not a background prerequisite or a continued-speaker label.",
+     "leadRuling": {
+      "severity": "S2",
+      "ruling": "Agreed: no line or Rashi on 21b says השלחן הטהור; naming the verse outside the background item rests on 21a. Reworded in the next version."
+     }
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A wooden vessel made to rest in its place; the Gemara states that it is not susceptible to impurity. Rashi: a wooden vessel is compared to a sack, which is moved about full and empty.",
+     "claims": [
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "Rashi: a wooden vessel is compared to a sack",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ לענין טומאה הוקש לשק"
+       }
+      },
+      {
+       "claim": "Rashi: moved about full and empty",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מיטלטל מלא וריקן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "כְּלִי עֵץ הֶעָשׂוּי לְנַחַת",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kli etz he'asui lenachat",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The festival pilgrims, for whom the table was lifted.",
+     "claims": [
+      {
+       "claim": "the pilgrims are those for whom it was lifted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "עוֹלֵי רְגָלִים",
+     "claims": [
+      {
+       "claim": "the term for the festival pilgrims on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "olei regalim",
+     "claims": [
+      {
+       "claim": "transliteration of the pilgrims term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Permanent miracles; Rashi: fixed and standing always in their place. The Gemara says they are not counted.",
+     "claims": [
+      {
+       "claim": "topic glossary: such miracles are not counted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "Rashi: fixed and standing always in their place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קבועים ועומדים תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "נִיסֵּי דִּקְבִיעִי",
+     "claims": [
+      {
+       "claim": "topic glossary Hebrew term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "nisei dikvi'ei",
+     "claims": [
+      {
+       "claim": "topic glossary transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The verse is read for what it shows the people: the table was lifted so the pilgrims could see the bread as warm at its removal as at its arrangement, and be told how beloved they are before the Omnipresent.",
+     "claims": [
+      {
+       "claim": "aha: lifting lets the pilgrims see",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "they are told how beloved they are before the Omnipresent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ראו חיבתכם לפני המקום"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The exposition answers the first point with 'rather': the verse teaches that the table was lifted for the pilgrims, who were told to see how beloved they are before the Omnipresent, since the bread was as warm at its removal as at its arrangement. Rashi explains the premise: a wooden vessel is compared to a sack, which is moved about full and empty, and the table's gold overlay is nullified to it; and he says they showed it outside. The Gemara then raises Rav Oshaya's golden trees and answers that the list does not count permanent miracles (Rashi: fixed and standing always in their place), adding that the Ark and the cherubs too are permanent miracles.",
+     "claims": [
+      {
+       "claim": "core move: 'rather' answers with the lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "they are told how beloved they are before the Omnipresent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ראו חיבתכם לפני המקום"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      },
+      {
+       "claim": "Rashi: a wooden vessel is compared to a sack",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ לענין טומאה הוקש לשק"
+       }
+      },
+      {
+       "claim": "Rashi: moved about full and empty",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מיטלטל מלא וריקן"
+       }
+      },
+      {
+       "claim": "Rashi: the table's gold overlay is nullified to it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "בטל ציפוי לגביה"
+       }
+      },
+      {
+       "claim": "Rashi: they showed it outside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומראין אותו לחוץ"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "core move: the list skips fixed miracles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "Rashi: fixed and standing always in their place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קבועים ועומדים תמיד"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The exposition of 'the pure table' meets a difficulty: the table is a wooden vessel made to rest, and such a vessel is not susceptible to impurity. Separately, Rav Oshaya reports a wonder in the Temple, golden trees that bore and dropped fruit, which the list of miracles does not include.",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "they bore fruit in season and dropped it in the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מוציאין פירותיהן בזמנן וכשהרוח מנשבת בהן נושרין"
+       }
+      },
+      {
+       "claim": "tension: the trees are missing from the list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: P16: 'the pure table' (the verse being expounded) appears only on 21a; no line or Rashi on 21b says it, and this field is not a background prerequisite or a continued-speaker label.",
+     "leadRuling": {
+      "severity": "S2",
+      "ruling": "Agreed: no line or Rashi on 21b says השלחן הטהור; naming the verse outside the background item rests on 21a. Reworded in the next version."
+     }
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If the table is a wooden vessel made to rest, which is not susceptible to impurity, what does the verse teach about it instead, and why does the list of miracles leave out Rav Oshaya's golden trees?",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "question's answer is the lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "question: why the trees are left out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners read line 1 as ruling that the table cannot become impure. The line states that rule for a wooden vessel made to rest only to set up the difficulty; 'rather' then reads the verse as teaching that the table was lifted for the pilgrims.",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "blocker: 'rather' turns to the lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the rule that such a vessel is not susceptible to impurity is on line 2 (line 1 ends at 'וכל כלי [עץ]'), so crediting it to line 1 is loose.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed: the rule אינו מקבל טומאה stands on line 2, not line 1; one line off, meaning unchanged. Fixed in the next version."
+     }
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Lifted for the pilgrims: warm at removal as at arrangement. Golden trees, Ark and cherubs: permanent miracles, not counted.",
+     "claims": [
+      {
+       "claim": "anchor: lifted for the pilgrims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      },
+      {
+       "claim": "anchor: trees, Ark, cherubs not counted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The verse is read as teaching that the table was lifted to show the pilgrims the warm bread. The golden trees are not counted because permanent miracles are not counted, and the same holds for the Ark and the cherubs.",
+     "claims": [
+      {
+       "claim": "resolution: lifted to show the bread",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      },
+      {
+       "claim": "resolution: trees uncounted as permanent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud the table is lifted to show the pilgrims that its bread stays warm from arrangement to removal, and the list of miracles leaves out permanent ones: Rav Oshaya's golden trees, and also the Ark and the cherubs.",
+     "claims": [
+      {
+       "claim": "takeaway: the table is lifted to show the pilgrims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      },
+      {
+       "claim": "takeaway: list leaves out permanent ones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines explain ideas about the table and miracles without a ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Line 1 states the rule for a wooden vessel made to rest only as the difficulty. With 'rather' (אלא) the exposition reads the verse as teaching that the table was lifted for the pilgrims.",
+     "claims": [
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "correction: the verse teaches the lifting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the rule that such a vessel is not susceptible to impurity is on line 2 (line 1 ends at 'וכל כלי [עץ]'), so crediting it to line 1 is loose.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed: the rule אינו מקבל טומאה stands on line 2, not line 1; one line off, meaning unchanged. Fixed in the next version."
+     }
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Line 1 rules that the table cannot become impure.",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara's answer is that permanent miracles are not counted (ניסי דקביעי לא קא חשיב), and it applies the same answer to the Ark and the cherubs.",
+     "claims": [
+      {
+       "claim": "correction gives the real reason for omission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The golden trees were left off the list because they withered when gentiles entered the Heichal.",
+     "claims": [
+      {
+       "claim": "they withered when gentiles entered the Heichal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "וכשנכנסו נכרים להיכל יבש"
+       }
+      },
+      {
+       "claim": "misconception concerns why trees are omitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 21a: the Gemara discusses which miracles in the Temple the list of ten counts, answering that it counts miracles seen outside and not those inside; it calls the shewbread a miracle seen outside and cites Resh Lakish on 'the pure table': 'pure' implies that it can become impure.",
+     "claims": [
+      {
+       "claim": "21a: the list of ten miracles",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "וזה אחד מעשרה נסים שנעשו במקדש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "21a: counts outside miracles, not inside ones",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "21a: shewbread is an outside miracle",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לחם הפנים ניסי דבראי הוא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "21a: Resh Lakish, 'pure' implies it can become impure",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "טהור מכלל שהוא טמא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background from 21a: the Gemara also cites a tradition that the place of the Ark is not counted in the measure and that the cherubs stood by a miracle.",
+     "claims": [
+      {
+       "claim": "21a: tradition that the Ark's place is not in the measure",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מסורת בידינו מאבותינו מקום ארון אינו מן המדה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "21a: the cherubs stood by a miracle",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "כרובים בנס היו עומדין"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "That they would lift the table for the festival pilgrims and tell them: see how beloved you are before the Omnipresent, its removal is like its arrangement, as it says 'to put hot bread on the day it is taken away'.",
+     "claims": [
+      {
+       "claim": "answer: they would lift the table for the pilgrims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "they are told how beloved they are before the Omnipresent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ראו חיבתכם לפני המקום"
+       }
+      },
+      {
+       "claim": "its removal is like its arrangement; hot bread on the day taken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שסילוקו כסדורו שנאמר לשום לחם חום ביום הלקחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Once the table is a wooden vessel made to rest, which cannot become impure, what does the exposition say the verse teaches?",
+     "claims": [
+      {
+       "claim": "the difficulty: it is a wooden vessel made to rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כלי עץ העשוי לנחת הוא"
+       }
+      },
+      {
+       "claim": "a wooden vessel made to rest is not susceptible to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "העשוי לנחת אינו מקבל טומאה וחוצץ בפני טומאה"
+       }
+      },
+      {
+       "claim": "question asks what follows the difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: the stem asserts as given that the table is a resting wooden vessel 'which cannot become impure', the difficulty that 'אלא' rejects, and contradicts this topic's own learningBlocker and misconception on the same screen.",
+     "leadRuling": {
+      "severity": "S2",
+      "ruling": "Agreed: the stem asserts as given that the table cannot become impure, while אלא turns from that difficulty and the same topic's misconception says line 1 states it only as the difficulty; two parts of one screen disagree. Rewritten in the next version."
+     }
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Permanent miracles are not counted. Now that we have come to this, the Ark and the cherubs too are permanent miracles.",
+     "claims": [
+      {
+       "claim": "answer: they are permanent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why are Rav Oshaya's golden trees not counted among the miracles, and what else does the Gemara say falls under the same answer?",
+     "claims": [
+      {
+       "claim": "Rav Oshaya: Solomon planted golden fruit trees in the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "בית המקדש נטע בו כל מיני מגדים של זהב"
+       }
+      },
+      {
+       "claim": "question on why trees are uncounted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ניסי דקביעי לא קא חשיב"
+       }
+      },
+      {
+       "claim": "the Ark and cherubs too are permanent miracles",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-021b-l14",
+        "quote": "אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Priests lifting the table with the shewbread before the festival pilgrims: 'see how beloved you are before the Omnipresent'",
+     "claims": [
+      {
+       "claim": "image of the lifting before pilgrims",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מלמד שמגביהין אותו לעולי רגלים"
+       }
+      },
+      {
+       "claim": "they are told how beloved they are before the Omnipresent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ראו חיבתכם לפני המקום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: P5: line 3 says only 'מגביהין אותו'; naming priests is the write-up's inference.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed: line 3 says only מגביהין אותו without naming who lifts; naming priests is an inference. Fixed in the next version."
+     }
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lifting the table before the pilgrims is something done, so action fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Rav Oshaya's three stages of the golden trees: bearing fruit in season in Solomon's Temple, withering when gentiles entered the Heichal, restored in the future",
+     "claims": [
+      {
+       "claim": "they bore fruit in season and dropped it in the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מוציאין פירותיהן בזמנן וכשהרוח מנשבת בהן נושרין"
+       }
+      },
+      {
+       "claim": "they withered when gentiles entered the Heichal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "וכשנכנסו נכרים להיכל יבש"
+       }
+      },
+      {
+       "claim": "the Holy One will restore them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ועתיד הקב\"ה להחזירן שנאמר פרוח תפרח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Bearing, withering and restoration happen in order, so sequence fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-021b-s02",
+   "lineRange": {
+    "startVilnaLine": 15,
+    "endVilnaLine": 31
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked all fields against lines for carried-over wrong facts."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked named speakers and layer attributions against the lines and Rashi."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker labels across step labels, texts and quizzes."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared takeaway, aha and anchor with the resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and takeaway claim no more than the lines answer."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared fields with the 22a opening lines about the lottery; none appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each sentence against this amud's lines and Rashi."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz stem and answer against the lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic states no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared title, whats, hint and summary with the steps."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read both misconceptions and corrections."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related topics carry ids only, no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read both visualizable items against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each step and quiz source line holds its claim."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked refs and claims against the range and shared-line segments."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-021b-l15].label",
+     "class": "SEMANTIC",
+     "value": "Was there smoke in the arrangement?",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l15].text",
+     "class": "SEMANTIC",
+     "value": "The Master said: 'and the smoke of the arrangement'. Was there smoke in the arrangement? A baraita teaches five things said of the fire of the arrangement: crouching like a lion, clear as the sun, it has substance, it consumes wet like dry, and it raises no smoke. Rashi: the lion was an ember that fell from heaven in the days of Solomon and lay on the altar until Menashe removed it; its substance is in its flame.",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      },
+      {
+       "claim": "baraita: five things said of the fire of the arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "חמשה דברים נאמרו באש של מערכה"
+       }
+      },
+      {
+       "claim": "crouched like a lion, clear as the sun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רבוצה כארי וברה כחמה"
+       }
+      },
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "Rashi: an ember fell from heaven in Solomon's days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "גחלת שנפלה"
+       }
+      },
+      {
+       "claim": "Rashi: it lay on the altar until Menashe removed it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "המזבח עד שבא מנשה וסילקה"
+       }
+      },
+      {
+       "claim": "Rashi: substance is in its flame",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "בשלהבת שלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l15].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 15-17 question the Master's 'smoke' from a baraita, so challenge fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l18].label",
+     "class": "SEMANTIC",
+     "value": "The smoke of the ordinary fire",
+     "claims": [
+      {
+       "claim": "label: smoke belongs to ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l18].text",
+     "class": "SEMANTIC",
+     "value": "When we speak of smoke, it is of the ordinary fire, as a baraita teaches: 'and the sons of Aaron the priest shall put fire on the altar', even though fire descends from heaven, it is a mitzva to bring from the ordinary. Rashi: the ordinary fire they would bring beside it.",
+     "claims": [
+      {
+       "claim": "step text: when smoke is mentioned it is the ordinary fire's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "baraita on the sons of Aaron putting fire on the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "fire descends from heaven, yet it is a mitzva to bring ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאש יורדת מן השמים מצוה להביא מן ההדיוט"
+       }
+      },
+      {
+       "claim": "Rashi: the ordinary fire they brought beside it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "באש הדיוט שהיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l18].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 18-19 resolve it as the ordinary fire's smoke, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l19].label",
+     "class": "SEMANTIC",
+     "value": "Lion or dog: First Temple and Second Temple",
+     "claims": [
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l19].text",
+     "class": "SEMANTIC",
+     "value": "Crouching like a lion? A baraita: R. Chanina, deputy of the priests, said: I saw it, and it crouched like a dog. Not difficult: here the First Temple, there the Second Temple.",
+     "claims": [
+      {
+       "claim": "crouched like a lion?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רבוצה כארי"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l19].type",
+     "class": "METADATA",
+     "value": "contradiction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 19-21 set the lion against R. Chanina's dog and resolve by Temple, so contradiction fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l21].label",
+     "class": "SEMANTIC",
+     "value": "Was there fire in the Second Temple? The missing heh",
+     "claims": [
+      {
+       "claim": "was there such fire in the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ובמקדש שני מי הואי"
+       }
+      },
+      {
+       "claim": "Rav Shmuel bar Inya: written without the heh that is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וארצה בו ואכבד וקרינן ואכבדה מאי שנא דמחוסר ה\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l21].text",
+     "class": "SEMANTIC",
+     "value": "Rav Shmuel bar Inya: 'and I will be pleased with it and I will be glorified' is written ואכבד and read ואכבדה; it lacks the heh for five things that differed between the First and Second Temples: the Ark, kapporet and cherubs, fire, the Shechina, the holy spirit, and the Urim veTumim. Rashi: the verse is in Haggai's prophecy about the Second Temple; Ark, kapporet and cherubs are one item.",
+     "claims": [
+      {
+       "claim": "Rav Shmuel bar Inya: written without the heh that is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וארצה בו ואכבד וקרינן ואכבדה מאי שנא דמחוסר ה\"א"
+       }
+      },
+      {
+       "claim": "five things differed between First and Second Temples",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אלו חמשה דברים שהיו בין מקדש ראשון למקדש שני"
+       }
+      },
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      },
+      {
+       "claim": "and the Urim veTumim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ורוח הקודש ואורים ותומים"
+       }
+      },
+      {
+       "claim": "Rashi: the verse is about the Second Temple, in Haggai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בנבואת חגי"
+       }
+      },
+      {
+       "claim": "Rashi: Ark, kapporet, cherubs are one item",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "כוליה חדא מילתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l21].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 21-25 ask whether that fire existed in the Second Temple, so challenge fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l25a].label",
+     "class": "SEMANTIC",
+     "value": "It was there but did not assist",
+     "claims": [
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l25a].text",
+     "class": "SEMANTIC",
+     "value": "They answer: yes, it was there; it did not assist.",
+     "claims": [
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l25a].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 25 replies that the fire was there but did not assist, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l25].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: six kinds of fire",
+     "claims": [
+      {
+       "claim": "baraita: six fires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ר שש אשות הן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l25].text",
+     "class": "SEMANTIC",
+     "value": "There are six fires: one that eats and does not drink, one that drinks and does not eat, one that eats and drinks, one that consumes wet like dry, fire that pushes away fire, and fire that eats fire.",
+     "claims": [
+      {
+       "claim": "baraita: six fires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ר שש אשות הן"
+       }
+      },
+      {
+       "claim": "eats not drinks, drinks not eats, eats and drinks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "יש אוכלת ואינה שותה ויש שותה ואינה אוכלת ויש אוכלת ושותה"
+       }
+      },
+      {
+       "claim": "wet like dry, pushes fire, eats fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אוכלת לחין כיבשין ויש אש דוחה אש ויש אש אוכלת אש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l25].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 25-27 are a taught list of six fires, so teaching fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l27].label",
+     "class": "SEMANTIC",
+     "value": "The six fires identified",
+     "claims": [
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Gabriel's and the Shechina's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "יש אש דוחה אש דגבריאל ויש אש אוכלת אש דשכינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l27].text",
+     "class": "SEMANTIC",
+     "value": "Eats and does not drink: ours. Drinks and does not eat: of the sick (Rashi: fever, which is like fire, thirsts for water and does not want to eat). Eats and drinks: Elijah's, 'and the water in the trench it licked up'. Wet like dry: the arrangement's. Pushes away fire: Gabriel's (Rashi: he came down to save Chananya, Mishael and Azarya, cooled the furnace inside and heated it outside to burn those who threw them in). Eats fire: the Shechina's, as the Master said: He put out His finger among them and burned them (Rashi: the groups of angels who said 'what is man that You are mindful of him', Sanhedrin 38b).",
+     "claims": [
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Rashi: fever, like fire, thirsty and no wish to eat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מן הקדחת שהוא כאש וצמא"
+       }
+      },
+      {
+       "claim": "Elijah's: licked up the water in the trench",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דאליהו דכתיב ואת המים אשר בתעלה לחכה"
+       }
+      },
+      {
+       "claim": "wet like dry is the arrangement's fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אוכלת לחין כיבשין דמערכה"
+       }
+      },
+      {
+       "claim": "Gabriel's and the Shechina's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "יש אש דוחה אש דגבריאל ויש אש אוכלת אש דשכינה"
+       }
+      },
+      {
+       "claim": "Rashi: he came down to save Chananya, Mishael, Azarya",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "להציל חנניה מישאל ועזריה שצינן את"
+       }
+      },
+      {
+       "claim": "Rashi: cooled inside, heated outside to burn those who threw them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "הכבשן מבפנים והקדיח מבחוץ לשרוף"
+       }
+      },
+      {
+       "claim": "the Master said: He put out His finger and burned them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "דאמר מר הושיט אצבעו ביניהם ושרפן"
+       }
+      },
+      {
+       "claim": "Rashi: companies of angels who said 'what is man', Sanhedrin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גבי כיתות של"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l27].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 28-31 identify each listed fire, so explanation fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three linked objections and a six-item list make intermediate reasonable."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the fire of the arrangement raised no smoke, whose smoke does the Master speak of, and how can the Second Temple have had a fire that crouched like a dog when its missing heh counts fire among the five things it lacked?",
+     "claims": [
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "hint asks whose smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      },
+      {
+       "claim": "Rav Shmuel bar Inya: written without the heh that is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וארצה בו ואכבד וקרינן ואכבדה מאי שנא דמחוסר ה\"א"
+       }
+      },
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Smoke from a fire that raises none, lion or dog, the fire of the Second Temple, and six kinds of fire",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      },
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "was there such fire in the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ובמקדש שני מי הואי"
+       }
+      },
+      {
+       "claim": "baraita: six fires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ר שש אשות הן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Master said 'and the smoke of the arrangement'. Was there smoke? A baraita lists five things said of the fire of the arrangement: it crouched like a lion, was clear as the sun, had substance, consumed wet wood like dry, and raised no smoke. The answer: the smoke meant is that of the ordinary fire, since a baraita on 'and the sons of Aaron the priest shall put fire on the altar' teaches that even though fire descends from heaven, it is a mitzva to bring fire from the ordinary. Crouched like a lion? R. Chanina, deputy of the priests, said he saw it crouching like a dog. Not difficult: the First Temple and the Second. Was there fire in the Second Temple at all? Rav Shmuel bar Inya: 'and I will be glorified' (ואכבד) is written without the heh that is read, for five things that differed between the First and Second Temples: the Ark, kapporet and cherubs, fire, the Shechina, the holy spirit and the Urim veTumim. The answer: it was there, but it did not assist. A baraita then lists six kinds of fire, and the Gemara names each: ours, the sick person's, Elijah's, the arrangement's, Gabriel's and the Shechina's.",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      },
+      {
+       "claim": "baraita: five things said of the fire of the arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "חמשה דברים נאמרו באש של מערכה"
+       }
+      },
+      {
+       "claim": "crouched like a lion, clear as the sun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רבוצה כארי וברה כחמה"
+       }
+      },
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "overview: answer about whose smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "baraita on the sons of Aaron putting fire on the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "fire descends from heaven, yet it is a mitzva to bring ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאש יורדת מן השמים מצוה להביא מן ההדיוט"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      },
+      {
+       "claim": "was there such fire in the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ובמקדש שני מי הואי"
+       }
+      },
+      {
+       "claim": "Rav Shmuel bar Inya: written without the heh that is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וארצה בו ואכבד וקרינן ואכבדה מאי שנא דמחוסר ה\"א"
+       }
+      },
+      {
+       "claim": "five things differed between First and Second Temples",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אלו חמשה דברים שהיו בין מקדש ראשון למקדש שני"
+       }
+      },
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      },
+      {
+       "claim": "and the Urim veTumim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ורוח הקודש ואורים ותומים"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      },
+      {
+       "claim": "baraita: six fires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ר שש אשות הן"
+       }
+      },
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Elijah's: licked up the water in the trench",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דאליהו דכתיב ואת המים אשר בתעלה לחכה"
+       }
+      },
+      {
+       "claim": "wet like dry is the arrangement's fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אוכלת לחין כיבשין דמערכה"
+       }
+      },
+      {
+       "claim": "Gabriel's and the Shechina's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "יש אש דוחה אש דגבריאל ויש אש אוכלת אש דשכינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The fire of the arrangement of wood on the altar; a baraita says it crouched like a lion, was clear as the sun, had substance, consumed wet like dry and raised no smoke.",
+     "claims": [
+      {
+       "claim": "baraita: five things said of the fire of the arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "חמשה דברים נאמרו באש של מערכה"
+       }
+      },
+      {
+       "claim": "crouched like a lion, clear as the sun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רבוצה כארי וברה כחמה"
+       }
+      },
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "אֵשׁ שֶׁל מַעֲרָכָה",
+     "claims": [
+      {
+       "claim": "baraita: five things said of the fire of the arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "חמשה דברים נאמרו באש של מערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "esh shel ma'aracha",
+     "claims": [
+      {
+       "claim": "baraita: five things said of the fire of the arrangement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "חמשה דברים נאמרו באש של מערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Ordinary; here the ordinary fire the priests brought, which the Gemara says is the source of the smoke.",
+     "claims": [
+      {
+       "claim": "glossary: ordinary fire as source of smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "fire descends from heaven, yet it is a mitzva to bring ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאש יורדת מן השמים מצוה להביא מן ההדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "הֶדְיוֹט",
+     "claims": [
+      {
+       "claim": "the term hedyot on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "hedyot",
+     "claims": [
+      {
+       "claim": "transliteration of hedyot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Deputy of the priests; the title of R. Chanina, who said he saw the altar fire crouching like a dog.",
+     "claims": [
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "סְגַן הַכֹּהֲנִים",
+     "claims": [
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "segan hakohanim",
+     "claims": [
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rav Shmuel bar Inya's missing heh stands for five things the Second Temple lacked, fire among them, yet the Gemara answers that the fire was there and only did not assist.",
+     "claims": [
+      {
+       "claim": "Rav Shmuel bar Inya: written without the heh that is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וארצה בו ואכבד וקרינן ואכבדה מאי שנא דמחוסר ה\"א"
+       }
+      },
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Each difficulty is answered on the page. The smoke is that of the ordinary fire the priests brought, since bringing it is a mitzva even though fire descends from heaven (Rashi: the ordinary fire they would bring beside it). The lion is the First Temple and the dog the Second. Fire in the Second Temple was there but did not assist. Rashi adds that the lion-shaped fire was an ember that fell from heaven in Solomon's days and stayed on the altar until Menashe removed it. The baraita of six fires then places the fire of the arrangement among them as the one that consumes wet like dry.",
+     "claims": [
+      {
+       "claim": "core move: first difficulty answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "fire descends from heaven, yet it is a mitzva to bring ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאש יורדת מן השמים מצוה להביא מן ההדיוט"
+       }
+      },
+      {
+       "claim": "Rashi: the ordinary fire they brought beside it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "באש הדיוט שהיו"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      },
+      {
+       "claim": "Rashi: an ember fell from heaven in Solomon's days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "גחלת שנפלה"
+       }
+      },
+      {
+       "claim": "Rashi: it lay on the altar until Menashe removed it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "המזבח עד שבא מנשה וסילקה"
+       }
+      },
+      {
+       "claim": "wet like dry, pushes fire, eats fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אוכלת לחין כיבשין ויש אש דוחה אש ויש אש אוכלת אש"
+       }
+      },
+      {
+       "claim": "wet like dry is the arrangement's fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אוכלת לחין כיבשין דמערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the baraita (lines 25-27) lists only the kind 'consumes wet like dry'; assigning it to the arrangement ('דמערכה', lines 29-30) is the Gemara's identification, not the baraita's.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed for both topics: in s02 the baraita lists the kind אוכלת לחין כיבשין and the Gemara assigns it (דמערכה); in s03 Rashi ties only north, east and west to a wind. Fixed in the next version."
+     }
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Master's statement mentions the smoke of the arrangement, while a baraita says the fire of the arrangement raised no smoke; the fire is said to crouch like a lion and also like a dog; and the Second Temple is said to have had that fire although Rav Shmuel bar Inya counts fire among the five things it lacked.",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      },
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "crouched like a lion, clear as the sun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רבוצה כארי וברה כחמה"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      },
+      {
+       "claim": "five things differed between First and Second Temples",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אלו חמשה דברים שהיו בין מקדש ראשון למקדש שני"
+       }
+      },
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How can the Master speak of the smoke of the arrangement when a baraita says the fire of the arrangement raised no smoke?",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      },
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners take Rav Shmuel bar Inya's list as proof that the Second Temple had no heavenly fire at all. The Gemara's answer is 'yes, it was there; it did not assist' (אין מיהוה הוה, סיועי לא מסייעא).",
+     "claims": [
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "No smoke from heaven's fire, smoke from the ordinary fire; lion in the First, dog in the Second; there but not helping. Six fires: ours, the sick, Elijah, the arrangement, Gabriel, the Shechina.",
+     "claims": [
+      {
+       "claim": "anchor: smoke from ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      },
+      {
+       "claim": "baraita: six fires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ר שש אשות הן"
+       }
+      },
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Elijah's: licked up the water in the trench",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דאליהו דכתיב ואת המים אשר בתעלה לחכה"
+       }
+      },
+      {
+       "claim": "wet like dry is the arrangement's fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אוכלת לחין כיבשין דמערכה"
+       }
+      },
+      {
+       "claim": "Gabriel's and the Shechina's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "יש אש דוחה אש דגבריאל ויש אש אוכלת אש דשכינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The smoke belongs to the ordinary fire; lion is First Temple and dog is Second Temple; in the Second Temple the fire was there but did not assist. The six fires are identified one by one.",
+     "claims": [
+      {
+       "claim": "resolution: smoke is the ordinary fire's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      },
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Gabriel's and the Shechina's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "יש אש דוחה אש דגבריאל ויש אש אוכלת אש דשכינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud the fire of the arrangement raises no smoke, so the smoke is the ordinary fire's; it crouched like a lion in the First Temple and like a dog in the Second, where it was present but did not assist.",
+     "claims": [
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "takeaway: the smoke is not heaven's fire's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "crouched like a lion, clear as the sun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רבוצה כארי וברה כחמה"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines explain the nature of the altar fire with no ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "A baraita says the fire of the arrangement raised no smoke; the Gemara answers that the smoke spoken of is the ordinary fire's (כי קא אמרינן בדהדיוט).",
+     "claims": [
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "correction: smoke spoken of is ordinary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The smoke of the arrangement came from the fire that descended from heaven.",
+     "claims": [
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      },
+      {
+       "claim": "misconception is refuted by the answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers: yes, it was there; it did not assist (אין מיהוה הוה, סיועי לא מסייעא). The Gemara places R. Chanina's fire, crouching like a dog, in the Second Temple.",
+     "claims": [
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "There was no heavenly fire at all in the Second Temple, since fire is among the five things it lacked.",
+     "claims": [
+      {
+       "claim": "Ark, kapporet, cherubs, fire, Shechina, holy spirit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ארון וכפורת וכרובים אש ושכינה ורוח הקודש"
+       }
+      },
+      {
+       "claim": "yes, it was there; it did not assist",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אמרי אין מיהוה הוה סיועי לא מסייעא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The smoke spoken of is that of the ordinary fire, since a baraita on 'and the sons of Aaron the priest shall put fire on the altar' teaches that even though fire descends from heaven, it is a mitzva to bring fire from the ordinary.",
+     "claims": [
+      {
+       "claim": "answer to the smoke quiz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כי קא אמרינן בדהדיוט"
+       }
+      },
+      {
+       "claim": "baraita on the sons of Aaron putting fire on the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ונתנו בני אהרן הכהן אש על המזבח"
+       }
+      },
+      {
+       "claim": "fire descends from heaven, yet it is a mitzva to bring ordinary fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאש יורדת מן השמים מצוה להביא מן ההדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara reconcile the smoke of the arrangement with the baraita that the fire of the arrangement raised no smoke?",
+     "claims": [
+      {
+       "claim": "the Master said 'smoke of the arrangement'; was there smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ומי הוה עשן במערכה"
+       }
+      },
+      {
+       "claim": "substance, consumes wet like dry, raises no smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ויש בה ממש ואוכלת לחין כיבשין ואינה מעלה עשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The fire of the sick (דחולין). Rashi: fever, which is like fire, thirsts for water and does not want to eat.",
+     "claims": [
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Rashi: fever, like fire, thirsty and no wish to eat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מן הקדחת שהוא כאש וצמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Which fire 'drinks and does not eat', and how does Rashi explain it?",
+     "claims": [
+      {
+       "claim": "eats not drinks, drinks not eats, eats and drinks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "יש אוכלת ואינה שותה ויש שותה ואינה אוכלת ויש אוכלת ושותה"
+       }
+      },
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Rashi: fever, like fire, thirsty and no wish to eat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מן הקדחת שהוא כאש וצמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The altar fire crouching like a lion in the First Temple and like a dog in the Second Temple",
+     "claims": [
+      {
+       "claim": "crouched like a lion, clear as the sun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רבוצה כארי וברה כחמה"
+       }
+      },
+      {
+       "claim": "R. Chanina deputy of the priests saw it crouched like a dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "א\"ר חנינא סגן הכהנים אני ראיתיה ורבוצה ככלב"
+       }
+      },
+      {
+       "claim": "no difficulty: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "לא קשיא כאן במקדש ראשון כאן במקדש שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lion against dog across two Temples is a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The six fires as a chart: eats not drinks (ours), drinks not eats (the sick), eats and drinks (Elijah), wet like dry (the arrangement), pushes fire (Gabriel), eats fire (the Shechina)",
+     "claims": [
+      {
+       "claim": "baraita: six fires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ת\"ר שש אשות הן"
+       }
+      },
+      {
+       "claim": "ours and the sick person's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הא דידן שותה ואינה אוכלת דחולין"
+       }
+      },
+      {
+       "claim": "Elijah's: licked up the water in the trench",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דאליהו דכתיב ואת המים אשר בתעלה לחכה"
+       }
+      },
+      {
+       "claim": "wet like dry is the arrangement's fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "אוכלת לחין כיבשין דמערכה"
+       }
+      },
+      {
+       "claim": "Gabriel's and the Shechina's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "יש אש דוחה אש דגבריאל ויש אש אוכלת אש דשכינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "list",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Six enumerated fires form a list."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-021b-s03",
+   "lineRange": {
+    "startVilnaLine": 31,
+    "endVilnaLine": 42
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked all fields against lines for carried-over wrong facts."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked named speakers and layer attributions against the lines and Rashi."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker labels across step labels, texts and quizzes."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared takeaway, aha and anchor with the resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and takeaway claim no more than the lines answer."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared fields with the 22a opening lines about the lottery; none appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each sentence against this amud's lines and Rashi."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read every quiz stem and answer against the lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic states no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared title, whats, hint and summary with the steps."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read both misconceptions and corrections."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related topics carry ids only, no prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read both visualizable items against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each step and quiz source line holds its claim."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked refs and claims against the range and shared-line segments."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-021b-l31].label",
+     "class": "SEMANTIC",
+     "value": "R. Yitzchak bar Avdimi: all watch the smoke after the Chag",
+     "claims": [
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l31].text",
+     "class": "SEMANTIC",
+     "value": "Does no wind in the world move the smoke of the arrangement from its place? R. Yitzchak bar Avdimi said: at the conclusion of the last festival day of the Chag all look at the smoke of the arrangement. Leaning north: the poor rejoice and householders grieve, for the year's rains are many and their fruits rot. Leaning south: the poor grieve and householders rejoice, for the rains are few and the fruits keep. Rashi: on the Chag they are judged for water; a north lean means a south wind, and the rotting fruit cannot be stored and is sold cheaply.",
+     "claims": [
+      {
+       "claim": "is it so that no wind in the world moves the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אפילו כל הרוחות שבעולם אין מזיזות אותו ממקומו"
+       }
+      },
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      },
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "south lean: poor sad, householders glad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "נטה כלפי דרום עניים עצבין ובעלי בתים שמחין"
+       }
+      },
+      {
+       "claim": "rains few and fruit keeps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מפני שגשמי שנה מועטין ופירותיהן משתמרין"
+       }
+      },
+      {
+       "claim": "Rashi: on the Chag they are judged for water",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "בחג נידונין על"
+       }
+      },
+      {
+       "claim": "Rashi: a north lean means a south wind",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "דרומית נושבת ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "Rashi: cannot store, sell cheaply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואינן יכולין לאוצרן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l31].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31-36 raise R. Yitzchak bar Avdimi's report against the windproof smoke, so challenge fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l36].label",
+     "class": "SEMANTIC",
+     "value": "East and west; it sways like a palm but does not scatter",
+     "claims": [
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l36].text",
+     "class": "SEMANTIC",
+     "value": "Leaning east: all rejoice; west: all grieve (Rashi: the west wind is balanced and brings rain in proper measure; for 'all grieve', it is the wind that dries the seeds). The answer: it went and came like a palm tree, but it did not scatter.",
+     "claims": [
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "Rashi: an east lean is the west wind, balanced, brings rain",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "מערבית שקולה היא ומביאה גשמים"
+       }
+      },
+      {
+       "claim": "Rashi: the wind that dries the seeds",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "המייבשת את הזרעים"
+       }
+      },
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l36].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 36-37 finish the report and answer that the smoke swayed without scattering, so answer fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l37].label",
+     "class": "SEMANTIC",
+     "value": "A baraita on the winds",
+     "claims": [
+      {
+       "claim": "contradiction raised: east always good, west always harsh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "ורמינהו מזרחית לעולם יפה מערבית לעולם קשה"
+       }
+      },
+      {
+       "claim": "north wind good for wheat at a third, harsh for olives setting fruit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רוח צפונית יפה לחטין בשעה שהביאו שליש וקשה לזיתים בזמן שהן חונטין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l37].text",
+     "class": "SEMANTIC",
+     "value": "The Master said: east, all rejoice; west, all grieve. A baraita contradicts it: the east wind is always good, the west always harsh; the north wind is good for wheat when it has reached a third and harsh for olives when they set fruit; the south wind is harsh for wheat at a third and good for olives when they set fruit.",
+     "claims": [
+      {
+       "claim": "the Master said: east all glad, west all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר מר כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "contradiction raised: east always good, west always harsh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "ורמינהו מזרחית לעולם יפה מערבית לעולם קשה"
+       }
+      },
+      {
+       "claim": "north wind good for wheat at a third, harsh for olives setting fruit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רוח צפונית יפה לחטין בשעה שהביאו שליש וקשה לזיתים בזמן שהן חונטין"
+       }
+      },
+      {
+       "claim": "south wind the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רוח דרומית קשה לחטין בשעה שהביאו שליש ויפה לזיתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l37].type",
+     "class": "METADATA",
+     "value": "contradiction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 37-40 set a second source against the statement with 'ורמינהו', so contradiction fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l40].label",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef or Mar Zutra: the mnemonic",
+     "claims": [
+      {
+       "claim": "Rav Yosef, and some say Mar Zutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ואמר רב יוסף ואיתימא מר זוטרא"
+       }
+      },
+      {
+       "claim": "mnemonic: table north, menorah south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וסימניך שלחן בצפון ומנורה בדרום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l40].text",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef, and some say Mar Zutra: your sign is the table in the north and the menorah in the south; this one increases its own and that one increases its own. Rashi: the north wind grows what is fit for the table.",
+     "claims": [
+      {
+       "claim": "Rav Yosef, and some say Mar Zutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ואמר רב יוסף ואיתימא מר זוטרא"
+       }
+      },
+      {
+       "claim": "mnemonic: table north, menorah south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וסימניך שלחן בצפון ומנורה בדרום"
+       }
+      },
+      {
+       "claim": "each increases its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "האי מרבה דידיה והאי מרבה דידיה"
+       }
+      },
+      {
+       "claim": "Rashi: the north wind grows what is fit for the table",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "צפונית מגדלת הראויין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l40].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 40-41 give a taught mnemonic for the winds, so teaching fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l41].label",
+     "class": "SEMANTIC",
+     "value": "For us and for them",
+     "claims": [
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l41].text",
+     "class": "SEMANTIC",
+     "value": "Not difficult: this is for us, that is for them. Rashi: the east wind is good for Babylonia, a moist land because of its waters, and harsh for the land of Israel, a land of hills and valleys that dries quickly.",
+     "claims": [
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      },
+      {
+       "claim": "Rashi: east wind good for Babylonia, moist from its waters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "יפה לארץ בבל שהיא ארץ לחה"
+       }
+      },
+      {
+       "claim": "Rashi: harsh for the land of Israel, hills and valleys, dries quickly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ארץ הרים ובקעות וממהרת ליבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l41].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 41 settles the contradiction as 'for us and for them', so resolution fits."
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l42].label",
+     "class": "SEMANTIC",
+     "value": "End of the chapter",
+     "claims": [
+      {
+       "claim": "the chapter Shivat Yamim ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הדרן עלך שבעת ימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l42].text",
+     "class": "SEMANTIC",
+     "value": "Hadran alach Shivat Yamim: the chapter Shivat Yamim ends.",
+     "claims": [
+      {
+       "claim": "the chapter Shivat Yamim ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הדרן עלך שבעת ימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-021b-l42].type",
+     "class": "METADATA",
+     "value": "conclusion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 42 is the chapter's closing formula, so conclusion fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A contradiction that needs Rashi's wind directions is reasonably intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If no wind moves the smoke of the arrangement, how could people read the year's rains from the way it leaned, and how can east be the joyful direction when a baraita calls the west wind always harsh?",
+     "claims": [
+      {
+       "claim": "is it so that no wind in the world moves the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אפילו כל הרוחות שבעולם אין מזיזות אותו ממקומו"
+       }
+      },
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "contradiction raised: east always good, west always harsh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "ורמינהו מזרחית לעולם יפה מערבית לעולם קשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Which way the smoke leaned after the Chag, and east and west winds: for us and for them",
+     "claims": [
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      },
+      {
+       "claim": "contradiction raised: east always good, west always harsh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "ורמינהו מזרחית לעולם יפה מערבית לעולם קשה"
+       }
+      },
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Can it be that no wind in the world moves the smoke of the arrangement? R. Yitzchak bar Avdimi said that at the conclusion of the last festival day of the Chag all looked at the smoke of the arrangement: leaning north, the poor rejoiced and householders grieved, for the year's rains would be many and the fruits would rot; leaning south, the poor grieved and householders rejoiced, for the rains would be few and the fruits would keep; leaning east, all rejoiced; west, all grieved. The answer: it came and went like a palm tree but did not scatter. Then a contradiction: east all rejoice, west all grieve, yet a baraita says the east wind is always good and the west wind always harsh; north is good for wheat at a third and harsh for olives when they set fruit, south the reverse, with Rav Yosef's (or Mar Zutra's) mnemonic: the table in the north, the menorah in the south. Not difficult: this is for us, that is for them. The chapter Shivat Yamim ends.",
+     "claims": [
+      {
+       "claim": "is it so that no wind in the world moves the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אפילו כל הרוחות שבעולם אין מזיזות אותו ממקומו"
+       }
+      },
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      },
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "south lean: poor sad, householders glad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "נטה כלפי דרום עניים עצבין ובעלי בתים שמחין"
+       }
+      },
+      {
+       "claim": "rains few and fruit keeps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מפני שגשמי שנה מועטין ופירותיהן משתמרין"
+       }
+      },
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      },
+      {
+       "claim": "contradiction raised: east always good, west always harsh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "ורמינהו מזרחית לעולם יפה מערבית לעולם קשה"
+       }
+      },
+      {
+       "claim": "north wind good for wheat at a third, harsh for olives setting fruit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רוח צפונית יפה לחטין בשעה שהביאו שליש וקשה לזיתים בזמן שהן חונטין"
+       }
+      },
+      {
+       "claim": "south wind the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רוח דרומית קשה לחטין בשעה שהביאו שליש ויפה לזיתים"
+       }
+      },
+      {
+       "claim": "Rav Yosef, and some say Mar Zutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ואמר רב יוסף ואיתימא מר זוטרא"
+       }
+      },
+      {
+       "claim": "mnemonic: table north, menorah south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וסימניך שלחן בצפון ומנורה בדרום"
+       }
+      },
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      },
+      {
+       "claim": "the chapter Shivat Yamim ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הדרן עלך שבעת ימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The smoke of the arrangement of wood on the altar; on this amud it sways like a palm tree but does not scatter.",
+     "claims": [
+      {
+       "claim": "the smoke of the arrangement, the term explained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ועשן המערכה"
+       }
+      },
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "עֲשַׁן הַמַּעֲרָכָה",
+     "claims": [
+      {
+       "claim": "the Hebrew term as it stands on line 31",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ועשן המערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "ashan hama'aracha",
+     "claims": [
+      {
+       "claim": "transliteration of the term on line 31",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ועשן המערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Setting fruit after the blossom, the stage of the olives at which the north wind is harsh and the south wind good.",
+     "claims": [
+      {
+       "claim": "north wind good for wheat at a third, harsh for olives setting fruit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רוח צפונית יפה לחטין בשעה שהביאו שליש וקשה לזיתים בזמן שהן חונטין"
+       }
+      },
+      {
+       "claim": "south wind the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רוח דרומית קשה לחטין בשעה שהביאו שליש ויפה לזיתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "חוֹנְטִין",
+     "claims": [
+      {
+       "claim": "north wind good for wheat at a third, harsh for olives setting fruit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רוח צפונית יפה לחטין בשעה שהביאו שליש וקשה לזיתים בזמן שהן חונטין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "chontin",
+     "claims": [
+      {
+       "claim": "north wind good for wheat at a third, harsh for olives setting fruit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רוח צפונית יפה לחטין בשעה שהביאו שליש וקשה לזיתים בזמן שהן חונטין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "'This for us and that for them'; Rashi: Babylonia and the land of Israel.",
+     "claims": [
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      },
+      {
+       "claim": "Rashi: east wind good for Babylonia, moist from its waters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "יפה לארץ בבל שהיא ארץ לחה"
+       }
+      },
+      {
+       "claim": "Rashi: harsh for the land of Israel, hills and valleys, dries quickly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ארץ הרים ובקעות וממהרת ליבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הָא לַן וְהָא לְהוּ",
+     "claims": [
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "ha lan veha lehu",
+     "claims": [
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same lean brings joy to one group and grief to another: plentiful rain that rots the fruit gladdens the poor and saddens the householders, and sparse rain does the reverse.",
+     "claims": [
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "south lean: poor sad, householders glad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "נטה כלפי דרום עניים עצבין ובעלי בתים שמחין"
+       }
+      },
+      {
+       "claim": "rains few and fruit keeps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מפני שגשמי שנה מועטין ופירותיהן משתמרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that the smoke came and went like a palm tree but did not scatter. Rashi ties each lean to a wind: leaning north means a south wind, rains so many that the fruit rots, cannot be stored and is sold cheaply; leaning east means the west wind, which is balanced and brings rain in proper measure; leaning west means the wind that dries the seeds. Against the baraita the Gemara answers 'this for us, that for them'; Rashi: the east wind is good for Babylonia, a moist land, and harsh for the land of Israel, a land of hills and valleys that dries quickly.",
+     "claims": [
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      },
+      {
+       "claim": "Rashi: a north lean means a south wind",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "דרומית נושבת ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "Rashi: cannot store, sell cheaply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואינן יכולין לאוצרן"
+       }
+      },
+      {
+       "claim": "Rashi: an east lean is the west wind, balanced, brings rain",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "מערבית שקולה היא ומביאה גשמים"
+       }
+      },
+      {
+       "claim": "Rashi: the wind that dries the seeds",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "המייבשת את הזרעים"
+       }
+      },
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      },
+      {
+       "claim": "Rashi: east wind good for Babylonia, moist from its waters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "יפה לארץ בבל שהיא ארץ לחה"
+       }
+      },
+      {
+       "claim": "Rashi: harsh for the land of Israel, hills and valleys, dries quickly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ארץ הרים ובקעות וממהרת ליבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: says Rashi ties 'each lean' to a wind, but Rashi has no comment tying the south lean to a wind; only north, east and west are given.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed for both topics: in s02 the baraita lists the kind אוכלת לחין כיבשין and the Gemara assigns it (דמערכה); in s03 Rashi ties only north, east and west to a wind. Fixed in the next version."
+     }
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The smoke of the arrangement is said to stay in place in every wind, yet R. Yitzchak bar Avdimi says people read the coming year's rains from the direction it leaned. And the Gemara contrasts his report that a lean to the east brings joy to all with a baraita that calls the east wind always good and the west wind always harsh (Rashi: a lean to the east comes with the west wind).",
+     "claims": [
+      {
+       "claim": "is it so that no wind in the world moves the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אפילו כל הרוחות שבעולם אין מזיזות אותו ממקומו"
+       }
+      },
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      },
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "contradiction raised: east always good, west always harsh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "ורמינהו מזרחית לעולם יפה מערבית לעולם קשה"
+       }
+      },
+      {
+       "claim": "Rashi: an east lean is the west wind, balanced, brings rain",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "מערבית שקולה היא ומביאה גשמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How could the smoke lean toward a direction after the Chag if no wind in the world moves it from its place?",
+     "claims": [
+      {
+       "claim": "is it so that no wind in the world moves the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אפילו כל הרוחות שבעולם אין מזיזות אותו ממקומו"
+       }
+      },
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners assume the north lean is bad for everyone because the fruit rots. The Gemara says the poor rejoice at it and the householders grieve; Rashi explains that householders cannot store the fruit and sell it cheaply.",
+     "claims": [
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "Rashi: cannot store, sell cheaply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואינן יכולין לאוצרן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Sways like a palm, never scatters. North: poor glad; south: owners glad; east: all glad; west: all sad. Table north, menorah south. For us, for them.",
+     "claims": [
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      },
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "south lean: poor sad, householders glad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "נטה כלפי דרום עניים עצבין ובעלי בתים שמחין"
+       }
+      },
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "mnemonic: table north, menorah south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וסימניך שלחן בצפון ומנורה בדרום"
+       }
+      },
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The smoke swayed like a palm tree but did not scatter. The east and west winds are reconciled: this is for us, that is for them (Rashi: Babylonia and the land of Israel).",
+     "claims": [
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      },
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      },
+      {
+       "claim": "Rashi: east wind good for Babylonia, moist from its waters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "יפה לארץ בבל שהיא ארץ לחה"
+       }
+      },
+      {
+       "claim": "Rashi: harsh for the land of Israel, hills and valleys, dries quickly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ארץ הרים ובקעות וממהרת ליבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud the smoke of the arrangement sways like a palm tree without scattering, so its lean after the Chag can signal the year's rains, and the conflicting reports on the east and west winds are settled as 'for us' and 'for them'.",
+     "claims": [
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      },
+      {
+       "claim": "R. Yitzchak bar Avdimi: after the last festival day all watch the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "במוצאי יו\"ט האחרון של חג הכל צופין לעשן המערכה"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines explain smoke and wind signs without a ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Its answer is that the smoke went and came like a palm tree but did not scatter (דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר).",
+     "claims": [
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara concedes that winds moved the smoke of the arrangement.",
+     "claims": [
+      {
+       "claim": "is it so that no wind in the world moves the smoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אפילו כל הרוחות שבעולם אין מזיזות אותו ממקומו"
+       }
+      },
+      {
+       "claim": "it came and went like a palm tree but did not scatter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the Gemara's answer does grant that the smoke swayed like a palm ('אזיל ואתי'), so calling it a mistake to say winds moved it is loosely worded; the correction states the point correctly.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed: the answer grants that the smoke swayed (אזיל ואתי) and denies only scattering, so the misconception is loosely put; the correction is right. Fixed in the next version."
+     }
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says the poor rejoiced and the householders grieved. Rashi: the householders could not store the fruit and sold it cheaply.",
+     "claims": [
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "Rashi: cannot store, sell cheaply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואינן יכולין לאוצרן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "A lean to the north saddened everyone because the fruit would rot.",
+     "claims": [
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The poor rejoiced and the householders grieved, because the year's rains would be many and the fruits would rot. Rashi: the householders cannot store them and sell them cheaply.",
+     "claims": [
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      },
+      {
+       "claim": "Rashi: cannot store, sell cheaply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ואינן יכולין לאוצרן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "If the smoke leaned north, who rejoiced and who grieved, and what reason does the Gemara give?",
+     "claims": [
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "because rains are plentiful and fruit rots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "מפני שגשמי שנה מרובין ופירותיהן מרקיבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "'This is for us, that is for them.' Rashi: the east wind is good for Babylonia, a moist land, and harsh for the land of Israel, which dries quickly.",
+     "claims": [
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      },
+      {
+       "claim": "Rashi: east wind good for Babylonia, moist from its waters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "יפה לארץ בבל שהיא ארץ לחה"
+       }
+      },
+      {
+       "claim": "Rashi: harsh for the land of Israel, hills and valleys, dries quickly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ארץ הרים ובקעות וממהרת ליבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara reconcile 'east, all rejoice' with the baraita that the west wind is always harsh?",
+     "claims": [
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      },
+      {
+       "claim": "contradiction raised: east always good, west always harsh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "ורמינהו מזרחית לעולם יפה מערבית לעולם קשה"
+       }
+      },
+      {
+       "claim": "this for us, that for them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא הא לן והא להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef, and some say Mar Zutra: the table in the north and the menorah in the south; the north wind is good for wheat and the south wind for olives.",
+     "claims": [
+      {
+       "claim": "Rav Yosef, and some say Mar Zutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ואמר רב יוסף ואיתימא מר זוטרא"
+       }
+      },
+      {
+       "claim": "mnemonic: table north, menorah south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וסימניך שלחן בצפון ומנורה בדרום"
+       }
+      },
+      {
+       "claim": "north wind good for wheat at a third, harsh for olives setting fruit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רוח צפונית יפה לחטין בשעה שהביאו שליש וקשה לזיתים בזמן שהן חונטין"
+       }
+      },
+      {
+       "claim": "south wind the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רוח דרומית קשה לחטין בשעה שהביאו שליש ויפה לזיתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What mnemonic is given for the north and south winds, and who gives it?",
+     "claims": [
+      {
+       "claim": "Rav Yosef, and some say Mar Zutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ואמר רב יוסף ואיתימא מר זוטרא"
+       }
+      },
+      {
+       "claim": "mnemonic: table north, menorah south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וסימניך שלחן בצפון ומנורה בדרום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A compass around the altar smoke: north lean (poor glad, owners sad), south lean (poor sad, owners glad), east lean (all glad), west lean (all sad)",
+     "claims": [
+      {
+       "claim": "north lean: poor glad, householders sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "נוטה כלפי צפון עניים שמחין ובעלי בתים עצבין"
+       }
+      },
+      {
+       "claim": "south lean: poor sad, householders glad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "נטה כלפי דרום עניים עצבין ובעלי בתים שמחין"
+       }
+      },
+      {
+       "claim": "east lean all glad; west lean all sad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נטה כלפי מזרח הכל שמחין כלפי מערב הכל עצבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A compass of four lean directions is a diagram."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The mnemonic: the table in the north for wheat, the menorah in the south for olives",
+     "claims": [
+      {
+       "claim": "mnemonic: table north, menorah south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "וסימניך שלחן בצפון ומנורה בדרום"
+       }
+      },
+      {
+       "claim": "each increases its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "האי מרבה דידיה והאי מרבה דידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Table in the north against menorah in the south is a contrast."
+    }
+   ]
+  }
+ ]
+}
