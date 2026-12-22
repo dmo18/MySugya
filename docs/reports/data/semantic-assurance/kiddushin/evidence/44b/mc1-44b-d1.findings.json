@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-44b-d1",
+ "daf": "44b",
+ "pageReading": "Lines 1-5: Rava's question to Rav Nachman, begun at the foot of 44a: can a na'arah appoint an agent to receive her get, is she like her father's hand or his courtyard. 6-12: the Gemara objects from Rava's ruling on a get put in the hand of her slave: asleep and guarded by her it is valid, awake it is not, as he is a courtyard not guarded with her knowledge; were she like her father's courtyard, even a get in her own hand would not work. 12-15: so she is like his hand and the question is whether she is as strong as it; Rav Nachman: she does not appoint an agent. 15-18: objection from the mishna on a minor, which implies a na'arah can; answer: she has no father. 18-25: the last clause mentions a father; the mishna is filled in. 26-29: a minor betrothed without her father's knowledge: Shmuel requires get and refusal, Karna finds it puzzling. 29-32: Mar Ukva's court is in Kafri; they switched the names and sent to Rav, who swears she needs both. 32-36: Rav Acha son of Rav Ika gives the reason for each. 36-37: Rav Nachman: when they arranged the match. 37-39: Ulla: not even refusal, in two versions. 39-41: Rav Kahana objects from the mishna on co-wives: she must have betrothed herself, yet refusal is needed. 41-42: he resolves it himself: an orphan in her father's lifetime, explained by Rashi as married off by him, then widowed or divorced as a minor. 42-43: Rav Hamnuna objects from selling a daughter to relatives, with Rabbi Elazar's view. 44: catchword; the objection is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "כיד אביה דמיא או כחצר אביה"
+   },
+   "problem": "The question has two sides, her father's hand or her father's courtyard, not three. The step's own text gives two.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ika son of Rav Acha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "רב אחא בריה דרב איקא"
+   },
+   "problem": "The names of father and son are reversed. The speaker is Rav Acha son of Rav Ika.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Ulla agrees and says that she does not need even refusal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "עולא אמר אפילו מיאון אינה צריכה"
+   },
+   "problem": "Ulla disputes the ruling of Shmuel and Rav: they require both, he requires neither. He does not agree.",
+   "fix": "Ulla disagrees and says that she does not need even refusal."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "צריכה גט"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or a later ruling, and Ulla disputes the ruling here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hamnuna, citing a tannaitic teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "הוא מותיב לה והוא מפרק לה"
+   },
+   "problem": "The one who raised the objection resolves it. That is Rav Kahana; Rav Hamnuna speaks only afterward, and no tannaitic teaching is cited in this step.",
+   "fix": "Rav Kahana (as the Gemara reports)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A source that seems to contradict a ruling may be speaking of a special case, so the first step is to ask exactly what case it describes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "כגון שנעשה לה מעשה יתומה בחיי האב"
+   },
+   "problem": "The topic states no halachic ruling, it is an objection and its answer, and it ends with an objection cut off on this amud. The bottom line is the write-up's own takeaway presented as halacha.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that her father is alive, but she was married by him and then widowed or divorced as a minor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "כגון שהשיאה אביה לאחר ונתארמלה או נתגרשה בקטנותה"
+   },
+   "problem": "The Gemara says only that she became an orphan in her father's lifetime. The marriage, widowhood or divorce and the loss of the father's authority are Rashi's explanation, as this topic's learningBlocker says.",
+   "fix": "Rashi explains that her father is alive, but she was married by him and then widowed or divorced as a minor, so he has no authority over her."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "about Shmuel's words. \"They said to him\" - the members of the study",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "את גיטה בחיי אביה: כיד אביה כו'"
+   },
+   "problem": "This English belongs to Rashi line 36. Line 2 finishes the question about an agent and opens the comment on 'like her father's hand'.",
+   "fix": "her bill of divorce in her father's lifetime? \"Like her father's hand\", etc. - what the Rabbis said, that she herself"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "her bill of divorce in her father's lifetime? \"Like her father's hand\", etc. - what the Rabbis said, that she herself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "בדברי שמואל: אמרו ליה. בני בית"
+   },
+   "problem": "This English belongs to Rashi line 2. Line 36 ends the comment on Karna and opens the one on 'They said to him'.",
+   "fix": "about Shmuel's words. \"They said to him\" - the members of the study"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of Ulla about Shmuel does not teach about Shmuel this explanation that Rav Nachman gave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "כלומר אבל יש לה אב שייך בה"
+   },
+   "problem": "This English belongs to Rashi line 59. Line 23 explains the filled-in mishna about a girl who has a father.",
+   "fix": "that is to say, but if she has a father, she does have"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that is to say, but if she has a father, she does have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "דעולא אדשמואל לא מתני אדשמואל האי פירושא"
+   },
+   "problem": "This English belongs to Rashi line 23. Line 59 explains who teaches Ulla's dispute and the second version of Ulla.",
+   "fix": "of Ulla about Shmuel does not teach about Shmuel this explanation that Rav Nachman gave, \"and this is when they arranged the match\". \"Some say that Ulla said\" - as a matter in its own right"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "a permitted woman who comes for levirate marriage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שהערוה הנופלת ליבום לפני קרוב"
+   },
+   "problem": "The Hebrew speaks of the ervah, the forbidden woman. The English says the opposite and contradicts its own next words, 'to whom she is forbidden under karet'.",
+   "fix": "a forbidden woman who comes for levirate marriage"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "there is a reply and a wonder",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "יש תשובה ותימה"
+   },
+   "problem": "Here the word means a refutation or objection to Shmuel's words. 'A reply' is weak and may sound like an answer.",
+   "fix": "there is an objection and a wonder",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The write-up field count is the number of non-empty text values, counted by program.",
+  "The text of cited sources outside the packet (Gittin 65a, Yevamot 2a, Moed Katan 16b, Leviticus, Exodus) was checked from memory only.",
+  "Targets of related topics on 43b, and whether the topic on 44a ends where stated beyond the context lines."
+ ]
+}
