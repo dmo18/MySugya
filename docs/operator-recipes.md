@@ -90,6 +90,36 @@ which also lists the defects that are still open.
     (see `scripts/measured_pr.py`); its English corrections are filed under the
     old line id and follow the rename.
 
+## Measuring a range of pages: lessons from 61a to 70b (2026-12-22)
+
+1. Before the first confirmation reviews, finish everything that changes a
+   packet: Rashi English, Rashi placements and the outside check of every
+   flagged Sefaria English line. Each later change costs a full measurement.
+   Order: discovery reviews, repair, Rashi sweep on two models, Sefaria check,
+   then confirmation.
+2. A packet also holds the end of the previous amud and the first three Rashi
+   lines of the next. Rebuild all packets of the range before the final
+   reviews and again before the pages are handed over, and compare them with
+   the reviewed ones.
+3. Make the edit script fail loudly, then look for the new words in the built
+   packet before any reviewer starts. On 63a a script stopped before saving
+   and three reviewers read the old version again. Such reviews are recorded
+   under the version they really read.
+4. Never name the previous amud in the summary, overview or a step label. Only
+   a background item and the first step's speaker may rest on it (P15, P16),
+   and the claim check fails on anything else, even when the defect is ruled
+   minor (66a, 70b). Run `measured_cert.py ledger-check` with the lead's
+   rulings filled in as soon as a ledger comes back, not when landing.
+5. A reviewer's finding on Sefaria's English without a Hebrew quote cannot be
+   filed in the owner's layer, so if it is raised to S2 the page needs another
+   version (62b). Check for it when the findings come back.
+6. When Rashi lines are hidden from the reader, read their opening words
+   against the page itself. Eighteen lines of 61a were hidden as if their
+   Gemara stood on 61b; every one quotes 61a.
+7. Try all pages with `measured_pr.py batch` on a private clone whose main
+   already holds the range's Rashi and English changes. That finds record
+   problems hours before the real landing.
+
 ## Landing measured pages: one batch pull request
 
 After the last version of an amud is measured (two clean confirmation
