@@ -276,6 +276,90 @@ def main() -> int:
               "a complete escalation is filed with the evidence")
         check("must be named" in escalated(dict(esc, file="other.json")), "a file under another name is refused")
 
+    # A page opened again: an early S1 that a live version repaired does not
+    # block it; one whose text never changed does (Yoma 51b, 2026-12-22).
+    with tempfile.TemporaryDirectory() as tmp:
+        w = Path(tmp)
+        topic = lambda text: {"id": "yoma-002a-s01", "title": text}  # noqa: E731
+        live = {"sugyot": [topic("right")]}
+        for name, text in (("v1", "wrong"), ("v2", "right"), ("v3", "right")):
+            (w / f"{name}.json").write_text(json.dumps({"writeup": {"sugyot": [{"index": 0, "authored": {"title": text}}]}}), encoding="utf-8")
+        plan = {"versions": [{"packet": f"{v}.json", "reviews": [r]} for v, r in (("v1", "d1"), ("v2", "c1"), ("v3", "c2"))]}
+
+        def reopened(confirmed_by: str) -> str:
+            for r in ("d1", "c1", "c2"):
+                (w / f"{r}.findings.json").write_text(json.dumps({"findings": [{"id": "F1", "severity": "S1", "paths": ["sugyot[0].title"]}]}), encoding="utf-8")
+            verdict = lambda r: {"F1": {"verdict": "CONFIRMED" if r == confirmed_by else "PLANTED", "severity": "S1"}}  # noqa: E731
+            (w / "adjudication.json").write_text(json.dumps({"reviews": {r: verdict(r) for r in ("d1", "c1", "c2")}}), encoding="utf-8")
+            try:
+                return str(measured_pr.unchanged_topics("yoma", "2a", live, live, w, plan))
+            except SystemExit as exc:
+                return f"refused: {exc}"
+
+        check(reopened("d1") == "{'yoma-002a-s01'}", "an error repaired in an earlier version does not block a reopened page", reopened("d1"))
+        for r in ("c1", "c2"):
+            check(reopened(r).startswith(f"refused: {r} F1"), f"an error confirmed on the text as it stands does ({r})", reopened(r))
+
+    # New pages name each other's topics, so all are placed before any is
+    # certified, and a refused page leaves nothing behind in the others.
+    steps: list = []
+    saved = {k: getattr(measured_pr, k) for k in ("sh", "place_page", "certify_page", "record", "clean_tree", "learning_topics", "write_page_manifest", "commit")}
+    with tempfile.TemporaryDirectory() as tmp:
+        works = []
+        for daf in ("2a", "2b", "3a"):
+            w = Path(tmp) / daf
+            w.mkdir()
+            (w / "plan.json").write_text(json.dumps({"daf": daf}), encoding="utf-8")
+            works.append(w)
+
+        def place(work, plan, module, added):
+            steps.append(("place", plan["daf"]))
+            added.append(plan["daf"])
+            return [plan["daf"] + ".json"]
+
+        def certify(bad):
+            def run(work, plan, module):
+                steps.append(("certify", plan["daf"]))
+                if plan["daf"] in bad:
+                    raise SystemExit("ledger check: FAIL")
+            return run
+
+        def run(bad, use=works):
+            steps.clear()
+            measured_pr.certify_page = certify(bad)
+            return measured_pr.add_pages(use, "kiddushin", "base")
+
+        try:
+            measured_pr.sh = lambda *a: "start\n"
+            measured_pr.place_page = place
+            measured_pr.record = lambda work, plan, module, base, finish: steps.append(("record", plan["daf"]))
+            measured_pr.clean_tree = lambda mark, module, *dafs: steps.append(("clean",) + dafs)
+            measured_pr.learning_topics = lambda module, daf: []
+            measured_pr.write_page_manifest = lambda module, added: steps.append(("manifest",) + tuple(added))
+            measured_pr.commit = lambda message, paths: steps.append(("commit",) + tuple(paths))
+            done, out = run(())
+            kinds = [x[0] for x in steps]
+            check(done == ["2a", "2b", "3a"] and not out and kinds[:3] == ["place"] * 3 and "place" not in kinds[3:],
+                  "every new page is placed before any is certified", steps)
+            check(steps[3:5] == [("manifest", "2a", "2b", "3a"), ("commit", "2a.json", "2b.json", "3a.json")]
+                  and kinds.count("commit") == 1, "the placed pages are one commit that holds them all", steps)
+            done, out = run(("2b",))
+            again = steps[steps.index(("clean", "2a", "2b", "3a")) + 1:]
+            check(done == ["2a", "3a"] and [x[0] for x in out] == ["2b"], "a refused new page is taken out and named", (done, out))
+            check([x for x in again if x[0] == "place"] == [("place", "2a"), ("place", "3a")]
+                  and [x for x in again if x[0] == "record"] == [("record", "2a"), ("record", "3a")],
+                  "the other new pages are placed, certified and recorded again without it", again)
+            done, out = run(("2a", "2b", "3a"))
+            check(done == [] and len(out) == 3, "when every new page is refused nothing is added", (done, out))
+            try:
+                run((), works + works[:1])
+                check(False, "a new page named twice is refused")
+            except SystemExit as exc:
+                check("2a named twice" in str(exc), "a new page named twice is refused", exc)
+        finally:
+            for k, v in saved.items():
+                setattr(measured_pr, k, v)
+
     print("measured batch tests: " + ("FAILED" if failures else "OK"))
     return 1 if failures else 0
 

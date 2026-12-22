@@ -29,6 +29,9 @@ Work folder layout (one per amud, WORK/<daf>/), every name fixed:
                             ({rulings: {reviewId: {findingId: ruling}},
                               ledgerRulings: {"<topic>|<path>": ruling}})
   packet-<name>.json        the clean packet of each reviewed version
+  negation-check.json       who read the page's Rashi comments with a negative
+                            whole (scripts/rashi_negation_check.py record --out);
+                            only needed for comments main does not hold as read
   files/<repo path>         any other file the write-up PR carries, copied as
                             is (for example verification/<module>/structure_exceptions.json
                             when a repair removes a listed finding; only the
@@ -144,22 +147,30 @@ def unchanged_topics(module: str, daf: str, doc: dict, cand: dict, work: Path, p
     Such a topic needed no repair, so its first pass is VERIFIED: a
     REPAIR_REQUIRED record without a repair can never become valid
     (Kiddushin 44b, 2026-12-22, where only one topic of three changed).
-    Refuse when the lead confirmed an S1 or S2 on it in the first version:
-    then the repair is missing, not unneeded.
+    Refuse when the lead confirmed an S1 or S2 on it in a version that had
+    the very same text: then the repair is missing, not unneeded. A page
+    opened again (Yoma 51b, 2026-12-22) had its early errors repaired in a
+    version that is live by now, so each version is compared with the last.
     """
     import semantic_certification as sc
     new = {s["id"]: s for s in cand["sugyot"]}
     same = {s["id"] for s in doc["sugyot"] if s["id"] in new
             and sc.semantic_payload(doc, s) == sc.semantic_payload(cand, new[s["id"]])}
     rulings = json.loads((work / "adjudication.json").read_text(encoding="utf-8")).get("reviews") or {}
-    for rid in plan["versions"][0]["reviews"]:
+
+    def text_of(version: dict) -> dict:
+        packet = json.loads((work / version["packet"]).read_text(encoding="utf-8"))
+        return {t["index"]: t["authored"] for t in packet["writeup"]["sugyot"]}
+
+    final = text_of(plan["versions"][-1])
+    for rid, was in ((rid, text_of(v)) for v in plan["versions"] for rid in v["reviews"]):
         for f in json.loads((work / f"{rid}.findings.json").read_text(encoding="utf-8")).get("findings") or []:
             x = (rulings.get(rid) or {}).get(f.get("id")) or {}
             if x.get("verdict") != "CONFIRMED" or x.get("severity", f.get("severity")) not in ("S1", "S2"):
                 continue
             for p in f.get("paths") or []:
                 m = re.match(r"^sugyot\[(\d+)\]", str(p))
-                if m and doc["sugyot"][int(m.group(1))]["id"] in same:
+                if m and doc["sugyot"][int(m.group(1))]["id"] in same and was.get(int(m.group(1))) == final.get(int(m.group(1))):
                     raise SystemExit(f"{rid} {f['id']}: confirmed {x.get('severity', f.get('severity'))} on a topic the candidate does not change ({p})")
     return same
 
@@ -299,8 +310,8 @@ def merge_rows(path: Path, key: str, new) -> None:
     write_json(path, doc, json_indent(path))
 
 
-def add_page(work: Path, plan: dict, module: str, added: list) -> None:
-    """Put a page the reader does not have yet into the module and certify it.
+def place_page(work: Path, plan: dict, module: str, added: list) -> list:
+    """Put a page the reader does not have yet into the module; returns its files.
 
     The page arrives finished: the text its two final reviews read is the text
     that is added, so both passes stand on exactly this page. The worker
@@ -345,9 +356,14 @@ def add_page(work: Path, plan: dict, module: str, added: list) -> None:
             new.append(dest)
     sh("npm", "run", "-s", f"build:{module}")
     added.append(daf)
-    write_page_manifest(module, added)
-    commit(f"{TITLE} {daf}: new page, write-up, Rashi English and links", tuple(new))
+    return new
 
+
+def certify_page(work: Path, plan: dict, module: str) -> None:
+    """Certificates of a page that place_page put in."""
+    daf, agents = plan["daf"], plan["agents"]
+    first = plan["firstPass"]
+    doc = json.loads((work / "candidate.learning.json").read_text(encoding="utf-8"))
     tmp = work / "_pr"
     tmp.mkdir(exist_ok=True)
     sids = [s["id"] for s in doc["sugyot"]]
@@ -551,6 +567,7 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
     for f in sorted(work.glob(f"mc1-{daf}-x*")):
         shutil.copy(f, ev / f.name)
     write_json(ev / "independent-rulings.json", {"module": module, "daf": daf, "adjudications": ind})
+    readings = file_negation_check(work, module, daf)
     esc = (plan.get("meta") or {}).get("escalation")
     if esc:
         file_escalation(esc, work, ev)
@@ -568,12 +585,29 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
     if finish:
         sh("python3", "scripts/worker_pipeline.py", "manifest", "--type", "docs-tooling", "--module", module,
            "--purpose", f"{TITLE} {daf} measured assurance record", "--out", ".worker-manifest.json")
-    commit(f"{TITLE} {daf}: measured assurance record", (ev, adir / f"{daf}.json", adir / "ledgers" / f"{daf}.json"))
+    commit(f"{TITLE} {daf}: measured assurance record", (ev, adir / f"{daf}.json", adir / "ledgers" / f"{daf}.json", *readings))
     if not finish:
         return
     bump_version(daf)
     sh("python3", "scripts/worker_pipeline.py", "ci-check", "--base", base)
     sh("python3", "scripts/measured_cert.py", "history-check", "--module", module, "--base", base)
+
+
+def file_negation_check(work: Path, module: str, daf: str) -> list:
+    """Add the work folder's readings to the page's negation check. Every
+    comment with a negative must then be read, in the page's own wording."""
+    dest = ROOT / "docs" / "reports" / "data" / "semantic-assurance" / module / "negation-checks" / f"{daf}.json"
+    mine = work / "negation-check.json"
+    if mine.exists():
+        new = json.loads(mine.read_text(encoding="utf-8"))
+        doc = json.loads(dest.read_text(encoding="utf-8")) if dest.exists() else {"module": module, "daf": daf, "checks": []}
+        doc["checks"] += [c for c in new["checks"] if c not in doc["checks"]]
+        dest.parent.mkdir(exist_ok=True)
+        write_json(dest, doc)
+    left = sh("python3", "scripts/rashi_negation_check.py", "unread", "--module", module, "--daf", daf).strip()
+    if left:
+        raise SystemExit(f"Rashi comments with a negative that two models have not read whole (docs/rashi-negation-check.md):\n{left}")
+    return [dest] if dest.exists() else []
 
 
 def daf_key(daf: str) -> tuple:
@@ -603,13 +637,84 @@ def learning_topics(module: str, daf: str) -> list:
     return json.loads(path.read_text(encoding="utf-8"))["sugyot"]
 
 
+def add_pages(works: list, module: str, base: str) -> tuple:
+    """Add new pages together; returns (added, taken out).
+
+    Every page is placed before any page is certified, because pages name each
+    other's topics and the ledger check asks whether a named topic exists
+    (Kiddushin 22a to 31b, 2026-12-22). When a page is refused, the rest is
+    built again from the start without it, so no page is certified against a
+    page that does not land. The placed pages go in as one commit, because the
+    commit hook also refuses a topic id that is not there yet; if it refuses that
+    commit the batch stops with its message."""
+    begin = sh("git", "rev-parse", "HEAD").strip()
+    dropped: list = []
+
+    def take_out(daf: str, exc: BaseException) -> None:
+        dropped.append((daf, f"{type(exc).__name__}: {exc}"))
+        print(f"  {daf}: TAKEN OUT OF THE BATCH\n{exc}", flush=True)
+
+    plans = [(w, json.loads((w / "plan.json").read_text(encoding="utf-8"))) for w in works]
+    names = [p["daf"] for _, p in plans]
+    twice = sorted({d for d in names if names.count(d) > 1})
+    if twice:
+        raise SystemExit(f"{', '.join(twice)} named twice")
+    while plans:
+        added: list = []
+        files: list = []
+        refused = set()
+        for steps in ("place", "certify"):
+            for work, plan in plans:
+                daf = plan["daf"]
+                if daf in refused:
+                    continue
+                mark = sh("git", "rev-parse", "HEAD").strip()
+                try:
+                    if steps == "place":
+                        files += place_page(work, plan, module, added)
+                    else:
+                        certify_page(work, plan, module)
+                        record(work, plan, module, base, finish=False)
+                        print(f"  {daf}: built, {len(learning_topics(module, daf))} topic(s) certified, MEASURED", flush=True)
+                except (SystemExit, KeyError, OSError, ValueError) as exc:
+                    refused.add(daf)
+                    take_out(daf, exc)
+                    clean_tree(mark, module, daf)
+            if refused:
+                break
+            if steps == "place":
+                write_page_manifest(module, added)
+                commit(f"{TITLE} {', '.join(added)}: new pages, write-ups, Rashi English and links", tuple(files))
+        if not refused:
+            return added, dropped
+        clean_tree(begin, module, *names)
+        plans = [(w, p) for w, p in plans if p["daf"] not in refused]
+        if plans:
+            print(f"  building the other {len(plans)} page(s) again from the start", flush=True)
+    return [], dropped
+
+
+def clean_tree(mark: str, module: str, *dafs: str) -> None:
+    """Back to an earlier commit, with the files the named pages left behind removed."""
+    adir = f"docs/reports/data/semantic-assurance/{module}"
+    sh("git", "reset", "-q", "--hard", mark)
+    left = ["docs/reports"]
+    for daf in dafs:
+        left += [f"{adir}/evidence/{daf}", f"{adir}/{daf}.json", f"{adir}/ledgers/{daf}.json",
+                 f"modules/{module}/assets/pages/{daf}.json", f"modules/{module}/assets/learning/{module}/{daf}.learning.json"]
+    sh("git", "clean", "-fdq", "--", *left)
+
+
 def batch(works: list, module: str, base: str) -> int:
     """Every finished page as one pull request; see the module docstring."""
-    done, dropped, pages, added = [], [], [], []
+    done, dropped, pages = [], [], []
     new = [is_new_page(w) for w in works]
     if any(new) and not all(new):
         raise SystemExit("one batch holds only new pages or only pages already there; run it once for each kind")
     adir = f"docs/reports/data/semantic-assurance/{module}"
+    if any(new):
+        done, dropped = add_pages(works, module, base)
+        works = []
     for work in works:
         plan = json.loads((work / "plan.json").read_text(encoding="utf-8"))
         daf = plan["daf"]
@@ -617,21 +722,13 @@ def batch(works: list, module: str, base: str) -> int:
             raise SystemExit(f"{daf} is named twice")
         mark = sh("git", "rev-parse", "HEAD").strip()
         try:
-            if any(new):
-                add_page(work, plan, module, added)
-            else:
-                content(work, plan, module, base, batch_pages=pages)
+            content(work, plan, module, base, batch_pages=pages)
             record(work, plan, module, base, finish=False)
         except (SystemExit, KeyError, OSError, ValueError) as exc:
             pages = [p for p in pages if p["daf"] != daf]
-            added = [d for d in added if d != daf]
             # Back to the tree before this page, its new evidence files included.
             sh("git", "reset", "-q", "--hard", mark)
-            left = [f"{adir}/evidence/{daf}", f"{adir}/{daf}.json", f"{adir}/ledgers/{daf}.json"]
-            if any(new):
-                left += [f"modules/{module}/assets/pages/{daf}.json", f"modules/{module}/assets/learning/{module}/{daf}.learning.json",
-                         "docs/reports"]
-            sh("git", "clean", "-fdq", "--", *left)
+            sh("git", "clean", "-fdq", "--", f"{adir}/evidence/{daf}", f"{adir}/{daf}.json", f"{adir}/ledgers/{daf}.json")
             dropped.append((daf, f"{type(exc).__name__}: {exc}"))
             print(f"  {daf}: TAKEN OUT OF THE BATCH\n{exc}", flush=True)
             continue

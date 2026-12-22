@@ -641,6 +641,17 @@ built. The first sweep (2a to 15b, 1,276 lines) confirmed 8a Rashi 11 and 18
 (S1) and 8b Rashi 19 (S2), all on pages measured before the rule, and found
 none on 11a to 15b.
 
+## Rashi negation check (from 2026-12-22)
+
+Every Rashi comment with a negative is read whole, across its printed lines,
+by two readers on two different models before a page gets its record, and a
+measured page fails `validate:rashi-negation` while one is unread in its
+present wording. Steps, brief and the first run: `docs/rashi-negation-check.md`.
+It was added after the owner's spot-check found Yoma 51b saying "not ... only
+one curtain" for "only one curtain" on a page two final reviewers had passed.
+Planted errors now include a "not" dropped from a Rashi line or added before
+"only" (seed scheme 2); keys made earlier keep scheme 1.
+
 ## Every reviewer S3 is ruled independently (from 2026-12-17)
 
 The 8a error the owner found had already been caught on 2026-12-11: a blind
