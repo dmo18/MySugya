@@ -1,0 +1,51 @@
+{
+ "batchId": "step6-batch-measured-61a-boundary",
+ "records": [
+  {
+   "batchId": "step6-batch-measured-61a-boundary",
+   "entryId": "rashi-yoma-061a-064",
+   "daf": "61a",
+   "hebrew": "אשם",
+   "originalEnglish": "'Asham': the daf ends mid-comment with this single word; the comment continues on 61b, where Rashi discusses the metzora's guilt offering slaughtered not for its own sake.",
+   "proposedEnglish": "Catchword: 'Guilt-offering' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "firstPassDisposition": "SUBSTANTIVE_REPAIR",
+   "defectTags": [
+    "INVENTED_TEXT"
+   ],
+   "firstPassEvidence": "The printed line is the single word 'אשם', the first word of 61b, set at the foot of 61a as a catchword. The old English told what Rashi says on 61b, which this line does not say, and called the word the start of a cut-off comment. The new English says what a catchword is, in the wording used for every page-end catchword (standard P1, P14).",
+   "secondPass": {
+    "required": true,
+    "status": "CONFIRMED",
+    "evidence": "Two blind reviewers on two models (mc1-61a-c1 opus, mc1-61a-c2 sonnet) read the final 61a with this English beside the Hebrew and reported nothing against it; the structure gate, which had listed the old wording as a known finding, passes without that entry.",
+    "finalEnglish": "Catchword: 'Guilt-offering' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own."
+   },
+   "blindQA": {
+    "selected": false,
+    "result": null,
+    "evidence": null
+   },
+   "finalDisposition": "SUBSTANTIVE_REPAIR",
+   "structuralStop": null,
+   "repairPR": null,
+   "finalVerificationSHA": null
+  }
+ ],
+ "totals": {
+  "batchId": "step6-batch-measured-61a-boundary",
+  "reviewedCount": 1,
+  "dispositionCounts": {
+   "VERIFIED": 0,
+   "MINOR_EDIT": 0,
+   "SUBSTANTIVE_REPAIR": 1,
+   "BLOCKED": 0
+  },
+  "changedCount": 1,
+  "secondPassCounts": {
+   "CONFIRMED": 1,
+   "REJECTED": 0,
+   "REMAINED_BLOCKED": 0
+  },
+  "blindQASampleSize": 0,
+  "blindQAEscalationCount": 0
+ }
+}
