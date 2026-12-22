@@ -1,5 +1,5 @@
 {
- "type": "rashi-translation-review",
+ "type": "rashi-boundary-translation-repair",
  "module": "yoma",
  "targets": [
   "61a"
@@ -12,25 +12,19 @@
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
  "authorizations": [],
- "maxBatch": null,
+ "maxBatch": 1,
  "allowedFiles": [
   "modules/<module>/assets/learning/<module>/<daf>.learning.json",
   "modules/<module>/learning_data.js",
   "modules/<module>/coverage.json",
+  "modules/<module>/scripts/allowlists/rashi_boundary_authorizations.json",
   "VERSION",
   "package.json",
   "package-lock.json",
   "docs/rashi-audit-backlog.md",
-  "modules/<module>/scripts/allowlists/*",
   "docs/reports/data/rashi-translation-quality-inventory.json",
   "docs/reports/data/rashi-step6-batch-*-review-records.json",
-  "docs/reports/rashi-pilot-*.md",
   "docs/reports/rashi-step6-batch-*-report.md",
-  "docs/reports/rashi-full-corpus-review-strategy.md",
-  "modules/<module>/scripts/validate_rashi_review_records.py",
-  "modules/<module>/scripts/test_validate_rashi_review_records.py",
-  "modules/<module>/scripts/check_rashi_pr_scope.py",
-  "scripts/worker_task_types.json",
   ".worker-manifest.json",
   "verification/<module>/source_exceptions.json",
   "verification/<module>/structure_exceptions.json",
@@ -39,8 +33,7 @@
   "verification/<module>/tosafot_differences.json"
  ],
  "allowedJsonPaths": [
-  "rashiTranslations[*].en",
-  "rashiTranslations[*].linkedGemaraLineIds"
+  "rashiTranslations[*].en"
  ],
  "forbiddenFiles": [
   ".github/workflows/*",
@@ -48,11 +41,12 @@
   "modules/yoma/scripts/*.py",
   "githooks/*"
  ],
- "allowlistPolicy": "remove-only",
+ "allowlistPolicy": "boundary-fingerprint-refresh",
  "structurePolicy": "forbidden",
  "requiredValidators": [
   "validate:offline:yoma",
-  "check:rashi-pr-scope:yoma"
+  "check:rashi-pr-scope:yoma",
+  "validate:rashi:boundary:yoma"
  ],
  "generationCommands": [
   "cd modules/yoma && python3 scripts/build_learning_data.py",
@@ -65,15 +59,23 @@
   "npm run test:browser"
  ],
  "escalationTriggers": [
+  "the second independent semantic pass does not return CONFIRMED",
+  "any registry field other than enFingerprint would need to change",
+  "a second Rashi entry anywhere in the corpus would need to change",
   "Hebrew source appears defective",
-  "an entry boundary or linkedGemaraLineIds association appears wrong",
-  "the correct translation cannot be resolved responsibly (record BLOCKED instead of guessing)",
-  "a proposed change fails its own second semantic pass",
-  "any gate failure not fixable by correcting the entry's own English"
+  "any gate failure not fixable by correcting the one authorized entry's own English"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
- "migrationKinds": []
+ "migrationKinds": [],
+ "entryId": "rashi-yoma-061a-064",
+ "registryIdentity": {
+  "daf": "61a",
+  "vilnaLine": 64
+ },
+ "baseEnFingerprint": "3caf8c19571e6413",
+ "expectedNewEnFingerprint": "a1979fd06fd16dd4",
+ "reviewRecordPath": "docs/reports/data/rashi-step6-batch-measured-61a-boundary-review-records.json"
 }

@@ -566,12 +566,6 @@
    "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
   },
   {
-   "kind": "catchword-wording",
-   "key": "rashi-yoma-061a-064",
-   "finding": "rashi-yoma-061a-064: catchword English says the comment is cut off or continues: 'Asham': the daf ends mid-comment with this single word; the comment continues on 61b, where Rashi discusses the metzora's guilt offering slaughtered not for its own sake.",
-   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
-  },
-  {
    "kind": "catchword-row",
    "key": "61b",
    "finding": "61b: printed catchword row 37 ('וכי') has no segment",
