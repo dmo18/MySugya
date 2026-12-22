@@ -144320,7 +144320,6 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-061a-l01a",
           "yoma-061a-l01b"
         ]
       },
@@ -144363,8 +144362,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-061a-l01b",
-          "yoma-061a-l07"
+          "yoma-061a-l01b"
         ]
       },
       {
@@ -144532,7 +144530,6 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-061a-l07",
           "yoma-061a-l10"
         ]
       },
@@ -144645,7 +144642,6 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-061a-l10",
           "yoma-061a-l13"
         ]
       },
@@ -144800,7 +144796,6 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-061a-l13",
           "yoma-061a-l19"
         ]
       },
@@ -144810,7 +144805,7 @@ const DAF_CONTENT = {
         daf: "61a",
         vilnaLine: 37,
         he: "את הקודש זה לפני ולפנים. אלו",
-        en: "for the holy place, this is the innermost sanctum': these are",
+        en: "for the Sanctuary, this is the innermost sanctum': these are",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -144843,7 +144838,6 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-061a-l19",
           "yoma-061a-l22"
         ]
       },
@@ -144914,7 +144908,6 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-061a-l22",
           "yoma-061a-l34"
         ]
       },
@@ -144938,13 +144931,11 @@ const DAF_CONTENT = {
         daf: "61a",
         vilnaLine: 46,
         he: "ולא לעשות כפרה אחת משתי בהמות:",
-        en: "and not to make one atonement out of two animals.",
+        en: "and not to make one atonement out of two animals (completing the comment on 'one chatat I told you').",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l34"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-047",
@@ -144952,13 +144943,11 @@ const DAF_CONTENT = {
         daf: "61a",
         vilnaLine: 47,
         he: "ולא שני חטויין. לשנות ההזאה שתי",
-        en: "'And not two purgations': to repeat the sprinkling two",
+        en: "'And not two purgations': meaning not to repeat the set of sprinklings two",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l34"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-048",
@@ -144970,10 +144959,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l34",
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-049",
@@ -144985,9 +144971,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-050",
@@ -144999,9 +144983,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-051",
@@ -145013,9 +144995,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-052",
@@ -145027,9 +145007,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-053",
@@ -145041,9 +145019,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-054",
@@ -145051,13 +145027,11 @@ const DAF_CONTENT = {
         daf: "61a",
         vilnaLine: 54,
         he: "דלא אמרינן ממקום שפסק משם",
-        en: "for we do not say [here, of the log of oil] that from the place where he stopped, from there",
+        en: "for there we do not say that from the place where he stopped, from there",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-055",
@@ -145069,9 +145043,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-056",
@@ -145083,9 +145055,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-057",
@@ -145097,9 +145067,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-058",
@@ -145111,9 +145079,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-059",
@@ -145125,11 +145091,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l35",
-          "yoma-061a-l36",
-          "yoma-061a-l38"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-060",
@@ -145141,10 +145103,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l38",
-          "yoma-061a-l42"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-061",
@@ -145156,10 +145115,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l42",
-          "yoma-061a-l43"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-062",
@@ -145171,10 +145127,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l43",
-          "yoma-061a-l45a"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-063",
@@ -145186,9 +145139,7 @@ const DAF_CONTENT = {
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
-        linkedGemaraLineIds: [
-          "yoma-061a-l45a"
-        ]
+        linkedGemaraLineIds: []
       },
       {
         id: "rashi-yoma-061a-064",
