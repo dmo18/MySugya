@@ -1,0 +1,126 @@
+{
+  "reviewId": "mc1-25b-c5",
+  "daf": "25b",
+  "pageReading": "Lines 1-3: Come and hear, R. Yehuda (baraita): no lottery for the coal pan; the incense winner says to the one with him 'win with me in the coal pan'. Line 3-4: rejected, coal pan and incense are one service. Lines 4-6: some say the inference is the reverse: only these two, being one service; other services need a lottery. Lines 6-8: answer: the coal pan had to be stated, since it is uncommon and enriches one might think it gets its own lottery; he teaches us not. Lines 8-11: R. Chiyya's baraita: not a lottery for every service; the tamid winner draws twelve brother priests with him; learn from it. Rashi 1-11: incense needs two priests, one carries and burns, one scoops coals; only the incense lottery. Lines 11-15: Mishnah 'second lottery'; question who receives: slaughterer (else the sprinkler, out of fondness, would not receive all the blood) or sprinkler (else, sometimes a non-priest slaughters). Lines 15-20: Ben Katin twelve spigots for twelve priests; if slaughterer received, thirteen; so sprinkler receives. Rashi 29-36: thirteen services, slaughter needs no washing since valid by a non-priest. Lines 20-22: Rav Acha son of Rava to Rav Ashi: we learned too (Tamid) 'slaughterer slaughtered, receiver received, and he comes to sprinkle'. Lines 23-34: Mishnah lemma Ben Azzai; baraita: four orders: walking (anonymous), skinning (R. Yosei), cutting (R. Akiva), quality (R. Yosei HaGelili). Lines 34-35: challenge from Ezekiel 24:4 thigh and shoulder; answer lean animal. Lines 35-38: Rava: our tanna and R. Yosei both follow quality, one by the limb, one by the fat. Lines 38-40: leg with head because the head is bony. Lines 40-43: head first by all, baraita from Lev 1:12; and the other 'peder' (Lev 1:8) - question cut off, line 44 catchword. No dispute over the order is decided.",
+  "findings": [
+    {
+      "id": "F1", "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].text", "sugyot[0].learning.learningBlocker", "sugyot[0].misconceptions[0].correction"],
+      "severity": "S1", "rule": "S1 wrong number",
+      "quote": "the incense needs three priests",
+      "hebrew": {"src": "r", "lines": [2], "quote": "צריכה שני כהנים"},
+      "problem": "Rashi says the incense requires two priests (one carries and burns it, one scoops the coals), not three.",
+      "fix": "the incense needs two priests"
+    },
+    {
+      "id": "F2", "layer": "writeup",
+      "paths": ["sugyot[0].visualizableElements[0].item"],
+      "severity": "S2", "doubt": true, "rule": "S1/S2 wrong number",
+      "quote": "R. Yehuda's baraita read three ways",
+      "hebrew": {"src": "g", "lines": [4], "quote": "איכא דאמרי"},
+      "problem": "The page reads R. Yehuda's baraita two ways (the plain proof and the 'some say' reverse reading); the item itself lists only two.",
+      "fix": "R. Yehuda's baraita read two ways"
+    },
+    {
+      "id": "F3", "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].learning.coreMove", "sugyot[1].learning.resolution", "sugyot[1].argumentFlow[5].label", "sugyot[1].argumentFlow[5].text", "sugyot[1].misconceptions[0].correction"],
+      "severity": "S1", "rule": "S1 wrong speaker, P8",
+      "quote": "Rav Acha son of Rav Ashi",
+      "hebrew": {"src": "g", "lines": [20], "quote": "רב אחא בריה דרבא"},
+      "problem": "The Hebrew is Rav Acha son of Rava speaking to Rav Ashi; the topic makes him the son of Rav Ashi and (in whats and step 5 text) has him address Rava. The summary has it right.",
+      "fix": "Rav Acha son of Rava (said to Rav Ashi)"
+    },
+    {
+      "id": "F4", "layer": "writeup",
+      "paths": ["sugyot[1].learning.learningBlocker"],
+      "severity": "S1", "rule": "S1 reversed term (valid/invalid)",
+      "quote": "since it is invalid by a non-priest",
+      "hebrew": {"src": "r", "lines": [34], "quote": "כשירה בזר"},
+      "problem": "Rashi says slaughter needs no washing because it is valid by a non-priest; 'invalid' reverses it and contradicts the rest of the topic.",
+      "fix": "since it is valid by a non-priest"
+    },
+    {
+      "id": "F5", "layer": "rashiEn",
+      "paths": ["rashi[34].en"],
+      "severity": "S1", "rule": "S1 Rashi English says the opposite, P7",
+      "quote": "invalid by a non-priest",
+      "hebrew": {"src": "r", "lines": [34], "quote": "כשירה בזר"},
+      "problem": "כשירה בזר means valid by a non-priest; the English says invalid.",
+      "fix": "valid by a non-priest; and if you say the slaughterer receives the blood,"
+    },
+    {
+      "id": "F6", "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[2].text"],
+      "severity": "S2", "rule": "S2 wrong layer",
+      "quote": "the Mishnah (Leviticus 1) requires priests",
+      "hebrew": {"src": "r", "lines": [24], "quote": "ושחט את בן"},
+      "problem": "Rashi derives the priestly requirement from the verse in Leviticus 1 (שנאמר), not from a Mishnah.",
+      "fix": "the verse (Leviticus 1) requires priests"
+    },
+    {
+      "id": "F7", "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[0].text"],
+      "severity": "S2", "rule": "S2 wrong layer",
+      "quote": "On the baraita's 'Ben Azzai said before R. Akiva, etc.'",
+      "hebrew": {"src": "g", "lines": [23], "quote": "אמר בן עזאי לפני רבי עקיבא"},
+      "problem": "Ben Azzai's statement is the Mishnah's lemma (end of the Mishnah on 25a), not a baraita; whats correctly says 'the Mishnah's'.",
+      "fix": "On the Mishnah's 'Ben Azzai said before R. Akiva, etc.'"
+    },
+    {
+      "id": "F8", "layer": "writeup",
+      "paths": ["sugyot[2].learning.takeaway.text"],
+      "severity": "S2", "rule": "S2 beyond the page, added general rule",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [41], "quote": "מניין לראש ופדר"},
+      "problem": "Nothing on the page concerns doubts or stringency; the baraita derives only that the head and fat precede the limbs.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F9", "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2", "rule": "P3",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [26], "quote": "דרך הפשטו היה קרב"},
+      "problem": "The dispute over the order is undecided (the topic's resolution says so) and the field restates the takeaway as a halachic ruling; P3 requires it empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F10", "layer": "rashiEn",
+      "paths": ["rashi[4].en"],
+      "severity": "S1", "rule": "S1 Rashi English not of this line, P7",
+      "quote": "the altar, he would not receive the entire blood himself,",
+      "hebrew": {"src": "r", "lines": [4], "quote": "ונותן על המזבח הפנימי"},
+      "problem": "The line says 'and places [the coals] on the inner altar to burn the incense on them, as we derive later'; the English belongs to Rashi line 19.",
+      "fix": "and places them on the inner altar, to burn the incense upon them, as we derive further on"
+    },
+    {
+      "id": "F11", "layer": "rashiEn",
+      "paths": ["rashi[19].en"],
+      "severity": "S1", "rule": "S1 Rashi English not of this line, P7",
+      "quote": "and places them on the inner altar, to burn the incense upon them, as we derive further on",
+      "hebrew": {"src": "r", "lines": [19], "quote": "לא מקבל ליה לכוליה דם"},
+      "problem": "The line says '[of the] altar, he would not receive all the blood'; the English belongs to Rashi line 4.",
+      "fix": "the altar, he would not receive the entire blood himself,"
+    },
+    {
+      "id": "F12", "layer": "rashiEn",
+      "paths": ["rashi[14].en"],
+      "severity": "S1", "rule": "S1 Rashi English not of this line, P7",
+      "quote": "the breast and the gerah, the two flanks, the tail-piece and the leg, and the two forelegs.' But is it not written, every choice cut",
+      "hebrew": {"src": "r", "lines": [14], "quote": "ומעשרת את העוסקין"},
+      "problem": "The line says 'and it enriches those occupied with it, as we say'; the English belongs to Rashi line 57.",
+      "fix": "and makes wealthy those occupied with it, as we say"
+    },
+    {
+      "id": "F13", "layer": "rashiEn",
+      "paths": ["rashi[57].en"],
+      "severity": "S1", "rule": "S1 Rashi English not of this line, P7",
+      "quote": "and makes wealthy those occupied with it, as we say",
+      "hebrew": {"src": "r", "lines": [57], "quote": "החזה והגרה ושתי דפנות"},
+      "problem": "The line lists the quality order and opens the Ezekiel challenge; the English belongs to Rashi line 14.",
+      "fix": "the breast and the gerah, the two flanks, the tail-piece and the leg, and the two forelegs.' But is it not written, every choice cut"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 130, "rashiLinesChecked": 62, "segmentsChecked": 16},
+  "notChecked": ["Tosafot and margin notes are not in the packet.", "Rashi's citations to other tractates (Tamid 31a, Yoma 45a, 48a, 26a) could not be opened; checked only that the helper English renders the Hebrew."]
+}

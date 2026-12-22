@@ -1,0 +1,219 @@
+{
+ "reviewId": "mc1-30a-c4",
+ "daf": "30a",
+ "pageReading": "Lines 1: end of the statement begun on 29b (mitzva to rub); lines 1-4 it supports Rabbi Ami (no going out with drops on the legs; rumor of mamzerim). Lines 4-8 Rav Pappa: excrement in its place bars Shema; case is visible sitting, not standing. Lines 8-13 objection from Rav Huna (permits) and Rav Chisda (forbids) on excrement on flesh; answer: in its place filth is great. Lines 13-18 baraita on a meal: one hand, or two if he lingered; wash at his place. Lines 18-22 Rav Chisda: only to drink; Rav Nachman bar Yitzchak: even to drink for himself. Lines 22-27 Mishnah: immersion even if pure; five immersions, ten sanctifications. Lines 28-33 ben Zoma's a fortiori. Lines 33-35 Rabbi Yehuda: serekh tevila. Line 35 question of what they disagree on, left open; line 36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling / reversed term",
+   "quote": "when he permits Shema with excrement in its place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "צואה במקומה"
+   },
+   "problem": "Rav Pappa forbids reciting Shema with excrement in its place (אסור לקרות ק\"ש); the field says he permits it.",
+   "fix": "when he forbids Shema with excrement in its place"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "The Gemara accepts that reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ניתנה תורה למלאכי השרת"
+   },
+   "problem": "The Gemara rejects the reading of excrement that is not visible: the Torah was not given to the ministering angels.",
+   "fix": "The Gemara rejects that reading"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The meal Mishnah forbids washing outside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ת\"ר הלכה בסעודה"
+   },
+   "problem": "The meal teaching is a baraita (ת\"ר), not a Mishnah.",
+   "fix": "The meal baraita forbids washing outside"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita excepts 'this one'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "חוץ מזו בלבד"
+   },
+   "problem": "The words 'except this one' are in the Mishnah, not a baraita.",
+   "fix": "The Mishnah excepts 'this one'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כדי שיזכור טומאה ישנה שבידו ויפרוש"
+   },
+   "problem": "Nothing on the page or in Rashi derives any general rule about treating doubt stringently; Rabbi Yehuda speaks only of remembering an old impurity.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "במאי קא מיפלגי"
+   },
+   "problem": "The page states no halachic ruling and ends with an open question about the dispute; the field invents a bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English exchanged between two Rashi lines",
+   "quote": "the chamber of Beit HaParva. Except for this one - the first,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ומחזיר הטפיח על האורחין"
+   },
+   "problem": "The English of Rashi lines 22 and 39 is swapped: line 22 speaks of returning the pitcher to the guests, line 39 of the Beit HaParva chamber and 'except this one, the first'.",
+   "fix": "rashi[22]: 'washed. And he returns the pitcher to the guests - so it is taught'; rashi[39]: 'the chamber of Beit HaParva. Except for this one - the first,'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who enters impure is exempt to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ענוש כרת הנכנס בטומאה"
+   },
+   "problem": "ענוש כרת means punishable by karet, not exempt.",
+   "fix": "one who enters impure is punishable by karet"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "immersion is only for the pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "שאין טבילה אלא לטמאין"
+   },
+   "problem": "Rashi says immersion is only for the impure (לטמאין).",
+   "fix": "immersion is only for the impure"
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-030a-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss beyond Rashi",
+   "quote": "exposed to a source of seven-day impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "עד שיעריב שמשו אחר הטבילה"
+   },
+   "problem": "The unbolded gloss limits the old impurity to seven-day impurity; the Hebrew does not say so, and Rashi has him stay out that day until sunset after immersing.",
+   "fix": "if he contracted an impurity he had forgotten",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Verse wording of Psalms 35 and Leviticus 16 checked only from memory",
+  "Cross reference to 32a and relatedSugyot 30b-s01 cannot be checked from the packet beyond Rashi's citation"
+ ]
+}

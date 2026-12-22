@@ -1,0 +1,521 @@
+{
+ "reviewId": "mc1-30a-d1",
+ "daf": "30a",
+ "pageReading": "L1 (continuing Rabbi Abba from 29b: zot omeret mitzva) it is a mitzva to rub off the drops; this supports Rabbi Ami (L1-4): forbidden to go out with urine drops on the legs, since he looks like a kerut shofkha and brings rumor of mamzerut on his children. L4-8 Rav Pappa: excrement in its place forbids Shema; the Gemara asks the case (visible obvious, invisible Torah not given to angels) and answers: visible when sitting, not when standing. L8-13 Gemara asks how this differs from excrement on the flesh, where Rav Huna permits Shema and Rav Chisda forbids; answers in its place the filth is greater. L13-18 baraita: halakha at a meal, one who goes out to urinate washes one hand; if he talked and lingered, both hands; not outside, because of suspicion, but at his place, and passes the jug to the guests. L18-21 Rav Chisda: only when returning to drink; to eat he washes outside since he is known to be fastidious. L21-22 Rav Nachman bar Yitzchak: for me even to drink, I am known as fastidious. L22-27 Mishna: no one enters the courtyard for service even if pure without immersing; the High Priest has five immersions and ten sanctifications on Yom Kippur, all in the holy area on the Parva chamber except the first; a linen sheet is spread. L28-33 Gemara: they asked Ben Zoma why this immersion; kal vachomer from holy-to-holy to profane-to-holy. L33-35 Rabbi Yehuda: a sarach of immersion so he recalls old impurity and withdraws. L35 the Gemara asks in what they disagree; L36 catchword באחולי, answer on 30b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong fact",
+   "quote": "Rav Pappa discusses excrement in an unusual location",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב פפא צואה במקומה"
+   },
+   "problem": "Rav Pappa's ruling is about excrement in its place (bimkomah, at the anus, per Rashi 3 and 40 Hebrew), its natural location, not an unusual location.",
+   "fix": "Rav Pappa rules that one may not recite Shema with excrement in its place (at the anus) when it is visible while sitting."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda's case about excrement ... Rav Chisda works out how this concern applies differently when residue sits on the skin rather than in its natural location ... Rav Chisda: excrement location distinction ... Rav Chisda discusses a case where excrement is on the flesh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב פפא צואה במקומה"
+   },
+   "problem": "The excrement ruling is Rav Pappa's (line 4). Rav Chisda appears only as one side of the cited dispute with Rav Huna (lines 10 to 11), and the distinction between in its place and on the flesh is drawn by the anonymous Gemara (lines 12 to 13).",
+   "fix": "Rav Pappa: excrement in its place forbids Shema when visible while sitting; the Gemara distinguishes it from excrement on the flesh (disputed by Rav Huna and Rav Chisda), since in its place the filth is greater."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Pappa rules that the washing should be done where others can see it ... Rav Pappa: one should wash hands before a meal only where others can see ... Why does Rav Pappa say one should wash hands before meals only where others can see",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     18
+    ],
+    "quote": "ת\"ר הלכה בסעודה"
+   },
+   "problem": "The rule about washing inside is a baraita (tanu rabbanan, line 13), qualified by Rav Chisda (line 18) and Rav Nachman bar Yitzchak (line 21). Rav Pappa says nothing about hand washing.",
+   "fix": "A baraita rules that one returning to the meal washes inside at his place, not outside; Rav Chisda limits this to returning to drink."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong reason",
+   "quote": "to avoid the appearance of unusual piety ... so the practice isn't mistaken for an idiosyncratic stringency ... To avoid appearing excessively pious - washing in a hidden place might suggest one considers oneself more scrupulous than others",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מבחוץ ויכנס מפני חשד"
+   },
+   "problem": "The baraita's reason is suspicion (mipnei chashad): people would suspect he did not wash at all (Rashi 21: שלא יאמרו עליו לא נטל). Washing in view proves he washed; it has nothing to do with appearing pious, which is the opposite concern.",
+   "fix": "So that others do not suspect him of not having washed; washing at his place and passing the jug shows that he washed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule (P3)",
+   "quote": "Hand-washing before meals should be done where visible ... a person washes hands before a meal in view of others rather than hidden away",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "אבל לאכול נוטל מבחוץ ונכנס"
+   },
+   "problem": "The baraita concerns one who left mid-meal to urinate and returns, and Rav Chisda limits it to returning to drink: one returning to eat washes outside (lines 19 to 20); Rav Nachman bar Yitzchak says he washes outside even to drink. The write-up states a general before-meal rule the page qualifies the other way.",
+   "fix": "Baraita: one who left a meal to urinate and returns washes at his place, not outside, because of suspicion. Rav Chisda: only when returning to drink; to eat he washes outside."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "visible = not forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דיושב ונראית עומד ואינה נראית"
+   },
+   "problem": "Rav Pappa's prohibition applies precisely where the excrement is visible when sitting; visible means forbidden to recite Shema.",
+   "fix": "Visible when sitting = forbidden to recite Shema."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason / wrong context",
+   "quote": "reflect the dignity of divine service ... Temple hygiene requirements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ומוציא לעז על בניו שהן ממזרים"
+   },
+   "problem": "The page gives no dignity-of-service reason. Rabbi Ami's reason (lines 1 to 4) is that one looks like a kerut shofkha and brings rumor of mamzerut on his children; Rav Pappa's and the baraita's rules concern Shema and an ordinary meal, not Temple service. The topic is presented as Temple hygiene throughout.",
+   "fix": "Rabbi Abba infers a mitzva to rub off the drops (supporting Rabbi Ami: otherwise one appears to be a kerut shofkha and casts suspicion of mamzerut on his children); then rulings on Shema with excrement and hand washing at a meal.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "It is a mitzva for a priest to brush residual urine drops from his legs so they cannot be seen.",
+   "problem": "Rabbi Ami's supporting statement (lines 1 to 4) and its reason are not represented by any step.",
+   "fix": "Add a step: Rabbi Ami forbids going out with urine drops on the legs, lest he appear a kerut shofkha and his children be rumored mamzerim."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "even if already impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "לעבודה אפילו טהור"
+   },
+   "problem": "The Mishna says even a pure person (afilu tahor) must immerse.",
+   "fix": "No one enters the Temple courtyard for service without immersing, even if already pure."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "to remind priests that they are already pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כדי שיזכור טומאה ישנה שבידו ויפרוש"
+   },
+   "problem": "Rabbi Yehuda says the immersion is so that he will remember an old impurity he has and withdraw, not to remind him that he is pure.",
+   "fix": "an ancillary immersion, so that he will remember any old impurity he has and withdraw from serving."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong reason",
+   "quote": "a rabbinic precaution to reinforce awareness of purity ... meant to make a priest consciously aware of his purity status before serving ... to ensure the priest is consciously aware of his pure status before entering divine service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כדי שיזכור טומאה ישנה שבידו ויפרוש"
+   },
+   "problem": "Rabbi Yehuda's reason is that the immersion prompts the priest to recall a forgotten impurity and withdraw (Rashi 51 to 53). The write-up turns it into awareness of his purity, or general intentionality, which the page does not say.",
+   "fix": "a rabbinic measure so that, in immersing, he recalls any old impurity he may have and refrains from serving."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סרך טבילה היא זו"
+   },
+   "problem": "Nothing on the page derives a general rule about doubts. The sugya only gives Ben Zoma's kal vachomer and Rabbi Yehuda's sarach reason.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and mischaracterized derivation",
+   "quote": "Ben Zoma derives the requirement from the Mishnah about the High Priest's Yom Kippur immersion ... He derives it from the High Priest's immersion verse - all Temple immersions share the same character ... deriving it from the verse about the High Priest's immersion which applies to all Temple service immersions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "המשנה מחול לקודש וממקום שאין ענוש כרת למקום שענוש כרת אינו דין שטעון טבילה"
+   },
+   "problem": "Ben Zoma argues a kal vachomer: if one moving from holy to holy (the High Priest between services) needs immersion, one moving from the profane to the holy surely does. He does not derive it from the Mishna, and he does not apply a High Priest verse to all immersions because they share a character.",
+   "fix": "Ben Zoma argues a fortiori: if one moving from sacred to sacred (the High Priest between Yom Kippur services) requires immersion, one moving from the mundane to the sacred, from a place without karet to one with karet, surely does."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker of the question",
+   "quote": "Ben Zoma: how do we know pure people must immerse?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "שאלו את בן זומא"
+   },
+   "problem": "The question is put to Ben Zoma by others (they asked Ben Zoma); he answers it. The step also has type question though its content is his answer.",
+   "fix": "They asked Ben Zoma why this immersion is needed; he answered with a kal vachomer. Step type: answer or derivation."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "Having laid out the three positions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "רבי יהודה אומר"
+   },
+   "problem": "The page presents two positions on the reason for the immersion, Ben Zoma's and Rabbi Yehuda's; the Gemara asks in what these two disagree.",
+   "fix": "Having laid out the two positions",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Ben Zoma says it is biblical; R. Yehuda says it is rabbinic. Practical implications are explored on 30b.",
+   "problem": "The bottom line restates both sides of a dispute whose difference is left open on this amud; only the Mishna's rule (immersion even for one who is pure) belongs there, named as the Mishna's ruling.",
+   "fix": "Mishna: no one enters the courtyard for service, even if pure, until he immerses."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "what practical halachic difference actually flows from calling the immersion biblical versus rabbinic",
+   "problem": "The Gemara asks only in what they disagree (bemai ka mipalgi); the biblical versus rabbinic framing and practical difference are the write-up's inference, not the Gemara's words.",
+   "fix": "The Gemara asks: in what do Ben Zoma and Rabbi Yehuda disagree?"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail not on the page",
+   "quote": "immerses - dries - dresses in sacred garments - sanctifies hands and feet - enters for service",
+   "problem": "Drying and dressing are not on this amud; the Mishna mentions immersion, the linen sheet and sanctification of hands and feet.",
+   "fix": "Priest (already pure) immerses (behind a linen sheet for the High Priest) - sanctifies hands and feet - enters for service"
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].id",
+    "sugyot[0].argumentFlow[2].id",
+    "sugyot[1].argumentFlow[1].id",
+    "sugyot[1].argumentFlow[2].id"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-030a-l03",
+   "problem": "Step ids name segments that do not exist (l03, l24) or the wrong segment (l08 for the baraita at l13, l28 for Rabbi Yehuda at l33); sourceRefs themselves are correct.",
+   "fix": "Use yoma-030a-l04, yoma-030a-l13, yoma-030a-l28 and yoma-030a-l33.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "endVilnaLine 18",
+   "problem": "Topic 0 content runs to line 22 (Rav Chisda and Rav Nachman bar Yitzchak on lines 18 to 22), but the range ends at 18; by the segment-start convention this is a coordinate point only.",
+   "fix": "endVilnaLine 22 (shared with the Mishna)."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 framing",
+   "quote": "Temple hygiene obligations for priests ... A baraita on washing hands before a meal ... a rabbinic ordinance to remind worshippers of their purity status",
+   "problem": "Rabbi Ami's rule, Rav Pappa's Shema rule and the meal baraita are not Temple rules; the baraita is about returning to a meal after urinating; Rabbi Yehuda's reason is recalling an old impurity.",
+   "fix": "Rubbing off urine drops (Rabbi Abba, supporting Rabbi Ami); Rav Pappa on Shema with excrement in its place; a baraita on washing when returning to a meal; then the Mishna and the dispute over the reason for the first immersion."
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "which is not an obligation specific to Yom Kippur ... the anus, this is forbidden for reciting the Shema. His hands were in the bathroom - a partition separates them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "פי הטבעת אסור זה לקרות ק\"ש"
+   },
+   "problem": "The English of entries 4 and 40 is exchanged: entry 4 Hebrew is about the anus, Shema and the partition; entry 40 Hebrew is שאינה באה חובה ליום הכפורים.",
+   "fix": "rashi[4]: the anus, this one is forbidden to recite Shema. His hands were in the bathroom - a partition separates; rashi[40]: which does not come as an obligation for Yom Kippur,"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "the name 'immersion,' so that it come to mind that immersion is only for the impure, and so that he take to heart ... A person - who goes out from the meal to urinate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "אדם. שיצא מתוך הסעודה להשתין"
+   },
+   "problem": "The English of entries 15 and 51 is exchanged: entry 15 Hebrew is about one leaving a meal to urinate; entry 51 Hebrew is about the name of immersion.",
+   "fix": "rashi[15]: A person - who went out from the meal to urinate; rashi[51]: the name immersion, so that it come to mind that immersion is only for the impure, and to take to heart"
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "one who enters pure is liable to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ענוש כרת הנכנס בטומאה"
+   },
+   "problem": "Hebrew says one who enters in impurity (בטומאה) is liable to karet.",
+   "fix": "one who enters impure is liable to karet."
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "It is well known that his mind is preoccupied",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "מידע ידיע דאנינא דעתיה"
+   },
+   "problem": "אנינא דעתיה means he is fastidious (as the shown Gemara English says), not preoccupied; the point is that people know he would not eat unwashed and so do not suspect him.",
+   "fix": "It is well known that he is fastidious"
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[29].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "that he need not ... wash outside, except that he no longer needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "דלא יטול בחוץ אלא שאינו צריך עוד"
+   },
+   "problem": "Hebrew: (we said) that he should not wash outside only when he no longer needs to eat but enters to drink. 'need not' weakens the prohibition to an option, and 'except that' misreads אלא as introducing an exception rather than 'only when'.",
+   "fix": "We only said this - that he should not wash outside - only when he no longer needs to eat but enters to drink",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 clarifying wording",
+   "quote": "until his purification is complete following the immersion",
+   "problem": "Hebrew עד שיעריב שמשו means until his sun sets after the immersion; the English paraphrases.",
+   "fix": "until his sun sets after the immersion"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 72,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The shown Sefaria English was compared with the Hebrew; only minor wording (for example 'respectively' in the Mishna) noted, nothing filed.",
+  "The packet's argumentFlow steps carry no speaker field, so speaker checks were made on labels and text."
+ ]
+}

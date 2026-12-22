@@ -1,0 +1,5 @@
+Ledger filled in place at /tmp/rv/mc1-30a-l1/ledger.json: all 145 entries of both topics, dafEndState (topic 1 COMPLETE, topic 2 MID_QUESTION), the 16-category sweep for each topic (all found=false, each note names what was read), and a continuity declaration on topic 1 so its 29b background quotes pass.
+Checker result: FAIL, but its only remaining PROBLEM line is the one recorded defect (the line appears twice in the output). Every quote was verified on its cited line.
+The defect is an S3 on argumentFlow[yoma-030a-l01].label. Rabbi Abba (continued from 29b) rests only on 29b line 22, which the checker will not accept as a label quote. P15 requires that label, so I expect the lead to rule NONE.
+No S1 or S2 found: the Hebrew, the Rashi helper English, the line ranges and the finalRuling all matched. I judged the source references that end one line before the last words of a claim (quiz 0 and 1, steps l02 and l05) to be non-findings. Sefaria English and layout: no problem seen. Rashi 54 (the catchword) is linked to l35, the last Gemara segment, since the page has no catchword segment.
+mc1-30a-l1: entries=145 claims=450 defects S1=0 S2=0 S3=1

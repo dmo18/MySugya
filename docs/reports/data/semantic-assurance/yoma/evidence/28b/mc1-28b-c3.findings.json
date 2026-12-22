@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-28b-c3",
+  "daf": "28b",
+  "pageReading": "L1-7: baraita (תניא) on the dawn call of the mishna: R. Yishmael 'barak barkai'; R. Akiva (ר\"ע, l1-2) 'alah barkai' (Rashi: shone more than a flash); Nachuma ben Apakshiyon 'even barkai in Hebron'; Matya ben Shmuel, the appointee over the lotteries, 'the face of the whole east is lit up as far as Hebron'; R. Yehuda ben Beteira (l5-7) the same plus 'and all the people went out each to his work'. L7-8: Gemara: if so it is very light; answer: to hire workers (Rashi: the employer rising early). L8-10: Rav Safra: Abraham's (afternoon) prayer from when the walls blacken. L10-11: Rav Yosef: shall we learn from Abraham? L11-16: Rava: a tanna learned from him (baraita, circumcision all day, zealous come early, 'Abraham rose early'). L16-19: Rava: rather Rav Yosef's difficulty is the mishna of erev Pesach on erev Shabbat, tamid at 6.5; let it be from when walls blacken. L19-25: Gemara: what difficulty? Temple walls not aligned; or Abraham's astronomy; or Abraham an elder in yeshiva (R. Chama b. R. Chanina, yeshiva never left our fathers). L25-34: verses for Egypt, desert, Abraham, Isaac, Jacob, Eliezer; R. Elazar twice on Eliezer. L34-36: Rav: Abraham kept the whole Torah; Rav Shimi bar Chiya: say seven mitzvot, there is circumcision, say seven and circumcision; Rav: if so why 'My mitzvot and My Torahs'. L36-37: Rav or Rav Ashi: even eruv tavshilin, two Torahs. L37-42: on the mishna 'and he says yes': who says yes, roof or ground; two arrangements with 'if you wish say', not decided. L42-46: on 'why did they need this': can moon and sun columns be confused (Rebbi's baraita)? School of R. Yishmael: a cloudy day. Rav Pappa: a cloudy day is all sun; ramifications hides, Rava on kneading. Rav Nachman: zuhama and shavrirei of the sun harsher than the sun, with signs; continues on 29a (catchword l47).",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.title", "sugyot[0].display.whats", "sugyot[0].display.hint", "sugyot[0].learning.learnerQuestion", "sugyot[0].learning.coreTension", "sugyot[0].learning.coreMove", "sugyot[0].learning.takeaway.text", "sugyot[0].learning.learningBlocker", "sugyot[0].argumentFlow[0].text", "sugyot[0].argumentFlow[1].text", "sugyot[0].misconceptions[0].correction", "sugyot[0].misconceptions[1].misconception", "sugyot[0].visualizableElements[0].item", "sugyot[0].quizSeeds[0].answer", "sugyot[0].quizSeeds[1].question"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+      "quote": "R. Yehuda ben Beteira: 'alah barkai'",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "ר\"ע אומר עלה ברקאי"},
+      "problem": "Throughout the topic R. Akiva and R. Yehuda ben Beteira are exchanged. The Hebrew gives 'alah barkai' to R. Akiva (lines 1-2) and the addition 'and all the people went out each to his work' to R. Yehuda ben Beteira (lines 5-7, רבי יהודה בן בתירא אומר האיר פני כל המזרח עד בחברון ויצאו). The summary and finalRuling name them correctly, so the screen also contradicts itself.",
+      "fix": "R. Akiva: 'alah barkai'; R. Yehuda ben Beteira: 'the whole east is lit up as far as Hebron, and all the people went out, each to his work'; rename every 'R. Akiva's addition/workers' to R. Yehuda ben Beteira's."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [7, 8], "quote": "לשכור פועלים קאמרינן"},
+      "problem": "The topic is an interpretive question about the wording of a baraita; no halachic ruling is stated on these lines. A ruling derived by the write-up is presented as halacha.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].learning.learnerQuestion", "sugyot[1].argumentFlow[0].label", "sugyot[1].argumentFlow[0].text", "sugyot[1].argumentFlow[9].label", "sugyot[1].argumentFlow[9].text", "sugyot[1].misconceptions[2].misconception", "sugyot[1].misconceptions[2].correction"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+      "quote": "Rav Shimi bar Chiya: Abraham's prayer is from when the walls blacken",
+      "hebrew": {"src": "g", "lines": [8, 9], "quote": "אמר רב ספרא צלותיה דאברהם"},
+      "problem": "Rav Safra says Abraham's prayer is from when the walls blacken (lines 8-9), and Rav Shimi bar Chiya is the one who challenges Rav with 'say seven mitzvot' (line 35, א\"ל רב שימי בר חייא לרב ואימא שבע מצות). The topic exchanges them in every field; the summary has them right.",
+      "fix": "Rav Safra: Abraham's prayer is from when the walls blacken; Rav Shimi bar Chiya to Rav: say the seven mitzvot. Misconception item rewritten to name Rav Safra."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [19, 21], "quote": "מאי קושיא"},
+      "problem": "The topic is analytical and aggadic, ending with three alternative answers and no ruling; the field restates the takeaway as halacha.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S2",
+      "rule": "S2 added rule beyond the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [39, 40], "quote": "איבעית אימא הך דקאי אארעא"},
+      "problem": "Nothing on these lines says anything about doubts or stringency; the Gemara only arranges who says 'yes'. The sentence adds a general rule the page does not state.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.coreMove", "sugyot[2].learning.takeaway.text", "sugyot[2].learning.learningBlocker", "sugyot[2].misconceptions[1].correction"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "It offers three, each introduced by 'if you wish, say'.",
+      "hebrew": {"src": "g", "lines": [39], "quote": "איבעית אימא הך דקאי אארעא ואיבעית אימא הך דקאי אאיגרא"},
+      "problem": "The Gemara gives two arrangements (ground or roof) between two people, the one on the roof and the one on the ground. The topic says 'between the three', 'a three-person exchange', 'offers three', 'gives three', contradicting the page and its own resolution and visual ('Two arrangements').",
+      "fix": "Two arrangements between the two people, each introduced by 'if you wish, say'."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[3].misconceptions[2].correction"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The Gemara states the haze as the heat of a cloudy day",
+      "hebrew": {"src": "r", "lines": [65], "quote": "אותו חום של יום המעונן"},
+      "problem": "The Gemara only says זוהמא דשימשא קשי משימשא; that the haze is the heat of a cloudy day is Rashi's explanation (Rashi 65), as the topic's own whats and glossary say.",
+      "fix": "Rashi explains the haze as the heat of a cloudy day."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[26].en", "rashi[31].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not matching its line (P7)",
+      "quote": "of the hours, as indeed it is taught in Bava Batra",
+      "hebrew": {"src": "r", "lines": [26], "quote": "מלמטה והולכת ומתקצרת ועולה"},
+      "problem": "The English of Rashi 26 and 31 is exchanged. Rashi 26 says the wall is broad at the bottom and narrows as it rises; Rashi 31 (השעות דהכי תניא בבבא בתרא) says 'of the hours, as it is taught in Bava Batra'.",
+      "fix": "rashi[26].en: 'at the bottom and gradually narrowed as it rose,'; rashi[31].en: 'of the hours, as indeed it is taught in Bava Batra'."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[35].en", "rashi[45].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not matching its line (P7)",
+      "quote": "the one on the ground: yes, this is what I am asking,",
+      "hebrew": {"src": "r", "lines": [35], "quote": "לשאול במזלות: דולה ומשקה"},
+      "problem": "The English of Rashi 35 and 45 is exchanged. Rashi 35 says 'to ask about the constellations. Draws and gives drink'; Rashi 45 (האי דקאי אארעא הן כך אני שואל) says 'the one on the ground: yes, this is what I am asking'.",
+      "fix": "rashi[35].en: 'to ask about the constellations. Draws and gives drink -'; rashi[45].en: 'the one on the ground: yes, this is what I am asking,'."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[65].en", "rashi[76].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not matching its line (P7)",
+      "quote": "one who looks directly at the sun in the open sky. And your mnemonic",
+      "hebrew": {"src": "r", "lines": [65], "quote": "אותו חום של יום המעונן"},
+      "problem": "The English of Rashi 65 and 76 is exchanged. Rashi 65 says 'of the sun - that heat of a cloudy day'; Rashi 76 (המסתכל בחמה שבאויר: וסימניך) says 'one who looks at the sun in the open sky. And your mnemonic'.",
+      "fix": "rashi[65].en: 'of the sun - that heat characteristic of a cloudy day.'; rashi[76].en: 'one who looks directly at the sun in the open sky. And your mnemonic'."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 190, "rashiLinesChecked": 79, "segmentsChecked": 16},
+  "notChecked": ["Verse numbers in Sefaria English checked from memory of the Biblical text only; no outside source consulted.", "Layout line breaks of segments were compared only against the Vilna line list in the packet."]
+}

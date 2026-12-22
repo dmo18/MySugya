@@ -1,0 +1,430 @@
+{
+ "reviewId": "mc1-30a-d2",
+ "daf": "30a",
+ "pageReading": "l1-4 mitzva to brush urine drops, supports R. Ami (mamzerim rumor). l4-12 Rav Pappa: excrement in its place forbids Shema; visible/not; sitting vs standing. l8-12 excrement on flesh or hands in bathroom: Rav Huna permits, Rav Chisda forbids; in place more filth. l13-18 baraita on washing hands at a meal: leaver washes one or two hands, not outside, enters sits and washes, returns jug. l18-22 Rav Chisda only for drinking; eating fine outside as he is fastidious; Rav Nachman bar Yitzchak even drinking. l22-27 Mishna: immersion even if pure; five immersions ten sanctifications; sheet. l28-33 ben Zoma kal vachomer; l33-35 R. Yehuda ancillary immersion to remember old impurity; l35 what do they dispute, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda discusses a case where excrement is on the flesh",
+   "problem": "Rav Pappa speaks on lines 4-7 about excrement in its place; Rav Chisda only appears on line 9-11 in a dispute about excrement on the flesh.",
+   "fix": "Rav Pappa: excrement in its place forbids Shema; the Gemara asks how it applies when visible or not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "צואה במקומה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda: excrement location distinction",
+   "problem": "Same wrong speaker in the label.",
+   "fix": "Rav Pappa: excrement in its place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב פפא צואה במקומה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda's case about excrement",
+   "problem": "Excrement-in-its-place case is Rav Pappa's, not Rav Chisda's.",
+   "fix": "Rav Pappa's case about excrement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב פפא צואה במקומה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].finalRuling",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and reason",
+   "quote": "Rav Pappa: one should wash hands before a meal only where others can see, to avoid the appearance of unusual piety.",
+   "problem": "The baraita (not Rav Pappa) says one who left and washes should not wash outside and enter, because of suspicion he did not wash; he washes after sitting in his place. The reason is not avoiding appearing pious. Rav Chisda and Rav Nachman bar Yitzchak (l18-21) add the drink/eat distinction, not shown.",
+   "fix": "Baraita: he should not wash outside before entering because of suspicion; he enters, sits, and washes.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "לא יטול מבחוץ ויכנס מפני חשד"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reason reversed",
+   "quote": "To avoid appearing excessively pious - washing in a hidden place might suggest one considers oneself more scrupulous than others.",
+   "problem": "Hebrew gives suspicion of not having washed as the reason.",
+   "fix": "Because of suspicion that he did not wash his hands.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מפני חשד אלא נכנס"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].learning.resolution",
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned general / wrong audience",
+   "quote": "It is a mitzva for a priest to brush residual urine drops",
+   "problem": "Hebrew speaks of any man (אדם, R. Ami), not priests; page says nothing of priests in this topic.",
+   "fix": "It is a mitzva (for a man) to brush urine drops off his legs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אסור לאדם שיצא בניצוצות"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Later practice is not on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "הלכה בסעודה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since the priest is already impure",
+   "problem": "The Mishna says even if he is pure.",
+   "fix": "since the priest is already pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אפילו טהור עד שיטבול"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rabbi Yehuda agrees: this is not a biblical obligation but a rabbinic precaution",
+   "problem": "Rabbi Yehuda gives a different reason than ben Zoma, he does not agree; the page does not say biblical or rabbinic in so many words except Rashi 50 on his view.",
+   "fix": "Rabbi Yehuda says: it is an ancillary immersion so that he will remember old impurity and withdraw.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יהודה אומר סרך טבילה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation of purpose",
+   "quote": "an 'ancillary immersion' to remind priests that they are already pure",
+   "problem": "Purpose is to remember an old impurity and refrain, not to remind him of his purity.",
+   "fix": "to remind him of any old impurity so that he withdraws",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כדי שיזכור טומאה ישנה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 added source",
+   "quote": "He derives it from the High Priest's immersion verse",
+   "problem": "Ben Zoma gives a kal vachomer argument, not a verse.",
+   "fix": "Ben Zoma answers with an a fortiori argument from sacred-to-sacred movement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ומה המשנה מקודש לקודש"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "No such rule on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סרך טבילה היא זו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P1 / P3 continuation stated",
+   "quote": "the resolution is deferred to the following daf",
+   "problem": "Page ends with the question and catchword; what follows is only on the next amud. finalRuling gives a derived result for an open question.",
+   "fix": "Say the page ends with the question; leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "במאי קא מיפלגי באחולי"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "immerses - dries - dresses in sacred garments",
+   "problem": "Steps not on this page.",
+   "fix": "Remove or limit to what page shows."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "Physical purity and hygiene are taken seriously",
+   "problem": "Hint is not a question.",
+   "fix": "Rephrase as a question."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "that come as an obligation for Yom Kippur are written of,",
+   "problem": "English belongs to a different line (Rashi 42 text); Rashi 1 says a mitzva to rub with his hand the drops of urine on his legs.",
+   "fix": "It is a mitzva to rub away with one's hand - the drops of urine that splash onto his legs, so that he not go out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מצוה לשפשף בידו"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "It is a mitzva to rub away with one's hand - the droplets of urine that splash onto his feet, so that he not go out",
+   "problem": "English belongs to Rashi 1; Rashi 42 says the immersions that come as an obligation for Yom Kippur are written of",
+   "fix": "the immersions that come as an obligation for Yom Kippur are written of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הבאות חובה ליוה\"כ"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "it in the Gemara. On the Beit HaParva - on the roof of",
+   "problem": "English belongs to Rashi 38 and nonsense for 33, which says 'It is well known that his mind is preoccupied'.",
+   "fix": "[It is well known that] his mind is preoccupied",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "מידע ידיע דאנינא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "a piece of bread into his mouth. It is well known that his mind is preoccupied",
+   "problem": "English belongs to Rashi 33; Rashi 38 says he derives it in the Gemara: on the Beit HaParva, on the roof",
+   "fix": "it in the Gemara. On the Beit HaParva - on the roof of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "על בית הפרוה"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "We only said this - that he need not",
+   "problem": "Rashi says we only said that he should not wash outside; English says need not.",
+   "fix": "We only said this - that he should not wash outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא אמרן. דלא"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "immersion is only for the pure",
+   "problem": "Hebrew says immersion is only for the impure.",
+   "fix": "immersion is only for the impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שאין טבילה אלא לטמאין"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Shown Sefaria English judged clean; ben Zoma biblical position rests on next amud Rashi only."
+ ]
+}

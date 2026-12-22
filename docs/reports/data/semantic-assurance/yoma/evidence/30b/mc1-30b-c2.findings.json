@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-30b-c2",
+ "daf": "30b",
+ "pageReading": "Lines 1-2: the dispute of ben Zoma and R. Yehuda is first put as whether the service is profaned (ben Zoma yes, R. Yehuda no). Lines 2-7: objection from a baraita (High Priest who did not immerse between garments or services has a valid service; any priest who did not sanctify hands and feet in the morning, invalid), so they rather disagree whether he stands in violation of a positive commandment (7-9). Lines 9-12: does R. Yehuda hold this, since a baraita has a leper immerse at the Nicanor Gate and R. Yehuda says no immersion needed, he immersed last evening; answer: that is the baraita's reason. Lines 13-17: why cite it, to set against the Chamber of the Lepers baraita where R. Yehuda says not only lepers but every person. Lines 17-20: immersed vs not (rejected, needs sunset). Lines 19-22: distracted vs not, rejected by R. Dostai bar Matun citing R. Yochanan (sprinkling). Lines 23-26: intent to enter the Temple vs not, or emend to not lepers. Lines 27-31: Ravina, R. Yehuda argues from the Rabbis' view; the Rabbis: a leper treads in impurity, others do not. Lines 32-36: Abaye asks Rav Yosef whether the Rabbis hold like ben Zoma or a leper is different; Rav Yosef: a leper is different. Lines 36-37: Abaye begins another question to Rav Yosef, cut off; line 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "who violates a positive commandment, as it is written (Leviticus 16),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "באחולי עבודה. אם לא טבל"
+   },
+   "problem": "English belongs to Rashi 11; Rashi 1 explains the dispute about profaning the service.",
+   "fix": "Regarding the profanation of the service - if he did not immerse in the morning and served anyway. According to Ben Zoma - who says"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "Regarding the profanation of the service - if he did not immerse in the morning and served anyway. According to Ben Zoma - who says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שעובר בעשה כדכתיב"
+   },
+   "problem": "English belongs to Rashi 1; Rashi 11 says the High Priest violates a positive commandment, as written.",
+   "fix": "who violates a positive commandment, as it is written (Leviticus 16),"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "it for that, since he already immersed the night before for any impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ידים ורגלים מחלל עבודה"
+   },
+   "problem": "English belongs to Rashi 26; Rashi 9 is about hands and feet profaning the service.",
+   "fix": "hands and feet, it profanes the service. According to Ben"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "hands and feet, it profanes the service. According to Ben",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לכך שהרי טבל אמש"
+   },
+   "problem": "English belongs to Rashi 9; Rashi 26 says he immersed last night for every impurity on him.",
+   "fix": "it for that, since he already immersed the night before for any impurity"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "a High Priest, etc., his service is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "עבודתו פסולה"
+   },
+   "problem": "Hebrew says פסולה (invalid), English says valid.",
+   "fix": "a High Priest, etc., his service is invalid"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "both obligated a leper",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "צריך טבילה שכבר טבל"
+   },
+   "problem": "R. Yehuda exempts the leper from immersion; the hint says obligated (and is ungrammatical).",
+   "fix": "how can R. Yehuda both exempt a leper and say 'not only lepers' immerse?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "as Abaye said in the name of R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "בר מתון אמר רבי יוחנן"
+   },
+   "problem": "The Hebrew names R. Dostai bar Matun, not Abaye, as the one who cites R. Yochanan.",
+   "fix": "as R. Dostai bar Matun said in the name of R. Yochanan"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[13].label",
+    "sugyot[0].argumentFlow[13].text",
+    "sugyot[0].argumentFlow[15].label",
+    "sugyot[0].argumentFlow[15].text",
+    "sugyot[0].misconceptions[3].misconception",
+    "sugyot[0].misconceptions[3].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Dostai bar Matun",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אביי לרב יוסף"
+   },
+   "problem": "The one who asks Rav Yosef (lines 32 and 36) is Abaye; R. Dostai bar Matun speaks only at lines 21-22. The summary and tags have Abaye correctly, so the screen contradicts itself.",
+   "fix": "Replace R. Dostai bar Matun with Abaye in every listed field"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "בעשה קא מיפלגי"
+   },
+   "problem": "No ruling is stated on these lines; the topic ends cut off and the field is filled with a derived ruling.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לבן זומא קאי בעשה"
+   },
+   "problem": "Later halachic practice (Rambam) is not on the page.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "והתניא כהן גדול"
+   },
+   "problem": "General rule about doubt is not stated or implied on the page.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "rejected by the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "והתניא כהן גדול"
+   },
+   "problem": "The first proposal is rejected by a baraita (והתניא), not the Mishnah.",
+   "fix": "rejected by the baraita"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אומר לא מצורעין"
+   },
+   "problem": "The page has two statements of R. Yehuda about a leper (the Nicanor Gate baraita and the Chamber of Lepers baraita); the write-up elsewhere (coreTension, whats) speaks of two.",
+   "fix": "two",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Glossary note that Rashi places the Chamber of Lepers teaching in the mishnah of Middot: could not settle from the page which teaching Rashi means",
+  "Sefaria English checked against the Hebrew; no error found"
+ ]
+}

@@ -1,26 +1,41 @@
 {
  "daf": "27a",
  "canonicalRef": "Yoma 27a",
- "summary": "An extensive single-sugya analysis of which Temple services may be performed by non-priests. The Gemara systematically derives from different verses that: slaughtering the tamid is valid if done by a non-priest; placing wood on the altar fire requires a priest; flaying and cutting can be done by non-priests; but blood-collection and sprinkling require priests. Rav Hamnuna raises a difficulty about the young bull verse, which is resolved.",
+ "summary": "The Gemara objects that the verse on placing fire ('and the sons of Aaron shall put', line 10; Rashi: Hizkiya's teaching) is needed for its own sake, that the act require a priest, so it cannot exclude flaying and cutting. Rav Shimi bar Ashi reports that he found Abaye explaining it to his son from a baraita: 'and he shall slaughter' shows that slaughter by a non-priest is valid, and since the verse names the priests only from presenting the blood, from receiving onward is a mitzva of priesthood. So 'and the sons of Aaron shall put' is superfluous and comes to exclude flaying and cutting. The Gemara answers that it is still needed: since placing fire does not hold back atonement, one might have thought it needs no priest. It turns to 'and they shall arrange... the pieces': challenged that it might exclude arranging the two logs instead, it answers from the teaching that 'the priest shall bring all of it near' is carrying the limbs to the ramp, so carrying wood needs no priest and arranging the two logs does. That verse too may be needed for its own sake, so the Gemara finally uses 'and the priest shall burn all of it' to exclude flaying and cutting, and counts the plurals of 'and they shall arrange' (two, two, two) to teach that a lamb requires six. Rav Hamnuna reports that Rabbi Elazar found this hard, since the verse is written of a young bull, which requires twenty-four, and resolved it from 'on the wood that is on the fire that is on the altar'; the amud ends in the middle of that resolution, which continues on the next amud.",
  "review": {
   "status": "enriched",
   "version": "10.63"
  },
  "glossary": [
   {
-   "he": "שְׁחִיטָה",
-   "translit": "shechita",
-   "en": "Slaughter; the ritual cutting of the animal's throat to permit its blood to be sprinkled on the altar."
-  },
-  {
    "he": "זָר",
    "translit": "zar",
-   "en": "Non-priest; a Jew who is not a kohen, who may not perform most Temple services."
+   "en": "A non-priest. The baraita on this amud teaches that slaughter by a non-priest is valid."
   },
   {
-   "he": "סִדּוּר עֵצִים",
-   "translit": "sidur etzim",
-   "en": "Arrangement of the wood; placing logs on the altar fire, which requires a priest."
+   "he": "קַבָּלָה",
+   "translit": "kabbalah",
+   "en": "Receiving the blood of the offering; the baraita says that from receiving onward is a mitzva of priesthood."
+  },
+  {
+   "he": "הֶפְשֵׁט וְנִיתּוּחַ",
+   "translit": "hefshet venituach",
+   "en": "Flaying and cutting up the animal; the amud searches for the verse that excludes them from the requirement of a priest."
+  },
+  {
+   "he": "הוֹלָכַת אֵבָרִים לַכֶּבֶשׁ",
+   "translit": "holachat evarim lakevesh",
+   "en": "Carrying the limbs to the ramp of the altar; read into 'and the priest shall bring all of it near to the altar' as requiring a priest."
+  },
+  {
+   "he": "שְׁנֵי גְּזִירֵי עֵצִים",
+   "translit": "shnei gezirei etzim",
+   "en": "The two logs of wood. Carrying wood needs no priest, but arranging the two logs does (lines 22 to 24); Rashi: the logs of the afternoon."
+  },
+  {
+   "he": "לָא מְעַכְּבָא כַּפָּרָה",
+   "translit": "la me'akva kapara",
+   "en": "Does not hold back atonement; said of placing fire, which is why its verse is still needed for its own sake. Rashi: atonement is only through the blood."
   }
  ],
  "rashiTranslations": [
@@ -408,7 +423,7 @@
    "id": "yoma-027a-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 33
+    "endVilnaLine": 37
    },
    "lines": [
     {
@@ -480,177 +495,477 @@
     "Yoma.27a.13"
    ],
    "display": {
-    "title": "Where the priesthood begins: mapping every tamid step against the blood threshold",
-    "whats": "The Gemara systematically derives which Temple services require a kohen and which a non-priest may perform. Slaughter is valid by non-priests; wood arrangement and limb placement on the fire require priests; flaying and cutting are open to non-priests.",
-    "hint": "The dividing line is the blood: everything from blood-collection onward requires a priest; the physical preparation (slaughter, flaying, cutting) can be done by non-priests."
+    "title": "Which verse frees flaying and cutting from the priesthood: fire, pieces, or 'burn all of it'",
+    "whats": "The Gemara objects that the verse on placing fire is needed for its own sake (Rashi: that it require a priest), so it cannot be the source that flaying and cutting need no priest. Rav Shimi bar Ashi found Abaye explaining it to his son (Rashi: Hizkiya's teaching) from a baraita: 'and he shall slaughter' (Rashi: said of the owner) shows that slaughter by a non-priest is valid, and since the verse names the priests from presenting the blood, from receiving onward is a mitzva of priesthood; so 'and the sons of Aaron shall put' is superfluous and excludes flaying and cutting. It is still needed, the Gemara answers, since placing fire does not hold back atonement. Next comes 'and they shall arrange... the pieces'. Perhaps it excludes arranging the two logs? A teaching shows that carrying the limbs to the ramp needs a priest and carrying wood does not, so arranging the two logs does. But that verse too may be needed for itself, so the Gemara turns to 'and the priest shall burn all of it'. It then gives each other verse its lesson: bringing near is carrying the limbs, 'and they shall put' is for itself, and the three plurals of 'and they shall arrange' teach that a lamb requires six. Rav Hamnuna reports Rabbi Elazar's difficulty: that verse is written of a young bull, which requires twenty-four. Rabbi Elazar's resolution, from 'on the wood that is on the fire that is on the altar', is cut off at the foot of the amud.",
+    "hint": "If from receiving the blood onward is a mitzva of priesthood anyway, which verse that names the priests is left free to exclude flaying and cutting, and why are the others not free?"
    },
    "learning": {
-    "learnerQuestion": "Given that slaughter, flaying, and cutting are valid when done by a non-priest, exactly where does the line fall - which steps still demand a kohen, and how does the Gemara prove it verse by verse?",
-    "coreTension": "Hizkiya's equality principle for flaying and cutting might seem to suggest non-priests could perform any preparatory Temple task, but the Gemara's own verses single out wood-arrangement and limb-placement as requiring 'the sons of Aaron' specifically - so the equality clearly has limits that need to be mapped precisely.",
-    "coreMove": "The Gemara works through the verses one at a time: 'the sons of Aaron shall lay out the pieces' teaches that limb-placement on the fire requires priests; 'the priest shall burn wood' teaches the same for wood-arrangement; Abaye probes how far 'from blood-collection onward' extends as the priestly boundary. Rav Hamnuna then raises a textual difficulty - the limb-placement verse the Gemara has been using is actually written about a young bull offering, not the tamid lamb - which puts pressure on whether the derivation transfers cleanly to the tamid at all.",
-    "resolution": "The dividing line is blood-collection: every step before it (slaughter, flaying, cutting) is valid when performed by a non-priest, while every step from blood-collection onward (collection, sprinkling, wood-arrangement, limb-placement) requires a priest, each established by its own verse rather than a single blanket rule.",
+    "learnerQuestion": "Which verse teaches that flaying and cutting need no priest, once the verse on placing fire turns out to be needed for its own sake?",
+    "coreTension": "The exclusion of flaying and cutting rests on a verse that names the priests for a step already covered by 'from receiving onward is a mitzva of priesthood'. Each candidate verse is lost as soon as the Gemara finds a lesson of its own for it.",
+    "coreMove": "Abaye, as Rav Shimi bar Ashi reports, explains the fire verse from a baraita: slaughter by a non-priest is valid, from receiving onward is priestly, so 'and the sons of Aaron shall put' is superfluous and excludes flaying and cutting. The Gemara answers that placing fire does not hold back atonement (Rashi: atonement is only through the blood), so the verse is needed to require a priest. 'And they shall arrange... the pieces' is proposed next; the suggestion that it excludes arranging the two logs is answered from the teaching on 'the priest shall bring all of it near' (carrying the limbs needs a priest, carrying wood does not, so arranging the logs does). When that verse too may be needed for itself, the Gemara turns to 'and the priest shall burn all of it' and shows the lesson of each other verse, including six priests for a lamb from the plurals of 'and they shall arrange'.",
+    "resolution": "The last proposal on the amud is that 'and the priest shall burn all of it' comes to exclude flaying and cutting, while 'bring all of it near' is carrying the limbs to the ramp, 'and they shall put' is for its own sake, and 'and they shall arrange' teaches that a lamb requires six. Rav Hamnuna then reports Rabbi Elazar's difficulty that this verse is written of a young bull, which requires twenty-four; Rabbi Elazar's resolution begins and is cut off at the foot of the amud, continuing on the next amud.",
     "takeaway": {
-     "type": "legal_principle",
-     "text": "A halakhic boundary that sounds like one simple rule (priests only past the blood) is actually built from several independent textual derivations, each covering one specific task - the rule's elegance is a conclusion, not the Gemara's starting assumption."
+     "type": "derivation_principle",
+     "text": "On this amud a verse that names the priests for a step already inside 'from receiving onward' is read as excluding flaying and cutting, and each candidate verse drops out once a lesson of its own is found for it: fire for itself, the pieces for six, bringing near for the limbs, leaving 'burn all of it'."
     },
-    "ahaMoment": "The boundary is the blood: once the animal's blood is touched, priestly status is required for everything that follows. Before the blood is collected, a non-priest can participate.",
-    "learningBlocker": "The sugya does not address what happens to the offering itself if a non-priest does perform the blood-collection - whether the offering is retroactively invalidated or only the non-priest has transgressed is not discussed here.",
-    "memoryAnchor": "Think of the blood as a gate: once a priest opens it (collects the blood), only priests may pass through for all subsequent service. Before the gate, anyone can help."
+    "ahaMoment": "The exclusion is learned from a word that seems to add a requirement: because 'priest' is already required from receiving onward, writing it again for one act is read as freeing flaying and cutting from it.",
+    "learningBlocker": "Learners read 'to exclude flaying and cutting' as barring non-priests from them. It excludes them from the requirement of a priest: Rashi (lines 9 to 11) explains that without the verse one would think 'priest' is missing for flaying and cutting only because priesthood from receiving onward was already revealed.",
+    "memoryAnchor": "Fire for itself, pieces for six, bringing near for the limbs, and 'burn all of it' frees flaying and cutting."
    },
    "argumentFlow": [
     {
      "id": "yoma-027a-l01",
-     "type": "question",
-     "label": "Non-priests for flaying?",
-     "text": "Since individual and communal offerings are equal for flaying and cutting, can non-priests perform these steps?",
+     "type": "objection",
+     "label": "The fire verse is needed for its own sake",
+     "text": "The Gemara objects: this verse is needed for its own sake. Rashi: that placing fire require a priest; then from where do we have the exclusion for flaying and cutting?",
      "sourceRefs": [
-      "Yoma.27a.1"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l01",
+       "vilnaLine": 1
+      }
+     ]
+    },
+    {
+     "id": "yoma-027a-l02",
+     "type": "narrative",
+     "label": "Rav Shimi bar Ashi finds Abaye explaining to his son",
+     "text": "Rav Shimi bar Ashi says: I found Abaye explaining to his son. Rashi: he was explaining Hizkiya's teaching, from what is taught in Torat Kohanim.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l01",
+       "vilnaLine": 1
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l01",
+       "vilnaLine": 2
+      }
      ]
     },
     {
      "id": "yoma-027a-l03",
      "type": "proof",
-     "label": "Wood placement requires priests",
-     "text": "From 'the sons of Aaron shall lay out the pieces' - wood arrangement on the fire requires priests.",
+     "label": "Baraita: slaughter by a non-priest is valid",
+     "text": "'And he shall slaughter': slaughter by a non-priest is valid. Why would one think otherwise? From the general statement 'and you and your sons with you shall guard your priesthood' one would hear even slaughter. So the verse says 'and he shall slaughter the young bull before the Lord, and the sons of Aaron, the priests, shall present the blood': from receiving onward is a mitzva of priesthood; and 'he shall lean his hand... and slaughter' taught that slaughter is valid by a non-priest (Rashi: 'and he shall slaughter' refers to the owner).",
      "sourceRefs": [
-      "Yoma.27a.2"
-     ]
-    },
-    {
-     "id": "yoma-027a-l05",
-     "type": "question",
-     "label": "Abaye: what does 'from blood onward' mean?",
-     "text": "Abaye: the Gemara says from blood-collection onward is priestly - what exactly is included?",
-     "sourceRefs": [
-      "Yoma.27a.3"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l01",
+       "vilnaLine": 3
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l01",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l06",
+       "vilnaLine": 6
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l06",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l06",
+       "vilnaLine": 8
+      }
      ]
     },
     {
      "id": "yoma-027a-l09",
-     "type": "objection",
-     "label": "Hizkiya's derivation rejected",
-     "text": "Hizkiya's original verse for the flaying equality is rejected as needed for its own purpose. Another source must be found.",
+     "type": "explanation",
+     "label": "So 'and the sons of Aaron shall put' excludes flaying and cutting",
+     "text": "Since from receiving onward is a mitzva of priesthood, why do I need 'and the sons of Aaron shall put'? To exclude flaying and cutting. Rashi: this is how Abaye explained Hizkiya; placing fire comes after receiving, so writing priesthood for it is superfluous, and it teaches that 'priest' is missing from flaying and cutting on purpose.",
      "sourceRefs": [
-      "Yoma.27a.5"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l09",
+       "vilnaLine": 9
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l09",
+       "vilnaLine": 10
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l09",
+       "vilnaLine": 11
+      }
      ]
     },
     {
      "id": "yoma-027a-l11",
-     "type": "proof",
-     "label": "'Sons of Aaron' for arrangement",
-     "text": "The phrase 'sons of Aaron' in the wood-arrangement verse specifically teaches that non-priests may not place wood on the altar fire.",
+     "type": "objection",
+     "label": "Still needed: placing fire does not hold back atonement",
+     "text": "But it is still needed: you might have said that since it is not a service that holds back atonement (Rashi: atonement is only through the blood), it does not require priesthood; it teaches us that it does require priesthood.",
      "sourceRefs": [
-      "Yoma.27a.6"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l11",
+       "vilnaLine": 11
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l11",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l11",
+       "vilnaLine": 13
+      }
      ]
     },
     {
-     "id": "yoma-027a-l22",
+     "id": "yoma-027a-l14",
      "type": "proof",
-     "label": "'Sons of Aaron' for limbs too",
-     "text": "The same 'sons of Aaron, the priests, shall lay out the pieces' verse teaches that limb-placement on the fire also requires priests.",
+     "label": "Rather: 'and they shall arrange' the pieces",
+     "text": "Rather, from here: 'and the sons of Aaron, the priests, shall arrange the pieces, the head and the fat'. Since from receiving onward is a mitzva of priesthood, why do I need 'and they shall arrange'? To exclude flaying and cutting.",
      "sourceRefs": [
-      "Yoma.27a.10"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l14",
+       "vilnaLine": 14
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l14",
+       "vilnaLine": 16
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l14",
+       "vilnaLine": 17
+      }
      ]
     },
     {
-     "id": "yoma-027a-l25",
-     "type": "ruling",
-     "label": "Wood: priests only",
-     "text": "'The priest shall burn wood' - wood arrangement requires a priest, not a non-priest.",
+     "id": "yoma-027a-l17",
+     "type": "objection",
+     "label": "Perhaps it excludes arranging the two logs",
+     "text": "But say it excludes the arranging of the two logs of wood (Rashi: those of the afternoon, for which 'the priests' is not written, while in the morning 'and the priest shall burn wood on it' is explicit). The Gemara answers: it is more reasonable that it excludes a service of the offering, which is like it.",
      "sourceRefs": [
-      "Yoma.27a.11"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l17",
+       "vilnaLine": 17
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l17",
+       "vilnaLine": 18
+      }
+     ]
+    },
+    {
+     "id": "yoma-027a-l19",
+     "type": "objection",
+     "label": "On the contrary: arranging is like it",
+     "text": "On the contrary: it should exclude arranging, which is like it.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l19",
+       "vilnaLine": 19
+      }
+     ]
+    },
+    {
+     "id": "yoma-027a-l20",
+     "type": "answer",
+     "label": "Carrying wood needs no priest, so arranging the logs does",
+     "text": "That cannot enter your mind, as the Master said: 'and the priest shall bring all of it near to the altar' is carrying the limbs to the ramp. Carrying the limbs to the ramp requires priesthood; carrying wood does not; so arranging the two logs does require priesthood. Rashi: since the verse needed to exclude carrying the wood, arranging it requires a priest.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l20",
+       "vilnaLine": 20
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l20",
+       "vilnaLine": 21
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l20",
+       "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l20",
+       "vilnaLine": 23
+      }
+     ]
+    },
+    {
+     "id": "yoma-027a-l24",
+     "type": "objection",
+     "label": "'And they shall arrange' may also be needed for itself",
+     "text": "So why do I need 'and they shall arrange'? To exclude flaying and cutting. But say this too is needed for its own sake.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l24",
+       "vilnaLine": 24
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l24",
+       "vilnaLine": 25
+      }
+     ]
+    },
+    {
+     "id": "yoma-027a-l26",
+     "type": "proof",
+     "label": "Rather: 'and the priest shall burn all of it'",
+     "text": "Rather: 'and the priest shall burn all of it', what does it come for? To exclude flaying and cutting.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l25",
+       "vilnaLine": 26
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l25",
+       "vilnaLine": 27
+      }
      ]
     },
     {
      "id": "yoma-027a-l27",
-     "type": "ruling",
-     "label": "Limb-placement: priests only",
-     "text": "'The sons of Aaron, the priests, shall lay out the pieces' - only priests may place limbs on the altar fire.",
+     "type": "explanation",
+     "label": "What each other verse teaches",
+     "text": "'And the priest shall bring all of it near to the altar' is carrying the limbs to the ramp: that needs priesthood, carrying wood does not, so arranging the two logs does. 'And they shall put' is for its own sake.",
      "sourceRefs": [
-      "Yoma.27a.12"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l27",
+       "vilnaLine": 27
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l27",
+       "vilnaLine": 28
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l27",
+       "vilnaLine": 31
+      }
+     ]
+    },
+    {
+     "id": "yoma-027a-l31",
+     "type": "teaching",
+     "label": "Two, two, two: a lamb requires six",
+     "text": "'And they shall arrange': two; 'the sons of Aaron': two; 'the priests': two. We have learned that a lamb requires six. Rashi: the flesh by five and the innards by one.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l31",
+       "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l31",
+       "vilnaLine": 32
+      }
      ]
     },
     {
      "id": "yoma-027a-l33",
-     "type": "question",
-     "label": "Rav Hamnuna: young bull verse problem",
-     "text": "Rav Hamnuna raises a difficulty: the limb-placement verse cited applies to a young bull, not the tamid lamb. How can it serve as a source for the tamid rule?",
+     "type": "objection",
+     "label": "Rabbi Elazar's difficulty, reported by Rav Hamnuna",
+     "text": "Rav Hamnuna said: Rabbi Elazar found it difficult: this verse is written of a young bull, and a young bull requires twenty-four.",
      "sourceRefs": [
-      "Yoma.27a.13"
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l33",
+       "vilnaLine": 33
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l33",
+       "vilnaLine": 34
+      }
+     ]
+    },
+    {
+     "id": "yoma-027a-l35",
+     "type": "answer",
+     "label": "Rabbi Elazar's resolution begins; cut off",
+     "text": "And he resolved it: 'on the wood that is on the fire that is on the altar' - what is the thing of which wood, fire and altar are said? Rashi: the phrase is superfluous after 'and they shall put fire' and 'and they shall arrange wood', so it teaches that these six priests were required for a matter of which fire, wood and altar are said. The amud ends mid sentence; the resolution continues on the next amud.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l33",
+       "vilnaLine": 35
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l33",
+       "vilnaLine": 36
+      }
      ]
     }
    ],
    "topicTags": [
-    "non-priest Temple service",
-    "slaughter by non-priest",
-    "wood arrangement",
-    "limb placement",
-    "blood as dividing line",
-    "Abaye",
-    "Hizkiya",
-    "Rav Hamnuna"
+    "non-priest-service",
+    "slaughter",
+    "receiving-the-blood",
+    "flaying-and-cutting",
+    "arranging-wood",
+    "carrying-limbs",
+    "superfluous-verse",
+    "abaye",
+    "rav-shimi-bar-ashi",
+    "rav-hamnuna",
+    "rabbi-elazar"
    ],
    "conceptRefs": [],
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Slaughter of the tamid requires a kohen.",
-     "correction": "The Gemara establishes that non-priests may slaughter the tamid and the offering remains valid."
+     "misconception": "Flaying and cutting need a priest, since they come after the blood is received.",
+     "correction": "They do come after receiving, but the page excludes them by a verse from 'from receiving onward is a mitzva of priesthood', so they need no priest. Rashi (lines 9 to 11): without that verse one would think 'priest' is missing for flaying and cutting only because priesthood from receiving onward was already revealed. Slaughter is the act the baraita validates for a non-priest."
     },
     {
-     "misconception": "All Temple tasks require a priest.",
-     "correction": "The Talmud carefully distinguishes: slaughter, flaying, and cutting can be done by non-priests; blood service and limb-arrangement on the fire cannot."
+     "misconception": "Rav Hamnuna raised the difficulty about the young bull.",
+     "correction": "Rav Hamnuna reports it: 'Rabbi Elazar found it difficult' (קשיא ליה לרבי אלעזר), and Rabbi Elazar resolved it himself (וניחא ליה)."
     },
     {
-     "misconception": "Flaying and cutting require priests.",
-     "correction": "These steps fall before the blood threshold and are valid when performed by non-priests."
+     "misconception": "Since carrying the limbs to the ramp requires a priest, carrying the wood does too.",
+     "correction": "Lines 22 and 23: carrying the limbs to the ramp requires priesthood, carrying wood does not; from that the Gemara infers that arranging the two logs does require priesthood."
+    },
+    {
+     "misconception": "The verse on placing fire remains the source that flaying and cutting need no priest.",
+     "correction": "The Gemara answers that it is still needed for its own sake, since placing fire does not hold back atonement, and line 31 repeats 'and they shall put' is for its own sake. The last source proposed is 'and the priest shall burn all of it'."
     }
    ],
    "relatedSugyot": [
     {
      "daf": "26b",
      "sugyaId": "yoma-026b-s03"
-    },
-    {
-     "daf": "24a",
-     "sugyaId": "yoma-024a-s03"
-    },
-    {
-     "daf": "27b",
-     "sugyaId": "yoma-027b-s02"
     }
    ],
    "visualizableElements": [
     {
-     "item": "Table showing: slaughter/flaying/cutting (non-priest OK) vs blood-collection/sprinkling/wood arrangement/limb placement (priest required)",
-     "type": "contrast",
-     "label": "Priest-required vs non-priest-valid services"
+     "item": "Four verses that name the priests and what each is used for on the amud: 'and they shall put' fire (for its own sake), 'and they shall arrange' the pieces (a lamb requires six), 'bring all of it near' (carrying the limbs to the ramp), 'and the priest shall burn all of it' (excludes flaying and cutting)",
+     "type": "sequence"
     },
     {
-     "item": "Sequential tamid steps with the blood-collection boundary marked",
-     "type": "timeline",
-     "label": "Tamid service steps with priestly threshold"
+     "item": "Carrying the limbs to the ramp (priest required), carrying wood (no priest required), arranging the two logs (priest required)",
+     "type": "contrast"
+    },
+    {
+     "item": "The six for a lamb from the plurals 'and they shall arrange', 'the sons of Aaron', 'the priests', two each; Rashi: the flesh by five, the innards by one",
+     "type": "diagram"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Can a non-priest slaughter the tamid offering? Is the offering valid?",
-     "answer": "Yes - slaughter of the tamid by a non-priest is valid. The offering is not disqualified."
+     "question": "Why does the baraita need a verse to show that slaughter by a non-priest is valid, and how does it show it?",
+     "answer": "From 'you and your sons with you shall guard your priesthood' one would hear even slaughter. The verse names the priests from presenting the blood, so from receiving onward is a mitzva of priesthood, and 'he shall lean his hand... and slaughter' (Rashi: said of the owner) teaches that slaughter by a non-priest is valid.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l01",
+       "vilnaLine": 4
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l06",
+       "vilnaLine": 7
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l06",
+       "vilnaLine": 8
+      }
+     ]
     },
     {
-     "question": "What is the 'blood threshold' in Temple service?",
-     "answer": "From blood-collection onward, all services require a priest. Steps before the blood is collected (slaughter, flaying, cutting) can be performed by non-priests."
+     "question": "Why is the verse on placing fire not free to exclude flaying and cutting?",
+     "answer": "Placing fire is not a service that holds back atonement (Rashi: atonement is only through the blood), so one might have said it needs no priest; the verse is needed to teach that it does.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l11",
+       "vilnaLine": 12
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l11",
+       "vilnaLine": 13
+      }
+     ]
+    },
+    {
+     "question": "What does 'and the priest shall bring all of it near to the altar' teach about wood?",
+     "answer": "It is carrying the limbs to the ramp, which requires priesthood; carrying wood does not; so arranging the two logs does require priesthood.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l20",
+       "vilnaLine": 21
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l20",
+       "vilnaLine": 22
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l20",
+       "vilnaLine": 23
+      }
+     ]
+    },
+    {
+     "question": "How does the Gemara count six for a lamb, and what does Rabbi Elazar find difficult about it?",
+     "answer": "'And they shall arrange' two, 'the sons of Aaron' two, 'the priests' two. Rabbi Elazar (reported by Rav Hamnuna): the verse is written of a young bull, and a young bull requires twenty-four.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l31",
+       "vilnaLine": 31
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l31",
+       "vilnaLine": 32
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l33",
+       "vilnaLine": 33
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-027a-l33",
+       "vilnaLine": 34
+      }
+     ]
     }
    ],
-   "finalRuling": "Non-priests may slaughter, flay, and cut Temple offerings; these steps are valid. Blood-collection, sprinkling, wood arrangement on the fire, and limb placement all require priests.",
+   "finalRuling": "",
    "difficulty": "advanced",
    "alternateAngles": [],
    "review": "reviewed",
    "prerequisiteKnowledge": [
-    "kohen (priest) status",
-    "Temple service categories",
-    "shechita (slaughter)",
-    "blood service"
+    "Background from 26b: the mishna gives a young bull twenty-four and says the flaying and cutting of the communal and the individual offerings are alike; a baraita says they are alike in being valid by a non-priest; and Hizkiya derives from 'and the sons of Aaron the priest shall put fire on the altar' that placing fire requires priesthood while flaying and cutting do not.",
+    "A zar is a non-priest.",
+    "The steps of an offering named on this amud: slaughter, receiving the blood, flaying and cutting, carrying the limbs to the ramp, placing fire and arranging wood, arranging the pieces, and burning."
    ]
   }
  ]

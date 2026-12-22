@@ -1,0 +1,153 @@
+{
+  "reviewId": "mc1-28a-c1",
+  "daf": "28a",
+  "pageReading": "L1-5: the page opens inside the later version (va-ika de-amrei) of Rabbi Zeira's objection from 27b ('is there a service followed by another service and invalid for a non-priest? But there are...'): limbs and fats are the end of the daytime service; removal of the ashes is the start of the daytime service, as Rabbi Yochanan said one who sanctified his hands for the removal of the ashes need not sanctify the next day; 'rather it is difficult'. Rashi 1-6: this whole exchange is not read here (already counted under Rav and Levi), read only 'is there a service followed by another service and invalid for a non-priest? Rather if it was stated'. L5-7: rather, Rabbi Asi said Rabbi Yochanan said: a non-priest who arranged the two logs is liable since it is a complete service (Rashi 7: its arranging is finished). L7-8: Rava objects: if so it should require a lottery. L8-10: the Gemara: and does it not? But a baraita (vehatanya) teaches whoever won the removal of the ashes wins the two logs. L10-11: this is what he means: let them hold a lottery for it by itself; answer: as we said. L11-14: is that to say a complete service for which a non-priest is liable needs a lottery and one where he is not liable does not? But slaughter! Slaughter is different, start of the daytime service. L14-18: is that to say a complete service needs a lottery and one followed by another does not? Limbs and fats are the end of the day service; removal of the ashes because of the incident (Rashi 8-9: from this second lemitra through the incident is not read). L18-22: Mar Zutra or Rav Ashi: we too learned it: the Mishnah says 'see whether the time of slaughter has come', not the time of the logs (Rashi 10-18: so the logs are a night service, completing the pile, per Rabbi Yochanan not Rav and Levi); rejected: the Mishnah teaches what has no remedy, not what has a remedy. L23: chapter BaRishonah ends. L24-33: Mishnah: the appointed one (Rashi: the segan) says go see if the time of slaughter has come; the seer says barkai; Matya ben Shmuel: 'has the whole east lit up as far as Hebron?' 'yes'. Why needed: once moonlight rose, they thought the east lit, slaughtered the tamid and took it out to the burning place (Rashi: slaughter invalid at night, 'on the day of your sacrifice'). They took the High Priest down to the immersion house; rule in the Temple: whoever covers his feet needs immersion, whoever urinates needs sanctification of hands and feet (Rashi: from the basin). L34: catchword gemara.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+      "quote": "and yet is valid",
+      "hebrew": {"src": "r", "lines": [5], "quote": "אחריה עבודה ופסולה"},
+      "problem": "Rashi reads ufesulah bezar, 'and is invalid for a non-priest'. The English says valid, reversing the question Rashi restores.",
+      "fix": "a service that is followed by another service and yet is invalid"
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[15].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "to the roof and see. The light of the moon rose -",
+      "hebrew": {"src": "r", "lines": [15], "quote": "אלמא עבודת לילה היא"},
+      "problem": "Rashi 15 says 'taught; evidently it is a night service'. The English belongs to Rashi 32 (exchanged).",
+      "fix": "taught - evidently it is a nighttime service,"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[32].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "taught - evidently it is a nighttime service,",
+      "hebrew": {"src": "r", "lines": [32], "quote": "לגג ולראות"},
+      "problem": "Rashi 32 says 'to the roof and see. The light of the moon rose'. The English is that of Rashi 15 (exchanged), and attributes 'night service' to the Mishnah's moonlight story.",
+      "fix": "to the roof and see. The light of the moon rose -"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[35].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "The sanctifying of hands and feet - from the basin.",
+      "hebrew": {"src": "r", "lines": [35], "quote": "כשהבינו שנשחט בלילה"},
+      "problem": "Rashi 35 says 'place of burning, when they understood it was slaughtered at night'. The English is that of Rashi 44 (exchanged).",
+      "fix": "place of burning - when they realized it had been slaughtered at night."
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[44].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "place of burning - when they realized it had been slaughtered at night.",
+      "hebrew": {"src": "r", "lines": [44], "quote": "ידים ורגלים"},
+      "problem": "Rashi 44 says 'sanctification of hands and feet: from the basin'. The English is that of Rashi 35 (exchanged).",
+      "fix": "The sanctifying of hands and feet - from the basin."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[9].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term (valid/invalid)",
+      "quote": "the slaughter of the daily offering is valid at night",
+      "hebrew": {"src": "r", "lines": [24], "quote": "שהשחיטה פסולה בלילה"},
+      "problem": "Rashi says the slaughter is invalid at night, which is why they look for daylight; the step says valid.",
+      "fix": "the slaughter of the daily offering is invalid at night, 'on the day of your sacrifice'"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: a general rule the page does not state",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [28], "quote": "ולמה הוצרכו לכך"},
+      "problem": "The Mishnah only explains why they looked (the moonlight incident). Nothing on the page derives a general rule about doubts.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.hint"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "does the baraita's silence about its time prove anything?",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "לא קתני הך דלית לה"},
+      "problem": "The silence about the time of the logs is in the Mishnah (Mar Zutra: af anan nami tenina, amar lahem hamemuneh), not a baraita.",
+      "fix": "does the Mishnah's silence about its time prove anything?"
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: later ruling not on the amud",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "תקנתא קתני הך דאית לה"},
+      "problem": "Nothing on the page or in Rashi mentions the Rambam or a halachic ruling; the Gemara only rejects a proof.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[2].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "A Mishnah teaches that whoever won",
+      "hebrew": {"src": "g", "lines": [9], "quote": "והתניא מי שזכה"},
+      "problem": "Vehatanya introduces a baraita, as every other field says; the step calls it a Mishnah.",
+      "fix": "A baraita teaches that whoever won"
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line derived by the write-up, presented as halacha",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "הך דלית לה"},
+      "problem": "The Gemara section is analytical and ends by rejecting a proof; no line states 'the halacha follows'. The field restates the takeaway as a halachic ruling.",
+      "fix": "Leave empty, or at most state the Mishnah's own rule (whoever covers his feet requires immersion, whoever urinates requires sanctification of hands and feet) named as the Mishnah's rule."
+    },
+    {
+      "id": "F12",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-028a-l30].en"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (added gloss contradicts the Hebrew)",
+      "quote": "The Gemara comments:",
+      "hebrew": {"src": "g", "lines": [31], "quote": "זה הכלל היה במקדש"},
+      "problem": "The rule 'this was the principle in the Temple' is part of the Mishnah (lines 24 to 33, before the gemara catchword on line 34), not a Gemara comment.",
+      "fix": "The mishna states:"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiLink",
+      "paths": ["rashi[8].links", "rashi[9].links"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "Rashi line shown under a Gemara segment it may not explain",
+      "quote": "",
+      "hebrew": {"src": "g", "lines": [14, 15], "quote": "למימרא דעבודה תמה בעי פייס"},
+      "problem": "Rashi's lemma lemeimra de-avodah tamah bei payis matches the second question (lines 14 to 15) exactly, and the write-up itself says Rashi omits only the second question, yet Rashi 8 and 9 are also shown under yoma-028a-l11, the first question, which Rashi does not exclude. If the omission is read as starting at line 11 this is fine; hence doubt.",
+      "fix": "Link Rashi 8 and 9 to yoma-028a-l14 only."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 45, "segmentsChecked": 11},
+  "notChecked": ["Rashi verse references to Ezekiel 21 and Psalms 77 and Nazir 54b were checked from memory of the verse wording only, not against a text.", "Whether one topic spanning both the end of chapter 2 and the Mishnah of chapter 3 is the intended layout was not judged (owner layer)."]
+}

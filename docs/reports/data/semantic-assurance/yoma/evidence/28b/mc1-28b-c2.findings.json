@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-28b-c2",
+ "daf": "28b",
+ "pageReading": "Lines 1-7: baraita with five versions of the dawn saying (R. Yishmael, R. Akiva, Nachuma ben Apakshiyon, Matya ben Shmuel, R. Yehuda ben Beteira); Gemara 7-8 objects it is already light, answers going out to hire workers. 8-36: Rav Safra on Abraham's prayer; Rav Yosef and Rava on learning from Abraham; the mishna of erev Pesach on erev Shabbat (16-19); three answers (walls, astronomy, yeshiva, 19-25); verses on elders in yeshiva (25-32); Eliezer (32-34); Rav on Abraham keeping the Torah, Rav Shimi bar Chiya (34-36); Rav or Rav Ashi on eruv tavshilin (36-37). 37-41: who says yes, two arrangements. 42-46: are sun and moon confused; Rebbi; the school of R. Yishmael answers a cloudy day; Rav Pappa infers cloudy day is all sun; hides and Rava on kneading; Rav Nachman on haze and glare; 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "The school of Rav Pappa taught: it was a cloudy day",
+   "problem": "The Hebrew has the school of R. Yishmael answering that it was a cloudy day, and Rav Pappa inferring that a cloudy day is entirely sun. The topic swaps the two sages throughout (and in the summary Rav Pappa is correct).",
+   "fix": "Give the cloudy-day answer to the school of R. Yishmael and the inference to Rav Pappa in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "תנא דבי רבי ישמעאל"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[72].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than its Hebrew line",
+   "quote": "of the sun - blindness (Genesis 19), which we translate as 'shavrirei,'",
+   "problem": "Helper English of Rashi 19 and 72 are exchanged: 19 shows the shavrirei text, 72 shows the tamid text.",
+   "fix": "19: 'day; and we say there, we establish its time'. 72: 'blindness (Genesis 19), which we translate as shavrirei'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "יום ואמרינן התם מוקמינן ליה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than its Hebrew line",
+   "quote": "to dry them. One may not knead - on Passover. The fume",
+   "problem": "Helper English of Rashi 34 and 64 are exchanged.",
+   "fix": "34: 'the kings of east and west would rise early to his door'. 64: 'to dry them. One may not knead - on Passover. The fume'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מלכי מזרח ומערב משכימין לפתחו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en",
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than its Hebrew line",
+   "quote": "its scent does not escape and weaken; and when you puncture",
+   "problem": "Helper English of Rashi 53 and 67 are exchanged.",
+   "fix": "53: 'the sky is bound up with clouds, and the column is not'. 67: 'its scent does not escape and weaken; and when you puncture'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "הרקיע קשור בעבים ואין התימור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "A bottom line is given for a purely analytical Gemara reading; no ruling is stated on these lines.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לשכור פועלים קאמרינן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "A bottom line is given although the Gemara leaves two arrangements open (the topic's own resolution says it does not choose).",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "איבעית אימא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "P5 / beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Adds a later halachic rule that nothing on the page states.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מאי קושיא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Adds later practice that nothing on the page states.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אמר איהו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "which The Gemara states as shining more than a flash",
+   "problem": "The explanation of 'alah barkai' as shining more than a flash is Rashi's, not the Gemara's.",
+   "fix": "Say 'which Rashi explains as shining more than a flash'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "האיר יותר מברק"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "R. Elazar's three readings",
+   "problem": "The step gives two readings of R. Elazar (rules over his master's Torah; draws and gives drink), and the summary says two.",
+   "fix": "R. Elazar's two readings.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-028b-l32",
+    "quote": "אָמַר רַבִּי אֶלְעָזָר"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 79,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi grammar of verse quotes only partly relevant; Genesis/Exodus verse numbers in the shown English were checked from memory, not looked up."
+ ]
+}

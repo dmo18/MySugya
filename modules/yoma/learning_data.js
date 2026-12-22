@@ -318,28 +318,12 @@ TRACTATE_META.enCorrections = {
 TRACTATE_META.rulingHolds = [
   "yoma-025a-s01",
   "yoma-025a-s02",
-  "yoma-025b-s01",
-  "yoma-025b-s03",
   "yoma-026a-s01",
   "yoma-026a-s02",
   "yoma-026a-s03",
   "yoma-026a-s04",
   "yoma-026b-s01",
   "yoma-026b-s02",
-  "yoma-027a-s01",
-  "yoma-027b-s01",
-  "yoma-027b-s02",
-  "yoma-028a-s01",
-  "yoma-028b-s01",
-  "yoma-028b-s02",
-  "yoma-028b-s03",
-  "yoma-028b-s04",
-  "yoma-029a-s01",
-  "yoma-029a-s02",
-  "yoma-029b-s01",
-  "yoma-030a-s01",
-  "yoma-030a-s02",
-  "yoma-030b-s01",
   "yoma-031a-s01",
   "yoma-031a-s02",
   "yoma-031b-s01",
@@ -63053,7 +63037,7 @@ const DAF_CONTENT = {
   "25b": {
     canonicalRef: "Yoma 25b",
     daf: "25b",
-    summary: "The Gemara debates whether one priest can do both the slaughter and the blood-sprinkling of the tamid, and whether the slaughterer or the sprinkler collects the blood. Multiple proofs from baraitot and mishnayot resolve that the sprinkler is the collector. The page then analyzes Ben Azzai and Rabbi Akiva's dispute about the order for carrying the tamid's limbs to the altar, with Rava explaining that all tannaim agree the head goes up first.",
+    summary: "The amud opens with proofs on whether a lottery is held for each Temple service. R. Yehuda's baraita says there was no lottery for the coal pan: the priest who won the incense told the one with him, 'Win with me in the coal pan.' The Gemara answers that coal pan and incense are one service, and when some read the baraita the other way (other services do need a lottery), it answers that the coal pan had to be stated, since one might think that because it is not common and it enriches it gets a lottery of its own. R. Chiyya's baraita settles it: not every service gets a lottery; twelve of his brother priests are drawn along with the priest who won the tamid. On the Mishnah's second lottery the Gemara asks who receives the blood: the slaughterer (the sprinkler, out of fondness for sprinkling, might not receive all of it) or the sprinkler (a non-priest sometimes slaughters). Ben Katin's twelve spigots for the laver show that the sprinkler receives, since otherwise there would be thirteen; Rav Acha son of Rava adds the wording 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle.' On Ben Azzai's statement in the Mishnah a baraita gives four orders for bringing the limbs up: the way it walks, the way it is skinned (R. Yosei), the way it is cut up (R. Akiva) and the way of its quality (R. Yosei HaGelili). The verse 'every good piece, the thigh and the shoulder' is answered as speaking of a lean animal. Rava says our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat. The leg goes up with the head because the head has many bones, and the head goes first, by all views, from 'his head and his fat, and he shall arrange' (Leviticus 1:12). The amud ends as the Gemara begins to ask what the other mention of the fat comes for; the question continues on the next amud.",
     sugyot: [
       {
         id: "yoma-025b-s01",
@@ -63064,25 +63048,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-025b-l01",
           endLineId: "yoma-025b-l08",
           startVilnaLine: 1,
-          endVilnaLine: 8
+          endVilnaLine: 11
         },
         display: {
-          whats: "Can one priest perform both the slaughter and the blood-sprinkling of the tamid? Multiple baraitot are cited but the question remains open.",
-          title: "Grouped lottery, not merged roles: why the coal-pan precedent cannot settle slaughter and sprinkling",
-          hint: "R. Chiyya's baraita ultimately settles that no separate lottery is held for each individual task."
+          title: "A lottery for each service? R. Yehuda's coal pan and R. Chiyya's twelve priests",
+          whats: "Come and hear: R. Yehuda says there was no lottery for the coal pan; the priest who won the incense said to the one with him, 'Win with me in the coal pan.' The Gemara answers that coal pan and incense are different, because they are one service. Some say the reasoning runs the other way: only coal pan and incense, being one service, go without a separate lottery, but other services require one. That is answered too: the coal pan had to be stated, since one might think that because it is not common and it enriches it should get a lottery of its own. Then R. Chiyya's baraita: a lottery is not held for each and every service; rather, twelve of his brother priests are drawn along with the priest who won the tamid. The Gemara: learn from it.",
+          hint: "If R. Yehuda says the coal pan had no lottery of its own, why does that not settle whether each service needs a lottery, and what does settle it?"
         },
         learning: {
-          learnerQuestion: "Why does a baraita about combining the coal-pan and incense roles fail to settle whether slaughter and blood-sprinkling can also go to the same priest?",
-          coreTension: "Any precedent for combining two Temple tasks under one lottery winner looks like it should generalize to other task pairs, yet the Gemara refuses to extend the coal-and-incense precedent to slaughter and sprinkling.",
-          coreMove: "The Gemara distinguishes physically inseparable acts, the coal-pan and incense must happen as one continuous motion by one person, from sequential but distinct acts like slaughter and blood-sprinkling. R. Chiyya's explicit ruling that no per-task lottery is held then settles the structural question: tasks are grouped together in a single lottery round, but grouping the lottery is not the same as proving one priest performs every task in the group.",
-          resolution: "No separate lottery is held for each individual task; related tasks are grouped together in one lottery round. Whether slaughter and blood-collection specifically fall to the same priest is a separate question, taken up immediately afterward.",
+          learnerQuestion: "Is a separate lottery held for each and every Temple service, or do other priests come along with the one who won?",
+          coreTension: "R. Yehuda's statement that the coal pan had no lottery seems to show that services go without their own lottery, but it can also be read as an exception: coal pan and incense are one service, so other services would still need a lottery.",
+          coreMove: "The Gemara blocks R. Yehuda's baraita as a proof in both directions. Against the first reading: coal pan and incense are one service. Against the 'some say' reading: R. Yehuda had to state the coal pan, since one might think that because it is not common and it enriches it deserves a lottery of its own (Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those who perform it wealthy). The question is then settled from R. Chiyya's baraita, which says outright that a lottery is not held for each service.",
+          resolution: "Settled by R. Chiyya's baraita, with the Gemara's 'learn from it': a lottery is not held for each and every service; twelve of his brother priests are drawn along with the priest who won the tamid.",
           takeaway: {
             type: "legal_principle",
-            text: "A shared lottery round does not by itself prove that the same priest performs every task within it. Physically inseparable tasks must be combined; which priest performs each sequential task is determined by separate criteria."
+            text: "R. Chiyya's baraita: not every service gets its own lottery; the winner of the tamid draws twelve of his brother priests along with him. R. Yehuda's coal-pan baraita proves nothing either way, because coal pan and incense are one service and the coal pan had to be stated."
           },
-          ahaMoment: "The coal-pan and incense are inseparable not just in practice but as a single combined service; that distinction between intrinsically linked services and separable ones, not the lottery's grouping, is what drives the legal analysis.",
-          learningBlocker: "Learners may read 'no per-task lottery' as meaning one priest does everything assigned in that lottery round. The grouping is a procedural fact about how the lottery is conducted; which specific priest performs which task within the group is answered separately, and the Gemara goes on to establish that the blood collector is the sprinkler, not the slaughterer.",
-          memoryAnchor: "Coal-pan and incense are like one glove, you cannot hold the coal without the incense going in, so they must be one role. Slaughter and blood-sprinkling are two separate steps; grouped lottery, not automatically merged roles."
+          ahaMoment: "The same baraita of R. Yehuda is read as a proof for both sides, and the Gemara turns both readings aside; only R. Chiyya's explicit wording decides.",
+          learningBlocker: "Learners take 'one service' to mean one priest does both the coal pan and the incense. In R. Yehuda's words the incense winner tells another priest, 'Win with me in the coal pan', and Rashi says the incense needs two priests; because coal pan and incense are one service (דחדא עבודה היא), one lottery covers both.",
+          memoryAnchor: "Coal pan rides on the incense lottery; twelve priests ride on the tamid winner."
         },
         lines: [
           { id: "yoma-025b-l01", kind: "gemara", he: "תָּא שְׁמַע, רַבִּי יְהוּדָה אוֹמֵר: לֹא הָיָה פַּיִיס\nלַמַּחְתָּה, אֶלָּא כֹּהֵן שֶׁזָּכָה בִּקְטֹרֶת אוֹמֵר לָזֶה\nשֶׁעִמּוֹ ״זְכֵה עִמִּי בַּמַּחְתָּה״.",
@@ -63104,109 +63088,152 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-025b-l01",
-            type: "question",
-            label: "Slaughter + sprinkling: one lottery?",
-            text: "Did the second lottery assign slaughter and blood-sprinkling to the same priest, or separately?",
+            type: "proof",
+            label: "Attempted proof: R. Yehuda, no lottery for the coal pan",
+            text: "Come and hear: R. Yehuda says there was no lottery for the coal pan; rather, the priest who won the incense says to the one with him, 'Win with me in the coal pan.' Rashi: the incense needs two priests, one who brings it into the Sanctuary and burns it and one who scoops coals from the outer altar and puts them on the inner altar; the lottery was held only for the incense, so evidently not for each and every service.",
             sourceRefs: [
-              "Yoma.25b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l01",
+                vilnaLine: 2
+              }
             ]
           },
           {
             id: "yoma-025b-l03",
-            type: "proof",
-            label: "R. Yehuda baraita: coal + incense combined",
-            text: "R. Yehuda: the lottery assigned both coal-pan carrying and incense-burning to the same priest, suggesting tasks can be combined.",
+            type: "rejection",
+            label: "Coal pan and incense are one service",
+            text: "The proof is turned aside: the coal pan and the incense are different, because they are one service.",
             sourceRefs: [
-              "Yoma.25b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l03",
+                vilnaLine: 3
+              }
             ]
           },
           {
             id: "yoma-025b-l04",
-            type: "objection",
-            label: "Coal and incense are inseparable",
-            text: "Rejected: coal-pan and incense must be done together by one person - they are not two tasks but one combined act. The analogy fails.",
+            type: "challenge",
+            label: "Some say: the other services do need a lottery",
+            text: "Some say the inference runs the other way: specifically coal pan and incense, which are one service, go without a separate lottery, but other services require a lottery.",
             sourceRefs: [
-              "Yoma.25b.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l04",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l04",
+                vilnaLine: 5
+              }
             ]
           },
           {
             id: "yoma-025b-l06",
-            type: "claim",
-            label: "Alternative: incense must be new",
-            text: "Others read the baraita as: specifically because incense must always be a new priest, the lottery needed to specify this unique restriction.",
+            type: "answer",
+            label: "The coal pan had to be stated",
+            text: "R. Yehuda needed to state the coal pan: you might have said that since it is not common and it enriches, we should institute a lottery for it by itself; he teaches us otherwise. Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those who are occupied with it wealthy.",
             sourceRefs: [
-              "Yoma.25b.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l06",
+                vilnaLine: 8
+              }
             ]
           },
           {
             id: "yoma-025b-l08",
-            type: "ruling",
-            label: "R. Chiyya: no per-task lottery",
-            text: "R. Chiyya explicitly: no separate lottery is held for each individual service. The second lottery assigned groups of related tasks.",
+            type: "proof",
+            label: "R. Chiyya: not a lottery for each service",
+            text: "Come and hear: R. Chiyya taught: a lottery is not held for each and every service; rather, the priest who won the tamid, twelve of his brother priests are drawn along with him. The Gemara: learn from it.",
             sourceRefs: [
-              "Yoma.25b.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l08",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l08",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l08",
+                vilnaLine: 10
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "second lottery",
-          "tamid service",
-          "ketoret (incense) offering"
+          "Background from 25a: the Gemara asked whether, when the priests hold a lottery, they hold it for one service or for each and every service.",
+          "The incense was burned on coals that a priest brought in a coal pan (Rashi on line 1)."
         ],
         misconceptions: [
           {
-            misconception: "The coal-pan and incense require two separate lottery slots.",
-            correction: "They are a single inseparable act, physically requiring one continuous motion, and are assigned to one priest."
+            misconception: "R. Yehuda means that one priest both carries the coal pan and burns the incense.",
+            correction: "The incense winner says to the one with him, 'Win with me in the coal pan' (lines 2 to 3), and Rashi says the incense needs two priests. Because coal pan and incense are one service, one lottery covers both."
           },
           {
-            misconception: "The incense lottery worked the same as all other task lotteries.",
-            correction: "Incense always went to a new priest (a first-timer rule), making its lottery treatment unique among the grouped tasks."
+            misconception: "The 'some say' reading is the Gemara's conclusion: every service other than the coal pan has its own lottery.",
+            correction: "It is answered at once (the coal pan had to be stated, lest it be given its own lottery because it is not common and it enriches), and R. Chiyya's baraita then says a lottery is not held for each and every service."
           }
         ],
         relatedSugyot: [
           {
-            daf: "26a",
-            sugyaId: "yoma-026a-s02"
-          },
-          {
-            daf: "22b",
-            sugyaId: "yoma-022b-s02"
+            daf: "25b",
+            sugyaId: "yoma-025b-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Visual showing why some task pairs are inherently linked while others are distinct",
-            type: "contrast",
-            label: "Coal + incense (inseparable) vs slaughter + sprinkling (separable)"
+            item: "R. Yehuda's baraita read two ways: no lottery per service (answered: coal pan and incense are one service) and other services need a lottery (answered: the coal pan had to be stated)",
+            type: "contrast"
           },
           {
-            item: "How groups of related tasks were assigned in one lottery round",
-            type: "sequence",
-            label: "Lottery assignment method"
+            item: "R. Chiyya: one priest wins the tamid lottery and twelve of his brother priests are drawn along with him",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "Why can't the coal-pan/incense analogy prove that slaughter and blood-sprinkling can go to one priest?",
-            answer: "Coal-pan and incense are physically inseparable - one person must do both simultaneously. Slaughter and blood-sprinkling are distinct sequential acts."
+            question: "Why might one have thought the coal pan deserves a lottery of its own?",
+            answer: "Because it is not common and it enriches (line 7). Rashi: the incense is offered only twice a day, since it does not come as a freewill offering, and it makes those occupied with it wealthy. R. Yehuda teaches that it still has no separate lottery."
           },
           {
-            question: "What does R. Chiyya's baraita establish about how the lottery worked?",
-            answer: "No separate lottery is held for each individual service task - tasks were grouped and assigned together."
+            question: "What does R. Chiyya's baraita add that R. Yehuda's does not?",
+            answer: "It states outright that a lottery is not held for each and every service: twelve of his brother priests are drawn along with the priest who won the tamid. The Gemara concludes 'learn from it'."
           }
         ],
-        finalRuling: "R. Chiyya's baraita establishes that no per-task lottery was held; the question of who collected the blood is addressed in the next sugya.",
+        finalRuling: "R. Chiyya's baraita, accepted by the Gemara with 'learn from it' (lines 8 to 11): a lottery is not held for each and every service; rather, twelve of his brother priests are drawn along with the priest who won the tamid.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "lottery assignment",
+          "lottery",
           "coal-pan",
-          "ketoret",
-          "tamid slaughter",
-          "blood sprinkling",
-          "Temple procedure"
+          "incense",
+          "rabbi-yehuda",
+          "rabbi-chiyya",
+          "tamid"
         ],
         review: "reviewed"
       },
@@ -63219,25 +63246,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-025b-l11",
           endLineId: "yoma-025b-l20",
           startVilnaLine: 11,
-          endVilnaLine: 20
+          endVilnaLine: 22
         },
         display: {
-          whats: "Who collects the tamid's blood - the sprinkler or the slaughterer? The Gemara proves it must be the same priest who sprinkles.",
-          title: "Filling the mishna's silence: why the blood collector must also be the sprinkler",
-          hint: "Continuity of blood service from collection through sprinkling matters: one priest should handle the blood throughout."
+          title: "Who receives the tamid's blood: the slaughterer or the sprinkler?",
+          whats: "On the Mishnah's second lottery the Gemara asks who receives the blood (Rashi: the Mishnah counted no priest for it, so one of the listed priests does it). Perhaps the slaughterer, for if the sprinkler received, out of his fondness for sprinkling he would not receive all the blood. Or perhaps the sprinkler, for if the slaughterer received, sometimes a non-priest slaughters. Come and hear: Ben Katin made twelve spigots for the laver so that the twelve priests engaged in the tamid could sanctify their hands and feet at once; if the slaughterer received, there would be thirteen. So the sprinkler receives. Rav Acha son of Rava tells Rav Ashi that we learned it too: 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle.'",
+          hint: "If the sprinkler might not receive all the blood out of fondness for sprinkling, why does the Gemara conclude that the sprinkler is the one who receives it?"
         },
         learning: {
-          learnerQuestion: "If the mishna only names who sprinkles the blood, why does the Gemara insist the very same priest must have collected it too?",
-          coreTension: "The mishna's silence about who collects the blood could just as easily mean the slaughterer, already standing at the animal, collects it; instead the Gemara reads that silence as assuming a stricter single-handler rule.",
-          coreMove: "Multiple independent proofs, the priest count implied by the Tamid mishna, a direct baraita, and Rav Acha son of Rava's additional source, all converge on the same answer: continuity of custody. Blood that changes hands between collection and sprinkling carries the same invalidation risk the Gemara guards against in other blood services, so the mishna's silence is read as presupposing the sprinkler collects, not as leaving the question open.",
-          resolution: "The priest who sprinkles the tamid's blood on the altar is the same priest who collected it after slaughter; continuity of custody from collection through sprinkling is the operative rule.",
+          learnerQuestion: "The Mishnah's second lottery names a slaughterer and a sprinkler but no one who receives the blood; which of them receives it?",
+          coreTension: "Each side has a concern: if the sprinkler receives, his fondness for sprinkling may keep him from receiving all the blood; if the slaughterer receives, the slaughterer is sometimes a non-priest, who cannot receive.",
+          coreMove: "The Gemara decides by counting. Ben Katin made twelve spigots so the twelve priests engaged in the tamid could sanctify their hands and feet at once. If the slaughterer received, there would be thirteen; Rashi explains that the Mishnah counts thirteen services, slaughter needs no washing even by a priest because it is valid by a non-priest, but a slaughterer who also received would have to wash for the receiving. So the sprinkler receives. Rav Acha son of Rava supports it from the wording 'the slaughterer slaughtered, the receiver received, and he comes to sprinkle' (Rashi: in tractate Tamid).",
+          resolution: "The Gemara concludes, 'learn from it': the one who sprinkles receives the blood. Rav Acha son of Rava adds a supporting source, also closed with 'learn from it'.",
           takeaway: {
             type: "legal_principle",
-            text: "Where a source text is silent about a transitional step, the Gemara reads that silence through governing principles already established elsewhere, here continuity of blood-service custody, rather than treating the silence as permission to deviate."
+            text: "The sprinkler receives the tamid's blood: with twelve spigots for twelve priests, a slaughterer who also received would make thirteen."
           },
-          ahaMoment: "Blood that stays in one priest's hands from collection through sprinkling has unbroken chain of custody; the service's integrity, not the mishna's wording alone, is what drives the single-handler reading.",
-          learningBlocker: "Learners may wonder what happens if the slaughterer collects the blood by mistake, whether it could simply be handed to the designated sprinkler. The sugya does not address this contingency; its proofs establish the standard procedure, that the sprinkler collects, not the consequences of a deviation from it.",
-          memoryAnchor: "The blood collector equals the blood sprinkler: one priest, unbroken custody, from neck to altar corner."
+          ahaMoment: "The number of spigots on the laver answers a question about the blood: twelve spigots fit only if the slaughterer, who needs no washing, does not also receive.",
+          learningBlocker: "Rashi counts thirteen services in the Mishnah's tamid lottery, so learners expect thirteen spigots. Rashi: slaughter needs no sanctifying of hands and feet, since it is valid by a non-priest, so twelve suffice as long as the slaughterer does not receive.",
+          memoryAnchor: "Twelve spigots, not thirteen: the sprinkler is the receiver."
         },
         lines: [
           { id: "yoma-025b-l11", kind: "gemara", he: "פַּיִיס הַשֵּׁנִי וְכוּ׳.\nאִיבַּעְיָא לְהוּ: מִי מְקַבֵּל? שׁוֹחֵט מְקַבֵּל, דְּאִי\nאָמְרַתְּ זוֹרֵק מְקַבֵּל — אַגַּב חַבִּיבוּתֵיהּ, לָא מְקַבֵּל\nלֵיהּ לְכוּלֵּיהּ דָּם.",
@@ -63260,99 +63287,169 @@ const DAF_CONTENT = {
           {
             id: "yoma-025b-l11",
             type: "question",
-            label: "Who collects the blood?",
-            text: "The mishna assigns blood-sprinkling to a specific lottery winner but does not specify who collects the blood after slaughter.",
+            label: "Who receives the blood?",
+            text: "On the Mishnah's 'the second lottery, etc.' a question was asked: who receives? Rashi: the blood of the tamid; since the Mishnah did not count a priest for it, one of these does it.",
             sourceRefs: [
-              "Yoma.25b.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l11",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l11",
+                vilnaLine: 12
+              }
             ]
           },
           {
-            id: "yoma-025b-l13",
+            id: "yoma-025b-l12",
             type: "claim",
-            label: "Sprinkler also collects",
-            text: "The sprinkler collects the blood, since continuity from collection to sprinkling prevents the blood from becoming invalid.",
+            label: "Side one: the slaughterer receives",
+            text: "The slaughterer receives, for if you say the sprinkler receives, out of his fondness [for sprinkling] he would not receive all the blood. Rashi: sprinkling is the altar's service, and one must receive all the blood, as the Gemara says later (48a).",
             sourceRefs: [
-              "Yoma.25b.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l11",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l11",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l14",
+            type: "claim",
+            label: "Side two: the sprinkler receives",
+            text: "Or perhaps the sprinkler receives, for if you say the slaughterer receives, sometimes a non-priest slaughters. Rashi: slaughter is valid by a non-priest, but receiving by him is invalid, since from receiving onward the verse (Leviticus 1) requires priests.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l14",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l14",
+                vilnaLine: 15
+              }
             ]
           },
           {
             id: "yoma-025b-l15",
             type: "proof",
-            label: "Proof from Tamid mishna count",
-            text: "If the slaughterer collected the blood, the Tamid mishna's priest count would be wrong - proving the sprinkler is the collector.",
+            label: "Ben Katin's twelve spigots",
+            text: "Come and hear: Ben Katin (Rashi: a High Priest) made twelve spigots for the laver, so that the twelve brother priests engaged in the tamid could sanctify their hands and feet at once.",
             sourceRefs: [
-              "Yoma.25b.8",
-              "Yoma.25b.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l15",
+                vilnaLine: 15
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l15",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l15",
+                vilnaLine: 17
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l18",
+            type: "conclusion",
+            label: "Otherwise there would be thirteen",
+            text: "If the slaughterer received, there would be thirteen. Rashi: the Mishnah counts thirteen services in the tamid lottery, but slaughter needs no sanctifying of hands and feet even by a priest, since it is valid by a non-priest; a slaughterer who received would have to sanctify them for the receiving. So the sprinkler receives. Learn from it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l18",
+                vilnaLine: 19
+              }
             ]
           },
           {
             id: "yoma-025b-l20",
             type: "proof",
-            label: "Rav Acha's additional support",
-            text: "Rav Acha son of Rava adds a further proof from the Tamid mishna's explicit sequence.",
+            label: "Rav Acha son of Rava: we learned it too",
+            text: "Rav Acha son of Rava said to Rav Ashi: we too learned it: 'The slaughterer slaughtered, and the receiver received, and he comes to sprinkle.' Rashi: in tractate Tamid. The Gemara: learn from it.",
             sourceRefs: [
-              "Yoma.25b.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l20",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l20",
+                vilnaLine: 21
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid blood service",
-          "four blood services",
-          "zerikah (sprinkling)"
+          "Receiving (kabbalah) is catching the slaughtered animal's blood in a vessel; sprinkling (zerika) is applying it to the altar.",
+          "The laver (kiyor) is where the priests sanctify their hands and feet (lines 16 to 18)."
         ],
         misconceptions: [
           {
-            misconception: "The slaughterer naturally collects the blood since he is already standing at the animal.",
-            correction: "The Gemara establishes it is the designated sprinkler, not the slaughterer, who must collect the blood."
+            misconception: "The Gemara chooses the sprinkler because handing the blood from one priest to another could make it invalid.",
+            correction: "The page gives no such reason. It decides from Ben Katin's twelve spigots: if the slaughterer received there would be thirteen, so the sprinkler receives; Rav Acha son of Rava adds the wording 'the receiver received, and he comes to sprinkle'."
           },
           {
-            misconception: "Blood collection and sprinkling are separate roles that can go to different priests.",
-            correction: "They must be performed by the same priest, to maintain unbroken continuity of the blood service."
+            misconception: "Thirteen spigots would be needed because thirteen priests serve in the tamid.",
+            correction: "Rashi: the Mishnah counts thirteen services, but the slaughterer needs no sanctifying of hands and feet, since slaughter is valid by a non-priest. Only a slaughterer who also received would bring the count to thirteen."
           }
         ],
         relatedSugyot: [
           {
-            daf: "25a",
-            sugyaId: "yoma-025a-s02"
-          },
-          {
-            daf: "32b",
-            sugyaId: "yoma-032b-s02"
+            daf: "25b",
+            sugyaId: "yoma-025b-s01"
           }
         ],
         visualizableElements: [
           {
-            item: "One priest: collects blood from neck, carries to altar, sprinkles on corners",
-            type: "sequence",
-            label: "Blood service chain"
+            item: "The two sides of the question: slaughterer receives (the sprinkler might not receive all the blood) and sprinkler receives (a non-priest sometimes slaughters)",
+            type: "contrast"
           },
           {
-            item: "Two distinct roles: slaughterer ends his service at the neck; the sprinkler begins at the same moment",
-            type: "relationship",
-            label: "Slaughterer vs blood handler"
+            item: "Ben Katin's laver with twelve spigots for the twelve priests who sanctify hands and feet, the slaughterer standing apart",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "Who collects the blood in the tamid service - the slaughterer or the sprinkler?",
-            answer: "The sprinkler, who collects the blood and then sprinkles it himself to maintain continuity of the blood service."
+            question: "What concern supports each side of 'who receives the blood?'",
+            answer: "Slaughterer receives: otherwise the sprinkler, out of fondness for sprinkling, would not receive all the blood. Sprinkler receives: otherwise, since a non-priest sometimes slaughters, the slaughterer could not receive."
           },
           {
-            question: "What is the practical concern behind having one priest do both blood collection and sprinkling?",
-            answer: "To prevent the blood from becoming invalid through delay or improper transfer between priests."
+            question: "How do Ben Katin's twelve spigots decide the question?",
+            answer: "They served the twelve priests engaged in the tamid. If the slaughterer also received there would be thirteen; Rashi explains that slaughter alone needs no washing, but receiving does. So the sprinkler receives."
           }
         ],
-        finalRuling: "The priest who sprinkles the blood on the altar is the same priest who collected it after slaughter.",
+        finalRuling: "The Gemara's conclusion, 'learn from it' (line 19): the one who sprinkles is the one who receives the blood.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "blood collection",
-          "blood sprinkling",
-          "tamid service",
-          "service continuity",
-          "priest assignment"
+          "tamid",
+          "receiving-blood",
+          "sprinkling-blood",
+          "slaughter-by-non-priest",
+          "ben-katin",
+          "laver"
         ],
         review: "reviewed"
       },
@@ -63365,25 +63462,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-025b-l23",
           endLineId: "yoma-025b-l40",
           startVilnaLine: 23,
-          endVilnaLine: 40
+          endVilnaLine: 43
         },
         display: {
-          whats: "Ben Azzai disputes the mishna's order of carrying tamid limbs; Rabbi Akiva explains they go in cutting order; Rava proves all tannaim agree the head goes first. The right leg always accompanies the head.",
-          title: "A three-way dispute that turns out to be one agreement: Rava on why the head always leads",
-          hint: "The sequence of limbs to the altar reflects both anatomical logic and the principle that the most significant limb (the head) leads."
+          title: "Four orders for bringing up the limbs, Rava on quality, and why the head goes first",
+          whats: "On the Mishnah's 'Ben Azzai said before R. Akiva, etc.' a baraita sets out four orders for bringing the limbs up: the way it walks (head and leg, breast and gerah, two forelegs, two flanks, tail and leg); R. Yosei, the way it is skinned (head and leg, tail and leg, two flanks, two forelegs, breast and gerah); R. Akiva, the way it is cut up (head and leg, two forelegs, breast and gerah, two flanks, tail and leg); R. Yosei HaGelili, the way of its quality (head and leg, breast and gerah, two flanks, tail and leg, two forelegs). The verse 'every good piece, the thigh and the shoulder' is answered: that is a lean animal. Rava: our tanna and R. Yosei both follow the quality of the meat; one follows the limb, the other the fat. The leg goes up with the head because the head has many bones. That the head goes first by all views is learned from 'his head and his fat, and he shall arrange' (Leviticus 1:12). The Gemara then begins to ask what the other mention of the fat is for; the question continues on the next amud.",
+          hint: "All four orders begin with the head and the leg; what does each order follow, and from where does the Gemara learn that the head goes first?"
         },
         learning: {
-          learnerQuestion: "If Ben Azzai, the mishna, and R. Yosei HaGelili each give a different account of the tamid's limb order, are they really disagreeing with each other?",
-          coreTension: "Three named traditions describing the same procedure look like a genuine three-way dispute over Temple practice, the kind that would normally require picking a winner.",
-          coreMove: "Rava reframes the dispute by isolating what all three actually share: the head, accompanied by the right leg as the side of honor, is carried to the altar first in every version. What looked like competing full orderings collapses into one shared starting principle, with real disagreement confined to the lower-stakes question of what follows the head.",
-          resolution: "All tannaim agree the head, together with the right leg, is carried to the altar first. The dispute among them is limited to the sequence of the remaining limbs.",
+          learnerQuestion: "In what order are the tamid's limbs brought up to the altar, and what is each order based on?",
+          coreTension: "The tannaim agree that the head and the leg come first, but disagree on everything after: the way the animal walks, the way it is skinned, the way it is cut up, or the quality of the pieces.",
+          coreMove: "The baraita gives four orders, each tied to a principle (Rashi: walking puts the head side first; skinning runs from the legs toward the head; cutting up follows the order the animal is cut into limbs after skinning; quality puts the choicest first). A verse naming thigh and shoulder as the good pieces is answered as speaking of a lean animal. Rava then says that our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat (Rashi: limb size against fat). The Gemara explains why the leg joins the head and derives from Leviticus 1:12 that the head goes first.",
+          resolution: "The dispute over the order is not decided on this amud. The Gemara states that by all views the head goes first, from 'his head and his fat, and he shall arrange'; its question about the other mention of the fat is cut off at the foot of the amud and continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "A dispute that looks total at first can collapse into agreement on the operative principle once a later authority isolates what the disputants actually share."
+            text: "Four orders for the limbs, each built on a different principle (walking, skinning, cutting up, quality), all opening with the head and the leg. The leg goes with the head because the head has many bones, and the head first is learned from Leviticus 1:12."
           },
-          ahaMoment: "Rava's reconciliation shows that what looks like a fundamental dispute is actually agreement on the core principle, the head always leads, with disagreement only on the details of what follows.",
-          learningBlocker: "Learners may assume the limb order carries the same stakes as the slaughter/sprinkling question, where the Gemara works hard to pin down exactly who must perform which role. This sugya does not state whether deviating from the limb order invalidates the offering or is merely a procedural preference; that question is left open here.",
-          memoryAnchor: "All tannaim: head first, right leg alongside, like a general leading a march. Real dispute only over what follows."
+          ahaMoment: "Rava finds a shared principle where the orders differ: our tanna and R. Yosei both rank by the quality of the meat, but one measures it by the limb and the other by the fat.",
+          learningBlocker: "Two different R. Yoseis appear: R. Yosei (skinning order) and R. Yosei HaGelili (quality order). Rava's words name only 'R. Yosei'; his phrase 'the quality of the meat' (עילויא) matches the quality order (עילויו), and Rashi says that R. Yosei follows the fat.",
+          memoryAnchor: "Walk, skin, cut, quality: four orders, one opening. Head and leg first, the leg because the head is mostly bone."
         },
         lines: [
           { id: "yoma-025b-l23", kind: "gemara", he: "אָמַר בֶּן עַזַּאי לִפְנֵי רַבִּי עֲקִיבָא וְכוּ׳. תָּנוּ רַבָּנַן: כֵּיצַד\nדֶּרֶךְ הִלּוּכוֹ? הָרֹאשׁ וְהָרֶגֶל, הֶחָזֶה וְהַגֵּרָה, וּשְׁתֵּי\nיָדַיִם, וּשְׁתֵּי דְפָנוֹת, הָעוֹקֶץ וְהָרֶגֶל. רַבִּי יוֹסֵי אוֹמֵר:\nדֶּרֶךְ הֶפְשֵׁטוֹ הָיָה קָרֵב. כֵּיצַד דֶּרֶךְ הֶפְשֵׁטוֹ?\nהָרֹאשׁ וְהָרֶגֶל, הָעוֹקֶץ וְהָרֶגֶל, וּשְׁתֵּי דְפָנוֹת,\nוּשְׁתֵּי הַיָּדַיִם, הֶחָזֶה וְהַגֵּרָה.",
@@ -63408,129 +63505,284 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-025b-l23",
-            type: "claim",
-            label: "Ben Azzai's alternate limb order",
-            text: "Ben Azzai, before Rabbi Akiva, transmits a different sequence for carrying the tamid's limbs from Rabbi Yehoshua.",
+            type: "teaching",
+            label: "Baraita: the way it walks",
+            text: "On the Mishnah's 'Ben Azzai said before R. Akiva, etc.' the Sages taught: how is the way it walks? The head and the leg, the breast and the gerah, the two forelegs, the two flanks, the tail and the leg. Rashi: the parts on the head side come first; the leg with the head is the right one, which by all views comes first.",
             sourceRefs: [
-              "Yoma.25b.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 25
+              }
             ]
           },
           {
             id: "yoma-025b-l25",
-            type: "resolution",
-            label: "Rabbi Akiva: cutting order",
-            text: "Rabbi Akiva: the limbs go up in the order they were cut during the skinning, beginning with the head.",
+            type: "dispute",
+            label: "R. Yosei: the way it is skinned",
+            text: "R. Yosei says it was brought up the way it is skinned: the head and the leg, the tail and the leg, the two flanks, the two forelegs, the breast and the gerah. Rashi: skinning runs from the legs toward the head.",
             sourceRefs: [
-              "Yoma.25b.12"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l23",
+                vilnaLine: 27
+              }
             ]
           },
           {
             id: "yoma-025b-l28",
-            type: "proof",
-            label: "R. Yosei HaGelili: head is the best piece",
-            text: "R. Yosei HaGelili: 'every good piece' (Leviticus) means the head must go first as the most significant limb.",
+            type: "dispute",
+            label: "R. Akiva: the way it is cut up",
+            text: "R. Akiva says it was brought up the way it is cut up: the head and the leg, the two forelegs, the breast and the gerah, the two flanks, the tail and the leg. Rashi: the order in which it is cut into limbs after the skinning, set out in tractate Tamid; each limb is handed to the priest who won it, and they carry them to the ramp one after another.",
             sourceRefs: [
-              "Yoma.25b.13"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 30
+              }
             ]
           },
           {
-            id: "yoma-025b-l30",
-            type: "resolution",
-            label: "Rava: all agree head goes first",
-            text: "Rava reconciles: all tannaim agree the head goes first; they differ only on what limbs follow.",
+            id: "yoma-025b-l31",
+            type: "dispute",
+            label: "R. Yosei HaGelili: the way of its quality",
+            text: "R. Yosei HaGelili says it was brought up the way of its quality: the head and the leg, the breast and the gerah, the two flanks, the tail and the leg, the two forelegs. Rashi: the choicest pieces come first.",
             sourceRefs: [
-              "Yoma.25b.14"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l28",
+                vilnaLine: 33
+              }
             ]
           },
           {
             id: "yoma-025b-l34",
-            type: "premise",
-            label: "Why right leg with the head?",
-            text: "The right side is always more significant - the right leg accompanies the head as a mark of honor.",
+            type: "challenge",
+            label: "'Every good piece, the thigh and the shoulder'",
+            text: "But it is written: 'Every good piece, the thigh and the shoulder' (Ezekiel 24:4). Rashi: so the thigh is better than the shoulder. Answer: that verse speaks of a lean animal. Rashi: in a lean one the thigh is better, because it is sturdy.",
             sourceRefs: [
-              "Yoma.25b.15"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l34",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l34",
+                vilnaLine: 35
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l35",
+            type: "explanation",
+            label: "Rava: both follow the quality of the meat",
+            text: "Rava: both our tanna and R. Yosei go by the quality of the meat; one goes by the limb of the meat and the other by the fat of the meat. Rashi: our tanna is the tanna of the Mishnah, who did not say like any of them; he goes by the size of the limbs and R. Yosei by the fat.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l35",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l35",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l35",
+                vilnaLine: 37
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l38",
+            type: "explanation",
+            label: "Why the leg goes up with the head",
+            text: "What is the reason the leg goes up with the head? Because the head has many bones in it, the leg is brought up with it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l38",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l38",
+                vilnaLine: 39
+              }
+            ]
+          },
+          {
+            id: "yoma-025b-l40",
+            type: "derivation",
+            label: "The head first by all views; a question begins",
+            text: "At any rate, by all views the head goes up first; from where do we know it? A baraita: from where that the head and the fat precede all the limbs? The verse says 'his head and his fat, and he shall arrange' (Leviticus 1:12). The Gemara begins to ask what the other mention of the fat is for (Rashi: a different verse, 'the pieces, the head and the fat'); the question is cut off at the foot of the amud and continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l40",
+                vilnaLine: 40
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l40",
+                vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l40",
+                vilnaLine: 42
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-025b-l40",
+                vilnaLine: 43
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid service",
-          "limb distribution",
-          "Temple altar ramp"
+          "The parts named: the head, the leg (regel), the two forelegs (yadayim), the breast (chazeh) and the gerah, the two flanks, and the tail (oketz).",
+          "The priests who won the limbs carried them to the altar ramp (Rashi on line 28)."
         ],
         misconceptions: [
           {
-            misconception: "The tannaim fundamentally disagree about which limb goes to the altar first.",
-            correction: "Rava shows they all agree the head goes first; the dispute is confined to the order of the limbs that follow."
+            misconception: "The leg goes up with the head as a mark of honor for the right side.",
+            correction: "The Gemara's reason (lines 38 to 40) is that the head has many bones in it, so the leg is brought up with it."
           },
           {
-            misconception: "The right leg accompanies the head arbitrarily.",
-            correction: "It accompanies the head because the right side always takes precedence as the side of honor in Temple service."
+            misconception: "Rava says all the tannaim agree that the head goes first.",
+            correction: "Rava says our tanna and R. Yosei both follow the quality of the meat, one by the limb and one by the fat. That the head goes first by all views is the Gemara's own statement on line 40, derived from a baraita on Leviticus 1:12."
+          },
+          {
+            misconception: "The verse 'every good piece, the thigh and the shoulder' supports the quality order.",
+            correction: "It is brought as a challenge (Rashi: it shows the thigh is better than the shoulder) and answered: that verse speaks of a lean animal."
           }
         ],
         relatedSugyot: [
           {
-            daf: "25a",
-            sugyaId: "yoma-025a-s02"
-          },
-          {
-            daf: "26b",
-            sugyaId: "yoma-026b-s02"
+            daf: "26a",
+            sugyaId: "yoma-026a-s01"
           }
         ],
         visualizableElements: [
           {
-            item: "Sequence from head+right leg through the remaining limbs to the altar",
-            type: "sequence",
-            label: "Tamid limb carrying order"
+            item: "Four orders side by side: walking, skinning (R. Yosei), cutting up (R. Akiva) and quality (R. Yosei HaGelili), each starting with the head and the leg",
+            type: "table"
           },
           {
-            item: "Three traditions for the order of limbs, with Rava showing they converge on the head-first principle",
-            type: "contrast",
-            label: "Mishna vs Ben Azzai vs R. Akiva"
+            item: "Rava: our tanna ranks by the limb (Rashi: size), R. Yosei by the fat; both follow the quality of the meat",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "How does Rava reconcile the dispute between the mishna and Ben Azzai about the tamid limb order?",
-            answer: "All tannaim agree the head goes to the altar first; they disagree only on the order of the limbs that follow."
+            question: "What does R. Akiva's order follow, and how is it different from R. Yosei's?",
+            answer: "R. Akiva: the way it is cut up (Rashi: the order of cutting into limbs after the skinning): head and leg, two forelegs, breast and gerah, two flanks, tail and leg. R. Yosei: the way it is skinned (Rashi: from the legs toward the head): head and leg, tail and leg, two flanks, two forelegs, breast and gerah."
           },
           {
-            question: "Why does the right leg accompany the head when the limbs are carried to the altar?",
-            answer: "The right side takes precedence in Temple service - the right leg accompanies the most honorable limb (the head)."
+            question: "How does the Gemara answer the verse 'every good piece, the thigh and the shoulder'?",
+            answer: "That verse speaks of a lean animal. Rashi: in a lean one the thigh is better, because it is sturdy."
+          },
+          {
+            question: "Why does the leg go up together with the head?",
+            answer: "Because the head has many bones in it, the leg is brought up with it (lines 38 to 40)."
           }
         ],
-        finalRuling: "The head goes first to the altar accompanied by the right front leg; the subsequent order is a tannaitic dispute.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "tamid limb order",
-          "Ben Azzai",
-          "R. Akiva",
-          "R. Yosei HaGelili",
-          "Rava",
-          "head of sacrifice",
-          "right side honor"
+          "tamid",
+          "order-of-limbs",
+          "rabbi-yosei",
+          "rabbi-akiva",
+          "rabbi-yosei-hagelili",
+          "rava",
+          "head-first"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "שׁוֹחֵט",
-        translit: "shochet",
-        en: "The priest who slaughters the tamid offering."
+        he: "פַּיִיס",
+        translit: "payis",
+        en: "The lottery by which the priests were assigned to the Temple services."
       },
       {
-        he: "זוֹרֵק",
-        translit: "zorek",
-        en: "The priest who sprinkles the blood on the altar."
+        he: "מַחְתָּה",
+        translit: "machta",
+        en: "The coal pan. Rashi: a second priest scoops coals from the outer altar, brings them into the Sanctuary and puts them on the inner altar so the incense can be burned on them."
       },
       {
         he: "מְקַבֵּל",
         translit: "mekabel",
-        en: "The priest who receives (collects) the blood in a vessel after slaughter."
+        en: "The one who receives the blood of the slaughtered animal in a vessel."
+      },
+      {
+        he: "זוֹרֵק",
+        translit: "zorek",
+        en: "The one who sprinkles (tosses) the blood on the altar."
+      },
+      {
+        he: "דַּד",
+        translit: "dad",
+        en: "A spigot of the laver (kiyor); Ben Katin made twelve. Rashi: spouts through which water is poured."
+      },
+      {
+        he: "הֶפְשֵׁט / נִיתּוּחַ / עִילּוּי",
+        translit: "hefshet / nituach / ilui",
+        en: "Skinning, cutting into limbs, and quality: the bases of the orders of R. Yosei, R. Akiva and R. Yosei HaGelili for bringing the limbs up."
+      },
+      {
+        he: "פֶּדֶר",
+        translit: "peder",
+        en: "The fat of the offering, which with the head precedes all the limbs (Leviticus 1:12)."
       }
     ],
     rashiLines: [
@@ -66913,7 +67165,7 @@ const DAF_CONTENT = {
   "27a": {
     canonicalRef: "Yoma 27a",
     daf: "27a",
-    summary: "An extensive single-sugya analysis of which Temple services may be performed by non-priests. The Gemara systematically derives from different verses that: slaughtering the tamid is valid if done by a non-priest; placing wood on the altar fire requires a priest; flaying and cutting can be done by non-priests; but blood-collection and sprinkling require priests. Rav Hamnuna raises a difficulty about the young bull verse, which is resolved.",
+    summary: "The Gemara objects that the verse on placing fire ('and the sons of Aaron shall put', line 10; Rashi: Hizkiya's teaching) is needed for its own sake, that the act require a priest, so it cannot exclude flaying and cutting. Rav Shimi bar Ashi reports that he found Abaye explaining it to his son from a baraita: 'and he shall slaughter' shows that slaughter by a non-priest is valid, and since the verse names the priests only from presenting the blood, from receiving onward is a mitzva of priesthood. So 'and the sons of Aaron shall put' is superfluous and comes to exclude flaying and cutting. The Gemara answers that it is still needed: since placing fire does not hold back atonement, one might have thought it needs no priest. It turns to 'and they shall arrange... the pieces': challenged that it might exclude arranging the two logs instead, it answers from the teaching that 'the priest shall bring all of it near' is carrying the limbs to the ramp, so carrying wood needs no priest and arranging the two logs does. That verse too may be needed for its own sake, so the Gemara finally uses 'and the priest shall burn all of it' to exclude flaying and cutting, and counts the plurals of 'and they shall arrange' (two, two, two) to teach that a lamb requires six. Rav Hamnuna reports that Rabbi Elazar found this hard, since the verse is written of a young bull, which requires twenty-four, and resolved it from 'on the wood that is on the fire that is on the altar'; the amud ends in the middle of that resolution, which continues on the next amud.",
     sugyot: [
       {
         id: "yoma-027a-s01",
@@ -66924,25 +67176,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-027a-l01",
           endLineId: "yoma-027a-l33",
           startVilnaLine: 1,
-          endVilnaLine: 33
+          endVilnaLine: 37
         },
         display: {
-          title: "Where the priesthood begins: mapping every tamid step against the blood threshold",
-          whats: "The Gemara systematically derives which Temple services require a kohen and which a non-priest may perform. Slaughter is valid by non-priests; wood arrangement and limb placement on the fire require priests; flaying and cutting are open to non-priests.",
-          hint: "The dividing line is the blood: everything from blood-collection onward requires a priest; the physical preparation (slaughter, flaying, cutting) can be done by non-priests."
+          title: "Which verse frees flaying and cutting from the priesthood: fire, pieces, or 'burn all of it'",
+          whats: "The Gemara objects that the verse on placing fire is needed for its own sake (Rashi: that it require a priest), so it cannot be the source that flaying and cutting need no priest. Rav Shimi bar Ashi found Abaye explaining it to his son (Rashi: Hizkiya's teaching) from a baraita: 'and he shall slaughter' (Rashi: said of the owner) shows that slaughter by a non-priest is valid, and since the verse names the priests from presenting the blood, from receiving onward is a mitzva of priesthood; so 'and the sons of Aaron shall put' is superfluous and excludes flaying and cutting. It is still needed, the Gemara answers, since placing fire does not hold back atonement. Next comes 'and they shall arrange... the pieces'. Perhaps it excludes arranging the two logs? A teaching shows that carrying the limbs to the ramp needs a priest and carrying wood does not, so arranging the two logs does. But that verse too may be needed for itself, so the Gemara turns to 'and the priest shall burn all of it'. It then gives each other verse its lesson: bringing near is carrying the limbs, 'and they shall put' is for itself, and the three plurals of 'and they shall arrange' teach that a lamb requires six. Rav Hamnuna reports Rabbi Elazar's difficulty: that verse is written of a young bull, which requires twenty-four. Rabbi Elazar's resolution, from 'on the wood that is on the fire that is on the altar', is cut off at the foot of the amud.",
+          hint: "If from receiving the blood onward is a mitzva of priesthood anyway, which verse that names the priests is left free to exclude flaying and cutting, and why are the others not free?"
         },
         learning: {
-          learnerQuestion: "Given that slaughter, flaying, and cutting are valid when done by a non-priest, exactly where does the line fall - which steps still demand a kohen, and how does the Gemara prove it verse by verse?",
-          coreTension: "Hizkiya's equality principle for flaying and cutting might seem to suggest non-priests could perform any preparatory Temple task, but the Gemara's own verses single out wood-arrangement and limb-placement as requiring 'the sons of Aaron' specifically - so the equality clearly has limits that need to be mapped precisely.",
-          coreMove: "The Gemara works through the verses one at a time: 'the sons of Aaron shall lay out the pieces' teaches that limb-placement on the fire requires priests; 'the priest shall burn wood' teaches the same for wood-arrangement; Abaye probes how far 'from blood-collection onward' extends as the priestly boundary. Rav Hamnuna then raises a textual difficulty - the limb-placement verse the Gemara has been using is actually written about a young bull offering, not the tamid lamb - which puts pressure on whether the derivation transfers cleanly to the tamid at all.",
-          resolution: "The dividing line is blood-collection: every step before it (slaughter, flaying, cutting) is valid when performed by a non-priest, while every step from blood-collection onward (collection, sprinkling, wood-arrangement, limb-placement) requires a priest, each established by its own verse rather than a single blanket rule.",
+          learnerQuestion: "Which verse teaches that flaying and cutting need no priest, once the verse on placing fire turns out to be needed for its own sake?",
+          coreTension: "The exclusion of flaying and cutting rests on a verse that names the priests for a step already covered by 'from receiving onward is a mitzva of priesthood'. Each candidate verse is lost as soon as the Gemara finds a lesson of its own for it.",
+          coreMove: "Abaye, as Rav Shimi bar Ashi reports, explains the fire verse from a baraita: slaughter by a non-priest is valid, from receiving onward is priestly, so 'and the sons of Aaron shall put' is superfluous and excludes flaying and cutting. The Gemara answers that placing fire does not hold back atonement (Rashi: atonement is only through the blood), so the verse is needed to require a priest. 'And they shall arrange... the pieces' is proposed next; the suggestion that it excludes arranging the two logs is answered from the teaching on 'the priest shall bring all of it near' (carrying the limbs needs a priest, carrying wood does not, so arranging the logs does). When that verse too may be needed for itself, the Gemara turns to 'and the priest shall burn all of it' and shows the lesson of each other verse, including six priests for a lamb from the plurals of 'and they shall arrange'.",
+          resolution: "The last proposal on the amud is that 'and the priest shall burn all of it' comes to exclude flaying and cutting, while 'bring all of it near' is carrying the limbs to the ramp, 'and they shall put' is for its own sake, and 'and they shall arrange' teaches that a lamb requires six. Rav Hamnuna then reports Rabbi Elazar's difficulty that this verse is written of a young bull, which requires twenty-four; Rabbi Elazar's resolution begins and is cut off at the foot of the amud, continuing on the next amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "A halakhic boundary that sounds like one simple rule (priests only past the blood) is actually built from several independent textual derivations, each covering one specific task - the rule's elegance is a conclusion, not the Gemara's starting assumption."
+            type: "derivation_principle",
+            text: "On this amud a verse that names the priests for a step already inside 'from receiving onward' is read as excluding flaying and cutting, and each candidate verse drops out once a lesson of its own is found for it: fire for itself, the pieces for six, bringing near for the limbs, leaving 'burn all of it'."
           },
-          ahaMoment: "The boundary is the blood: once the animal's blood is touched, priestly status is required for everything that follows. Before the blood is collected, a non-priest can participate.",
-          learningBlocker: "The sugya does not address what happens to the offering itself if a non-priest does perform the blood-collection - whether the offering is retroactively invalidated or only the non-priest has transgressed is not discussed here.",
-          memoryAnchor: "Think of the blood as a gate: once a priest opens it (collects the blood), only priests may pass through for all subsequent service. Before the gate, anyone can help."
+          ahaMoment: "The exclusion is learned from a word that seems to add a requirement: because 'priest' is already required from receiving onward, writing it again for one act is read as freeing flaying and cutting from it.",
+          learningBlocker: "Learners read 'to exclude flaying and cutting' as barring non-priests from them. It excludes them from the requirement of a priest: Rashi (lines 9 to 11) explains that without the verse one would think 'priest' is missing for flaying and cutting only because priesthood from receiving onward was already revealed.",
+          memoryAnchor: "Fire for itself, pieces for six, bringing near for the limbs, and 'burn all of it' frees flaying and cutting."
         },
         lines: [
           { id: "yoma-027a-l01", kind: "gemara", he: "הַאי מִיבְּעֵי לֵיהּ לְגוּפֵיהּ! אָמַר רַב שִׁימִי בַּר\nאָשֵׁי: אַשְׁכַּחְתֵּיהּ לְאַבָּיֵי דַּהֲוָה מַסְבַּר לֵיהּ\nלִבְרֵיהּ: ״וְשָׁחַט״ — שְׁחִיטָה בְּזָר כְּשֵׁירָה. וְכִי מֵאַיִן\nבָּאתָ? מִכְּלָל שֶׁנֶּאֱמַר: ״וְאַתָּה וּבָנֶיךָ אִתְּךָ\nתִּשְׁמְרוּ אֶת כְּהוּנַּתְכֶם״, שׁוֹמֵעַ אֲנִי אֲפִילּוּ\nשְׁחִיטָה,",
@@ -66988,175 +67240,490 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-027a-l01",
-            type: "question",
-            label: "Non-priests for flaying?",
-            text: "Since individual and communal offerings are equal for flaying and cutting, can non-priests perform these steps?",
+            type: "objection",
+            label: "The fire verse is needed for its own sake",
+            text: "The Gemara objects: this verse is needed for its own sake. Rashi: that placing fire require a priest; then from where do we have the exclusion for flaying and cutting?",
             sourceRefs: [
-              "Yoma.27a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l01",
+                vilnaLine: 1
+              }
+            ]
+          },
+          {
+            id: "yoma-027a-l02",
+            type: "narrative",
+            label: "Rav Shimi bar Ashi finds Abaye explaining to his son",
+            text: "Rav Shimi bar Ashi says: I found Abaye explaining to his son. Rashi: he was explaining Hizkiya's teaching, from what is taught in Torat Kohanim.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l01",
+                vilnaLine: 2
+              }
             ]
           },
           {
             id: "yoma-027a-l03",
             type: "proof",
-            label: "Wood placement requires priests",
-            text: "From 'the sons of Aaron shall lay out the pieces' - wood arrangement on the fire requires priests.",
+            label: "Baraita: slaughter by a non-priest is valid",
+            text: "'And he shall slaughter': slaughter by a non-priest is valid. Why would one think otherwise? From the general statement 'and you and your sons with you shall guard your priesthood' one would hear even slaughter. So the verse says 'and he shall slaughter the young bull before the Lord, and the sons of Aaron, the priests, shall present the blood': from receiving onward is a mitzva of priesthood; and 'he shall lean his hand... and slaughter' taught that slaughter is valid by a non-priest (Rashi: 'and he shall slaughter' refers to the owner).",
             sourceRefs: [
-              "Yoma.27a.2"
-            ]
-          },
-          {
-            id: "yoma-027a-l05",
-            type: "question",
-            label: "Abaye: what does 'from blood onward' mean?",
-            text: "Abaye: the Gemara says from blood-collection onward is priestly - what exactly is included?",
-            sourceRefs: [
-              "Yoma.27a.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l01",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l01",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l06",
+                vilnaLine: 8
+              }
             ]
           },
           {
             id: "yoma-027a-l09",
-            type: "objection",
-            label: "Hizkiya's derivation rejected",
-            text: "Hizkiya's original verse for the flaying equality is rejected as needed for its own purpose. Another source must be found.",
+            type: "explanation",
+            label: "So 'and the sons of Aaron shall put' excludes flaying and cutting",
+            text: "Since from receiving onward is a mitzva of priesthood, why do I need 'and the sons of Aaron shall put'? To exclude flaying and cutting. Rashi: this is how Abaye explained Hizkiya; placing fire comes after receiving, so writing priesthood for it is superfluous, and it teaches that 'priest' is missing from flaying and cutting on purpose.",
             sourceRefs: [
-              "Yoma.27a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l09",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l09",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l09",
+                vilnaLine: 11
+              }
             ]
           },
           {
             id: "yoma-027a-l11",
-            type: "proof",
-            label: "'Sons of Aaron' for arrangement",
-            text: "The phrase 'sons of Aaron' in the wood-arrangement verse specifically teaches that non-priests may not place wood on the altar fire.",
+            type: "objection",
+            label: "Still needed: placing fire does not hold back atonement",
+            text: "But it is still needed: you might have said that since it is not a service that holds back atonement (Rashi: atonement is only through the blood), it does not require priesthood; it teaches us that it does require priesthood.",
             sourceRefs: [
-              "Yoma.27a.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l11",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l11",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l11",
+                vilnaLine: 13
+              }
             ]
           },
           {
-            id: "yoma-027a-l22",
+            id: "yoma-027a-l14",
             type: "proof",
-            label: "'Sons of Aaron' for limbs too",
-            text: "The same 'sons of Aaron, the priests, shall lay out the pieces' verse teaches that limb-placement on the fire also requires priests.",
+            label: "Rather: 'and they shall arrange' the pieces",
+            text: "Rather, from here: 'and the sons of Aaron, the priests, shall arrange the pieces, the head and the fat'. Since from receiving onward is a mitzva of priesthood, why do I need 'and they shall arrange'? To exclude flaying and cutting.",
             sourceRefs: [
-              "Yoma.27a.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l14",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l14",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l14",
+                vilnaLine: 17
+              }
             ]
           },
           {
-            id: "yoma-027a-l25",
-            type: "ruling",
-            label: "Wood: priests only",
-            text: "'The priest shall burn wood' - wood arrangement requires a priest, not a non-priest.",
+            id: "yoma-027a-l17",
+            type: "objection",
+            label: "Perhaps it excludes arranging the two logs",
+            text: "But say it excludes the arranging of the two logs of wood (Rashi: those of the afternoon, for which 'the priests' is not written, while in the morning 'and the priest shall burn wood on it' is explicit). The Gemara answers: it is more reasonable that it excludes a service of the offering, which is like it.",
             sourceRefs: [
-              "Yoma.27a.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l17",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l17",
+                vilnaLine: 18
+              }
+            ]
+          },
+          {
+            id: "yoma-027a-l19",
+            type: "objection",
+            label: "On the contrary: arranging is like it",
+            text: "On the contrary: it should exclude arranging, which is like it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l19",
+                vilnaLine: 19
+              }
+            ]
+          },
+          {
+            id: "yoma-027a-l20",
+            type: "answer",
+            label: "Carrying wood needs no priest, so arranging the logs does",
+            text: "That cannot enter your mind, as the Master said: 'and the priest shall bring all of it near to the altar' is carrying the limbs to the ramp. Carrying the limbs to the ramp requires priesthood; carrying wood does not; so arranging the two logs does require priesthood. Rashi: since the verse needed to exclude carrying the wood, arranging it requires a priest.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l20",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l20",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l20",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l20",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-027a-l24",
+            type: "objection",
+            label: "'And they shall arrange' may also be needed for itself",
+            text: "So why do I need 'and they shall arrange'? To exclude flaying and cutting. But say this too is needed for its own sake.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l24",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l24",
+                vilnaLine: 25
+              }
+            ]
+          },
+          {
+            id: "yoma-027a-l26",
+            type: "proof",
+            label: "Rather: 'and the priest shall burn all of it'",
+            text: "Rather: 'and the priest shall burn all of it', what does it come for? To exclude flaying and cutting.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l25",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l25",
+                vilnaLine: 27
+              }
             ]
           },
           {
             id: "yoma-027a-l27",
-            type: "ruling",
-            label: "Limb-placement: priests only",
-            text: "'The sons of Aaron, the priests, shall lay out the pieces' - only priests may place limbs on the altar fire.",
+            type: "explanation",
+            label: "What each other verse teaches",
+            text: "'And the priest shall bring all of it near to the altar' is carrying the limbs to the ramp: that needs priesthood, carrying wood does not, so arranging the two logs does. 'And they shall put' is for its own sake.",
             sourceRefs: [
-              "Yoma.27a.12"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l27",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l27",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l27",
+                vilnaLine: 31
+              }
+            ]
+          },
+          {
+            id: "yoma-027a-l31",
+            type: "teaching",
+            label: "Two, two, two: a lamb requires six",
+            text: "'And they shall arrange': two; 'the sons of Aaron': two; 'the priests': two. We have learned that a lamb requires six. Rashi: the flesh by five and the innards by one.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l31",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l31",
+                vilnaLine: 32
+              }
             ]
           },
           {
             id: "yoma-027a-l33",
-            type: "question",
-            label: "Rav Hamnuna: young bull verse problem",
-            text: "Rav Hamnuna raises a difficulty: the limb-placement verse cited applies to a young bull, not the tamid lamb. How can it serve as a source for the tamid rule?",
+            type: "objection",
+            label: "Rabbi Elazar's difficulty, reported by Rav Hamnuna",
+            text: "Rav Hamnuna said: Rabbi Elazar found it difficult: this verse is written of a young bull, and a young bull requires twenty-four.",
             sourceRefs: [
-              "Yoma.27a.13"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l33",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l33",
+                vilnaLine: 34
+              }
+            ]
+          },
+          {
+            id: "yoma-027a-l35",
+            type: "answer",
+            label: "Rabbi Elazar's resolution begins; cut off",
+            text: "And he resolved it: 'on the wood that is on the fire that is on the altar' - what is the thing of which wood, fire and altar are said? Rashi: the phrase is superfluous after 'and they shall put fire' and 'and they shall arrange wood', so it teaches that these six priests were required for a matter of which fire, wood and altar are said. The amud ends mid sentence; the resolution continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l33",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l33",
+                vilnaLine: 36
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "kohen (priest) status",
-          "Temple service categories",
-          "shechita (slaughter)",
-          "blood service"
+          "Background from 26b: the mishna gives a young bull twenty-four and says the flaying and cutting of the communal and the individual offerings are alike; a baraita says they are alike in being valid by a non-priest; and Hizkiya derives from 'and the sons of Aaron the priest shall put fire on the altar' that placing fire requires priesthood while flaying and cutting do not.",
+          "A zar is a non-priest.",
+          "The steps of an offering named on this amud: slaughter, receiving the blood, flaying and cutting, carrying the limbs to the ramp, placing fire and arranging wood, arranging the pieces, and burning."
         ],
         misconceptions: [
           {
-            misconception: "Slaughter of the tamid requires a kohen.",
-            correction: "The Gemara establishes that non-priests may slaughter the tamid and the offering remains valid."
+            misconception: "Flaying and cutting need a priest, since they come after the blood is received.",
+            correction: "They do come after receiving, but the page excludes them by a verse from 'from receiving onward is a mitzva of priesthood', so they need no priest. Rashi (lines 9 to 11): without that verse one would think 'priest' is missing for flaying and cutting only because priesthood from receiving onward was already revealed. Slaughter is the act the baraita validates for a non-priest."
           },
           {
-            misconception: "All Temple tasks require a priest.",
-            correction: "The Talmud carefully distinguishes: slaughter, flaying, and cutting can be done by non-priests; blood service and limb-arrangement on the fire cannot."
+            misconception: "Rav Hamnuna raised the difficulty about the young bull.",
+            correction: "Rav Hamnuna reports it: 'Rabbi Elazar found it difficult' (קשיא ליה לרבי אלעזר), and Rabbi Elazar resolved it himself (וניחא ליה)."
           },
           {
-            misconception: "Flaying and cutting require priests.",
-            correction: "These steps fall before the blood threshold and are valid when performed by non-priests."
+            misconception: "Since carrying the limbs to the ramp requires a priest, carrying the wood does too.",
+            correction: "Lines 22 and 23: carrying the limbs to the ramp requires priesthood, carrying wood does not; from that the Gemara infers that arranging the two logs does require priesthood."
+          },
+          {
+            misconception: "The verse on placing fire remains the source that flaying and cutting need no priest.",
+            correction: "The Gemara answers that it is still needed for its own sake, since placing fire does not hold back atonement, and line 31 repeats 'and they shall put' is for its own sake. The last source proposed is 'and the priest shall burn all of it'."
           }
         ],
         relatedSugyot: [
           {
             daf: "26b",
             sugyaId: "yoma-026b-s03"
-          },
-          {
-            daf: "24a",
-            sugyaId: "yoma-024a-s03"
-          },
-          {
-            daf: "27b",
-            sugyaId: "yoma-027b-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Table showing: slaughter/flaying/cutting (non-priest OK) vs blood-collection/sprinkling/wood arrangement/limb placement (priest required)",
-            type: "contrast",
-            label: "Priest-required vs non-priest-valid services"
+            item: "Four verses that name the priests and what each is used for on the amud: 'and they shall put' fire (for its own sake), 'and they shall arrange' the pieces (a lamb requires six), 'bring all of it near' (carrying the limbs to the ramp), 'and the priest shall burn all of it' (excludes flaying and cutting)",
+            type: "sequence"
           },
           {
-            item: "Sequential tamid steps with the blood-collection boundary marked",
-            type: "timeline",
-            label: "Tamid service steps with priestly threshold"
+            item: "Carrying the limbs to the ramp (priest required), carrying wood (no priest required), arranging the two logs (priest required)",
+            type: "contrast"
+          },
+          {
+            item: "The six for a lamb from the plurals 'and they shall arrange', 'the sons of Aaron', 'the priests', two each; Rashi: the flesh by five, the innards by one",
+            type: "diagram"
           }
         ],
         quizSeeds: [
           {
-            question: "Can a non-priest slaughter the tamid offering? Is the offering valid?",
-            answer: "Yes - slaughter of the tamid by a non-priest is valid. The offering is not disqualified."
+            question: "Why does the baraita need a verse to show that slaughter by a non-priest is valid, and how does it show it?",
+            answer: "From 'you and your sons with you shall guard your priesthood' one would hear even slaughter. The verse names the priests from presenting the blood, so from receiving onward is a mitzva of priesthood, and 'he shall lean his hand... and slaughter' (Rashi: said of the owner) teaches that slaughter by a non-priest is valid.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l01",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l06",
+                vilnaLine: 8
+              }
+            ]
           },
           {
-            question: "What is the 'blood threshold' in Temple service?",
-            answer: "From blood-collection onward, all services require a priest. Steps before the blood is collected (slaughter, flaying, cutting) can be performed by non-priests."
+            question: "Why is the verse on placing fire not free to exclude flaying and cutting?",
+            answer: "Placing fire is not a service that holds back atonement (Rashi: atonement is only through the blood), so one might have said it needs no priest; the verse is needed to teach that it does.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l11",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l11",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            question: "What does 'and the priest shall bring all of it near to the altar' teach about wood?",
+            answer: "It is carrying the limbs to the ramp, which requires priesthood; carrying wood does not; so arranging the two logs does require priesthood.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l20",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l20",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l20",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            question: "How does the Gemara count six for a lamb, and what does Rabbi Elazar find difficult about it?",
+            answer: "'And they shall arrange' two, 'the sons of Aaron' two, 'the priests' two. Rabbi Elazar (reported by Rav Hamnuna): the verse is written of a young bull, and a young bull requires twenty-four.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l31",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l31",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l33",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027a-l33",
+                vilnaLine: 34
+              }
+            ]
           }
         ],
-        finalRuling: "Non-priests may slaughter, flay, and cut Temple offerings; these steps are valid. Blood-collection, sprinkling, wood arrangement on the fire, and limb placement all require priests.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "non-priest Temple service",
-          "slaughter by non-priest",
-          "wood arrangement",
-          "limb placement",
-          "blood as dividing line",
-          "Abaye",
-          "Hizkiya",
-          "Rav Hamnuna"
+          "non-priest-service",
+          "slaughter",
+          "receiving-the-blood",
+          "flaying-and-cutting",
+          "arranging-wood",
+          "carrying-limbs",
+          "superfluous-verse",
+          "abaye",
+          "rav-shimi-bar-ashi",
+          "rav-hamnuna",
+          "rabbi-elazar"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "שְׁחִיטָה",
-        translit: "shechita",
-        en: "Slaughter; the ritual cutting of the animal's throat to permit its blood to be sprinkled on the altar."
-      },
-      {
         he: "זָר",
         translit: "zar",
-        en: "Non-priest; a Jew who is not a kohen, who may not perform most Temple services."
+        en: "A non-priest. The baraita on this amud teaches that slaughter by a non-priest is valid."
       },
       {
-        he: "סִדּוּר עֵצִים",
-        translit: "sidur etzim",
-        en: "Arrangement of the wood; placing logs on the altar fire, which requires a priest."
+        he: "קַבָּלָה",
+        translit: "kabbalah",
+        en: "Receiving the blood of the offering; the baraita says that from receiving onward is a mitzva of priesthood."
+      },
+      {
+        he: "הֶפְשֵׁט וְנִיתּוּחַ",
+        translit: "hefshet venituach",
+        en: "Flaying and cutting up the animal; the amud searches for the verse that excludes them from the requirement of a priest."
+      },
+      {
+        he: "הוֹלָכַת אֵבָרִים לַכֶּבֶשׁ",
+        translit: "holachat evarim lakevesh",
+        en: "Carrying the limbs to the ramp of the altar; read into 'and the priest shall bring all of it near to the altar' as requiring a priest."
+      },
+      {
+        he: "שְׁנֵי גְּזִירֵי עֵצִים",
+        translit: "shnei gezirei etzim",
+        en: "The two logs of wood. Carrying wood needs no priest, but arranging the two logs does (lines 22 to 24); Rashi: the logs of the afternoon."
+      },
+      {
+        he: "לָא מְעַכְּבָא כַּפָּרָה",
+        translit: "la me'akva kapara",
+        en: "Does not hold back atonement; said of placing fire, which is why its verse is still needed for its own sake. Rashi: atonement is only through the blood."
       }
     ],
     rashiLines: [
@@ -67918,7 +68485,7 @@ const DAF_CONTENT = {
   "27b": {
     canonicalRef: "Yoma 27b",
     daf: "27b",
-    summary: "A brief transitional passage, then the Gemara continues: Rabbi Yochanan rules that a non-priest who sets up the wood arrangement on the altar (sidur etzim) is liable for the death penalty. Rabbi Zeira objects: is there any Temple service valid when performed by a non-priest but also a death-penalty offense? The discussion refines Rabbi Yochanan's ruling and establishes the precise conditions under which wood-arrangement is considered a complete service requiring priestly status.",
+    summary: "The amud opens: 'You must say: this is the lamb'; Rashi explains it as the morning daily offering (tamid), for which the verse requires a new arrangement of wood every morning, and reads the wood and fire in the young bull's passage as describing that morning woodpile. R. Asi then says in R. Yochanan's name that a non-priest who arranged the woodpile on the altar is liable (Rashi: to death); a non-priest dismantles it and a priest rearranges it. R. Zeira objects: is there any service that is valid at night and yet invalid by a non-priest? The limbs and fats are classed as the end of the daytime service and the removal of the ashes as its start (R. Asi in R. Yochanan's name: a priest who sanctified his hands for it need not sanctify them the next day), so the objection stands. R. Yochanan's statement is restated: a non-priest who arranged the two logs is liable, since it is a daytime service. Rava objects that it should then require a lottery; a baraita answers that the winner of the removal of the ashes also won the woodpile and the two logs. The Gemara tests whether a daytime service, or one for which a non-priest is liable to death, requires a lottery (limbs and fats, removal of the ashes, slaughter). Mar Zutra, and some say Rav Ashi, objects from the mishna, where the appointee sends them to see whether the time of slaughter has come and does not mention the time of the two logs; the Gemara answers that the mishna names the service that has no remedy. In another version R. Zeira asks: is there a service that has another service after it and is invalid by a non-priest? The text continues on the next amud.",
     sugyot: [
       {
         id: "yoma-027b-s01",
@@ -67932,21 +68499,22 @@ const DAF_CONTENT = {
           endVilnaLine: 1
         },
         display: {
-          title: "A one-line bridge: from the resolved young-bull difficulty to R. Yochanan's new ruling",
-          whats: "Brief transitional passage.",
-          hint: "Connects the previous analysis to R. Yochanan's new ruling."
+          title: "'You must say: this is the lamb': Rashi on the morning woodpile",
+          whats: "The amud opens with an answer: 'You must say: this is the lamb.' Rashi: the morning daily offering (tamid), for which the verse obligated a new arrangement of wood every morning ('the priest shall kindle wood upon it in the morning, and shall arrange the burnt-offering upon it', and 'the burnt-offering' means the first burnt-offering); the other offerings were not bound to a new arrangement. Rashi adds that the wood and fire written of the young bull are not there to require an arrangement of its own: the passage of arranging the woodpile in 'Command Aaron' had not yet been said, so when the Torah began to speak of the needs of the burnt-offering it wrote 'and they shall place fire and arrange wood', which refers to the arranging of the morning woodpile.",
+          hint: "Which lamb does line 1 mean, and why, on Rashi's reading, do the wood and fire written of the young bull not call for a woodpile of its own?"
         },
         learning: {
-          learnerQuestion: "What is this single transitional line doing between the resolved young-bull difficulty on the previous page and R. Yochanan's new ruling about non-priests and wood arrangement?",
-          coreTension: "The Gemara could move straight from Rav Hamnuna's now-resolved difficulty into R. Yochanan's new statement, but instead inserts a brief connector first.",
-          coreMove: "This line closes the verse-by-verse derivation from 27a so that R. Yochanan's ruling on non-priest wood arrangement, cited in R. Asi's name, opens cleanly as its own topic.",
+          learnerQuestion: "Which lamb does 'you must say: this is the lamb' mean, and how does Rashi connect it to a new arrangement of wood every morning?",
+          coreTension: "Wood and fire are written in the passage of the young bull, which could suggest that the bull needs a woodpile of its own; Rashi explains why the reference is instead to the morning woodpile of the lamb.",
+          coreMove: "Line 1 names the lamb. Rashi identifies it as the morning tamid: the verse obligated a new arrangement of wood for it every morning ('the fire on the altar shall be kept burning on it', where the mokdah is the woodpile itself; 'the priest shall kindle wood upon it in the morning, and shall arrange the burnt-offering upon it', where 'the burnt-offering' means the first burnt-offering), and the other offerings were not bound to a new arrangement. The wood and fire written of the young bull are not there to require their own arrangement: the woodpile passage in 'Command Aaron' had not yet been said, so the Torah, beginning to speak of the burnt-offering's needs, wrote 'they shall place fire and arrange wood' about the morning woodpile.",
+          resolution: "Line 1 gives the answer, the lamb; Rashi gives its basis in the morning woodpile.",
           takeaway: {
             type: "conceptual",
-            text: "Not every line in the Gemara carries independent content - some exist purely to mark a clean break between one finished discussion and the next, and a learner should not search this line for substantive teaching it does not contain."
+            text: "Line 1 identifies the lamb. Rashi explains it as the morning tamid, the offering the verse binds to a new woodpile each morning, and reads the fire and wood written of the young bull as describing that morning woodpile rather than one for the bull."
           },
-          ahaMoment: "The Gemara signals a new topic is beginning by first finishing the old one, even in a single line.",
-          learningBlocker: "There is no substantive content to extract from this line beyond its structural role - it should not be read as adding anything to either the preceding verse-derivation or the coming ruling.",
-          memoryAnchor: "A paragraph break: closing the previous page's analysis before opening R. Yochanan's new ruling."
+          ahaMoment: "On Rashi's reading the young bull's passage speaks of fire and wood only because the woodpile passage of 'Command Aaron' had not yet been said; the words describe the morning woodpile, which belongs to the lamb.",
+          learningBlocker: "Learners may take this line as a bare transition. It is an answer, and Rashi gives its basis: only the first burnt-offering of the morning is bound to a new arrangement of wood; the other offerings are not.",
+          memoryAnchor: "New wood every morning: the morning lamb."
         },
         lines: [
           { id: "yoma-027b-l01a", kind: "gemara", he: "הֱוֵי אוֹמֵר זֶה טָלֶה.",
@@ -67956,23 +68524,36 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-027b-l01",
-            type: "premise",
-            label: "Transition",
-            text: "Brief passage connecting the Rav Hamnuna difficulty to R. Yochanan's new ruling.",
+            type: "answer",
+            label: "It is the lamb",
+            speaker: "Rav Hamnuna (continued from 27a)",
+            text: "'You must say: this is the lamb.' Rashi: the morning tamid, for which the verse requires a new arrangement of wood every morning; the wood and fire written of the young bull refer to that morning woodpile, not to one of the bull's own.",
             sourceRefs: [
-              "Yoma.27b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l01a",
+                vilnaLine: 1
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "previous discussion about non-priest services"
+          "Background from 27a: the Gemara learned from 'and they shall arrange', 'sons of Aaron' and 'the priests' (two each) that the lamb requires six. Rav Hamnuna then reported a difficulty: that verse is written of a young bull, which requires twenty-four; it was settled by 'on the wood that is on the fire that is on the altar': which thing is said with wood, fire and altar? Line 1 of this amud gives the answer."
         ],
         misconceptions: [
           {
-            misconception: "This is a major independent passage with its own teaching.",
-            correction: "It is only a transitional connector closing the previous discussion before R. Yochanan's new ruling begins."
+            misconception: "Line 1 is only a connector with no content of its own.",
+            correction: "It is an answer: the lamb. Rashi explains it as the morning tamid, for which the verse requires a new arrangement of wood every morning."
+          },
+          {
+            misconception: "On Rashi's reading, the wood and fire written of the young bull require a separate woodpile for the bull.",
+            correction: "Rashi says they are not there to require their own arrangement; they refer to the arranging of the morning woodpile, written there because the woodpile passage of 'Command Aaron' had not yet been said."
+          },
+          {
+            misconception: "Rashi says every offering requires a new arrangement of wood.",
+            correction: "Rashi: 'the burnt-offering' means the first burnt-offering; the other offerings were not bound to a new arrangement."
           }
         ],
         relatedSugyot: [
@@ -67983,23 +68564,42 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Brief connector",
-            type: "text",
-            label: "Transition"
+            item: "The new morning woodpile on the altar, arranged for the first burnt-offering of the morning, the tamid lamb (Rashi)",
+            type: "place"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the brief passage at the start of 27b?",
-            answer: "A transitional connector from the previous discussion about non-priest services to R. Yochanan's new ruling."
+            question: "According to Rashi, which lamb does line 1 mean, and what did the verse require for it?",
+            answer: "The morning daily offering (tamid); the verse obligated a new arrangement of wood for it every morning.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l01a",
+                vilnaLine: 1
+              }
+            ]
+          },
+          {
+            question: "According to Rashi, why does the passage of the young bull speak of placing fire and arranging wood?",
+            answer: "Not to require a woodpile of the bull's own: the woodpile passage in 'Command Aaron' had not yet been said, and when the Torah began to speak of the burnt-offering's needs it wrote 'they shall place fire and arrange wood', which refers to the arranging of the morning woodpile.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l01a",
+                vilnaLine: 1
+              }
+            ]
           }
         ],
-        finalRuling: "Transitional.",
-        difficulty: "intro",
+        finalRuling: "",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "transition",
-          "Temple service"
+          "tamid",
+          "lamb",
+          "woodpile",
+          "young-bull"
         ],
         review: "reviewed"
       },
@@ -68012,24 +68612,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-027b-l01b",
           endLineId: "yoma-027b-l28",
           startVilnaLine: 1,
-          endVilnaLine: 28
+          endVilnaLine: 29
         },
         display: {
-          title: "Valid but punishable: R. Zeira's paradox and R. Yochanan's revised wood-arrangement ruling",
-          whats: "R. Yochanan rules that a non-priest who sets up the wood arrangement on the altar incurs the death penalty. R. Zeira objects: every service incurring the death penalty must also be invalid when done by a non-priest. R. Yochanan's ruling is revised multiple times to account for these objections.",
-          hint: "The criterion is whether wood-arrangement is a 'complete service' (avodah temimah). If it is, a non-priest doing it both transgresses and renders the service invalid."
+          title: "A non-priest who arranges the wood: R. Zeira's 'valid at night' objection and the two logs",
+          whats: "R. Asi said in R. Yochanan's name: a non-priest who arranged the woodpile is liable (Rashi: to death). How is it done? He dismantles it and rearranges it; the Gemara asks what that achieves and answers: a non-priest dismantles it and a priest rearranges it (Rashi: undoing it needs no priest). R. Zeira objects: is there any service that is valid at night and yet invalid by a non-priest? The limbs and fats are the end of the daytime service; the removal of the ashes is the start of the daytime service, as R. Asi said in R. Yochanan's name that a priest who sanctified his hands for it need not sanctify them the next day. So the objection stands, and R. Yochanan's statement is restated: a non-priest who arranged the two logs is liable, since it is a daytime service. Rava objects that it should then require a lottery; it escaped him that a baraita says the winner of the removal of the ashes won the arranging of the woodpile and of the two logs. The Gemara asks whether a daytime service needs a lottery and a night service does not (limbs and fats: end of the daytime service; removal of the ashes: because of an incident that happened), and whether a daytime service for which a non-priest is liable to death needs one and another does not (slaughter differs, being the start of the service). Mar Zutra, and some say Rav Ashi, objects from the mishna: the appointee said to go and see whether the time of slaughter had come, not the time of the two logs. Answer: the mishna teaches the service that has no remedy, not the one that has a remedy. Some say R. Zeira objected differently: is there a service that has another service after it and is invalid by a non-priest? The text continues on the next amud.",
+          hint: "If no service that is valid at night is barred to a non-priest, for what arranging of wood can R. Yochanan make a non-priest liable?"
         },
         learning: {
-          learnerQuestion: "If a non-priest who arranges the wood on the altar is liable to death, how can the wood arrangement also remain valid - aren't 'liable to death' and 'service stays valid' supposed to be mutually exclusive?",
-          coreTension: "R. Zeira objects that R. Yochanan's ruling seems to describe an impossible combination: every other Temple service that incurs the death penalty for a non-priest also disqualifies the offering when he performs it, yet R. Yochanan says the non-priest is liable to death for wood arrangement without saying the arrangement itself is invalid.",
-          coreMove: "Through several rounds of objection and revision, the Gemara narrows R. Yochanan's ruling: it first confirms that a non-priest can transgress and be punished while the wood arrangement itself remains valid, so the two categories are not actually mutually exclusive; further objections then require that the service be both a daytime service and a 'complete service' (avodah temimah) before the death penalty applies. Mar Zutra closes the daf by asking exactly what the now several-times-revised ruling actually covers.",
+          learnerQuestion: "R. Yochanan makes a non-priest liable for arranging wood on the altar. How does his ruling fare against R. Zeira's objection that no service valid at night is invalid by a non-priest?",
+          coreTension: "R. Yochanan makes a non-priest who arranged the woodpile liable, but R. Zeira objects that there is no service that is valid at night and yet invalid by a non-priest; his objection treats arranging the woodpile as valid at night.",
+          coreMove: "The Gemara first defends R. Zeira's premise against two apparent counter-cases: the limbs and fats, burned all night (Rashi), are the end of the daytime service, and the removal of the ashes is the start of the daytime service, as shown by R. Asi's report in R. Yochanan's name that a priest who sanctified his hands for it need not sanctify them the next day. With the objection standing, R. Yochanan's statement is restated: a non-priest who arranged the two logs is liable, since it is a daytime service (Rashi: 'the priest shall kindle wood upon it every morning'). Rava objects that it should then require a lottery, and a baraita is cited: the winner of the removal of the ashes won the woodpile and the two logs. Two ways of stating which services need a lottery are tested: daytime against night (limbs and fats; removal of the ashes, because of an incident), and liability to death (slaughter, the start of the service). Mar Zutra, or Rav Ashi, objects that the mishna has them check only the time of slaughter, not of the two logs; the answer is that the mishna names the service that has no remedy. Finally, some say R. Zeira's objection was another: is there a service that has another service after it and is invalid by a non-priest?",
+          resolution: "In the first version R. Zeira's objection stands and R. Yochanan's statement is restated about the two logs; Rava's and Mar Zutra's objections to the restated version are answered on this amud. The second version of R. Zeira's objection is only begun here; the text continues on the next amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "A ruling that initially looks like a flat contradiction - valid yet punishable - survives because transgressing a prohibition and invalidating an offering are not the same axis; whether the two align depends on whether the act counts as a 'complete service.'"
+            type: "conceptual",
+            text: "On this amud R. Yochanan's liability for a non-priest moves from arranging the woodpile to arranging the two logs, on the ground that the two logs are a daytime service, because R. Zeira's objection, that no service valid at night is invalid by a non-priest, is left standing."
           },
-          ahaMoment: "Liable to death and the offering remaining valid are not mutually exclusive after all - a non-priest can transgress a prohibition and be punished for it without that transgression by itself disqualifying the service, as long as the act is not classified as a full, independent 'complete service.'",
-          learningBlocker: "Mar Zutra's question, exactly what R. Yochanan's now several-times-revised ruling covers, is left open at the end of 27b; the daf does not pin down whether the death penalty applies to wood arrangement broadly or to some narrower piece of it - that precision is only supplied on the following daf, where Rava identifies the two-log placement specifically as the 'complete service' in question.",
-          memoryAnchor: "Death penalty without invalidation: a non-priest can be punished for touching the altar fire without his act voiding the offering - unless that act counts as a full, independent service."
+          ahaMoment: "R. Yochanan's own ruling about sanctifying the hands for the removal of the ashes is what classes that service as the start of the daytime service, and so keeps R. Zeira's objection to R. Yochanan standing.",
+          learningBlocker: "Learners may read R. Zeira as asking whether a service can be valid when a non-priest does it and still make him liable. His question is about time: is there a service valid at night yet invalid by a non-priest? The limbs and fats and the removal of the ashes are tested as night services, and each is classed with the daytime service.",
+          memoryAnchor: "R. Zeira: valid at night, so not barred to a non-priest. The liability moves to the two logs, a daytime service."
         },
         lines: [
           { id: "yoma-027b-l01b", kind: "gemara", he: "אָמַר רַבִּי אַסִּי אָמַר רַבִּי יוֹחָנָן: זָר\nשֶׁסִּידֵּר אֶת הַמַּעֲרָכָה חַיָּיב. כֵּיצַד הוּא עוֹשֶׂה\n— פּוֹרְקָהּ וְחוֹזֵר וְסוֹדְרָהּ. מַאי אַהֲנִי לֵיהּ? אֶלָּא:\nפּוֹרְקָהּ זָר, וְסוֹדְרָהּ כֹּהֵן.",
@@ -68065,76 +68666,319 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
-            id: "yoma-027b-l02",
+            id: "yoma-027b-l01b",
             type: "ruling",
-            label: "R. Yochanan: non-priest wood arranger = death",
-            text: "R. Asi citing R. Yochanan: a non-priest who sets up the wood arrangement on the altar is liable to death.",
+            label: "R. Asi in R. Yochanan's name: the non-priest is liable",
+            text: "R. Asi said in R. Yochanan's name: a non-priest who arranged the woodpile is liable (Rashi: to death).",
             sourceRefs: [
-              "Yoma.27b.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l01b",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l01b",
+                vilnaLine: 2
+              }
             ]
           },
           {
-            id: "yoma-027b-l03",
-            type: "objection",
-            label: "R. Zeira: valid non-priest service cannot also be punishable",
-            text: "R. Zeira: is there any service that is valid when performed by a non-priest but also punishable? These categories seem contradictory.",
-            sourceRefs: [
-              "Yoma.27b.3"
-            ]
-          },
-          {
-            id: "yoma-027b-l05",
+            id: "yoma-027b-l02",
             type: "question",
-            label: "Is there no such case?",
-            text: "The Gemara wonders: is there truly no Temple service that is valid by a non-priest but still punishable?",
+            label: "How is it set right?",
+            text: "How is it done? He dismantles it and rearranges it. The Gemara asks what that achieves, and answers: a non-priest dismantles it and a priest rearranges it. Rashi: a priest is not needed to undo its arrangement; the non-priest himself may.",
             sourceRefs: [
-              "Yoma.27b.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l01b",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l01b",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l01b",
+                vilnaLine: 4
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l04",
+            type: "objection",
+            label: "R. Zeira: valid at night yet invalid by a non-priest?",
+            text: "R. Zeira objects: is there any service that is valid at night and yet invalid by a non-priest?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l04",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l04",
+                vilnaLine: 5
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l06",
+            type: "challenge",
+            label: "Limbs and fats: the end of the daytime service",
+            text: "Is there not? What of the limbs and fats? Rashi: their burning lasts all night, and they were counted above among the four services for which a non-priest is liable to death. Answer: they are the end of the daytime service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l06",
+                vilnaLine: 6
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l07",
+            type: "challenge",
+            label: "Removal of the ashes: the start of the daytime service",
+            text: "What of the removal of the ashes (Rashi: priesthood is written of it)? Answer: it is the start of the daytime service, as R. Asi said in R. Yochanan's name: if a priest sanctified his hands for the removal of the ashes, the next day he need not sanctify them, since he already sanctified them at the start of the service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l07",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l07",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l07",
+                vilnaLine: 9
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l10",
+            type: "conclusion",
+            label: "The objection stands",
+            text: "Rather, it is difficult: R. Zeira's objection to R. Yochanan stands (Rashi restates it: is there a service valid at night and invalid by a non-priest?).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l07",
+                vilnaLine: 10
+              }
             ]
           },
           {
             id: "yoma-027b-l11",
-            type: "resolution",
-            label: "Revised ruling: non-priest transgresses but service valid",
-            text: "Revision of R. Yochanan's position: the wood arrangement is valid even if done by a non-priest (the service is not disqualified), but the non-priest has transgressed.",
+            type: "ruling",
+            label: "Restated: the two logs, a daytime service",
+            text: "Rather, when it was stated, it was stated thus: R. Asi said in R. Yochanan's name: a non-priest who arranged the two logs is liable, since it is a daytime service. Rashi: as it is written, 'and the priest shall kindle wood upon it every morning'.",
             sourceRefs: [
-              "Yoma.27b.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l13",
+            type: "objection",
+            label: "Rava: then it should require a lottery",
+            text: "Rava objects: if so, it should require a lottery. Rashi: since it is so significant, a daytime service for which a non-priest is liable.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 14
+              }
             ]
           },
           {
             id: "yoma-027b-l14",
-            type: "objection",
-            label: "Further difficulty: daytime + complete service",
-            text: "Additional objections: the ruling must specify that this is a daytime service AND a complete service before the death penalty applies.",
+            type: "answer",
+            label: "A baraita that escaped Rava",
+            text: "It escaped Rava what was taught in a baraita: the one who won the removal of the ashes won the arranging of the woodpile and the arranging of the two logs.",
             sourceRefs: [
-              "Yoma.27b.7",
-              "Yoma.27b.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 15
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 16
+              }
             ]
           },
           {
-            id: "yoma-027b-l24",
-            type: "question",
-            label: "Mar Zutra's query",
-            text: "Mar Zutra asks what exactly R. Yochanan's ruling covers, given all the objections and revisions.",
+            id: "yoma-027b-l16",
+            type: "challenge",
+            label: "Daytime versus night: limbs and fats",
+            text: "Is that to say that a daytime service requires a lottery and a night service does not? Rashi: this follows from Rava's objection. What of the limbs and fats? They are the end of the daytime service.",
             sourceRefs: [
-              "Yoma.27b.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l16",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l16",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l16",
+                vilnaLine: 18
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l19",
+            type: "answer",
+            label: "Removal of the ashes: because of an incident",
+            text: "What of the removal of the ashes? Its lottery is because of an incident that happened.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l16",
+                vilnaLine: 19
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l20",
+            type: "challenge",
+            label: "Liability to death: slaughter",
+            text: "Is that to say that a daytime service for which a non-priest is liable to death requires a lottery, and one for which a non-priest is not liable to death does not? What of slaughter? Slaughter is different, since it is the start of the service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l20",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l20",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l20",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l23",
+            type: "objection",
+            label: "Mar Zutra, or Rav Ashi: the mishna names only slaughter",
+            text: "Mar Zutra, and some say Rav Ashi, said: but we did not learn so. The appointee said to them: go out and see whether the time of slaughter has come; the time of the two logs it does not teach. Rashi: we did not learn that arranging the two logs is a daytime service; slaughter is invalid at night, as it is written 'on the day of your sacrifice'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l23",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l23",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l23",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l23",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l26",
+            type: "answer",
+            label: "The mishna names the service that has no remedy",
+            text: "It teaches the one that has no remedy; it does not teach the one that has a remedy. Rashi: slaughter at night cannot be remedied, while logs arranged at night are dismantled and rearranged by day, so they were not troubled to go up to the roof for them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l26",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l26",
+                vilnaLine: 27
+              }
+            ]
+          },
+          {
+            id: "yoma-027b-l28",
+            type: "objection",
+            label: "Some say: R. Zeira's other objection",
+            text: "Some say R. Zeira objected: is there a service that has another service after it and is invalid by a non-priest? Rashi: the arranging of the woodpile is followed by the service of arranging the two logs; 'invalid by a non-priest' means liable to death. The text continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l28",
+                vilnaLine: 29
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [
-          "non-priest Temple service rules",
-          "death penalty for priestly service violation",
-          "wood arrangement (sidur etzim)"
-        ],
         misconceptions: [
           {
-            misconception: "Any service a non-priest performs validly, he may also do without penalty.",
-            correction: "R. Zeira shows this assumption breaks down for wood arrangement: a non-priest can be punished for the act even though the service itself remains valid."
+            misconception: "R. Zeira asks whether a service can be valid when a non-priest does it and still make him liable.",
+            correction: "Lines 4 to 6: he asks whether any service is valid at night (שכשירה בלילה) and yet invalid by a non-priest."
           },
           {
-            misconception: "Wood arrangement performed by a non-priest automatically invalidates the altar service.",
-            correction: "R. Yochanan's revised ruling holds that the arrangement may still be valid even though the non-priest has transgressed and is liable to death."
+            misconception: "The page says a woodpile arranged by a non-priest stays valid.",
+            correction: "Lines 2 to 4: it is dismantled (Rashi: the non-priest himself may do that) and rearranged by a priest."
+          },
+          {
+            misconception: "Rava's objection is that the two logs need no priest.",
+            correction: "Rava objects that if arranging the two logs is a daytime service, it should require a lottery; the Gemara answers from a baraita that the winner of the removal of the ashes also won the woodpile and the two logs."
+          },
+          {
+            misconception: "The Gemara accepts Mar Zutra's point that the mishna's silence about the two logs shows they are not a daytime service.",
+            correction: "The Gemara answers that the mishna names slaughter because it has no remedy if done at night; the two logs have a remedy (Rashi: dismantled and rearranged by day)."
           }
         ],
         relatedSugyot: [
@@ -68149,51 +68993,118 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Three categories: (1) complete priestly service - non-priest is punished AND service is invalid; (2) non-priestly service - non-priest may do it validly; (3) the problematic middle category",
-            type: "contrast",
-            label: "Valid vs punishable service categories"
+            item: "Two versions of R. Zeira's objection: a service valid at night yet invalid by a non-priest (first version), and a service that has another service after it yet is invalid by a non-priest (some say)",
+            type: "contrast"
           },
           {
-            item: "A non-kohen placing logs on the altar fire - does this transgress and/or invalidate the service?",
-            type: "person",
-            label: "Non-priest at the altar fire"
+            item: "The tests of which services need a lottery: limbs and fats (end of the daytime service), removal of the ashes (an incident), slaughter (start of the service)",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What paradox does R. Zeira identify in R. Yochanan's ruling about non-priests arranging wood?",
-            answer: "If a service is valid when performed by a non-priest, it should not be punishable; if it is punishable, the service should be invalid. 'Valid but punishable' seems contradictory."
+            question: "What does R. Zeira ask in the first version of his objection?",
+            answer: "Is there any service that is valid at night and yet invalid by a non-priest?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l04",
+                vilnaLine: 5
+              }
+            ]
           },
           {
-            question: "What is the revised understanding of R. Yochanan's ruling about wood arrangement?",
-            answer: "The wood arrangement remains valid even if performed by a non-priest, but the non-priest has transgressed a prohibition - he is punishable but the service is not disqualified."
+            question: "How does the Gemara keep the limbs and fats and the removal of the ashes from undoing R. Zeira's objection?",
+            answer: "The limbs and fats are the end of the daytime service; the removal of the ashes is the start of the daytime service, as R. Asi said in R. Yochanan's name that a priest who sanctified his hands for it need not sanctify them the next day.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l07",
+                vilnaLine: 7
+              }
+            ]
+          },
+          {
+            question: "In the restated version of R. Yochanan's statement, for what is a non-priest liable, and on what ground?",
+            answer: "For arranging the two logs, since it is a daytime service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l10",
+                vilnaLine: 12
+              }
+            ]
+          },
+          {
+            question: "Why, according to the Gemara's answer to Mar Zutra, does the mishna mention the time of slaughter and not the time of the two logs?",
+            answer: "It teaches the service that has no remedy (Rashi: slaughter at night), not the one that has a remedy (Rashi: logs arranged at night are dismantled and rearranged by day).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-027b-l26",
+                vilnaLine: 26
+              }
+            ]
           }
         ],
-        finalRuling: "Non-priest wood arrangement: the ruling and its precise conditions are debated and revised across 27b-28a. The service may be valid while the non-priest transgresses.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "non-priest in Temple",
-          "death penalty",
-          "wood arrangement",
-          "complete service",
-          "R. Yochanan",
-          "R. Zeira",
-          "avodah temimah"
+          "zar",
+          "maarakha",
+          "two-logs",
+          "night-service",
+          "terumat-hadeshen",
+          "payis",
+          "rabbi-yochanan",
+          "rabbi-zeira",
+          "rava",
+          "mar-zutra"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "חַיָּב מִיתָה",
-        translit: "chayav mita",
-        en: "Liable to death penalty; a non-priest who performs certain Temple services is liable to death at the hand of Heaven."
+        he: "מַעֲרָכָה",
+        translit: "ma'arakha",
+        en: "The arrangement (pile) of wood on the altar. R. Yochanan's first statement makes a non-priest who arranged it liable; Rashi on line 1 says the morning tamid requires a new one every morning."
       },
       {
-        he: "עֲבוֹדָה תְּמִימָה",
-        translit: "avodah temimah",
-        en: "Complete service; a Temple task that is a full, standalone act of divine service requiring priesthood."
+        he: "שְׁנֵי גְּזִירֵי עֵצִים",
+        translit: "shnei gezirei etzim",
+        en: "The two logs; in the restated version of R. Yochanan, a non-priest who arranged them is liable, since it is a daytime service."
+      },
+      {
+        he: "זָר",
+        translit: "zar",
+        en: "A non-priest."
+      },
+      {
+        he: "תְּרוּמַת הַדֶּשֶׁן",
+        translit: "terumat hadeshen",
+        en: "The removal of the ashes from the altar; on this amud it is classed as the start of the daytime service, and its lottery is explained by an incident that happened."
+      },
+      {
+        he: "אֵבָרִים וּפְדָרִים",
+        translit: "evarim ufedarim",
+        en: "Limbs and fats of offerings; Rashi: their burning goes on all night. On this amud they are classed as the end of the daytime service."
+      },
+      {
+        he: "פַּיִיס",
+        translit: "payis",
+        en: "The lottery by which a service was assigned; Rava objects that a daytime service such as the two logs should require one."
+      },
+      {
+        he: "תַּקַּנְתָּא",
+        translit: "takkanta",
+        en: "A remedy. The mishna names the service with no remedy if done at night (slaughter), not the one with a remedy (the two logs; Rashi: dismantled and rearranged by day)."
       }
     ],
     rashiLines: [
@@ -68831,7 +69742,7 @@ const DAF_CONTENT = {
   "28a": {
     canonicalRef: "Yoma 28a",
     daf: "28a",
-    summary: "The Gemara concludes the wood-arrangement debate: Rava objects that if wood arrangement is complete service then it requires a lottery too - contradiction resolved. Rabbi Yochanan's final position is that two log-placement is a complete service (avodah temimah) for death-penalty purposes. The page then presents the Mishna opening Yom Kippur's Temple service: the appointed priest checks if dawn has broken. Priests are taken to the Hall of Immersion for the High Priest's first immersion.",
+    summary: "The amud opens inside the later version of Rabbi Zeira's objection. The printed text answers the limbs and fats as the end of the daytime service, and the removal of the ashes as its start, citing Rabbi Yochanan that one who sanctified his hands for the removal of the ashes need not sanctify again the next day, and ends 'rather, it is difficult'. Rashi does not read that exchange here: he says these cases were already counted in the dispute of Rav and Levi, and were repeated here from Rabbi Zeira's first version. The ruling is then restated: Rabbi Asi in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable, since it is a complete service. Rava objects that if so it should require a lottery. The Gemara cites a baraita that whoever won the removal of the ashes wins the arranging of the two logs, explains that Rava meant a lottery for it by itself, and answers 'as we said'. Two 'is that to say' questions follow on which services need a lottery (slaughter; the limbs and fats; the removal of the ashes, 'because of the incident that occurred'); Rashi does not read the second. Mar Zutra, or some say Rav Ashi, brings support from the Mishnah, which asks about the time of slaughter and not the time of arranging the logs; the Gemara rejects it: the Mishnah teaches the one that has no remedy, not the one that has a remedy. The chapter BaRishonah ends. The Mishnah that follows: the appointed one tells the priests to go out and see whether the time of slaughter has come; the one who sees says 'barkai', and Matya ben Shmuel gives the exchange as 'Has the whole east lit up as far as Hebron?' 'Yes.' They needed this because once the light of the moon rose, they thought the east had lit up, slaughtered the daily offering, and took it out to the place of burning. They take the High Priest down to the house of immersion. This was the rule in the Temple: whoever covers his feet requires immersion, and whoever urinates requires sanctification of hands and feet. The Gemara on this Mishnah begins on the next amud.",
     sugyot: [
       {
         id: "yoma-028a-s01",
@@ -68842,24 +69753,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-028a-l01",
           endLineId: "yoma-028a-l30",
           startVilnaLine: 1,
-          endVilnaLine: 30
+          endVilnaLine: 33
         },
         display: {
-          title: "Complete service without a lottery: Rava settles wood arrangement, then dawn opens Yom Kippur",
-          whats: "The wood-arrangement debate concludes: the two-log placement is a complete service requiring priesthood. Then the Mishna opens: dawn is announced, the High Priest descends to his first immersion of Yom Kippur morning.",
-          hint: "The wood-arrangement debate ends with Rava's position that two-log placement counts as a complete service. The Yom Kippur narrative then begins in earnest."
+          title: "The two logs as a complete service: Rava's lottery objection, Mar Zutra's rejected proof, and the Mishnah on looking for daylight",
+          whats: "After an opening exchange on the limbs and fats and the removal of the ashes, which Rashi does not read here, the ruling is restated: Rabbi Asi in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable, since it is a complete service. Rava objects that it should then require a lottery; a baraita shows that whoever won the removal of the ashes wins the arranging of the two logs, so the Gemara reads Rava as asking for a lottery for it by itself, and answers 'as we said'. Mar Zutra, or some say Rav Ashi, cites the Mishnah, which asks about the time of slaughter and not of arranging the logs; the Gemara rejects the proof. The chapter ends, and the next Mishnah has the appointed one send priests to see whether the time of slaughter has come, because moonlight was once taken for dawn, and then has the High Priest taken down to the house of immersion.",
+          hint: "If a non-priest is liable for arranging the two logs because it is a complete service, why is there no lottery for it by itself, and does the Mishnah's silence about its time prove anything?"
         },
         learning: {
-          learnerQuestion: "Why does Rava insist that two-log placement is full priestly service even though it does not require its own lottery like other complete services, and why does the Yom Kippur day itself only begin once dawn is independently confirmed rather than at a fixed hour?",
-          coreTension: "If two-log placement is truly 'complete service' like every other complete service that requires priesthood, it should also need its own lottery to assign priests the way other complete services do - yet it does not, which seems to undercut Rava's classification.",
-          coreMove: "Rava resolves this by clarifying his own position: two-log placement is complete service for the purpose of the death-penalty and validity rule, while the lottery requirement is governed by a separate consideration that does not apply here. With the wood-arrangement debate now settled, the Gemara pivots to the Mishna that opens the Yom Kippur day: the appointed official sends priests to check whether dawn has broken, and only once dawn is confirmed does the High Priest descend for his first of five immersions.",
+          learnerQuestion: "Rabbi Asi in the name of Rabbi Yochanan makes arranging the two logs a complete service for which a non-priest is liable. Rava asks why, if so, it has no lottery; what is the answer, and can the Mishnah support the ruling?",
+          coreTension: "Rava objects that if the two logs are a complete service they should require a lottery. Yet a baraita says whoever won the removal of the ashes wins the arranging of the two logs, so they are not without a lottery; the question must be why they have no lottery of their own.",
+          coreMove: "The printed lines 1 to 5 answer the limbs and fats as the end of the daytime service and the removal of the ashes as its start (Rabbi Yochanan: one who sanctified his hands for the removal of the ashes need not sanctify the next day) and end 'it is difficult'; Rashi says this exchange belongs to Rabbi Zeira's first version and is not read here. 'Rather, if it was stated, this is how it was stated': Rabbi Asi in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable, since it is a complete service (Rashi: its arranging is finished). Rava: then it should require a lottery. The Gemara: it does, by the baraita; Rava meant a lottery for it by itself; answer: 'as we said'. Two 'is that to say' questions test the link between lottery and service: slaughter is different as the start of the daytime service; the limbs and fats are the end of the daytime service; the removal of the ashes is 'because of the incident that occurred' (Rashi does not read this second question). Mar Zutra, or some say Rav Ashi: we too learned it, since the Mishnah asks whether the time of slaughter has come and not the time of arranging the logs (Rashi: so the logs are a night service, the completion of arranging the pile, while arranging the limbs by day begins another service). The Gemara rejects this: the Mishnah teaches the one that has no remedy, not the one that has a remedy.",
+          resolution: "Rava's objection is answered with 'as we said', which this amud does not spell out. Mar Zutra's (or Rav Ashi's) support from the Mishnah is rejected, so the amud ends the discussion with no proof from the Mishnah. The chapter then ends, and the Mishnah of the next chapter is quoted; its Gemara begins on the next amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "Being classified as 'complete service' for one halakhic purpose, such as the death penalty and validity, does not automatically carry every other consequence usually associated with complete services, such as requiring a lottery - each consequence rests on its own textual basis."
+            type: "conceptual",
+            text: "On this amud the two logs are a complete service for which a non-priest is liable (Rabbi Asi in the name of Rabbi Yochanan); the baraita has them won together with the removal of the ashes, and the Gemara answers the call for a lottery of their own only with 'as we said'; and the Mishnah's mention of slaughter alone is no proof about their time, since it teaches the act that has no remedy."
           },
-          ahaMoment: "The wood-arrangement debate was not a digression - it was establishing exactly which acts count as full priestly service, a distinction the Yom Kippur narrative immediately puts to use as the High Priest's unique service begins.",
-          learningBlocker: "The Gemara does not explain here why the lottery requirement and the complete-service classification come apart for two-log placement specifically - Rava's resolution settles that they do, but not the deeper reason this one service is treated differently from other complete services for lottery purposes.",
-          memoryAnchor: "Two logs on the fire = complete service, but no lottery needed. Then: dawn confirmed = first immersion begins the Yom Kippur day."
+          ahaMoment: "The Mishnah's question about the time of slaughter, with no word on the time for the logs, looks like proof that the logs belong to the night (Rashi). The Gemara turns it aside: the Mishnah had reason to name only the act that has no remedy.",
+          learningBlocker: "Learners read Rava's objection as saying the two logs had no lottery at all. The baraita says whoever won the removal of the ashes wins them, and the Gemara reads Rava as asking for a lottery for them by themselves. Learners also take the exchange on lines 1 to 5 and the question from line 14 to line 18 as plain text, though Rashi does not read them.",
+          memoryAnchor: "Two logs: complete service, non-priest liable; won with the ashes, \"as we said\". Mishnah names slaughter, not logs: no proof, it names what cannot be fixed. Then 'barkai', the moonlight mistake, and the High Priest down to immersion."
         },
         lines: [
           { id: "yoma-028a-l01", kind: "gemara", he: "וַהֲרֵי אֵבָרִים וּפְדָרִים! סוֹף עֲבוֹדָה דִימָמָא הִיא.\nוַהֲרֵי תְּרוּמַת הַדֶּשֶׁן! תְּחִילַּת עֲבוֹדָה דִימָמָא\nהִיא, דְּאָמַר רַבִּי יוֹחָנָן: קִדֵּשׁ יָדָיו לִתְרוּמַת הַדֶּשֶׁן,\nלְמָחָר אֵינוֹ צָרִיךְ לְקַדֵּשׁ, שֶׁכְּבָר קִדֵּשׁ מִתְּחִלַּת\nעֲבוֹדָה. אֶלָּא קַשְׁיָא!",
@@ -68900,129 +69812,448 @@ const DAF_CONTENT = {
           {
             id: "yoma-028a-l01",
             type: "objection",
-            label: "Rava objects to revised R. Yochanan",
-            text: "Rava: if two-log placement is complete service and valid when done by a priest, it should also require its own lottery - but it does not. This is a contradiction.",
+            label: "Rabbi Zeira's objection, second version (continued from 27b)",
+            text: "The printed text goes on: 'But there are the limbs and fats!' They are the end of the daytime service. 'But there is the removal of the ashes!' It is the start of the daytime service, as Rabbi Yochanan said: one who sanctified his hands for the removal of the ashes need not sanctify the next day, since he sanctified at the start of the service. 'Rather, it is difficult.' Rashi: this exchange is not read here; it was repeated from Rabbi Zeira's first version, and the text reads only 'Is there a service that is followed by another service and is invalid for a non-priest? Rather, if it was stated...'.",
             sourceRefs: [
-              "Yoma.28a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l01",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l01",
+                vilnaLine: 5
+              }
             ]
           },
           {
-            id: "yoma-028a-l04",
-            type: "resolution",
-            label: "Rava's actual position",
-            text: "Rava clarifies: two-log placement IS complete service - a non-priest is punished and the service is invalidated. The lottery question is separately resolved.",
+            id: "yoma-028a-l05",
+            type: "statement",
+            label: "Rabbi Asi in the name of Rabbi Yochanan: the two logs",
+            text: "Rather, if it was stated, this is how it was stated: Rabbi Asi said in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable, since it is a complete service. Rashi: its arranging is finished.",
             sourceRefs: [
-              "Yoma.28a.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l05",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l05",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l05",
+                vilnaLine: 7
+              }
             ]
           },
           {
-            id: "yoma-028a-l19",
-            type: "premise",
-            label: "Mishna referenced to explain R. Yochanan's framing",
-            text: "The mishna mentions slaughter as its starting point simply because slaughter is the first temple task listed, not because it is the key contested service.",
+            id: "yoma-028a-l07",
+            type: "objection",
+            label: "Rava: then it should require a lottery",
+            text: "Rava objects: if so, it should require a lottery. The Gemara asks: and does it not require one? A baraita teaches that whoever won the removal of the ashes wins the arranging of the two logs.",
             sourceRefs: [
-              "Yoma.28a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l07",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l07",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l07",
+                vilnaLine: 9
+              }
             ]
           },
           {
-            id: "yoma-028a-l25",
-            type: "ruling",
-            label: "Mishna: Dawn check begins Yom Kippur",
-            text: "The appointed priest announces: go out and see if dawn has broken. Once confirmed, the Yom Kippur avodah begins.",
+            id: "yoma-028a-l10",
+            type: "answer",
+            label: "A lottery for it by itself; 'as we said'",
+            text: "This is what Rava means: they should hold a lottery for it by itself. The Gemara answers: as we said (כדאמרינן), without restating the reason here.",
             sourceRefs: [
-              "Yoma.28a.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l10",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l10",
+                vilnaLine: 11
+              }
+            ]
+          },
+          {
+            id: "yoma-028a-l11",
+            type: "challenge",
+            label: "Is that to say: lottery where a non-priest is liable?",
+            text: "Is that to say that a complete service for which a non-priest is liable to death requires a lottery, and one for which a non-priest is not liable to death does not? But there is slaughter! Slaughter is different, since it is the start of the daytime service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l11",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l11",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l11",
+                vilnaLine: 14
+              }
+            ]
+          },
+          {
+            id: "yoma-028a-l14",
+            type: "challenge",
+            label: "A second 'is that to say', which Rashi does not read",
+            text: "Is that to say that a complete service requires a lottery, and a service followed by another service does not? But there are the limbs and fats! They are the end of the daytime service. But there is the removal of the ashes? Because of the incident that occurred. Rashi: from 'is that to say that a complete service requires a lottery' through 'because of the incident that occurred' is not read.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l14",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l14",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l14",
+                vilnaLine: 17
+              }
+            ]
+          },
+          {
+            id: "yoma-028a-l18",
+            type: "proof",
+            label: "Mar Zutra, or Rav Ashi: we too learned it",
+            text: "Mar Zutra, and some say Rav Ashi: we too learned it, since the Mishnah has the appointed one say 'go out and see whether the time of slaughter has come' and does not teach the time of arranging the logs. Rashi: this supports Rabbi Yochanan, not Rav and Levi, who did not count it among the services for which a non-priest is liable because the arranging of the limbs follows it; the logs are a night service and finish the arranging of the pile, while the arranging of the limbs, a daytime service, begins another service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l18",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l18",
+                vilnaLine: 20
+              }
+            ]
+          },
+          {
+            id: "yoma-028a-l21",
+            type: "rejection",
+            label: "Rejected: the Mishnah teaches what has no remedy",
+            text: "The Gemara rejects the proof: the Mishnah teaches the one that has no remedy, and does not teach the one that has a remedy.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l21",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l21",
+                vilnaLine: 22
+              }
+            ]
+          },
+          {
+            id: "yoma-028a-l23",
+            type: "transition",
+            label: "The chapter BaRishonah ends",
+            text: "'We shall return to you, BaRishonah': the chapter ends and the Mishnah of the next chapter follows.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l23",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            id: "yoma-028a-l24",
+            type: "teaching",
+            label: "Mishnah: see whether the time of slaughter has come",
+            text: "The appointed one said to them: go out and see whether the time of slaughter has come. If it has come, the one who sees says 'barkai'. Matya ben Shmuel says: 'Has the whole face of the east lit up as far as Hebron?' and he says 'Yes.' Rashi: the appointed one is the segan; they look from the wall or the roof; the slaughter of the daily offering is invalid at night, 'on the day of your sacrifice'.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l24",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l24",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l24",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-028a-l28",
+            type: "narrative",
+            label: "Mishnah: why they needed it, the moonlight",
+            text: "Why did they need this? Because once the light of the moon rose, they thought the east had lit up, and they slaughtered the daily offering and took it out to the place of burning. Rashi: when they realized it had been slaughtered at night.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l24",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l24",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l24",
+                vilnaLine: 30
+              }
             ]
           },
           {
             id: "yoma-028a-l30",
-            type: "premise",
-            label: "First immersion: Hall of Parva",
-            text: "The High Priest is taken down to the Hall of Parva for his first immersion before beginning Yom Kippur service.",
+            type: "teaching",
+            label: "Mishnah: the High Priest to the house of immersion",
+            text: "They took the High Priest down to the house of immersion. This was the rule in the Temple: whoever covers his feet requires immersion, and whoever urinates requires sanctification of hands and feet. Rashi: covering the feet is relieving the greater need, as with Saul in the cave; the sanctification is from the basin; the taking down is explained in the Gemara.",
             sourceRefs: [
-              "Yoma.28a.11"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l30",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l30",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l30",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l30",
+                vilnaLine: 33
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "complete service (avodah temimah)",
-          "High Priest's Yom Kippur service",
-          "five immersions and ten sanctifications"
+          "Background from 27b: in a second version ('some say'), Rabbi Zeira objected: is there a service that is followed by another service and is invalid for a non-priest? This amud opens inside that version."
         ],
         misconceptions: [
           {
-            misconception: "The two-log placement can be done by a non-priest since it doesn't require a lottery.",
-            correction: "Rava establishes it IS complete priestly service for the death-penalty and validity rule, even though it does not require its own lottery."
+            misconception: "Rava rules that a non-priest who arranges the two logs is liable because it is a complete service.",
+            correction: "That is Rabbi Asi in the name of Rabbi Yochanan (lines 6 to 7). Rava only objects to it: if so, it should require a lottery."
           },
           {
-            misconception: "The Yom Kippur service can begin at any time of night.",
-            correction: "It requires dawn confirmation first - the appointed official sends priests to verify dawn has broken before the avodah begins."
+            misconception: "The two logs were arranged with no lottery at all.",
+            correction: "The baraita says whoever won the removal of the ashes wins the arranging of the two logs. The Gemara reads Rava as asking why there is no lottery for it by itself."
+          },
+          {
+            misconception: "Mar Zutra's proof from the Mishnah stands.",
+            correction: "The Gemara rejects it: the Mishnah teaches the one that has no remedy and does not teach the one that has a remedy."
+          },
+          {
+            misconception: "Matya ben Shmuel disputes whether the priests went out to look.",
+            correction: "He gives a different wording of the exchange: 'Has the whole face of the east lit up as far as Hebron?' and the answer 'Yes', instead of 'barkai'."
           }
         ],
         relatedSugyot: [
           {
             daf: "27b",
             sugyaId: "yoma-027b-s02"
-          },
-          {
-            daf: "31a",
-            sugyaId: "yoma-031a-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Dawn check - announcement - priests lead High Priest to Hall of Parva - first immersion",
-            type: "sequence",
-            label: "Yom Kippur service initiation"
+            item: "The Mishnah's sequence: the appointed one sends priests out; the one who sees says 'barkai' (or, per Matya ben Shmuel, 'Has the whole east lit up as far as Hebron?' 'Yes'); then they take the High Priest down to the house of immersion",
+            type: "sequence"
           },
           {
-            item: "The immersion chamber where the High Priest underwent his Yom Kippur immersions",
-            type: "place",
-            label: "Hall of Parva"
+            item: "The Temple rule: whoever covers his feet requires immersion; whoever urinates requires sanctification of hands and feet",
+            type: "contrast"
+          },
+          {
+            item: "The moonlight mistake: the moon's light rose, they thought the east had lit up, slaughtered the daily offering, and took it out to the place of burning",
+            type: "action"
           }
         ],
         quizSeeds: [
           {
-            question: "What is Rava's position on whether two-log placement counts as 'complete Temple service'?",
-            answer: "Rava holds that placing the two logs on the altar fire IS complete Temple service - a non-priest doing it is both punished and the service is invalidated."
+            question: "Who rules that a non-priest who arranged the two logs is liable, and what reason is given?",
+            answer: "Rabbi Asi in the name of Rabbi Yochanan: since it is a complete service. Rava does not rule this; he objects to it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l05",
+                vilnaLine: 6
+              }
+            ]
           },
           {
-            question: "What is the first step in the Yom Kippur morning service according to the Mishna?",
-            answer: "The appointed official sends priests out to check if dawn has broken. Only after dawn is confirmed does the Yom Kippur avodah begin."
+            question: "Rava objects that the two logs should then require a lottery. What baraita does the Gemara cite, and how does it then read Rava?",
+            answer: "Whoever won the removal of the ashes wins the arranging of the two logs. So Rava meant they should hold a lottery for it by itself; the Gemara answers 'as we said'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l07",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l10",
+                vilnaLine: 10
+              }
+            ]
+          },
+          {
+            question: "What did Mar Zutra (or Rav Ashi) bring from the Mishnah, and why did the Gemara reject it?",
+            answer: "The Mishnah asks whether the time of slaughter has come and does not mention the time of arranging the logs. Rejected: the Mishnah teaches the one that has no remedy, not the one that has a remedy.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l18",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028a-l21",
+                vilnaLine: 21
+              }
+            ]
+          },
+          {
+            question: "According to the Mishnah, why did they need to send someone out to see whether the time of slaughter had come?",
+            answer: "Once the light of the moon rose, they thought the east had lit up, slaughtered the daily offering, and took it out to the place of burning.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l24",
+                vilnaLine: 28
+              }
+            ]
+          },
+          {
+            question: "By the rule of the Temple in the Mishnah, what does one who covers his feet need, and what does one who urinates need?",
+            answer: "One who covers his feet requires immersion; one who urinates requires sanctification of hands and feet (Rashi: from the basin).",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l30",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-028a-l30",
+                vilnaLine: 33
+              }
+            ]
           }
         ],
-        finalRuling: "Two-log placement is complete priestly service. The Yom Kippur avodah begins at dawn with the High Priest's first immersion.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "wood arrangement",
-          "complete service",
-          "Rava",
-          "dawn check",
-          "first immersion",
-          "Yom Kippur",
-          "Hall of Parva",
-          "memune"
+          "two-logs",
+          "complete-service",
+          "non-priest",
+          "lottery",
+          "removal-of-ashes",
+          "slaughter",
+          "time-of-slaughter",
+          "high-priest",
+          "immersion",
+          "sanctification-of-hands-and-feet"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "שַׁחַר",
-        translit: "shachar",
-        en: "Dawn; the Yom Kippur avodah begins only after dawn is confirmed."
+        he: "עֲבוֹדָה תַּמָּה",
+        translit: "avodah tamah",
+        en: "A complete service. Rabbi Asi in the name of Rabbi Yochanan: a non-priest who arranged the two logs is liable, since it is a complete service; Rashi: its arranging is finished."
       },
       {
-        he: "לִשְׁכַּת בֵּית הַפַּרְוָה",
-        translit: "Lishkat Beit HaParva",
-        en: "Hall of Parva; the chamber containing the immersion pool used by the High Priest on Yom Kippur."
+        he: "שְׁנֵי גְּזִירֵי עֵצִים",
+        translit: "shenei gezirei etzim",
+        en: "The two logs. A baraita on this amud: whoever won the removal of the ashes also wins their arranging."
       },
       {
-        he: "מֶמֻנֶּה",
-        translit: "memune",
-        en: "Appointed official; the Temple superintendent who coordinated service timing."
+        he: "פַּיִיס",
+        translit: "payis",
+        en: "The lottery by which a task was won. Rava objects that the two logs should require one; the Gemara reads him as asking for one by itself."
+      },
+      {
+        he: "תְּרוּמַת הַדֶּשֶׁן",
+        translit: "terumat hadeshen",
+        en: "The removal of the ashes; whoever won it also won the arranging of the two logs (baraita)."
+      },
+      {
+        he: "תַּקַּנְתָּא",
+        translit: "takanta",
+        en: "A remedy. The Gemara rejects Mar Zutra's proof: the Mishnah teaches the act that has no remedy and not the one that has a remedy."
+      },
+      {
+        he: "הַמְמוּנֶּה",
+        translit: "hamemuneh",
+        en: "The appointed one who sends the priests out to look; Rashi: he is the segan."
+      },
+      {
+        he: "בַּרְקַאי",
+        translit: "barkai",
+        en: "What the one who sees says when the time for slaughter has come; Rashi: a word for brightness, as in Ezekiel 21 and Psalms 77."
+      },
+      {
+        he: "בֵּית הַטְּבִילָה",
+        translit: "beit hatevilah",
+        en: "The house of immersion, where they took the High Priest down."
+      },
+      {
+        he: "הַמֵּיסֵךְ אֶת רַגְלָיו",
+        translit: "hameisech et raglav",
+        en: "One who covers his feet; Rashi: relieving the greater need, as with Saul in I Samuel 24. The Mishnah: he requires immersion."
+      },
+      {
+        he: "קִידּוּשׁ יָדַיִם וְרַגְלַיִם",
+        translit: "kiddush yadayim veraglayim",
+        en: "Sanctification of hands and feet; Rashi: from the basin. The Mishnah requires it of whoever urinates."
       }
     ],
     rashiLines: [
@@ -69667,7 +70898,7 @@ const DAF_CONTENT = {
   "28b": {
     canonicalRef: "Yoma 28b",
     daf: "28b",
-    summary: "A dispute about the exact Hebrew formula priests used when announcing dawn. An extended discussion about the time of the afternoon prayer (mincha) includes traditions about the Patriarchs: Abraham observed mincha at the blackening of walls; Rav Yosef and Rava debate whether pre-Sinai conduct can establish law. Abraham is said to have observed the entire Torah, including the eruv tavshilin. The page also addresses the confusion incident: a cloudy day was mistaken for dawn, causing premature slaughter of the tamid.",
+    summary: "A baraita gives five versions of the words said at first light: R. Yishmael 'barak barkai', R. Akiva 'alah barkai' (Rashi: it shone more than a flash), Nachuma ben Apakshiyon 'even barkai in Hebron', Matya ben Shmuel, the one appointed over the lotteries, 'the face of the whole east is lit up as far as Hebron', and R. Yehuda ben Beteira, who adds 'and all the people went out, each to his work'. The Gemara asks that by then it is already well light, and answers that he means going out to hire workers. Rav Safra says Abraham's prayer is from when the walls blacken. Rav Yosef asks whether we should learn from Abraham; Rava answers that a tanna did, from 'Abraham rose early in the morning', and then says Rav Yosef's real difficulty is the mishna that on an erev Pesach that falls on erev Shabbat the tamid is slaughtered at six and a half hours. The Gemara answers three ways: the Temple walls are not precisely aligned, Abraham had great astronomy in his heart, or Abraham was an elder who sat in yeshiva; R. Chama b. R. Chanina says yeshiva never left our fathers, and verses are given for Egypt, the desert, Abraham, Isaac, Jacob and Eliezer, with R. Elazar's two readings about Eliezer. Rav says Abraham kept the whole Torah; Rav Shimi bar Chiya proposes only the seven mitzvot, and Rav answers from 'My commandments and My teachings'; Rav, or Rav Ashi, says he kept even eruv tavshilin, since 'My teachings' means the Written and the Oral Torah. On Matya ben Shmuel's 'and he says yes', the Gemara asks who says yes and gives two arrangements of the one on the roof and the one on the ground, without choosing. Asked whether moonlight and sunlight can be confused, given Rebbi's baraita that the moon's column rises like a staff while the sun's spreads, the school of R. Yishmael answers that it was a cloudy day. Rav Pappa infers that a cloudy day is entirely sun, with two practical results (spreading hides, and Rava's rule that a woman may not knead in the sun or with sun-heated water), and Rav Nachman's sayings on the sun's haze and glare close the amud, whose text runs on to the next amud.",
     sugyot: [
       {
         id: "yoma-028b-s01",
@@ -69678,24 +70909,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-028b-l01",
           endLineId: "yoma-028b-l07",
           startVilnaLine: 1,
-          endVilnaLine: 7
+          endVilnaLine: 8
         },
         display: {
-          title: "Two dawn formulas, one threshold: the Gemara weighs which wording the Mishna intends",
-          whats: "A dispute about the exact Hebrew formula priests used to announce that dawn had broken - 'Is the entire sky illuminated?' vs 'Has the morning star risen?'",
-          hint: "The formula mattered practically: the wrong dawn call could trigger a premature tamid slaughter."
+          title: "Five versions of the dawn saying, and R. Yehuda ben Beteira's workers",
+          whats: "A baraita gives five versions of what is said at first light. R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai' (Rashi: it shone more than a flash). Nachuma ben Apakshiyon: 'even barkai in Hebron'. Matya ben Shmuel, the one appointed over the lotteries: 'the face of the whole east is lit up as far as Hebron'. R. Yehuda ben Beteira: 'the face of the whole east is lit up as far as Hebron, and all the people went out, each to his work'. The Gemara objects that if people have gone out to work it is already very light, and answers that it means going out to hire workers (Rashi: the employer, who rises especially early to find workers).",
+          hint: "If all the people have already gone out to work, has it not grown far too light for R. Yehuda ben Beteira's saying to mark first light?"
         },
         learning: {
-          learnerQuestion: "Why does the Gemara care about the exact wording of the dawn announcement - does it really matter whether the formula asks about the morning star or about the illuminated sky?",
-          coreTension: "A baraita preserves two different formulas for the same dawn announcement, asking either about the appearance of the morning star or about the illumination of the entire eastern sky, and the Gemara needs to work out which formula the Mishna actually intends, since the wording is not ceremonial language but the trigger for permitting the tamid's slaughter.",
-          coreMove: "The Gemara examines the Mishna's own language about the eastern sky to see which version of the baraita's formula it presupposes, weighing the implications of the morning-star wording against the illuminated-sky wording.",
+          learnerQuestion: "What words did each tanna of the baraita give for the saying at first light, and how can R. Yehuda ben Beteira add that the people had gone out to work?",
+          coreTension: "R. Yehuda ben Beteira's version adds 'and all the people went out, each to his work', but by the time people go out to work it is already very light (נגה ליה טובא).",
+          coreMove: "The baraita lists five versions in turn: R. Yishmael 'barak barkai'; R. Akiva 'alah barkai', which Rashi explains as shining more than a flash; Nachuma ben Apakshiyon 'even barkai in Hebron'; Matya ben Shmuel, the one appointed over the lotteries, 'the face of the whole east is lit up as far as Hebron'; R. Yehuda ben Beteira the same words with 'and all the people went out, each to his work'. The Gemara asks that if so it is already very light, and answers: 'to hire workers' is what we mean. Rashi: 'they went out each to his work' does not refer to the workers but to the employer, who rises especially early to find workers to hire.",
           takeaway: {
             type: "conceptual",
-            text: "A textual variant in a Temple formula is not pedantry - because the formula functioned as the legal trigger for the tamid's slaughter, even a small wording difference carried direct halachic stakes."
+            text: "R. Yehuda ben Beteira's 'all the people went out, each to his work' is read as going out to hire workers (Rashi: the employer, who rises especially early), so his words still describe first light."
           },
-          ahaMoment: "The exact wording mattered because the dawn formula was not ceremonial language - it was the legal trigger for permitting the tamid's slaughter, so even a word's difference carried real practical stakes.",
-          learningBlocker: "The baraita's two formulas are never fully reconciled within the sugya - the Gemara analyzes which wording the Mishna implies but does not issue a final ruling on which formula was actually used in the Temple.",
-          memoryAnchor: "Two formulas, one threshold: 'has the star risen' or 'is the sky lit' - both aim at the same legal moment, confirmed dawn."
+          ahaMoment: "On Rashi's reading 'each to his work' speaks of the employers, not the workers: the ones who go out early are those looking for workers to hire.",
+          learningBlocker: "Learners expect the Gemara to decide which of the five versions is right. On these lines it decides nothing about that; its only question is how R. Yehuda ben Beteira's addition fits first light.",
+          memoryAnchor: "Flashed, rose, even in Hebron, the whole east to Hebron, and the people went out: to hire workers."
         },
         lines: [
           { id: "yoma-028b-l01", kind: "gemara", he: "גְּמָ׳ תַּנְיָא, רַבִּי יִשְׁמָעֵאל אוֹמֵר: ״בָּרַק בַּרְקַאי״. רַבִּי עֲקִיבָא\nאוֹמֵר: ״עָלָה בַּרְקַאי״. נְחוּמָא בֶּן אַפְקַשְׁיוֹן אוֹמֵר:\n״אַף בַּרְקַאי בְּחֶבְרוֹן״. מַתְיָא בֶּן שְׁמוּאֵל (אוֹמֵר):\nהַמְמוּנֶּה עַל הַפְּיָיסוֹת אוֹמֵר: ״הֵאִיר פְּנֵי כׇּל\nהַמִּזְרָח עַד שֶׁבְּחֶבְרוֹן״. רַבִּי יְהוּדָה בֶּן בְּתֵירָא\nאוֹמֵר: ״הֵאִיר פְּנֵי כׇּל הַמִּזְרָח עַד בְּחֶבְרוֹן, וְיָצְאוּ\nכׇּל הָעָם אִישׁ אִישׁ לִמְלַאכְתּוֹ״.",
@@ -69708,68 +70939,111 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-028b-l01",
-            type: "question",
-            label: "Dawn formula dispute",
-            text: "A baraita records a dispute about whether the dawn announcement asked about the morning star or the illumination of the eastern sky.",
+            type: "dispute",
+            label: "A baraita: five versions of the dawn saying",
+            text: "R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai' (Rashi: it shone more than a flash). Nachuma ben Apakshiyon: 'even barkai in Hebron'. Matya ben Shmuel, the one appointed over the lotteries (the print brackets the first 'says'): 'the face of the whole east is lit up as far as Hebron'. R. Yehuda ben Beteira: 'the face of the whole east is lit up as far as Hebron, and all the people went out, each to his work'.",
             sourceRefs: [
-              "Yoma.28b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 5
+              }
             ]
           },
           {
-            id: "yoma-028b-l04",
-            type: "proof",
-            label: "Inference from the mishna's formula",
-            text: "The Gemara analyzes which formula is correct based on the subsequent mishna's language about the eastern sky.",
+            id: "yoma-028b-l07",
+            type: "question",
+            label: "If so, it is already very light: to hire workers",
+            text: "The Gemara asks of R. Yehuda ben Beteira's addition: if so, it has grown very light. It answers: 'to hire workers' is what we mean. Rashi: the words refer not to the workers but to the employer, who rises especially early to find workers to hire.",
             sourceRefs: [
-              "Yoma.28b.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l07",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l07",
+                vilnaLine: 8
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid morning timing",
-          "dawn (shachar)",
-          "Hebron visibility"
+          "Background from the mishna at the foot of 28a: the appointee told them to go out and see whether the time for slaughtering had come; if it had, the one who saw said 'barkai'; Matya ben Shmuel says 'the face of the whole east is lit up as far as Hebron', and he says 'yes'. The mishna explains why this was needed: once the light of the moon rose, they thought the east was lit, slaughtered the tamid and took it out to the place of burning."
         ],
         misconceptions: [
           {
-            misconception: "The dawn announcement was purely ceremonial.",
-            correction: "It had direct halachic significance for when the tamid service could begin."
+            misconception: "The baraita gives two competing formulas for the dawn saying.",
+            correction: "It gives five versions, from R. Yishmael, R. Akiva, Nachuma ben Apakshiyon, Matya ben Shmuel and R. Yehuda ben Beteira."
+          },
+          {
+            misconception: "In R. Yehuda ben Beteira's version, 'all the people went out to work' means the workers themselves had already started work.",
+            correction: "The Gemara answers that it means going out to hire workers; Rashi says it refers to the employer, who rises especially early to find workers to hire."
           }
         ],
         relatedSugyot: [
           {
             daf: "28b",
             sugyaId: "yoma-028b-s03"
-          },
-          {
-            daf: "28b",
-            sugyaId: "yoma-028b-s04"
           }
         ],
         visualizableElements: [
           {
-            item: "Formula A: morning star over Hebron. Formula B: entire eastern sky illuminated.",
-            type: "contrast",
-            label: "Two dawn formulas"
+            item: "Five versions in the baraita, each with its tanna: barak barkai (R. Yishmael); alah barkai (R. Akiva); even barkai in Hebron (Nachuma ben Apakshiyon); the whole east lit up as far as Hebron (Matya ben Shmuel); the same, and the people went out to work (R. Yehuda ben Beteira)",
+            type: "list"
           }
         ],
         quizSeeds: [
           {
-            question: "What were the two competing formulas for the dawn announcement in the Temple?",
-            answer: "One asked whether the morning star (Hagever) had appeared over Hebron; the other asked whether the entire eastern sky was illuminated."
+            question: "Which tanna in the baraita adds 'and all the people went out, each to his work', and how does the Gemara answer the objection that by then it is already very light?",
+            answer: "R. Yehuda ben Beteira. The Gemara answers that it means going out to hire workers; Rashi: the employer, who rises especially early to find workers.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l07",
+                vilnaLine: 8
+              }
+            ]
+          },
+          {
+            question: "How does Rashi explain R. Akiva's 'alah barkai'?",
+            answer: "It shone more than a flash (האיר יותר מברק).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l01",
+                vilnaLine: 2
+              }
+            ]
           }
         ],
-        finalRuling: "The exact formula remains a dispute; the practical threshold is confirmed dawn before the tamid may be slaughtered.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "dawn announcement",
-          "Temple timing",
-          "morning star",
-          "eastern sky",
-          "tamid start time"
+          "dawn",
+          "barkai",
+          "hebron",
+          "matya-ben-shmuel",
+          "hiring-workers"
         ],
         review: "reviewed"
       },
@@ -69782,25 +71056,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-028b-l08",
           endLineId: "yoma-028b-l36",
           startVilnaLine: 8,
-          endVilnaLine: 36
+          endVilnaLine: 37
         },
         display: {
-          title: "Real but not a source: Abraham's mincha and the limits of pre-Sinai precedent",
-          whats: "Rav Safra says the afternoon prayer time derives from Abraham observing when walls begin to darken. Rav Yosef challenges: can we derive law from pre-Sinai Patriarchal practice? Rava clarifies. The Gemara then affirms that Abraham observed the entire Torah including eruv tavshilin.",
-          hint: "Abraham's observance of all Torah commandments before they were given is derived from 'because Abraham obeyed My voice and kept My charge, commandments, statutes and laws' (Genesis 26:5)."
+          title: "Abraham's prayer when the walls blacken: learning from Abraham, the tamid at six and a half, and Abraham's Torah",
+          whats: "Rav Safra: Abraham's prayer is from when the walls blacken. Rav Yosef: shall we arise and learn from Abraham? Rava: a tanna learned from Abraham, that the zealous come early to circumcision, from 'Abraham rose early in the morning'. Rather, Rava says, Rav Yosef's difficulty is the mishna that on an erev Pesach falling on erev Shabbat the tamid is slaughtered at six and a half hours: why not from when the walls blacken? The Gemara answers three ways: the Temple walls are not precisely aligned, Abraham had great astronomy in his heart, or Abraham was an elder who sat in yeshiva, and R. Chama b. R. Chanina's teaching that yeshiva never left our fathers follows with its verses. Rav says Abraham kept the whole Torah, against Rav Shimi bar Chiya's 'seven mitzvot'; Rav, or Rav Ashi, says he kept even eruv tavshilin.",
+          hint: "If Abraham's prayer began when the walls blackened, why does the mishna have the tamid slaughtered only at six and a half hours on an erev Pesach that falls on erev Shabbat?"
         },
         learning: {
-          learnerQuestion: "If Abraham really did pray mincha when the walls began to blacken, why can't his practice simply be cited as the halachic source for when the afternoon prayer begins?",
-          coreTension: "Rav Safra wants to fix the time of mincha by pointing to how Abraham himself prayed it, but Rav Yosef objects that Abraham's conduct predates the Torah's revelation at Sinai, so even if Abraham really did pray at that time, his personal practice cannot simply be imported as binding halachic precedent.",
-          coreMove: "Rava clarifies the actual shape of Rav Yosef's objection: it was never a denial that Abraham observed mincha as described, only a methodological point that pre-Sinai conduct cannot serve as a halachic source the way post-Sinai law can. The Gemara then goes further, citing Rav's teaching that Abraham in fact observed the entire Torah voluntarily, deriving from the stacked language of Genesis 26:5, 'kept My charge, commandments, statutes, and laws,' that he kept every category of mitzvah, down to the rabbinic enactment of eruv tavshilin.",
-          resolution: "Rav Yosef's objection turns out to be methodological rather than factual: Abraham's mincha practice and his observance of the whole Torah are accepted as historically real, but pre-Sinai conduct cannot by itself function as a binding halachic source - it instead testifies to the Torah's eternal character, which Abraham apprehended and kept voluntarily before it was formally given.",
+          learnerQuestion: "Rav Safra says Abraham prayed from when the walls blacken; what is Rav Yosef's difficulty with that, and how does the Gemara answer it?",
+          coreTension: "The mishna has the tamid slaughtered at six and a half hours on an erev Pesach that falls on erev Shabbat, when Rashi says it had to be hastened as much as possible; if the walls already blacken at the start of the seventh hour (Rashi), why not slaughter it then?",
+          coreMove: "Rav Yosef asks whether we should learn from Abraham (Rashi: you come to teach us to be as zealous as Abraham?). Rava first answers that a tanna did learn from Abraham: the whole eighth day is fit for circumcision, but the zealous come early to mitzvot, as it says 'Abraham rose early in the morning and saddled'. Rava then restates the difficulty from the erev Pesach mishna. The Gemara asks what the difficulty is and answers three ways: the Temple walls blacken only at six and a half because they are not precisely aligned (Rashi: the wall was broad below and narrowed going up); Abraham is different, since great astronomy was in his heart; or Abraham was an elder sitting in yeshiva, as R. Chama b. R. Chanina said that yeshiva never left our fathers, with verses for Egypt, the desert, Abraham, Isaac, Jacob and Eliezer, and R. Elazar's readings that Eliezer ruled over and drew from his master's Torah. Rav adds that Abraham kept the whole Torah, from 'because Abraham listened to My voice'; and Rav, or Rav Ashi, that he kept even eruv tavshilin, from 'My teachings' as the Written and the Oral Torah.",
+          resolution: "Rava does not let the objection stand as a question about learning from Abraham, since a tanna learned from him; he recasts it as the timing of the tamid. The Gemara answers that difficulty three ways, the first introduced with 'perhaps' and the other two with 'or else', without choosing among them.",
           takeaway: {
-            type: "legal_principle",
-            text: "A historical fact, that Abraham really did this, and a halachic source, that this fact can ground a binding ruling, are two different things - pre-Sinai practice can be true and instructive without being citable as halachic precedent."
+            type: "conceptual",
+            text: "Rava points out that a tanna learned from Abraham's rising early that the zealous come early to circumcision. The tamid at six and a half hours is squared with Abraham's prayer when the walls blacken in three ways: the Temple walls, Abraham's astronomy, or Abraham as an elder in yeshiva."
           },
-          ahaMoment: "Abraham's Torah observance is not framed as miraculous prophecy but as the natural conduct of someone whose moral and spiritual perception aligned with divine will even before that will was formally legislated, and yet that very alignment still cannot substitute for a post-Sinai textual source.",
-          learningBlocker: "The sugya does not explain why the Torah needed formal revelation at Sinai at all if Abraham could already perceive and keep its entirety voluntarily - what exactly changed at Sinai beyond turning voluntary observance into binding law is left unaddressed.",
-          memoryAnchor: "Abraham kept the whole Torah by intuition, including the later rabbinic eruv tavshilin - but intuition, however accurate, is not the same as a halachic source."
+          ahaMoment: "After Rava's first answer the question is no longer whether one may learn from Abraham but why the tamid waits until six and a half; the Gemara answers by pointing either to the Temple walls or to what was special about Abraham.",
+          learningBlocker: "Learners take Rav Yosef's question as the conclusion that Abraham's conduct is no source. Rava shows that a tanna learned from Abraham and recasts the difficulty as the timing of the tamid, which the Gemara then answers.",
+          memoryAnchor: "Walls blacken, Abraham prays; the zealous come early; the tamid waits for six and a half: walls not quite aligned, star wisdom, or the elder in yeshiva."
         },
         lines: [
           { id: "yoma-028b-l08", kind: "gemara", he: "אָמַר רַב\nסָפְרָא: צְלוֹתֵיהּ דְּאַבְרָהָם, מִכִּי מַשְׁחֲרִי\nכּוּתְלֵי.",
@@ -69831,120 +71105,320 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-028b-l08",
-            type: "claim",
-            label: "Rav Safra: mincha time from Abraham",
-            text: "Rav Safra: the afternoon prayer time begins when walls begin to blacken with shade - derived from Abraham's practice.",
+            type: "teaching",
+            label: "Rav Safra: Abraham's prayer from when the walls blacken",
+            text: "Rav Safra: Abraham's prayer is from when the walls blacken. Rashi: his 'erev' prayer; at the start of the seventh hour the sun stands overhead, the top edge of the wall shades its face, and from then the shadows of evening lean.",
             sourceRefs: [
-              "Yoma.28b.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l08",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l08",
+                vilnaLine: 9
+              }
             ]
           },
           {
-            id: "yoma-028b-l12",
+            id: "yoma-028b-l10",
             type: "objection",
-            label: "Rav Yosef: pre-Sinai practice is not a legal source",
-            text: "Rav Yosef: Abraham lived before the Torah was given - his practice cannot establish halachic rulings.",
+            label: "Rav Yosef: shall we learn from Abraham?",
+            text: "Rav Yosef: shall we arise and learn from Abraham? Rashi: you come to teach us to be as zealous as Abraham?",
             sourceRefs: [
-              "Yoma.28b.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 10
+              }
             ]
           },
           {
-            id: "yoma-028b-l14",
-            type: "resolution",
-            label: "Rava: Yosef's point is methodological, not factual",
-            text: "Rava clarifies: Rav Yosef didn't deny that Abraham prayed mincha, only that deriving halacha from his pre-Sinai conduct is invalid methodology.",
+            id: "yoma-028b-l11",
+            type: "refutation",
+            label: "Rava: a tanna learned from Abraham",
+            text: "Rava: the tanna learned from Abraham, and we do not? A baraita reads 'and on the eighth day the flesh of his foreskin shall be circumcised' as teaching that the whole day is fit for circumcision, but the zealous come early to mitzvot, as it says 'And Abraham rose early in the morning and saddled'.",
             sourceRefs: [
-              "Yoma.28b.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 15
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l16",
+            type: "objection",
+            label: "Rava: Rav Yosef's real difficulty, the tamid at six and a half",
+            text: "Rather, Rava says, this is Rav Yosef's difficulty: a mishna teaches that when erev Pesach falls on erev Shabbat it is slaughtered at six and a half and offered at seven and a half; let it be slaughtered from when the walls blacken. Rashi: the afternoon tamid had to be hastened as much as possible, since the Pesach offerings were slaughtered after it and had to be roasted while it was still day; the walls blacken from the start of the seventh hour.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l16",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l16",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l16",
+                vilnaLine: 19
+              }
             ]
           },
           {
             id: "yoma-028b-l19",
-            type: "claim",
-            label: "Egypt had Torah academies",
-            text: "Even in Egypt, Jewish elders maintained Torah learning - supported by 'Go and gather the elders of Israel' (Exodus 3).",
+            type: "answer",
+            label: "First answer: the Temple walls are not precisely aligned",
+            text: "The Gemara: what is the difficulty? Perhaps the walls of the Temple blacken only at six and a half because they are not precisely aligned. Rashi: they were not exactly upright; the wall was broad below and narrowed going up, so its top edge did not shade its face until the sun moved west.",
             sourceRefs: [
-              "Yoma.28b.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 20
+              }
             ]
           },
           {
-            id: "yoma-028b-l24",
-            type: "proof",
-            label: "Rav: Abraham kept entire Torah",
-            text: "Rav: Abraham observed the entire Torah, as derived from Genesis 26:5 - 'because Abraham obeyed My voice, kept My charge, commandments, statutes and laws.'",
+            id: "yoma-028b-l21",
+            type: "answer",
+            label: "Second answer: Abraham's great astronomy",
+            text: "Or else: Abraham is different, since great astronomy was in his heart. Rashi: expertise in the paths of the constellations and the beginnings of the hours, citing Bava Batra 16b.",
             sourceRefs: [
-              "Yoma.28b.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 22
+              }
             ]
           },
           {
-            id: "yoma-028b-l28",
-            type: "proof",
-            label: "Abraham even kept eruv tavshilin",
-            text: "The multiple terms ('charge, commandments, statutes, laws') in the verse teach that Abraham observed even rabbinic enactments like eruv tavshilin.",
+            id: "yoma-028b-l23",
+            type: "answer",
+            label: "Third answer: Abraham was an elder sitting in yeshiva",
+            text: "Or else: because he was an elder who sat in yeshiva. As R. Chama b. R. Chanina said: from the days of our fathers, yeshiva never left them.",
             sourceRefs: [
-              "Yoma.28b.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 24
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l25",
+            type: "proof",
+            label: "Verses: Egypt, the desert, Abraham, Isaac, Jacob",
+            text: "In Egypt there was a yeshiva with them: 'Go and gather the elders of Israel'. In the desert: 'Gather to Me seventy men of the elders of Israel'. Abraham: 'And Abraham was old, come in days'. Isaac: 'And it was when Isaac was old'. Jacob: 'And the eyes of Israel were heavy with age'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l25",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l25",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l25",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l25",
+                vilnaLine: 31
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l32",
+            type: "proof",
+            label: "Eliezer, and R. Elazar's two readings",
+            text: "Eliezer, Abraham's servant, was an elder who sat in yeshiva: 'Abraham said to his servant, the elder of his house, who ruled over all that he had'. R. Elazar: he ruled over his master's Torah. 'He is Dammesek Eliezer': R. Elazar: he draws and gives drink from his master's Torah to others (Rashi: Dammesek read as an acronym of these words).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l32",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l32",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l32",
+                vilnaLine: 34
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l34",
+            type: "teaching",
+            label: "Rav: Abraham kept the whole Torah; Rav Shimi bar Chiya's challenge",
+            text: "Rav: Abraham our father kept the whole Torah, as it says 'because Abraham listened to My voice etc.'. Rav Shimi bar Chiya to Rav: say the seven mitzvot (Rashi: those commanded to all the descendants of Noah)! There is also circumcision. Then say the seven mitzvot and circumcision! Rav answered him: if so, why do I need 'My commandments and My teachings'?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l34",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l34",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l34",
+                vilnaLine: 36
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l36",
+            type: "teaching",
+            label: "Rav, or Rav Ashi: even eruv tavshilin",
+            text: "Rav (the name is bracketed in the print), and some say Rav Ashi: Abraham our father kept even eruv tavshilin, as it says 'My teachings' (plural): one the Written Torah and one the Oral Torah. Rashi: eruv tavshilin is not a law given to Moses at Sinai but an enactment the Sages were yet to institute.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l36",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l36",
+                vilnaLine: 37
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "mincha time",
-          "eruv tavshilin",
-          "Genesis 26:5"
+          "Rashi's explanation of 'from when the walls blacken': at the start of the seventh hour the sun stands overhead and the wall begins to darken, the time from which the shadows of evening lean.",
+          "The term 'erev' in Rashi here: the time after the sun begins to decline, called 'bein ha'arbayim' when the afternoon tamid is offered."
         ],
         misconceptions: [
           {
-            misconception: "Abraham's Torah observance is merely legendary.",
-            correction: "The Gemara derives it from the specific stacked Hebrew vocabulary in Genesis 26:5 - 'charge, commandments, statutes, and laws.'"
+            misconception: "The sugya concludes that Abraham's conduct cannot serve as a source for law.",
+            correction: "Rava answers that a tanna did learn from Abraham (the zealous come early to circumcision, from 'Abraham rose early in the morning'), and recasts Rav Yosef's difficulty as the tamid's time, which the Gemara answers three ways."
           },
           {
-            misconception: "The Torah was entirely unknown before Sinai.",
-            correction: "The sugya describes Abraham voluntarily observing the entire Torah, including a later rabbinic enactment, through his own spiritual perception before Sinai."
+            misconception: "Eruv tavshilin is derived from the list of terms 'My charge, My commandments, My statutes'.",
+            correction: "Rav, or Rav Ashi, derives it from the plural 'My teachings' (תורותי): one Written Torah and one Oral Torah."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "28b",
-            sugyaId: "yoma-028b-s01"
-          },
-          {
-            daf: "28b",
-            sugyaId: "yoma-028b-s04"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Pre-Sinai: Abraham voluntarily keeps all Torah categories",
-            type: "timeline",
-            label: "Abraham's Torah observance timeline"
+            item: "A wall at midday: the sun overhead, the top edge of the wall shading its face (Rashi); the Temple wall broad below and narrowing upward, so the shade comes later",
+            type: "diagram"
           },
           {
-            item: "'Kept My charge (mishmarti), commandments (mitzvotai), statutes (chukotai), and laws (torotai)' - each term mapping to a Torah category",
-            type: "text",
-            label: "Genesis 26:5 proof-text"
+            item: "Three answers to the tamid at six and a half: the Temple walls are not aligned; Abraham's astronomy; Abraham an elder in yeshiva",
+            type: "list"
+          },
+          {
+            item: "Yeshiva never left our fathers: Egypt, the desert, Abraham, Isaac, Jacob, Eliezer, each with its verse",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What biblical verse does Rav use to prove that Abraham observed the entire Torah?",
-            answer: "Genesis 26:5: 'because Abraham obeyed My voice and kept My charge, My commandments, My statutes, and My laws' - the multiple terms correspond to different categories of Torah observance."
+            question: "How does Rava first answer Rav Yosef's 'shall we arise and learn from Abraham?'",
+            answer: "A tanna learned from Abraham: the whole eighth day is fit for circumcision, but the zealous come early to mitzvot, as it says 'Abraham rose early in the morning and saddled'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l10",
+                vilnaLine: 15
+              }
+            ]
           },
           {
-            question: "What was Rav Yosef's objection to deriving the mincha time from Abraham?",
-            answer: "Abraham lived before the Torah was given at Sinai - his personal practice cannot serve as a halachic source, even if he did observe these things."
+            question: "What three answers does the Gemara give to the difficulty from the tamid slaughtered at six and a half hours?",
+            answer: "The Temple walls are not precisely aligned, so they blacken only at six and a half; Abraham is different, since great astronomy was in his heart; or Abraham was an elder who sat in yeshiva.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l19",
+                vilnaLine: 23
+              }
+            ]
+          },
+          {
+            question: "From which word does Rav, or Rav Ashi, learn that Abraham kept even eruv tavshilin?",
+            answer: "From 'My teachings' (תורותי): one the Written Torah and one the Oral Torah.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l36",
+                vilnaLine: 37
+              }
+            ]
           }
         ],
-        finalRuling: "Abraham observed the entire Torah voluntarily. His practice cannot be used as a direct halachic source (post-Sinai standards apply), but it demonstrates the Torah's eternal character.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "mincha prayer time",
-          "Abraham",
-          "pre-Sinai Torah",
-          "eruv tavshilin",
-          "Rav Yosef",
-          "Rava",
-          "Patriarchs and Torah",
-          "walls blackening"
+          "abraham",
+          "prayer-time",
+          "walls-blacken",
+          "zealous-come-early",
+          "tamid-erev-pesach",
+          "yeshiva",
+          "eruv-tavshilin"
         ],
         review: "reviewed"
       },
@@ -69957,25 +71431,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-028b-l37",
           endLineId: "yoma-028b-l41",
           startVilnaLine: 37,
-          endVilnaLine: 41
+          endVilnaLine: 42
         },
         display: {
-          title: "Ask from the ground, confirm from above: who actually stood where for the dawn question",
-          whats: "Matya ben Shmuel's mishna question: 'Is the entire eastern sky illuminated as far as Hebron?' The Gemara asks who posed this question - someone on the ground or someone elevated.",
-          hint: "The questioner's position mattered: someone on the ground couldn't see as far as someone elevated, affecting the reliability of the dawn announcement."
+          title: "Who says 'yes'? The one on the roof and the one on the ground",
+          whats: "On the quoted words 'Matya ben Shmuel says etc., and he says yes', the Gemara asks who says 'yes'. If the one standing on the roof, he would dream and interpret himself (Rashi: he asks and he answers). If the one standing on the ground, how would he know? Two answers, both left open: the one on the roof said 'the whole east is lit up', the one on the ground asked 'as far as Hebron?', and the one on the roof said 'yes'; or the one on the ground asked 'is the whole east lit up?', the one on the roof said 'as far as Hebron' and the one on the ground said 'yes' (Rashi: this is what I am asking).",
+          hint: "If the one on the roof both asks and answers, and the one on the ground cannot see, who can say 'yes' in Matya ben Shmuel's version?"
         },
         learning: {
-          learnerQuestion: "Why does it matter whether the person who announced 'has the entire eastern sky lit up' was standing on the ground or in an elevated position?",
-          coreTension: "The Mishna simply records the question-and-answer formula Matya ben Shmuel used to confirm dawn, but the Gemara notices that the reliability of that confirmation depends on where the observer was standing - someone on the ground cannot see as far toward the horizon as someone elevated, so the formula's wording alone does not settle who could actually verify it.",
-          coreMove: "The Gemara works out two possible arrangements: either the person on the ground poses the question while an elevated observer who can see farther answers it, or the reverse. Settling on the version where the ground-level person asks and the elevated person confirms preserves the formula's reliability, since only the elevated vantage point can genuinely see as far as Hebron.",
-          resolution: "The Gemara settles on the arrangement where the person on the ground asks the question and the elevated observer answers, since only the elevated vantage point can reliably confirm illumination as far as Hebron.",
+          learnerQuestion: "In Matya ben Shmuel's version, who is it that says 'yes'?",
+          coreTension: "The one on the roof cannot both ask and answer ('he dreams and he interprets'), and the one on the ground has no way to know ('from where does he know?').",
+          coreMove: "The Gemara divides the words between the two. Either the one on the roof said 'the whole east is lit up', the one on the ground asked 'as far as Hebron?' (Rashi: a question), and the one on the roof said 'yes'; or the one on the ground asked 'is the whole east lit up?' (Rashi: phrased as a question), the one on the roof said 'as far as Hebron' (Rashi: it has lit up as far as Hebron), and the one on the ground said 'yes' (Rashi: this is what I am asking).",
+          resolution: "Both arrangements are given with 'if you wish, say'; the Gemara does not choose between them.",
           takeaway: {
             type: "conceptual",
-            text: "A ritual question-and-answer formula is only as reliable as the physical vantage point of whoever is answering it - the Gemara reads the Mishna's wording in light of who could plausibly see what."
+            text: "Matya ben Shmuel's saying is read as a two-person exchange: either the one on the roof answers 'yes' to the question of the one on the ground, or the one on the ground says 'yes' to confirm what he was asking."
           },
-          ahaMoment: "The same words 'has it lit up' carry different evidentiary weight depending on who is speaking them - the Gemara is reconstructing who stood where to make the formula meaningful, not debating its wording.",
-          learningBlocker: "The sugya does not explain why a single fixed elevated lookout point was not used for both asking and answering - it accepts a split arrangement, one on the ground and one elevated, without addressing why that division was necessary in the first place.",
-          memoryAnchor: "Ask from the ground, confirm from above: the elevated observer is the one who can actually see as far as Hebron."
+          ahaMoment: "In the second arrangement 'yes' comes from the one on the ground, who cannot see: on Rashi's reading he only confirms that 'as far as Hebron' is what he was asking.",
+          learningBlocker: "Learners assume the Gemara settles on one arrangement. It offers two, each introduced by 'if you wish, say'.",
+          memoryAnchor: "Roof states, ground asks 'Hebron?', roof says yes; or ground asks, roof says 'to Hebron', ground says yes, that is what I meant."
         },
         lines: [
           { id: "yoma-028b-l37", kind: "gemara", he: "מַתְיָא\nבֶּן שְׁמוּאֵל אוֹמֵר וְכוּ׳ וְהוּא אוֹמֵר הֵן. מַאן אָמַר ״הֵן״? אִילֵּימָא הָךְ דְּקָאֵי אַאִיגָּרָא — הוּא חָלֵים וְהוּא מְפַשַּׁר?! אֶלָּא\nהָךְ דְּקָאֵי אַאַרְעָא, מְנָא יָדַע?",
@@ -69991,86 +71465,136 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-028b-l37",
-            type: "ruling",
-            label: "Mishna: Matya ben Shmuel's dawn question",
-            text: "The mishna records Matya ben Shmuel asking 'Is the entire eastern sky illuminated as far as Hebron?' as the official dawn announcement.",
+            type: "question",
+            label: "Who says 'yes'?",
+            text: "The Gemara quotes 'Matya ben Shmuel says etc., and he says yes' and asks who says 'yes'. If the one standing on the roof, does he dream and also interpret (Rashi: he asks and he answers)? Rather the one standing on the ground: from where does he know?",
             sourceRefs: [
-              "Yoma.28b.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 39
+              }
             ]
           },
           {
-            id: "yoma-028b-l40",
-            type: "question",
-            label: "Who asks - ground or elevated?",
-            text: "The Gemara asks: was the questioner standing on the ground (looking up) or elevated (seeing the horizon better)?",
+            id: "yoma-028b-l39",
+            type: "answer",
+            label: "If you wish: the one on the roof says yes",
+            text: "If you wish, say it is the one on the ground, and if you wish, the one on the roof. The one on the roof: he said 'the face of the whole east is lit up', the one on the ground said to him 'as far as Hebron?' (Rashi: it is a question), and he said 'yes'.",
             sourceRefs: [
-              "Yoma.28b.12"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l39",
+                vilnaLine: 39
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l39",
+                vilnaLine: 40
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l39",
+                vilnaLine: 41
+              }
             ]
           },
           {
             id: "yoma-028b-l41",
-            type: "resolution",
-            label: "Two positions: question and answer",
-            text: "Perhaps: the person on the ground asks; the person elevated confirms by seeing the horizon more clearly.",
+            type: "answer",
+            label: "If you wish: the one on the ground says yes",
+            text: "Or the one on the ground: he said 'the face of the whole east is lit up' (Rashi: as a question), the other said to him 'as far as Hebron' (Rashi: it has lit up as far as Hebron), and he said 'yes' (Rashi: this is what I am asking). Rashi adds from the Jerusalem Talmud that Hebron is mentioned to recall the merit of the Patriarchs.",
             sourceRefs: [
-              "Yoma.28b.13"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l41",
+                vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l41",
+                vilnaLine: 42
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [
-          "dawn (shachar)",
-          "tamid timing"
-        ],
+        prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "The dawn announcement was informal.",
-            correction: "It was a formal declaration tied to a specific Mishnaic formula and a designated questioner/observer arrangement."
+            misconception: "The Gemara asks who posed the question.",
+            correction: "It asks who said 'yes' (מאן אמר הן)."
+          },
+          {
+            misconception: "The Gemara settles on one arrangement of the speakers.",
+            correction: "It gives two, each with 'if you wish, say'; in one the one on the roof says yes, in the other the one on the ground does."
           }
         ],
         relatedSugyot: [
           {
             daf: "28b",
             sugyaId: "yoma-028b-s01"
-          },
-          {
-            daf: "28b",
-            sugyaId: "yoma-028b-s04"
           }
         ],
         visualizableElements: [
           {
-            item: "The lookout point from which the eastern horizon toward Hebron was visible",
-            type: "place",
-            label: "Temple elevated position"
-          },
-          {
-            item: "Official asks - elevated observer confirms - service begins",
-            type: "sequence",
-            label: "Dawn announcement procedure"
+            item: "Two arrangements of the exchange between the one on the roof and the one on the ground: roof states, ground asks 'as far as Hebron?', roof says yes; ground asks, roof says 'as far as Hebron', ground says yes",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What specific question did Matya ben Shmuel ask as the official dawn announcement?",
-            answer: "'Is the entire eastern sky illuminated as far as Hebron?' - the standard formula to confirm dawn had broken."
+            question: "Why can the one on the roof not be the one who both asks and says 'yes', and why is the one on the ground a problem?",
+            answer: "The one on the roof would 'dream and interpret' (Rashi: he asks and he answers); the one on the ground could not know ('from where does he know?').",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 38
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l37",
+                vilnaLine: 39
+              }
+            ]
           },
           {
-            question: "Why does the Gemara care whether the dawn announcer stood on the ground or elevated?",
-            answer: "Someone elevated could see the horizon more clearly and confirm dawn earlier - the position affected the reliability and timing of the announcement."
+            question: "In the second arrangement, who says 'yes', and what does it mean on Rashi's reading?",
+            answer: "The one on the ground; Rashi: 'yes, this is what I am asking', after the one on the roof said it has lit up as far as Hebron.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l41",
+                vilnaLine: 41
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l41",
+                vilnaLine: 42
+              }
+            ]
           }
         ],
-        finalRuling: "The dawn announcement was made from a position that could observe the eastern horizon toward Hebron.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "Matya ben Shmuel",
-          "dawn announcement",
-          "Temple morning",
-          "eastern sky",
-          "Hebron",
-          "timing"
+          "matya-ben-shmuel",
+          "dawn",
+          "hebron",
+          "roof-and-ground"
         ],
         review: "reviewed"
       },
@@ -70083,24 +71607,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-028b-l42",
           endLineId: "yoma-028b-l45",
           startVilnaLine: 42,
-          endVilnaLine: 45
+          endVilnaLine: 46
         },
         display: {
-          title: "From moonlit mistake to permanent protocol: the confusion incident behind the dawn check",
-          whats: "The mishna explains why the dawn check was necessary: once, priests slaughtered the tamid before dawn when moonlight over Hebron was mistaken for daylight. Rav Nachman adds that cloudy-day sun is more harmful than direct sunlight.",
-          hint: "This confusion incident explains why the formalized dawn announcement procedure was instituted - without it, moonlight could be mistaken for dawn."
+          title: "Can moonlight pass for sunrise? A cloudy day, Rav Pappa and Rav Nachman",
+          whats: "On the quoted words 'and why did they need this etc.', the Gemara asks whether the two are confused (Rashi: the rising column of the sun with that of the moon), since Rebbi taught that the moon's column rises like a staff while the sun's spreads to here and to there. The school of R. Yishmael: it was a cloudy day, and it spread to here and to there. Rav Pappa infers that a cloudy day is entirely sun; the practical result is spreading hides, or Rava's teaching that a woman may not knead in the sun or with sun-heated water. Rav Nachman: the sun's haze (Rashi: the heat of a cloudy day) is harsher than the sun, with the sign of a jar of vinegar; the sun's glare is harsher than the sun, with the sign of a drip. The text runs on to the next amud.",
+          hint: "If the moon's column rises like a staff and the sun's spreads to both sides, how could one be taken for the other?"
         },
         learning: {
-          learnerQuestion: "What actually went wrong the time priests slaughtered the tamid too early, and what does that error teach about why the formalized dawn-check procedure exists?",
-          coreTension: "The dawn-check announcement could look like an arbitrary formality, but the Mishna explains it arose from a real failure: priests once mistook the bright moonlight over Hebron for the light of dawn and slaughtered the tamid prematurely, an error serious enough that the animal had to be sent out to pasture rather than offered.",
-          coreMove: "Having established that the dawn check exists because of a real historical mistake, the Gemara asks a related practical question: what difference does a cloudy day make compared to genuine darkness, since clouds could also create ambiguous light conditions? Rav Nachman answers that diffuse sunlight breaking through clouds is in some respects more visually harmful than direct sunlight, distinguishing the physical character of cloudy-day light from both full darkness and ordinary daylight.",
+          learnerQuestion: "How could the light of the moon be taken for sunrise, when Rebbi says their columns look different?",
+          coreTension: "Rebbi's baraita says the moon's column rises like a staff while the sun's spreads to here and to there, so the two should not be confused (ומי מיחלף).",
+          coreMove: "The school of R. Yishmael answers that it was a cloudy day, when it too spread to here and to there (Rashi: the column is seen only where the clouds part, in many places). Rav Pappa infers that a cloudy day is entirely sun (Rashi: the sun breaks through every gap, even into a shaded place). The Gemara asks what difference this makes and gives two: spreading hides (Rashi: to dry them), or Rava's teaching that a woman may not knead in the sun or with sun-heated water (Rashi: on Passover). Rav Nachman then says the sun's haze is harsher than the sun (sign: a jar of vinegar; Rashi: a small hole in a sealed jar lets out a strong smell) and the sun's glare is harsher than the sun (sign: a drip; Rashi: a drip on a person is harsher than immersing the whole body).",
+          resolution: "The question is answered by the school of R. Yishmael: it was a cloudy day, when it too spreads to here and to there. Rav Pappa's inference and its practical results follow, and Rav Nachman's sayings run to the foot of the amud, where the text continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "A ritual safeguard is best understood through the failure that produced it - the elaborate dawn-confirmation formula exists because ambiguous light once led to a real, costly mistake, not because the Sages wanted ceremony for its own sake."
+            text: "Rebbi tells the moon's column from the sun's by shape, a staff against a spread, but the school of R. Yishmael says that on a cloudy day it too spread to here and to there; from this Rav Pappa learns that a cloudy day is entirely sun, which matters for spreading hides and for Rava's rule on kneading."
           },
-          ahaMoment: "The formalized dawn-check protocol is a direct institutional response to a documented error, not an arbitrary stringency - moonlight over Hebron really was once mistaken for sunrise.",
-          learningBlocker: "The sugya does not say what ultimately happened to the prematurely slaughtered animal beyond being sent to pasture, nor whether a replacement tamid was brought that day at the correct time - the practical resolution of that specific incident is left unaddressed.",
-          memoryAnchor: "One mistaken moonlit dawn = one ruined tamid = a permanent verification procedure. Cloudy-day light is its own distinct category, not equivalent to either night or clear day."
+          ahaMoment: "The cloudy day that answers how the two lights could be confused is the same fact from which Rav Pappa learns that a cloudy day is entirely sun: the light comes through many gaps.",
+          learningBlocker: "Learners read Rav Pappa as saying a cloudy day is like darkness. He says the opposite: a cloudy day is entirely sun (יומא דעיבא כוליה שמשא).",
+          memoryAnchor: "Staff for the moon, spread for the sun, clouds make the moon spread; cloudy day, all sun: hides and kneading. Vinegar jar, drip."
         },
         lines: [
           { id: "yoma-028b-l42", kind: "gemara", he: "וְלָמָּה הוּצְרְכוּ לְכָךְ וְכוּ׳. וּמִי מִיחַלַּף? וְהָתַנְיָא, רַבִּי אוֹמֵר: אֵינוֹ דּוֹמֶה תִּימּוּר שֶׁל לְבָנָה לְתִימּוּר שֶׁל\nחַמָּה. תִּימּוּר שֶׁל לְבָנָה מִתַּמֵּר וְעוֹלֶה כְּמַקֵּל, תִּימּוּר שֶׁל חַמָּה מַפְצִיעַ לְכָאן וּלְכָאן. תָּנָא דְּבֵי רַבִּי יִשְׁמָעֵאל:\nיוֹם הַמְעוּנָּן הָיָה, וּמַפְצִיעַ לְכָאן וּלְכָאן. אָמַר רַב פָּפָּא, שְׁמַע מִינַּהּ: יוֹמָא דְעֵיבָא כּוּלֵּיהּ שִׁמְשָׁא.",
@@ -70116,106 +71641,214 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-028b-l42",
-            type: "premise",
-            label: "The confusion incident",
-            text: "The mishna explains: once, priests mistook the bright moonlight over Hebron for dawn and prematurely slaughtered the tamid. The animal had to be sent to pasture.",
+            type: "objection",
+            label: "Are they confused? Rebbi's baraita",
+            text: "On 'and why did they need this', the Gemara asks: are they confused (Rashi: the rising column of the sun with that of the moon)? Rebbi taught: the column of the moon is not like the column of the sun; the moon's rises like a staff, the sun's spreads to here and to there.",
             sourceRefs: [
-              "Yoma.28b.14"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 42
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 43
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l43",
+            type: "answer",
+            label: "The school of R. Yishmael: it was a cloudy day",
+            text: "The school of R. Yishmael taught: it was a cloudy day, and it spread to here and to there. Rashi: the sky is bound in clouds and the column is seen only where they part, in many places between cloud and cloud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 43
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 44
+              }
             ]
           },
           {
             id: "yoma-028b-l44",
-            type: "question",
-            label: "Practical significance of cloudy day",
-            text: "The Gemara asks: what is the practical difference between a cloudy day and complete darkness?",
+            type: "inference",
+            label: "Rav Pappa: a cloudy day is entirely sun",
+            text: "Rav Pappa: learn from this that a cloudy day is entirely sun. Rashi: even in a shaded place, since the sun spreads over the clouds and breaks through every gap.",
             sourceRefs: [
-              "Yoma.28b.15"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 44
+              }
             ]
           },
           {
             id: "yoma-028b-l45",
-            type: "claim",
-            label: "Rav Nachman: cloudy sun is more harmful",
-            text: "Rav Nachman: the diffuse sunlight on a cloudy day is actually more harmful (to eyesight) than direct sunlight.",
+            type: "application",
+            label: "What difference: hides, and Rava on kneading",
+            text: "What practical difference does it make? Spreading hides (Rashi: to dry them). Or as Rava expounded: a woman may not knead in the sun or with water heated by the sun (Rashi: on Passover).",
             sourceRefs: [
-              "Yoma.28b.16"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l44",
+                vilnaLine: 44
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l44",
+                vilnaLine: 45
+              }
+            ]
+          },
+          {
+            id: "yoma-028b-l46",
+            type: "teaching",
+            label: "Rav Nachman: haze and glare harsher than the sun",
+            text: "Rav Nachman: the sun's haze is harsher than the sun, and your sign is a jar of vinegar (Rashi: the heat of a cloudy day; a small hole in a sealed jar lets out a very strong smell). The sun's glare is harsher than the sun, and your sign is a drip (Rashi: sunlight forcing through a small gap in the clouds dazzles one who looks at it; a drip on a person is harsher than immersing the whole body). The amud ends here, and the catchword shows the text continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l45",
+                vilnaLine: 45
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l45",
+                vilnaLine: 46
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid timing requirement",
-          "dawn (shachar)"
+          "The word timur on this amud: the rising column of light; Rebbi describes the moon's as rising like a staff and the sun's as spreading to both sides."
         ],
         misconceptions: [
           {
-            misconception: "The dawn announcement was a purely precautionary formality.",
-            correction: "It was established in direct response to an actual error of premature tamid slaughter caused by mistaking moonlight for dawn."
+            misconception: "Rav Pappa says a cloudy day counts like darkness.",
+            correction: "He says a cloudy day is entirely sun (יומא דעיבא כוליה שמשא); Rashi: the sun breaks through every gap, even into shade."
+          },
+          {
+            misconception: "The answer 'it was a cloudy day' comes from R. Yishmael himself.",
+            correction: "It is taught by the school of R. Yishmael (תנא דבי רבי ישמעאל)."
+          },
+          {
+            misconception: "Rav Nachman's 'haze of the sun' is about harm to the eyes.",
+            correction: "Rashi explains the haze as the heat of a cloudy day; the eyes come in only with the second saying, the glare (shavrirei), which dazzles one who looks toward the gap."
           }
         ],
         relatedSugyot: [
           {
             daf: "28b",
             sugyaId: "yoma-028b-s01"
-          },
-          {
-            daf: "29a",
-            sugyaId: "yoma-029a-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Bright moonlight over Hebron mistaken for dawn - premature tamid slaughter - animal sent to pasture",
-            type: "narrative",
-            label: "The confusion incident"
+            item: "Moon's column rising like a staff beside the sun's column spreading to both sides; under clouds, light breaking through many gaps",
+            type: "contrast"
           },
           {
-            item: "Three types of morning light and their effects on dawn perception",
-            type: "contrast",
-            label: "Moonlight vs dawn light vs cloudy-day light"
+            item: "Rav Nachman's two sayings with their signs: haze and a sealed jar of vinegar; glare and a drip",
+            type: "list"
           }
         ],
         quizSeeds: [
           {
-            question: "What incident led to the formalization of the dawn announcement in the Temple?",
-            answer: "Once, priests mistook the bright moonlight over Hebron for dawn and prematurely slaughtered the daily offering - the formalized dawn-check procedure was instituted to prevent recurrence."
+            question: "How does Rebbi distinguish the column of the moon from that of the sun, and how does the school of R. Yishmael explain the confusion?",
+            answer: "The moon's rises like a staff, the sun's spreads to here and to there; it was a cloudy day, when it too spread to here and to there.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 43
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l42",
+                vilnaLine: 44
+              }
+            ]
           },
           {
-            question: "What does Rav Nachman say about the light on a cloudy day compared to direct sunlight?",
-            answer: "Rav Nachman says the diffuse light on a cloudy day is actually more harmful than direct sunlight."
+            question: "What two practical results does the Gemara give for Rav Pappa's 'a cloudy day is entirely sun'?",
+            answer: "Spreading hides (Rashi: to dry them), and Rava's teaching that a woman may not knead in the sun or with water heated by the sun.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l44",
+                vilnaLine: 44
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l44",
+                vilnaLine: 45
+              }
+            ]
+          },
+          {
+            question: "What sign does Rav Nachman give for 'the sun's glare is harsher than the sun'?",
+            answer: "A drip (דילפא); Rashi: a drip falling on a person is harsher than entering the water with the whole body.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-028b-l45",
+                vilnaLine: 46
+              }
+            ]
           }
         ],
-        finalRuling: "The dawn announcement formula was instituted after a real confusion incident. A cloudy day resembles a fully dark night for timing purposes.",
-        difficulty: "intro",
+        finalRuling: "",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "confusion incident",
           "moonlight",
-          "premature slaughter",
-          "dawn check",
-          "cloudy day",
-          "Rav Nachman",
-          "tamid timing"
+          "cloudy-day",
+          "rav-pappa",
+          "spreading-hides",
+          "kneading",
+          "rav-nachman"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "מִנְחָה",
-        translit: "mincha",
-        en: "The afternoon prayer and the afternoon grain-offering; Abraham observed mincha when walls began to darken at midday."
+        he: "בַּרְקַאי",
+        translit: "barkai",
+        en: "The word in the dawn sayings of the baraita on line 1: 'barak barkai' (R. Yishmael), 'alah barkai' (R. Akiva; Rashi: it shone more than a flash), 'even barkai in Hebron' (Nachuma ben Apakshiyon)."
       },
       {
-        he: "עֵרוּב תַּבְשִׁילִין",
-        translit: "eruv tavshilin",
-        en: "A symbolic food preparation combining dishes to permit cooking on a holiday that falls before Shabbat."
+        he: "אִיצְטַגְנִינוּת",
+        translit: "itztagninut",
+        en: "Astronomy. The Gemara says great astronomy was in Abraham's heart; Rashi: expertise in the paths of the constellations and the beginnings of the hours."
       },
       {
-        he: "מֶגֶן",
-        translit: "magen",
-        en: "Shield; title of the first blessing of the Amida, which praises God for the merits of the Patriarchs."
+        he: "עֵירוּבֵי תַבְשִׁילִין",
+        translit: "eruvei tavshilin",
+        en: "Rav, or Rav Ashi, says Abraham kept even this. Rashi: it is not a law given to Moses at Sinai but an enactment of the Sages that they were yet to institute."
+      },
+      {
+        he: "תִּימּוּר",
+        translit: "timur",
+        en: "The rising column of light. Rebbi: the moon's column rises like a staff; the sun's spreads to here and to there."
+      },
+      {
+        he: "זוּהֲמָא דְשִׁימְשָׁא",
+        translit: "zuhama deshimsha",
+        en: "Rav Nachman: it is harsher than the sun. Rashi: the heat of a cloudy day."
+      },
+      {
+        he: "שַׁבְרִירֵי דְשִׁימְשָׁא",
+        translit: "shavrirei deshimsha",
+        en: "Rav Nachman's second saying: it is harsher than the sun. Rashi: the Aramaic rendering of 'blindness', sunlight forcing through a small gap in the clouds that dazzles one who looks toward it."
       }
     ],
     rashiLines: [
@@ -71347,7 +72980,7 @@ const DAF_CONTENT = {
   "29a": {
     canonicalRef: "Yoma 29a",
     daf: "29a",
-    summary: "An extended digression discusses aggadic maxims: that sinful thoughts are worse than the sin itself (with a mnemonic about meat smell), that fever in winter is worse than in summer, and that the morning star (netz hachama) is stronger than moonlight. Rabbi Abbahu derives from Psalm 22 that Esther is compared to the morning star - the last miracle before dawn. The page then addresses what happened when the tamid was slaughtered before dawn: the ruling and a key principle about day-slaughter requirements.",
+    summary: "The amud opens inside a list of maxims, each with a mnemonic: thoughts of transgression are harder than transgression (the smell of meat), the end of summer is harder than summer (a heated oven), a winter fever is harder than a summer fever (a cold oven), and relearning old material is harder than learning new (clay made from clay). R. Abbahu gives Rabbi's reason from 'For the leader, on ayelet hashachar': as this hind's horns branch out to here and there, so the dawn spreads to here and there. R. Zeira says Esther is likened to a hind because she was dear to Ahasuerus every hour like the first; R. Asi says she is likened to the dawn because, as dawn is the end of the whole night, Esther is the end of all the miracles. To the objection from Hanukkah the Gemara answers that it speaks of miracles given to be written; for the view that Esther was not given to be written, the verse is read like R. Binyamin bar Yefet citing R. Elazar: the prayer of the righteous is likened to a hind, for as long as the righteous increase in prayer, their prayer is heard. The Gemara then quotes the mishnah's 'they slaughtered the tamid' and asks when it happened: on the other days of the year, is there no way without the High Priest? On Yom Kippur, is there moonlight? It answers that the mishnah means: and on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. The father of R. Avin taught that not only this did they say, but even the pinching of a bird and the taking of the handful of a meal-offering at night are burned. The Gemara grants the bird burnt-offering, 'what was, was', and begins 'but the handful' as the amud ends.",
     sugyot: [
       {
         id: "yoma-029a-s01",
@@ -71358,25 +72991,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-029a-l01",
           endLineId: "yoma-029a-l18",
           startVilnaLine: 1,
-          endVilnaLine: 18
+          endVilnaLine: 24
         },
         display: {
-          title: "Esther as the morning star: the last universal miracle before dawn",
-          whats: "Three aggadic maxims about things worse than their counterparts (sinful thought, winter fever, morning star). Rabbi Abbahu: Esther = the morning star, the last great miracle of the Jewish people before the 'dawn' of messianic redemption.",
-          hint: "The morning star discussion (apropos the dawn theme of the previous page) spirals into a meditation on Esther and the nature of Jewish history's last miracle before full redemption."
+          title: "Four 'harder than' maxims, and the hind of the dawn: light, Esther and the prayer of the righteous",
+          whats: "The amud opens inside a list of maxims, each with a mnemonic: thoughts of transgression are harder than transgression, and the mnemonic is the smell of meat (Rashi: the desire for women wastes the flesh more than the act); the end of summer is harder than summer, a heated oven; a winter fever is harder than a summer fever, a cold oven; relearning old material is harder than learning new, clay made from clay. R. Abbahu gives Rabbi's reason (Rashi: for saying the column of the sun's light spreads out) from 'For the leader, on ayelet hashachar': as this hind's horns branch out to here and there, so the dawn spreads to here and there. R. Zeira: Esther is likened to a hind, for as a hind's womb is narrow and she is dear to her mate every hour like the first, so Esther was dear to Ahasuerus every hour like the first (Rashi: Esther recited this psalm). R. Asi: Esther is likened to the dawn, for as dawn is the end of the whole night, so Esther is the end of all the miracles. The Gemara objects from Hanukkah and answers that it speaks of miracles given to be written. For the view that Esther was not given to be written, the verse is read like R. Binyamin bar Yefet citing R. Elazar: the prayer of the righteous is likened to a hind, for as long as a hind grows its horns branch out, and as long as the righteous increase in prayer their prayer is heard.",
+          hint: "If dawn is the end of the whole night and Esther the end of all the miracles, how does the Gemara deal with Hanukkah, and how does one who holds Esther was not given to be written read the verse?"
         },
         learning: {
-          learnerQuestion: "Why does the Gemara's discussion of dawn light lead into a teaching that Esther is the 'morning star,' and what does it mean to call her miracle the last one?",
-          coreTension: "The Gemara strings together three maxims about an intensified version outdoing its counterpart - sinful thought over the sin, winter fever over summer fever, and the morning star's light over moonlight - then uses the third maxim to launch R. Abbahu's claim that Psalm 22 was Esther's own words about herself as the 'morning star,' the last miracle performed for the Jewish people. That claim is immediately challenged: Hanukkah came after Purim, so how can Purim be the last miracle?",
-          coreMove: "The Gemara resolves the challenge by distinguishing scope rather than chronology: Purim was the last miracle performed for all Jews everywhere, while Hanukkah, though later, benefited only the Jews living in Eretz Yisrael. Purim therefore retains its status as the final universal miracle even though Hanukkah followed it in time.",
-          resolution: "Purim is identified as the last miracle performed for the Jewish people universally; Hanukkah, though later, was a local miracle limited to Eretz Yisrael, so it does not displace Purim's status as the final universal miracle.",
+          learnerQuestion: "How is the verse 'For the leader, on ayelet hashachar' read on this amud, and how can R. Asi call Esther the end of all the miracles when there is Hanukkah?",
+          coreTension: "R. Asi likens Esther to the dawn, the end of the whole night, and so calls her the end of all the miracles; the Gemara objects that there is Hanukkah. Its answer, miracles given to be written, works only for the view that Esther was given to be written, so the Gemara asks what the other view can say.",
+          coreMove: "The Gemara limits R. Asi's words to miracles given to be written. Then it asks about the view that Esther was not given to be written (Rashi: the dispute in Megillah whether Esther renders the hands impure) and answers that this view reads the verse like R. Binyamin bar Yefet citing R. Elazar. Rashi: he reads this shachar as a word for prayer, as in 'my spirit within me seeks You (ashachreka)', so the verse speaks of prayer that is like a hind: as long as a hind grows, its horns branch out, and as long as the righteous increase in prayer, their prayer is heard.",
+          resolution: "The Hanukkah objection is answered: Esther is the end of the miracles given to be written. For the view that Esther was not given to be written, the verse is read as R. Binyamin bar Yefet citing R. Elazar reads it, about the prayer of the righteous.",
           takeaway: {
             type: "conceptual",
-            text: "Esther as the 'morning star' is not just a poetic flourish - it maps her historically: just as the morning star is the last brilliant light before full dawn, Esther's miracle was being read as the last great redemption before the eventual messianic dawn."
+            text: "The words 'ayelet hashachar' carry several readings on this amud: R. Abbahu, light that spreads like a hind's horns; R. Zeira and R. Asi, Esther likened to the hind and to the dawn; and, for the view that Esther was not given to be written, R. Binyamin bar Yefet citing R. Elazar, the prayer of the righteous."
           },
-          ahaMoment: "Esther as the 'morning star' is not just a poetic comparison - it maps her historically: just as the morning star is the last brilliant light before full dawn, Esther's miracle was the last great redemption before the eventual messianic dawn.",
-          learningBlocker: "The Gemara does not explain whether 'last miracle for all Jews' is meant as a closed historical claim or simply describes Purim's status up to that point - it asserts the universal/local distinction to answer the Hanukkah challenge without addressing whether a future universal miracle could occur.",
-          memoryAnchor: "Esther = morning star = last darkness before dawn. The pattern: most intense right before the end."
+          ahaMoment: "R. Asi's 'the end of all the miracles' survives Hanukkah only because the Gemara limits it to miracles given to be written; for the view that Esther was not given to be written, the verse's shachar is read as prayer instead (Rashi).",
+          learningBlocker: "Learners take R. Abbahu as the one who likens Esther to the dawn. R. Abbahu only gives Rabbi's reason, that the dawn spreads to here and there like a hind's horns; the Esther teachings are R. Zeira's (the hind) and R. Asi's (the dawn).",
+          memoryAnchor: "Smell of meat, heated oven, cold oven, clay from clay. Hind of the dawn: horns branch and light spreads (R. Abbahu); Esther dear every hour (R. Zeira); Esther ends the miracles given to be written (R. Asi); prayer heard (R. Binyamin bar Yefet citing R. Elazar)."
         },
         lines: [
           { id: "yoma-029a-l01", kind: "gemara", he: "הִרְהוּרֵי עֲבֵירָה קָשׁוּ מֵעֲבֵירָה, וְסִימָנָיךְ: רֵיחָא\nדְבִישְׂרָא. שִׁילְהֵי דְקַיְיטָא קְשֵׁי מִקַּיְיטָא,\nוְסִימָנָיךְ: תַּנּוּרָא שְׁגִירָא.",
@@ -71401,74 +73034,205 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-029a-l01",
-            type: "claim",
-            label: "Sinful thoughts worse than sin",
-            text: "Sinful thoughts are more harmful than the sin itself - the smell of meat stimulates appetite more than the taste. The mental craving is more destructive than the act.",
+            type: "teaching",
+            label: "Rav Nachman (continued from 28b): thoughts of transgression; the end of summer",
+            text: "Thoughts of transgression are harder than transgression, and your mnemonic is the smell of meat. The end of summer is harder than summer, and your mnemonic is a heated oven. Rashi: the desire for women wastes the flesh more than the act; one who smells roasting meat craves it; in Elul the air and the body are already heated, so even slight heat harms; an oven fired two or three times in a day is easily heated with little wood.",
             sourceRefs: [
-              "Yoma.29a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l01",
+                vilnaLine: 2
+              }
             ]
           },
           {
-            id: "yoma-029a-l02",
-            type: "claim",
-            label: "Winter fever worse than summer fever",
-            text: "A fever in winter is more dangerous than in summer - heating a cold oven takes more fuel and effort, so a winter fever burns hotter inside the body.",
+            id: "yoma-029a-l03",
+            type: "teaching",
+            label: "The list goes on: a winter fever; relearning",
+            text: "A fever in winter is harder than one in summer, and your mnemonic is a cold oven. Relearning old material is harder than learning new, and your mnemonic is clay made from clay. Rashi: a cold oven needs much wood, so an illness that burns a person when the air and the body are cold is known to be severe; one who learned and forgot finds it harder to relearn than to learn what he never learned, as clay kneaded from the clay of an old wall is harder to knead than clay from fresh earth.",
             sourceRefs: [
-              "Yoma.29a.2"
-            ]
-          },
-          {
-            id: "yoma-029a-l05",
-            type: "claim",
-            label: "Morning star stronger than moonlight",
-            text: "R. Abbahu: the netz hachama (morning star's light) is stronger and more intense than moonlight, as derived from Psalm 22.",
-            sourceRefs: [
-              "Yoma.29a.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l03",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l03",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l03",
+                vilnaLine: 5
+              }
             ]
           },
           {
             id: "yoma-029a-l06",
-            type: "proof",
-            label: "Esther = morning star, last miracle",
-            text: "Psalm 22 begins 'For the choirmaster, on the morning star' - Esther recited this Psalm about herself. She was the 'morning star': the last divine miracle performed for all the Jewish people.",
+            type: "explanation",
+            label: "R. Abbahu: Rabbi's reason from 'ayelet hashachar'",
+            text: "R. Abbahu: what is Rabbi's reason (Rashi: for saying the column of the sun's light spreads out)? As it is written, 'For the leader, on ayelet hashachar': as this hind's horns branch out to here and there, so the dawn spreads to here and there. Rashi: 'this hind' is not exact, since a female has no horns.",
             sourceRefs: [
-              "Yoma.29a.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l06",
+                vilnaLine: 8
+              }
             ]
           },
           {
-            id: "yoma-029a-l08",
+            id: "yoma-029a-l09",
+            type: "teaching",
+            label: "R. Zeira: Esther likened to a hind",
+            text: "R. Zeira: why is Esther likened to a hind? As a hind's womb is narrow and she is dear to her mate every hour like the first hour, so Esther was dear to Ahasuerus every hour like the first hour. Rashi: in Megillah it is said that Esther recited this psalm, saying 'My God, my God, why have You forsaken me'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 12
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l13",
+            type: "teaching",
+            label: "R. Asi: Esther likened to the dawn",
+            text: "R. Asi: why is Esther likened to the dawn? As the dawn is the end of the whole night, so Esther is the end of all the miracles.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 15
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l15",
             type: "objection",
-            label: "What about Hanukkah?",
-            text: "The Gemara objects: Hanukkah occurred after Purim - wasn't that the 'last miracle'?",
+            label: "But there is Hanukkah",
+            text: "The Gemara objects: but there is Hanukkah!",
             sourceRefs: [
-              "Yoma.29a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 15
+              }
             ]
           },
           {
-            id: "yoma-029a-l10",
-            type: "resolution",
-            label: "Purim = last universal miracle",
-            text: "Resolution: Purim was the last miracle for all Jews everywhere. Hanukkah affected only Jews in Eretz Yisrael. Purim remains the final universal miracle.",
+            id: "yoma-029a-l16",
+            type: "answer",
+            label: "Miracles given to be written",
+            text: "We are speaking of miracles given to be written.",
             sourceRefs: [
-              "Yoma.29a.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 16
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l17",
+            type: "challenge",
+            label: "The view that Esther was not given to be written",
+            text: "That works for the one who says Esther was given to be written; but for the one who says Esther was not given to be written, what can be said? Rashi: it is a dispute in Megillah; one says Esther renders the hands impure, one says it does not, since it is not a book.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 17
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l18",
+            type: "answer",
+            label: "R. Binyamin bar Yefet citing R. Elazar: the prayer of the righteous",
+            text: "He reads it like R. Binyamin bar Yefet citing R. Elazar: why are the prayers of the righteous likened to a hind? As a hind, as long as it grows, its horns branch out, so the righteous, as long as they increase in prayer, their prayer is heard. Rashi: he reads this shachar as a word for prayer, as in 'my spirit within me seeks You' (Isaiah 26); each year one more branch is added to the horns.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l18",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l18",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l18",
+                vilnaLine: 23
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Purim story (Esther)",
-          "Psalm 22",
-          "Hanukkah vs Purim historical order"
+          "Background from 28b: Rav Nachman began this list there with two maxims about the sun, each said to be harder than the sun itself and each with a mnemonic; line 1 continues the list with no new speaker.",
+          "Background from 28b: Rabbi taught that the column of the moon's light rises straight like a stick, while the column of the sun's light spreads out to here and there; R. Abbahu on line 6 gives his reason."
         ],
         misconceptions: [
           {
-            misconception: "Hanukkah is the last miracle because it occurred after Purim.",
-            correction: "Purim is the last universal miracle (affecting all Jews); Hanukkah was local (only Eretz Yisrael)."
+            misconception: "Hanukkah does not refute R. Asi because it was a local miracle.",
+            correction: "The page's answer is that R. Asi speaks of miracles given to be written (ניתנה לכתוב קא אמרינן, line 16). Nothing is said about a local miracle."
           },
           {
-            misconception: "The morning star comparison to Esther is just poetry.",
-            correction: "The Gemara uses it to make a precise historical claim about Esther's place in Jewish history."
+            misconception: "R. Abbahu likens Esther to the dawn.",
+            correction: "R. Abbahu gives Rabbi's reason that the dawn spreads to here and there like a hind's horns (lines 6 to 8). R. Zeira likens Esther to a hind (lines 9 to 13) and R. Asi likens her to the dawn (lines 13 to 15)."
+          },
+          {
+            misconception: "A winter fever is milder than a summer fever, since the body is cold.",
+            correction: "Line 3 says the opposite: a winter fever is harder (אישתא דסיתוא קשיא מדקייטא). Rashi: since the air and the body are cold and the illness still burns him, it is known to be a severe illness, like a cold oven that needs much wood."
           }
         ],
         relatedSugyot: [
@@ -71483,38 +73247,70 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Timeline of miracles: Exodus, Temple, Purim (last universal) - then Hanukkah (local)",
-            type: "timeline",
-            label: "Jewish miracles ending with Purim"
+            item: "Four maxims with their mnemonics: thoughts of transgression and the smell of meat; the end of summer and a heated oven; a winter fever and a cold oven; relearning and clay made from clay",
+            type: "list"
           },
           {
-            item: "Morning star: more intense, last light before dawn. Moonlight: reflected, gentler",
-            type: "contrast",
-            label: "Morning star vs moonlight"
+            item: "A hind whose horns branch out to here and there beside dawn light spreading to here and there (R. Abbahu)",
+            type: "comparison"
+          },
+          {
+            item: "Dawn as the end of the whole night, Esther as the end of all the miracles given to be written (R. Asi, as the Gemara limits it)",
+            type: "comparison"
           }
         ],
         quizSeeds: [
           {
-            question: "How does the Gemara reconcile the claim that Esther's miracle was the last with the fact that Hanukkah came after?",
-            answer: "Purim was the last miracle for ALL Jews everywhere; Hanukkah was only for Jews in Eretz Yisrael. Purim is therefore the last universal Jewish miracle."
+            question: "How does the Gemara answer the objection from Hanukkah to R. Asi's claim that Esther is the end of all the miracles?",
+            answer: "It speaks of miracles given to be written. For the view that Esther was not given to be written, the verse is read like R. Binyamin bar Yefet citing R. Elazar, about the prayer of the righteous.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l15",
+                vilnaLine: 16
+              }
+            ]
           },
           {
-            question: "What is the mnemonic the Gemara gives for why sinful thoughts are worse than the sin itself?",
-            answer: "The smell of meat drives the appetite more intensely than the taste - the mental stimulus (sinful thought) is more powerful than the act."
+            question: "Who likens Esther to a hind and who to the dawn, and why?",
+            answer: "R. Zeira, to a hind: as a hind is dear to her mate every hour like the first, Esther was dear to Ahasuerus every hour like the first. R. Asi, to the dawn: as dawn is the end of the whole night, Esther is the end of all the miracles.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l09",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            question: "What is the mnemonic for 'relearning old material is harder than learning new', and how does Rashi explain it?",
+            answer: "Clay made from clay (טינא בר טינא). Rashi: clay kneaded from the clay of an old wall is harder to knead than clay from fresh earth.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l03",
+                vilnaLine: 5
+              }
+            ]
           }
         ],
-        finalRuling: "Aggadic teachings: sinful thoughts are more spiritually damaging than the act itself; Esther's miracle (Purim) was the last universal miracle for all Jews.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "Esther",
-          "morning star",
-          "Purim",
-          "Hanukkah",
-          "sinful thoughts",
-          "aggadah",
-          "last miracle",
-          "Psalm 22"
+          "harder-than-maxims",
+          "mnemonics",
+          "ayelet-hashachar",
+          "esther",
+          "hanukkah",
+          "given-to-be-written",
+          "prayer-of-the-righteous",
+          "aggada"
         ],
         review: "reviewed"
       },
@@ -71527,25 +73323,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-029a-l24",
           endLineId: "yoma-029a-l28",
           startVilnaLine: 24,
-          endVilnaLine: 28
+          endVilnaLine: 31
         },
         display: {
-          title: "No repair after dawn: the tamid's premature-slaughter ruling",
-          whats: "The mishna returns to the confusion incident: they slaughtered the tamid before dawn. The ruling: the incident occurred during the rest of the year (not Yom Kippur). The father of Rabbi Avin teaches: a daily offering slaughtered before dawn is invalid.",
-          hint: "Premature slaughter before dawn disqualifies the tamid - the daytime requirement for slaughter is absolute."
+          title: "When did the tamid mistake happen? The High Priest's immersion, and a night pinching and handful",
+          whats: "The Gemara quotes the mishnah's 'they slaughtered the tamid' and asks when. Rashi: it assumes that the next words, 'they brought the High Priest down to the Hall of Immersion', belong to the day they mistakenly slaughtered the tamid at night. If on the other days of the year (Rashi: at the end of a month, when the moon rises close to dawn), is there no way without the High Priest? (Rashi: the service of other days suffices without him.) If on Yom Kippur, is there moonlight (Rashi: rising close to dawn)? The Gemara answers: this is what it says: and on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. Rashi: 'they took it out to the place of burning' concludes the incident, and the High Priest clause is a separate statement about the order of the Yom Kippur service. The father of R. Avin taught: not only this (Rashi: an offering slaughtered at night) did they say is burned, but even the pinching of a bird and the taking of the handful of a meal-offering at night are burned (Rashi: these are derived from slaughter, since they stand in its place). The Gemara grants the bird burnt-offering, 'what was, was' (Rashi: it cannot be undone), and begins 'but the handful', a sentence that breaks off at the foot of the amud and continues on the next.",
+          hint: "If the mishnah's tamid incident happened on an ordinary day, why would the High Priest be involved, and if on Yom Kippur, how could there be moonlight?"
         },
         learning: {
-          learnerQuestion: "What is the actual halachic consequence when the tamid is mistakenly slaughtered before dawn, and is there any way to fix it after the fact?",
-          coreTension: "The mishna raises the confusion incident again and asks for its ruling, but before stating the rule the Gemara first needs to pin down when the incident happened, since a Yom Kippur context could carry different stakes than an ordinary weekday.",
-          coreMove: "The Gemara clarifies that the incident occurred during the rest of the year, not on Yom Kippur, and the father of Rabbi Avin then states the underlying principle directly: a daily offering slaughtered before dawn is invalid, because the daytime requirement for slaughter is absolute and admits no after-the-fact exception.",
-          resolution: "The halacha is settled: a tamid slaughtered before dawn is invalid, full stop - the daytime requirement admits no retroactive validation even for an honest mistake.",
+          learnerQuestion: "On what day did the mistaken slaughter of the tamid happen, given that the mishnah goes on to speak of the High Priest's immersion?",
+          coreTension: "Read as one account (Rashi), the mishnah has the High Priest brought down to immerse on the day the tamid was slaughtered by mistake. But on the other days of the year there is no need for the High Priest, and on Yom Kippur there is no moonlight close to dawn.",
+          coreMove: "The Gemara reads the mishnah as two statements: the account of the mistake (Rashi: it ends with the tamid taken out to the place of burning), and a separate statement that on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. The father of R. Avin then teaches that the pinching of a bird and the taking of a handful at night are also burned, and the Gemara, granting the bird, starts to question the handful.",
+          resolution: "The question of when is answered by reading the High Priest clause as a separate statement about Yom Kippur. The father of R. Avin's baraita is stated, and the Gemara's question on its handful case is cut off at the foot of the amud; it is not resolved on this amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "Dawn functions as a hard halachic threshold, not a guideline - service performed even slightly before it is invalid regardless of intent, with no after-the-fact remedy."
+            type: "conceptual",
+            text: "The Gemara answers 'when?' by reading 'they brought the High Priest down to the Hall of Immersion' as a separate Yom Kippur statement tied to 'barak barkai', not as part of the account of the mistaken slaughter."
           },
-          ahaMoment: "The incident's halachic consequence is clear and absolute: pre-dawn slaughter equals an invalid offering. There is no retroactive validation, no repair.",
-          learningBlocker: "The sugya does not say whether, once the premature slaughter was discovered, another animal could be slaughtered immediately as a replacement, or whether the error disqualified the rest of that day's morning service.",
-          memoryAnchor: "Before dawn + slaughter = invalid tamid. No exceptions, no retroactive fix."
+          ahaMoment: "Both sides of the question fail only if the mishnah is one account; read as two statements (Rashi), the High Priest's immersion belongs to Yom Kippur, and the mistaken slaughter no longer has to fall on a day when the High Priest serves.",
+          learningBlocker: "Learners take the baraita's 'not only this' to mean the High Priest's immersion. Rashi: 'this' is an offering slaughtered at night, which they said is burned; the baraita adds a bird pinched and a handful taken at night.",
+          memoryAnchor: "Other days: why the High Priest? Yom Kippur: what moonlight? Two statements: barak barkai, then the High Priest immerses. At night: pinching and handful burned; the bird, what was was; the handful, 'but...'"
         },
         lines: [
           { id: "yoma-029a-l24", kind: "gemara", he: "שָׁחֲטוּ אֶת הַתָּמִיד. אֵימַת? אִילֵּימָא\nבִּשְׁאָר יְמוֹת הַשָּׁנָה, לָא סַגִּיא דְּלָאו כֹּהֵן גָּדוֹל?\nאֶלָּא בְּיוֹם הַכִּפּוּרִים, מְאוֹר הַלְּבָנָה מִי אִיכָּא?",
@@ -71561,47 +73357,100 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-029a-l24",
-            type: "ruling",
-            label: "Premature tamid slaughter - ruling",
-            text: "The mishna addresses the confusion incident: what is the ruling when the tamid is slaughtered before dawn?",
+            type: "question",
+            label: "When was the tamid slaughtered?",
+            text: "'They slaughtered the tamid': when? If we say on the other days of the year, is there no way without the High Priest? Rather on Yom Kippur: is there moonlight? Rashi: the Gemara assumes 'they brought the High Priest down to the Hall of Immersion' continues the account of the day they slaughtered the tamid at night by mistake; on other days the moon rises close to dawn at the end of a month, and their service suffices without the High Priest; on Yom Kippur, is there moonlight rising close to dawn?",
             sourceRefs: [
-              "Yoma.29a.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 26
+              }
             ]
           },
           {
-            id: "yoma-029a-l25",
-            type: "resolution",
-            label: "Incident was not Yom Kippur",
-            text: "The Gemara clarifies: this incident occurred on a regular weekday, not on Yom Kippur itself.",
+            id: "yoma-029a-l27",
+            type: "answer",
+            label: "This is what it says: on Yom Kippur, at 'barak barkai'",
+            text: "This is what it says: and on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. Rashi: 'they took it out to the place of burning' concludes the incident, and the High Priest clause is a separate matter that returns to the order of the Yom Kippur service: when the observer said 'barkai', they brought the High Priest down to immerse in the morning.",
             sourceRefs: [
-              "Yoma.29a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l27",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l27",
+                vilnaLine: 28
+              }
             ]
           },
           {
             id: "yoma-029a-l28",
-            type: "ruling",
-            label: "Father of R. Avin: pre-dawn tamid = invalid",
-            text: "The father of Rabbi Avin teaches: a daily offering slaughtered before dawn is invalid - the daytime requirement is absolute.",
+            type: "teaching",
+            label: "The father of R. Avin: a night pinching and a night handful are burned",
+            text: "The father of R. Avin taught: not only this did they say, but even the pinching of a bird and the taking of the handful of a meal-offering at night are to be burned. Rashi: not only an offering slaughtered at night is to be burned; pinching and taking the handful are derived from slaughter, since they stand in place of the slaughter of offerings.",
             sourceRefs: [
-              "Yoma.29a.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 30
+              }
+            ]
+          },
+          {
+            id: "yoma-029a-l31",
+            type: "challenge",
+            label: "Granted the bird; but the handful",
+            text: "Granted the bird burnt-offering: what was, was (Rashi: it cannot be undone). But the handful... The sentence breaks off at the foot of the amud and continues on the next.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 31
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tamid offering",
-          "dawn (shachar)",
-          "daytime requirement for slaughter"
+          "The tamid is the daily offering. On line 24 the Gemara quotes the mishnah's words 'they slaughtered the tamid'; Rashi on this amud says it was slaughtered at night by mistake and taken out to the place of burning.",
+          "Melika is the pinching of a bird offering and kemitza the taking of a handful from a meal-offering; Rashi on line 30 says both stand in place of the slaughter of offerings."
         ],
         misconceptions: [
           {
-            misconception: "An accidentally premature tamid can be validated retroactively.",
-            correction: "Pre-dawn slaughter is an absolute invalidation with no repair."
+            misconception: "The Gemara concludes that the mistaken slaughter happened on Yom Kippur.",
+            correction: "The Gemara asks of Yom Kippur 'is there moonlight?' and answers by reading the High Priest clause as a separate statement about Yom Kippur (line 27). Rashi: the account of the mistake ends with the tamid taken out to the place of burning."
           },
           {
-            misconception: "The confusion incident happened on Yom Kippur.",
-            correction: "The Gemara clarifies it occurred on a regular weekday."
+            misconception: "The father of R. Avin's baraita speaks only of an offering slaughtered at night.",
+            correction: "It adds that the pinching of a bird and the taking of the handful of a meal-offering at night are also burned (lines 29 to 30)."
+          },
+          {
+            misconception: "The Gemara accepts without question that a handful taken at night is burned.",
+            correction: "It grants only the bird ('what was, was', line 31) and opens 'but the handful' to question it; the sentence is cut off at the foot of the amud."
           }
         ],
         relatedSugyot: [
@@ -71616,50 +73465,113 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Before dawn: slaughter invalid. After dawn: slaughter valid. No middle ground.",
-            type: "contrast",
-            label: "Dawn threshold for tamid"
+            item: "The Gemara's two-sided question: the other days of the year (why the High Priest?) and Yom Kippur (is there moonlight close to dawn?)",
+            type: "contrast"
+          },
+          {
+            item: "The mishnah read as two statements, per Rashi: the mistaken slaughter, ending with the tamid taken out to be burned; and on Yom Kippur, at 'barak barkai', the High Priest brought down to the Hall of Immersion",
+            type: "sequence"
+          },
+          {
+            item: "Done at night and burned: an offering slaughtered (Rashi's 'this'), a bird pinched and a handful taken (the baraita)",
+            type: "list"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the ruling when the tamid is accidentally slaughtered before dawn?",
-            answer: "The tamid offering is invalid - pre-dawn slaughter disqualifies the offering entirely."
+            question: "What does the Gemara ask against placing the incident on the other days of the year, and against placing it on Yom Kippur?",
+            answer: "Other days: is there no way without the High Priest? (Rashi: the service of other days suffices without him.) Yom Kippur: is there moonlight? (Rashi: rising close to dawn.)",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l24",
+                vilnaLine: 26
+              }
+            ]
           },
           {
-            question: "During which type of day did the confusion incident (premature tamid) occur?",
-            answer: "On a regular weekday, not on Yom Kippur."
+            question: "How does the Gemara answer, and how does Rashi divide the mishnah?",
+            answer: "This is what it says: and on Yom Kippur, when he said 'barak barkai', they brought the High Priest down to the Hall of Immersion. Rashi: the account of the mistake ends with 'they took it out to the place of burning', and the High Priest clause is a separate statement about the Yom Kippur service.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l27",
+                vilnaLine: 27
+              }
+            ]
+          },
+          {
+            question: "What does the father of R. Avin's baraita add, and which of its cases does the Gemara grant at once?",
+            answer: "That the pinching of a bird and the taking of the handful of a meal-offering at night are also burned. The Gemara grants the bird ('what was, was') and turns to question the handful; that sentence breaks off at the foot of the amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029a-l28",
+                vilnaLine: 31
+              }
+            ]
           }
         ],
-        finalRuling: "A tamid slaughtered before dawn is invalid. The daytime requirement for slaughter is absolute.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "premature slaughter",
           "tamid",
-          "dawn requirement",
-          "invalid offering",
-          "father of R. Avin",
-          "daytime requirement"
+          "moonlight",
+          "high-priest",
+          "barak-barkai",
+          "hall-of-immersion",
+          "melika",
+          "kemitza"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "מַחֲשֶׁבֶת עֲבֵרָה",
-        translit: "machshevet aveira",
-        en: "Sinful thought; the Gemara teaches that contemplating a sin is worse than the sin itself in some respects."
+        he: "הִרְהוּרֵי עֲבֵירָה",
+        translit: "hirhurei aveira",
+        en: "Thoughts of transgression; line 1 says they are harder than transgression. Rashi: the desire for women wastes a person's flesh more than the act itself."
       },
       {
-        he: "נֵץ הַחַמָּה",
-        translit: "netz hachama",
-        en: "Sunrise; the morning star's light, which the Gemara considers stronger and more dangerous than moonlight."
+        he: "סִימָנָיךְ",
+        translit: "simanakh",
+        en: "'Your mnemonic'; each maxim on lines 1 to 6 is given one (the smell of meat, a heated oven, a cold oven, clay made from clay)."
       },
       {
-        he: "כּוֹכָב הַשַּׁחַר",
-        translit: "kochav hashachar",
-        en: "Morning star; the bright star visible just before dawn, analogized to Esther as the last miracle."
+        he: "אַיֶּלֶת הַשַּׁחַר",
+        translit: "ayelet hashachar",
+        en: "'The hind of the dawn', words of the verse 'For the leader, on ayelet hashachar' that R. Abbahu cites on line 6. Rashi: Esther recited this psalm."
+      },
+      {
+        he: "נִיתְּנָה לִכְתּוֹב",
+        translit: "nitna lichtov",
+        en: "Given to be written; the Gemara's answer to Hanukkah is that R. Asi speaks of miracles given to be written. Rashi: whether Esther was is a dispute in Megillah over whether it renders the hands impure."
+      },
+      {
+        he: "בָּרַק בַּרְקַאי",
+        translit: "barak barkai",
+        en: "'The light has flashed'; on Yom Kippur, when this was said, they brought the High Priest down to the Hall of Immersion (line 27)."
+      },
+      {
+        he: "מְלִיקַת הָעוֹף",
+        translit: "melikat ha'of",
+        en: "The pinching of a bird offering; the baraita of the father of R. Avin says that done at night it is burned. Rashi: pinching stands in place of the slaughter of offerings."
+      },
+      {
+        he: "קְמִיצַת מִנְחָה",
+        translit: "kemitzat mincha",
+        en: "The taking of the handful of a meal-offering; the baraita says that taken at night it is burned, and the Gemara begins to question this at the foot of the amud."
       }
     ],
     rashiLines: [
@@ -72464,7 +74376,7 @@ const DAF_CONTENT = {
   "29b": {
     canonicalRef: "Yoma 29b",
     daf: "29b",
-    summary: "Can a meal-offering's handful (kometz) removed at night be replaced with a new handful during the day? Rabbi Zeira raises objections from a baraita about principles governing disqualified offerings. Rava analyzes the dispute. The page concludes with Temple hygiene practices: priests who needed to relieve themselves would leave the service area, and a euphemism ('covering one's feet') is used throughout.",
+    summary: "The amud opens with the Gemara's question: why not return the handful taken at night and take a handful again by day? The answer: the one who taught it also gave its reason, that service vessels consecrate even not at their time. An anonymous objection cites a baraita, 'whatever is offered by day is consecrated by day', implying not at night; the Gemara answers that perhaps it is not consecrated to be offered, but is consecrated to be disqualified. Rabbi Zeira objects from a teaching on the bread and frankincense bowls arranged after Shabbat: they are to be left on the table until the next Shabbat, so why is the bread not consecrated and disqualified? Rava says the objector objects well, but the father of Rabbi Avin also states a tannaitic teaching, whose tanna holds that night is not lacking time while a day is. To the challenge that the bread should then be consecrated and disqualified when Friday evening comes, Ravina answers that he removed it beforehand, and Mar Zutra, some say Rav Ashi, that bread arranged not according to its mitzva is as if a monkey arranged it. The amud ends with the Gemara on the quoted words 'this was the rule in the Temple': the feet are explained by drops, but why the hands? Rabbi Abba's answer begins and continues on the next amud.",
     sugyot: [
       {
         id: "yoma-029b-s01",
@@ -72475,25 +74387,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-029b-l01",
           endLineId: "yoma-029b-l20",
           startVilnaLine: 1,
-          endVilnaLine: 20
+          endVilnaLine: 22
         },
         display: {
-          title: "On hold, not invalid: replacing a nighttime kometz",
-          whats: "Can the nighttime kometz of a meal-offering be replaced by a new daytime handful? Rabbi Zeira objects from baraita principles. Rava acknowledges both sides have valid points. The page concludes with Temple hygiene protocol.",
-          hint: "The nighttime kometz question hinges on whether a 'disqualified' offering that can theoretically become valid (once day breaks) is in the same category as an offering whose time has permanently passed."
+          title: "A handful taken at night: consecrated to be disqualified, and the showbread objection",
+          whats: "Why not return a handful taken at night and take a handful again by day? Because service vessels consecrate even not at their time. An anonymous baraita objection ('by day yes, at night no') is answered: not consecrated to be offered, but consecrated to be disqualified. Rabbi Zeira objects from bread arranged after Shabbat, which is left until the next Shabbat: why is it not consecrated and disqualified? Rava: the objection is good, but the father of Rabbi Avin states a tannaitic teaching, whose tanna holds night is not lacking time while a day is. The Friday evening challenge is answered by Ravina and by Mar Zutra, some say Rav Ashi. The amud closes with the Gemara asking why the hands, and Rabbi Abba's answer, which continues on the next amud.",
+          hint: "If the handful cannot be offered at night, why can it not simply be returned and taken again by day?"
         },
         learning: {
-          learnerQuestion: "If a kometz is removed at night, when offerings cannot be burned, is it permanently disqualified, or can a fresh handful simply be taken once day breaks?",
-          coreTension: "The father of Rabbi Avin raises the question of whether a nighttime kometz can be replaced by a new daytime handful. Rabbi Zeira objects from a baraita: an offering whose proper time has not yet arrived cannot be disqualified by improper intent - implying that a nighttime kometz occupies a protected, intermediate status rather than being simply discardable and replaceable at will.",
-          coreMove: "Rava resolves the tension not by picking a side but by affirming both: Rabbi Zeira's objection is well-founded and the father of Rabbi Avin's principle is also well-founded, each describing a different layer of the same status. The practical instruction follows from this: leave the kometz in place without burning it until day breaks, then take a new kometz at the proper time. The page closes with the Mishna's related Temple protocol - any priest who needs to relieve himself must step away from the service area first.",
-          resolution: "The practical ruling is to leave the kometz in place overnight without burning it, and take a new kometz once day breaks - the nighttime kometz is treated as suspended rather than disqualified.",
+          learnerQuestion: "Why can a handful taken at night not be returned to the meal-offering and taken again by day?",
+          coreTension: "The answer given is that service vessels consecrate even not at their time. But a baraita says whatever is offered by day is consecrated by day, implying not at night, and Rabbi Zeira cites a teaching in which bread arranged on the table after Shabbat is simply left until the next Shabbat, so the table did not consecrate and disqualify it.",
+          coreMove: "The Gemara answers the baraita: perhaps what is placed at night is not consecrated to be offered, but it is consecrated to be disqualified (Rashi: by a tevul yom, a mechusar kippurim, going out or remaining overnight, and dawn makes it remain overnight). Rava grants that Rabbi Zeira's objection is good, but says the father of Rabbi Avin also states a tannaitic teaching, so the two must be reconciled (Rashi): his tanna holds that night is not lacking time, while a day is. The handful taken at night is not lacking time; bread arranged a day or more before Shabbat is. When the Gemara asks why the bread is not consecrated and disqualified once Friday evening comes, Ravina answers that he removed it beforehand, and Mar Zutra, some say Rav Ashi, that bread arranged not according to its mitzva is as if a monkey arranged it.",
+          resolution: "The father of Rabbi Avin's reason stands: on Rava's explanation his tanna holds night is not lacking time while a day is, so the handful in the vessel at night is consecrated to be disqualified, and the bread arranged after Shabbat is not consecrated by the table. The Friday evening challenge is answered twice. The Gemara then asks, on the quoted words 'this was the rule in the Temple', why the hands are included, and Rabbi Abba's answer is cut off at the foot of the amud.",
           takeaway: {
             type: "legal_principle",
-            text: "An offering whose proper time simply hasn't arrived yet is not the same halachic category as one that is actually disqualified - the nighttime kometz waits for its moment rather than being thrown out."
+            text: "On this amud, a service vessel consecrates what is placed in it even not at its time, enough to be disqualified though not to be offered; Rava's tanna treats night as not lacking time and a day as lacking time."
           },
-          ahaMoment: "The nighttime kometz is neither 'valid' nor 'permanently invalid' - it is in a waiting state, and this temporal ambiguity drives the entire halachic analysis.",
-          learningBlocker: "The sugya does not say whether the second, daytime kometz is a continuation of the same offering or counts as an entirely new act of removal - it settles the practical outcome (wait, then take a fresh handful) without addressing that conceptual question.",
-          memoryAnchor: "Nighttime kometz = on hold. Wait for day, then take a fresh handful. Don't discard - but don't burn at night either."
+          ahaMoment: "The same night that cannot be used for offering the handful is still close enough to its time for the vessel to consecrate it; a whole day early is lacking time, which is why the bread arranged after Shabbat is untouched.",
+          learningBlocker: "Learners expect 'by day yes, at night no' to mean that nothing placed in a vessel at night is consecrated. The Gemara separates two levels: not consecrated to be offered, but consecrated to be disqualified.",
+          memoryAnchor: "Night handful: in the vessel, consecrated to be disqualified. Bread a day early: lacking time, as if a monkey arranged it."
         },
         lines: [
           { id: "yoma-029b-l01", kind: "gemara", he: "נַהְדְּרֵהּ וְנֶהְדַּר וְנִקְמְצַהּ בִּימָמָא? הוּא תָּנֵי לַהּ\nוְהוּא אָמַר לַהּ: כְּלֵי שָׁרֵת מְקַדְּשִׁין אֲפִילּוּ שֶׁלֹּא\nבִּזְמַנּוֹ.",
@@ -72522,73 +74434,235 @@ const DAF_CONTENT = {
           {
             id: "yoma-029b-l01",
             type: "question",
-            label: "Can nighttime kometz be replaced?",
-            text: "Can a kometz removed at night (when altar service is invalid) be replaced with a fresh handful once day breaks?",
+            label: "Return the handful and take it again by day?",
+            text: "The Gemara asks: let us return it and take a handful again by day?",
             sourceRefs: [
-              "Yoma.29b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l01",
+                vilnaLine: 1
+              }
             ]
           },
           {
-            id: "yoma-029b-l05",
-            type: "proof",
-            label: "Baraita: offerings not-yet-ready cannot be disqualified",
-            text: "A baraita teaches: an offering whose proper time has not yet arrived cannot be disqualified by improper intent - suggesting nighttime kometz is in a protected state.",
+            id: "yoma-029b-l02",
+            type: "answer",
+            label: "Service vessels consecrate even not at their time",
+            text: "He taught it and he gave its reason: service vessels consecrate even not at their time. Rava names him on line 14 as the father of Rabbi Avin. Rashi: the reason is his own; once the handful is consecrated in the vessel as the handful, it does not revert, and the rest is the remainder.",
             sourceRefs: [
-              "Yoma.29b.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l01",
+                vilnaLine: 2
+              }
+            ]
+          },
+          {
+            id: "yoma-029b-l03",
+            type: "objection",
+            label: "Baraita: what is offered by day is consecrated by day",
+            text: "An objection (מיתיבי) from a baraita: whatever is offered by day is consecrated by day, whatever is offered at night is consecrated at night, and whatever is offered by day and at night is consecrated by day and at night. So what is offered by day is consecrated by day, yes, and at night, no. Rashi gives examples: meal-offerings, frankincense, blood and incense by day; the libation meal-offering at night.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l03",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l03",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l03",
+                vilnaLine: 7
+              }
             ]
           },
           {
             id: "yoma-029b-l07",
-            type: "objection",
-            label: "R. Zeira: this proves no replacement",
-            text: "Rabbi Zeira: the baraita principle shows a nighttime kometz cannot simply be replaced - it has a valid future and must wait for its time.",
+            type: "answer",
+            label: "Not consecrated to be offered, but to be disqualified",
+            text: "The Gemara answers: perhaps it is not consecrated to be offered, but it is consecrated to be disqualified. Rashi: disqualified by a tevul yom or a mechusar kippurim who touches it, by going out and by remaining overnight; dawn makes it remain overnight, so the handful taken at night is disqualified, since it no longer reverts.",
             sourceRefs: [
-              "Yoma.29b.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l03",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l03",
+                vilnaLine: 8
+              }
+            ]
+          },
+          {
+            id: "yoma-029b-l08",
+            type: "objection",
+            label: "Rabbi Zeira: bread and bowls arranged after Shabbat",
+            text: "Rabbi Zeira objects from a teaching: if he arranged the bread and the bowls after Shabbat and burned the bowls on Shabbat, it is disqualified. Rashi: it was not arranged on Shabbat to stand there seven days as prescribed, so it lacks time.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l08",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l08",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l08",
+                vilnaLine: 10
+              }
             ]
           },
           {
             id: "yoma-029b-l10",
-            type: "resolution",
-            label: "Leave in place, take new kometz at day",
-            text: "Practical ruling: leave the offering in place overnight; in the morning take a new kometz properly.",
+            type: "objection",
+            label: "Leave it to the next Shabbat; why not consecrated?",
+            text: "The teaching continues: how shall he act? He leaves it for the next Shabbat, for even if it stood on the table many days, it does not matter. And why? Let it be consecrated and disqualified! Rashi: if service vessels consecrate even not at their time, the table should consecrate the bread from the first day of the week and disqualify it.",
             sourceRefs: [
-              "Yoma.29b.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l10",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l10",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l10",
+                vilnaLine: 12
+              }
             ]
           },
           {
-            id: "yoma-029b-l12",
-            type: "resolution",
-            label: "Rava: both sides valid",
-            text: "Rava says both Rabbi Zeira's objection and the father of Rabbi Avin's principle are correctly stated - they resolve different aspects of the question.",
+            id: "yoma-029b-l13",
+            type: "answer",
+            label: "Rava: night is not lacking time, a day is",
+            text: "Rava: the one who objects objects well, and the father of Rabbi Avin also states a tannaitic teaching (Rashi: not an amora's statement that could simply be refuted, so the two teachings must be reconciled). He holds that night is not lacking time, while a day is lacking time. Rashi: the handful at night was fit to be consecrated in the morning, so the vessel consecrates it at night; bread whose time is not until the Shabbat day lacks time all the more.",
             sourceRefs: [
-              "Yoma.29b.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l13",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l13",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l13",
+                vilnaLine: 15
+              }
             ]
           },
           {
             id: "yoma-029b-l16",
-            type: "ruling",
-            label: "Mishna: bathroom = leave service",
-            text: "Any priest who needs to relieve himself ('cover his legs') must leave the service area before doing so.",
+            type: "challenge",
+            label: "When Friday evening comes, let it be consecrated",
+            text: "The Gemara challenges: when evening comes, let it be consecrated and disqualified! Rashi: on Friday night, which is not lacking time, the table should consecrate the bread, and by morning it would be disqualified by remaining overnight.",
             sourceRefs: [
-              "Yoma.29b.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l16",
+                vilnaLine: 16
+              }
+            ]
+          },
+          {
+            id: "yoma-029b-l17",
+            type: "answer",
+            label: "Ravina: he removed it beforehand",
+            text: "Ravina: the case is where he removed it beforehand. Rashi: close to dark on Friday.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l16",
+                vilnaLine: 17
+              }
+            ]
+          },
+          {
+            id: "yoma-029b-l18",
+            type: "answer",
+            label: "Mar Zutra or Rav Ashi: as if a monkey arranged it",
+            text: "Mar Zutra, and some say Rav Ashi: even if he did not remove it, since he arranged it not according to its mitzva, it is as if a monkey arranged it. Rashi: it was arranged while lacking time, unlike a handful taken at night or bread arranged on Friday night, and when its time comes the table does not consecrate it until he removes it and arranges it again.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l16",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l16",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l16",
+                vilnaLine: 19
+              }
+            ]
+          },
+          {
+            id: "yoma-029b-l20",
+            type: "question",
+            label: "Feet because of drops, but why the hands?",
+            text: "On the quoted words 'this was the rule in the Temple', the Gemara asks: granted the feet, because of drops; but the hands, what is the reason? Rabbi Abba begins: 'this says...', and his answer continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l20",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l20",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l20",
+                vilnaLine: 22
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "kometz (handful) service",
-          "meal-offering (mincha)",
-          "nighttime Temple service rule"
+          "Background from 29a: the father of Rabbi Avin taught that not only that, but also the pinching (melika) of a bird and the taking of a meal-offering's handful at night: it is to be burned. The Gemara granted this for the bird burnt-offering, since what was done was done, and turned to the handful.",
+          "Rashi on this amud: the handful (kometz) taken from a meal-offering requires placement in a service vessel, and the bread is arranged on the table on Shabbat to stand there seven days."
         ],
         misconceptions: [
           {
-            misconception: "A kometz removed at night is permanently invalid and must be discarded.",
-            correction: "It is actually in a waiting state and can be followed by a valid daytime kometz."
+            misconception: "A handful taken at night can simply be returned to the meal-offering and a new handful taken by day.",
+            correction: "The answer on lines 1 to 3 is that service vessels consecrate even not at their time. Rashi: once consecrated in the vessel as the handful it does not revert, and at dawn it is disqualified by remaining overnight."
           },
           {
-            misconception: "The baraita about 'offerings not yet ready' applies only to future-timed offerings.",
-            correction: "The Gemara applies it to nighttime offerings that will become valid at dawn."
+            misconception: "The baraita's 'by day yes, at night no' shows that nothing placed in a service vessel at night is consecrated at all.",
+            correction: "The Gemara answers that perhaps it is not consecrated to be offered, but it is consecrated to be disqualified (lines 7 to 8)."
+          },
+          {
+            misconception: "Rava rejects Rabbi Zeira's objection as weak.",
+            correction: "Rava says the one who objects objects well; he keeps the father of Rabbi Avin's view because it is a tannaitic teaching, and explains that its tanna holds night is not lacking time while a day is."
           }
         ],
         relatedSugyot: [
@@ -72603,38 +74677,64 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Kometz removed at night: in waiting state. Dawn breaks: valid time resumes. New kometz taken in daytime.",
-            type: "timeline",
-            label: "Nighttime kometz status"
+            item: "Night before the time (not lacking time): a handful in a service vessel is consecrated to be disqualified. A day or more before the time (lacking time): bread arranged after Shabbat is not consecrated by the table.",
+            type: "contrast"
           },
           {
-            item: "Priests step outside the service area to relieve themselves before returning to Temple duty",
-            type: "place",
-            label: "Temple service area exit for hygiene"
+            item: "Bread arranged after Shabbat: left until the next Shabbat; challenge at Friday evening; Ravina: removed before dark; Mar Zutra or Rav Ashi: as if a monkey arranged it",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the ruling if a priest takes the kometz from a meal-offering at night?",
-            answer: "The offering is left in place; the priest waits until daytime and takes a new, valid kometz then."
+            question: "What answer does the amud give to 'let us return it and take a handful again by day'?",
+            answer: "Service vessels consecrate even not at their time (lines 2 to 3). Rashi: once the handful is consecrated in the vessel, it does not revert.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l01",
+                vilnaLine: 2
+              }
+            ]
           },
           {
-            question: "What does the Temple protocol require of a priest who needs to relieve himself?",
-            answer: "The priest must leave the Temple service area before relieving himself ('covering his legs')."
+            question: "How does Rava keep the father of Rabbi Avin's view after granting that Rabbi Zeira's objection is good?",
+            answer: "He says the father of Rabbi Avin also states a tannaitic teaching, whose tanna holds that night is not lacking time while a day is lacking time; so the handful at night is consecrated, but bread arranged after Shabbat is not.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l13",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l13",
+                vilnaLine: 15
+              }
+            ]
+          },
+          {
+            question: "Who says that bread arranged not according to its mitzva is as if a monkey arranged it?",
+            answer: "Mar Zutra, and some say Rav Ashi. Ravina answers differently: he removed it before Friday evening.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-029b-l16",
+                vilnaLine: 17
+              }
+            ]
           }
         ],
-        finalRuling: "A nighttime kometz is not permanently disqualified - a new daytime kometz may be taken. Priests must leave service to relieve themselves.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
           "kometz",
-          "meal-offering",
-          "nighttime service",
-          "disqualification",
-          "R. Zeira",
-          "Rava",
-          "Temple hygiene",
-          "kissui raglayim"
+          "service-vessels",
+          "consecrated-to-be-disqualified",
+          "lacking-time",
+          "showbread",
+          "hands-and-feet"
         ],
         review: "reviewed"
       }
@@ -72643,17 +74743,32 @@ const DAF_CONTENT = {
       {
         he: "קֹמֶץ",
         translit: "kometz",
-        en: "Handful; the measured scoop of flour removed from a meal-offering (mincha) and burned on the altar."
+        en: "The handful taken from a meal-offering. Rashi: it requires placement in a service vessel, and once consecrated there as the handful it does not revert, so the rest of the meal-offering becomes the remainder (shirayim)."
       },
       {
-        he: "כִּסּוּי רַגְלַיִם",
-        translit: "kissui raglayim",
-        en: "Covering of legs; a biblical euphemism for relieving oneself (defecation)."
+        he: "כְּלֵי שָׁרֵת",
+        translit: "kelei sharet",
+        en: "Service vessels of the Temple. The answer on lines 2 to 3: they consecrate what is placed in them even not at its time."
       },
       {
-        he: "מִנְחָה",
-        translit: "mincha",
-        en: "Meal-offering; a grain offering, part of which (the kometz) is burned on the altar."
+        he: "קָדוֹשׁ לִיפָּסֵל",
+        translit: "kadosh lipasel",
+        en: "Consecrated to be disqualified: the Gemara's answer on lines 7 to 8, that something not consecrated to be offered may still be consecrated enough to become disqualified. Rashi lists contact with a tevul yom or a mechusar kippurim, going out, and remaining overnight."
+      },
+      {
+        he: "מְחוּסַּר זְמַן",
+        translit: "mechusar zeman",
+        en: "Lacking time: not yet at its time. Rava's explanation (lines 15 to 16): night is not lacking time, a day is."
+      },
+      {
+        he: "בָּזִיכִין",
+        translit: "bazichin",
+        en: "The bowls of frankincense set with the bread on the table; in Rabbi Zeira's objection they were arranged after Shabbat and burned on Shabbat."
+      },
+      {
+        he: "נִיצוֹצוֹת",
+        translit: "nitzotzot",
+        en: "Drops; the Gemara's reason on line 21 for the feet, before it asks about the hands."
       }
     ],
     rashiLines: [
@@ -73427,7 +75542,7 @@ const DAF_CONTENT = {
   "30a": {
     canonicalRef: "Yoma 30a",
     daf: "30a",
-    summary: "Temple hygiene obligations for priests: brushing drops of urine off legs is a mitzva. Rav Pappa discusses excrement in an unusual location. A baraita on washing hands before a meal. Then the Mishna: anyone who enters the Temple courtyard for service must immerse (tevila) even if already pure. Ben Zoma and Rabbi Yehuda dispute the reason for this requirement: is it a biblical obligation or a rabbinic ordinance to remind worshippers of their purity status?",
+    summary: "The amud opens with the words 'it is a mitzva to rub' (Rashi: to rub away with one's hand the drops of urine on one's legs), which the Gemara says support Rabbi Ami: a man may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rav Pappa forbids reciting Shema with excrement in its place; the Gemara sets the case as excrement visible when he sits and not when he stands, and distinguishes it from the dispute of Rav Huna and Rav Chisda over excrement on one's flesh: in its place the filth is great. A baraita on a meal: one who went out to urinate washes one hand; if he spoke with his fellow and lingered, both hands, and not outside, because of suspicion, but at his place, returning the jug to the guests. Rav Chisda limits this to one who comes in to drink; one who comes in to eat washes outside, since he is known to be fastidious, and Rav Nachman bar Yitzchak says of himself that this holds even when he drinks. The Mishnah: no one enters the courtyard for the service, even if pure, until he immerses; the High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva except this one (Rashi: the first), with a linen sheet spread between him and the people. Asked why this immersion is needed, ben Zoma argues a fortiori from one who moves from sacred to sacred; Rabbi Yehuda calls it a serekh tevila, so that he remembers an old impurity and withdraws. The Gemara asks in what they disagree, and the amud ends with the question.",
     sugyot: [
       {
         id: "yoma-030a-s01",
@@ -73438,25 +75553,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-030a-l01",
           endLineId: "yoma-030a-l18",
           startVilnaLine: 1,
-          endVilnaLine: 18
+          endVilnaLine: 22
         },
         display: {
-          title: "Visible matters: Temple hygiene from urine drops to public hand-washing",
-          whats: "Temple hygiene requirements: brushing urine drops is a mitzva. Rav Pappa's case about excrement. A baraita about washing hands before meals and where to do so publicly.",
-          hint: "Physical purity and hygiene are taken seriously in the Temple context - even minor hygiene matters have halachic dimensions."
+          title: "Drops of urine, Shema with excrement in its place, and washing when coming back to a meal",
+          whats: "The words 'it is a mitzva to rub' (Rashi: with one's hand, the drops of urine on one's legs) support Rabbi Ami: a man may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rav Pappa: with excrement in its place one may not recite Shema. The Gemara finds the case, excrement visible when sitting and not when standing, and sets it apart from excrement on one's flesh, where Rav Huna permits Shema and Rav Chisda forbids: in its place the filth is great. A baraita on a meal: one who went out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands, not outside, because of suspicion, but at his place, and returns the jug to the guests. Rav Chisda: only when he comes in to drink; to eat, he washes outside, as it is known that he is fastidious. Rav Nachman bar Yitzchak: and I, even to drink, they know that I am fastidious.",
+          hint: "If visible excrement obviously bars Shema and excrement that cannot be seen cannot bar it, what case does Rav Pappa mean?"
         },
         learning: {
-          learnerQuestion: "Why do minor hygiene matters like urine drops on a priest's legs, or where to wash hands before a meal, get treated as halachic concerns at all?",
-          coreTension: "Temple purity discourse might seem to concern only major ritual impurity, but the Gemara extends it to minor physical hygiene: it is a mitzva for a priest to brush away urine drops so they cannot be seen, and Rav Pappa works out how this concern applies differently when residue sits on the skin rather than in its natural location.",
-          coreMove: "From there the Gemara pivots to a parallel concern outside the Temple: a baraita on washing hands before a meal, where Rav Chisda rules that the washing should be done where others can see it, so the practice isn't mistaken for an idiosyncratic stringency.",
-          resolution: "The practical rulings stand as stated: a priest brushes away visible urine residue, and a person washes hands before a meal in view of others rather than hidden away.",
+          learnerQuestion: "What case does Rav Pappa mean when he forbids Shema with excrement in its place, and where does one who left a meal to urinate wash his hands when he comes back?",
+          coreTension: "Rav Pappa's ruling seems to have no case: if the excrement is visible the ruling is obvious, and if it is not visible, the Torah was not given to the ministering angels. Once a case is found, the ruling seems no different from excrement on one's flesh, where Rav Huna permits reciting Shema.",
+          coreMove: "The Gemara sets the case as excrement visible when he sits and not visible when he stands, and distinguishes: in its place the filth is great, not in its place it is not great (Rashi: in its place it is warm, has not gone out to the air, and its smell has not dispersed). At the meal, the baraita has the one who lingered wash both hands at his place rather than outside, because of suspicion (Rashi: so that people do not say he did not wash), and Rav Chisda limits this to one who comes in to drink.",
+          resolution: "Rav Pappa's ruling stands for excrement visible when he sits, and it is set apart from excrement on one's flesh. The baraita's rule against washing outside holds for one who comes in to drink; one who comes in to eat washes outside (Rav Chisda), and Rav Nachman bar Yitzchak says that he himself may do so even to drink, since it is known that he is fastidious.",
           takeaway: {
             type: "legal_principle",
-            text: "Dignity in service runs from major ritual purity down to small visible details - what is seen reflects what is expected, whether in the Temple courtyard or at an ordinary meal."
+            text: "Rabbi Ami forbids going out with drops of urine on one's legs because of the rumor it brings on one's children. The meal baraita forbids washing outside because of suspicion that one did not wash, and Rav Chisda says this does not apply to one who comes in to eat, since he is known to be fastidious."
           },
-          ahaMoment: "Temple purity isn't only about ritual impurity (tum'ah) - it includes physical hygiene standards that reflect the dignity of divine service.",
-          learningBlocker: "The sugya does not say whether these hygiene requirements are halachically obligatory in a way that would disqualify service if violated, or whether they are standards of dignity that are socially expected but not legally enforceable.",
-          memoryAnchor: "Temple hygiene rule: visible = not permitted. Brush it, clean it, wash where others see. Dignity in divine service runs from major impurity down to minor hygiene."
+          ahaMoment: "Posture settles Rav Pappa's case: excrement seen when he sits but not when he stands is neither obvious nor impossible, and that is the case in which he forbids Shema.",
+          learningBlocker: "Learners read the meal baraita as a warning against looking overly pious. Its reason is suspicion (מפני חשד): Rashi, so that people do not say he did not wash; and passing the jug to the guests, Rashi says, is only to make known that he washed.",
+          memoryAnchor: "Rub off the drops. Seen sitting, hidden standing: no Shema. Back to drink: wash at your seat. Back to eat: wash outside."
         },
         lines: [
           { id: "yoma-030a-l01", kind: "gemara", he: "מִצְוָה לְשַׁפְשֵׁף. מְסַיַּיע לֵיהּ לְרַבִּי אַמֵּי, דְּאָמַר\nרַבִּי אַמֵּי: אָסוּר לְאָדָם שֶׁיֵּצֵא בְּנִיצוֹצוֹת שֶׁעַל\nגַּבֵּי רַגְלָיו, מִפְּנֵי שֶׁנִּרְאֶה כִּכְרוּת שׇׁפְכָה, וּמוֹצִיא\nלַעַז עַל בָּנָיו שֶׁהֵן מַמְזֵרִים.",
@@ -73478,85 +75593,315 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-030a-l01",
-            type: "ruling",
-            label: "Brushing urine drops: mitzva",
-            text: "It is a mitzva for a priest to brush residual urine drops from his legs so they cannot be seen.",
+            type: "teaching",
+            label: "Rabbi Abba (continued from 29b): it is a mitzva to rub",
+            text: "The amud opens with the end of a sentence: 'it is a mitzva to rub' (מצוה לשפשף). Rashi: to rub away with one's hand the drops of urine that splash onto one's legs.",
             sourceRefs: [
-              "Yoma.30a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 1
+              }
             ]
           },
           {
-            id: "yoma-030a-l03",
-            type: "case",
-            label: "Rav Pappa: excrement location distinction",
-            text: "Rav Pappa discusses a case where excrement is on the flesh (distinct from its natural location) and how the prayer/service prohibition applies differently.",
+            id: "yoma-030a-l02",
+            type: "support",
+            label: "This supports Rabbi Ami",
+            text: "The Gemara: this supports Rabbi Ami, who said: a man may not go out with drops (of urine) on his legs, because he looks like a kerut shofkha, and he brings a rumor on his children that they are mamzerim. Rashi: a severed member's urine trickles rather than flowing in a stream, and such a man cannot father children, so people would say his children are not his.",
             sourceRefs: [
-              "Yoma.30a.2",
-              "Yoma.30a.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 3
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l04",
+            type: "ruling",
+            label: "Rav Pappa: no Shema with excrement in its place",
+            text: "Rav Pappa said: with excrement in its place, it is forbidden to recite Shema. Rashi: in its place means at the opening of the anus.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 5
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l05",
+            type: "question",
+            label: "What is the case? Visible sitting, hidden standing",
+            text: "The Gemara asks what the case is: if the excrement is visible, the ruling is obvious; if it is not visible, the Torah was not given to the ministering angels. It answers: the ruling is needed where it is visible when he sits and not visible when he stands.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 7
+              }
             ]
           },
           {
             id: "yoma-030a-l08",
-            type: "ruling",
-            label: "Hand-washing visibility rule",
-            text: "Rav Chisda: one should wash hands before a meal only where others can see, to avoid the appearance of unusual piety.",
+            type: "objection",
+            label: "How is this different from excrement on his flesh?",
+            text: "The Gemara asks how this differs from excrement on his flesh, as it was stated: excrement on his flesh, or his hands were in the bathroom, Rav Huna said one may recite Shema and Rav Chisda said one may not. Rashi: his hands were put through a hole in a partition, with the bathroom on its other side; Rav Chisda's reason is 'all my bones shall say' (Psalms 35), not the foul smell; so Rav Pappa is difficult from both of them.",
             sourceRefs: [
-              "Yoma.30a.4",
-              "Yoma.30a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 11
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l12",
+            type: "answer",
+            label: "In its place the filth is great",
+            text: "The Gemara answers: in its place the filth is great; not in its place the filth is not great. Rashi: in its place it is warm, has not gone out to the air, and its smell has not dispersed.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 12
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l08",
+                vilnaLine: 13
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l13",
+            type: "teaching",
+            label: "Baraita, a halakha at a meal: one hand or both",
+            text: "The Sages taught, a halakha at a meal: a person who goes out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands and enters. Rashi: the one hand is the one with which he rubbed away the drops; having lingered, he turned his mind from his meal and did not guard his hands, which are busy.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 15
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l16",
+            type: "ruling",
+            label: "Not outside, because of suspicion",
+            text: "When he washes, he should not wash outside and enter, because of suspicion; rather he enters, sits in his place, washes both hands, and returns the jug (tefiach) to the guests. Rashi: suspicion, so that people do not say he did not wash; the jug is passed to the guests and the attendant asks whether anyone needs to wash, only to make known that this one washed.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 18
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l18",
+            type: "qualification",
+            label: "Rav Chisda: only to drink; to eat, he washes outside",
+            text: "Rav Chisda said: we said this only for drinking; but to eat, he washes outside and enters, because it is well known that he is fastidious. Rashi: the baraita's case is one who no longer needs to eat but comes in to drink, as they used to prolong their drinking after the meal, and he must still wash lest he put a piece of bread into his mouth; one who comes in to eat is known to be fastidious and is not suspected.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 20
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l21",
+            type: "statement",
+            label: "Rav Nachman bar Yitzchak: even to drink, for me",
+            text: "Rav Nachman bar Yitzchak said: and I, even to drink, they know that I am fastidious.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 22
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Temple purity standards",
-          "prayer/service prohibitions with bodily functions"
+          "Background from 29b: on the Mishnah's words 'this was the rule in the Temple', the Gemara said the feet are understood, because of drops of urine, but asked what the reason is for the hands; Rabbi Abba answered 'this says that it is a mitzva', and the amud opens with the rest of his sentence, 'to rub'.",
+          "Keriat shema: the recitation of the Shema, the subject of Rav Pappa's ruling and of the dispute of Rav Huna and Rav Chisda."
         ],
         misconceptions: [
           {
-            misconception: "Temple purity rules only concern major ritual impurity.",
-            correction: "Even minor hygiene matters like urine drops on legs have halachic significance in the Temple context."
-          }
-        ],
-        relatedSugyot: [
-          {
-            daf: "29b",
-            sugyaId: "yoma-029b-s01"
+            misconception: "The rule about rubbing off drops of urine is said here of priests in the Temple.",
+            correction: "Rabbi Ami speaks of any man (אסור לאדם): he may not go out with drops of urine on his legs, because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim."
           },
           {
-            daf: "30a",
-            sugyaId: "yoma-030a-s02"
+            misconception: "Rav Pappa forbids Shema whenever there is any excrement in the body.",
+            correction: "The Gemara rejects that reading, since the Torah was not given to the ministering angels; the case is excrement visible when he sits and not visible when he stands."
+          },
+          {
+            misconception: "The baraita tells the diner to wash in view so as not to look more scrupulous than others.",
+            correction: "The reason is suspicion (מפני חשד); Rashi: so that people do not say he did not wash. Passing the jug to the guests makes known that he washed."
+          },
+          {
+            misconception: "Rav Chisda forbids washing outside even for one who comes in to eat.",
+            correction: "The reverse: Rav Chisda limits the baraita to one who comes in to drink; one who comes in to eat washes outside and enters, since it is known that he is fastidious."
           }
         ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Major ritual impurity (requires full purification) vs minor hygiene (brushing, washing) both matter in Temple context",
-            type: "contrast",
-            label: "Hygiene levels in Temple service"
+            item: "Excrement in its place: visible when he sits, not visible when he stands; the case in which Rav Pappa forbids Shema",
+            type: "contrast"
+          },
+          {
+            item: "Coming back to the meal: to drink, he washes at his place and returns the jug to the guests; to eat, he washes outside and enters (Rav Chisda)",
+            type: "contrast"
+          },
+          {
+            item: "Went out to urinate: one hand; spoke with his fellow and lingered: both hands",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What hygiene practice is considered a mitzva for Temple priests regarding their legs?",
-            answer: "Brushing residual drops of urine from the legs so they are not visible - maintaining physical cleanliness as part of Temple service dignity."
+            question: "Why does Rabbi Ami forbid a man to go out with drops of urine on his legs?",
+            answer: "Because he looks like a kerut shofkha and brings a rumor on his children that they are mamzerim. Rashi: such a man's urine trickles and he cannot father children, so people would say his children are not his.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l01",
+                vilnaLine: 3
+              }
+            ]
           },
           {
-            question: "Why does Rav Chisda say one should wash hands before meals only where others can see?",
-            answer: "To avoid appearing excessively pious - washing in a hidden place might suggest one considers oneself more scrupulous than others."
+            question: "Why can Rav Pappa's ruling be neither about excrement that is plainly visible nor about excrement that cannot be seen, and what case does the Gemara give?",
+            answer: "Visible excrement would make the ruling obvious, and excrement that is not visible cannot forbid Shema, since the Torah was not given to the ministering angels. The case is excrement visible when he sits and not visible when he stands.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l04",
+                vilnaLine: 7
+              }
+            ]
+          },
+          {
+            question: "Why may the diner who lingered outside not wash his hands outside, and to whom does Rav Chisda limit this?",
+            answer: "Because of suspicion (Rashi: that people would say he did not wash). Rav Chisda: only to one who comes in to drink; one who comes in to eat washes outside, since it is known that he is fastidious.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l13",
+                vilnaLine: 16
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l18",
+                vilnaLine: 19
+              }
+            ]
           }
         ],
-        finalRuling: "Hygiene standards for Temple priests include brushing urine residue. Hand-washing before meals should be done where visible.",
-        difficulty: "intro",
+        finalRuling: "Rabbi Ami: a man may not go out with drops of urine on his legs. Rav Pappa, in the case the Gemara gives: with excrement in its place, visible when he sits and not when he stands, one may not recite Shema. The baraita, a halakha at a meal: one who went out to urinate washes one hand and enters; if he spoke with his fellow and lingered, he washes both hands, not outside, because of suspicion, but at his place, and returns the jug to the guests. Rav Chisda: this is only for one who comes in to drink; one who comes in to eat washes outside and enters.",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Temple hygiene",
-          "urine drops",
+          "urine-drops",
+          "kerut-shofkha",
+          "keriat-shema",
           "excrement",
-          "hand washing",
-          "Rav Pappa",
-          "Rav Chisda",
-          "Temple purity",
-          "public appearance"
+          "hand-washing",
+          "meal",
+          "suspicion"
         ],
         review: "reviewed"
       },
@@ -73572,21 +75917,22 @@ const DAF_CONTENT = {
           endVilnaLine: 35
         },
         display: {
-          title: "Already pure, still immerses: Ben Zoma and Rabbi Yehuda on the reminder immersion",
-          whats: "Mishna: any priest entering the Temple courtyard for service must immerse even if already pure. Ben Zoma says this is a biblical requirement; Rabbi Yehuda calls it a rabbinic precaution to reinforce awareness of purity.",
-          hint: "The immersion before Temple service is not about purification (since the priest is already pure) but about preparation and intentionality - the disagreement is whether this is biblical or rabbinic in source."
+          title: "Immersion even for the pure: ben Zoma's a fortiori and Rabbi Yehuda's reminder of old impurity",
+          whats: "Mishnah: no one enters the courtyard for the service, even if pure, until he immerses. The High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva, except this one alone; they spread a linen sheet between him and the people. Gemara: they asked ben Zoma why this immersion is needed. He answered a fortiori: if one who moves from sacred to sacred, from a place punished by karet to a place punished by karet, requires immersion, one who moves from ordinary to sacred, from a place not punished by karet to one that is, surely does. Rabbi Yehuda: it is a serekh tevila, so that he remembers an old impurity he has and withdraws. The Gemara asks in what they disagree, and the amud ends with the question.",
+          hint: "If a person is already pure, why must he immerse before entering the courtyard for the service?"
         },
         learning: {
-          learnerQuestion: "If a priest is already ritually pure, why does the Mishna still require him to immerse before Temple service, and is that requirement biblical or rabbinic?",
-          coreTension: "The Mishna states flatly that no one enters the Temple courtyard for service without immersing, even if already pure - a requirement that cannot be purifying anyone, since the entrant is pure to begin with. Ben Zoma derives the requirement from the verse about the High Priest's Yom Kippur immersion, treating it as biblical and applying broadly to all Temple-service immersions; Rabbi Yehuda holds instead that it is only a rabbinic precaution, a 'reminder immersion' meant to make a priest consciously aware of his purity status before serving.",
-          coreMove: "Having laid out the two positions, the Gemara asks the natural follow-up: what practical halachic difference actually flows from calling the immersion biblical versus rabbinic, since either way every priest currently immerses before service?",
+          learnerQuestion: "Why must even a pure person immerse before entering the courtyard for the service, and how do ben Zoma and Rabbi Yehuda explain it?",
+          coreTension: "The Mishnah requires immersion before entering the courtyard for the service even of one who is pure, so the immersion is not removing an impurity he is known to have. They asked ben Zoma why this immersion is needed.",
+          coreMove: "Ben Zoma argues a fortiori: if moving from sacred to sacred, from one place punished by karet to another, requires immersion (Rashi: the High Priest between his five services on Yom Kippur, which go from outside to inside and back), moving from ordinary to sacred, from a place not punished by karet to one that is, surely does. Rabbi Yehuda gives another reason: it is a serekh tevila, so that he remembers an old impurity he has and withdraws (Rashi: there is no Torah obligation here).",
+          resolution: "Not resolved on this amud: the Gemara asks in what ben Zoma and Rabbi Yehuda disagree, and the amud ends with the question; the discussion continues on the next amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "An immersion can function as ritual preparation and intentionality rather than purification - Ben Zoma and Rabbi Yehuda agree on the practice but disagree on whether it is a biblical mandate or a rabbinic reminder."
+            type: "conceptual",
+            text: "The immersion of one who is pure gets two reasons: ben Zoma's a fortiori from the immersion of one who moves from sacred to sacred, and Rabbi Yehuda's serekh tevila, which brings him to remember an old impurity and withdraw."
           },
-          ahaMoment: "The immersion isn't a purification - it's a consciousness-raising act. Even a pure priest must go through a physical act that says 'I am entering the realm of the sacred.' Ben Zoma finds a biblical basis; R. Yehuda says it's good practice.",
-          learningBlocker: "The Gemara raises the practical-difference question between Ben Zoma's and Rabbi Yehuda's positions but does not answer it within this sugya - the resolution is deferred to the following daf.",
-          memoryAnchor: "Immersion before Temple = not about purity, about intentionality. Like putting on a uniform - you're already qualified, but the ritual act marks the transition."
+          ahaMoment: "On Rabbi Yehuda's reason the immersion works through memory: going down to immerse brings to mind an impurity he had forgotten, and then, Rashi says, he stays out of the courtyard that day until his sun sets after the immersion.",
+          learningBlocker: "Learners take Rabbi Yehuda to mean that the immersion reminds the priest that he is pure. He says the opposite: it is so that he remembers an old impurity he has (טומאה ישנה שבידו) and withdraws.",
+          memoryAnchor: "Ben Zoma: sacred to sacred needs it, so ordinary to sacred surely does. Rabbi Yehuda: immerse, remember, withdraw."
         },
         lines: [
           { id: "yoma-030a-l22", kind: "mishna", he: "מַתְנִי׳\nאֵין אָדָם נִכְנָס לָעֲזָרָה לַעֲבוֹדָה אֲפִילּוּ טָהוֹר\nעַד שֶׁיִּטְבּוֹל. חָמֵשׁ טְבִילוֹת וַעֲשָׂרָה קִדּוּשִׁין\nטוֹבֵל כֹּהֵן גָּדוֹל וּמְקַדֵּשׁ בּוֹ בַּיּוֹם, וְכוּלָּן בַּקֹּדֶשׁ עַל\nבֵּית הַפַּרְוָה, חוּץ מִזּוֹ בִּלְבַד. פֵּרְסוּ סָדִין שֶׁל\nבּוּץ בֵּינוֹ לְבֵין הָעָם (קִידֵּשׁ יָדָיו וְרַגְלָיו).",
@@ -73606,120 +75952,281 @@ const DAF_CONTENT = {
           {
             id: "yoma-030a-l22",
             type: "ruling",
-            label: "Mishna: immerse before Temple service",
-            text: "No one enters the Temple courtyard for service without immersing, even if already pure.",
+            label: "Mishnah: immersion even for one who is pure",
+            text: "No one enters the courtyard for the service, even if pure, until he immerses. Rashi: 'for the service' is not precise, for a person does not enter the courtyard at all until he immerses, and the reason is explained in the Gemara.",
             sourceRefs: [
-              "Yoma.30a.6"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 24
+              }
             ]
           },
           {
             id: "yoma-030a-l24",
-            type: "question",
-            label: "Ben Zoma's derivation",
-            text: "Ben Zoma: how do we know pure people must immerse? He derives it from the High Priest's immersion verse - all Temple immersions share the same character.",
+            type: "ruling",
+            label: "Five immersions and ten sanctifications, all on the Beit HaParva except this one",
+            text: "The High Priest immerses five times and sanctifies ten times on that day, all in the sacred area on the Beit HaParva, except this one alone. Rashi: the Gemara derives the five; Beit HaParva means the roof of its chamber; the exception is the first immersion, which is not an obligation of Yom Kippur, since it occurs every day, while of the Yom Kippur immersions it is written 'in a sacred place' in the passage of Acharei Mot.",
             sourceRefs: [
-              "Yoma.30a.7"
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 25
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l26",
+            type: "action",
+            label: "A linen sheet between him and the people",
+            text: "They spread a sheet of linen (butz) between him and the people. The words 'he sanctified his hands and feet' that follow stand in parentheses in the print.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 26
+              },
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 27
+              }
             ]
           },
           {
             id: "yoma-030a-l28",
-            type: "claim",
-            label: "R. Yehuda: rabbinic reminder immersion",
-            text: "Rabbi Yehuda disagrees: this is not a biblical obligation but a rabbinic precaution - an 'ancillary immersion' to remind priests that they are already pure.",
+            type: "question",
+            label: "They asked ben Zoma: this immersion, why?",
+            text: "Gemara: they asked ben Zoma why this immersion is needed. Rashi: the immersion of every morning; why is it needed for one who is pure?",
             sourceRefs: [
-              "Yoma.30a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 28
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l29",
+            type: "answer",
+            label: "Ben Zoma's a fortiori",
+            text: "Ben Zoma: if one who moves from sacred to sacred, and from a place punished by karet to a place punished by karet, requires immersion, then one who moves from ordinary to sacred, and from a place not punished by karet to a place punished by karet, is it not right that he requires immersion? Rashi: the first is the High Priest in the five services of Yom Kippur, going from outside to inside and from inside to outside; both places are sacred, one who enters either impure is liable to karet, and he immerses between one service and the next, as derived later in the chapter (32a); the second is one who comes from his home to the courtyard.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 33
+              }
+            ]
+          },
+          {
+            id: "yoma-030a-l33",
+            type: "dispute",
+            label: "Rabbi Yehuda: a serekh tevila, to recall an old impurity",
+            text: "Rabbi Yehuda says: it is a serekh tevila, so that he will remember an old impurity that he has and withdraw. Rashi: there is no Torah obligation here, only an attachment to the name 'immersion', so that it comes to his mind that immersion is only for the impure; he remembers an impurity he had forgotten and refrains from coming to the courtyard that day until his sun sets after the immersion, and does not serve that day.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l33",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l33",
+                vilnaLine: 34
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l33",
+                vilnaLine: 35
+              }
             ]
           },
           {
             id: "yoma-030a-l35",
             type: "question",
-            label: "Practical difference between their views",
-            text: "The Gemara asks: what practical halachic difference follows from whether the immersion is biblical (Ben Zoma) or rabbinic (R. Yehuda)?",
+            label: "In what do they disagree?",
+            text: "The Gemara asks: in what do ben Zoma and Rabbi Yehuda disagree? The amud ends with this question, and the next amud's first word is printed below it as the catchword; the discussion continues on the next amud.",
             sourceRefs: [
-              "Yoma.30a.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l35",
+                vilnaLine: 35
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "tevila (immersion)",
-          "mikveh",
-          "Temple entry requirements",
-          "High Priest's Yom Kippur immersions"
+          "Karet: the penalty Rashi here names for one who enters the sacred places while impure.",
+          "On Yom Kippur the High Priest performs the day's services; Rashi here: five services that go from outside to inside and from inside to outside."
         ],
         misconceptions: [
           {
-            misconception: "The immersion before Temple service purifies the priest.",
-            correction: "The priest is already pure; the immersion is about preparation and intentionality, not purification."
+            misconception: "Rabbi Yehuda says the immersion reminds the priest that he is pure.",
+            correction: "He says it is so that he will remember an old impurity that he has and withdraw (כדי שיזכור טומאה ישנה שבידו ויפרוש)."
           },
           {
-            misconception: "This immersion is clearly biblical according to all opinions.",
-            correction: "Ben Zoma and Rabbi Yehuda dispute whether it is biblical or only rabbinic."
+            misconception: "Ben Zoma derives the immersion from a verse about the High Priest.",
+            correction: "Ben Zoma gives an a fortiori argument: if moving from sacred to sacred requires immersion, moving from ordinary to sacred surely does. Rashi identifies the first case as the High Priest between his Yom Kippur services."
+          },
+          {
+            misconception: "All five immersions of the High Priest on that day are on the Beit HaParva.",
+            correction: "The Mishnah excepts 'this one', which Rashi identifies as the first: it is not an obligation of Yom Kippur, since it occurs every day."
           }
         ],
         relatedSugyot: [
           {
             daf: "30b",
             sugyaId: "yoma-030b-s01"
-          },
-          {
-            daf: "31a",
-            sugyaId: "yoma-031a-s02"
           }
         ],
         visualizableElements: [
           {
-            item: "Ben Zoma: biblical source in High Priest verse. R. Yehuda: rabbinic reminder to reinforce purity consciousness.",
-            type: "contrast",
-            label: "Biblical vs rabbinic immersion"
+            item: "Ben Zoma's a fortiori: sacred to sacred, karet place to karet place, requires immersion; so ordinary to sacred, non-karet place to karet place, surely does",
+            type: "relationship"
           },
           {
-            item: "Priest (already pure) immerses - dries - dresses in sacred garments - sanctifies hands and feet - enters for service",
-            type: "sequence",
-            label: "Temple entry process"
+            item: "Two reasons for the immersion of one who is pure: ben Zoma's a fortiori and Rabbi Yehuda's serekh tevila to recall an old impurity",
+            type: "contrast"
+          },
+          {
+            item: "The High Priest on that day: five immersions and ten sanctifications on the Beit HaParva, except the first (Rashi); a linen sheet spread between him and the people",
+            type: "place"
           }
         ],
         quizSeeds: [
           {
-            question: "According to Rabbi Yehuda, why does a ritually pure priest need to immerse before Temple service?",
-            answer: "It is a rabbinic precaution - a 'reminder immersion' to ensure the priest is consciously aware of his pure status before entering divine service."
+            question: "What two moves does ben Zoma compare in his a fortiori argument?",
+            answer: "Moving from sacred to sacred, from a place punished by karet to another such place, which requires immersion (Rashi: the High Priest between his Yom Kippur services); and moving from ordinary to sacred, from a place not punished by karet to one that is, which surely does.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l28",
+                vilnaLine: 31
+              }
+            ]
           },
           {
-            question: "What is Ben Zoma's position on the pre-service immersion requirement?",
-            answer: "Ben Zoma holds it is biblically mandated, deriving it from the verse about the High Priest's immersion which applies to all Temple service immersions."
+            question: "According to Rabbi Yehuda, what is the immersion of one who is pure for?",
+            answer: "It is a serekh tevila, so that he will remember an old impurity that he has and withdraw. Rashi: there is no Torah obligation here.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030a-l33",
+                vilnaLine: 34
+              }
+            ]
+          },
+          {
+            question: "Which of the High Priest's immersions is not on the Beit HaParva, and why, according to Rashi?",
+            answer: "The first. Rashi: it is not an obligation of Yom Kippur, since it occurs every day; of the Yom Kippur immersions it is written 'in a sacred place'.",
+            sourceRefs: [
+              {
+                sourceType: "mishnah",
+                lineId: "yoma-030a-l22",
+                vilnaLine: 26
+              }
+            ]
           }
         ],
-        finalRuling: "All agree that immersion is required before Temple service even for a pure priest. Ben Zoma says it is biblical; R. Yehuda says it is rabbinic. Practical implications are explored on 30b.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Temple immersion",
-          "tevila",
-          "Ben Zoma",
-          "R. Yehuda",
-          "biblical vs rabbinic",
-          "purity preparation",
-          "Temple entry requirement"
+          "immersion",
+          "temple-courtyard",
+          "high-priest",
+          "beit-haparva",
+          "kal-vachomer",
+          "ben-zoma",
+          "rabbi-yehuda",
+          "old-impurity"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
+        he: "כְּרוּת שׇׁפְכָה",
+        translit: "kerut shofkha",
+        en: "One whose member is severed. Rashi: his urine trickles rather than flowing in a stream, and he cannot father children."
+      },
+      {
+        he: "מַמְזֵרִים",
+        translit: "mamzerim",
+        en: "The rumor Rabbi Ami fears about the children of a man seen with drops of urine on his legs; Rashi: people would say his children are not his."
+      },
+      {
+        he: "זוּהֲמָא",
+        translit: "zuhama",
+        en: "Filth, foulness. In its place it is great, not in its place it is not great; Rashi: in its place it is warm and its smell has not dispersed."
+      },
+      {
+        he: "טָפִיחַ",
+        translit: "tefiach",
+        en: "Rashi, citing the Tosefta of Berachot: a jug from which water is poured over the hands; it is passed to the guests at the meal."
+      },
+      {
+        he: "אֲנִינָא דַּעְתֵּיהּ",
+        translit: "anina da'atei",
+        en: "He is fastidious. Rav Chisda says it is known of one who comes in to eat; Rav Nachman bar Yitzchak says it of himself."
+      },
+      {
         he: "טְבִילָה",
         translit: "tevila",
-        en: "Immersion; ritual immersion in a mikveh, required before Temple service even for a ritually pure person."
+        en: "Immersion. The Mishnah requires it of anyone entering the courtyard for the service, even if pure."
       },
       {
-        he: "בֶּן זוֹמָא",
-        translit: "Ben Zoma",
-        en: "A tanna who holds that the Temple immersion requirement is biblical in origin."
+        he: "בֵּית הַפַּרְוָה",
+        translit: "Beit HaParva",
+        en: "The place of the High Priest's immersions on that day, all but one (Rashi: all but the first); Rashi: on the roof of the chamber of Beit HaParva."
       },
       {
-        he: "קִדּוּשׁ יָדַיִם וְרַגְלַיִם",
-        translit: "kiddush yadayim veraglayim",
-        en: "Sanctification of hands and feet; the priestly washing required before Temple service."
+        he: "סֶרֶךְ טְבִילָה",
+        translit: "serekh tevila",
+        en: "Rabbi Yehuda's term for the immersion of one who is pure. Rashi: no Torah obligation, but attaching to the name 'immersion', so that he remembers an old impurity and refrains from serving."
       }
     ],
     rashiLines: [
@@ -74494,7 +77001,7 @@ const DAF_CONTENT = {
   "30b": {
     canonicalRef: "Yoma 30b",
     daf: "30b",
-    summary: "The Gemara explores the practical consequences of the Ben Zoma vs Rabbi Yehuda dispute about Temple immersion. Does failing to immerse invalidate Temple service? Does it violate a positive commandment? The leper analogy (tzaraat) is analyzed: a healed leper immerses the evening before - why? Multiple baraitot seem to support and contradict R. Yehuda's position. The page ends with Abaye's question to Rav Yosef about whether the Rabbis (who disagree with R. Yehuda) require two immersions in some cases.",
+    summary: "The amud opens with the Gemara's first account of the dispute between ben Zoma and R. Yehuda: they disagree about desecrating the service, ben Zoma holding that a priest who did not immerse desecrates it and R. Yehuda that he does not. A baraita refutes this for ben Zoma: a High Priest who did not immerse and sanctify between garment and garment and between service and service has a valid service, while one who did not sanctify hands and feet in the morning has an invalid service. So the Gemara concludes they disagree whether he stands in violation of a positive commandment: ben Zoma yes, R. Yehuda no. The Gemara then asks whether R. Yehuda holds this view at all, since in a baraita, where a leper immerses and stands at the Nicanor Gate, he says the leper does not need immersion because he already immersed the evening before; it answers that the baraita gives that reason. The baraita is cited to set against it the teaching on the Chamber of Lepers, where R. Yehuda says not only lepers immerse there but every person. Answers: immersed or not (rejected: one who did not immerse needs sunset); diverted his mind or not (rejected: R. Dostai bar Matun citing R. Yochanan, diversion of mind requires sprinkling on the third and seventh day); immersed with intent to enter the Temple or not; or emend the text to 'not lepers did they say, but every person'. Ravina: R. Yehuda argued from the Rabbis' view, and the Rabbis answer that a leper is steeped in impurity while other people are not. Abaye asks Rav Yosef whether the Rabbis who disagree with R. Yehuda hold like ben Zoma, or a leper is different; Rav Yosef answers that a leper is different, since he is steeped in impurity. Abaye then turns to Rav Yosef again about this immersion; the amud ends mid sentence and it continues on the next amud.",
     sugyot: [
       {
         id: "yoma-030b-s01",
@@ -74505,24 +77012,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-030b-l01",
           endLineId: "yoma-030b-l36",
           startVilnaLine: 1,
-          endVilnaLine: 36
+          endVilnaLine: 37
         },
         display: {
-          title: "Two consequences, one dispute: does skipping immersion invalidate the avodah?",
-          whats: "The practical stakes of the Ben Zoma vs R. Yehuda debate: does skipping the pre-service immersion disqualify the Temple service? The leper case tests R. Yehuda's position. Multiple baraitot are reconciled.",
-          hint: "Ben Zoma: biblical obligation = service disqualified if skipped. R. Yehuda: rabbinic precaution = service valid, but priest violated a positive commandment."
+          title: "Ben Zoma and R. Yehuda on the courtyard immersion: a positive commandment, and the leper's immersion",
+          whats: "The Gemara first says ben Zoma and R. Yehuda disagree on whether a priest who did not immerse desecrates the service, then rejects this from a baraita: a High Priest who skipped immersion between garments or between services has a valid service. Instead they disagree on whether he stands in violation of a positive commandment: ben Zoma yes, R. Yehuda no. Two teachings of R. Yehuda about a leper seem to contradict each other: a leper who immersed the evening before needs no immersion, yet 'not only lepers' immerse in the Chamber of Lepers. The Gemara tries several distinctions, offers an emendation, and gives Ravina's answer that R. Yehuda argued from the Rabbis' view. Abaye asks Rav Yosef whether the Rabbis hold like ben Zoma; Rav Yosef answers that a leper is different. The amud ends mid sentence as Abaye turns to him again.",
+          hint: "If even the High Priest's skipped immersion leaves the service valid, what do ben Zoma and R. Yehuda actually disagree about, and how can R. Yehuda both exempt a leper and say 'not only lepers' immerse?"
         },
         learning: {
-          learnerQuestion: "If a priest skips the pre-service immersion, does that actually disqualify the Temple service, or is something less severe at stake?",
-          coreTension: "The Ben Zoma/Rabbi Yehuda dispute from the previous daf is not merely theoretical: if the immersion is biblically mandated (Ben Zoma), skipping it should disqualify the Temple service entirely; if it is only a rabbinic precaution (Rabbi Yehuda), the service remains valid even though the priest has failed to fulfill a positive commandment. The Gemara then tests Rabbi Yehuda's position against a baraita about the healed leper (metzora), who immerses the evening before his purification day - a case that initially seems to require a further morning immersion under Rabbi Yehuda's logic, contradicting the baraita's silence on that point.",
-          coreMove: "The Gemara resolves the apparent contradiction by treating the leper's case as distinct: the leper's evening immersion is its own established preparation, exempting him from immersing again the next morning. Ravina articulates this reconciliation. The sugya closes with Abaye putting a related question to Rav Yosef: do the Rabbis who disagree with Rabbi Yehuda actually require two separate immersions in certain edge cases?",
+          learnerQuestion: "What practical difference is there between ben Zoma and R. Yehuda on the immersion before entering the courtyard, and how do R. Yehuda's two statements about a leper fit together?",
+          coreTension: "A baraita says a High Priest who did not immerse between garment and garment or between service and service still has a valid service, so the dispute cannot be about desecrating the service. Then R. Yehuda seems to contradict himself: in one baraita a leper who immersed the evening before needs no further immersion, while in the Chamber of Lepers teaching he says 'not only lepers' immerse there, which (Rashi) implies that lepers do.",
+          coreMove: "The Gemara moves the dispute from desecrating the service to standing in violation of a positive commandment: ben Zoma holds he does (Rashi: by a kal vachomer from the High Priest, who violates a positive commandment, 'and he shall bathe his flesh in water and put them on'), R. Yehuda holds he does not. For the leper contradiction it tries immersed versus not immersed (rejected: one who did not immerse needs sunset), diverted his mind versus not (rejected: R. Yochanan requires sprinkling on the third and the seventh day for diversion of mind), and settles on immersing with intent to enter the Temple versus not; alternatively it emends the text to 'not lepers did they say, but every person'. Ravina answers that R. Yehuda spoke according to the Rabbis' view: for me a leper needs no immersion, but you should at least concede that it applies to every person; the Rabbis answer that a leper is steeped in impurity and other people are not.",
+          resolution: "The dispute is placed on the positive commandment, and the contradiction in R. Yehuda is answered in several ways. Rav Yosef answers Abaye that a leper is different, since he is steeped in impurity. Abaye's next words to Rav Yosef about this immersion are cut off at the foot of the amud and continue on the next amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "Whether an obligation is biblical or rabbinic is not just a label - it directly decides whether skipping it spoils the entire act (Ben Zoma) or only leaves a separate violation on the books while the service itself stands (Rabbi Yehuda)."
+            type: "conceptual",
+            text: "On the Gemara's conclusion, ben Zoma and R. Yehuda do not differ on whether skipping the immersion invalidates the service but on whether the person stands in violation of a positive commandment, and a leper is treated apart because, for the Rabbis, he is steeped in impurity."
           },
-          ahaMoment: "The entire practical force of the dispute hinges on one question: does a purely procedural (non-purificatory) immersion, if skipped, affect the validity of Temple service? Ben Zoma says yes (it's biblical), R. Yehuda says no (it's procedural).",
-          learningBlocker: "The sugya ends with Abaye's question to Rav Yosef about whether the Rabbis require two immersions in some cases, without recording an answer - and even Rabbi Yehuda's 'service remains valid' position does not address whether a priest who realizes mid-service that he skipped immersion should stop or continue.",
-          memoryAnchor: "Ben Zoma = skip immersion, service invalid. R. Yehuda = skip immersion, service valid but you've violated a positive commandment."
+          ahaMoment: "The proof that ben Zoma cannot invalidate the service comes from the very case he derives from: Rashi says ben Zoma learns this immersion from the High Priest on Yom Kippur, and the baraita says that High Priest's own skipped immersion leaves his service valid.",
+          learningBlocker: "Learners keep the first proposal (ben Zoma: service desecrated) as the conclusion, or give the positive commandment to R. Yehuda. The Gemara rejects the first proposal and concludes: ben Zoma, he stands in violation of a positive commandment; R. Yehuda, he does not.",
+          memoryAnchor: "Not 'desecrated' but 'positive commandment': ben Zoma yes, R. Yehuda no. The leper is different: he is steeped in impurity."
         },
         lines: [
           { id: "yoma-030b-l01", kind: "gemara", he: "בְּאַחוֹלֵי עֲבוֹדָה קָא מִיפַּלְגִי. לְבֶן זוֹמָא, מַחֵיל\nעֲבוֹדָה. לְרַבִּי יְהוּדָה לָא מַחֵיל עֲבוֹדָה.",
@@ -74565,84 +77073,330 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-030b-l01",
-            type: "question",
-            label: "Does skipping immersion invalidate service?",
-            text: "The practical question from the Ben Zoma/R. Yehuda dispute: if a priest skips the pre-service immersion, is the Temple service invalid?",
+            type: "answer",
+            label: "First proposal: they disagree on desecrating the service",
+            text: "They disagree about desecrating the service: for ben Zoma, one who did not immerse desecrates the service; for R. Yehuda he does not. Rashi: if he did not immerse in the morning and served; for ben Zoma it is Torah law, derived by a kal vachomer, so his service is desecrated; for R. Yehuda it is rabbinic, so it is not.",
             sourceRefs: [
-              "Yoma.30b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l01",
+                vilnaLine: 1
+              }
             ]
           },
           {
-            id: "yoma-030b-l03",
-            type: "claim",
-            label: "Ben Zoma: service disqualified",
-            text: "According to Ben Zoma (biblical obligation), skipping the immersion should disqualify the Temple service.",
-            sourceRefs: [
-              "Yoma.30b.2"
-            ]
-          },
-          {
-            id: "yoma-030b-l06",
-            type: "claim",
-            label: "R. Yehuda: service valid, positive mitzva violated",
-            text: "According to R. Yehuda (rabbinic precaution), the service remains valid but the priest has violated a positive commandment by failing to immerse.",
-            sourceRefs: [
-              "Yoma.30b.3"
-            ]
-          },
-          {
-            id: "yoma-030b-l08",
+            id: "yoma-030b-l02",
             type: "objection",
-            label: "Leper baraita seems to contradict R. Yehuda",
-            text: "A baraita about the healed leper's immersion the evening before service seems to contradict R. Yehuda's requirement for morning immersion.",
+            label: "Baraita: the High Priest's skipped immersion leaves the service valid",
+            text: "But does it desecrate for ben Zoma? A baraita: a High Priest who did not immerse and did not sanctify between garment and garment and between service and service, his service is valid. Both a High Priest and an ordinary priest who did not sanctify hands and feet in the morning and served, his service is invalid. Rashi: ben Zoma derives his immersion from the High Priest on Yom Kippur, and the High Priest's own skipped immersion leaves his service valid; failing to wash hands and feet desecrates the service, as derived in Zevachim (19b).",
             sourceRefs: [
-              "Yoma.30b.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l02",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l02",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l02",
+                vilnaLine: 5
+              }
             ]
           },
           {
-            id: "yoma-030b-l11",
-            type: "resolution",
-            label: "Leper's case is different",
-            text: "The leper who immerses the evening before service is in a special category - the prior evening's immersion serves as preparation for the morning service.",
+            id: "yoma-030b-l07",
+            type: "answer",
+            label: "Rather: whether he stands in violation of a positive commandment",
+            text: "Rather, they disagree about standing in violation of a positive commandment: for ben Zoma he does; for R. Yehuda he does not. Rashi: for ben Zoma, by a kal vachomer from the High Priest, who violates a positive commandment, as written (Leviticus 16) 'and he shall bathe his flesh in water and put them on'.",
             sourceRefs: [
-              "Yoma.30b.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l07",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l07",
+                vilnaLine: 8
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l09",
+            type: "objection",
+            label: "Does R. Yehuda hold this view? The leper baraita",
+            text: "Does R. Yehuda hold this view at all (Rashi: the mishnah's view that all who enter the courtyard need immersion)? A baraita: a leper immerses and stands at the Nicanor Gate; R. Yehuda says he does not need immersion, since he already immersed the evening before. Rashi: on his eighth day, when he brings his offerings, he immerses again although he immersed on the seventh, and stands there to put his hands and feet inside for the placing on the thumbs from the blood of the guilt offering and the oil of the log.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l09",
+                vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l09",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l09",
+                vilnaLine: 11
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l12",
+            type: "answer",
+            label: "The baraita gives its own reason",
+            text: "That case is as the reason is taught: he already immersed the evening before. Rashi: R. Yehuda follows his own view that the morning immersion for those entering the courtyard is only to remember old impurity, and this man immersed last night for every impurity on him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l12",
+                vilnaLine: 12
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l13",
+            type: "contrast",
+            label: "Why cite it? To set the Chamber of Lepers against it",
+            text: "Then why did the one who cited it cite it? Because he wants to set another teaching against it: the Chamber of Lepers, where lepers immerse; R. Yehuda says, not only lepers did they say, but every person. Rashi: since he says 'only', he holds that a leper does immerse.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l13",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l13",
+                vilnaLine: 15
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l13",
+                vilnaLine: 16
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l17",
+            type: "answer",
+            label: "Immersed or not? Rejected: he would need sunset",
+            text: "Not difficult: one teaching speaks of a leper who immersed, the other of one who did not (Rashi: did not immerse the evening before for his tzara'at). The Gemara rejects this: if he did not immerse, he needs sunset.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l17",
+                vilnaLine: 17
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l17",
+                vilnaLine: 18
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l19",
+            type: "answer",
+            label: "Diverted his mind or not",
+            text: "Rather, both speak of one who immersed: one of a leper who diverted his mind, the other of one who did not. Rashi: diverted his mind from guarding his body.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l17",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l17",
+                vilnaLine: 20
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l20",
+            type: "objection",
+            label: "Rejected: diversion of mind needs sprinkling",
+            text: "If he diverted his mind, he needs sprinkling on the third and the seventh day, as R. Dostai bar Matun said in the name of R. Yochanan: diversion of mind requires sprinkling on the third and the seventh day. Rashi: lest he entered a tent with a corpse and did not notice.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l20",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l20",
+                vilnaLine: 21
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l20",
+                vilnaLine: 22
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l23",
+            type: "answer",
+            label: "Immersed with intent to enter the Temple or not",
+            text: "Rather, both speak of one who did not divert his mind: one teaching speaks of a leper who immersed with the intent of entering the Temple, the other of one who did not immerse with that intent.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l23",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l23",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l23",
+                vilnaLine: 25
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l26",
+            type: "answer",
+            label: "Or emend: 'not lepers did they say'",
+            text: "And if you wish, say: teach R. Yehuda's words as 'not lepers did they say, but every person', without 'only'.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l23",
+                vilnaLine: 26
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l27",
+            type: "answer",
+            label: "Ravina: R. Yehuda argued from the Rabbis' view",
+            text: "Ravina said: R. Yehuda spoke to the Rabbis according to their own words: for me, a leper does not need immersion (Rashi: since he already immersed); for you, at least concede to me that not only lepers did they say, but every person.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l27",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l27",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l27",
+                vilnaLine: 29
+              }
             ]
           },
           {
             id: "yoma-030b-l30",
-            type: "resolution",
-            label: "Ravina's reconciliation",
-            text: "Ravina: the leper who immerses the evening before Yom Kippur service is exempt from the morning immersion because the evening immersion covers both.",
+            type: "contrast",
+            label: "The Rabbis: a leper is steeped in impurity",
+            text: "And the Rabbis: a leper is steeped in impurity; other people are not steeped in impurity. Rashi: he was used to touching impurity until now, so there is concern that he touched impurity after his immersion.",
             sourceRefs: [
-              "Yoma.30b.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l27",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l27",
+                vilnaLine: 31
+              }
             ]
           },
           {
-            id: "yoma-030b-l33",
+            id: "yoma-030b-l32",
             type: "question",
-            label: "Abaye: do Rabbis require two immersions?",
-            text: "Abaye asks Rav Yosef: in edge cases, do the Rabbis (who disagree with R. Yehuda) actually require two separate immersions?",
+            label: "Abaye: do the Rabbis hold like ben Zoma?",
+            text: "Abaye said to Rav Yosef: shall we say the Rabbis who disagree with R. Yehuda hold like ben Zoma, and the baraita mentions a leper to show the strength of R. Yehuda's view; or perhaps a leper is different, since he is steeped in impurity? Rashi: the Rabbis of the first teaching would hold, like ben Zoma, that the immersion is Torah law for every person, so it makes no difference whether he immersed the evening before, and they are not the Rabbis of the mishnah of Middot; or it is a single tanna and a leper is different.",
             sourceRefs: [
-              "Yoma.30b.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l32",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l32",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l32",
+                vilnaLine: 34
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l35",
+            type: "answer",
+            label: "Rav Yosef: a leper is different",
+            text: "Rav Yosef said to him: a leper is different, since he is steeped in impurity.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l32",
+                vilnaLine: 35
+              }
+            ]
+          },
+          {
+            id: "yoma-030b-l36",
+            type: "question",
+            label: "Abaye turns to Rav Yosef again",
+            text: "Abaye addresses Rav Yosef again about this immersion; his words are cut off at the foot of the amud (the printed text sets the words 'according to R. Yehuda, who said ancillary' and 'it is' in parentheses) and continue on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l36",
+                vilnaLine: 36
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l36",
+                vilnaLine: 37
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "pre-service immersion",
-          "Temple service validity (kosher/pasul)",
-          "metzora purification process",
-          "Ben Zoma vs R. Yehuda dispute from 30a"
+          "Background from 30a: the Mishnah says no one enters the courtyard for the service, even if pure, until he immerses. Ben Zoma derives this immersion by a kal vachomer; R. Yehuda says it is an ancillary immersion, so that he will remember old impurity he has and separate from it. The Gemara asked what they disagree about, and this amud opens with the answer.",
+          "A leper's purification: on the seventh day he shaves and immerses, and on the eighth he brings offerings (Rashi on this amud)."
         ],
         misconceptions: [
           {
-            misconception: "The practical consequence of the Ben Zoma/R. Yehuda dispute is minor.",
-            correction: "It determines whether skipping the immersion actually invalidates the Temple service, a highly significant question."
+            misconception: "The Gemara concludes that for ben Zoma a priest who skipped the immersion desecrates the service.",
+            correction: "That is only the Gemara's first proposal. The baraita (a High Priest who did not immerse between garment and garment, his service is valid) rejects it, and the Gemara concludes they disagree on standing in violation of a positive commandment (בעשה קא מיפלגי)."
           },
           {
-            misconception: "All opinions agree that missing the pre-service immersion disqualifies the avodah.",
-            correction: "R. Yehuda holds the service remains valid."
+            misconception: "R. Yehuda holds the service is valid but the priest has violated a positive commandment.",
+            correction: "Lines 8 to 9: for R. Yehuda he does not stand in violation of a positive commandment (לר' יהודה לא קאי בעשה). The positive commandment is ben Zoma's view."
+          },
+          {
+            misconception: "In the leper baraita R. Yehuda exempts the leper from immersion because a leper never needs it.",
+            correction: "His stated reason is that the leper already immersed the evening before (שכבר טבל מבערב)."
+          },
+          {
+            misconception: "Abaye's question whether the Rabbis hold like ben Zoma is left unanswered.",
+            correction: "Rav Yosef answers that a leper is different, since he is steeped in impurity (שאני מצורע דדייש בטומאה). What is left open on this amud is Abaye's next remark, cut off at the foot of the page."
           }
         ],
         relatedSugyot: [
@@ -74657,58 +77411,129 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Ben Zoma: service invalid. R. Yehuda: service valid, but positive mitzva violated.",
-            type: "contrast",
-            label: "Two outcomes of skipping pre-service immersion"
+            item: "First proposal versus conclusion: desecrating the service (rejected by the baraita) versus standing in violation of a positive commandment (ben Zoma yes, R. Yehuda no)",
+            type: "contrast"
           },
           {
-            item: "Evening before service: leper immerses. Morning of service: is another immersion required?",
-            type: "timeline",
-            label: "Leper's immersion timing"
+            item: "Answers to the contradiction between R. Yehuda's two leper teachings: immersed or not (rejected, needs sunset); diverted his mind or not (rejected, needs sprinkling on the third and seventh day); immersed with intent to enter the Temple or not; emend to 'not lepers'; Ravina, R. Yehuda argued from the Rabbis' view",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "According to Ben Zoma, what is the consequence if a priest enters Temple service without the pre-service immersion?",
-            answer: "The Temple service is disqualified (pasul) - since the immersion is biblically mandated, skipping it invalidates the avodah."
+            question: "Why does the Gemara reject the proposal that, for ben Zoma, skipping the immersion desecrates the service?",
+            answer: "A baraita says a High Priest who did not immerse and did not sanctify between garment and garment and between service and service has a valid service. Rashi: ben Zoma derives the immersion from the High Priest on Yom Kippur, whose own skipped immersion does not invalidate.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l02",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l02",
+                vilnaLine: 5
+              }
+            ]
           },
           {
-            question: "According to Rabbi Yehuda, what is the consequence if a priest skips the pre-service immersion?",
-            answer: "The Temple service remains valid (not disqualified), but the priest has violated a positive commandment by failing to perform the required immersion."
+            question: "On the Gemara's conclusion, what is the difference between ben Zoma and R. Yehuda?",
+            answer: "Whether one who did not immerse stands in violation of a positive commandment: for ben Zoma he does, for R. Yehuda he does not.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l07",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l07",
+                vilnaLine: 9
+              }
+            ]
+          },
+          {
+            question: "Why is the distinction 'one leper immersed and one did not' rejected, and why is 'one diverted his mind and one did not' rejected?",
+            answer: "One who did not immerse still needs sunset. One who diverted his mind needs sprinkling on the third and the seventh day, as R. Dostai bar Matun said in the name of R. Yochanan.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l17",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l20",
+                vilnaLine: 21
+              }
+            ]
+          },
+          {
+            question: "According to Ravina, how can R. Yehuda say 'not only lepers' immerse when he holds a leper needs no immersion, and how do the Rabbis answer?",
+            answer: "R. Yehuda argued from the Rabbis' view: for me a leper needs no immersion; for you, concede at least that it is every person. The Rabbis answer that a leper is steeped in impurity and other people are not.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l27",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-030b-l27",
+                vilnaLine: 31
+              }
+            ]
           }
         ],
-        finalRuling: "Disputed: Ben Zoma rules the service is invalid if immersion is skipped; R. Yehuda rules the service is valid but the priest has violated a positive commandment.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "Temple immersion",
-          "Ben Zoma",
-          "R. Yehuda",
-          "service validity",
-          "leper",
+          "courtyard-immersion",
+          "ben-zoma",
+          "rabbi-yehuda",
+          "achulei-avodah",
+          "positive-commandment",
           "metzora",
-          "Ravina",
-          "Abaye",
-          "double immersion"
+          "lishkat-hametzoraim",
+          "hesach-hadaat",
+          "ravina",
+          "abaye",
+          "rav-yosef"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "מְצֹרָע",
+        he: "אַחוֹלֵי עֲבוֹדָה",
+        translit: "achulei avodah",
+        en: "Desecrating the Temple service, so that it is invalid. The Gemara's first proposal for the dispute between ben Zoma and R. Yehuda, rejected from a baraita."
+      },
+      {
+        he: "קָאֵי בַּעֲשֵׂה",
+        translit: "ka'ei ba'aseh",
+        en: "Stands in violation of a positive commandment. The Gemara's conclusion: for ben Zoma one who did not immerse stands in violation of a positive commandment; for R. Yehuda he does not."
+      },
+      {
+        he: "מְצוֹרָע",
         translit: "metzora",
-        en: "A person afflicted with tzaraat (commonly mistranslated as leprosy); must undergo a purification process including immersion."
+        en: "A person with tzara'at (often rendered 'leper'). Rashi: on his eighth day he immerses again when he brings his offerings, and stands at the Nicanor Gate to put his hands and feet inside for the placing on the thumbs."
       },
       {
-        he: "עֲשֵׂה",
-        translit: "aseh",
-        en: "A positive commandment; violation of an aseh is less severe than a negative commandment."
+        he: "לִשְׁכַּת הַמְצוֹרָעִין",
+        translit: "lishkat hametzora'in",
+        en: "The Chamber of the Lepers, so called because lepers immerse there. R. Yehuda says not only lepers but every person. Rashi places this teaching in the mishnah of Middot."
       },
       {
-        he: "טְבִילַת עֶזְרָה",
-        translit: "tevilat ezra",
-        en: "Ezra's immersion decree; the requirement for those who experienced a seminal emission to immerse before Torah study or prayer."
+        he: "הֶסַּח הַדַּעַת",
+        translit: "hesach hada'at",
+        en: "Diverting one's mind. R. Dostai bar Matun citing R. Yochanan: it requires sprinkling on the third and the seventh day. Rashi: diverting his mind from guarding his body, lest he entered a tent with a corpse without noticing."
+      },
+      {
+        he: "דָּיֵישׁ בְּטוּמְאָה",
+        translit: "dayeish betum'ah",
+        en: "Steeped in impurity. The Rabbis' reason a leper differs from other people; Rashi: he was used to touching impurity until now, so there is concern he touched impurity after his immersion."
       }
     ],
     rashiLines: [

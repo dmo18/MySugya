@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-27a-c3",
+ "daf": "27a",
+ "pageReading": "Line 1: the Gemara objects that Hizkiya's verse (ונתנו, end of 26b) is needed for its own sake. Lines 1-9: Rav Shimi bar Ashi found Abaye explaining to his son from a baraita (Torat Kohanim): 'and he shall slaughter', slaughter by a non-priest is valid; one would have thought otherwise from 'you and your sons... your priesthood'; Lev 1:5 names priests from the blood, so from receiving onward is priestly, and 'he leans and slaughters' (the owner) shows slaughter is valid by a non-priest. Lines 9-11: so ונתנו is superfluous and excludes flaying and cutting. Lines 11-14: objection, still needed since fire does not hold back atonement (Rashi: atonement only by blood). Lines 14-17: rather from וערכו (the pieces). Lines 17-19: perhaps it excludes arranging the two logs (Rashi: afternoon); reasonable it excludes a like offering service; on the contrary arranging is alike. Lines 20-24: no, the Master: 'bring near' is carrying limbs to the ramp; carrying wood needs no priest, so arranging the two logs does. Lines 24-25: but וערכו may be needed for itself. Lines 25-27: rather והקטיר excludes flaying and cutting. Lines 27-32: summary of the verses; ונתנו for itself; וערכו two, sons of Aaron two, the priests two, so a lamb needs six (Rashi: flesh five, innards one). Lines 33-37: Rav Hamnuna: Rabbi Elazar found it hard, the verse speaks of a bull which needs 24, and resolved it from 'on the wood that is on the fire that is on the altar'; what thing has wood, fire and altar... cut off at catchword הוי.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].misconceptions[2].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three logs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "סידור שני גזירי עצים"
+   },
+   "problem": "The Hebrew speaks of the two logs (shnei gezirei etzim) throughout (lines 18, 23, 30); the write-up says three logs in these fields, while the summary and glossary say two.",
+   "fix": "the two logs",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].label",
+    "sugyot[0].argumentFlow[12].text",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "'And they shall arrange': three; 'the sons of Aaron': three; 'the priests': three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "וערכו שנים בני אהרן שנים הכהנים שנים"
+   },
+   "problem": "Each plural counts two (שנים), giving six; the write-up says three each (label 'Two, three, three', 'three each'), which also contradicts the total of six.",
+   "fix": "'And they shall arrange': two; 'the sons of Aaron': two; 'the priests': two (label: 'Two, two, two: a lamb requires six'; 'two each')",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "והקטיר הכהן את הכל למאי אתא"
+   },
+   "problem": "The topic is a purely analytical search for a source verse and is cut off at the foot of the amud; no ruling is stated in so many words. P3 requires finalRuling to be empty.",
+   "fix": "(empty)",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "למעוטי הפשט וניתוח"
+   },
+   "problem": "Nothing on the page speaks of later practice; this sentence adds a claim beyond the page.",
+   "fix": "Delete the sentence.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "to show that slaughter by a non-priest is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "שחיטה בזר כשירה"
+   },
+   "problem": "The baraita shows that slaughter by a non-priest is valid (כשירה); the question says invalid, and its own answer says valid.",
+   "fix": "to show that slaughter by a non-priest is valid",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Why is the Mishnah on placing fire not free",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ונתנו בני אהרן"
+   },
+   "problem": "The source on placing fire is a verse ('and the sons of Aaron shall put', Leviticus 1:7), not a Mishnah.",
+   "fix": "Why is the verse on placing fire not free",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "slaughtering is invalid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שחיטה בזר כשירה"
+   },
+   "problem": "Rashi quotes the baraita: slaughter by a non-priest is valid (כשירה). The English says invalid.",
+   "fix": "slaughtering by a non-priest is valid",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "of 'and they shall place' is for its own sake, as we have said, so that you should not say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     41
+    ],
+    "quote": "בא לפסול: תלמוד לומר ושחט"
+   },
+   "problem": "The English of Rashi 7 and Rashi 41 are exchanged. Rashi 7 (בא לפסול: תלמוד לומר ושחט) is shown as 'of and they shall place is for its own sake...', and Rashi 41 (דונתנו לגופיה כדאמרינן דלא תימא) is shown as 'come to disqualify it. The verse teaches, and he shall slaughter'.",
+   "fix": "rashi[7]: 'come to disqualify it. The verse teaches, \"and he shall slaughter'; rashi[41]: 'of \"and they shall place\" is for its own sake, as we have said, so that you should not say'",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "written, 'and the priest shall burn [wood] on it.' It would not enter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     30
+    ],
+    "quote": "כהונה מקבלה ואילך: דלא מעכבא"
+   },
+   "problem": "The English of Rashi 22 and Rashi 30 are exchanged. Rashi 22 (כהונה מקבלה ואילך: דלא מעכבא) is shown with Rashi 30's English about 'the priest shall burn', and Rashi 30 (כתיב ובער עליה הכהן: לא סלקא) is shown as 'from the receiving onward. Since it does not hold back'.",
+   "fix": "rashi[22]: 'from the receiving onward. Since it does not hold back'; rashi[30]: 'written, \"and the priest shall burn [wood] on it.\" It would not enter'",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "your mind - that the arranging of the logs would not require",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     45
+    ],
+    "quote": "כהונה בהערכת נתחין"
+   },
+   "problem": "The English of Rashi 31 and Rashi 45 are exchanged. Rashi 45 (כהונה בהערכת נתחין ואע\"ג דלא) is shown as 'your mind - that the arranging of the logs would not require', and Rashi 31 (דעתך. דלא ניבעי סידור גזירין) is shown as 'priesthood regarding the arranging of the pieces, even though it does not'.",
+   "fix": "rashi[31]: 'your mind - that the arranging of the logs would not require'; rashi[45]: 'priesthood regarding the arranging of the pieces, even though it does not'",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[40].links",
+    "rashi[41].links",
+    "rashi[42].links",
+    "rashi[43].links",
+    "rashi[44].links",
+    "rashi[45].links",
+    "rashi[46].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a Gemara line it does not explain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     45
+    ],
+    "quote": "למעוטי הפשט וניתוח"
+   },
+   "problem": "Rashi 40 to 46 explain 'למעוטי הפשט וניתוח' of 'וערכו למה לי' (segment l24, lines 24 to 25): they say the priesthood of ונתנו is for itself, so there was no need to write priesthood again for arranging the pieces (בהערכת נתחין), and it must be written to exclude. They are shown under segment l25 ('and the priest shall burn all of it'), which they do not explain.",
+   "fix": "Link rashi[40] to rashi[46] to yoma-027a-l24.",
+   "doubt": true,
+   "id": "F11"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Verse numbers checked from memory of Leviticus 1 and Numbers 18 only; the next amud continuation was not read beyond the context lines."
+ ]
+}

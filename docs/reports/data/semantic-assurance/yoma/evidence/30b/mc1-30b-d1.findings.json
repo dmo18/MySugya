@@ -1,0 +1,650 @@
+{
+ "reviewId": "mc1-30b-d1",
+ "daf": "30b",
+ "pageReading": "Lines 1-9: Gemara proposes Ben Zoma and R. Yehuda differ on desecrating the service (BZ yes, RY no); refuted by a baraita (lines 2-7: HG who skipped immersions between garments/services, service valid; only morning hand-foot washing invalidates); concludes they differ on violating a positive commandment (BZ yes, RY no). Lines 9-12: does RY hold the old-impurity reasoning? Baraita: leper immerses at Nikanor gate; RY: no need, he immersed the evening before. Lines 12-13: that baraita states its own reason. Lines 13-17: it is cited to set up another: chamber of lepers, RY: not only lepers but everyone. Lines 17-26: answers: immersed/not (rejected, needs sunset), distracted/not (rejected, needs sprinkling per R. Dostai bar Matun citing R. Yochanan), with/without intent to enter the Temple. Lines 26-27: alternatively emend 'not lepers but everyone'. Lines 27-32: Ravina: RY spoke per the Rabbis' view; Rabbis: leper is steeped in impurity. Lines 32-36: Abaye asks Rav Yosef whether the Rabbis hold like Ben Zoma or a leper is different; Rav Yosef: a leper is different. Lines 36-38: Abaye begins a new question about RY's ancillary immersion: does interposition (חוצץ, catchword) matter; continues on 31a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "R. Yehuda: rabbinic precaution = service valid, but priest violated a positive commandment",
+   "problem": "The Gemara's conclusion (lines 7-9) is that Ben Zoma holds one stands in violation of a positive commandment and R. Yehuda holds one does not; the hint gives the aseh violation to R. Yehuda and keeps 'service disqualified' for Ben Zoma, which lines 2-7 reject.",
+   "fix": "Ask as a question, e.g.: If skipping the immersion cannot disqualify the service even for Ben Zoma, what do he and R. Yehuda actually disagree about?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לר' יהודה לא קאי בעשה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "the service remains valid even though the priest has failed to fulfill a positive commandment",
+   "problem": "R. Yehuda holds the priest does not violate a positive commandment (lines 8-9); the aseh is Ben Zoma's view. The disqualification reading is the Gemara's first proposal, rejected at lines 2-7.",
+   "fix": "The Gemara first proposes they differ on disqualifying the service, rejects that from a baraita, and concludes they differ on whether one violates a positive commandment (Ben Zoma yes, R. Yehuda no).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לר' יהודה לא קאי בעשה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "or only leaves a separate violation on the books while the service itself stands (Rabbi Yehuda)",
+   "problem": "R. Yehuda holds there is no aseh violation at all, and the Gemara rejects that Ben Zoma holds the act is spoiled (lines 2-7).",
+   "fix": "For Ben Zoma skipping the immersion violates a positive commandment though the service stands; for R. Yehuda it violates nothing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לר' יהודה לא קאי בעשה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "R. Yehuda = skip immersion, service valid but you've violated a positive commandment",
+   "problem": "Reverses the conclusion of lines 7-9 and keeps the rejected 'service invalid' view for Ben Zoma.",
+   "fix": "Ben Zoma = skip immersion, violated a positive commandment. R. Yehuda = no violation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לר' יהודה לא קאי בעשה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "the priest has violated a positive commandment by failing to immerse",
+   "problem": "Lines 8-9 say R. Yehuda holds one does not stand in violation of a positive commandment; the step gives him the aseh violation (label and text).",
+   "fix": "Rather they differ on a positive commandment: Ben Zoma, he violates one; R. Yehuda, he does not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לר' יהודה לא קאי בעשה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "R. Yehuda: service valid, but positive mitzva violated",
+   "problem": "Reverses the conclusion of lines 7-9; also presents the rejected 'Ben Zoma: service invalid'.",
+   "fix": "Ben Zoma: positive mitzva violated (service valid). R. Yehuda: no violation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לר' יהודה לא קאי בעשה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "but the priest has violated a positive commandment by failing to perform the required immersion",
+   "problem": "R. Yehuda holds no positive commandment is violated (lines 8-9).",
+   "fix": "The service is valid and, per the Gemara's conclusion, he does not even violate a positive commandment.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לר' יהודה לא קאי בעשה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction; P3",
+   "quote": "R. Yehuda rules the service is valid but the priest has violated a positive commandment",
+   "problem": "States the rejected 'Ben Zoma: invalid' and gives the aseh to R. Yehuda, opposite of lines 7-9; and under P3 an undecided dispute should leave finalRuling empty.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לבן זומא קאי בעשה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "According to Ben Zoma (biblical obligation), skipping the immersion should disqualify the Temple service",
+   "problem": "This is the Gemara's first proposal (line 1), which the baraita at lines 2-7 refutes ('ולבן זומא מי מחיל ... עבודתו כשרה'); the step presents it as Ben Zoma's standing position, with no step for the refutation, and cites Yoma.30b.2, the refutation itself.",
+   "fix": "Proposal (Yoma.30b.1): Ben Zoma holds the service is desecrated. Challenge (Yoma.30b.2): a baraita shows even the High Priest's omitted immersions do not invalidate, so Ben Zoma cannot hold this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולבן זומא מי מחיל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "The Temple service is disqualified (pasul)",
+   "problem": "The Gemara rejects that Ben Zoma holds the service desecrated (lines 2-7); its conclusion is that for him one violates a positive commandment.",
+   "fix": "He violates a positive commandment; the Gemara rejects that the service is disqualified.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולבן זומא מי מחיל"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "Ben Zoma says yes (it's biblical), R. Yehuda says no (it's procedural)",
+   "problem": "The ahaMoment says the dispute's practical force is service validity with Ben Zoma invalidating; the Gemara rejects this (lines 2-7) and moves the dispute to the positive commandment.",
+   "fix": "The Gemara rejects the validity reading and places the dispute on whether one violates a positive commandment.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולבן זומא מי מחיל"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "It determines whether skipping the immersion actually invalidates the Temple service",
+   "problem": "The Gemara concludes the dispute does not concern invalidation (lines 2-9).",
+   "fix": "It determines whether skipping the immersion violates a positive commandment.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולבן זומא מי מחיל"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the service remains invalid",
+   "problem": "Line 2 has R. Yehuda say the service is not desecrated; the step says invalid, contradicting its own label.",
+   "fix": "the service remains valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לא מחיל עבודה"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah about the healed leper's immersion",
+   "problem": "The leper source is introduced with והתניא, a baraita, not a Mishnah (the step's own label says baraita).",
+   "fix": "A baraita about the healed leper's immersion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "והתניא מצורע טובל"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is obligated from the morning immersion",
+   "problem": "R. Yehuda's position, as Ravina presents it, is that the leper does not need immersion; 'obligated' reverses it.",
+   "fix": "is exempt from the morning immersion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מצורע אין צריך טבילה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes meaning",
+   "quote": "the leper who immerses the evening before Yom Kippur service",
+   "problem": "Ravina's answer (lines 27-32) is that in the chamber-of-lepers baraita R. Yehuda spoke according to the Rabbis' view ('for me a leper needs no immersion; for you, at least concede it applies to every person'), and the Rabbis distinguish the leper as steeped in impurity. Nothing about Yom Kippur or an evening immersion covering both is on the page.",
+   "fix": "Ravina: R. Yehuda argued from the Rabbis' premise: by my view a leper needs no immersion; by yours, concede it is not only lepers but everyone. The Rabbis answer that a leper is steeped in impurity.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רבי יהודה לדבריהם דרבנן"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina articulates this reconciliation",
+   "problem": "The answer that the leper already immersed the evening before is the anonymous Gemara's (lines 12-13); Ravina gives a different answer to a different contradiction (lines 27-32).",
+   "fix": "The Gemara answers that the baraita's own reason covers it; later, against the chamber-of-lepers baraita, Ravina says R. Yehuda spoke according to the Rabbis' view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ההוא כדתני טעמא"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of question",
+   "quote": "actually require three separate immersions",
+   "problem": "Abaye asks whether the Rabbis who dispute R. Yehuda hold like Ben Zoma, with the leper case taught to show R. Yehuda's strength, or whether a leper is different; nothing about three immersions. Rav Yosef answers (lines 35-36) and no step records it.",
+   "fix": "Abaye asks Rav Yosef whether the Rabbis hold like Ben Zoma or distinguish the leper as steeped in impurity; Rav Yosef: a leper is different.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "נימא רבנן דפליגי עליה דר\"י כבן זומא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of question",
+   "quote": "do the Rabbis who disagree with Rabbi Yehuda actually require three separate immersions in certain edge cases",
+   "problem": "Abaye's question (lines 32-35) is whether the Rabbis hold like Ben Zoma; no count of immersions is asked.",
+   "fix": "Abaye asks whether the Rabbis who disagree with R. Yehuda hold like Ben Zoma; Rav Yosef answers that a leper is different.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "נימא רבנן דפליגי עליה דר\"י כבן זומא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content; answer exists",
+   "quote": "whether the Rabbis require three immersions in some cases, without recording an answer",
+   "problem": "Abaye's question is not about three immersions, and Rav Yosef does answer it (lines 35-36: a leper is different). The sugya actually ends with a new question from Abaye (lines 36-38) that continues on the next amud.",
+   "fix": "The amud ends with Abaye beginning a new question to Rav Yosef about R. Yehuda's ancillary immersion (חוצץ), cut off at the foot of the page.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "שאני מצורע דדייש בטומאה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of question",
+   "quote": "about whether the Rabbis (who disagree with R. Yehuda) require two immersions in some cases",
+   "problem": "Abaye's question about the Rabbis asks whether they hold like Ben Zoma, and it is answered; the page actually ends with a different question of Abaye's (lines 36-38) cut off at the catchword.",
+   "fix": "Abaye asks Rav Yosef whether the Rabbis hold like Ben Zoma (Rav Yosef: a leper is different), and the page ends as Abaye begins another question about R. Yehuda's ancillary immersion.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "כבן זומא סבירא להו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אלא למיקם בעשה"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "No rule about doubts appears on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "באחולי עבודה קא מיפלגי"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicted by baraita",
+   "quote": "contradicting the baraita's silence on that point",
+   "problem": "The baraita is not silent: R. Yehuda explicitly says the leper needs no immersion since he immersed the evening before, and that is what the Gemara asks about (does R. Yehuda hold the reasoning of remembering old impurity).",
+   "fix": "In the leper baraita R. Yehuda explicitly exempts the leper from the morning immersion, which seems at odds with the reason he gave for the immersion.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבי יהודה אומר אינו צריך טבילה"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Ezra's immersion decree; the requirement for those who experienced a seminal emission to immerse before Torah study or prayer.",
+   "problem": "Neither this term nor Ezra's decree appears on the page; the immersion here is for entering the Temple courtyard (Rashi 14: הנכנסין לעזרה). A learner may take the page's immersion for Ezra's decree.",
+   "fix": "Remove the entry.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "באחולי עבודה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Leper's case is different",
+   "problem": "The flow skips the chamber-of-lepers contradiction (lines 13-17), the answers distinguishing immersed/not immersed, distraction, and intention to enter the Temple (lines 17-26), the emendation (lines 26-27), and Rav Yosef's answer (lines 35-36).",
+   "fix": "Add steps for these moves."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 contract: hint must be a question",
+   "quote": "Ben Zoma: biblical obligation = service disqualified if skipped.",
+   "problem": "The hint is a statement, not a question.",
+   "fix": "Rephrase as a question."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 tags loose",
+   "quote": "double immersion",
+   "problem": "Tags are display labels rather than slugs and 'double immersion' is not a topic of the page.",
+   "fix": "Use slugs from the page's topics."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "a healed leper immerses the evening before - why?",
+   "problem": "The page does not ask why the leper immerses the evening before; it asks whether he needs another immersion on the eighth day.",
+   "fix": "the leper baraita asks whether a leper who immersed the evening before needs another immersion before entering."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 background beyond page",
+   "quote": "violation of an aseh is less severe than a negative commandment",
+   "problem": "Comparative severity is not on the page; harmless background.",
+   "fix": "A positive commandment."
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The Ben Zoma/Rabbi Yehuda dispute from the previous daf",
+   "problem": "Names the previous amud outside background; only places the text.",
+   "fix": "The Ben Zoma/Rabbi Yehuda dispute"
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "it for that, since he already immersed the night before for any impurity",
+   "problem": "Rashi 6 and 26 English are swapped: 6 says 'changes [garments] in them, his service is valid. Both'; 26 says 'for that, since he immersed last night for every impurity'.",
+   "fix": "rashi[6]: 'changes in them, his service is valid. Both'; rashi[26]: 'for that, since he already immersed last night for any impurity'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "משנה בה עבודתו כשירה"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "morning immersion for those who come to the courtyard, except",
+   "problem": "Rashi 9 and 24 English are swapped: 9 says 'hands and feet, it profanes the service. According to Ben'; 24 says 'morning immersion for those who come to the courtyard, except'.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ידים ורגלים מחלל עבודה"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong added word",
+   "quote": "lest after his immersion he touched something pure",
+   "problem": "Rashi means lest after immersion he touched impurity (continuing טומאות); 'something pure' reverses it.",
+   "fix": "lest after his immersion he touched [impurity].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "שמא אחר טבילה נגע"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 40,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (not in scope)",
+  "Verse numbers in Rashi 11 and 17 checked from memory of Leviticus 16:4 and 14:9 only"
+ ]
+}

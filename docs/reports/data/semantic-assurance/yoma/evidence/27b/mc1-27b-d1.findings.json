@@ -1,0 +1,424 @@
+{
+ "reviewId": "mc1-27b-d1",
+ "daf": "27b",
+ "pageReading": "L1: conclusion of the 27a derivation: the verse with wood, fire and altar is the morning tamid lamb. L1-4: R. Asi citing R. Yochanan: a non-priest who arranged the woodpile is liable; remedy: dismantle and rearrange; what good is that? rather a non-priest dismantles and a priest rearranges. L4-6: R. Zeira objects: is there a service valid at night yet invalid by a non-priest? L6-10: Gemara: limbs and fats (end of day service); removal of ashes (start of day service, proven by R. Asi/R. Yochanan on sanctifying hands); so the objection stands (ואלא קשיא). L10-13: revised: R. Yochanan said a non-priest who arranged the two logs is liable, since it is a day service. L13-16: Rava: then it should need a lottery; answer: he forgot the baraita that the winner of terumat hadeshen also wins the woodpile and two logs. L16-19: does day service need a lottery and night not? limbs and fats (end of day service); terumat hadeshen (because of an incident). L20-23: or is it day service with death liability? slaughter (start of service). L23-28: Mar Zutra or Rav Ashi: the Mishnah checks only the time of slaughter, not of the logs; answer: it names what has no remedy. L28-30: some say R. Zeira objected: is there a service followed by another service yet invalid by a non-priest? 'והרי' cut off at the foot (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Asi citing R. Zeira ... R. Zeira: non-priest wood arranger = death ... R. Zeira rules that a non-priest who sets up the wood arrangement",
+   "problem": "The ruling that a non-priest who arranged the woodpile is liable is R. Asi citing R. Yochanan (line 1), not R. Zeira. The title also calls the revised ruling R. Zeira's.",
+   "fix": "R. Asi citing R. Yochanan: a non-priest who arranged the woodpile is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אסי אמר רבי יוחנן זר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yochanan: is there any service that is valid when performed by a non-priest but also punishable ... R. Yochanan objects: every service incurring the death penalty ... R. Yochanan objects that R. Zeira's ruling",
+   "problem": "The objector on lines 4-5 is R. Zeira, objecting to R. Yochanan's ruling; the write-up reverses the two sages throughout the topic.",
+   "fix": "R. Zeira objects to R. Yochanan's ruling.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מתקיף לה ר' זירא וכי יש לך עבודה שכשירה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Revision of R. Zeira's position ... what exactly R. Zeira's ruling covers ... narrows R. Zeira's ruling",
+   "problem": "The ruling that is revised (lines 11-13) is R. Yochanan's, cited by R. Asi; R. Zeira only objects.",
+   "fix": "Revision of R. Yochanan's ruling (cited by R. Asi).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "א\"ר יוחנן זר שסידר שני גזירי עצים חייב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "is there any Temple service valid when performed by a non-priest but also a death-penalty offense",
+   "problem": "R. Zeira's objection is: is there a service valid at NIGHT yet invalid by a non-priest (lines 5-6). The write-up turns it into 'valid by a non-priest yet punishable', a question the page never asks; the Gemara's follow-up (line 6, ולא והרי אברים ופדרים) likewise asks about night services, not valid non-priest services.",
+   "fix": "R. Zeira objects: is there any service that is valid at night and yet invalid when done by a non-priest? (Arranging the woodpile is done at night.)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "וכי יש לך עבודה שכשירה בלילה ופסולה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].finalRuling",
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction / fabricated ruling",
+   "quote": "the wood arrangement is valid even if done by a non-priest (the service is not disqualified), but the non-priest has transgressed",
+   "problem": "The page never says a non-priest's woodpile stays valid. Lines 2-4 require it to be dismantled and rearranged by a priest (Rashi 13-14), and the revision on lines 10-13 only moves liability to the two logs because it is a daytime service. The whole 'valid but punishable' thesis, repeated across the topic and in finalRuling, contradicts the page.",
+   "fix": "Revised ruling: R. Yochanan's liability is restated as applying to the two logs, since that is a daytime service; a non-priest's arrangement is not said to be valid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אלא פורקה זר וסודרה כהן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "the ruling must specify that this is a daytime service AND a complete service before the death penalty applies",
+   "problem": "Lines 13-22 are about Rava's objection that a daytime service should need a lottery, the baraita that the terumat hadeshen winner also does the logs, and whether day service or death-liable service requires a lottery (limbs, terumat hadeshen, slaughter). They do not add a 'complete service' condition for the death penalty; that idea appears only in the cut-off alternative version on lines 28-30.",
+   "fix": "Rava objects that a daytime service should need a lottery; the Gemara answers from a baraita and tests whether daytime or death-liable services need a lottery (limbs and fats, removal of ashes, slaughter).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "למימרא דעבודת יום בעיא פייס עבודת לילה לא בעיא פייס"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of a speaker's move",
+   "quote": "Mar Zutra asks what exactly R. Zeira's ruling covers, given all the objections and revisions",
+   "problem": "Mar Zutra (or Rav Ashi) challenges the two-logs revision from the Mishnah, which mentions the time of slaughter and not the time of the two logs (lines 23-26); the Gemara answers that the Mishnah teaches only what has no remedy (lines 26-28). He does not ask what the ruling covers, he does not close the daf (the 'some say' version of R. Zeira follows), and the question is not left open.",
+   "fix": "Mar Zutra, or Rav Ashi, challenges from the Mishnah that only the time of slaughter is checked; the Gemara answers that the Mishnah names the act that has no remedy.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר מר זוטרא ואיתימא רב אשי והא אנן לא תנן הכי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong amud",
+   "quote": "that precision is only supplied on the following daf, where Rava identifies the two-log placement specifically as the 'complete service' in question",
+   "problem": "The two-log restatement is on this page (line 12), in R. Yochanan's name, and Rava only objects to it (line 13). Saying what the next daf supplies is also beyond the page (P1).",
+   "fix": "Drop the sentence; the page itself restates the ruling as being about the two logs, a daytime service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שני גזירי עצים חייב הואיל ועבודת יום היא מתקיף לה רבא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page deals with doubts or stringency; the sentence is an invented claim about a general rule.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "הואיל ועבודת יום היא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No ruling by the Rambam is on the page, and line 1 is not a view that a ruling could follow.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading about what the line says",
+   "quote": "There is no substantive content to extract from this line beyond its structural role",
+   "problem": "Line 1 is the answer itself: the thing written with wood, fire and altar is the lamb (the morning tamid), as the shown English and Rashi 1-12 explain. The topic presents it as a content-free connector to R. Yochanan's ruling.",
+   "fix": "Line 1 concludes the 27a derivation: the verse that mentions wood, fire and altar refers to the morning tamid lamb (Rashi: it alone requires a new woodpile each morning).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הוי אומר זה טלה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "the ruling and its precise conditions are debated and revised across 27b-28a",
+   "problem": "The topic ends with an alternative version of R. Zeira's objection that is cut off at the foot of the page; no ruling is stated in so many words, and the content cites 28a.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "וא\"ד מתקיף לה רבי זירא וכי יש לך"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.takeaway.text",
+    "glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines not on the page / wrong criterion",
+   "quote": "The criterion is whether wood-arrangement is a 'complete service' (avodah temimah)",
+   "problem": "The criterion argued on this page is whether arranging is a daytime service (lines 12-13); the only related idea is the cut-off 'some say' objection about a service followed by another service, which the page does not resolve. The term avodah temimah is not on the page.",
+   "fix": "Is arranging the two logs a daytime service, and does that make a non-priest liable?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "עבודה שיש אחריה עבודה ופסולה בזר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 finalRuling must be empty on a narrative or transitional topic",
+   "quote": "Transitional.",
+   "problem": "finalRuling holds a label, not a ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud named outside background",
+   "quote": "Rav Hamnuna's now-resolved difficulty",
+   "problem": "Names a speaker and question found only on 27a outside a background item.",
+   "fix": "Move to a background prerequisiteKnowledge item."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "and arrange wood,' which refers to the arranging of the morning wood-pile ... are not bound to a fresh arrangement, and this wood",
+   "problem": "Rashi 5 says 'were not bound to a fresh arrangement, and this wood'; Rashi 12 says 'and arrange wood, which refers to the morning arrangement'. The two English lines are swapped.",
+   "fix": "rashi[5]: are not bound to a fresh arrangement, and this wood; rashi[12]: and arrange wood,' which refers to the arranging of the morning wood-pile",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לא הוזקקו לחידוש מערכה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "at night yet valid by a non-priest",
+   "problem": "The Hebrew says invalid (פסולה) by a non-priest.",
+   "fix": "at night yet invalid by a non-priest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "בלילה שפסולה בזר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "them to go up to the roof and see if it had arrived, since that ... for slaughtering is invalid at night, as it is written",
+   "problem": "Rashi 32 says 'for slaughtering is invalid at night, as it is written'; Rashi 37 says 'to go up to the roof and see if it had arrived, since that'. The English lines are swapped.",
+   "fix": "rashi[32]: for slaughtering is invalid at night, as it is written; rashi[37]: to go up to the roof and see if it had arrived, since that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "שהשחיטה פסולה בלילה דכתיב"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 polarity of Rashi's lemma",
+   "quote": "But did we not learn",
+   "problem": "Read with Rashi 29, the Hebrew says we did NOT learn that arranging the two logs is a daytime service. A rhetorical 'did we not learn ... that it is a daytime service' implies the opposite.",
+   "fix": "But we did not learn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והא אנן לא תנן. שיהא סידור שני גזירין עבודת יום"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "topicTags slug format is a contract matter outside this standard; relatedSugyot targets on 27a/28a cannot be checked from the packet"
+ ]
+}

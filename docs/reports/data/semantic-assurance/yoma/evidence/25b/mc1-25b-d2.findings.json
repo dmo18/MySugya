@@ -1,0 +1,508 @@
+{
+ "reviewId": "mc1-25b-d2",
+ "daf": "25b",
+ "pageReading": "Lines 1-11: Gemara tries to prove from R. Yehuda's baraita (the incense winner tells his neighbor to share the coal pan) that one lottery covers several tasks; rejected as coal pan and incense being one service; 'some say' reading (others require a lottery) answered by itztricha leih; R. Chiyya: the tamid winner draws twelve priests with him. Lines 11-22: who receives the blood, slaughterer or sprinkler; Ben Katin's twelve spouts prove the sprinkler; Rav Acha son of Rava adds the mishna sequence. Lines 23-44: Ben Azzai before R. Akiva; baraita with orders by walking, R. Yosei flaying, R. Akiva cutting up, R. Yosei HaGelili quality; Ezekiel 24:4 question, answered lean; Rava: both follow quality of meat, differing size or fat; leg goes with head because of bones; head and fat first derived from Leviticus 1:12, other fat verse 1:8 cut off at page end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 false claim; Rashi 2-3",
+   "quote": "must be done together by one person",
+   "problem": "The Gemara says coal-pan and incense are one service (chada avoda); Rashi says they need two priests (one carries incense, one scoops coals). 'One person / one continuous motion' contradicts this.",
+   "fix": "Say coal-pan and incense count as one service with one lottery, though two priests perform them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שאני מחתה וקטרת דחדא עבודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/claim",
+   "quote": "the lottery assigned both coal-pan carrying and incense-burning to the same priest",
+   "problem": "R. Yehuda says the incense winner tells the priest next to him 'be privileged with me in the coal pan': two different priests, no separate lottery.",
+   "fix": "R. Yehuda: no separate lottery for the coal pan; the incense winner invites his neighbor to share the task.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "שעמו זכה עמי במחתה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented claim",
+   "quote": "specifically because incense must always be a new priest",
+   "problem": "The 'some say' reading is that R. Yehuda specified coal-pan and incense because only they are one service, implying other services need their own lottery. A first-timer rule is not on the page; the Gemara's rejection (itztricha leih, lines 6-8) is omitted.",
+   "fix": "Others say the baraita implies other services need a lottery; the Gemara answers that the coal pan had to be mentioned lest we think it needs its own lottery.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דוקא מחתה וקטרת דחדא עבודה היא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "two parts contradict; Hebrew 'shma mina'",
+   "quote": "the question remains open",
+   "problem": "The Gemara concludes shma mina from R. Chiyya (line 8-11), and the hint says it is settled. Also the topic is about whether each service has its own lottery, not whether one priest slaughters and sprinkles.",
+   "fix": "Whether each service has its own lottery; R. Chiyya's baraita settles that it does not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "שמע מינה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].display.title",
+    "sugyot[0].visualizableElements[0].label"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page; topic lines 1-8",
+   "quote": "Did the second lottery assign slaughter and blood-sprinkling to the same priest, or separately?",
+   "problem": "Lines 1-8 never discuss slaughter and sprinkling by one priest; they ask whether a lottery is held per service. The topic is framed around a question found only in the next topic.",
+   "fix": "Frame as: does each service need its own lottery.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "לא לכל עבודה ועבודה מפייסין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "P7-like added claim beyond page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No Rambam appears on the page; 'physically inseparable tasks must be combined' is also not stated.",
+   "fix": "Delete the Rambam sentence and the invented rule.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אלא כהן שזכה בתמיד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "What does R. Chiyya's Mishnah establish",
+   "problem": "R. Chiyya's teaching is a baraita (דתני), not a Mishnah.",
+   "fix": "R. Chiyya's baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "לא לכל עבודה ועבודה מפייסין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "added reason beyond page",
+   "quote": "since continuity from collection to sprinkling prevents the blood from becoming invalid",
+   "problem": "The Gemara's reasons: if the slaughterer collects, a non-priest sometimes slaughters (and Ben Katin's twelve spouts). 'Continuity of custody', invalidation and 'unbroken chain' are not on the page, and step l13 gives them as the Gemara's reason.",
+   "fix": "Give the real reason: a non-priest may slaughter, so the sprinkler is the collector.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דאי אמרת שוחט מקבל זימנין דשחיט זר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "omits first side",
+   "quote": "does not specify who collects the blood after slaughter",
+   "problem": "The question presents two sides; the first (slaughterer collects, since the sprinkler's eagerness would stop him collecting all the blood) is not shown, while the next step presents only the sprinkler side as the whole answer.",
+   "fix": "Add the slaughterer-collects side.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שוחט מקבל דאי אמרת זורק מקבל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].visualizableElements[1].label",
+    "sugyot[2].topicTags[3]"
+   ],
+   "severity": "S1",
+   "rule": "P8 names; wrong attribution",
+   "quote": "Rabbi Akiva HaGelili: 'every good piece' (Leviticus) means the head must go first as the most significant limb.",
+   "problem": "There is no 'Rabbi Akiva HaGelili'. R. Akiva says derech nituho; R. Yosei HaGelili says derech iluyo. 'Every good piece' (Ezekiel 24:4) is a question raised against R. Yosei HaGelili, answered 'that is a lean animal', and does not say the head goes first.",
+   "fix": "R. Akiva: nituho order. R. Yosei HaGelili: iluyo order, challenged by 'every good piece' and answered 'that is a lean one'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יוסי הגלילי אומר דרך עילויו היה קרב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "wrong sage/name",
+   "quote": "Ben Azzai, before R. Yosei, transmits a different sequence",
+   "problem": "Ben Azzai spoke before Rabbi Akiva, in the name of R. Yehoshua, giving the mishna's order (derech haluko). It is not a dispute with the mishna and not before R. Yosei.",
+   "fix": "Ben Azzai, before R. Akiva, in R. Yehoshua's name: order by walking.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "אמר בן עזאי לפני רבי עקיבא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong sage's view",
+   "quote": "the limbs go up in the order they were cut during the skinning",
+   "problem": "R. Yosei says derech hefshto (the order of flaying); the order of cutting up (nituho) is R. Akiva's. Calling R. Yosei's view 'cutting order' mixes the two.",
+   "fix": "R. Yosei: the order of the skinning (flaying).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דרך הפשטו היה קרב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 link outside segment",
+   "quote": "Yoma.25b.12",
+   "problem": "R. Yosei's statement stands on lines 25-26 in segment Yoma.25b.11; .12 begins on line 28 (R. Akiva).",
+   "fix": "Yoma.25b.11",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דרך הפשטו היה קרב"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "link to wrong segment",
+   "quote": "Yoma.25b.13",
+   "problem": "The step (R. Akiva / R. Yosei HaGelili) stands in segment .12; .13 is the 'every good piece' question.",
+   "fix": "Yoma.25b.12",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "כיצד דרך ניתוחו הראש"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava reconciles: all tannaim agree the head goes first",
+   "problem": "Rava says both our tanna and R. Yosei follow the quality of the meat and differ on limb size versus fattiness. That everyone agrees the head goes first is the Gemara's own later statement (line 40), not Rava's reconciliation of a dispute with Ben Azzai.",
+   "fix": "Rava: both follow quality of meat, differing on size versus fat. The Gemara then notes all agree the head goes first.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-025b-l35",
+    "quote": "בין תנא דידן ובין רבי יוסי בתר עילויא דבשרא אזלינן"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].display.hint",
+    "sugyot[2].misconceptions[1]",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].topicTags[6]"
+   ],
+   "severity": "S1",
+   "rule": "wrong reason",
+   "quote": "The right side is always more significant - the right leg accompanies the head as a mark of honor.",
+   "problem": "The Gemara's reason is that the head has much bone, so the leg is offered with it; honor of the right side is not stated.",
+   "fix": "Because the head has much bone, the leg is offered with it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "משום דרישא נפישי ביה עצמות קרבא רגל בהדיה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "wrong word",
+   "quote": "accompanied by the right front leg",
+   "problem": "Rashi 39 has the right leg of the head-and-leg pair; the same Gemara pairs the leg with the tail as the other (hind) pair, and the Gemara's 'leg' with the head is the right hind leg. Calling it front contradicts the order (forelegs come later).",
+   "fix": "right hind leg",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ימין לדברי הכל קודמת"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "wrong sage/misattribution",
+   "quote": "Ben Azzai and Rabbi Akiva's dispute",
+   "problem": "Ben Azzai reported a tradition before R. Akiva; the dispute is among R. Yosei, R. Akiva and R. Yosei HaGelili. Also the opening misstates slaughter-and-sprinkling by one priest, and Rava is not the source of 'all agree the head goes up first'.",
+   "fix": "Rewrite summary accordingly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "אמר בן עזאי לפני רבי עקיבא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "'how is the manner of its dismemberment,' etc.; and when he dismembers it",
+   "problem": "English of entries 13 and 46 are exchanged: 13 (incense not freewill, and it enriches) shows the Rashi English of 46 and vice versa.",
+   "fix": "13: the incense is not offered as a freewill offering; and it enriches. 46: how is the manner of its dismemberment etc.; and when he dismembers it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "הקטרת באה נדבה ומעתרא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "for slaughtering is valid by a non-priest, but the receiving of the blood is invalid",
+   "problem": "English of entries 16 and 23 are exchanged.",
+   "fix": "Swap them back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שהשחיטה כשרה בזר והקבלה פסולה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "the slaughtering, that it is invalid by a non-priest",
+   "problem": "Hebrew שכשירה = valid, English says invalid.",
+   "fix": "that it is valid by a non-priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "השחיטה שכשירה בזר"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added wrong detail",
+   "quote": "In a lean animal - the thigh is better in a fatty one.",
+   "problem": "Hebrew says the thigh is better because it is strong; 'in a fatty one' is added and clashes with the lean animal.",
+   "fix": "In a lean animal - the thigh is better, for it is strong.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ירך מעלי דאלים"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 mistranslation",
+   "quote": "as we learned in a new mishnah",
+   "problem": "'מתניתין חדשים' means our mishna, 'chadashim...', quoting the third lottery; 'a new mishnah' misreads it.",
+   "fix": "as we learned in our mishna: 'the new ones...'",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sefaria English and layout checked against Hebrew only, nothing found",
+  "cross-amud relatedSugyot not checked"
+ ]
+}

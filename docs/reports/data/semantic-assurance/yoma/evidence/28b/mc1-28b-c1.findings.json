@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-28b-c1",
+ "daf": "28b",
+ "pageReading": "Lines 1-7: baraita, five dawn formulas: R. Yishmael barak barkai (1); R. Akiva alah barkai (1-2); Nachuma ben Apakshiyon even barkai in Hebron (2-3); Matya ben Shmuel, the appointee over the lotteries, the whole east lit to Hebron (3-5); R. Yehuda ben Beteira the same plus the people went out each to his work (5-7). Lines 7-8: Gemara objects it is very light by then; answers: to hire workers (Rashi: the employer rising early). Lines 8-10: Rav Safra, Abraham's (afternoon) prayer from when walls blacken. 10-11: Rav Yosef, shall we learn from Abraham? 11-16: Rava, a tanna learned from Abraham, baraita (דתניא) on circumcision all day, zealous come early, Gen 22:3. 16-19: Rava rather: Rav Yosef's difficulty is the mishna, erev Pesach on erev Shabbat tamid slaughtered 6.5 offered 7.5; slaughter from when walls blacken. 19-25: Gemara: what difficulty? Temple walls not aligned; or Abraham's astronomy; or Abraham elder in yeshiva, R. Chama b. R. Chanina. 25-34: verses for Egypt, desert, Abraham, Isaac, Jacob, Eliezer; R. Elazar two readings (ruler of master's Torah; Dammesek, draws and gives drink). 34-36: Rav, Abraham kept the whole Torah (Gen 26:5); Rav Shimi bar Chiya: seven mitzvot / and circumcision; Rav: why My mitzvot and My Torahs. 36-37: Rav or Rav Ashi, even eruv tavshilin, Written and Oral Torah. 37-42: mishna quote Matya ben Shmuel 'and he says yes': who says yes? roof man would dream and interpret; ground man how does he know; two arrangements, both open. 42-44: 'why needed': are moon and sun columns confused? Rebbi's baraita staff vs spreading; school of R. Yishmael: cloudy day; Rav Pappa: cloudy day all sun. 44-45: ramifications: spreading hides, or Rava woman not knead in sun or sun-heated water. 45-46: Rav Nachman: haze harsher (vinegar jar), glare harsher (drip). 47: catchword הרהורי, the sentence continues on 29a.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "R. Yehuda ben Beteira: 'alah barkai'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ר\"ע אומר עלה ברקאי"
+   },
+   "problem": "The topic swaps R. Akiva and R. Yehuda ben Beteira throughout. The Hebrew gives 'alah barkai' to R. Akiva (lines 1-2) and the addition 'and all the people went out, each to his work' to R. Yehuda ben Beteira (lines 5-7). The page summary and glossary have it right, so the screen also contradicts itself.",
+   "fix": "R. Akiva: 'alah barkai'; R. Yehuda ben Beteira: 'the face of the whole east is lit up as far as Hebron, and all the people went out, each to his work'; title 'R. Yehuda ben Beteira's workers', and the same exchange in every listed field.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לשכור פועלים קאמרינן"
+   },
+   "problem": "Nothing on the page says this answer is the source of a rule that doubts are treated stringently; the Gemara only reads the words as going out to hire workers.",
+   "fix": "Delete the sentence.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence about later practice not on the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "קיים אברהם אבינו אפילו עירובי תבשילין"
+   },
+   "problem": "No ruling and no Rambam appear on the page; the lines are aggadic statements about Abraham.",
+   "fix": "Delete the sentence.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah reads 'and on the eighth day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "דתניא וביום השמיני ימול"
+   },
+   "problem": "Rava's proof is introduced with דתניא, a baraita, not a Mishnah.",
+   "fix": "A baraita reads 'and on the eighth day ...'",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Eliezer, and R. Elazar's three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אר\"א שמושל בתורת רבו"
+   },
+   "problem": "R. Elazar gives two readings about Eliezer (lines 33 and 34), as the step text and the summary say, not three.",
+   "fix": "Eliezer, and R. Elazar's two readings",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It offers three, each introduced by 'if you wish, say'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "איבעית אימא הך דקאי אארעא ואיבעית אימא הך דקאי אאיגרא"
+   },
+   "problem": "The Gemara gives two arrangements between two people (the one on the roof and the one on the ground), not three arrangements or a three-person exchange. The same screen elsewhere says two.",
+   "fix": "coreMove: 'between the two'; takeaway: 'a two-person exchange'; learningBlocker: 'It offers two'; misconception correction: 'It gives two'.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical, unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "איבעית אימא הך דקאי אארעא"
+   },
+   "problem": "The topic is purely analytical and leaves both arrangements open (its own resolution says so); no ruling is stated on these lines.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew (lines exchanged)",
+   "quote": "to invoke the merit of the patriarchs, Hebron is mentioned.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ניקום ונגמר באת ללמדנו להיות"
+   },
+   "problem": "Rashi 14 reads 'ניקום ונגמר. באת ללמדנו להיות' but its English is the Hebron line; Rashi 47 reads 'להזכיר זכות אבות מזכירין חברון' but its English is 'arise and learn? You have come to teach us to be'. The two English lines are exchanged.",
+   "fix": "rashi[14].en: 'arise and learn? You have come to teach us to be'; rashi[47].en: 'to invoke the merit of the patriarchs, Hebron is mentioned.'",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew (lines exchanged)",
+   "quote": "a small hole, a very strong scent comes out from there;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "הערבים בכל יכולת לפי שפסחים"
+   },
+   "problem": "Rashi 17 (הערבים בכל יכולת לפי שפסחים) carries the English of the vinegar jar line, and Rashi 68 (נקב קטן יוצא שם ריח חזק מאד) carries 'as much as possible, since the Paschal lambs'. Exchanged.",
+   "fix": "rashi[17].en: 'as much as possible, since the Paschal lambs'; rashi[68].en: 'a small hole, a very strong scent comes out from there;'",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew (lines exchanged)",
+   "quote": "since it says that on a cloudy day it splits open in many places.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "ומי מיחלף צימוח תימור חמה בצימוח"
+   },
+   "problem": "Rashi 48 (ומי מיחלף. צימוח תימור חמה בצימוח) carries the English of Rashi 57 (המעונן נבקע במקומות הרבה), and Rashi 57 carries 'And are they confused - the sprouting of the sun's column with the sprouting'. Exchanged.",
+   "fix": "rashi[48].en: 'And are they confused - the sprouting of the sun's column with the sprouting'; rashi[57].en: 'since it says that on a cloudy day it splits open in many places.'",
+   "id": "F10"
+  },
+  {
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "",
+   "problem": "The last word of the topic (הן, end of segment l41) stands at the head of line 42, which the range does not declare; s04 starts at 42.",
+   "fix": "No change needed under P11, logged only.",
+   "id": "F11"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028b-l42].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Learn from this statement of Rabbi Yishmael",
+   "problem": "The statement Rav Pappa infers from is that of the school of R. Yishmael (תנא דבי רבי ישמעאל), not R. Yishmael himself.",
+   "fix": "Learn from this statement of the school of Rabbi Yishmael",
+   "doubt": true,
+   "id": "F12"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "Do you mean that it is illuminated even to Hebron?",
+   "problem": "Rashi 44 reads the roof-man's words in the second arrangement as a statement ('it has lit up as far as Hebron'), while the shown English makes them a question. The pointed text also prints a question mark, so this is a reading difference only.",
+   "fix": "optional: 'It is illuminated even to Hebron.'",
+   "doubt": true,
+   "id": "F13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 79,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Vilna line 3 prints 'אף ברקאי בחברון'; I did not compare against other editions. Layout line breaks were read but not verified against a scan."
+ ]
+}

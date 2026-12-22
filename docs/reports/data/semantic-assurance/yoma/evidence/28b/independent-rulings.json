@@ -1,0 +1,673 @@
+{
+ "module": "yoma",
+ "daf": "28b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-28b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a93e4ab3a00b1b6fd",
+   "rulings": {
+    "mc1-28b-d1": {
+     "F1": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Clean coreTension says \"two different formulas\" and the misconception says \"two competing formulas\", but the baraita on lines 1-7 (ר' ישמעאל אומר ברק ברקאי ... ר' יהודה בן בתירא) gives five opinions; wrong number."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].argumentFlow[0].text already says \"A baraita records a dispute\", matching \"גמ' תניא ר' ישמעאל\"; the finding describes only the planted Mishnah wording."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean whats and coreTension have Rav Yosef challenging and Rava clarifying, matching \"אמר רב יוסף אנן מאברהם ניקום\"; the finding describes only the planted speaker swap."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step and quiz give the objection to Rav Yosef, matching \"אמר רב יוסף אנן מאברהם\"; the finding describes only the planted swap to Rava."
+     },
+     "F9": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Clean step says Rava clarifies that Rav Yosef's point was only methodological, but line 16 \"אלא אמר רבא רב יוסף הא קא קשיא ליה דתנן ... נשחט בשש ומחצה\" says his difficulty was the tamid at six and a half; clean coreMove repeats the same wrong content. Contradicts the Hebrew."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean flow step 4 gives only Rav on Genesis 26:5 and leaves out \"אמר ליה רב שימי בר חייא לרב ואימא שבע מצות\"; a secondary detail left out, S3."
+     },
+     "F16": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreMove says \"two possible arrangements\", matching \"איבעית אימא הך דקאי אארעא ואיבעית אימא הך דקאי אאיגרא\"; the finding describes only the planted \"three\"."
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Clean learningBlocker says the sugya does not explain why one lookout did not both ask and answer, but line 38 \"הוא חלים והוא מפשר\" is exactly that objection, and both answers on lines 39-41 are two-person splits; contradicts the page."
+     },
+     "F19": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].learning.takeaway.text has no doubt/stringency sentence; nothing on \"הוא חלים והוא מפשר\" speaks of it. The finding describes only the planted sentence."
+     },
+     "F21": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean step \"Who asks - ground or elevated?\" links Yoma.28b.12 (starts line 39 \"איבעית אימא\") while the question \"מאן אמר הן\" is in Yoma.28b.11; neighbouring segment sharing line 39, P2 S3."
+     },
+     "F25": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[3].learning.takeaway.text has no Rambam sentence; \"ומי מיחליף והתניא רבי אומר\" has no ruling. The finding describes only the planted sentence."
+     },
+     "F26": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean step says Rav Nachman's haze is \"more harmful (to eyesight)\", but \"זוהמא דשימשא קשי משימשא\" says nothing of eyes and Rashi 65 says \"אותו חום של יום המעונן\" (heat); the eyes belong to שברירי. Added wrong detail, raised from S3 to S2."
+     },
+     "F27": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[5] reads \"coming from the east and glinting upon them\" and rashi[66] \"A jar of vinegar\", matching \"הבאה מן המזרח ונוצצת עליהן\" and \"דנא דחלא\"; the finding describes only the planted exchange."
+     },
+     "F28": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[21] and rashi[38] are not exchanged (\"נשחט התמיד בשש ומחצה\" has its own English, \"לא נתנה לו\" has \"was not given to him\"); the finding describes only the planted exchange."
+     },
+     "F29": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[35] \"to ask about the constellations. Draws and gives drink\" and rashi[41] \"this is the one on the roof\" match \"לשאול במזלות: דולה ומשקה\" and \"זה שעל הגג\"; only a planted exchange is described."
+     },
+     "F30": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean rashi[3] \"his evening prayer\" for \"תפלת הערב שלו\" can be read as maariv although the Gemara English says afternoon prayer; ambiguity, S3 kept on doubt."
+     },
+     "F31": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean rashi[44] says \"answers him: has it lit up to Hebron?\" but the Hebrew \"אומר לו עד שבחברון האיר\" is a statement, and Rashi 43 contrasts it with the question; the English changes statement into question. Raised to S2."
+     },
+     "F32": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean glossary[2] defines מֶגֶן, a word that is not on this amud (lines 1-47); an entry for a term not on the page, S3 as filed."
+     },
+     "F33": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean glossary[1] calls eruv tavshilin \"a symbolic food preparation combining dishes\", while the page has \"עירובי תבשילין\" only as a cooked-food mitzva; loose wording, S3."
+     },
+     "F34": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean summary says \"a cloudy day was mistaken for dawn, causing premature slaughter of the tamid\", but lines 42-44 \"תימור של לבנה ... יום המעונן היה\" speak of moonlight spreading on a cloudy day, and the premature slaughter is only on 28a (P16). Raised to S2."
+     },
+     "F35": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean hints of all four topics are statements (e.g. \"The formula mattered practically\") not questions; contract wording, S3."
+     },
+     "F36": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean quiz answer says the elevated person could \"confirm dawn earlier ... reliability and timing\", but \"מנא ידע\" only asks how the ground person knows; added claim beyond the page, raised to S2."
+     },
+     "F37": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean segment l42 English \"statement of Rabbi Yishmael\" glosses \"תנא דבי רבי ישמעאל\" (school of); gloss, S3."
+     },
+     "F38": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean segment l01 English makes the appointed priest a second person although the print has \"מתיא בן שמואל (אומר) הממונה על הפייסות אומר\"; S3 kept on doubt."
+     }
+    },
+    "mc1-28b-d2": {
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean whats of sugyot[0] and sugyot[2] contain no Rambam sentence; \"ברק ברקאי\" has no ruling. The finding describes only the planted sentence."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean flow[0].text says \"A baraita records a dispute\", matching \"גמ' תניא ר' ישמעאל\"; the finding describes only the planted Mishnah wording."
+     },
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Clean flow step 5 says the multiple terms charge, commandments, statutes, laws teach eruv tavshilin, but line 37 \"אמר (רב) ואיתימא רב אשי ... שנאמר תורותי אחת תורה שבכתב\" derives it from the plural \"תורותי\" and names Rav or Rav Ashi; wrong source and speaker."
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Clean learningBlocker says the sugya does not explain why one lookout did not both ask and answer, but line 38 \"הוא חלים והוא מפשר\" is that objection and both answers are two-person splits (lines 40-41); contradicts the page."
+     },
+     "F31": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[27] \"therefore the edge of its own rim's thickness\" matches \"ולפיכך אין חודו\"; the finding describes only the planted exchange with entry 51."
+     },
+     "F32": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[51] \"palm-shoot, the language of columns of smoke\" matches \"זקוף לשון ותמרות עשן\"; only a planted exchange is described."
+     },
+     "F33": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[39] \"since it is not a law given to Moses at Sinai\" matches \"שאינו הלכה למשה מסיני\"; only a planted exchange is described."
+     },
+     "F34": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[66] \"A jar of vinegar\" matches \"דנא דחלא\"; only a planted exchange is described."
+     },
+     "F35": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[65] \"of the sun - that heat characteristic of a cloudy day\" matches \"דשמשא. אותו חום\"; only a planted exchange with the catchword is described."
+     },
+     "F36": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[79] is the catchword English for \"הרהורי\"; only a planted exchange is described."
+     }
+    },
+    "mc1-28b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean topic 0 gives \"alah barkai\" to R. Akiva and the addition \"ויצאו כל העם איש איש למלאכתו\" to R. Yehuda ben Beteira in every listed field; the finding describes only the planted swap."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].learning.ahaMoment has no stringency sentence; \"לשכור פועלים קאמרינן\" has no such rule. Only a planted sentence is described."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].display.whats has no Rambam sentence after \"קיים אברהם אבינו אפילו עירובי תבשילין\"; only a planted sentence is described."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean flow[2] says \"A baraita reads ...\", matching \"דתניא וביום השמיני ימול\"; the finding describes only the planted Mishnah wording."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean flow[8] label says \"R. Elazar's two readings\", matching \"אר\"א שמושל בתורת רבו\" and \"אר\"א שדולה ומשקה\"; only the planted \"three\" is described."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreMove, takeaway, learningBlocker and misconception say two arrangements, matching \"איבעית אימא הך דקאי אארעא ואיבעית אימא הך דקאי אאיגרא\"; only a planted \"three\" is described."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].finalRuling is empty, as P3 requires for an open \"איבעית אימא\" topic; the finding describes only the planted ruling."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[14] \"arise and learn? You have come to teach us to be\" and rashi[47] \"invoke the merit of the patriarchs\" match \"ניקום ונגמר. באת ללמדנו\" and \"להזכיר זכות אבות\"; only a planted exchange."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[17] \"as much as possible, since the Paschal lambs\" and rashi[68] \"a small hole\" match \"הערבים בכל יכולת לפי שפסחים\" and \"נקב קטן\"; only a planted exchange."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[48] \"And are they confused\" and rashi[57] \"on a cloudy day it splits open\" match \"ומי מיחלף\" and \"המעונן נבקע\"; only a planted exchange."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Last word of the topic \"הן\" (end of l41) stands at the head of line 42 \"הן: ולמה הוצרכו לכך\", outside the range 37-41; P11 S3, logged only."
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Segment l42 English \"statement of Rabbi Yishmael\" glosses \"תנא דבי רבי ישמעאל\" (the school); gloss, S3, Sefaria layer."
+     },
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Shown English \"Do you mean that it is illuminated even to Hebron?\" follows the pointed question \"עַד שֶׁבְּחֶבְרוֹן?\" while Rashi 44 reads a statement; reading difference, S3 kept on doubt."
+     }
+    },
+    "mc1-28b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[3] gives the cloudy-day answer to the school of R. Yishmael and the inference to Rav Pappa, matching \"תנא דבי רבי ישמעאל ... אמר רב פפא\"; only a planted swap."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[19] \"we establish its time\" and rashi[72] \"blindness (Genesis 19)\" match \"יום ואמרינן התם מוקמינן ליה\" and \"סנורים\"; only a planted exchange."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[34] \"the kings of east and west\" and rashi[64] \"to dry them\" match \"מלכי מזרח ומערב משכימין לפתחו\" and \"לייבש: לא תלוש\"; only a planted exchange."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[53] \"the sky is bound up with clouds\" and rashi[67] \"its scent does not escape\" match \"הרקיע קשור בעבים\" and \"יצא ריחו ויחלוש\"; only a planted exchange."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].finalRuling is empty; a purely analytical topic on \"לשכור פועלים קאמרינן\" carries no ruling (P3). Only a planted ruling is described."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].finalRuling is empty, as P3 requires for the open \"איבעית אימא\"; only a planted ruling is described."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].learning.ahaMoment has no stringency sentence; \"מאי קושיא\" has no such rule. Only a planted sentence is described."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].learning.ahaMoment has no \"accepted practice in later generations\" sentence; only a planted sentence is described."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreMove says \"which Rashi explains as shining more than a flash\", matching Rashi \"האיר יותר מברק\"; only the planted \"Gemara states\" is described."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean flow[8] label says \"R. Elazar's two readings\", matching \"אָמַר רַבִּי אֶלְעָזָר\" twice on l32; only the planted \"three\" is described."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-28b-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ac28bcc4a6f4031d1",
+   "rulings": {
+    "mc1-28b-c3": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean topic gives 'alah barkai' to R. Akiva, as in ר\"ע אומר עלה ברקאי, and the workers addition to R. Yehuda ben Beteira, as in רבי יהודה בן בתירא ... ויצאו כל העם."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. finalRuling of the first topic is empty on the clean page; the lines end לשכור פועלים קאמרינן and state no ruling there."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean topic has Rav Safra say צלותיה דאברהם מכי משחרי כותלי and Rav Shimi bar Chiya put ואימא שבע מצות to Rav, as the Hebrew does."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. finalRuling of the second topic is empty on the clean page; the discussion from מאי קושיא gives alternatives and states no ruling."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean whats has no sentence about doubt or stringency; it only reports who says הן under איבעית אימא."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean topic speaks of two arrangements between two people, matching הך דקאי אארעא and הך דקאי אאיגרא."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean correction already credits Rashi with the heat of a cloudy day, matching Rashi's אותו חום של יום המעונן."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 26 renders מלמטה והולכת ומתקצרת ועולה (at the bottom, narrowing as it rose) and clean Rashi 31 renders השעות דהכי תניא בבבא בתרא."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 35 renders לשאול במזלות: דולה ומשקה and clean Rashi 45 renders האי דקאי אארעא הן כך אני שואל correctly."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 65 renders דשמשא. אותו חום של יום המעונן and clean Rashi 76 renders המסתכל בחמה שבאויר: וסימניך correctly."
+     }
+    },
+    "mc1-28b-c4": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean fields give the walls statement to Rav Safra, as in אמר רב ספרא צלותיה דאברהם."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean fields give the seven mitzvot challenge to Rav Shimi bar Chiya, as in א\"ל רב שימי בר חייא לרב."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean coreMove already says Rashi explains the flash, matching Rashi's עלה ברקאי. האיר יותר מברק."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean ahaMoment has no sentence about later practice; it only explains Rashi on לשכור פועלים."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean ahaMoment has no sentence about later practice; it concerns the answers to מאי קושיא."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. finalRuling is empty on the clean page; the answers after מאי קושיא ודילמא state no ruling."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean label says two readings, matching R. Elazar's שמושל בתורת רבו and שדולה ומשקה."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean fields speak of two lights, matching תימור של לבנה לתימור של חמה."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean coreMove says two results, matching לשטוחי עורות אי נמי לכדדרש רבא."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean quiz question asks for two practical results, matching לשטוחי עורות אי נמי."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. The clean item says two sayings, matching זוהמא דשימשא and שברירי דשימשא."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 17 reads 'as much as possible, since the Paschal lambs', which renders הערבים בכל יכולת לפי שפסחים."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 64 renders לייבש: לא תלוש. בפסח: זוהמא as to dry them, one may not knead on Passover, the fume; it translates this line."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 20 renders מכי ינטו צללי ערב וקתני as from when the evening shadows lengthen, and it teaches."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 40 renders פותר החלום כלומר הוא שואל הוא משיב correctly."
+     },
+     "F16": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 43 renders פני כל המזרח בלשון שאילה וזה correctly."
+     },
+     "F17": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change. Clean Rashi 79 is labelled as the catchword הרהורי, which is what the line holds."
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "ownerLayer": true,
+      "reason": "P10: Sefaria's English follows the bracketed word in מתיא בן שמואל (אומר): הממונה and so splits Matya from the appointee, while the write-up makes them one and notes the bracket. The printed Hebrew carries the word, so this is a minor reading difference, not above S3."
+     },
+     "F19": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P11: ליה טובא לשכור פועלים קאמרינן heads line 8, אחת תורה שבכתב ואחת תורה שבעל פה heads line 37 and הן heads line 42, each the end of a segment begun inside the topic's range, so a coordinate point only."
+     },
+     "F20": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Loose wording: the Hebrew says דלא מכווני טובא and Rashi רחבה מלמטה והולכת ומתקצרת, a taper rather than 'crooked' walls; the same screen explains the taper, so a learner is not misled about the answer."
+     }
+    },
+    "mc1-28b-l2": {
+     "yoma-028b-s02|learning.resolution": {
+      "verdict": "CONFIRMED",
+      "reason": "Real but minor: the first answer opens with ודילמא (perhaps) and only the next two with א\"נ, so 'each ... or else' is loose wording; three undecided alternatives is still what the page shows.",
+      "severity": "S3",
+      "asWritten": {
+       "severity": "S3",
+       "ruling": "Real but minor: the first answer opens with ודילמא (perhaps) and only the next two with א\"נ, so 'each ... or else' is loose wording; three undecided alternatives is still what the page shows."
+      }
+     },
+     "yoma-028b-s02|misconceptions[2].misconception": {
+      "verdict": "CONFIRMED",
+      "reason": "A strawman misconception: אמר רב ספרא and אמר רב יוסף are separate statements and nothing invites merging them; the correction is true, and the standard rates a strawman S3.",
+      "severity": "S3",
+      "asWritten": {
+       "severity": "S3",
+       "ruling": "A strawman misconception: אמר רב ספרא and אמר רב יוסף are separate statements and nothing invites merging them; the correction is true, and the standard rates a strawman S3."
+      }
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-28b-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a34ab6634106f4d24",
+   "rulings": {
+    "mc1-28b-c5": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 5 'הבאה מן המזרח ונוצצת עליהן' reads 'coming from the east and glinting upon them', and Rashi 62 'והיא מתפשט' עליהם ובוקעת בכל' reads 'it spreads over them and breaks through every'."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 21 'נשחט התמיד בשש ומחצה ואי מכי' and Rashi 41 'איהו. זה שעל הגג: עד שבחברון. שאילה היא' each carry their own English."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 31 'השעות דהכי תניא בבבא בתרא' and Rashi 73 'שמש הנוקבת בכח דרך נקב' each carry their own English."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean coreMove says 'which Rashi explains as shining more than a flash', matching Rashi 'האיר יותר מברק'."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean finalRuling of the first topic is empty; its lines end 'לשכור פועלים קאמרינן' with no ruling claimed."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean finalRuling of the third topic is empty, matching the open 'ואיבעית אימא הך דקאי אארעא'."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean takeaway has no sentence on doubt or stringency; it reports the three answers to 'מאי קושיא'."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean ahaMoment does not mention the Rambam; it speaks of the walls or Abraham, matching 'א\"נ שאני אברהם'."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean step says 'A baraita reads', matching 'דתניא וביום השמיני ימול'."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean fourth topic says two results, 'לשטוחי עורות אי נמי לכדדרש רבא', and two sayings of Rav Nachman, 'זוהמא' and 'שברירי'; none of the cited fields says three."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Both background items restate Rashi on this page ('מכי משחרי כותלי', 'צללי ערב וקרוי ערב', 'מיקרי בין הערבים') rather than prior knowledge. Content does not mislead, so it is only a loose use of the field (S3, loose fit)."
+     }
+    },
+    "mc1-28b-c6": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean field gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai', matching 'ר' ישמעאל אומר ברק ברקאי ר\"ע אומר עלה ברקאי'."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean field gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai', matching 'ר' ישמעאל אומר ברק ברקאי ר\"ע אומר עלה ברקאי'."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean field gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai', matching 'ר' ישמעאל אומר ברק ברקאי ר\"ע אומר עלה ברקאי'."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean field gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai', matching 'ר' ישמעאל אומר ברק ברקאי ר\"ע אומר עלה ברקאי'."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean field gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai', matching 'ר' ישמעאל אומר ברק ברקאי ר\"ע אומר עלה ברקאי'."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean step says 'A baraita reads', matching 'דתניא וביום השמיני'."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean resolution says the first answer has 'perhaps' and the other two 'or else', matching 'ודילמא ... א\"נ ... א\"נ'."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean label says 'two readings', matching 'שמושל בתורת רבו' and 'שדולה ומשקה מתורתו של רבו'."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean takeaway has no Rambam sentence; it ends on the three answers, the last being 'משום דזקן ויושב בישיבה'."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean takeaway states no rule about doubts; it reports the two arrangements around 'ואיבעית אימא הך דקאי אארעא'."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean finalRuling of the third topic is empty, matching the open 'ואיבעית אימא'."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. The clean finalRuling of the fourth topic is empty; nothing is derived from 'יומא דעיבא כוליה שמשא'."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 1 'גמ' עלה ברקאי. האיר יותר מברק' carries the matching English 'it has risen, barkai'."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 68 'נקב קטן יוצא שם ריח חזק מאד' carries 'a small hole, a very strong scent comes out from there'."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 13 'ערב וקרוי ערב: אנן מאברהם' carries the matching English about evening and Abraham."
+     },
+     "F16": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 72 'סנורים (בראשית יט) מתרגמינן שברירי' carries the matching English about blindness in Genesis 19."
+     },
+     "F17": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 17 'הערבים בכל יכולת לפי שפסחים' carries 'as much as possible, since the Paschal lambs'."
+     },
+     "F18": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Describes only a planted change; the clean field is right. Rashi 70 'מכוסה וחום שלה כבוש נוקבת בכח' carries 'is covered and its heat is suppressed, it breaks through with force'."
+     }
+    },
+    "mc1-28b-l3": {
+     "yoma-028b-s04|display.title": {
+      "verdict": "CONFIRMED",
+      "reason": "Rashi glosses 'תימור של חמה' as 'עלות השחר', daybreak, so 'sunrise' is loose. It echoes the shown English 'rising sun' and the question stays the same, moon column against sun column ('תימור של לבנה'), so it is wording only.",
+      "severity": "S3",
+      "asWritten": {
+       "severity": "S3",
+       "ruling": "Rashi glosses 'תימור של חמה' as 'עלות השחר', daybreak, so 'sunrise' is loose. It echoes the shown English 'rising sun' and the question stays the same, moon column against sun column ('תימור של לבנה'), so it is wording only."
+      }
+     },
+     "yoma-028b-s04|display.whats": {
+      "verdict": "CONFIRMED",
+      "reason": "'ומי מיחליף' is rendered 'whether the two are confused' before the two are named; the Rashi parenthesis and 'תימור של לבנה ... תימור של חמה' identify them at once, so it is wording only.",
+      "severity": "S3",
+      "asWritten": {
+       "severity": "S3",
+       "ruling": "'ומי מיחליף' is rendered 'whether the two are confused' before the two are named; the Rashi parenthesis and 'תימור של לבנה ... תימור של חמה' identify them at once, so it is wording only."
+      }
+     },
+     "yoma-028b-s04|learning.learnerQuestion": {
+      "verdict": "CONFIRMED",
+      "reason": "'sunrise' is loose for the dawn column ('תימור של חמה', Rashi 'עלות השחר'); the comparison of the two columns is stated correctly, so a learner's picture of the argument is unchanged.",
+      "severity": "S3",
+      "asWritten": {
+       "severity": "S3",
+       "ruling": "'sunrise' is loose for the dawn column ('תימור של חמה', Rashi 'עלות השחר'); the comparison of the two columns is stated correctly, so a learner's picture of the argument is unchanged."
+      }
+     }
+    }
+   }
+  }
+ ]
+}

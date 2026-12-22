@@ -1,0 +1,365 @@
+{
+ "reviewId": "mc1-28b-c6",
+ "daf": "28b",
+ "pageReading": "Lines 1-8: baraita of five dawn sayings (R. Yishmael barak barkai, R. Akiva alah barkai, Nachuma, Matya, R. Yehuda ben Beteira); objection that it is very light, answered 'to hire workers'. 8-37: Rav Safra on Abraham's prayer; Rav Yosef's question; Rava cites a baraita (circumcision), then recasts it from the erev Pesach mishna; three answers; yeshiva of the fathers and Eliezer; Abraham kept the whole Torah including eruv tavshilin. 37-42: who says yes, two arrangements left open. 42-46: moon and sun columns, cloudy day, Rav Pappa, Rav Nachman; 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva: 'barak barkai'. R. Yishmael: 'alah barkai'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אומר עלה ברקאי"
+   },
+   "problem": "R. Akiva's and R. Yishmael's sayings are exchanged: the Hebrew gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai'.",
+   "fix": "R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva 'barak barkai'; R. Yishmael 'alah barkai'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אומר עלה ברקאי"
+   },
+   "problem": "R. Akiva's and R. Yishmael's sayings are exchanged: the Hebrew gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai'.",
+   "fix": "R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva: 'barak barkai'. R. Yishmael: 'alah barkai'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אומר עלה ברקאי"
+   },
+   "problem": "R. Akiva's and R. Yishmael's sayings are exchanged: the Hebrew gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai'.",
+   "fix": "R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "barak barkai (R. Akiva); alah barkai (R. Yishmael)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אומר עלה ברקאי"
+   },
+   "problem": "R. Akiva's and R. Yishmael's sayings are exchanged: the Hebrew gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai'.",
+   "fix": "R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yishmael's 'alah barkai'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אומר עלה ברקאי"
+   },
+   "problem": "R. Akiva's and R. Yishmael's sayings are exchanged: the Hebrew gives R. Yishmael 'barak barkai' and R. Akiva 'alah barkai'.",
+   "fix": "R. Yishmael: 'barak barkai'. R. Akiva: 'alah barkai'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah reads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "דתניא וביום השמיני"
+   },
+   "problem": "The source Rava cites is a baraita (דתניא), not a Mishnah.",
+   "fix": "A baraita reads"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the other three with 'or else'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "א\"נ משום דזקן"
+   },
+   "problem": "There are three answers in all: one with 'perhaps' and two with 'or else', not three more.",
+   "fix": "the other two with 'or else'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Elazar's three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "שדולה ומשקה מתורתו"
+   },
+   "problem": "Only two readings of R. Elazar are on the page: ruling over his master's Torah, and drawing and giving drink from it.",
+   "fix": "R. Elazar's two readings"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "משום דזקן ויושב בישיבה"
+   },
+   "problem": "Nothing on the page or its Rashi mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ואיבעית אימא הך"
+   },
+   "problem": "The page states no rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ואיבעית אימא הך"
+   },
+   "problem": "The sugya is analytical and leaves two arrangements open; no ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "יומא דעיבא כוליה"
+   },
+   "problem": "The lines state no halachic ruling of this kind; the write-up derives one itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 mistranslation",
+   "quote": "a small hole, a very strong scent comes out from there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "עלה ברקאי"
+   },
+   "problem": "This English belongs to Rashi line 68, not to this Hebrew.",
+   "fix": "Gemara: 'it has risen, barkai' - it shone more than a flash. To hire workers - this 'they went out"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 mistranslation",
+   "quote": "Gemara: 'it has risen, barkai'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "יוצא שם ריח"
+   },
+   "problem": "This English belongs to Rashi line 1, not to this Hebrew.",
+   "fix": "a small hole, a very strong scent comes out from there;"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 mistranslation",
+   "quote": "of the sun - blindness (Genesis 19)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ערב וקרוי ערב"
+   },
+   "problem": "This English belongs to Rashi line 72, not to this Hebrew.",
+   "fix": "evening, and it is called evening. Shall we, from Abraham,"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[72].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 mistranslation",
+   "quote": "evening lengthen, and it is called evening",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     72
+    ],
+    "quote": "מתרגמינן שברירי"
+   },
+   "problem": "This English belongs to Rashi line 13, not to this Hebrew.",
+   "fix": "of the sun. Blindness (Genesis 19), which we translate as 'shavrirei,'"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 mistranslation",
+   "quote": "is covered and its heat is suppressed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הערבים בכל יכולת"
+   },
+   "problem": "This English belongs to Rashi line 70, not to this Hebrew.",
+   "fix": "of the evening, as much as possible, since the Paschal lambs"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 mistranslation",
+   "quote": "as much as possible, since the Paschal lambs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70
+    ],
+    "quote": "וחום שלה כבוש"
+   },
+   "problem": "This English belongs to Rashi line 17, not to this Hebrew.",
+   "fix": "is covered and its heat is suppressed, it breaks through with force"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 79,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Bava Batra and Jerusalem Talmud references quoted by Rashi were not verified outside the page."
+ ]
+}

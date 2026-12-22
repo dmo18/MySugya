@@ -1,0 +1,163 @@
+{
+  "reviewId": "mc1-28a-c3",
+  "daf": "28a",
+  "pageReading": "Lines 1-5: the amud opens inside the 'some say' version of Rabbi Zeira's objection (27b foot, ve-harei): limbs and fats are the end of the daytime service; removal of the ashes is the start of the daytime service, per Rabbi Yochanan (sanctified hands for terumat hadeshen need not sanctify next day); 'ela kashya'. Rashi 1-6: this exchange is not read here; it belongs to the dispute of Rav and Levi and was repeated from Rabbi Zeira's first version; read 'is there a service followed by another service and invalid for a non-priest? Rather...'. Lines 5-7: Rabbi Asi in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable since it is a complete service (Rashi 7: its arranging is finished). Lines 7-10: Rava objects it should require a lottery; Gemara: does it not? A baraita (vehatanya) says whoever won terumat hadeshen wins the two logs. Lines 10-11: Rava meant a lottery by itself; answer 'kidamrinan'. Lines 11-14: is that to say a complete service with death liability needs a lottery? Slaughter is different, start of daytime service. Lines 14-18: second lemeimra (Rashi 8-9 do not read it): limbs and fats end of daytime service; terumat hadeshen because of the incident. Lines 18-21: Mar Zutra or Rav Ashi: the Mishnah asks the time of slaughter, not of the logs (Rashi 10-18: logs are night service per Rabbi Yochanan, not Rav and Levi). Lines 21-22: rejected, the Mishnah teaches what has no remedy. Line 23: hadran BaRishonah. Lines 24-30 Mishnah: appointed one (Rashi: segan) sends to see the time of slaughter; barkai; Matya ben Shmuel's wording; why: moonlight once mistaken, tamid slaughtered and burned (Rashi 24: slaughter invalid at night). Lines 30-33: High Priest taken to immersion; covering feet requires immersion, urinating requires sanctification of hands and feet (Rashi: from the basin). Line 34: catchword gemara. Unresolved: Rava's objection answered only by 'as we said'; proof from Mishnah rejected.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats", "sugyot[0].learning.coreMove", "sugyot[0].learning.resolution", "sugyot[0].argumentFlow[6].label", "sugyot[0].argumentFlow[6].text", "sugyot[0].quizSeeds[2].question"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker, P8",
+      "quote": "Rabbi Zeira",
+      "hebrew": {"src": "g", "lines": [18], "quote": "אמר מר זוטרא ואיתימא רב"},
+      "problem": "The alternate attribution for Mar Zutra's proof is Rav Ashi (ואיתימא רב אשי, lines 18-19), not Rabbi Zeira. The summary has it right, so the screen also contradicts itself.",
+      "fix": "Mar Zutra, or some say Rav Ashi"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove", "sugyot[0].argumentFlow[0].label", "sugyot[0].argumentFlow[0].text", "sugyot[0].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker, P8, P15",
+      "quote": "Rav Ashi",
+      "hebrew": {"src": "r", "lines": [4], "quote": "דלישנא קמא דרבי זירא"},
+      "problem": "The objection the amud opens inside is Rabbi Zeira's (Rashi 4: Rabbi Zeira's first version; context 27b: וא\"ד מתקיף לה רבי זירא), not Rav Ashi's. The summary correctly says Rabbi Zeira.",
+      "fix": "Rabbi Zeira's objection, second version (continued from 27b); repeated from Rabbi Zeira's first version; Background: Rabbi Zeira objected"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[7].text"],
+      "severity": "S1",
+      "rule": "S1 wrong direction of argument",
+      "quote": "The Gemara accepts the proof",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "הך דלית לה תקנתא קתני"},
+      "problem": "Lines 21-22 reject Mar Zutra's proof (the Mishnah names only what has no remedy); the step's own type and label say rejection.",
+      "fix": "The Gemara rejects the proof"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[9].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term, Rashi contradicted",
+      "quote": "the slaughter of the daily offering is valid at night",
+      "hebrew": {"src": "r", "lines": [24], "quote": "שהשחיטה פסולה בלילה"},
+      "problem": "Rashi says the slaughter is invalid at night, which is why they check for daylight.",
+      "fix": "the slaughter of the daily offering is invalid at night"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[10].label"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "baraita: why they needed it, the moonlight",
+      "hebrew": {"src": "g", "lines": [28], "quote": "ולמה הוצרכו לכך"},
+      "problem": "The moonlight explanation is part of the Mishnah (lines 24-33), not a baraita; the step's own sourceRefs say mishnah.",
+      "fix": "Mishnah: why they needed it, the moonlight"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "הך דלית לה תקנתא קתני"},
+      "problem": "Nothing on the page speaks of later practice; the sugya ends with a rejected proof and an unspelled 'as we said'.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [11], "quote": "עצמה כדאמרינן למימרא"},
+      "problem": "The topic is analytical and its own resolution says the objection is answered only with 'as we said' and the proof is rejected; no line states a halachic ruling. finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.learningBlocker"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The Mishnah says whoever won the removal of the ashes wins them",
+      "hebrew": {"src": "g", "lines": [9], "quote": "והתניא מי שזכה בתרומת הדשן"},
+      "problem": "This is a baraita (והתניא), not the Mishnah; other fields correctly say baraita.",
+      "fix": "A baraita says whoever won the removal of the ashes wins them"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite, P7",
+      "quote": "is exempt, because it is followed by the arranging of",
+      "hebrew": {"src": "r", "lines": [13], "quote": "חייב עליה משום"},
+      "problem": "Rashi says 'is liable' (חייב), the services for which a non-priest is liable.",
+      "fix": "is liable, because it is followed by the arranging of"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[6].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line, P7",
+      "quote": "is a complete service, in accordance with Rabbi Yochanan and not",
+      "hebrew": {"src": "r", "lines": [6], "quote": "בזר אלא אי איתמר"},
+      "problem": "This English belongs to Rashi line 11; line 6 says 'by a non-priest? Rather, if it was stated, etc.' Since'.",
+      "fix": "by a non-priest? Rather, if it was stated, etc.' Since"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[11].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line, P7",
+      "quote": "by a non-priest? Rather, if it was stated, etc.' Since",
+      "hebrew": {"src": "r", "lines": [11], "quote": "עבודה תמה היא כרבי יוחנן"},
+      "problem": "This English belongs to Rashi line 6; line 11 says the logs are a complete service per Rabbi Yochanan and not (per Rav and Levi).",
+      "fix": "is a complete service, in accordance with Rabbi Yochanan and not"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line, P7",
+      "quote": "the ground (Nazir 54b), since one who needs",
+      "hebrew": {"src": "r", "lines": [33], "quote": "צמח תואר הלבנה סמוך לשחרית"},
+      "problem": "Line 33 says the shape of the moon appeared near morning; the English shown is line 39's.",
+      "fix": "the shape of the moon appeared near morning."
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[39].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line, P7",
+      "quote": "the shape of the moon appeared near morning.",
+      "hebrew": {"src": "r", "lines": [39], "quote": "הארץ (נזיר דף נד:) לפי שהצריך"},
+      "problem": "Line 39 says 'the ground (Nazir 54b), since one who needs'; the English shown is line 33's.",
+      "fix": "the ground (Nazir 54b), since one who needs"
+    },
+    {
+      "id": "F14",
+      "layer": "rashiLink",
+      "paths": ["rashi[8].links", "rashi[9].links"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "S3 link fits loosely",
+      "quote": "",
+      "problem": "Rashi's lemma למימרא דעבודה תמה בעי פייס ... עד משום מעשה שהיה matches the second lemeimra (lines 14-18, segment l14) word for word; the extra link to l11 (whose wording is וזר חייב עליה מיתה) is loose.",
+      "fix": "Link Rashi 8 and 9 to yoma-028a-l14 only."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 60, "rashiLinesChecked": 45, "segmentsChecked": 11},
+  "notChecked": ["Exact verse numbers in Rashi references only where Rashi gives a chapter; checked as chapters only.", "Nothing from outside the packet."]
+}

@@ -1,0 +1,486 @@
+{
+ "reviewId": "mc1-27a-d2",
+ "daf": "27a",
+ "pageReading": "Lines 1-6: Rav Shimi bar Ashi found Abaye teaching his son the baraita: and he shall slaughter, slaughter by a non-priest is valid (Lev 1:5), from the Num 18:7 'keep your priesthood' one might have thought otherwise. 6-8: and the sons of Aaron shall sacrifice the blood, from collection onward is priestly; and he shall slaughter refers to the owner. 9-11: Abaye: since from collection onward is priestly, why 'and they shall put'? To exclude flaying and cutting. 11-14: still it is needed for its own sake (not indispensable for atonement). 14-17: rather from 'and they shall lay out' (priests) also excluding flaying and cutting. 17-19: say it excludes arranging two logs; no, more reasonable that it excludes the like (flaying); on the contrary, arrangement is its like. 20-24: no, the Master said 'the priest shall bring all near' = carrying limbs to the ramp; carrying wood needs no priest so arranging two logs does. 24-25: and say 'and they shall lay out' is also for itself; 25-31: rather 'and the priest shall burn all' excludes flaying and cutting; 'bring near' limbs vs wood; 'and they put' for itself. 31-32: 'and they shall lay out' two, sons of Aaron two, the priests two: the lamb needs six. 33-37: Rav Hamnuna: R. Elazar was troubled that the verse is about a bull needing 24, and resolved it via 'on the wood on the fire on the altar'; cut off at line 36, catchword at 37.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Slaughter is invalid by non-priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "שחיטה בזר כשירה"
+   },
+   "problem": "Hebrew says slaughter by a non-priest is valid.",
+   "fix": "Slaughter is valid by non-priests."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "P16",
+   "quote": "Since individual and communal offerings are equal for flaying and cutting, can non-priests perform these steps?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "האי מיבעי ליה לגופיה"
+   },
+   "problem": "Step rests on the previous amud (individual/communal); this line objects that the verse is needed for its own sake.",
+   "fix": "The Gemara objects that the fire verse is needed for its own sake, so it cannot be the source for flaying and cutting."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content for source",
+   "quote": "From 'the sons of Aaron shall lay out the pieces' - wood arrangement on the fire requires priests.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ושחט שחיטה בזר כשירה"
+   },
+   "problem": "Linked line (27a.2) is the baraita deriving from 'and he shall slaughter' that slaughter by a non-priest is valid, not wood arrangement.",
+   "fix": "From 'and he shall slaughter' the baraita teaches slaughter is valid by a non-priest."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content",
+   "quote": "Abaye: the Gemara says from blood-collection onward is priestly - what exactly is included?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מצות כהונה ונתנו בני אהרן"
+   },
+   "problem": "Abaye is not asking what is included; he asks why 'and the sons of Aaron shall put' is needed, since everything from collection onward is priestly (answer: to exclude flaying and cutting).",
+   "fix": "Abaye: since from collection onward is priestly, why is 'and they shall put' written? To exclude flaying and cutting."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The phrase 'sons of Aaron' in the wood-arrangement verse specifically teaches that non-priests may not place wood on the altar fire.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "סידור שני גזירי עצים מסתברא"
+   },
+   "problem": "The linked line proposes that the verse excludes arranging the two logs (from priesthood) and the Gemara rejects it as less reasonable; it does not state the write-up's claim.",
+   "fix": "The Gemara suggests the verse excludes arranging the logs rather than flaying, and rejects it as less reasonable."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong source",
+   "quote": "The same 'sons of Aaron, the priests, shall lay out the pieces' verse teaches that limb-placement on the fire also requires priests.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "והקטיר הכהן את הכל"
+   },
+   "problem": "Linked line (27a.10) is the 'and the priest shall burn all of it' verse coming to exclude flaying and cutting.",
+   "fix": "The Gemara turns to 'and the priest shall burn all', which comes to exclude flaying and cutting.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong verse",
+   "quote": "'The priest shall burn wood' - wood arrangement requires a priest, not a non-priest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "והקריב הכהן את הכל המזבחה"
+   },
+   "problem": "The linked lines cite 'the priest shall bring all of it near' (carrying limbs to the ramp); wood arrangement is only inferred from carrying wood not requiring a priest. 'burn wood' is not the verse.",
+   "fix": "From 'the priest shall bring all near': carrying limbs needs a priest, carrying wood does not, so arranging the two logs does."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond/misses the point",
+   "quote": "'The sons of Aaron, the priests, shall lay out the pieces' - only priests may place limbs on the altar fire.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "וערכו שנים בני אהרן שנים"
+   },
+   "problem": "Linked line (27a.12) derives from the plural words that the lamb requires six priests; the write-up states a different point.",
+   "fix": "'And they shall lay out', 'sons of Aaron', 'the priests' each mean two: the lamb requires six.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hamnuna raises a difficulty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "קשיא ליה לר\"א"
+   },
+   "problem": "Rav Hamnuna reports; the difficulty (and its resolution) are Rabbi Elazar's.",
+   "fix": "Rav Hamnuna said that Rabbi Elazar was troubled, and he resolved it."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara works through the Mishnahs one at a time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "דאמר מר והקריב הכהן"
+   },
+   "problem": "The Gemara works through verses and a baraita, not Mishnahs; it also states 'the priest shall burn wood' and has Rav Hamnuna raise the difficulty, which the Hebrew does not.",
+   "fix": "The Gemara works through verses, and Rabbi Elazar's difficulty (reported by Rav Hamnuna) is already resolved by him."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "every step before it (slaughter, flaying, cutting)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מקבלה ואילך מצות כהונה"
+   },
+   "problem": "Flaying and cutting come after collection; the Gemara needs a special verse to exclude them from 'from collection onward'. They are not steps before the blood.",
+   "fix": "Slaughter is valid by a non-priest; flaying and cutting are excluded from the priestly rule by a verse."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[2].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "These steps fall before the blood threshold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מקבלה ואילך מצות כהונה"
+   },
+   "problem": "Same error: flaying and cutting are after collection and excluded by a verse.",
+   "fix": "They are exceptions that a verse excludes from the rule that from collection onward is priestly."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading",
+   "quote": "Steps before the blood is collected (slaughter, flaying, cutting)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מקבלה ואילך מצות כהונה"
+   },
+   "problem": "Same error as F12.",
+   "fix": "From collection onward needs priests; slaughter, flaying and cutting are exceptions."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מקבלה ואילך מצות כהונה"
+   },
+   "problem": "Nothing on the page mentions a rule about doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Blood-collection, sprinkling, wood arrangement on the fire, and limb placement all require priests.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "איזהו דבר שנאמר בו עצים"
+   },
+   "problem": "The topic is cut off mid-sentence at the foot of the amud (R. Elazar's answer continues), and the final ruling states a derived rule the lines do not state as a ruling; sprinkling is not on the page.",
+   "fix": "Leave finalRuling empty.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "summary"
+   ],
+   "severity": "S2",
+   "rule": "P1",
+   "quote": "which is resolved",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "איזהו דבר שנאמר בו עצים"
+   },
+   "problem": "Rabbi Elazar's answer is cut off at line 36; saying it is resolved states what only the next amud shows.",
+   "fix": "The difficulty and the start of Rabbi Elazar's answer; it continues on the next amud.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "33",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "איזהו דבר שנאמר בו עצים"
+   },
+   "problem": "Range ends at 33 but the last segment runs to line 36 (37 is the catchword).",
+   "fix": "endVilnaLine 37.",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Yoma.27a.5",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "סלקא דעתך אמינא כיון"
+   },
+   "problem": "Step text is the rejection ('still needed for its own sake', 27a.4), not 'rather from here' (27a.5).",
+   "fix": "Yoma.27a.4",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong direction",
+   "quote": "the slaughtering is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שכשירה"
+   },
+   "problem": "Rashi says the slaughtering is valid by a non-priest.",
+   "fix": "teaches that the slaughtering is valid by a non-priest"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Catchword: 'You must conclude'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ניהליה דתניא בתורת כהנים"
+   },
+   "problem": "English of rashi 3 and 53 is exchanged: each shows the other's translation.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "from the receiving onward. Since it does not hold back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לישנא דמתני' הוא"
+   },
+   "problem": "English of rashi 4 and 22 is exchanged: each shows the other's translation.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "if not to expound from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ומדכתיב כהן"
+   },
+   "problem": "English of rashi 8 and 50 is exchanged: each shows the other's translation.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "for if it were needed for its own sake it would be unnecessary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "למעוטי הפשט וניתוח"
+   },
+   "problem": "English of rashi 17 and 37 is exchanged: each shows the other's translation.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that these six priests were required",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אלא מהכא וערכו"
+   },
+   "problem": "English of rashi 24 and 51 is exchanged: each shows the other's translation.",
+   "fix": "Swap the two English lines back."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Rashi line 41-46 link placement under l25 judged acceptable; not exhaustively compared with l24/l27.",
+  "Glossary and topicTags only skimmed for contract issues."
+ ]
+}

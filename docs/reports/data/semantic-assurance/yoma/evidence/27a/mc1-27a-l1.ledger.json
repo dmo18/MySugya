@@ -1,0 +1,4743 @@
+{
+ "module": "yoma",
+ "daf": "27a",
+ "candidateFingerprint": "ae165a682d1d9e63c78157077f33a646cd8c8e04257031e9873fd936a705ca1b",
+ "topics": [
+  {
+   "sugyaId": "yoma-027a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 37
+   },
+   "dafEndState": "MID_ARGUMENT",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "26b",
+    "startVilnaLine": 34,
+    "endVilnaLine": 43,
+    "justification": "The topic opens at line 1 inside Hizkiya's derivation stated on 26b lines 40-43 (the catchword 'האי' ends 26b), and the background item cites the mishna and baraita on 26b lines 34-42."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field against lines 1-37 and Rashi; no leftover wrong text from an earlier version found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Shimi bar Ashi (line 1), Abaye (line 2), Hizkiya (Rashi 2), Rav Hamnuna and Rabbi Elazar (line 33); all match the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across summary, whats, steps, quiz and misconceptions; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked resolution, takeaway, memoryAnchor, quiz and misconceptions; none states a conclusion the page lacks."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution and summary say the amud ends mid resolution of Rabbi Elazar; no closure is claimed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Resolution and step l35 only say the resolution continues on the next amud, with no content from 27b."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was quoted to its line; all are on lines 1-37 or Rashi except the 26b background, which is marked as previous amud context."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Four quiz items checked against lines 3-9, 11-14, 20-24 and 31-34; they match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic is analytical and cut off; consistent with P3."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Summary compared sentence by sentence with lines 1-36 and Rashi."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked learnerQuestion, coreTension, coreMove, resolution, takeaway, ahaMoment, blocker, anchor against the Hebrew."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Four misconceptions checked; the first is a loose strawman logged as S3, none is stale."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot lists only 26b s03, matching the background in prerequisiteKnowledge[0]."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Three visualizable items checked against lines 10-32 and Rashi 47-48."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz sourceRefs point to lines holding the claimed words; a few use the shared-line segment id (P2, S3 tooling debt)."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All references and quotes lie within lines 1-37."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A non-priest. The baraita on this amud teaches that slaughter by a non-priest is valid.",
+     "claims": [
+      {
+       "claim": "zar is a non-priest, slaughter by him valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שחיטה בזר כשירה"
+       }
+      },
+      {
+       "claim": "baraita teaches slaughter valid by non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על השחיטה שכשירה בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "זָר",
+     "claims": [
+      {
+       "claim": "the term zar appears in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שחיטה בזר כשירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "zar",
+     "claims": [
+      {
+       "claim": "the term zar appears in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שחיטה בזר כשירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Receiving the blood of the offering; the baraita says that from receiving onward is a mitzva of priesthood.",
+     "claims": [
+      {
+       "claim": "receiving the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "את הדם מקבלה"
+       }
+      },
+      {
+       "claim": "from receiving onward is priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "קַבָּלָה",
+     "claims": [
+      {
+       "claim": "term mikabbala on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "את הדם מקבלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "kabbalah",
+     "claims": [
+      {
+       "claim": "term mikabbala on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "את הדם מקבלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Flaying and cutting up the animal; the amud searches for the verse that excludes them from the requirement of a priest.",
+     "claims": [
+      {
+       "claim": "flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "the amud searches for a verse excluding them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "למאי אתא למעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הֶפְשֵׁט וְנִיתּוּחַ",
+     "claims": [
+      {
+       "claim": "term hefshet venituach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "למה לי למעוטי הפשט וניתוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "hefshet venituach",
+     "claims": [
+      {
+       "claim": "term hefshet venituach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "למה לי למעוטי הפשט וניתוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Carrying the limbs to the ramp of the altar; read into 'and the priest shall bring all of it near to the altar' as requiring a priest.",
+     "claims": [
+      {
+       "claim": "carrying limbs to the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "read into 'priest shall bring all of it near'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "והקריב הכהן את הכל"
+       }
+      },
+      {
+       "claim": "requires a priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוא דבעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "הוֹלָכַת אֵבָרִים לַכֶּבֶשׁ",
+     "claims": [
+      {
+       "claim": "term holachat evarim lakevesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "holachat evarim lakevesh",
+     "claims": [
+      {
+       "claim": "term holachat evarim lakevesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "The two logs of wood. Carrying wood needs no priest, but arranging the two logs does (lines 22 to 24); Rashi: the logs of the afternoon.",
+     "claims": [
+      {
+       "claim": "carrying wood needs no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "arranging the two logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: the logs of the afternoon",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דבין הערבים דלא כתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "שְׁנֵי גְּזִירֵי עֵצִים",
+     "claims": [
+      {
+       "claim": "term shnei gezirei etzim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סידור שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "shnei gezirei etzim",
+     "claims": [
+      {
+       "claim": "term shnei gezirei etzim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סידור שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Does not hold back atonement; said of placing fire, which is why its verse is still needed for its own sake. Rashi: atonement is only through the blood.",
+     "claims": [
+      {
+       "claim": "not a service that holds back atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא"
+       }
+      },
+      {
+       "claim": "said of placing fire whose verse is still needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואכתי איצטריך"
+       }
+      },
+      {
+       "claim": "Rashi: atonement only through blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאין כפרה אלא בדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "לָא מְעַכְּבָא כַּפָּרָה",
+     "claims": [
+      {
+       "claim": "phrase on the page as 'de-me'akva kapara'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "la me'akva kapara",
+     "claims": [
+      {
+       "claim": "phrase on the page as 'de-me'akva kapara'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The Gemara objects that the verse on placing fire ('and the sons of Aaron shall put', line 10; Rashi: Hizkiya's teaching) is needed for its own sake, that the act require a priest, so it cannot exclude flaying and cutting. Rav Shimi bar Ashi reports that he found Abaye explaining it to his son from a baraita: 'and he shall slaughter' shows that slaughter by a non-priest is valid, and since the verse names the priests only from presenting the blood, from receiving onward is a mitzva of priesthood. So 'and the sons of Aaron shall put' is superfluous and comes to exclude flaying and cutting. The Gemara answers that it is still needed: since placing fire does not hold back atonement, one might have thought it needs no priest. It turns to 'and they shall arrange... the pieces': challenged that it might exclude arranging the two logs instead, it answers from the teaching that 'the priest shall bring all of it near' is carrying the limbs to the ramp, so carrying wood needs no priest and arranging the two logs does. That verse too may be needed for its own sake, so the Gemara finally uses 'and the priest shall burn all of it' to exclude flaying and cutting, and counts the plurals of 'and they shall arrange' (two, two, two) to teach that a lamb requires six. Rav Hamnuna reports that Rabbi Elazar found this hard, since the verse is written of a young bull, which requires twenty-four, and resolved it from 'on the wood that is on the fire that is on the altar'; the amud ends in the middle of that resolution, which continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Gemara objects the fire verse is needed for its own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האי מיבעי ליה לגופיה"
+       }
+      },
+      {
+       "claim": "Rashi: it must require a priest, so where is the exclusion of flaying",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דניבעי כהן מיעוטא"
+       }
+      },
+      {
+       "claim": "Fire verse is 'and the sons of Aaron shall put'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן"
+       }
+      },
+      {
+       "claim": "Rashi: Hizkiya's teaching",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הא דחזקיה והכי מסבר ליה"
+       }
+      },
+      {
+       "claim": "Rav Shimi found Abaye explaining to his son",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אשכחתיה לאביי דהוה מסבר ליה"
+       }
+      },
+      {
+       "claim": "Rav Shimi bar Ashi is the reporter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אמר רב שימי בר"
+       }
+      },
+      {
+       "claim": "From a baraita (Torat Kohanim per Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דתניא בתורת כהנים"
+       }
+      },
+      {
+       "claim": "'and he shall slaughter': slaughter by non-priest valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ושחט שחיטה בזר כשירה"
+       }
+      },
+      {
+       "claim": "Verse names priests from presenting the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "והקריבו בני אהרן הכהנים את הדם"
+       }
+      },
+      {
+       "claim": "From receiving onward is a mitzva of priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: 'and he shall slaughter' said of the owner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דושחט אבעלים קאי"
+       }
+      },
+      {
+       "claim": "So 'and the sons of Aaron shall put' is superfluous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן למה"
+       }
+      },
+      {
+       "claim": "It comes to exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Still needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואכתי איצטריך"
+       }
+      },
+      {
+       "claim": "Since fire does not hold back atonement one might say no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "סלקא דעתך אמינא כיון דלאו עבודה"
+       }
+      },
+      {
+       "claim": "Not a service that holds back atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא לא תיבעי כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: atonement only through blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאין כפרה אלא בדם"
+       }
+      },
+      {
+       "claim": "It teaches that it does require a priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דבעי כהונה"
+       }
+      },
+      {
+       "claim": "Turns to 'and they shall arrange... the pieces'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מהכא וערכו בני אהרן"
+       }
+      },
+      {
+       "claim": "The pieces, the head and the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הכהנים את הנתחים את הראש ואת הפדר"
+       }
+      },
+      {
+       "claim": "Challenge: perhaps excludes arranging the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואימא למעוטי"
+       }
+      },
+      {
+       "claim": "Arranging the two logs of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "'priest shall bring all of it near' is carrying the limbs to the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "Carrying wood needs no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "So arranging the two logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      },
+      {
+       "claim": "That verse too may be for its own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואימא הכי נמי לגופיה"
+       }
+      },
+      {
+       "claim": "Gemara uses 'and the priest shall burn all of it' to exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      },
+      {
+       "claim": "Plurals two, two, two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "וערכו שנים בני אהרן שנים"
+       }
+      },
+      {
+       "claim": "The priests: two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הכהנים שנים"
+       }
+      },
+      {
+       "claim": "A lamb requires six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "Rav Hamnuna reports Rabbi Elazar found it hard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      },
+      {
+       "claim": "Young bull requires twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ובן הבקר עשרים וארבעה בעי"
+       }
+      },
+      {
+       "claim": "Resolved it from 'on the wood that is on the fire'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וניחא ליה על העצים אשר על האש"
+       }
+      },
+      {
+       "claim": "Amud ends inside the resolution (question what thing has wood, fire, altar)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "איזהו דבר שנאמר בו עצים אש ומזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l01].label",
+     "class": "SEMANTIC",
+     "value": "The fire verse is needed for its own sake",
+     "claims": [
+      {
+       "claim": "fire verse needed for own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האי מיבעי ליה לגופיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l01].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara objects: this verse is needed for its own sake. Rashi: that placing fire require a priest; then from where do we have the exclusion for flaying and cutting?",
+     "claims": [
+      {
+       "claim": "Gemara objects needed for own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האי מיבעי ליה לגופיה"
+       }
+      },
+      {
+       "claim": "Rashi: that a priest be required, then where is exclusion of flaying",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דניבעי כהן מיעוטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 objects to Hizkiya's derivation because the fire verse is needed for itself, which is an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l02].label",
+     "class": "SEMANTIC",
+     "value": "Rav Shimi bar Ashi finds Abaye explaining to his son",
+     "claims": [
+      {
+       "claim": "Rav Shimi bar Ashi reports",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אמר רב שימי בר"
+       }
+      },
+      {
+       "claim": "found Abaye explaining to his son",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אשכחתיה לאביי דהוה מסבר ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l02].text",
+     "class": "SEMANTIC",
+     "value": "Rav Shimi bar Ashi says: I found Abaye explaining to his son. Rashi: he was explaining Hizkiya's teaching, from what is taught in Torat Kohanim.",
+     "claims": [
+      {
+       "claim": "Rav Shimi bar Ashi found Abaye explaining to son",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אשכחתיה לאביי דהוה מסבר ליה"
+       }
+      },
+      {
+       "claim": "Rashi: Hizkiya's teaching",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הא דחזקיה והכי מסבר ליה"
+       }
+      },
+      {
+       "claim": "Rashi: from Torat Kohanim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דתניא בתורת כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l02].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 to 3 only report that Rav Shimi bar Ashi found Abaye explaining to his son, a narrative frame with no argument yet."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l03].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: slaughter by a non-priest is valid",
+     "claims": [
+      {
+       "claim": "slaughter by non-priest valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שחיטה בזר כשירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l03].text",
+     "class": "SEMANTIC",
+     "value": "'And he shall slaughter': slaughter by a non-priest is valid. Why would one think otherwise? From the general statement 'and you and your sons with you shall guard your priesthood' one would hear even slaughter. So the verse says 'and he shall slaughter the young bull before the Lord, and the sons of Aaron, the priests, shall present the blood': from receiving onward is a mitzva of priesthood; and 'he shall lean his hand... and slaughter' taught that slaughter is valid by a non-priest (Rashi: 'and he shall slaughter' refers to the owner).",
+     "claims": [
+      {
+       "claim": "'and he shall slaughter' valid by non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ושחט שחיטה בזר כשירה"
+       }
+      },
+      {
+       "claim": "whence do you come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וכי מאין"
+       }
+      },
+      {
+       "claim": "general statement guard your priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "תשמרו את כהונתכם שומע אני אפילו"
+       }
+      },
+      {
+       "claim": "quoted verse and presenting the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "והקריבו בני אהרן הכהנים את הדם"
+       }
+      },
+      {
+       "claim": "from receiving onward priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "lean his hand and slaughter teaches validity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "וסמך ידו ושחט לימד"
+       }
+      },
+      {
+       "claim": "slaughter valid by non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על השחיטה שכשירה בזר"
+       }
+      },
+      {
+       "claim": "Rashi: said of owner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דושחט אבעלים קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l03].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 to 9 bring a baraita from Torat Kohanim as the proof for Abaye's explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l09].label",
+     "class": "SEMANTIC",
+     "value": "So 'and the sons of Aaron shall put' excludes flaying and cutting",
+     "claims": [
+      {
+       "claim": "verse excludes flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "and the sons of Aaron shall put",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l09].text",
+     "class": "SEMANTIC",
+     "value": "Since from receiving onward is a mitzva of priesthood, why do I need 'and the sons of Aaron shall put'? To exclude flaying and cutting. Rashi: this is how Abaye explained Hizkiya; placing fire comes after receiving, so writing priesthood for it is superfluous, and it teaches that 'priest' is missing from flaying and cutting on purpose.",
+     "claims": [
+      {
+       "claim": "since from receiving onward priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מכדי מקבלה"
+       }
+      },
+      {
+       "claim": "why need 'and they shall put'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן למה"
+       }
+      },
+      {
+       "claim": "to exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Rashi: Abaye explaining Hizkiya",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אביי לבריה הא דחזקיה הכי"
+       }
+      },
+      {
+       "claim": "Rashi: fire placing comes after receiving",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "כהונה והך נתינת אש בתר קבלה"
+       }
+      },
+      {
+       "claim": "Rashi: why write priesthood for it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כתיבה למה לי למכתב בה כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: priest missing on purpose",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ותילף מהכא דדוקא כתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l09].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 9 to 11 explain why the fire verse is superfluous and so excludes flaying and cutting."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l11].label",
+     "class": "SEMANTIC",
+     "value": "Still needed: placing fire does not hold back atonement",
+     "claims": [
+      {
+       "claim": "still needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואכתי איצטריך"
+       }
+      },
+      {
+       "claim": "not holding back atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l11].text",
+     "class": "SEMANTIC",
+     "value": "But it is still needed: you might have said that since it is not a service that holds back atonement (Rashi: atonement is only through the blood), it does not require priesthood; it teaches us that it does require priesthood.",
+     "claims": [
+      {
+       "claim": "one might say since not holding back atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "סלקא דעתך אמינא כיון דלאו עבודה"
+       }
+      },
+      {
+       "claim": "no priest needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא לא תיבעי כהונה"
+       }
+      },
+      {
+       "claim": "it teaches it requires priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דבעי כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: atonement only through blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאין כפרה אלא בדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l11].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 11 'ואכתי איצטריך' pushes back against Abaye's reading of the fire verse, an objection to it."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l14].label",
+     "class": "SEMANTIC",
+     "value": "Rather: 'and they shall arrange' the pieces",
+     "claims": [
+      {
+       "claim": "and they shall arrange the pieces",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מהכא וערכו בני אהרן"
+       }
+      },
+      {
+       "claim": "the pieces",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הכהנים את הנתחים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l14].text",
+     "class": "SEMANTIC",
+     "value": "Rather, from here: 'and the sons of Aaron, the priests, shall arrange the pieces, the head and the fat'. Since from receiving onward is a mitzva of priesthood, why do I need 'and they shall arrange'? To exclude flaying and cutting.",
+     "claims": [
+      {
+       "claim": "verse sons of Aaron the priests arrange",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מהכא וערכו בני אהרן"
+       }
+      },
+      {
+       "claim": "the pieces head and fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הכהנים את הנתחים את הראש ואת הפדר"
+       }
+      },
+      {
+       "claim": "since from receiving onward priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מכדי מקבלה ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "why need arrange: exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "למה לי למעוטי הפשט וניתוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l14].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14 to 17 bring the arranging verse as a new source for the same exclusion, a proof offered."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l17].label",
+     "class": "SEMANTIC",
+     "value": "Perhaps it excludes arranging the two logs",
+     "claims": [
+      {
+       "claim": "perhaps excludes arranging logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואימא למעוטי"
+       }
+      },
+      {
+       "claim": "two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סידור שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l17].text",
+     "class": "SEMANTIC",
+     "value": "But say it excludes the arranging of the two logs of wood (Rashi: those of the afternoon, for which 'the priests' is not written, while in the morning 'and the priest shall burn wood on it' is explicit). The Gemara answers: it is more reasonable that it excludes a service of the offering, which is like it.",
+     "claims": [
+      {
+       "claim": "say it excludes arranging the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "the challenge formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואימא למעוטי"
+       }
+      },
+      {
+       "claim": "Rashi: afternoon logs, priests not written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דבין הערבים דלא כתיב"
+       }
+      },
+      {
+       "claim": "Rashi: priests not written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "בהו הכהנים אבל בצפרא בהדיא"
+       }
+      },
+      {
+       "claim": "Rashi: morning 'priest shall burn on it'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "כתיב ובער עליה הכהן"
+       }
+      },
+      {
+       "claim": "more reasonable it excludes an offering service like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מסתברא דיבחא"
+       }
+      },
+      {
+       "claim": "which is like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "דכותיה ממעט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l17].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 17 'ואימא' proposes an alternative reading of the arranging verse, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l19].label",
+     "class": "SEMANTIC",
+     "value": "On the contrary: arranging is like it",
+     "claims": [
+      {
+       "claim": "on the contrary arranging is like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אדרבה סדור דכותיה ממעט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l19].text",
+     "class": "SEMANTIC",
+     "value": "On the contrary: it should exclude arranging, which is like it.",
+     "claims": [
+      {
+       "claim": "on the contrary exclude arranging, like it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אדרבה סדור דכותיה ממעט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l19].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 19 'אדרבה' turns the reasoning back, a counter-objection."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l20].label",
+     "class": "SEMANTIC",
+     "value": "Carrying wood needs no priest, so arranging the logs does",
+     "claims": [
+      {
+       "claim": "carrying wood no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "arranging logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l20].text",
+     "class": "SEMANTIC",
+     "value": "That cannot enter your mind, as the Master said: 'and the priest shall bring all of it near to the altar' is carrying the limbs to the ramp. Carrying the limbs to the ramp requires priesthood; carrying wood does not; so arranging the two logs does require priesthood. Rashi: since the verse needed to exclude carrying the wood, arranging it requires a priest.",
+     "claims": [
+      {
+       "claim": "as the Master said, bring all near",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דאמר מר והקריב הכהן את הכל"
+       }
+      },
+      {
+       "claim": "carrying the limbs to the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "limbs require priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוא דבעיא כהונה"
+       }
+      },
+      {
+       "claim": "wood does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "so arranging the two logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: since verse needed to exclude carrying wood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מדאיצטריך למעוטי הולכת"
+       }
+      },
+      {
+       "claim": "Rashi: by inference arranging needs priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מכלל דסידורן בעי כהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l20].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20 to 24 answer the counter by the teaching that carrying wood needs no priest."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l24].label",
+     "class": "SEMANTIC",
+     "value": "'And they shall arrange' may also be needed for itself",
+     "claims": [
+      {
+       "claim": "and they shall arrange may be for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "וערכו למה לי למעוטי"
+       }
+      },
+      {
+       "claim": "for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואימא הכי נמי לגופיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l24].text",
+     "class": "SEMANTIC",
+     "value": "So why do I need 'and they shall arrange'? To exclude flaying and cutting. But say this too is needed for its own sake.",
+     "claims": [
+      {
+       "claim": "why need and they shall arrange, to exclude flaying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "וערכו למה לי למעוטי"
+       }
+      },
+      {
+       "claim": "say it is for its own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואימא הכי נמי לגופיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l24].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 24 and 25 'ואימא הכי נמי לגופיה' raise that the arranging verse may be for itself, an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l26].label",
+     "class": "SEMANTIC",
+     "value": "Rather: 'and the priest shall burn all of it'",
+     "claims": [
+      {
+       "claim": "and the priest shall burn all of it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l26].text",
+     "class": "SEMANTIC",
+     "value": "Rather: 'and the priest shall burn all of it', what does it come for? To exclude flaying and cutting.",
+     "claims": [
+      {
+       "claim": "burn all of it comes to exclude",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      },
+      {
+       "claim": "flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "הפשט וניתוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l26].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 25 to 27 'אלא' offer the burn-all verse as the next proposed source, a proof offered."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l27].label",
+     "class": "SEMANTIC",
+     "value": "What each other verse teaches",
+     "claims": [
+      {
+       "claim": "each other verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והקריב הכהן את הכל המזבחה"
+       }
+      },
+      {
+       "claim": "they shall put for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ונתנו לגופיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l27].text",
+     "class": "SEMANTIC",
+     "value": "'And the priest shall bring all of it near to the altar' is carrying the limbs to the ramp: that needs priesthood, carrying wood does not, so arranging the two logs does. 'And they shall put' is for its own sake.",
+     "claims": [
+      {
+       "claim": "bring all near to the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והקריב הכהן את הכל המזבחה"
+       }
+      },
+      {
+       "claim": "carrying limbs to ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "limbs need priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "הוא דבעיא כהונה"
+       }
+      },
+      {
+       "claim": "wood does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "הולכת עצים לא בעיא"
+       }
+      },
+      {
+       "claim": "so arranging two logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "הא סדור שני גזירי עצים בעיא כהונה"
+       }
+      },
+      {
+       "claim": "they shall put is for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ונתנו לגופיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l27].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 27 to 31 explain what the other verses teach, an explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l31].label",
+     "class": "SEMANTIC",
+     "value": "Two, two, two: a lamb requires six",
+     "claims": [
+      {
+       "claim": "lamb requires six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l31].text",
+     "class": "SEMANTIC",
+     "value": "'And they shall arrange': two; 'the sons of Aaron': two; 'the priests': two. We have learned that a lamb requires six. Rashi: the flesh by five and the innards by one.",
+     "claims": [
+      {
+       "claim": "they shall arrange two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "וערכו שנים בני אהרן שנים"
+       }
+      },
+      {
+       "claim": "the priests two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הכהנים שנים"
+       }
+      },
+      {
+       "claim": "lamb requires six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "Rashi: flesh by five",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "הבשר בחמשה"
+       }
+      },
+      {
+       "claim": "Rashi: innards by one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "והקרבים באחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l31].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31 and 32 count the plurals to derive that a lamb requires six, a teaching."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l33].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Elazar's difficulty, reported by Rav Hamnuna",
+     "claims": [
+      {
+       "claim": "Rav Hamnuna reports Rabbi Elazar's difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l33].text",
+     "class": "SEMANTIC",
+     "value": "Rav Hamnuna said: Rabbi Elazar found it difficult: this verse is written of a young bull, and a young bull requires twenty-four.",
+     "claims": [
+      {
+       "claim": "Rav Hamnuna: Rabbi Elazar found it difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      },
+      {
+       "claim": "this is written of a young bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "האי בבן"
+       }
+      },
+      {
+       "claim": "young bull requires twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבקר כתיב ובן הבקר עשרים וארבעה בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l33].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 33 and 34 report Rabbi Elazar's difficulty ('קשיא ליה'), an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l35].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Elazar's resolution begins; cut off",
+     "claims": [
+      {
+       "claim": "resolution begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וניחא ליה על העצים אשר על האש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l35].text",
+     "class": "SEMANTIC",
+     "value": "And he resolved it: 'on the wood that is on the fire that is on the altar' - what is the thing of which wood, fire and altar are said? Rashi: the phrase is superfluous after 'and they shall put fire' and 'and they shall arrange wood', so it teaches that these six priests were required for a matter of which fire, wood and altar are said. The amud ends mid sentence; the resolution continues on the next amud.",
+     "claims": [
+      {
+       "claim": "he resolved it from on the wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וניחא ליה על העצים אשר על האש"
+       }
+      },
+      {
+       "claim": "what thing has wood fire altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "איזהו דבר שנאמר בו עצים אש ומזבח"
+       }
+      },
+      {
+       "claim": "Rashi: superfluous verse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "קרא יתירא הוא"
+       }
+      },
+      {
+       "claim": "Rashi: six priests for a matter with fire wood altar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "כהנים הוצרכו לדבר שנאמר בו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-027a-l35].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 35 and 36 begin Rabbi Elazar's resolution ('וניחא ליה'), an answer."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A chain of nested derivations over several verses, with parallel proposals and a counter-argument, is advanced work."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If from receiving the blood onward is a mitzva of priesthood anyway, which verse that names the priests is left free to exclude flaying and cutting, and why are the others not free?",
+     "claims": [
+      {
+       "claim": "from receiving onward priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מכדי מקבלה ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "verse excluding flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "למאי אתא למעוטי"
+       }
+      },
+      {
+       "claim": "others not free: for own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואימא הכי נמי לגופיה"
+       }
+      },
+      {
+       "claim": "bring near is carrying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והקריב הכהן את הכל המזבחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Which verse frees flaying and cutting from the priesthood: fire, pieces, or 'burn all of it'",
+     "claims": [
+      {
+       "claim": "fire verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן"
+       }
+      },
+      {
+       "claim": "pieces verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מהכא וערכו בני אהרן"
+       }
+      },
+      {
+       "claim": "burn all of it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל"
+       }
+      },
+      {
+       "claim": "frees flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara objects that the verse on placing fire is needed for its own sake (Rashi: that it require a priest), so it cannot be the source that flaying and cutting need no priest. Rav Shimi bar Ashi found Abaye explaining it to his son (Rashi: Hizkiya's teaching) from a baraita: 'and he shall slaughter' (Rashi: said of the owner) shows that slaughter by a non-priest is valid, and since the verse names the priests from presenting the blood, from receiving onward is a mitzva of priesthood; so 'and the sons of Aaron shall put' is superfluous and excludes flaying and cutting. It is still needed, the Gemara answers, since placing fire does not hold back atonement. Next comes 'and they shall arrange... the pieces'. Perhaps it excludes arranging the two logs? A teaching shows that carrying the limbs to the ramp needs a priest and carrying wood does not, so arranging the two logs does. But that verse too may be needed for itself, so the Gemara turns to 'and the priest shall burn all of it'. It then gives each other verse its lesson: bringing near is carrying the limbs, 'and they shall put' is for itself, and the three plurals of 'and they shall arrange' teach that a lamb requires six. Rav Hamnuna reports Rabbi Elazar's difficulty: that verse is written of a young bull, which requires twenty-four. Rabbi Elazar's resolution, from 'on the wood that is on the fire that is on the altar', is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Gemara objects the fire verse is needed for its own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האי מיבעי ליה לגופיה"
+       }
+      },
+      {
+       "claim": "Rashi: it must require a priest, so where is the exclusion of flaying",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דניבעי כהן מיעוטא"
+       }
+      },
+      {
+       "claim": "Fire verse is 'and the sons of Aaron shall put'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן"
+       }
+      },
+      {
+       "claim": "Rashi: Hizkiya's teaching",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הא דחזקיה והכי מסבר ליה"
+       }
+      },
+      {
+       "claim": "Rav Shimi found Abaye explaining to his son",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אשכחתיה לאביי דהוה מסבר ליה"
+       }
+      },
+      {
+       "claim": "Rav Shimi bar Ashi is the reporter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אמר רב שימי בר"
+       }
+      },
+      {
+       "claim": "From a baraita (Torat Kohanim per Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דתניא בתורת כהנים"
+       }
+      },
+      {
+       "claim": "'and he shall slaughter': slaughter by non-priest valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ושחט שחיטה בזר כשירה"
+       }
+      },
+      {
+       "claim": "Verse names priests from presenting the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "והקריבו בני אהרן הכהנים את הדם"
+       }
+      },
+      {
+       "claim": "From receiving onward is a mitzva of priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: 'and he shall slaughter' said of the owner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דושחט אבעלים קאי"
+       }
+      },
+      {
+       "claim": "So 'and the sons of Aaron shall put' is superfluous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן למה"
+       }
+      },
+      {
+       "claim": "It comes to exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Still needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואכתי איצטריך"
+       }
+      },
+      {
+       "claim": "Since fire does not hold back atonement one might say no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "סלקא דעתך אמינא כיון דלאו עבודה"
+       }
+      },
+      {
+       "claim": "Not a service that holds back atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא לא תיבעי כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: atonement only through blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאין כפרה אלא בדם"
+       }
+      },
+      {
+       "claim": "It teaches that it does require a priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דבעי כהונה"
+       }
+      },
+      {
+       "claim": "Turns to 'and they shall arrange... the pieces'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מהכא וערכו בני אהרן"
+       }
+      },
+      {
+       "claim": "The pieces, the head and the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הכהנים את הנתחים את הראש ואת הפדר"
+       }
+      },
+      {
+       "claim": "Challenge: perhaps excludes arranging the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואימא למעוטי"
+       }
+      },
+      {
+       "claim": "Arranging the two logs of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "'priest shall bring all of it near' is carrying the limbs to the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "Carrying wood needs no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "So arranging the two logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      },
+      {
+       "claim": "That verse too may be for its own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואימא הכי נמי לגופיה"
+       }
+      },
+      {
+       "claim": "Gemara uses 'and the priest shall burn all of it' to exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      },
+      {
+       "claim": "Plurals two, two, two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "וערכו שנים בני אהרן שנים"
+       }
+      },
+      {
+       "claim": "The priests: two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הכהנים שנים"
+       }
+      },
+      {
+       "claim": "A lamb requires six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "Rav Hamnuna reports Rabbi Elazar found it hard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      },
+      {
+       "claim": "Young bull requires twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ובן הבקר עשרים וארבעה בעי"
+       }
+      },
+      {
+       "claim": "Resolved it from 'on the wood that is on the fire'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וניחא ליה על העצים אשר על האש"
+       }
+      },
+      {
+       "claim": "Amud ends inside the resolution (question what thing has wood, fire, altar)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "איזהו דבר שנאמר בו עצים אש ומזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The exclusion is learned from a word that seems to add a requirement: because 'priest' is already required from receiving onward, writing it again for one act is read as freeing flaying and cutting from it.",
+     "claims": [
+      {
+       "claim": "priest already required from receiving onward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "so writing it again for fire is read as exclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן למה"
+       }
+      },
+      {
+       "claim": "frees flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Rashi: priest not written on purpose",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דלא כתיב כהן בהפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Rashi: already revealed from receiving onward",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דלא אצטריך הוא דגלי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Abaye, as Rav Shimi bar Ashi reports, explains the fire verse from a baraita: slaughter by a non-priest is valid, from receiving onward is priestly, so 'and the sons of Aaron shall put' is superfluous and excludes flaying and cutting. The Gemara answers that placing fire does not hold back atonement (Rashi: atonement is only through the blood), so the verse is needed to require a priest. 'And they shall arrange... the pieces' is proposed next; the suggestion that it excludes arranging the two logs is answered from the teaching on 'the priest shall bring all of it near' (carrying the limbs needs a priest, carrying wood does not, so arranging the logs does). When that verse too may be needed for itself, the Gemara turns to 'and the priest shall burn all of it' and shows the lesson of each other verse, including six priests for a lamb from the plurals of 'and they shall arrange'.",
+     "claims": [
+      {
+       "claim": "Gemara objects the fire verse is needed for its own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האי מיבעי ליה לגופיה"
+       }
+      },
+      {
+       "claim": "Rashi: it must require a priest, so where is the exclusion of flaying",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דניבעי כהן מיעוטא"
+       }
+      },
+      {
+       "claim": "Fire verse is 'and the sons of Aaron shall put'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן"
+       }
+      },
+      {
+       "claim": "Rashi: Hizkiya's teaching",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הא דחזקיה והכי מסבר ליה"
+       }
+      },
+      {
+       "claim": "Rav Shimi found Abaye explaining to his son",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אשכחתיה לאביי דהוה מסבר ליה"
+       }
+      },
+      {
+       "claim": "Rav Shimi bar Ashi is the reporter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אמר רב שימי בר"
+       }
+      },
+      {
+       "claim": "From a baraita (Torat Kohanim per Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דתניא בתורת כהנים"
+       }
+      },
+      {
+       "claim": "'and he shall slaughter': slaughter by non-priest valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ושחט שחיטה בזר כשירה"
+       }
+      },
+      {
+       "claim": "Verse names priests from presenting the blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "והקריבו בני אהרן הכהנים את הדם"
+       }
+      },
+      {
+       "claim": "From receiving onward is a mitzva of priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: 'and he shall slaughter' said of the owner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דושחט אבעלים קאי"
+       }
+      },
+      {
+       "claim": "So 'and the sons of Aaron shall put' is superfluous",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן למה"
+       }
+      },
+      {
+       "claim": "It comes to exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Still needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואכתי איצטריך"
+       }
+      },
+      {
+       "claim": "Since fire does not hold back atonement one might say no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "סלקא דעתך אמינא כיון דלאו עבודה"
+       }
+      },
+      {
+       "claim": "Not a service that holds back atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא לא תיבעי כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: atonement only through blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאין כפרה אלא בדם"
+       }
+      },
+      {
+       "claim": "It teaches that it does require a priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דבעי כהונה"
+       }
+      },
+      {
+       "claim": "Turns to 'and they shall arrange... the pieces'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מהכא וערכו בני אהרן"
+       }
+      },
+      {
+       "claim": "The pieces, the head and the fat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הכהנים את הנתחים את הראש ואת הפדר"
+       }
+      },
+      {
+       "claim": "Challenge: perhaps excludes arranging the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואימא למעוטי"
+       }
+      },
+      {
+       "claim": "Arranging the two logs of wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "סידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "'priest shall bring all of it near' is carrying the limbs to the ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "Carrying wood needs no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "So arranging the two logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      },
+      {
+       "claim": "That verse too may be for its own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואימא הכי נמי לגופיה"
+       }
+      },
+      {
+       "claim": "Gemara uses 'and the priest shall burn all of it' to exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      },
+      {
+       "claim": "Plurals two, two, two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "וערכו שנים בני אהרן שנים"
+       }
+      },
+      {
+       "claim": "The priests: two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הכהנים שנים"
+       }
+      },
+      {
+       "claim": "A lamb requires six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "Rav Hamnuna reports Rabbi Elazar found it hard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      },
+      {
+       "claim": "Young bull requires twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ובן הבקר עשרים וארבעה בעי"
+       }
+      },
+      {
+       "claim": "Resolved it from 'on the wood that is on the fire'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וניחא ליה על העצים אשר על האש"
+       }
+      },
+      {
+       "claim": "Amud ends inside the resolution (question what thing has wood, fire, altar)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "איזהו דבר שנאמר בו עצים אש ומזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The exclusion of flaying and cutting rests on a verse that names the priests for a step already covered by 'from receiving onward is a mitzva of priesthood'. Each candidate verse is lost as soon as the Gemara finds a lesson of its own for it.",
+     "claims": [
+      {
+       "claim": "priests for step already covered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואילך מצות כהונה ונתנו בני אהרן למה"
+       }
+      },
+      {
+       "claim": "exclusion of flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "candidate lost: own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואימא הכי נמי לגופיה"
+       }
+      },
+      {
+       "claim": "fire for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ונתנו לגופיה"
+       }
+      },
+      {
+       "claim": "bring near is carrying limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "lamb six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Which verse teaches that flaying and cutting need no priest, once the verse on placing fire turns out to be needed for its own sake?",
+     "claims": [
+      {
+       "claim": "once fire verse needed for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "האי מיבעי ליה לגופיה"
+       }
+      },
+      {
+       "claim": "which verse excludes flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "למאי אתא למעוטי"
+       }
+      },
+      {
+       "claim": "flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners read 'to exclude flaying and cutting' as barring non-priests from them. It excludes them from the requirement of a priest: Rashi (lines 9 to 11) explains that without the verse one would think 'priest' is missing for flaying and cutting only because priesthood from receiving onward was already revealed.",
+     "claims": [
+      {
+       "claim": "verse excludes from priesthood requirement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Rashi: without the verse one would think",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קרא ואי לא ונתנו הוה אמינא"
+       }
+      },
+      {
+       "claim": "Rashi: priest missing because already revealed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דלא כתיב כהן בהפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Rashi: priesthood from receiving revealed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דלא אצטריך הוא דגלי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Fire for itself, pieces for six, bringing near for the limbs, and 'burn all of it' frees flaying and cutting.",
+     "claims": [
+      {
+       "claim": "fire for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ונתנו לגופיה"
+       }
+      },
+      {
+       "claim": "pieces for six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "bring near for limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "burn all frees flaying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The last proposal on the amud is that 'and the priest shall burn all of it' comes to exclude flaying and cutting, while 'bring all of it near' is carrying the limbs to the ramp, 'and they shall put' is for its own sake, and 'and they shall arrange' teaches that a lamb requires six. Rav Hamnuna then reports Rabbi Elazar's difficulty that this verse is written of a young bull, which requires twenty-four; Rabbi Elazar's resolution begins and is cut off at the foot of the amud, continuing on the next amud.",
+     "claims": [
+      {
+       "claim": "last proposal burn all of it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      },
+      {
+       "claim": "bring near carrying limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "they shall put for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ונתנו לגופיה"
+       }
+      },
+      {
+       "claim": "lamb six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "Rav Hamnuna reports difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      },
+      {
+       "claim": "young bull twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ובן הבקר עשרים וארבעה בעי"
+       }
+      },
+      {
+       "claim": "resolution begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וניחא ליה על העצים"
+       }
+      },
+      {
+       "claim": "cut off at question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "איזהו דבר שנאמר בו עצים אש ומזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud a verse that names the priests for a step already inside 'from receiving onward' is read as excluding flaying and cutting, and each candidate verse drops out once a lesson of its own is found for it: fire for itself, the pieces for six, bringing near for the limbs, leaving 'burn all of it'.",
+     "claims": [
+      {
+       "claim": "from receiving onward priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "excludes flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "fire for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ונתנו לגופיה"
+       }
+      },
+      {
+       "claim": "pieces for six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "bring near for limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "burn all of it left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 10 to 11 and 26 derive a law from why a verse is written, a derivation principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The page needs a verse to exclude them from 'from receiving onward is a mitzva of priesthood'. Rashi (lines 9 to 11): without that verse one would think 'priest' is missing for flaying and cutting only because priesthood from receiving onward was already revealed. Slaughter is the act the baraita validates for a non-priest.",
+     "claims": [
+      {
+       "claim": "needs verse to exclude from receiving onward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מכדי מקבלה"
+       }
+      },
+      {
+       "claim": "priesthood from receiving onward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Rashi: priest missing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דלא כתיב כהן בהפשט וניתוח"
+       }
+      },
+      {
+       "claim": "Rashi: already revealed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דלא אצטריך הוא דגלי ליה"
+       }
+      },
+      {
+       "claim": "slaughter valid by non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על השחיטה שכשירה בזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Flaying and cutting need no priest because they come before the blood is received.",
+     "claims": [
+      {
+       "claim": "flaying and cutting are the acts to be excluded after receiving onward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מכדי מקבלה ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "the exclusion of flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "למה לי למעוטי הפשט וניתוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: The stated misconception that flaying and cutting 'come before the blood is received' is a strawman, since the Gemara's own premise places them after receiving (מכדי מקבלה ואילך).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "The misconception card states a learner's wrong belief and its correction rests on the verse that excludes הפשט וניתוח (lines 10 to 11); the belief that they come before receiving is part of the stated error, not a claim the write-up makes. The correction could say plainly that they follow receiving: wording, S3."
+     }
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Hamnuna reports it: 'Rabbi Elazar found it difficult' (קשיא ליה לרבי אלעזר), and Rabbi Elazar resolved it himself (וניחא ליה).",
+     "claims": [
+      {
+       "claim": "Rav Hamnuna reports Rabbi Elazar found it difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      },
+      {
+       "claim": "he resolved it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "וניחא ליה על העצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Hamnuna raised the difficulty about the young bull.",
+     "claims": [
+      {
+       "claim": "the difficulty about the young bull",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבקר כתיב ובן הבקר עשרים וארבעה בעי"
+       }
+      },
+      {
+       "claim": "it is Rabbi Elazar's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "Lines 22 and 23: carrying the limbs to the ramp requires priesthood, carrying wood does not; from that the Gemara infers that arranging the two logs does require priesthood.",
+     "claims": [
+      {
+       "claim": "limbs need priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוא דבעיא כהונה"
+       }
+      },
+      {
+       "claim": "wood does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "arranging logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Since carrying the limbs to the ramp requires a priest, carrying the wood does too.",
+     "claims": [
+      {
+       "claim": "carrying limbs vs wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "הולכת עצים לא בעיא"
+       }
+      },
+      {
+       "claim": "carrying limbs requires priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוא דבעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that it is still needed for its own sake, since placing fire does not hold back atonement, and line 31 repeats 'and they shall put' is for its own sake. The last source proposed is 'and the priest shall burn all of it'.",
+     "claims": [
+      {
+       "claim": "still needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואכתי איצטריך"
+       }
+      },
+      {
+       "claim": "does not hold back atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא לא תיבעי כהונה"
+       }
+      },
+      {
+       "claim": "line 31 for its own sake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ונתנו לגופיה"
+       }
+      },
+      {
+       "claim": "last source burn all of it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].misconception",
+     "class": "SEMANTIC",
+     "value": "The verse on placing fire remains the source that flaying and cutting need no priest.",
+     "claims": [
+      {
+       "claim": "fire verse as source of exclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן למה"
+       }
+      },
+      {
+       "claim": "the exclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "still needed objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואכתי איצטריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 26b: the mishna gives a young bull twenty-four and says the flaying and cutting of these and those are alike; a baraita says they are alike in being valid by a non-priest; and Hizkiya derives from 'and the sons of Aaron the priest shall put fire on the altar' that placing fire requires priesthood while flaying and cutting do not.",
+     "claims": [
+      {
+       "claim": "mishna: young bull twenty-four",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "פר קרב בעשרים"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "flaying and cutting of these and those alike",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הפשיטן וניתוחן של אלו ואלו שוין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "baraita: alike in being by non-priest",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא הפשיטן וניתוחן שוין בזר"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Hizkiya derives from the fire verse",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר חזקיה מניין להפשט וניתוח ששוה בזר"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "fire needs priest, flaying and cutting do not",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "נתינת אש בעיא כהונה הפשט וניתוח לא בעיא כהונה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "A zar is a non-priest.",
+     "claims": [
+      {
+       "claim": "zar is non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שחיטה בזר כשירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[2]",
+     "class": "SEMANTIC",
+     "value": "The steps of an offering named on this amud: slaughter, receiving the blood, flaying and cutting, carrying the limbs to the ramp, placing fire and arranging wood, arranging the pieces, and burning.",
+     "claims": [
+      {
+       "claim": "slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ושחט את בן הבקר"
+       }
+      },
+      {
+       "claim": "receiving blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "את הדם מקבלה"
+       }
+      },
+      {
+       "claim": "flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הפשט וניתוח"
+       }
+      },
+      {
+       "claim": "carrying limbs to ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "placing fire",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ונתנו בני אהרן"
+       }
+      },
+      {
+       "claim": "arranging wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      },
+      {
+       "claim": "arranging the pieces",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הכהנים את הנתחים"
+       }
+      },
+      {
+       "claim": "burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "From 'you and your sons with you shall guard your priesthood' one would hear even slaughter. The verse names the priests from presenting the blood, so from receiving onward is a mitzva of priesthood, and 'he shall lean his hand... and slaughter' (Rashi: said of the owner) teaches that slaughter by a non-priest is valid.",
+     "claims": [
+      {
+       "claim": "guard your priesthood general statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואתה ובניך אתך"
+       }
+      },
+      {
+       "claim": "one would hear even slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "תשמרו את כהונתכם שומע אני אפילו"
+       }
+      },
+      {
+       "claim": "verse names priests presenting blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "והקריבו בני אהרן הכהנים את הדם"
+       }
+      },
+      {
+       "claim": "from receiving onward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואילך מצות כהונה"
+       }
+      },
+      {
+       "claim": "lean his hand and slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "וסמך ידו ושחט לימד"
+       }
+      },
+      {
+       "claim": "valid by non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "על השחיטה שכשירה בזר"
+       }
+      },
+      {
+       "claim": "Rashi: owner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דושחט אבעלים קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does the baraita need a verse to show that slaughter by a non-priest is valid, and how does it show it?",
+     "claims": [
+      {
+       "claim": "baraita on slaughter by non-priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ושחט שחיטה בזר כשירה"
+       }
+      },
+      {
+       "claim": "how it shows it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "וסמך ידו ושחט לימד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Placing fire is not a service that holds back atonement (Rashi: atonement is only through the blood), so one might have said it needs no priest; the verse is needed to teach that it does.",
+     "claims": [
+      {
+       "claim": "one might say no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "סלקא דעתך אמינא כיון דלאו עבודה"
+       }
+      },
+      {
+       "claim": "not holding back atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דמעכבא כפרה היא לא תיבעי כהונה"
+       }
+      },
+      {
+       "claim": "teaches it requires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דבעי כהונה"
+       }
+      },
+      {
+       "claim": "Rashi: atonement only through blood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאין כפרה אלא בדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why is the verse on placing fire not free to exclude flaying and cutting?",
+     "claims": [
+      {
+       "claim": "fire verse still needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואכתי איצטריך"
+       }
+      },
+      {
+       "claim": "not free to exclude flaying and cutting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למעוטי הפשט וניתוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "It is carrying the limbs to the ramp, which requires priesthood; carrying wood does not; so arranging the two logs does require priesthood.",
+     "claims": [
+      {
+       "claim": "carrying limbs to ramp",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "requires priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוא דבעיא כהונה"
+       }
+      },
+      {
+       "claim": "wood does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "arranging two logs does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What does 'and the priest shall bring all of it near to the altar' teach about wood?",
+     "claims": [
+      {
+       "claim": "bring all of it near",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דאמר מר והקריב הכהן את הכל"
+       }
+      },
+      {
+       "claim": "about wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "'And they shall arrange' two, 'the sons of Aaron' two, 'the priests' two. Rabbi Elazar (reported by Rav Hamnuna): the verse is written of a young bull, and a young bull requires twenty-four.",
+     "claims": [
+      {
+       "claim": "they shall arrange two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "וערכו שנים בני אהרן שנים"
+       }
+      },
+      {
+       "claim": "the priests two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הכהנים שנים"
+       }
+      },
+      {
+       "claim": "Rabbi Elazar via Rav Hamnuna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אמר רב המנונא קשיא ליה"
+       }
+      },
+      {
+       "claim": "young bull twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבקר כתיב ובן הבקר עשרים וארבעה בעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara count six for a lamb, and what does Rabbi Elazar find difficult about it?",
+     "claims": [
+      {
+       "claim": "six for a lamb",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "Rabbi Elazar's difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "קשיא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Four verses that name the priests and what each is used for on the amud: 'and they shall put' fire (for its own sake), 'and they shall arrange' the pieces (a lamb requires six), 'bring all of it near' (carrying the limbs to the ramp), 'and the priest shall burn all of it' (excludes flaying and cutting)",
+     "claims": [
+      {
+       "claim": "fire verse for itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ונתנו לגופיה"
+       }
+      },
+      {
+       "claim": "pieces verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מהכא וערכו בני אהרן"
+       }
+      },
+      {
+       "claim": "lamb six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "bring near carrying limbs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "זו הולכת אברים לכבש"
+       }
+      },
+      {
+       "claim": "burn all of it excludes flaying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והקטיר הכהן את הכל למאי אתא למעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The list of verses and what each teaches on lines 10 to 32 is an ordered run of proposals."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Carrying the limbs to the ramp (priest required), carrying wood (no priest required), arranging the two logs (priest required)",
+     "claims": [
+      {
+       "claim": "limbs priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוא דבעיא כהונה"
+       }
+      },
+      {
+       "claim": "wood no priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "עצים לא בעיא כהונה"
+       }
+      },
+      {
+       "claim": "two logs priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "עצים בעיא כהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 22 to 24 set carrying limbs and arranging logs (priest) against carrying wood (no priest), a contrast."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "The six for a lamb from the plurals 'and they shall arrange', 'the sons of Aaron', 'the priests', two each; Rashi: the flesh by five, the innards by one",
+     "claims": [
+      {
+       "claim": "plurals two each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "וערכו שנים בני אהרן שנים"
+       }
+      },
+      {
+       "claim": "the priests two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הכהנים שנים"
+       }
+      },
+      {
+       "claim": "lamb six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "למדנו לטלה שטעון ששה"
+       }
+      },
+      {
+       "claim": "Rashi flesh five",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "הבשר בחמשה"
+       }
+      },
+      {
+       "claim": "Rashi innards one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "והקרבים באחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31 and 32 split six into three pairs and Rashi 47 and 48 split it into flesh and innards, a diagram."
+    }
+   ]
+  }
+ ]
+}

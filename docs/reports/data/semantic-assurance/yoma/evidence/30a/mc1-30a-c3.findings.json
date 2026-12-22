@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-30a-c3",
+ "daf": "30a",
+ "pageReading": "L1-4: end of Rabbi Abba's sentence from 29b 'mitzva to rub' (Rashi: drops of urine on legs); Gemara: supports Rabbi Ami, forbidden to go out with drops on legs, looks like kerut shofkha, rumor his children are mamzerim. L4-8: Rav Pappa: excrement in its place forbids Shema; Gemara: case? visible obvious, invisible Torah not given to angels; answer: visible sitting, hidden standing. L8-13: how different from excrement on flesh, Rav Huna permits, Rav Chisda forbids; answer: in its place filth is great. L13-18: baraita, halakha at a meal: urinate, wash one hand; spoke and lingered, both hands; not outside because of suspicion; enter, sit, wash both, return the jug to the guests. L18-22: Rav Chisda: only for drinking; to eat washes outside, known fastidious; Rav Nachman bar Yitzchak: I even to drink. L22-27 Mishnah: no one enters courtyard for service even pure without immersion; High Priest five immersions ten sanctifications on that day, all in sacred on Beit HaParva except this one; linen sheet between him and people. L28-33 Gemara: they asked ben Zoma why this immersion; kal vachomer from sacred to sacred / karet to karet. L33-35 Rabbi Yehuda: serekh tevila to remember old impurity and withdraw. L35: in what do they disagree; open. L36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (later practice)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לא אמרן אלא לשתות"
+   },
+   "problem": "Nothing on the page states a general rule about doubts being treated stringently; the topic is about urine drops, Shema and washing at a meal.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of a ruling",
+   "quote": "where Rav Huna forbids reciting Shema",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "רב הונא אמר מותר"
+   },
+   "problem": "Rav Huna permits reciting Shema with excrement on his flesh; it is Rav Chisda who forbids.",
+   "fix": "where Rav Huna permits and Rav Chisda forbids reciting Shema"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later codifier)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אבל לאכול נוטל"
+   },
+   "problem": "The Rambam is not on the page; a codifier's ruling is added from outside.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "baraita: no one enters the courtyard for the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מתני' אין אדם נכנס"
+   },
+   "problem": "The rule is the Mishnah (מתני׳ on line 22), not a baraita.",
+   "fix": "Mishnah: no one enters the courtyard for the service"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "gets three reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     34
+    ],
+    "quote": "שאלו את בן זומא"
+   },
+   "problem": "Two reasons are given on the page, ben Zoma's and Rabbi Yehuda's; the sentence itself lists two.",
+   "fix": "gets two reasons"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion: The immersion of one who is pure gets two reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "במאי קא מיפלגי"
+   },
+   "problem": "The topic ends with the open question of what they disagree on (resolution says not resolved); no halacha is stated. finalRuling must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "one who enters either pure is liable to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ענוש כרת הנכנס בטומאה"
+   },
+   "problem": "Rashi says one who enters impure is liable to karet, not one who enters pure.",
+   "fix": "one who enters either impure is liable to karet"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three moves does ben Zoma compare",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "המשנה מקודש לקודש"
+   },
+   "problem": "Ben Zoma compares two moves (sacred to sacred, ordinary to sacred); the answer itself lists two.",
+   "fix": "What two moves does ben Zoma compare",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English not of this line (exchanged)",
+   "quote": "accustomed to prolong their drinking after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ככרות שפכה שאין מי רגליו"
+   },
+   "problem": "The Hebrew says: with them outside, and he looks like a kerut shofkha, whose urine does not flow in a stream but trickles. The English belongs to Rashi 31.",
+   "fix": "with them into the open and appear to have a severed member, since a severed member's urine does not flow in a stream but trickles,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English not of this line (exchanged)",
+   "quote": "with them into the open and appear to have a severed member",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "רגילין להאריך לשתות"
+   },
+   "problem": "The Hebrew says: accustomed to prolong drinking after; the English belongs to Rashi 2.",
+   "fix": "accustomed to prolong their drinking after"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English not of this line (exchanged)",
+   "quote": "the High Priest, in the five services of Yom Kippur,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הבאות חובה ליוה\"כ כתיב בהן"
+   },
+   "problem": "The Hebrew says: that come as an obligation for Yom Kippur, it is written of them. The English belongs to Rashi 46.",
+   "fix": "that come as an obligation for Yom Kippur, it is written of them"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English not of this line (exchanged)",
+   "quote": "that come as an obligation for Yom Kippur are written of,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "כהן גדול בחמש עבודות"
+   },
+   "problem": "The Hebrew says: the High Priest in the five services on Yom Kippur. The English belongs to Rashi 42.",
+   "fix": "the High Priest, in the five services of Yom Kippur,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says the opposite",
+   "quote": "one who enters impure is exempt to karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ענוש כרת הנכנס בטומאה"
+   },
+   "problem": "ענוש כרת means liable (punished) by karet, not exempt.",
+   "fix": "one who enters impure is liable to karet"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Hebrew letters against a physical Vilna print; Sefaria English checked only against the Hebrew on the page."
+ ]
+}

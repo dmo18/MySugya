@@ -1,0 +1,5 @@
+I reviewed Yoma 28a blind. The findings file is /tmp/rv/mc1-28a-c1/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+S1 (6): Rashi 5 English says valid where the Hebrew says ufesulah (invalid). The English of Rashi 15 and 32 is exchanged, and so is that of Rashi 35 and 44. argumentFlow[9] says slaughter is valid at night, but Rashi 24 says it is invalid at night.
+S2 (6): whats adds a general rule that doubt is treated stringently. The hint says baraita where it should say Mishnah, and argumentFlow[2] says Mishnah where it should say baraita. ahaMoment adds a Rambam ruling. finalRuling restates the takeaway as halacha. Sefaria English (owner layer) on l30 says "The Gemara comments" over Mishnah text.
+S3 (1, doubtful): Rashi 8 and 9 are also linked to segment l11, but their opening words (the lemma) match only the second question, on lines 14 to 15. Not checked: the verse references were checked from memory only.
+mc1-28a-c1: S1=6 S2=6 S3=1

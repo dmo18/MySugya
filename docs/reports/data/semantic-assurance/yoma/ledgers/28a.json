@@ -1,0 +1,4208 @@
+{
+ "module": "yoma",
+ "daf": "28a",
+ "candidateFingerprint": "617f15b72a9742098183eef9f49fe1a82484b83d001cf845a0e87468ecabc94d",
+ "topics": [
+  {
+   "sugyaId": "yoma-028a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 33
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "27b",
+    "startVilnaLine": 28,
+    "endVilnaLine": 30,
+    "justification": "Line 1 opens with a counter-question to Rabbi Zeira's second-version objection, which stands on 27b lines 28 to 30."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared every authored field with lines 1 to 33 and Rashi; no leftover wrong reading seen."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rabbi Asi, Rabbi Yochanan, Rava, Mar Zutra or Rav Ashi and Matya ben Shmuel against lines 6, 8, 18 and 26."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across summary, steps, quizzes and misconceptions; they agree."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, memory anchor and glossary against the resolution; they agree."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution and takeaway leave 'as we said' unspelled and the Mishnah proof rejected, matching lines 11 and 22."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for 28b explanations of barkai, Matya and the High Priest; fields only say the Gemara comes next."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each claim against lines and Rashi entries; background item is marked as 27b."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read all five quiz pairs against lines 6 to 33."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary sentence by sentence against lines 1 to 33."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields; only the minor Rashi scope point recorded on learningBlocker."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read four misconception pairs; corrections agree with lines 6 to 27."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot holds only ids with no description."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read three visualizable items against lines 24 to 33."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked step and quiz source links against their Vilna lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All references fall within lines 1 to 33."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A complete service. Rabbi Asi in the name of Rabbi Yochanan: a non-priest who arranged the two logs is liable, since it is a complete service; Rashi: its arranging is finished.",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rashi: its arranging is finished",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועבודה תמה. דשלים ליה סידור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "עֲבוֹדָה תַּמָּה",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועבודה תמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "avodah tamah",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועבודה תמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The two logs. A baraita on this amud: whoever won the removal of the ashes also wins their arranging.",
+     "claims": [
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "שְׁנֵי גְּזִירֵי עֵצִים",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "shenei gezirei etzim",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The lottery by which a task was won. Rava objects that the two logs should require one; the Gemara reads him as asking for one by itself.",
+     "claims": [
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "פַּיִיס",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "payis",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The removal of the ashes; whoever won it also won the arranging of the two logs (baraita).",
+     "claims": [
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "תְּרוּמַת הַדֶּשֶׁן",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "בתרומת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "terumat hadeshen",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "בתרומת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "A remedy. The Gemara rejects Mar Zutra's proof: the Mishnah teaches the act that has no remedy and not the one that has a remedy.",
+     "claims": [
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "תַּקַּנְתָּא",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תקנתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "takanta",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תקנתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "The appointed one who sends the priests out to look; Rashi: he is the segan.",
+     "claims": [
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "Rashi: the appointed one is the segan",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אמר להם הממונה. הוא הסגן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "הַמְמוּנֶּה",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הממונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "hamemuneh",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הממונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].en",
+     "class": "SEMANTIC",
+     "value": "What the one who sees says when the time for slaughter has come; Rashi: a word for brightness, as in Ezekiel 21 and Psalms 77.",
+     "claims": [
+      {
+       "claim": "the one who sees says barkai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם הגיע הרואה אומר ברקאי"
+       }
+      },
+      {
+       "claim": "Rashi: barkai means brightness",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ברקאי. לשון צוהר"
+       }
+      },
+      {
+       "claim": "as in Ezekiel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "כמו למען היות לה ברק"
+       }
+      },
+      {
+       "claim": "and Psalms 77",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האירו ברקים (תהלים עז)"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].he",
+     "class": "SEMANTIC",
+     "value": "בַּרְקַאי",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ברקאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[6].translit",
+     "class": "SEMANTIC",
+     "value": "barkai",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ברקאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].en",
+     "class": "SEMANTIC",
+     "value": "The house of immersion, where they took the High Priest down.",
+     "claims": [
+      {
+       "claim": "High Priest taken down to house of immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הורידו כ\"ג לבית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].he",
+     "class": "SEMANTIC",
+     "value": "בֵּית הַטְּבִילָה",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לבית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[7].translit",
+     "class": "SEMANTIC",
+     "value": "beit hatevilah",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לבית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[8].en",
+     "class": "SEMANTIC",
+     "value": "One who covers his feet; Rashi: relieving the greater need, as with Saul in I Samuel 24. The Mishnah: he requires immersion.",
+     "claims": [
+      {
+       "claim": "Temple rule: covering feet requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "זה הכלל היה במקדש כל המיסך את רגליו טעון טבילה"
+       }
+      },
+      {
+       "claim": "Rashi: covering feet is the greater need",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מיסך רגליו. נקבים הגדולים"
+       }
+      },
+      {
+       "claim": "as with Saul",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בשאול כתיב (שמואל א כד)"
+       }
+      },
+      {
+       "claim": "in the cave",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ויבא שאול להסך את רגליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[8].he",
+     "class": "SEMANTIC",
+     "value": "הַמֵּיסֵךְ אֶת רַגְלָיו",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "המיסך את רגליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[8].translit",
+     "class": "SEMANTIC",
+     "value": "hameisech et raglav",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "המיסך את רגליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[9].en",
+     "class": "SEMANTIC",
+     "value": "Sanctification of hands and feet; Rashi: from the basin. The Mishnah requires it of whoever urinates.",
+     "claims": [
+      {
+       "claim": "urinating requires sanctification of hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "וכל המטיל מים טעון קידוש ידים ורגלים"
+       }
+      },
+      {
+       "claim": "Rashi: sanctification from the basin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "קידוש ידים ורגלים. מן הכיור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[9].he",
+     "class": "SEMANTIC",
+     "value": "קִידּוּשׁ יָדַיִם וְרַגְלַיִם",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "קידוש ידים ורגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[9].translit",
+     "class": "SEMANTIC",
+     "value": "kiddush yadayim veraglayim",
+     "claims": [
+      {
+       "claim": "transliterates the printed term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "קידוש ידים ורגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens inside the later version of Rabbi Zeira's objection. The printed text answers the limbs and fats as the end of the daytime service, and the removal of the ashes as its start, citing Rabbi Yochanan that one who sanctified his hands for the removal of the ashes need not sanctify again the next day, and ends 'rather, it is difficult'. Rashi does not read that exchange here: he says these cases were already counted in the dispute of Rav and Levi, and were repeated here from Rabbi Zeira's first version. The ruling is then restated: Rabbi Asi in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable, since it is a complete service. Rava objects that if so it should require a lottery. The Gemara cites a baraita that whoever won the removal of the ashes wins the arranging of the two logs, explains that Rava meant a lottery for it by itself, and answers 'as we said'. Two 'is that to say' questions follow on which services need a lottery (slaughter; the limbs and fats; the removal of the ashes, 'because of the incident that occurred'); Rashi does not read the second. Mar Zutra, or some say Rav Ashi, brings support from the Mishnah, which asks about the time of slaughter and not the time of arranging the logs; the Gemara rejects it: the Mishnah teaches the one that has no remedy, not the one that has a remedy. The chapter BaRishonah ends. The Mishnah that follows: the appointed one tells the priests to go out and see whether the time of slaughter has come; the one who sees says 'barkai', and Matya ben Shmuel gives the exchange as 'Has the whole east lit up as far as Hebron?' 'Yes.' They needed this because once the light of the moon rose, they thought the east had lit up, slaughtered the daily offering, and took it out to the place of burning. They take the High Priest down to the house of immersion. This was the rule in the Temple: whoever covers his feet requires immersion, and whoever urinates requires sanctification of hands and feet. The Gemara on this Mishnah begins on the next amud.",
+     "claims": [
+      {
+       "claim": "amud opens inside later version of Rabbi Zeira's objection",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דלישנא קמא דרבי זירא הדר וגרסינהו בלישנא בתרא"
+       }
+      },
+      {
+       "claim": "limbs and fats are the end of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "והרי אברים ופדרים סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "removal of the ashes is the start of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והרי תרומת הדשן תחילת עבודה דיממא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: one who sanctified for the ashes need not sanctify next day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דא\"ר יוחנן קדש ידיו לתרומת הדשן למחר אינו צריך לקדש"
+       }
+      },
+      {
+       "claim": "ends 'rather, it is difficult'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא קשיא"
+       }
+      },
+      {
+       "claim": "Rashi does not read the limbs and ashes exchange here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא גרסינן לכוליה הך גירסא דאיברים"
+       }
+      },
+      {
+       "claim": "Rashi: these were counted in the dispute of Rav and Levi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דהא מנינן להו לגבי פלוגתייהו דרב ולוי"
+       }
+      },
+      {
+       "claim": "Rashi: repeated from Rabbi Zeira's first version",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דלישנא קמא דרבי זירא הדר וגרסינהו בלישנא בתרא"
+       }
+      },
+      {
+       "claim": "the ruling is restated: if stated, thus it was stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא אי אתמר הכי אתמר"
+       }
+      },
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      },
+      {
+       "claim": "first 'is that to say': lottery only where a non-priest is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "למימרא דעבודה תמה וזר חייב עליה מיתה בעיא פייס"
+       }
+      },
+      {
+       "claim": "counterexample slaughter; it is the start of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "והרי שחיטה שאני שחיטה דתחילת עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "second 'is that to say': complete service requires lottery, followed one does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "למימרא דעבודה תמה בעי פייס עבודה שיש אחריה עבודה לא בעי פייס"
+       }
+      },
+      {
+       "claim": "limbs and fats are the end of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "והרי אברים ופדרים סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "removal of ashes: because of the incident that occurred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הרי תרומת הדשן משום מעשה שהיה"
+       }
+      },
+      {
+       "claim": "Rashi does not read the second question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "משום מעשה שהיה לא גרסינן"
+       }
+      },
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "Mishnah: go see if the time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the time of arranging the logs is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואילו זמן סידור גזירי עצים לא קתני"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      },
+      {
+       "claim": "chapter BaRishonah ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הדרן עלך בראשונה"
+       }
+      },
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the one who sees says barkai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם הגיע הרואה אומר ברקאי"
+       }
+      },
+      {
+       "claim": "Matya ben Shmuel: has the east lit up to Hebron, and he says yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "מתיא בן שמואל אומר האיר פני כל המזרח עד שבחברון והוא אומר הן"
+       }
+      },
+      {
+       "claim": "why needed: once moonlight rose and they thought the east lit up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ולמה הוצרכו לכך שפעם אחת עלה מאור הלבנה ודימו שהאיר מזרח"
+       }
+      },
+      {
+       "claim": "they slaughtered the daily offering and took it to burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושחטו את התמיד והוציאוהו לבית השריפה"
+       }
+      },
+      {
+       "claim": "High Priest taken down to house of immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הורידו כ\"ג לבית הטבילה"
+       }
+      },
+      {
+       "claim": "Temple rule: covering feet requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "זה הכלל היה במקדש כל המיסך את רגליו טעון טבילה"
+       }
+      },
+      {
+       "claim": "urinating requires sanctification of hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "וכל המטיל מים טעון קידוש ידים ורגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l01].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira's objection, second version (continued from 27b)",
+     "claims": [
+      {
+       "claim": "the second version of Rabbi Zeira's objection",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דלישנא קמא דרבי זירא הדר וגרסינהו בלישנא בתרא"
+       }
+      },
+      {
+       "claim": "limbs and fats are the end of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "והרי אברים ופדרים סוף עבודה דיממא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: The label calls the step Rabbi Zeira's objection, continued from 27b, although lines 1 to 5 are the counter-questions put against that objection, and it names the previous amud outside background (P16).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed: lines 1 to 5 are the counter-questions against Rabbi Zeira's objection, and naming 27b in a label only places the text (P16); loose label. Logged."
+     }
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l01].text",
+     "class": "SEMANTIC",
+     "value": "The printed text goes on: 'But there are the limbs and fats!' They are the end of the daytime service. 'But there is the removal of the ashes!' It is the start of the daytime service, as Rabbi Yochanan said: one who sanctified his hands for the removal of the ashes need not sanctify the next day, since he sanctified at the start of the service. 'Rather, it is difficult.' Rashi: this exchange is not read here; it was repeated from Rabbi Zeira's first version, and the text reads only 'Is there a service that is followed by another service and is invalid for a non-priest? Rather, if it was stated...'.",
+     "claims": [
+      {
+       "claim": "limbs and fats are the end of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "והרי אברים ופדרים סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "removal of the ashes is the start of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והרי תרומת הדשן תחילת עבודה דיממא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: one who sanctified for the ashes need not sanctify next day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דא\"ר יוחנן קדש ידיו לתרומת הדשן למחר אינו צריך לקדש"
+       }
+      },
+      {
+       "claim": "he already sanctified at the start of the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שכבר קדש מתחלת עבודה"
+       }
+      },
+      {
+       "claim": "ends 'rather, it is difficult'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא קשיא"
+       }
+      },
+      {
+       "claim": "Rashi does not read the limbs and ashes exchange here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא גרסינן לכוליה הך גירסא דאיברים"
+       }
+      },
+      {
+       "claim": "Rashi: repeated from Rabbi Zeira's first version",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דלישנא קמא דרבי זירא הדר וגרסינהו בלישנא בתרא"
+       }
+      },
+      {
+       "claim": "Rashi's reading: is there a service followed by another",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "וה\"ג יש לך"
+       }
+      },
+      {
+       "claim": "...and invalid",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "עבודה שיש אחריה עבודה ופסולה"
+       }
+      },
+      {
+       "claim": "for a non-priest; rather if stated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "בזר אלא אי איתמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits lines 1 to 5, which press counterexamples against the premise and end in a difficulty."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l05].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Asi in the name of Rabbi Yochanan: the two logs",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l05].text",
+     "class": "SEMANTIC",
+     "value": "Rather, if it was stated, this is how it was stated: Rabbi Asi said in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable, since it is a complete service. Rashi: its arranging is finished.",
+     "claims": [
+      {
+       "claim": "the ruling is restated: if stated, thus it was stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא אי אתמר הכי אתמר"
+       }
+      },
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rashi: its arranging is finished",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועבודה תמה. דשלים ליה סידור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l05].type",
+     "class": "METADATA",
+     "value": "statement",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Statement fits lines 5 to 7, which give Rabbi Yochanan's ruling in its restated form."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l07].label",
+     "class": "SEMANTIC",
+     "value": "Rava: then it should require a lottery",
+     "claims": [
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l07].text",
+     "class": "SEMANTIC",
+     "value": "Rava objects: if so, it should require a lottery. The Gemara asks: and does it not require one? A baraita teaches that whoever won the removal of the ashes wins the arranging of the two logs.",
+     "claims": [
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "Gemara: does it not require a lottery?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ולא בעיא פייס"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l07].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits lines 7 to 10, where Rava challenges the ruling with the lottery."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l10].label",
+     "class": "SEMANTIC",
+     "value": "A lottery for it by itself; 'as we said'",
+     "claims": [
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l10].text",
+     "class": "SEMANTIC",
+     "value": "This is what Rava means: they should hold a lottery for it by itself. The Gemara answers: as we said (כדאמרינן), without restating the reason here.",
+     "claims": [
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l10].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits lines 10 to 11, which explain Rava's demand and reply 'as we said'."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l11].label",
+     "class": "SEMANTIC",
+     "value": "Is that to say: lottery where a non-priest is liable?",
+     "claims": [
+      {
+       "claim": "first 'is that to say': lottery only where a non-priest is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "למימרא דעבודה תמה וזר חייב עליה מיתה בעיא פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l11].text",
+     "class": "SEMANTIC",
+     "value": "Is that to say that a complete service for which a non-priest is liable to death requires a lottery, and one for which a non-priest is not liable to death does not? But there is slaughter! Slaughter is different, since it is the start of the daytime service.",
+     "claims": [
+      {
+       "claim": "first 'is that to say': lottery only where a non-priest is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "למימרא דעבודה תמה וזר חייב עליה מיתה בעיא פייס"
+       }
+      },
+      {
+       "claim": "where non-priest not liable, no lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אין זר חייב עליה מיתה לא בעיא פייס"
+       }
+      },
+      {
+       "claim": "counterexample slaughter; it is the start of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "והרי שחיטה שאני שחיטה דתחילת עבודה דיממא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l11].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits lines 11 to 14, which question an implication and raise slaughter against it."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l14].label",
+     "class": "SEMANTIC",
+     "value": "A second 'is that to say', which Rashi does not read",
+     "claims": [
+      {
+       "claim": "second 'is that to say': complete service requires lottery, followed one does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "למימרא דעבודה תמה בעי פייס עבודה שיש אחריה עבודה לא בעי פייס"
+       }
+      },
+      {
+       "claim": "Rashi does not read the second question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "משום מעשה שהיה לא גרסינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l14].text",
+     "class": "SEMANTIC",
+     "value": "Is that to say that a complete service requires a lottery, and a service followed by another service does not? But there are the limbs and fats! They are the end of the daytime service. But there is the removal of the ashes? Because of the incident that occurred. Rashi: from 'is that to say that a complete service requires a lottery' through 'because of the incident that occurred' is not read.",
+     "claims": [
+      {
+       "claim": "second 'is that to say': complete service requires lottery, followed one does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "למימרא דעבודה תמה בעי פייס עבודה שיש אחריה עבודה לא בעי פייס"
+       }
+      },
+      {
+       "claim": "limbs and fats are the end of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "והרי אברים ופדרים סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "removal of ashes: because of the incident that occurred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הרי תרומת הדשן משום מעשה שהיה"
+       }
+      },
+      {
+       "claim": "Rashi: from this question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "למימרא דעבודה תמה בעי פייס"
+       }
+      },
+      {
+       "claim": "Rashi does not read the second question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "משום מעשה שהיה לא גרסינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l14].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits lines 14 to 18, which question a second implication with counterexamples."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l18].label",
+     "class": "SEMANTIC",
+     "value": "Mar Zutra, or Rav Ashi: we too learned it",
+     "claims": [
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l18].text",
+     "class": "SEMANTIC",
+     "value": "Mar Zutra, and some say Rav Ashi: we too learned it, since the Mishnah has the appointed one say 'go out and see whether the time of slaughter has come' and does not teach the time of arranging the logs. Rashi: this supports Rabbi Yochanan, not Rav and Levi, who did not count it among the services for which a non-priest is liable because the arranging of the limbs follows it; the logs are a night service and finish the arranging of the pile, while the arranging of the limbs, a daytime service, begins another service.",
+     "claims": [
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "Mishnah: go see if the time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the time of arranging the logs is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואילו זמן סידור גזירי עצים לא קתני"
+       }
+      },
+      {
+       "claim": "Rashi: supports Rabbi Yochanan that arranging the logs is complete",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "עבודה תמה היא כרבי יוחנן ודלא"
+       }
+      },
+      {
+       "claim": "not Rav and Levi who did not count it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כרב ולוי דלא מנו לה בעבודה שזר"
+       }
+      },
+      {
+       "claim": "because the limbs' arranging follows",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "חייב עליה משום דיש אחריה סידור"
+       }
+      },
+      {
+       "claim": "Rashi: logs are a night service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלמא עבודת לילה היא"
+       }
+      },
+      {
+       "claim": "completion of arranging the pile",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "והוא גמר סידור מערכה וסידור האיברים"
+       }
+      },
+      {
+       "claim": "limbs by day begin another service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שהוא עבודת יום תחילת עבודה אחרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l18].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proof fits lines 18 to 21, where support is brought from the Mishnah's wording."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l21].label",
+     "class": "SEMANTIC",
+     "value": "Rejected: the Mishnah teaches what has no remedy",
+     "claims": [
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l21].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara rejects the proof: the Mishnah teaches the one that has no remedy, and does not teach the one that has a remedy.",
+     "claims": [
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l21].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rejection fits lines 21 to 22, which explain the Mishnah's silence and so defeat the proof."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l23].label",
+     "class": "SEMANTIC",
+     "value": "The chapter BaRishonah ends",
+     "claims": [
+      {
+       "claim": "chapter BaRishonah ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הדרן עלך בראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l23].text",
+     "class": "SEMANTIC",
+     "value": "'We shall return to you, BaRishonah': the chapter ends and the Mishnah of the next chapter follows.",
+     "claims": [
+      {
+       "claim": "chapter BaRishonah ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הדרן עלך בראשונה"
+       }
+      },
+      {
+       "claim": "the Mishnah of the next chapter follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמר  להם הממונה צאו וראו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l23].type",
+     "class": "METADATA",
+     "value": "transition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Transition fits line 23, the formula closing the chapter."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l24].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: see whether the time of slaughter has come",
+     "claims": [
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l24].text",
+     "class": "SEMANTIC",
+     "value": "The appointed one said to them: go out and see whether the time of slaughter has come. If it has come, the one who sees says 'barkai'. Matya ben Shmuel says: 'Has the whole face of the east lit up as far as Hebron?' and he says 'Yes.' Rashi: the appointed one is the segan; they look from the wall or the roof; the slaughter of the daily offering is invalid at night, 'on the day of your sacrifice'.",
+     "claims": [
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the one who sees says barkai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם הגיע הרואה אומר ברקאי"
+       }
+      },
+      {
+       "claim": "Matya ben Shmuel: has the east lit up to Hebron, and he says yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "מתיא בן שמואל אומר האיר פני כל המזרח עד שבחברון והוא אומר הן"
+       }
+      },
+      {
+       "claim": "Rashi: the appointed one is the segan",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אמר להם הממונה. הוא הסגן"
+       }
+      },
+      {
+       "claim": "Rashi: on the wall",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "צאו וראו. על החומה או"
+       }
+      },
+      {
+       "claim": "or the roof",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "על הגג"
+       }
+      },
+      {
+       "claim": "Rashi: slaughter invalid at night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "שהשחיטה פסולה בלילה כדכתיב"
+       }
+      },
+      {
+       "claim": "'on the day of your sacrifice'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ביום זבחכם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l24].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Teaching fits lines 24 to 27, the Mishnah's procedure for checking daylight."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l28].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: why they needed it, the moonlight",
+     "claims": [
+      {
+       "claim": "why needed: once moonlight rose and they thought the east lit up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ולמה הוצרכו לכך שפעם אחת עלה מאור הלבנה ודימו שהאיר מזרח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l28].text",
+     "class": "SEMANTIC",
+     "value": "Why did they need this? Because once the light of the moon rose, they thought the east had lit up, and they slaughtered the daily offering and took it out to the place of burning. Rashi: when they realized it had been slaughtered at night.",
+     "claims": [
+      {
+       "claim": "why needed: once moonlight rose and they thought the east lit up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ולמה הוצרכו לכך שפעם אחת עלה מאור הלבנה ודימו שהאיר מזרח"
+       }
+      },
+      {
+       "claim": "they slaughtered the daily offering and took it to burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושחטו את התמיד והוציאוהו לבית השריפה"
+       }
+      },
+      {
+       "claim": "Rashi: when they understood it was slaughtered at night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "כשהבינו שנשחט בלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l28].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Narrative fits lines 28 to 30, which recount the moonlight incident."
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l30].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: the High Priest to the house of immersion",
+     "claims": [
+      {
+       "claim": "High Priest taken down to house of immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הורידו כ\"ג לבית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l30].text",
+     "class": "SEMANTIC",
+     "value": "They took the High Priest down to the house of immersion. This was the rule in the Temple: whoever covers his feet requires immersion, and whoever urinates requires sanctification of hands and feet. Rashi: covering the feet is relieving the greater need, as with Saul in the cave; the sanctification is from the basin; the taking down is explained in the Gemara.",
+     "claims": [
+      {
+       "claim": "High Priest taken down to house of immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הורידו כ\"ג לבית הטבילה"
+       }
+      },
+      {
+       "claim": "Temple rule: covering feet requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "זה הכלל היה במקדש כל המיסך את רגליו טעון טבילה"
+       }
+      },
+      {
+       "claim": "urinating requires sanctification of hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "וכל המטיל מים טעון קידוש ידים ורגלים"
+       }
+      },
+      {
+       "claim": "Rashi: covering feet is the greater need",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מיסך רגליו. נקבים הגדולים"
+       }
+      },
+      {
+       "claim": "as with Saul",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "בשאול כתיב (שמואל א כד)"
+       }
+      },
+      {
+       "claim": "in the cave",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ויבא שאול להסך את רגליו"
+       }
+      },
+      {
+       "claim": "Rashi: sanctification from the basin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "קידוש ידים ורגלים. מן הכיור"
+       }
+      },
+      {
+       "claim": "Rashi: the taking down is explained in the Gemara",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "הורידו כ\"ג כו'. מפרש לה בגמ'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-028a-l30].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Teaching fits lines 30 to 33, which state the immersion practice and Temple rule."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced is reasonable because lines 1 to 22 carry disputed readings and layered lottery arguments."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a non-priest is liable for arranging the two logs because it is a complete service, why is there no lottery for it by itself, and does the Mishnah's silence about its time prove anything?",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "the time of arranging the logs is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואילו זמן סידור גזירי עצים לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The two logs as a complete service: Rava's lottery objection, Mar Zutra's rejected proof, and the Mishnah on looking for daylight",
+     "claims": [
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      },
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "After an opening exchange on the limbs and fats and the removal of the ashes, which Rashi does not read here, the ruling is restated: Rabbi Asi in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable, since it is a complete service. Rava objects that it should then require a lottery; a baraita shows that whoever won the removal of the ashes wins the arranging of the two logs, so the Gemara reads Rava as asking for a lottery for it by itself, and answers 'as we said'. Mar Zutra, or some say Rav Ashi, cites the Mishnah, which asks about the time of slaughter and not of arranging the logs; the Gemara rejects the proof. The chapter ends, and the next Mishnah has the appointed one send priests to see whether the time of slaughter has come, because moonlight was once taken for dawn, and then has the High Priest taken down to the house of immersion.",
+     "claims": [
+      {
+       "claim": "limbs and fats are the end of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "והרי אברים ופדרים סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "removal of the ashes is the start of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והרי תרומת הדשן תחילת עבודה דיממא"
+       }
+      },
+      {
+       "claim": "Rashi does not read the limbs and ashes exchange here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא גרסינן לכוליה הך גירסא דאיברים"
+       }
+      },
+      {
+       "claim": "the ruling is restated: if stated, thus it was stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא אי אתמר הכי אתמר"
+       }
+      },
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      },
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "the time of arranging the logs is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואילו זמן סידור גזירי עצים לא קתני"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      },
+      {
+       "claim": "chapter BaRishonah ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הדרן עלך בראשונה"
+       }
+      },
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "why needed: once moonlight rose and they thought the east lit up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ולמה הוצרכו לכך שפעם אחת עלה מאור הלבנה ודימו שהאיר מזרח"
+       }
+      },
+      {
+       "claim": "they slaughtered the daily offering and took it to burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושחטו את התמיד והוציאוהו לבית השריפה"
+       }
+      },
+      {
+       "claim": "High Priest taken down to house of immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הורידו כ\"ג לבית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's question about the time of slaughter, with no word on the time for the logs, looks like proof that the logs belong to the night (Rashi). The Gemara turns it aside: the Mishnah had reason to name only the act that has no remedy.",
+     "claims": [
+      {
+       "claim": "Mishnah: go see if the time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the time of arranging the logs is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואילו זמן סידור גזירי עצים לא קתני"
+       }
+      },
+      {
+       "claim": "Rashi: logs are a night service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלמא עבודת לילה היא"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The printed lines 1 to 5 answer the limbs and fats as the end of the daytime service and the removal of the ashes as its start (Rabbi Yochanan: one who sanctified his hands for the removal of the ashes need not sanctify the next day) and end 'it is difficult'; Rashi says this exchange belongs to Rabbi Zeira's first version and is not read here. 'Rather, if it was stated, this is how it was stated': Rabbi Asi in the name of Rabbi Yochanan, a non-priest who arranged the two logs is liable, since it is a complete service (Rashi: its arranging is finished). Rava: then it should require a lottery. The Gemara: it does, by the baraita; Rava meant a lottery for it by itself; answer: 'as we said'. Two 'is that to say' questions test the link between lottery and service: slaughter is different as the start of the daytime service; the limbs and fats are the end of the daytime service; the removal of the ashes is 'because of the incident that occurred' (Rashi does not read this second question). Mar Zutra, or some say Rav Ashi: we too learned it, since the Mishnah asks whether the time of slaughter has come and not the time of arranging the logs (Rashi: so the logs are a night service, the completion of arranging the pile, while arranging the limbs by day begins another service). The Gemara rejects this: the Mishnah teaches the one that has no remedy, not the one that has a remedy.",
+     "claims": [
+      {
+       "claim": "limbs and fats are the end of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "והרי אברים ופדרים סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "removal of the ashes is the start of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "והרי תרומת הדשן תחילת עבודה דיממא"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: one who sanctified for the ashes need not sanctify next day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דא\"ר יוחנן קדש ידיו לתרומת הדשן למחר אינו צריך לקדש"
+       }
+      },
+      {
+       "claim": "ends 'rather, it is difficult'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא קשיא"
+       }
+      },
+      {
+       "claim": "Rashi does not read the limbs and ashes exchange here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא גרסינן לכוליה הך גירסא דאיברים"
+       }
+      },
+      {
+       "claim": "Rashi: repeated from Rabbi Zeira's first version",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דלישנא קמא דרבי זירא הדר וגרסינהו בלישנא בתרא"
+       }
+      },
+      {
+       "claim": "the ruling is restated: if stated, thus it was stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא אי אתמר הכי אתמר"
+       }
+      },
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rashi: its arranging is finished",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועבודה תמה. דשלים ליה סידור"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      },
+      {
+       "claim": "first 'is that to say': lottery only where a non-priest is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "למימרא דעבודה תמה וזר חייב עליה מיתה בעיא פייס"
+       }
+      },
+      {
+       "claim": "counterexample slaughter; it is the start of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "והרי שחיטה שאני שחיטה דתחילת עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "limbs and fats are the end of the daytime service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "והרי אברים ופדרים סוף עבודה דיממא היא"
+       }
+      },
+      {
+       "claim": "removal of ashes: because of the incident that occurred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הרי תרומת הדשן משום מעשה שהיה"
+       }
+      },
+      {
+       "claim": "Rashi does not read the second question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "משום מעשה שהיה לא גרסינן"
+       }
+      },
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "Mishnah: go see if the time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the time of arranging the logs is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואילו זמן סידור גזירי עצים לא קתני"
+       }
+      },
+      {
+       "claim": "Rashi: logs are a night service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלמא עבודת לילה היא"
+       }
+      },
+      {
+       "claim": "completion of arranging the pile",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "והוא גמר סידור מערכה וסידור האיברים"
+       }
+      },
+      {
+       "claim": "limbs by day begin another service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שהוא עבודת יום תחילת עבודה אחרת"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rava objects that if the two logs are a complete service they should require a lottery. Yet a baraita says whoever won the removal of the ashes wins the arranging of the two logs, so they are not without a lottery; the question must be why they have no lottery of their own.",
+     "claims": [
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Rabbi Asi in the name of Rabbi Yochanan makes arranging the two logs a complete service for which a non-priest is liable. Rava asks why, if so, it has no lottery; what is the answer, and can the Mishnah support the ruling?",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners read Rava's objection as saying the two logs had no lottery at all. The baraita says whoever won the removal of the ashes wins them, and the Gemara reads Rava as asking for a lottery for them by themselves. Learners also take the exchange on lines 1 to 5 and the question from line 14 to line 18 as plain text, though Rashi does not read them.",
+     "claims": [
+      {
+       "claim": "Gemara: does it not require a lottery?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ולא בעיא פייס"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "Rashi does not read the limbs and ashes exchange here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא גרסינן לכוליה הך גירסא דאיברים"
+       }
+      },
+      {
+       "claim": "Rashi does not read the second question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "משום מעשה שהיה לא גרסינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: It says Rashi does not read the exchange on lines 1 to 5, but Rashi keeps the words 'rather, if it was stated' on line 5.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed: Rashi keeps the words אלא אי איתמר on line 5, so 'does not read lines 1 to 5' is a line or so too wide; the point stands. Logged."
+     }
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Two logs: complete service, non-priest liable; won with the ashes, \"as we said\". Mishnah names slaughter, not logs: no proof, it names what cannot be fixed. Then 'barkai', the moonlight mistake, and the High Priest down to immersion.",
+     "claims": [
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      },
+      {
+       "claim": "the time of arranging the logs is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואילו זמן סידור גזירי עצים לא קתני"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      },
+      {
+       "claim": "the one who sees says barkai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם הגיע הרואה אומר ברקאי"
+       }
+      },
+      {
+       "claim": "why needed: once moonlight rose and they thought the east lit up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ולמה הוצרכו לכך שפעם אחת עלה מאור הלבנה ודימו שהאיר מזרח"
+       }
+      },
+      {
+       "claim": "High Priest taken down to house of immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הורידו כ\"ג לבית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rava's objection is answered with 'as we said', which this amud does not spell out. Mar Zutra's (or Rav Ashi's) support from the Mishnah is rejected, so the amud ends the discussion with no proof from the Mishnah. The chapter then ends, and the Mishnah of the next chapter is quoted; its Gemara begins on the next amud.",
+     "claims": [
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      },
+      {
+       "claim": "chapter BaRishonah ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הדרן עלך בראשונה"
+       }
+      },
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the Gemara on this Mishnah has not begun by line 33",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "וכל המטיל מים טעון קידוש ידים ורגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud the two logs are a complete service for which a non-priest is liable (Rabbi Asi in the name of Rabbi Yochanan); the baraita has them won together with the removal of the ashes, and the Gemara answers the call for a lottery of their own only with 'as we said'; and the Mishnah's mention of slaughter alone is no proof about their time, since it teaches the act that has no remedy.",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      },
+      {
+       "claim": "Mishnah: go see if the time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits because lines 6 to 22 examine the status of a service and settle no practical ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "That is Rabbi Asi in the name of Rabbi Yochanan (lines 6 to 7). Rava only objects to it: if so, it should require a lottery.",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava rules that a non-priest who arranges the two logs is liable because it is a complete service.",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita says whoever won the removal of the ashes wins the arranging of the two logs. The Gemara reads Rava as asking why there is no lottery for it by itself.",
+     "claims": [
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The two logs were arranged with no lottery at all.",
+     "claims": [
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara rejects it: the Mishnah teaches the one that has no remedy and does not teach the one that has a remedy.",
+     "claims": [
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Mar Zutra's proof from the Mishnah stands.",
+     "claims": [
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].correction",
+     "class": "SEMANTIC",
+     "value": "He gives a different wording of the exchange: 'Has the whole face of the east lit up as far as Hebron?' and the answer 'Yes', instead of 'barkai'.",
+     "claims": [
+      {
+       "claim": "Matya ben Shmuel: has the east lit up to Hebron, and he says yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "מתיא בן שמואל אומר האיר פני כל המזרח עד שבחברון והוא אומר הן"
+       }
+      },
+      {
+       "claim": "the one who sees says barkai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם הגיע הרואה אומר ברקאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[3].misconception",
+     "class": "SEMANTIC",
+     "value": "Matya ben Shmuel disputes whether the priests went out to look.",
+     "claims": [
+      {
+       "claim": "Matya ben Shmuel: has the east lit up to Hebron, and he says yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "מתיא בן שמואל אומר האיר פני כל המזרח עד שבחברון והוא אומר הן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: The misconception is a strawman, since nothing on the page suggests Matya ben Shmuel disputes whether the priests went out to look.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Agreed: nothing on the page suggests Matya ben Shmuel disputes going out to look; a strawman misconception. Logged."
+     }
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 27b: in a second version ('some say'), Rabbi Zeira objected: is there a service that is followed by another service and is invalid for a non-priest? This amud opens inside that version.",
+     "claims": [
+      {
+       "claim": "on 27b, second version: Rabbi Zeira objected",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "וא\"ד מתקיף לה רבי זירא וכי יש לך"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "is there a service followed by another and invalid for a non-priest",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עבודה שיש אחריה עבודה ופסולה בזר"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Rabbi Asi in the name of Rabbi Yochanan: since it is a complete service. Rava does not rule this; he objects to it.",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      },
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Who rules that a non-priest who arranged the two logs is liable, and what reason is given?",
+     "claims": [
+      {
+       "claim": "Rabbi Asi in the name of Rabbi Yochanan: non-priest who arranged the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ר אסי א\"ר יוחנן זר שסידר שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "he is liable since it is a complete service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חייב הואיל ועבודה תמה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Whoever won the removal of the ashes wins the arranging of the two logs. So Rava meant they should hold a lottery for it by itself; the Gemara answers 'as we said'.",
+     "claims": [
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      },
+      {
+       "claim": "Rava means a lottery for it by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ה\"ק יפייסו לה בפני עצמה"
+       }
+      },
+      {
+       "claim": "answered 'as we said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כדאמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Rava objects that the two logs should then require a lottery. What baraita does the Gemara cite, and how does it then read Rava?",
+     "claims": [
+      {
+       "claim": "Rava objects: it should then require a lottery",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מתקיף לה רבא אלא מעתה תבעי פייס"
+       }
+      },
+      {
+       "claim": "baraita: winner of the ashes wins the two logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "והתניא מי שזכה בתרומת הדשן יזכה בסידור שני גזירי עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "The Mishnah asks whether the time of slaughter has come and does not mention the time of arranging the logs. Rejected: the Mishnah teaches the one that has no remedy, not the one that has a remedy.",
+     "claims": [
+      {
+       "claim": "Mishnah: go see if the time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the time of arranging the logs is not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואילו זמן סידור גזירי עצים לא קתני"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What did Mar Zutra (or Rav Ashi) bring from the Mishnah, and why did the Gemara reject it?",
+     "claims": [
+      {
+       "claim": "Mar Zutra, or some say Rav Ashi: we too learned it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אמר מר זוטרא ואיתימא רב אשי אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "rejected: it teaches what has no remedy, not what has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הך דלית לה תקנתא קתני הך דאית לה תקנתא לא קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "Once the light of the moon rose, they thought the east had lit up, slaughtered the daily offering, and took it out to the place of burning.",
+     "claims": [
+      {
+       "claim": "why needed: once moonlight rose and they thought the east lit up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ולמה הוצרכו לכך שפעם אחת עלה מאור הלבנה ודימו שהאיר מזרח"
+       }
+      },
+      {
+       "claim": "they slaughtered the daily offering and took it to burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושחטו את התמיד והוציאוהו לבית השריפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "According to the Mishnah, why did they need to send someone out to see whether the time of slaughter had come?",
+     "claims": [
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "why needed: once moonlight rose and they thought the east lit up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ולמה הוצרכו לכך שפעם אחת עלה מאור הלבנה ודימו שהאיר מזרח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[4].answer",
+     "class": "SEMANTIC",
+     "value": "One who covers his feet requires immersion; one who urinates requires sanctification of hands and feet (Rashi: from the basin).",
+     "claims": [
+      {
+       "claim": "Temple rule: covering feet requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "זה הכלל היה במקדש כל המיסך את רגליו טעון טבילה"
+       }
+      },
+      {
+       "claim": "urinating requires sanctification of hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "וכל המטיל מים טעון קידוש ידים ורגלים"
+       }
+      },
+      {
+       "claim": "Rashi: sanctification from the basin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "קידוש ידים ורגלים. מן הכיור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[4].question",
+     "class": "SEMANTIC",
+     "value": "By the rule of the Temple in the Mishnah, what does one who covers his feet need, and what does one who urinates need?",
+     "claims": [
+      {
+       "claim": "Temple rule: covering feet requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "זה הכלל היה במקדש כל המיסך את רגליו טעון טבילה"
+       }
+      },
+      {
+       "claim": "urinating requires sanctification of hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "וכל המטיל מים טעון קידוש ידים ורגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's sequence: the appointed one sends priests out; the one who sees says 'barkai' (or, per Matya ben Shmuel, 'Has the whole east lit up as far as Hebron?' 'Yes'); then they take the High Priest down to the house of immersion",
+     "claims": [
+      {
+       "claim": "Mishnah: appointed one sends to see if time of slaughter has come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אמר להם הממונה צאו וראו אם הגיע זמן השחיטה"
+       }
+      },
+      {
+       "claim": "the one who sees says barkai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אם הגיע הרואה אומר ברקאי"
+       }
+      },
+      {
+       "claim": "Matya ben Shmuel: has the east lit up to Hebron, and he says yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "מתיא בן שמואל אומר האיר פני כל המזרח עד שבחברון והוא אומר הן"
+       }
+      },
+      {
+       "claim": "High Priest taken down to house of immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "הורידו כ\"ג לבית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Sequence fits because lines 24 to 31 give ordered steps from looking out to immersion."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The Temple rule: whoever covers his feet requires immersion; whoever urinates requires sanctification of hands and feet",
+     "claims": [
+      {
+       "claim": "Temple rule: covering feet requires immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "זה הכלל היה במקדש כל המיסך את רגליו טעון טבילה"
+       }
+      },
+      {
+       "claim": "urinating requires sanctification of hands and feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "וכל המטיל מים טעון קידוש ידים ורגלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits because lines 32 to 33 set immersion against sanctification of hands and feet."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "The moonlight mistake: the moon's light rose, they thought the east had lit up, slaughtered the daily offering, and took it out to the place of burning",
+     "claims": [
+      {
+       "claim": "why needed: once moonlight rose and they thought the east lit up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ולמה הוצרכו לכך שפעם אחת עלה מאור הלבנה ודימו שהאיר מזרח"
+       }
+      },
+      {
+       "claim": "they slaughtered the daily offering and took it to burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושחטו את התמיד והוציאוהו לבית השריפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Action fits because lines 28 to 30 describe acts done after the moonlight was mistaken for dawn."
+    }
+   ]
+  }
+ ]
+}
