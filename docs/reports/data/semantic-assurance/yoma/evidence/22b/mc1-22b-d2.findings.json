@@ -1,0 +1,610 @@
+{
+ "reviewId": "mc1-22b-d2",
+ "daf": "22b",
+ "pageReading": "Line 1: Rav Pappa's second possibility on the four amot, tequ. 2-6: Mishnah hatzbiu, tanna explains put out fingers for a count; counting Jews barred, R. Yitzchak, bezek. 7-9: Rav Ashi objects, bezek may be a town; proof from batla'im. 10-14: R. Elazar one negative, Rav Nachman bar Yitzchak two; 14-20 R. Shmuel bar Nachmani for R. Yonatan, contradiction of verses, two resolutions. 21-24: Rav Nehilai bar Idi for Shmuel, leader becomes wealthy. 25-30: Rabbi Mani, Saul strove over Amalek, voice, Doeg. 31-40: Rav Huna, Saul one sin David two, Agag, Uriah and the census, Bathsheba, leprosy, lashon hara, Mefivoshet. 41-43: Saul one year old, Rav Nachman bar Yitzchak. 44-46 Shmuel, no blemish, R. Yochanan. 47-49: Rav, Saul punished for waiving honor; R. Yochanan: any Torah scholar who... cut off at 50.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "R. Yehuda b. R. Yosi: the altar ramp was 32 amot long: 30 amot of rise, plus 1 amah for the lip of the altar, plus 1 amah for the altar body.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "או דילמא בר מאמה יסוד ואמה סובב תיקו"
+   },
+   "problem": "Line 1 is Rav Pappa's unresolved dilemma (tequ) about whether the four amot are counted without the base and ledge. No R. Yehuda b. R. Yosi, no 32 amot, no ruling.",
+   "fix": "Rav Pappa's second possibility is left unresolved (tequ); no ramp ruling."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling",
+   "quote": "The altar ramp measured 32 amot in total: 30 amot of rise, 1 amah for the ledge, and 1 amah for the altar body.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "או דילמא בר מאמה יסוד ואמה סובב תיקו"
+   },
+   "problem": "The resolution states a decided measurement; the Hebrew ends in tequ, undecided.",
+   "fix": "State that the question stays unresolved."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "The third lottery was exclusively for priests who had never performed the incense service before.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "הוציאו אצבעותיכם למנין"
+   },
+   "problem": "Lines 3-6 teach that hatzbiu means put out your fingers for a count, and Rabbi Yitzchak's ban on counting Jews. Nothing about an incense lottery or first-timers.",
+   "fix": "Rewrite: a tanna explains hatzbiu as extend fingers for a count; the Gemara asks why not count directly."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "The incense was said never to have left its performer poor.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "לא ימד ולא יספר"
+   },
+   "problem": "Lines 14-20 are the contradiction between the verses, and the resolutions (will of God, hand of man or heaven). Nothing about incense or wealth.",
+   "fix": "Rewrite as the contradiction between 'like the sand of the sea' and 'cannot be measured or counted'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "The second lottery assigned 13 positions for the main morning service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "מתקיף לה רב אשי ממאי דהאי בזק"
+   },
+   "problem": "Line 7 is Rav Ashi's objection that bezek may be a town name, answered from Telaim. No 13 positions.",
+   "fix": "Rewrite as Rav Ashi's objection and the proof from 'bat'la'im'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "The chief officer named a large number; counting began from a designated starting priest; whoever's count reached the named number performed the service.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "כיון שנתמנה אדם פרנס"
+   },
+   "problem": "Lines 21-24 are Rav Nehilai bar Idi citing Shmuel: a man appointed community leader becomes wealthy. Nothing about a named number or count.",
+   "fix": "Rewrite as Shmuel's statement about leaders becoming wealthy, derived from the two verses, and the rejection of the 'perhaps from them' objection."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Mishna: there were four lotteries daily.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "הממונה אומר להם"
+   },
+   "problem": "This page's Mishnah line 2 is only: if both were equal the appointed priest says hatzbiu. No four lotteries are listed here.",
+   "fix": "Say what line 2 says."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "burning the incense was believed to bring lasting blessing and prosperity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "כיון שנתמנה אדם פרנס"
+   },
+   "problem": "Incense wealth is not on the page; the wealth statement is about a communal leader (Shmuel).",
+   "fix": "Remove the incense claim."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "Saul was chosen because he was humble: 'am I not from Benjamin, the smallest tribe, and from the least of families?' His humility made him worthy.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "לשאול לך והכית את"
+   },
+   "problem": "Lines 25-29 are Rabbi Mani: Saul strove with God over Amalek, arguing from the eglah arufa. Nothing about being chosen for humility.",
+   "fix": "Rewrite as Rabbi Mani's reading of 'vayarev banachal' and Saul's argument about the lives of Amalek."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "David's sin (adultery, murder by proxy) was private. His repentance was genuine and immediate.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ששה חדשים נצטרע דוד"
+   },
+   "problem": "The Gemara says David was punished in his body (six months of leprosy, Sanhedrin withdrew, Shechina left). Not private, not a matter of immediate repentance.",
+   "fix": "Describe the Gemara's answer that David was punished in his body."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "A talmid chacham who is insulted should not ignore it - he should avenge like a snake (quietly, without forgetting).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ששה חדשים נצטרע דוד"
+   },
+   "problem": "Lines 25-40 do not discuss avenging like a snake; that phrase begins only at line 49 (cut off) and continues on the next amud.",
+   "fix": "Remove the snake principle from this topic."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "Saul told Samuel 'I have sinned,' then added 'now honor me before the elders,'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שאול באחת ועלתה לו דוד בשתים ולא עלתה לו"
+   },
+   "problem": "The topic's lines compare Saul's one sin with David's two (Rav Huna) and do not mention confessions, Samuel or Nathan. The whole thesis (genuine vs incomplete repentance) is not on the page.",
+   "fix": "Rebuild the topic around Rav Huna's statement and the answers about David's sins."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ששה חדשים נצטרע דוד"
+   },
+   "problem": "Later halakhic ruling not on the page.",
+   "fix": "Delete."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "Saul publicly disobeyed a public divine command (destroy Amalek) in a way that all Israel could see. This required a public divine repudiation. Private repentance cannot undo public divine commands.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "דוד בשתים מאי נינהו דאוריה ודהסתה"
+   },
+   "problem": "l34 asks what David's two sins were (Uriah, and the incitement to count Israel). Nothing about public repudiation.",
+   "fix": "Rewrite as the question about David's two sins."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "Saul massacred the priests of Nov after Doeg told him David had received help there. Later, David tells Evyatar: 'I knew Doeg would inform; I caused the deaths of your father's house.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "בן שנה שאול במלכו"
+   },
+   "problem": "Line 41 is Rav Huna on 'Saul was one year old': like a one-year-old who had never tasted sin. No Nov, no Evyatar.",
+   "fix": "Rewrite as Rav Huna's reading."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "The priests of Nov were killed on Saul's order based on Doeg's false testimony.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מתקיף לה רב נחמן בר יצחק"
+   },
+   "problem": "Line 42 is Rav Nachman bar Yitzchak's objection (filthy one-year-old) and the bad dream and his apology to Saul's bones.",
+   "fix": "Rewrite as that objection and dream."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "When Absalom revolted, David did not immediately mobilize the military against him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אין מעמידין פרנס על הציבור"
+   },
+   "problem": "Lines 44-46 are Shmuel's explanation of why Saul's kingship did not continue (no flaw), with R. Yochanan's basket of creeping things. No Absalom.",
+   "fix": "Rewrite as Shmuel and R. Yochanan."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "David's response to Absalom's rebellion reveals the limits of his authority",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מפני מה נענש שאול מפני שמחל על"
+   },
+   "problem": "Lines 47-49 are Rav's explanation that Saul was punished for waiving his honor.",
+   "fix": "Rewrite accordingly."
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "P1 continuation stated",
+   "quote": "preparing to return to the main topic of Temple lottery procedures.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "כל תלמיד חכם"
+   },
+   "problem": "The page ends mid-sentence: 'Any Torah scholar who...' It does not say the Gemara wraps up or returns to anything.",
+   "fix": "Say the citation is cut off at the foot of the amud."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "David could not bring himself to order military force against his own son.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מפני מה נענש שאול מפני שמחל על"
+   },
+   "problem": "Nothing about Absalom on lines 41-49.",
+   "fix": "Replace with a question on Saul's waiving of honor."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 not on the page",
+   "quote": "Fourth: the narrative continues with the dispute between Saul and David over the size of their guilt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "בן שנה שאול במלכו"
+   },
+   "problem": "The page has no dispute between Saul and David; also line 1 is an unresolved dilemma, not a '30/32/28' ramp calculation.",
+   "fix": "Rewrite the summary from the page."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Torah scholar; must avenge like a snake when publicly shamed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "כל תלמיד חכם"
+   },
+   "problem": "Only 'any Torah scholar who' appears, cut off.",
+   "fix": "Torah scholar (term)."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "glossary[5].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "David's son who revolted; David could not fight him militarily.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ילד אמנון תמר ואבשלום"
+   },
+   "problem": "Absalom appears only in a list of David's fourfold punishment.",
+   "fix": "Absalom: David's son; one of the four penalties for the Bathsheba incident."
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi opposite/exchanged",
+   "quote": "This one, he was punished for it - it is measure for measure,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ויפקדם בטלאים"
+   },
+   "problem": "English of rashi[19] shown at rashi[4]; the Hebrew explains 'vayifkedem batla'im': he told each to take a lamb.",
+   "fix": "He numbered them with lambs - he commanded each one to take a lamb from the flock of"
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi exchanged",
+   "quote": "and they counted the shards. And he numbered them with lambs - he commanded each one to take a lamb from the flock of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "מדה במדה הוא"
+   },
+   "problem": "English of rashi[4] shown at rashi[19]; Hebrew says 'this one, he was punished: measure for measure'.",
+   "fix": "This one, he was punished for it - it is measure for measure,"
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi exchanged",
+   "quote": "regarding Mefivoshet, from the mouth of Ziva.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "למנות את ישראל בסוף ימיו"
+   },
+   "problem": "English belongs to rashi[18]; Hebrew says he was incited to count Israel at the end of his days.",
+   "fix": "to number Israel at the end of his days, which caused"
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi exchanged",
+   "quote": "to number Israel at the end of his days, which caused",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "על מפיבושת מפי ציבא"
+   },
+   "problem": "English belongs to rashi[15]; Hebrew is about slander against Mefivoshet from Ziva.",
+   "fix": "Slander - regarding Mefivoshet, from the mouth of Ziva."
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi exchanged",
+   "quote": "the Ammonite came up - and the upshot of the matter was that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ניטל ממנו מלכות"
+   },
+   "problem": "English belongs to rashi[31]; Hebrew says the kingdom was taken from him, 'because from the beginning of'.",
+   "fix": "the kingdom was taken from him. Because - since from the beginning of"
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi exchanged",
+   "quote": "the kingdom was taken from him. Because - since from the beginning of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ומסקנא דמילתא שאמרו"
+   },
+   "problem": "English belongs to rashi[28]; Hebrew is 'the Ammonite. And the upshot of the matter that they said'.",
+   "fix": "the Ammonite came up - and the upshot of the matter was that"
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added wrong",
+   "quote": "and they came to Telaim, and the lambs were counted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ובאו למרחב ונמנו הטלאים"
+   },
+   "problem": "למרחב means to an open place; Telaim as a place name is not in Rashi.",
+   "fix": "and they came to an open space and the lambs were counted.",
+   "doubt": true
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 split",
+   "quote": "for their heads. With Bezek",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ונימנינהו לדידהו. לגלגלותם"
+   },
+   "problem": "The words for their heads translate rashi 2's last Hebrew word but are printed at rashi 3.",
+   "fix": "Move to rashi 2."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether the many unused write-up fields (tags, visualizableElements, other quiz seeds) have further errors beyond those filed: the topics are largely unrelated to the Hebrew."
+ ]
+}
