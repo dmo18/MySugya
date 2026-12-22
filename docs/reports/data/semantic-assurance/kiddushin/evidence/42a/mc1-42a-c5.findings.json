@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-42a-c5",
+ "daf": "42a",
+ "pageReading": "Lines 1-5: the end of a statement begun on the previous amud (the shown English names Rabbi Yonatan): from 'the whole assembly shall slaughter it', though only one slaughters, all Israel fulfil their obligation with one pesach. The Gemara asks his source for agency in offerings. 5-6: from that verse; rejected, since the slaughterer is a partner. 6-11: from 'they shall take, each man, a lamb for a father's house'; there too he is a partner; if so why two verses, so apply it to one with no share. 11-13: it is needed for Rabbi Yitzchak (a man acquires, a minor does not); that comes from 'each man according to his eating'. 13-15: that verse is needed for slaughtering for an individual; he holds one does not. 16-20: Rav Giddel in Rav's name learns agency from 'one prince'; rejected, minors have no agency. 20-26: rather as Rava bar Rav Huna, from Rav Giddel, from Rav: acting for a person's benefit in his absence; rejected, there is disadvantage too, hill and valley. 27-32: rather Rava bar Rav Huna's other report: the court appoints a steward for orphans, to their disadvantage in order to benefit. 32-37: Rav Nachman in Shmuel's name: grown orphans can protest; Rav Nachman himself: they cannot, or what is the court's power worth. 37-41: does he hold that? In the mishna on the judges' appraisal (off by a sixth) the sale is void; Rabban Shimon ben Gamliel says valid, using that reason; and Rav Huna bar Chinnana reports that Rav Nachman rules like the Sages. 41: not difficult; the explanation is not on this amud. 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The amud opens with the Mishnah that the whole assembly of Israel shall slaughter the korban pesach.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שנא' ושחטו אותו כל קהל עדת ישראל"
+   },
+   "problem": "The words are a verse (Exodus 12:6), introduced by 'as it is stated', not a Mishnah. The same field then calls it 'the verse'.",
+   "fix": "The amud opens with the verse that the whole assembly of Israel shall slaughter the korban pesach."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why have three verses? ... If so, why are three verses needed? ... there are three verses with the words \"a man\" in play",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "א\"כ תרי קראי למה לי"
+   },
+   "problem": "The Gemara asks why two verses are needed. The learningBlocker also says three verses with 'a man' but lists only two (Exodus 12:3 and 12:4), which is all the page has.",
+   "fix": "Why have two verses? / If so, why are two verses needed? / there are two verses with the words \"a man\" in play"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A verse that is not needed for the case it describes can be applied to a case it does not describe.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך"
+   },
+   "problem": "The page states no halachic ruling here. This is a step of derivation within one view, presented as a ruling that the halacha follows.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שבית דין מעמידין להם אפוטרופוס לחוב ולזכות"
+   },
+   "problem": "The page gives the teaching and its verse. It says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Huna bar Rava, citing Rav Giddel in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "דרבא בר רב הונא דאמר רבא בר רב הונא אמר רב גידל אמר רב"
+   },
+   "problem": "The speaker is Rava bar Rav Huna (lines 20-21 and again 27-28); the name is reversed. The step's own source note has the correct name.",
+   "fix": "Rava bar Rav Huna, citing Rav Giddel in Rav's name"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "if they are found exempt in the judgment, what was done is done",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ואם יתחייבו בדין מה שעשו עשו"
+   },
+   "problem": "Rashi says if they are found liable. That is the disadvantage that stands; 'exempt' reverses it.",
+   "fix": "if they are found liable in the judgment, what was done is done"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "א\"ר נחמן אמר שמואל יתומים שבאו לחלוק"
+   },
+   "problem": "This is Shmuel's ruling reported by Rav Nachman, not a mishna. The step's label and the topic's summary say it is Shmuel's.",
+   "fix": "Rav Nachman, in the name of Shmuel"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "is not dispensable; only the sprinkling of the blood is.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דקסבר אכילת פסחים לא מעכבא אלא זריקת דם לחודא"
+   },
+   "problem": "לא מעכבא means that eating is not essential; only the sprinkling of the blood is. 'Not dispensable' says that eating is essential and the sprinkling is dispensable, the reverse, and undoes the reason why one offering suffices without an olive-bulk for each.",
+   "fix": "is not indispensable; only the sprinkling of the blood is."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"But there were also minors\" - among those who inherited the land;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ולעולם משום דאית ליה שותפות"
+   },
+   "problem": "The English belongs to Rashi 17. This line says that in truth it is because he has partnership.",
+   "fix": "and in truth [he takes for them] because he has partnership"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and in truth [he takes for them] because he has partnership",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "והא הוו נמי קטנים בנוחלי הארץ"
+   },
+   "problem": "The English belongs to Rashi 6. This line says there were also minors among those who inherited the land.",
+   "fix": "\"But there were also minors\" - among those who inherited the land;"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "why should we appoint a steward for this?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אפי' חובה הבאה מחמת זכות רשאין"
+   },
+   "problem": "The English belongs to Rashi 36. This line says that the court may do even a disadvantage that comes because of a benefit.",
+   "fix": "the court is permitted to do even a disadvantage that comes because of a benefit,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the court is permitted to do even a disadvantage that comes because of a benefit,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "מה לנו להעמיד אפוטרופוס לכך"
+   },
+   "problem": "The English belongs to Rashi 30. This line asks why we should appoint a steward for this.",
+   "fix": "why should we appoint a steward for this?"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].quizSeeds[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "36",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "דא\"כ מה כח בית דין יפה"
+   },
+   "problem": "The question asks for the reason, which stands on line 37; the link gives line 36, inside the same segment.",
+   "fix": "Point to line 37 if the checker allows it (the line is shared with the next segment)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 373,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The previous amud (41b): the packet holds no context lines for it, so the background item and the speaker label 'Rabbi Yonatan (continued from 41b)' were checked only against the shown English.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

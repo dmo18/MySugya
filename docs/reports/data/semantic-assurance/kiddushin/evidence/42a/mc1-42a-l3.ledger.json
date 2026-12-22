@@ -1,0 +1,5906 @@
+{
+ "module": "kiddushin",
+ "daf": "42a",
+ "candidateFingerprint": "2d8c549e23449340b7b8e6c6d6020ae776078d974701618711eb2086cb54682e",
+ "topics": [
+  {
+   "sugyaId": "kiddushin-042a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 15
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "All eleven steps re-read against lines 1 to 15; none keeps a claim the Hebrew refutes."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Step speakers: the opening is given to Rabbi Yonatan as continued (P15), the anonymous moves to the Gemara, and Rabbi Yitzchak only to the law of line 12."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The step-01 label and the background item both name Rabbi Yonatan; other fields say 'this view' and do not conflict."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, aha moment, anchor, quiz and misconception all end on the second verse, as lines 6 to 15 do."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution rests on 'he holds like' in lines 14 to 15, where the objections to the verse stop."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Lines 1 to 15 end inside the amud and no field of this topic uses 42b."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Partnership, the two verses, the minor and the individual were each found in lines 5 to 15; only the name Rabbi Yonatan rests on 41b, marked as continued."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz on the partner (line 6) and on 'according to his eating' (line 13) both match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, which suits a search for a verse."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's first two sentences match lines 1 to 11."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Core tension, core move and blocker were compared with the partner argument and the two 'a man' verses."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception takes the first verse as the source; the correction gives the partner reason of line 6."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The link to the princes topic says it goes on seeking a verse for agency, true of lines 16 to 19."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The picture of a partner beside an agent with no share matches lines 6 and 11."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz links were checked line by line; the step-02 question starts at the end of line 4 as linked."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links fall in lines 1 to 15, inside the topic's range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Agency: one person acting for another, so that a person's agent is like himself.",
+     "claims": [
+      {
+       "claim": "agent acts for another (term named)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים"
+       }
+      },
+      {
+       "claim": "a person's agent is like himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ששלוחו של אדם כמותו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "שליחות",
+     "claims": [
+      {
+       "claim": "Hebrew headword: agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "תיפוק ליה שליחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "shelichut",
+     "claims": [
+      {
+       "claim": "shelichut transliterates the word asked about",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "דהא שליחות הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Acting for a person's benefit when he is not present.",
+     "claims": [
+      {
+       "claim": "one may act for a person's benefit when he is not present",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שזכין לאדם שלא בפניו"
+       }
+      },
+      {
+       "claim": "Rashi ties the rule to one who is not present",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "לזכין לאדם שלא בפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "זכין לאדם שלא בפניו",
+     "claims": [
+      {
+       "claim": "headword phrase, printed with a prefixed shin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שזכין לאדם שלא בפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "zachin le'adam shelo befanav",
+     "claims": [
+      {
+       "claim": "zachin le'adam shelo befanav follows the pointed words",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042a-l20",
+        "quote": "שֶׁזָּכִין לְאָדָם שֶׁלֹּא בְּפָנָיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A steward whom the court appoints for orphans.",
+     "claims": [
+      {
+       "claim": "the court appoints a steward for orphans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         30
+        ],
+        "quote": "ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס"
+       }
+      },
+      {
+       "claim": "same office in Shmuel's ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "בית דין מעמידים להם אפוטרופוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "אפוטרופוס",
+     "claims": [
+      {
+       "claim": "headword: steward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אפוטרופוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "apotropos",
+     "claims": [
+      {
+       "claim": "apotropos follows the pointed word",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042a-l27",
+        "quote": "אַפּוֹטְרוֹפּוֹס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The judges' appraisal. Rashi: they appraised a borrower's property for a lender when the borrower was absent, or without the borrower's consent.",
+     "claims": [
+      {
+       "claim": "the judges' appraisal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שום הדיינים"
+       }
+      },
+      {
+       "claim": "Rashi: they appraised a borrower's property for a lender",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "ששמו נכסי לוה למלוה"
+       }
+      },
+      {
+       "claim": "Rashi: when the borrower was absent, or without his consent",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         46
+        ],
+        "quote": "שלא בפני לוה או שלא מדעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "שום הדיינים",
+     "claims": [
+      {
+       "claim": "headword as cited from the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "והתנן שום הדיינים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "shum hadayanim",
+     "claims": [
+      {
+       "claim": "shum hadayanim follows the pointed words",
+       "hebrew": {
+        "src": "s",
+        "lines": "kiddushin-042a-l37",
+        "quote": "שׁוּם הַדַּיָּינִים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens in the middle of a teaching that all Israel can fulfill their obligation with one korban pesach, and asks where the one who teaches this finds agency for offerings. After a verse about a partner is set aside, a second verse is applied to an agent who has no share. Rav Giddel's teachings in Rav's name on \"one prince from each tribe\" follow: the Gemara tests whether the verse teaches agency, acting for a person's benefit in his absence, or a court steward who may act for orphans even to their disadvantage in order to benefit them. Shmuel and Rav Nachman then differ on whether orphans who grow up can protest the court's division, and Rav Nachman's reasoning is set against his ruling on the judges' appraisal. The Gemara says this is not difficult, and the explanation follows on the next amud.",
+     "claims": [
+      {
+       "claim": "all Israel fulfill their obligation with one korban pesach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שכל ישראל יוצאים בפסח אחד"
+       }
+      },
+      {
+       "claim": "the amud opens mid-teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בפסח אחד שנא' ושחטו אותו"
+       }
+      },
+      {
+       "claim": "asks where this teacher finds agency for offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה"
+       }
+      },
+      {
+       "claim": "the verse about a partner is set aside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ודילמא שאני התם דאית ליה שותפות בגוייהו"
+       }
+      },
+      {
+       "claim": "a second verse is applied where the agent has no share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך"
+       }
+      },
+      {
+       "claim": "Rav Giddel in Rav's name on agency from 'one prince'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה"
+       }
+      },
+      {
+       "claim": "tested: benefit in a person's absence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מנין שזכין לאדם שלא בפניו שנאמר ונשיא אחד"
+       }
+      },
+      {
+       "claim": "tested: court steward, to disadvantage in order to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         31
+        ],
+        "quote": "שבית דין מעמידין להם אפוטרופוס לחוב ולזכות לחוב אמאי אלא לחוב ע\"מ לזכות"
+       }
+      },
+      {
+       "claim": "Shmuel: grown orphans can protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואם הגדילו יכולים למחות"
+       }
+      },
+      {
+       "claim": "Rav Nachman: they cannot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אם הגדילו אינם יכולים למחות"
+       }
+      },
+      {
+       "claim": "his reasoning is questioned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה"
+       }
+      },
+      {
+       "claim": "his ruling on the judges' appraisal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רב נחמן הלכה כדברי חכמים"
+       }
+      },
+      {
+       "claim": "not difficult; the explanation is still to come",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "לא קשיא הא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The opening-line claims were checked against the page only; no 41b text is in the packet.",
+     "defect": "S3: The last sentence says that the explanation follows on the next amud; the page's 'not difficult' and the catchword signal that kind of continuation, but this names it rather than only saying that the text continues (P13).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "P13: \"the explanation follows\" names only the kind of move that לא קשיא and the catchword show. Logged as minor, as in the previous version."
+     }
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "One offering for all Israel",
+     "claims": [
+      {
+       "claim": "one offering serves all Israel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שכל ישראל יוצאים בפסח אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "All Israel, one offering",
+     "claims": [
+      {
+       "claim": "ref line 1: the opening words name one offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בפסח אחד"
+       }
+      },
+      {
+       "claim": "the conclusion about all Israel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מכאן שכל ישראל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yonatan (continued from 41b)",
+     "claims": [
+      {
+       "claim": "the opening words are the tail of an unfinished statement by the teacher being discussed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בפסח אחד שנא' ושחטו אותו"
+       }
+      },
+      {
+       "claim": "the Gemara then asks about 'his' source, so one named sage is speaking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מנא ליה מיניה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The name Rabbi Yonatan does not stand in this amud's Hebrew and the packet has no 41b lines to quote (previousAmudLines is empty), so the ledger supports only that a named sage's statement continues here. The label follows P15 and agrees with the English shown on l01 and l13."
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "\"The whole assembly of the congregation of Israel shall slaughter it in the afternoon\": does the whole assembly slaughter? Only one person does. From here it is learned that all Israel can fulfill their obligation with one korban pesach.",
+     "claims": [
+      {
+       "claim": "verse: the whole assembly shall slaughter it in the afternoon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושחטו אותו כל קהל עדת ישראל בין הערבים"
+       }
+      },
+      {
+       "claim": "does the whole assembly slaughter? only one does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וכי כל הקהל כולם שוחטים והלא אינו שוחט אלא אחד"
+       }
+      },
+      {
+       "claim": "from here all Israel fulfill with one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מכאן שכל ישראל יוצאים בפסח אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines quote a verse, reject its literal sense and draw a law from it with 'from here', which is a derivation."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "What is his source for agency in offerings?",
+     "claims": [
+      {
+       "claim": "what is his source for agency in offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Agency for offerings: from where?",
+     "claims": [
+      {
+       "claim": "question begins at the end of line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question about the sage in the third person",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בקדשים מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "If the verse teaches about one offering for all, from where does he know that there is agency for offerings?",
+     "claims": [
+      {
+       "claim": "the verse is already used for one offering for all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יוצאים בפסח אחד"
+       }
+      },
+      {
+       "claim": "so where is agency for offerings from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words 'from where does he have it' ask for a source without attacking a statement, so 'question' fits."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "From the same verse",
+     "claims": [
+      {
+       "claim": "from it, that same verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מנא ליה מיניה"
+       }
+      },
+      {
+       "claim": "Rashi: from the verse itself",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מן המקרא עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "From it",
+     "claims": [
+      {
+       "claim": "one-word reply 'from it' on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מיניה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed reply to the Gemara's own question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מנא ליה מיניה ודילמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "He learns it from that verse itself. Rashi explains: in any case, one of them slaughters as the agent of the others.",
+     "claims": [
+      {
+       "claim": "he learns it from that verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מיניה"
+       }
+      },
+      {
+       "claim": "Rashi: in any case one of them slaughters as the others' agent",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דמכל מקום אחד מהן שוחטו בשליחותם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The reply 'from it' offers a source that the very next word, 'perhaps', knocks away, so it is a proposal."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "A partner is different",
+     "claims": [
+      {
+       "claim": "it is different there because of partnership",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שאני התם דאית ליה שותפות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "He has partnership",
+     "claims": [
+      {
+       "claim": "partnership stands on line 6",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאית ליה שותפות בגוייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed 'but perhaps' of the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ודילמא שאני התם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Perhaps it is different there, because the one who slaughters has a share together with them.",
+     "claims": [
+      {
+       "claim": "perhaps it is different there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ודילמא שאני התם"
+       }
+      },
+      {
+       "claim": "he has a share together with them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאית ליה שותפות בגוייהו"
+       }
+      },
+      {
+       "claim": "Rashi: it belongs to the whole assembly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דהא של כל הקהל הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Perhaps it is different there' defeats the first verse as proof, and the Gemara moves on with 'rather', so it is a rejection."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "A second verse",
+     "claims": [
+      {
+       "claim": "rather from here: another verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אלא מהכא ויקחו להם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Each man, a lamb\"",
+     "claims": [
+      {
+       "claim": "each man, a lamb",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ויקחו להם איש שה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed replacement source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אלא מהכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Rather, he learns it from \"they shall take for themselves, each man, a lamb for a father's house, a lamb for a household\".",
+     "claims": [
+      {
+       "claim": "rather, from here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אלא מהכא"
+       }
+      },
+      {
+       "claim": "each man a lamb for a father's house, a lamb for a household",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ויקחו להם איש שה לבית אבות שה לבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Rather, from here' puts forward a replacement verse that is tested in the lines after it, so it is a proposal."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "He is a partner there too",
+     "claims": [
+      {
+       "claim": "there too he has a share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "התם נמי דאית ליה שותפות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Partnership there too",
+     "claims": [
+      {
+       "claim": "'there too' stands on line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ודילמא התם נמי דאית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed 'perhaps there too'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ודילמא התם נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "Perhaps there too it is because he has a share together with them.",
+     "claims": [
+      {
+       "claim": "perhaps there too, because of a share with them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ודילמא התם נמי דאית ליה שותפות בגוייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The same partnership doubt is raised against the second verse, and here it gets a reply, so 'objection' fits."
+    },
+    {
+     "path": "argumentFlow[step-07].label",
+     "class": "SEMANTIC",
+     "value": "Why have two verses?",
+     "claims": [
+      {
+       "claim": "why do I need two verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "תרי קראי למה לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Apply it where he has no share",
+     "claims": [
+      {
+       "claim": "apply it where it does not belong",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תניהו ענין להיכא דלא שייך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed reply 'if so'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "א\"כ תרי קראי למה לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].text",
+     "class": "SEMANTIC",
+     "value": "If so, why are two verses needed? If the second is not relevant to a case where he has a share, apply it to a case where he does not.",
+     "claims": [
+      {
+       "claim": "if so, why two verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "א\"כ תרי קראי למה לי"
+       }
+      },
+      {
+       "claim": "not relevant where he has a share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אם אינו ענין להיכא דשייך"
+       }
+      },
+      {
+       "claim": "apply it where he does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תניהו ענין להיכא דלא שייך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The spare-verse argument replies to the doubt that the second verse also speaks of a partner, so it is an answer."
+    },
+    {
+     "path": "argumentFlow[step-08].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yitzchak needs the verse",
+     "claims": [
+      {
+       "claim": "this is needed for Rabbi Yitzchak's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "האי מיבעי ליה לכדרבי יצחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yitzchak: a man, not a minor",
+     "claims": [
+      {
+       "claim": "a man acquires and not a minor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איש זוכה ולא הקטן זוכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara raises it, using Rabbi Yitzchak's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "האי מיבעי ליה לכדרבי יצחק דא\"ר יצחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].text",
+     "class": "SEMANTIC",
+     "value": "The verse is needed for Rabbi Yitzchak's teaching: \"a man\" can acquire, and a minor cannot acquire. Rashi explains that a minor has no power to take the animal on behalf of others so that they acquire it through him.",
+     "claims": [
+      {
+       "claim": "the verse is needed for Rabbi Yitzchak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "האי מיבעי ליה לכדרבי יצחק"
+       }
+      },
+      {
+       "claim": "a man acquires, a minor does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איש זוכה ולא הקטן זוכה"
+       }
+      },
+      {
+       "claim": "Rashi: a minor has no power to take for others so that they acquire through him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         10
+        ],
+        "quote": "למעוטי קטן שאין לו כח ליקח בשביל אחרים להיותו זוכה להן במקחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'This is needed for' claims the spare verse is already in use, which attacks the derivation, so it is an objection."
+    },
+    {
+     "path": "argumentFlow[step-09].label",
+     "class": "SEMANTIC",
+     "value": "That comes from another verse",
+     "claims": [
+      {
+       "claim": "that is derived from another verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ההוא מאיש לפי אכלו נפקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"According to his eating\"",
+     "claims": [
+      {
+       "claim": "according to his eating",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאיש לפי אכלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed reply 'that one is derived'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ההוא מאיש לפי אכלו נפקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yitzchak's teaching is derived from \"each man according to his eating\".",
+     "claims": [
+      {
+       "claim": "Rabbi Yitzchak's law comes from 'each man according to his eating'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ההוא מאיש לפי אכלו נפקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It frees the second verse by giving Rabbi Yitzchak's law a different source, which answers the objection."
+    },
+    {
+     "path": "argumentFlow[step-10].label",
+     "class": "SEMANTIC",
+     "value": "That verse is also needed",
+     "claims": [
+      {
+       "claim": "and still it is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ואכתי מיבעי ליה"
+       }
+      },
+      {
+       "claim": "Rashi: the verse needed is 'each man according to his eating'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואכתי מיבעי ליה. איש לפי אכלו תכוסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-10].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Slaughtering for an individual",
+     "claims": [
+      {
+       "claim": "slaughtering for an individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דשוחטין את הפסח על היחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-10].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed 'and still' of the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ואכתי מיבעי ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-10].text",
+     "class": "SEMANTIC",
+     "value": "It is still needed to teach that one may slaughter the korban pesach for an individual.",
+     "claims": [
+      {
+       "claim": "still needed to teach slaughter for an individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ואכתי מיבעי ליה דשוחטין את הפסח על היחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-10].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'And still it is needed' says that the replacement verse is taken too, so the difficulty returns as an objection."
+    },
+    {
+     "path": "argumentFlow[step-11].label",
+     "class": "SEMANTIC",
+     "value": "He holds that one does not",
+     "claims": [
+      {
+       "claim": "he holds like the one who says one does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "סבר לה כמ\"ד אין שוחטין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-11].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "One does not slaughter for an individual",
+     "claims": [
+      {
+       "claim": "one does not slaughter for an individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אין שוחטין את הפסח על היחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-11].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara states what the sage holds",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "סבר לה כמ\"ד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-11].text",
+     "class": "SEMANTIC",
+     "value": "He holds like the one who says that one does not slaughter the korban pesach for an individual.",
+     "claims": [
+      {
+       "claim": "he holds like that view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "סבר לה כמ\"ד"
+       }
+      },
+      {
+       "claim": "the view: not for an individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אין שוחטין את הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "Rashi: a real opinion, Rabbi Yehuda's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "רבי יהודה אמרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-11].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'He holds like the one who says' removes the last competing use of the verse and no further objection to it follows in this topic, so it is a resolution."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two verses, a spare-verse argument and three rounds over which verse is free must be tracked at once, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the one who slaughters also has a share in the offering, what does his act prove about an agent who has none?",
+     "claims": [
+      {
+       "claim": "the one who slaughters has a share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאית ליה שותפות בגוייהו"
+       }
+      },
+      {
+       "claim": "Rashi: a mere agent is not shown by it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אבל שליח בעלמא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Where does agency for offerings come from?",
+     "claims": [
+      {
+       "claim": "where is agency for offerings from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the verse that the whole assembly of Israel shall slaughter the korban pesach. Since only one person does the slaughtering, the verse is read as teaching that all Israel can fulfill their obligation with one offering. The Gemara asks where this view finds agency for offerings. The same verse will not do, because the one who slaughters is himself a partner. A second verse, \"a man, a lamb for a father's house\", also describes a partner, so it is not needed for that case and is applied to an agent who has no share. The Gemara then checks that this verse is not already used for something else.",
+     "claims": [
+      {
+       "claim": "opens with the verse of the whole assembly",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ושחטו אותו כל קהל עדת ישראל"
+       }
+      },
+      {
+       "claim": "only one person slaughters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "והלא אינו שוחט אלא אחד"
+       }
+      },
+      {
+       "claim": "all Israel fulfill with one offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלא מכאן שכל ישראל יוצאים בפסח אחד"
+       }
+      },
+      {
+       "claim": "where does this view find agency for offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה"
+       }
+      },
+      {
+       "claim": "the same verse fails because he is a partner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ודילמא שאני התם דאית ליה שותפות"
+       }
+      },
+      {
+       "claim": "second verse, a man, a lamb for a father's house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "איש שה לבית אבות"
+       }
+      },
+      {
+       "claim": "it too may describe a partner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "התם נמי דאית ליה שותפות"
+       }
+      },
+      {
+       "claim": "not needed there, applied to one with no share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך"
+       }
+      },
+      {
+       "claim": "checks whether the verse is used for something else",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "האי מיבעי ליה לכדרבי יצחק"
+       }
+      },
+      {
+       "claim": "a further check of the replacement verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ואכתי מיבעי ליה דשוחטין את הפסח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The words \"a man\" are claimed for three teachings here: agency, the rule that a man acquires and a minor does not, and slaughtering for an individual. The Gemara takes the second from another verse, and says about the third that this view does not hold it.",
+     "claims": [
+      {
+       "claim": "agency from 'each man a lamb'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אלא מהכא ויקחו להם איש שה"
+       }
+      },
+      {
+       "claim": "a man acquires and a minor does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "איש זוכה ולא הקטן זוכה"
+       }
+      },
+      {
+       "claim": "slaughter for an individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דשוחטין את הפסח על היחיד"
+       }
+      },
+      {
+       "claim": "the second is taken from another verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ההוא מאיש לפי אכלו נפקא"
+       }
+      },
+      {
+       "claim": "this view does not hold the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "סבר לה כמ\"ד אין שוחטין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "If the second verse only repeated the case of a partner, it would not be needed. The Gemara therefore applies it to the case where the one acting has no share.",
+     "claims": [
+      {
+       "claim": "a repeat of the partner case would not need two verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "תרי קראי למה לי"
+       }
+      },
+      {
+       "claim": "so it is applied where there is no share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תניהו ענין להיכא דלא שייך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Both verses about the korban pesach describe someone who has a share in it. A partner's act may count because of his own share, so it does not show that a mere agent can act.",
+     "claims": [
+      {
+       "claim": "first verse: he has a share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שאני התם דאית ליה שותפות בגוייהו"
+       }
+      },
+      {
+       "claim": "second verse: the same",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "התם נמי דאית ליה שותפות בגוייהו"
+       }
+      },
+      {
+       "claim": "so a mere agent is not shown",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אבל שליח בעלמא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How can a verse about people who share an offering teach about an agent who has no share in it?",
+     "claims": [
+      {
+       "claim": "verse about those who share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "להיכא דשייך"
+       }
+      },
+      {
+       "claim": "teaches about one with no share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "תניהו ענין להיכא דלא שייך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is easy to miss that there are two verses with the words \"a man\" in play. One is \"they shall take for themselves, each man, a lamb\"; the other is \"each man according to his eating\".",
+     "claims": [
+      {
+       "claim": "first verse with 'a man'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ויקחו להם איש שה"
+       }
+      },
+      {
+       "claim": "the other verse with 'a man'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאיש לפי אכלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Partner in the first verse, partner in the second verse, so the second verse is moved to the agent who is no partner.",
+     "claims": [
+      {
+       "claim": "partner in the first verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאית ליה שותפות בגוייהו"
+       }
+      },
+      {
+       "claim": "partner in the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "התם נמי דאית ליה שותפות"
+       }
+      },
+      {
+       "claim": "moved to the agent who is no partner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ענין להיכא דלא שייך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The verse \"a man, a lamb for a father's house\" is the source. Rabbi Yitzchak's teaching about a minor comes from another verse, and slaughtering for an individual is not a problem, because this view holds that one does not slaughter the korban pesach for an individual.",
+     "claims": [
+      {
+       "claim": "'a man, a lamb for a father's house' is the source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אלא מהכא ויקחו להם איש שה לבית אבות"
+       }
+      },
+      {
+       "claim": "Rabbi Yitzchak's law comes from another verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ההוא מאיש לפי אכלו נפקא"
+       }
+      },
+      {
+       "claim": "this view holds one does not slaughter for an individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "סבר לה כמ\"ד אין שוחטין את הפסח על היחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "A verse that is not needed for the case it describes can be applied to a case it does not describe.",
+     "claims": [
+      {
+       "claim": "not relevant here, apply it there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states the 'if it is not relevant here, apply it there' rule for reading verses, which is a principle of derivation."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara sets it aside, because the one who slaughters has a share in that offering. The source it reaches is the second verse, \"each man, a lamb for a father's house\".",
+     "claims": [
+      {
+       "claim": "set aside because he has a share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ודילמא שאני התם דאית ליה שותפות"
+       }
+      },
+      {
+       "claim": "the source reached is the second verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אלא מהכא ויקחו להם איש שה לבית אבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The verse about the whole assembly slaughtering is the source for agency in offerings.",
+     "claims": [
+      {
+       "claim": "the mistaken belief is the first proposal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה מיניה"
+       }
+      },
+      {
+       "claim": "which the Gemara replaces",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אלא מהכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (41b): the Gemara is looking for the sources that a person's agent is like himself, and it reaches Rabbi Yonatan, who learns from the verse about the korban pesach that all Israel can fulfill their obligation with one offering.",
+     "claims": [
+      {
+       "claim": "this teacher learns from the korban pesach verse that all Israel fulfill with one offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         4
+        ],
+        "quote": "שנא' ושחטו אותו כל קהל עדת ישראל בין הערבים וכי כל הקהל כולם שוחטים והלא אינו שוחט אלא אחד אלא מכאן שכל ישראל יוצאים בפסח אחד"
+       }
+      },
+      {
+       "claim": "the running question is the source of agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Marked as background, as P9 allows on a topic that starts at line 1. The packet has no 41b lines, so the name Rabbi Yonatan and the course of the 41b discussion could not be checked against Hebrew; the teaching itself is on lines 1 to 4."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because the one who slaughters there has a share in the offering, so it may be different from a case of an agent with no share.",
+     "claims": [
+      {
+       "claim": "he has a share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאית ליה שותפות בגוייהו"
+       }
+      },
+      {
+       "claim": "so it may be different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ודילמא שאני התם"
+       }
+      },
+      {
+       "claim": "from an agent with no share",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שליח בעלמא לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara reject the first verse as a source for agency in offerings?",
+     "claims": [
+      {
+       "claim": "the first verse is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ודילמא שאני התם"
+       }
+      },
+      {
+       "claim": "as a source for agency in offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "He has partnership",
+     "claims": [
+      {
+       "claim": "ref line 6: partnership with them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "שותפות בגוייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "From \"each man according to his eating\".",
+     "claims": [
+      {
+       "claim": "from 'each man according to his eating'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מאיש לפי אכלו נפקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "From which verse is Rabbi Yitzchak's teaching derived, that a man can acquire and a minor cannot?",
+     "claims": [
+      {
+       "claim": "Rabbi Yitzchak: a man acquires, a minor does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דא\"ר יצחק איש זוכה ולא הקטן זוכה"
+       }
+      },
+      {
+       "claim": "derived from a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אכלו נפקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"According to his eating\"",
+     "claims": [
+      {
+       "claim": "ref line 13 carries the words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לפי אכלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It continues the search for a verse that teaches agency.",
+     "claims": [
+      {
+       "claim": "this topic searches for a source of agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שליח בקדשים מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Rav Giddel's statement in the next topic (lines 16 to 19) asks why agency is not derived from the princes, which matches the reason given."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "One person slaughtering a lamb in which he has a share, beside an agent slaughtering for others with no share of his own",
+     "claims": [
+      {
+       "claim": "one slaughters and has a share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אינו שוחט אלא אחד"
+       }
+      },
+      {
+       "claim": "his share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאית ליה שותפות"
+       }
+      },
+      {
+       "claim": "an agent with no share",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דלא שייך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The picture sets a partner who slaughters beside an agent with no share, the very distinction of lines 5 to 11, so contrast fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "kiddushin-042a-s02",
+   "lineRange": {
+    "startVilnaLine": 16,
+    "endVilnaLine": 32
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "All six steps re-read against lines 16 to 32; none keeps a claim the Hebrew refutes."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Step speakers follow the chains of lines 16, 21 to 22 and 27 to 28: Rava bar Rav Huna, Rav Giddel, Rav."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The title, whats, ahaMoment and steps all credit the three teachings to Rav Giddel in Rav's name."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, takeaway and quiz all end on the court's steward, as lines 27 to 32 do; none ends on agency."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The third 'rather' in line 27 is explained and not rejected before line 32, so calling it the outcome is not false closure."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The topic ends at 'you shall take' in line 32 and no field uses 42b."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Hill and valley, minors, and the disadvantage for a benefit were each found in lines 19 to 31 or in Rashi 17 to 40."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz on minors (line 19) and on 'in order to benefit' (line 31) both match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the steward's rule is given only as the takeaway."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's sentence on 'one prince' lists agency, benefit and steward in the order of lines 16 to 31."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Core tension, core move and blocker were compared with the two 'can you think so' rejections and with 'to disadvantage, why'."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception takes the princes as proof of agency; the correction gives the minors of lines 19 to 20."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The links to the orphans topic (line 33) and the offerings topic (lines 4 to 5) describe both correctly."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The hill and valley heirs match lines 25 to 26, and the prince with adults and minors matches Rashi 17 and 29."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz links were checked; lines 17 to 20, 22, 24, 25, 30 and 31 carry the noted words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links fall in lines 17 to 31, inside the range 16 to 32."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Learn agency from the princes",
+     "claims": [
+      {
+       "claim": "let agency be derived from here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תיפוק ליה שליחות מהכא"
+       }
+      },
+      {
+       "claim": "the verse of the princes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ונשיא אחד נשיא אחד ממטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A person's agent is like himself",
+     "claims": [
+      {
+       "claim": "a person's agent is like himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ששלוחו של אדם כמותו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Derive agency from here",
+     "claims": [
+      {
+       "claim": "'derive agency' stands on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "תיפוק ליה שליחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing Rav Giddel in Rav's name",
+     "claims": [
+      {
+       "claim": "the Gemara raises it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואלא הא דאמר"
+       }
+      },
+      {
+       "claim": "citing Rav Giddel in Rav's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דאמר רב גידל אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Rav Giddel said in Rav's name: from where do we know that a person's agent is like himself? From \"one prince, one prince from each tribe\". Let agency be derived from here.",
+     "claims": [
+      {
+       "claim": "Rav Giddel in Rav's name asks for the source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו"
+       }
+      },
+      {
+       "claim": "from 'one prince, one prince from each tribe'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שנאמר ונשיא אחד נשיא אחד ממטה"
+       }
+      },
+      {
+       "claim": "let agency be derived from here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תיפוק ליה שליחות מהכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Let him derive agency from here' asks why the other sources were needed when this verse was available, so it is an objection."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Minors are not capable of agency",
+     "claims": [
+      {
+       "claim": "minors are not capable of agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "והא קטנים לאו בני שליחות נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Is this agency?",
+     "claims": [
+      {
+       "claim": "can you think this is agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ותיסברא דהא שליחות הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Minors",
+     "claims": [
+      {
+       "claim": "'but minors' ends line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "והא קטנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed 'can you think so'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ותיסברא דהא שליחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Can you think that this is agency? Minors are not capable of agency. Rashi explains that there were minors among those who inherited the land.",
+     "claims": [
+      {
+       "claim": "can you think this is agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ותיסברא דהא שליחות הוא"
+       }
+      },
+      {
+       "claim": "minors are not capable of agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "והא קטנים לאו בני שליחות נינהו"
+       }
+      },
+      {
+       "claim": "Rashi: minors were among those who inherited the land",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "קטנים. בנוחלי הארץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Can you think so?' removes agency as the verse's meaning, and 'rather' replaces it, so it is a rejection."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Benefit in a person's absence",
+     "claims": [
+      {
+       "claim": "benefit in his absence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שזכין לאדם שלא בפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rather, like Rava bar Rav Huna",
+     "claims": [
+      {
+       "claim": "rather, like that of Rava bar Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אלא כי הא דרבא בר רב הונא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Benefit in his absence",
+     "claims": [
+      {
+       "claim": "the rule stands on line 22",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "מנין שזכין לאדם שלא בפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava bar Rav Huna, citing Rav Giddel in Rav's name",
+     "claims": [
+      {
+       "claim": "Rava bar Rav Huna, from Rav Giddel, from Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "דאמר רבא בר רב הונא אמר רב גידל אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Rather, it is like this teaching: from where do we know that one may act for a person's benefit in his absence? From \"one prince, one prince\".",
+     "claims": [
+      {
+       "claim": "rather, like this teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אלא כי הא"
+       }
+      },
+      {
+       "claim": "from where that one may act for his benefit in his absence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "מנין שזכין לאדם שלא בפניו"
+       }
+      },
+      {
+       "claim": "from 'one prince, one prince'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "שנאמר ונשיא אחד נשיא אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A second reading of the verse is offered with 'rather, like this' and is challenged at once in line 23, so it is a proposal."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "It is also a disadvantage",
+     "claims": [
+      {
+       "claim": "there is a disadvantage too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "הא חובה נמי איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A disadvantage too",
+     "claims": [
+      {
+       "claim": "'but there is disadvantage too' on line 24",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "חובה נמי איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Hill and valley",
+     "claims": [
+      {
+       "claim": "hill, not valley",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דניחא ליה בהר ולא ניחא ליה בבקעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed 'can you think it is a benefit'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ותיסברא זכות היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Can you think that this is a benefit? There is a disadvantage too: one person is pleased with a hill and not with a valley, and another is pleased with a valley and not with a hill.",
+     "claims": [
+      {
+       "claim": "can you think this is a benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ותיסברא זכות היא"
+       }
+      },
+      {
+       "claim": "there is a disadvantage too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "הא חובה נמי איכא"
+       }
+      },
+      {
+       "claim": "one is pleased with a hill and not a valley",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאיכא דניחא ליה בהר ולא ניחא ליה בבקעה"
+       }
+      },
+      {
+       "claim": "another with a valley and not a hill",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואיכא דניחא ליה בבקעה ולא ניחא ליה בהר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Showing that the division also brought a disadvantage defeats the pure-benefit reading, and 'rather' follows, so it is a rejection."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "The court appoints a steward for orphans",
+     "claims": [
+      {
+       "claim": "the court appoints a steward for orphans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         30
+        ],
+        "quote": "ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A steward for orphans",
+     "claims": [
+      {
+       "claim": "the steward on line 30",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "להם אפוטרופוס לחוב ולזכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava bar Rav Huna, citing Rav Giddel in Rav's name",
+     "claims": [
+      {
+       "claim": "Rava bar Rav Huna, from Rav Giddel, from Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "דאמר רבא בר רב הונא אמר רב גידל א\"ר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Rather, it is like this teaching: from where do we know that when orphans come to divide their father's property, the court appoints a steward for them, to their disadvantage and to their benefit?",
+     "claims": [
+      {
+       "claim": "rather, like Rava bar Rav Huna's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "ואלא כדרבא בר רב הונא"
+       }
+      },
+      {
+       "claim": "orphans who come to divide their father's property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "מנין ליתומים שבאו לחלוק בנכסי אביהן"
+       }
+      },
+      {
+       "claim": "the court appoints a steward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שבית דין מעמידין להם אפוטרופוס"
+       }
+      },
+      {
+       "claim": "to disadvantage and to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "לחוב ולזכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "This is the third 'rather' and the reading of the verse that is explained and left standing, so resolution fits."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "A disadvantage in order to benefit",
+     "claims": [
+      {
+       "claim": "to disadvantage in order to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לחוב ע\"מ לזכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "In order to benefit",
+     "claims": [
+      {
+       "claim": "'in order to benefit' on line 31",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ע\"מ לזכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara interrupts the teaching to ask why",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "לחוב אמאי אלא לחוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "To their disadvantage, why? Rather, to their disadvantage in order to benefit them. The verse states: \"one prince, one prince from each tribe you shall take\". Rashi explains that the steward may litigate for them, and if they are found liable in the judgment, what was done is done.",
+     "claims": [
+      {
+       "claim": "to their disadvantage, why",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "לחוב אמאי"
+       }
+      },
+      {
+       "claim": "rather, in order to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אלא לחוב ע\"מ לזכות"
+       }
+      },
+      {
+       "claim": "the verse states 'one prince, one prince from each tribe you shall take'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ת\"ל ונשיא אחד נשיא אחד ממטה תקחו"
+       }
+      },
+      {
+       "claim": "Rashi: we appoint him to litigate for them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אנו נעמידו לדון ולערער בשבילם"
+       }
+      },
+      {
+       "claim": "Rashi: if found liable, what was done is done",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "ואם יתחייבו בדין מה שעשו עשו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara asks what 'to their disadvantage' can mean and rewords it, without changing the teaching, so clarification fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three readings of one verse are tried in turn, each with a short plain reason, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When a prince receives land for a tribe that includes children, and some would have preferred other land, what is he acting as?",
+     "claims": [
+      {
+       "claim": "a prince takes for the tribe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "נשיא אחד ממטה תקחו"
+       }
+      },
+      {
+       "claim": "children were included among the heirs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "נמי קטנים. בנוחלי הארץ"
+       }
+      },
+      {
+       "claim": "some prefer other land",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ולא ניחא ליה בבקעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "\"One prince from each tribe\": agency, benefit, or a court steward?",
+     "claims": [
+      {
+       "claim": "verse 'one prince from each tribe'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ונשיא אחד נשיא אחד ממטה"
+       }
+      },
+      {
+       "claim": "agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "דהא שליחות הוא"
+       }
+      },
+      {
+       "claim": "benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "זכות היא"
+       }
+      },
+      {
+       "claim": "court steward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שבית דין מעמידין להם אפוטרופוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav Giddel says in Rav's name that a person's agent is like himself, from the verse \"one prince, one prince from each tribe\". The Gemara asks why agency is not learned from there, and answers that the verse cannot be about agency, since minors were included and minors are not capable of agency. It then tries reading the verse as teaching that one may act for a person's benefit in his absence, but dividing the land was not only a benefit, since one person prefers the hill and another the valley. It ends with a third teaching in Rav's name: when orphans come to divide their father's property, the court appoints a steward for them, who may act even to their disadvantage in order to benefit them.",
+     "claims": [
+      {
+       "claim": "Rav Giddel in Rav's name: an agent is like himself, from this verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה"
+       }
+      },
+      {
+       "claim": "why not learn agency from there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תיפוק ליה שליחות מהכא"
+       }
+      },
+      {
+       "claim": "minors are not capable of agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "והא קטנים לאו בני שליחות נינהו"
+       }
+      },
+      {
+       "claim": "minors were included",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "קטנים. בנוחלי הארץ"
+       }
+      },
+      {
+       "claim": "next reading: benefit in his absence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שזכין לאדם שלא בפניו"
+       }
+      },
+      {
+       "claim": "not only a benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "זכות היא הא חובה נמי איכא"
+       }
+      },
+      {
+       "claim": "one prefers hill, another valley",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דניחא ליה בהר ולא ניחא ליה בבקעה ואיכא דניחא ליה בבקעה"
+       }
+      },
+      {
+       "claim": "third teaching in Rav's name: court appoints a steward for orphans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         30
+        ],
+        "quote": "אמר רב גידל א\"ר מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס"
+       }
+      },
+      {
+       "claim": "to disadvantage in order to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לחוב ע\"מ לזכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same words, \"one prince, one prince from each tribe\", are quoted for three different teachings, and all three are reported by Rav Giddel in Rav's name.",
+     "claims": [
+      {
+       "claim": "quoted for agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "כמותו שנאמר ונשיא אחד נשיא אחד ממטה"
+       }
+      },
+      {
+       "claim": "quoted for acting in absence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שלא בפניו שנאמר ונשיא אחד נשיא אחד"
+       }
+      },
+      {
+       "claim": "quoted for the steward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ת\"ל ונשיא אחד נשיא אחד ממטה"
+       }
+      },
+      {
+       "claim": "first report: Rav Giddel from Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "רב גידל אמר רב"
+       }
+      },
+      {
+       "claim": "second report: the same chain",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אמר רב גידל אמר רב"
+       }
+      },
+      {
+       "claim": "third report: the same chain",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אמר רב גידל א\"ר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The second citation (line 23) stops before 'from each tribe'; it is the same verse, so the point holds."
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Each time a reading fails, the Gemara replaces it: first agency, then benefit in a person's absence, and then a steward appointed by the court, whose acts may include a disadvantage.",
+     "claims": [
+      {
+       "claim": "agency fails and is replaced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "דהא שליחות הוא והא קטנים לאו בני שליחות נינהו אלא"
+       }
+      },
+      {
+       "claim": "benefit in absence fails",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ותיסברא זכות היא"
+       }
+      },
+      {
+       "claim": "replaced again by the teaching about a court steward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         30
+        ],
+        "quote": "ואלא כדרבא בר רב הונא דאמר רבא בר רב הונא אמר רב גידל א\"ר מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס"
+       }
+      },
+      {
+       "claim": "whose acts may include a disadvantage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אלא לחוב ע\"מ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The princes acted for the whole tribe. They could not have been agents of the minors, and they were not only bringing a benefit, since a portion that suits one person does not suit another.",
+     "claims": [
+      {
+       "claim": "each prince acts for a tribe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נשיא אחד ממטה"
+       }
+      },
+      {
+       "claim": "not agents of the minors",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "קטנים לאו בני שליחות"
+       }
+      },
+      {
+       "claim": "not only a benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "הא חובה נמי איכא"
+       }
+      },
+      {
+       "claim": "what suits one does not suit another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ולא ניחא ליה בבקעה ואיכא דניחא ליה בבקעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does the verse about the princes who divided the land teach about acting for someone else?",
+     "claims": [
+      {
+       "claim": "the verse about the princes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ונשיא אחד נשיא אחד ממטה תקחו"
+       }
+      },
+      {
+       "claim": "the princes divided the land for the heirs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דנחלת הארץ זכות היא להם היתה חלוקתם חלוקה"
+       }
+      },
+      {
+       "claim": "acting for someone else, by agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ששלוחו של אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "\"To their disadvantage\" can sound as if the court may simply harm the orphans. The Gemara asks exactly that, \"to their disadvantage, why?\", and explains that it means a disadvantage in order to benefit them.",
+     "claims": [
+      {
+       "claim": "to their disadvantage, why",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "לחוב אמאי"
+       }
+      },
+      {
+       "claim": "explained as in order to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אלא לחוב ע\"מ לזכות"
+       }
+      },
+      {
+       "claim": "Rashi: why appoint a steward for harm",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "שיבא לחובתם מה לנו להעמיד אפוטרופוס לכך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Hill or valley: what pleases one heir does not please another, so dividing the land was not only a benefit.",
+     "claims": [
+      {
+       "claim": "hill pleases one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דניחא ליה בהר"
+       }
+      },
+      {
+       "claim": "valley pleases another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דניחא ליה בבקעה"
+       }
+      },
+      {
+       "claim": "so not only a benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "חובה נמי איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The verse is taken to teach that the court appoints a steward for orphans, \"to their disadvantage in order to benefit them\". Rashi says that the act stands even though the portion that fell is at times not to a person's liking.",
+     "claims": [
+      {
+       "claim": "the verse teaches the court's steward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שבית דין מעמידין להם אפוטרופוס"
+       }
+      },
+      {
+       "claim": "to disadvantage in order to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לחוב ע\"מ לזכות ת\"ל"
+       }
+      },
+      {
+       "claim": "Rashi: even one not pleased with the portion that fell to him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "דלא ניחא ליה בחלק שנפל לו"
+       }
+      },
+      {
+       "claim": "Rashi: even so they do not retract",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "אפ\"ה לא הדרי בהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "A steward appointed by the court for orphans may act even to their disadvantage, when it is in order to benefit them.",
+     "claims": [
+      {
+       "claim": "steward appointed by the court for orphans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         30
+        ],
+        "quote": "ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס"
+       }
+      },
+      {
+       "claim": "even to disadvantage, in order to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "לחוב אמאי אלא לחוב ע\"מ לזכות"
+       }
+      },
+      {
+       "claim": "Rashi: the court may do even a disadvantage that comes because of a benefit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אפי' חובה הבאה מחמת זכות רשאין ב\"ד לעשות להן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states what a court-appointed steward may do for orphans, a legal rule that lines 28 to 31 set out."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It rejects that reading, because the tribe included minors, and minors are not capable of agency.",
+     "claims": [
+      {
+       "claim": "rejected as agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ותיסברא דהא שליחות הוא"
+       }
+      },
+      {
+       "claim": "the heirs included minors",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "קטנים. בנוחלי הארץ"
+       }
+      },
+      {
+       "claim": "minors not capable of agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לאו בני שליחות נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara accepts \"one prince from each tribe\" as its source that a person's agent is like himself.",
+     "claims": [
+      {
+       "claim": "the reading mistakenly thought accepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ששלוחו של אדם כמותו שנאמר ונשיא אחד"
+       }
+      },
+      {
+       "claim": "the Gemara in fact questions it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ותיסברא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because minors were among those for whom the princes acted, and minors are not capable of agency.",
+     "claims": [
+      {
+       "claim": "minors were among the heirs for whom the princes acquired",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "קטנים. בנוחלי הארץ וכי הזוכים להם"
+       }
+      },
+      {
+       "claim": "minors not capable of agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "קטנים לאו בני שליחות נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why can the verse about the princes not be teaching agency?",
+     "claims": [
+      {
+       "claim": "the verse is not agency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "דהא שליחות הוא"
+       }
+      },
+      {
+       "claim": "the princes' verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נשיא אחד ממטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Minors",
+     "claims": [
+      {
+       "claim": "minors, end of line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "והא קטנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "A disadvantage in order to benefit them.",
+     "claims": [
+      {
+       "claim": "in order to benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לחוב ע\"מ לזכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does \"to their disadvantage\" mean in the teaching about the court's steward for orphans?",
+     "claims": [
+      {
+       "claim": "'to disadvantage' in the steward teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אפוטרופוס לחוב ולזכות לחוב אמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "In order to benefit",
+     "claims": [
+      {
+       "claim": "ref line 31 has the explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אלא לחוב ע\"מ לזכות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It takes up the same case of orphans who come to divide their father's property.",
+     "claims": [
+      {
+       "claim": "orphans who come to divide their father's property, the case shared with the next topic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ליתומים שבאו לחלוק בנכסי אביהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The next topic opens with the same words at line 33."
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "It asks for a source for agency in offerings.",
+     "claims": [
+      {
+       "claim": "this topic also turns on a source for agency, as the topic about offerings does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תיפוק ליה שליחות מהכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The related topic asks 'agent in offerings, from where' at lines 4 and 5."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "One heir pleased with a portion on a hill and another pleased with a portion in a valley",
+     "claims": [
+      {
+       "claim": "one pleased with a hill",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאיכא דניחא ליה בהר"
+       }
+      },
+      {
+       "claim": "another pleased with a valley",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ואיכא דניחא ליה בבקעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The picture places a hill portion beside a valley portion as lines 25 and 26 oppose them, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "A prince receiving a portion of land for his tribe, adults and minors together",
+     "claims": [
+      {
+       "claim": "a prince of each tribe takes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "נשיא אחד ממטה תקחו"
+       }
+      },
+      {
+       "claim": "a portion of land for heirs who include minors",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "קטנים. בנוחלי הארץ"
+       }
+      },
+      {
+       "claim": "adults are included as well",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "לגדולים אלא לאורויי נמי דלקטנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "person",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item shows one figure, the prince named in the verse, acting for his tribe, so 'person' fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "kiddushin-042a-s03",
+   "lineRange": {
+    "startVilnaLine": 32,
+    "endVilnaLine": 42
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "All five steps re-read against lines 32 to 42; none keeps a claim the Hebrew refutes."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Shmuel's ruling, Rav Nachman's own view and Rav Huna bar Chinnana's report are each named as in lines 32, 36 and 41."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Whats, learningBlocker, ahaMoment and the misconception agree that 'can protest' is Shmuel's and 'cannot' is Rav Nachman's."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, takeaway and anchor all leave the clash at 'not difficult', with no older conclusion."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution and takeaway say that the distinction is not stated on this amud; nothing is closed early."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Neither an erring court nor any other 42b distinction appears. The related reason names only the kind of continuation, recorded as S3 on that entry."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The fine portion, the sixth, the void sale and the ruling like the Sages were each found in lines 34 to 41."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz on the court's power (line 37) and on the sixth (lines 39 to 41) both match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, as P3 requires where the discussion is cut off."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's last two sentences match lines 32 to 41; its closing words are recorded as S3 on the summary entry."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Core tension, core move and blocker were compared with the question on Rav Nachman in lines 37 to 41."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception merges Rav Nachman with Shmuel; the correction separates them as line 36 does."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The link to 42b describes it by its explanation; no wrong description, and the wording is recorded as S3."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The picture of two rulings matches lines 35 and 36."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz links were checked; lines 34 to 37, 39 and 41 carry the noted words or their opening."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links fall in lines 34 to 41, inside the range 32 to 42."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Shmuel: they can protest",
+     "claims": [
+      {
+       "claim": "Shmuel is the source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אמר שמואל"
+       }
+      },
+      {
+       "claim": "they can protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The steward and the fine portion",
+     "claims": [
+      {
+       "claim": "the court appoints a steward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "מעמידים להם אפוטרופוס"
+       }
+      },
+      {
+       "claim": "a fine portion is selected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ובוררים להם חלק יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "They can protest",
+     "claims": [
+      {
+       "claim": "when grown they can protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואם הגדילו יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman, in the name of Shmuel",
+     "claims": [
+      {
+       "claim": "Rav Nachman said that Shmuel said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "א\"ר נחמן אמר שמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "When orphans come to divide their father's property, the court appoints a steward for them and selects a fine portion for them, and when they grow up they can protest.",
+     "claims": [
+      {
+       "claim": "orphans who come to divide their father's property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "יתומים שבאו לחלוק בנכסי אביהם"
+       }
+      },
+      {
+       "claim": "the court appoints a steward",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "בית דין מעמידים להם אפוטרופוס"
+       }
+      },
+      {
+       "claim": "and selects a fine portion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ובוררים להם חלק יפה"
+       }
+      },
+      {
+       "claim": "when grown they can protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואם הגדילו יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Shmuel states what the court does and what the grown orphans may do, with no source or argument, so it is a ruling."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman: they cannot protest",
+     "claims": [
+      {
+       "claim": "Rav Nachman's own view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ורב נחמן דידיה אמר"
+       }
+      },
+      {
+       "claim": "they cannot protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אינם יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "They cannot protest",
+     "claims": [
+      {
+       "claim": "'cannot' ends line 36",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אם הגדילו אינם יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman, his own view",
+     "claims": [
+      {
+       "claim": "Rav Nachman speaking for himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ורב נחמן דידיה אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "When they grow up they cannot protest, for if so, what is the power of the court worth?",
+     "claims": [
+      {
+       "claim": "when grown they cannot protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אם הגדילו אינם יכולים למחות"
+       }
+      },
+      {
+       "claim": "for if so, what is the power of the court worth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דא\"כ מה כח בית דין יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Nachman's own 'cannot protest' directly opposes the 'can protest' he reported from Shmuel, so dispute fits."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Does Rav Nachman accept this reasoning?",
+     "claims": [
+      {
+       "claim": "does Rav Nachman hold this reasoning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ומי אית ליה לרב נחמן אם כן מה כח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Does Rav Nachman hold this?",
+     "claims": [
+      {
+       "claim": "the question opens at the end of line 37",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ומי אית ליה לרב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "A sixth too low or too high",
+     "claims": [
+      {
+       "claim": "a sixth less or a sixth more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "שפיחתו שתות או הותירו שתות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a mishna",
+     "claims": [
+      {
+       "claim": "the Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ומי אית ליה"
+       }
+      },
+      {
+       "claim": "and cites a mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "והתנן שום הדיינים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "The mishna teaches that if the judges, in their appraisal, went a sixth too low or a sixth too high, their sale is void. Rabban Shimon ben Gamliel says that their sale is valid, for if so, what is the power of the court worth?",
+     "claims": [
+      {
+       "claim": "the judges' appraisal, a sixth too low or too high, sale void",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "שום הדיינים שפיחתו שתות או הותירו שתות מכרן בטל"
+       }
+      },
+      {
+       "claim": "Rabban Shimon ben Gamliel: sale valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רבן שמעון בן גמליאל אומר מכרן קיים"
+       }
+      },
+      {
+       "claim": "if so, what is the power of the court worth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "א\"כ מה כח ב\"ד יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Does Rav Nachman really hold this? But we learned' sets a mishna against his reasoning, so challenge fits."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "He rules like the Sages",
+     "claims": [
+      {
+       "claim": "the halakha is like the Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רב נחמן הלכה כדברי חכמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The halakha is like the Sages",
+     "claims": [
+      {
+       "claim": "ref line 41 has the ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "הלכה כדברי חכמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Huna bar Chinnana, in the name of Rav Nachman",
+     "claims": [
+      {
+       "claim": "Rav Huna bar Chinnana said that Rav Nachman said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ואמר רב הונא בר חיננא אמר רב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "The halakha is like the words of the Sages, who say that the sale is void.",
+     "claims": [
+      {
+       "claim": "halakha like the Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "הלכה כדברי חכמים"
+       }
+      },
+      {
+       "claim": "the Sages' position: the sale is void",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הותירו שתות מכרן בטל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The reported ruling supplies the evidence that Rav Nachman sides against the power-of-the-court reasoning, so it is the proof inside the challenge."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "\"This is not difficult\"",
+     "claims": [
+      {
+       "claim": "not difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "This is not difficult",
+     "claims": [
+      {
+       "claim": "'not difficult' closes line 41",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unnamed reply after the reported ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "חכמים לא קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that this is not difficult. The amud ends here, before the explanation.",
+     "claims": [
+      {
+       "claim": "this is not difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא"
+       }
+      },
+      {
+       "claim": "only the first word of what follows is printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Not difficult' is the Gemara's reply to the challenge, though its explanation is not on this amud, so answer fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One dispute and one apparent contradiction with a mishna are easy to state, but two speakers' views must be kept apart, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If Rav Nachman follows the Sages, who cancel the judges' mistaken sale, how can he also argue from the power of the court?",
+     "claims": [
+      {
+       "claim": "Rav Nachman follows the Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רב נחמן הלכה כדברי חכמים"
+       }
+      },
+      {
+       "claim": "the Sages cancel a sale misjudged by a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "שפיחתו שתות או הותירו שתות מכרן בטל"
+       }
+      },
+      {
+       "claim": "yet he argues from the power of the court",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דא\"כ מה כח בית דין יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Can orphans protest the court's division when they grow up?",
+     "claims": [
+      {
+       "claim": "orphans dividing property through the court",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "יתומים שבאו לחלוק בנכסי אביהם בית דין"
+       }
+      },
+      {
+       "claim": "whether they can protest when grown",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "הגדילו יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Shmuel says that when orphans come to divide their father's property, the court appoints a steward for them and selects a fine portion for them, and when they grow up they can protest. Rav Nachman, who reports this, says in his own name that they cannot protest, \"for if so, what is the power of the court worth?\" The Gemara asks whether Rav Nachman accepts that reasoning, since in the mishna about the judges' appraisal it is Rabban Shimon ben Gamliel who uses it, and Rav Nachman said that the halakha follows the Sages. The Gemara replies that this is not difficult, and the amud ends before it explains why.",
+     "claims": [
+      {
+       "claim": "Shmuel's case: orphans dividing their father's property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "אמר שמואל יתומים שבאו לחלוק בנכסי אביהם"
+       }
+      },
+      {
+       "claim": "steward and fine portion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "בית דין מעמידים להם אפוטרופוס ובוררים להם חלק יפה"
+       }
+      },
+      {
+       "claim": "when grown they can protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואם הגדילו יכולים למחות"
+       }
+      },
+      {
+       "claim": "Rav Nachman reports it and says in his own name they cannot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות"
+       }
+      },
+      {
+       "claim": "his reason: the power of the court",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דא\"כ מה כח בית דין יפה"
+       }
+      },
+      {
+       "claim": "does he accept that reasoning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ומי אית ליה לרב נחמן"
+       }
+      },
+      {
+       "claim": "in the mishna on the appraisal Rabban Shimon ben Gamliel uses it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואמר רבן שמעון בן גמליאל) א\"כ מה כח ב\"ד יפה"
+       }
+      },
+      {
+       "claim": "Rav Nachman said the halakha follows the Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רב נחמן הלכה כדברי חכמים"
+       }
+      },
+      {
+       "claim": "not difficult, and the amud ends there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "לא קשיא הא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman is on both sides of the question: he passes on Shmuel's ruling that the orphans can protest, and then says the opposite in his own name.",
+     "claims": [
+      {
+       "claim": "he passes on Shmuel's ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "א\"ר נחמן אמר שמואל"
+       }
+      },
+      {
+       "claim": "which lets orphans protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "הגדילו יכולים למחות"
+       }
+      },
+      {
+       "claim": "then says the opposite himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara sets Rav Nachman's own reasoning beside a ruling reported in his name and asks whether he can hold both.",
+     "claims": [
+      {
+       "claim": "his own reasoning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מה כח בית דין יפה"
+       }
+      },
+      {
+       "claim": "a ruling reported in his name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "רב הונא בר חיננא אמר רב נחמן הלכה"
+       }
+      },
+      {
+       "claim": "the question whether he can hold it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "ומי אית ליה לרב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman says that the orphans cannot protest because of the power of the court. In the mishna about the judges' appraisal, that reasoning belongs to Rabban Shimon ben Gamliel, and Rav Nachman rules like the Sages against him.",
+     "claims": [
+      {
+       "claim": "cannot protest because of the power of the court",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אינם יכולים למחות דא\"כ מה כח בית דין יפה"
+       }
+      },
+      {
+       "claim": "the reasoning belongs to Rabban Shimon ben Gamliel in the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רבן שמעון בן גמליאל אומר מכרן קיים (ואמר רבן שמעון בן גמליאל) א\"כ מה כח ב\"ד יפה"
+       }
+      },
+      {
+       "claim": "Rav Nachman rules like the Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "רב נחמן הלכה כדברי חכמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does a division made by the court bind the orphans once they are grown?",
+     "claims": [
+      {
+       "claim": "the court makes the division",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "בית דין מעמידים להם אפוטרופוס ובוררים להם חלק"
+       }
+      },
+      {
+       "claim": "does it bind them when grown",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אם הגדילו אינם יכולים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "\"Rav Nachman said in the name of Shmuel\" and \"Rav Nachman said his own view\" are two different rulings. In the first the orphans can protest, and in the second they cannot.",
+     "claims": [
+      {
+       "claim": "Rav Nachman in Shmuel's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "א\"ר נחמן אמר שמואל"
+       }
+      },
+      {
+       "claim": "his own view is separate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ורב נחמן דידיה אמר"
+       }
+      },
+      {
+       "claim": "first: can protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ואם הגדילו יכולים למחות"
+       }
+      },
+      {
+       "claim": "second: cannot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "הגדילו אינם יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"If so, what is the power of the court worth?\" Rabban Shimon ben Gamliel says it about a sale, and Rav Nachman says it about orphans.",
+     "claims": [
+      {
+       "claim": "Rabban Shimon ben Gamliel says it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רבן שמעון בן גמליאל) א\"כ מה כח ב\"ד יפה"
+       }
+      },
+      {
+       "claim": "about a sale",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מכרן קיים"
+       }
+      },
+      {
+       "claim": "Rav Nachman says it about orphans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נחמן דידיה אמר אם הגדילו אינם יכולים למחות דא\"כ מה כח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara says \"this is not difficult\". What separates the two rulings is not stated on this amud.",
+     "claims": [
+      {
+       "claim": "not difficult",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא"
+       }
+      },
+      {
+       "claim": "the distinction is not given here: only the catchword follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman relies on the power of the court in one case and rules against it in another. This amud says only that the two are not in conflict.",
+     "claims": [
+      {
+       "claim": "relies on the court's power about orphans",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "למחות דא\"כ מה כח בית דין יפה"
+       }
+      },
+      {
+       "claim": "rules with the Sages against it about the sale",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "הלכה כדברי חכמים"
+       }
+      },
+      {
+       "claim": "only 'not difficult' is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לא קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The amud says 'not difficult' and stops before the distinction, so labelling the takeaway an open question is honest."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "He reports that ruling in Shmuel's name, but his own view is that they cannot protest.",
+     "claims": [
+      {
+       "claim": "he reports it in Shmuel's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "נחמן אמר שמואל"
+       }
+      },
+      {
+       "claim": "his own view: they cannot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "דידיה אמר אם הגדילו אינם יכולים למחות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman agrees with Shmuel that the orphans can protest when they grow up.",
+     "claims": [
+      {
+       "claim": "the ruling wrongly credited to Rav Nachman as his view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "הגדילו יכולים למחות"
+       }
+      },
+      {
+       "claim": "his own view is given separately",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ורב נחמן דידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "If they could, what would the power of the court be worth?",
+     "claims": [
+      {
+       "claim": "if so, what is the power of the court worth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דא\"כ מה כח בית דין יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What reason does Rav Nachman give for saying that the orphans cannot protest?",
+     "claims": [
+      {
+       "claim": "Rav Nachman says they cannot protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות"
+       }
+      },
+      {
+       "claim": "and gives a reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דא\"כ מה כח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "They cannot protest",
+     "claims": [
+      {
+       "claim": "'they cannot' on line 36",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "הגדילו אינם יכולים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The Sages say that the sale is void, and Rabban Shimon ben Gamliel says that it is valid.",
+     "claims": [
+      {
+       "claim": "void in the mishna's first opinion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הותירו שתות מכרן בטל"
+       }
+      },
+      {
+       "claim": "that opinion is called the Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "כדברי חכמים"
+       }
+      },
+      {
+       "claim": "Rabban Shimon ben Gamliel: valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רבן שמעון בן גמליאל אומר מכרן קיים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In the mishna about the judges' appraisal, what do the Sages and Rabban Shimon ben Gamliel say about a sale that was off by a sixth?",
+     "claims": [
+      {
+       "claim": "mishna about the judges' appraisal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "והתנן שום הדיינים"
+       }
+      },
+      {
+       "claim": "off by a sixth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "שפיחתו שתות או הותירו שתות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A sixth too low or too high",
+     "claims": [
+      {
+       "claim": "ref line 39: a sixth less or more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "שתות או הותירו שתות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It gives the explanation that this amud leaves for the next one.",
+     "claims": [
+      {
+       "claim": "this amud stops at 'not difficult' and a catchword, leaving the explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "לא קשיא הא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The first lines of 42b in the packet do open with the distinction that begins 'this'.",
+     "defect": "S3: It says that 42b gives the explanation; 'not difficult' and the catchword signal that kind of continuation and no content is given, but the field names the kind of continuation rather than only saying that the text goes on (P13).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "P13: it names only the kind of move that לא קשיא shows and gives no content of 42b. Logged as minor, as in the previous version."
+     }
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two rulings beside each other: orphans who can protest the court's division, and orphans who cannot",
+     "claims": [
+      {
+       "claim": "orphans who can protest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "הגדילו יכולים למחות"
+       }
+      },
+      {
+       "claim": "orphans who cannot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "הגדילו אינם יכולים למחות"
+       }
+      },
+      {
+       "claim": "the court's division",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ובוררים להם חלק יפה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The picture sets 'can protest' of line 35 beside 'cannot protest' of line 36, so contrast fits."
+    }
+   ]
+  }
+ ]
+}

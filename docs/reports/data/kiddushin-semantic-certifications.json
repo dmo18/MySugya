@@ -2,12 +2,12 @@
  "module": "kiddushin",
  "records": {
   "kiddushin-042a-s01": {
-   "certifiedAtCommit": "85a90b15bbefd32ca3a32f27ab6a6749c3f87767",
+   "certifiedAtCommit": "6429267db2425d56e9f3f94ae8d60a2771e38b5b",
    "daf": "42a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "69e756f13586777480cb0ff60b3fbd1569ff901068d844e2084cf26107751226",
+    "auditedSemanticFingerprint": "f7c8766541350b21fe72d92600621789eaae6807853658cb8f042f7f3cb8e820",
     "auditedSourceFingerprint": "e091ce311959573d67e0bc0170dc13b183caa68d82912691ceb4cf9bb2d79696",
-    "auditorContextId": "a5f27f22e3e00bbb1",
+    "auditorContextId": "acc5680fbd4a45156",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -71,7 +71,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "note": "The opening-line claims were checked against the page only; no 41b text is in the packet.",
       "path": "dafLevel.summary"
      },
      {
@@ -86,7 +86,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Evidence gap, not a contradiction. The Sefaria English shown on l01 does name Rabbi Yonatan, but that is not Hebrew evidence.",
+      "note": "The name Rabbi Yonatan does not stand in this amud's Hebrew and the packet has no 41b lines to quote (previousAmudLines is empty), so the ledger supports only that a named sage's statement continues here. The label follows P15 and agrees with the English shown on l01 and l13.",
       "path": "argumentFlow[step-01].speaker"
      },
      {
@@ -96,7 +96,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "A rule is drawn from Exodus 12:6 by \"from here\" (מכאן) on line 4, so derivation fits.",
+      "note": "The lines quote a verse, reject its literal sense and draw a law from it with 'from here', which is a derivation.",
       "path": "argumentFlow[step-01].type"
      },
      {
@@ -121,7 +121,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 4-5 ask \"from where does he have it\" (מנא ליה), a plain request for a source, so question fits.",
+      "note": "The words 'from where does he have it' ask for a source without attacking a statement, so 'question' fits.",
       "path": "argumentFlow[step-02].type"
      },
      {
@@ -146,7 +146,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "\"From it\" (מיניה, line 5) is a suggested source that is pushed aside in the next words, so proposal fits.",
+      "note": "The reply 'from it' offers a source that the very next word, 'perhaps', knocks away, so it is a proposal.",
       "path": "argumentFlow[step-03].type"
      },
      {
@@ -171,7 +171,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The \"but perhaps it is different there\" of line 5 makes the Gemara leave the first verse (\"rather, from here\", line 6), so rejection fits.",
+      "note": "'Perhaps it is different there' defeats the first verse as proof, and the Gemara moves on with 'rather', so it is a rejection.",
       "path": "argumentFlow[step-04].type"
      },
      {
@@ -196,7 +196,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Line 6 replaces the failed source with \"rather, from here\" and it is still to be tested in line 8, so proposal fits.",
+      "note": "'Rather, from here' puts forward a replacement verse that is tested in the lines after it, so it is a proposal.",
       "path": "argumentFlow[step-05].type"
      },
      {
@@ -221,7 +221,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 8-9 repeat the partnership doubt against the second verse, and it gets a reply, so objection fits.",
+      "note": "The same partnership doubt is raised against the second verse, and here it gets a reply, so 'objection' fits.",
       "path": "argumentFlow[step-06].type"
      },
      {
@@ -246,7 +246,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 9-11 meet the partnership doubt by arguing from the extra verse, so answer fits.",
+      "note": "The spare-verse argument replies to the doubt that the second verse also speaks of a partner, so it is an answer.",
       "path": "argumentFlow[step-07].type"
      },
      {
@@ -271,7 +271,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Line 11 claims the verse is already taken up by another teaching, which attacks the \"extra verse\" argument, so objection fits.",
+      "note": "'This is needed for' claims the spare verse is already in use, which attacks the derivation, so it is an objection.",
       "path": "argumentFlow[step-08].type"
      },
      {
@@ -296,7 +296,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Line 13 frees the second verse by giving Rabbi Yitzchak's rule another source, so answer fits.",
+      "note": "It frees the second verse by giving Rabbi Yitzchak's law a different source, which answers the objection.",
       "path": "argumentFlow[step-09].type"
      },
      {
@@ -321,7 +321,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "\"And still it is needed\" (lines 13-14) reopens the problem against the verse just used in the answer, so objection fits.",
+      "note": "'And still it is needed' says that the replacement verse is taken too, so the difficulty returns as an objection.",
       "path": "argumentFlow[step-10].type"
      },
      {
@@ -346,12 +346,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 14-15 remove the last competing use of the verse and no further objection is raised in the topic, so resolution fits.",
+      "note": "'He holds like the one who says' removes the last competing use of the verse and no further objection to it follows in this topic, so it is a resolution.",
       "path": "argumentFlow[step-11].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Two verses, an \"if not relevant here, apply it there\" move and two rival uses of \"a man\" are packed into lines 5-15, so advanced fits.",
+      "note": "Two verses, a spare-verse argument and three rounds over which verse is free must be tracked at once, so advanced fits.",
       "path": "difficulty"
      },
      {
@@ -411,7 +411,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The takeaway restates the \"if it is not relevant here, apply it there\" way of reading a verse in lines 10-11, so derivation_principle fits.",
+      "note": "The takeaway states the 'if it is not relevant here, apply it there' rule for reading verses, which is a principle of derivation.",
       "path": "learning.takeaway.type"
      },
      {
@@ -421,12 +421,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "False on purpose; the correction gives the page's position.",
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
       "path": "misconceptions[0].misconception"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Evidence gap, not a contradiction: only the last clause could be quoted from this amud.",
+      "note": "Marked as background, as P9 allows on a topic that starts at line 1. The packet has no 41b lines, so the name Rabbi Yonatan and the course of the 41b discussion could not be checked against Hebrew; the teaching itself is on lines 1 to 4.",
       "path": "prerequisiteKnowledge[0]"
      },
      {
@@ -461,7 +461,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The continuing half is on lines 16-19, outside this topic's range: תיפוק ליה שליחות מהכא.",
+      "note": "Rav Giddel's statement in the next topic (lines 16 to 19) asks why agency is not derived from the princes, which matches the reason given.",
       "path": "relatedSugyot[0].reason"
      },
      {
@@ -471,7 +471,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The partner of line 6 and the one with no share of line 11 are set side by side, so contrast fits.",
+      "note": "The picture sets a partner who slaughters beside an agent with no share, the very distinction of lines 5 to 11, so contrast fits.",
       "path": "visualizableElements[0].type"
      }
     ],
@@ -500,13 +500,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנין ששלוחו של אדם כמותו",
+      "note": "Verified Hebrew: שליח בקדשים | ששלוחו של אדם כמותו",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "42a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "42a",
         "endVilnaLine": 17,
-        "startVilnaLine": 16
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -528,13 +533,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תִּיפּוֹק לֵיהּ שְׁלִיחוּת",
+      "note": "Verified Hebrew: דהא שליחות הוא",
       "path": "dafLevel.glossary[0].translit",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 16,
-        "startVilnaLine": 16
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
        }
       ],
       "verdict": "SUPPORTED"
@@ -542,7 +547,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שזכין לאדם | שלא בפניו",
+      "note": "Verified Hebrew: שזכין לאדם שלא בפניו | לזכין לאדם שלא בפניו",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
@@ -552,8 +557,8 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 22
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -589,13 +594,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס",
+      "note": "Verified Hebrew: ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס | בית דין מעמידים להם אפוטרופוס",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 30,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -603,13 +613,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מעמידים להם אפוטרופוס",
+      "note": "Verified Hebrew: אפוטרופוס",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 34,
-        "startVilnaLine": 34
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -683,18 +693,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בפסח אחד שנא' ושחטו אותו | שכל ישראל יוצאים בפסח אחד | שליח בקדשים מנא ליה | ודילמא שאני התם דאית ליה שותפות בגוייהו | תניהו ענין להיכא דלא שייך | דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה | מנין שזכין לאדם שלא בפניו | אלא לחוב ע\"מ לזכות | ואם הגדילו יכולים למחות | אמר אם הגדילו אינם יכולים למחות | ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא",
+      "note": "The opening-line claims were checked against the page only; no 41b text is in the packet. Verified Hebrew: שכל ישראל יוצאים בפסח אחד | בפסח אחד שנא' ושחטו אותו | שליח בקדשים מנא ליה | ודילמא שאני התם דאית ליה שותפות בגוייהו | אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך | דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה | מנין שזכין לאדם שלא בפניו שנאמר ונשיא אחד | שבית דין מעמידין להם אפוטרופוס לחוב ולזכות לחוב אמאי אלא לחוב ע\"מ לזכות | ואם הגדילו יכולים למחות | אם הגדילו אינם יכולים למחות | ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא הא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
        },
        {
         "daf": "42a",
-        "endVilnaLine": 4,
-        "startVilnaLine": 4
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        },
        {
         "daf": "42a",
@@ -718,13 +728,13 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 23,
         "startVilnaLine": 22
        },
        {
         "daf": "42a",
         "endVilnaLine": 31,
-        "startVilnaLine": 31
+        "startVilnaLine": 29
        },
        {
         "daf": "42a",
@@ -748,7 +758,7 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 41,
+        "endVilnaLine": 42,
         "startVilnaLine": 41
        }
       ],
@@ -787,9 +797,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מכאן שכל ישראל יוצאים בפסח אחד",
+      "note": "Verified Hebrew: בפסח אחד | מכאן שכל ישראל",
       "path": "argumentFlow[step-01].sourceRefs[0].note",
       "supportingLines": [
+       {
+        "daf": "42a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
        {
         "daf": "42a",
         "endVilnaLine": 4,
@@ -817,7 +832,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Evidence gap, not a contradiction. The Sefaria English shown on l01 does name Rabbi Yonatan, but that is not Hebrew evidence. Verified Hebrew: בפסח אחד שנא' | בקדשים מנא ליה",
+      "note": "The name Rabbi Yonatan does not stand in this amud's Hebrew and the packet has no 41b lines to quote (previousAmudLines is empty), so the ledger supports only that a named sage's statement continues here. The label follows P15 and agrees with the English shown on l01 and l13. Verified Hebrew: בפסח אחד שנא' ושחטו אותו | מנא ליה מיניה",
       "path": "argumentFlow[step-01].speaker",
       "supportingLines": [
        {
@@ -836,7 +851,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ושחטו אותו כל קהל עדת ישראל בין הערבים | וכי כל הקהל כולם שוחטים | והלא אינו שוחט אלא אחד | מכאן שכל ישראל יוצאים בפסח אחד",
+      "note": "Verified Hebrew: ושחטו אותו כל קהל עדת ישראל בין הערבים | וכי כל הקהל כולם שוחטים והלא אינו שוחט אלא אחד | אלא מכאן שכל ישראל יוצאים בפסח אחד",
       "path": "argumentFlow[step-01].text",
       "supportingLines": [
        {
@@ -851,13 +866,8 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
-       },
-       {
-        "daf": "42a",
         "endVilnaLine": 4,
-        "startVilnaLine": 4
+        "startVilnaLine": 3
        }
       ],
       "verdict": "SUPPORTED"
@@ -865,7 +875,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "A rule is drawn from Exodus 12:6 by \"from here\" (מכאן) on line 4, so derivation fits.",
+      "note": "The lines quote a verse, reject its literal sense and draw a law from it with 'from here', which is a derivation.",
       "path": "argumentFlow[step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -933,7 +943,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנא ליה",
+      "note": "Verified Hebrew: בקדשים מנא ליה",
       "path": "argumentFlow[step-02].speaker",
       "supportingLines": [
        {
@@ -966,7 +976,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 4-5 ask \"from where does he have it\" (מנא ליה), a plain request for a source, so question fits.",
+      "note": "The words 'from where does he have it' ask for a source without attacking a statement, so 'question' fits.",
       "path": "argumentFlow[step-02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -982,13 +992,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנא ליה מיניה",
+      "note": "Verified Hebrew: מנא ליה מיניה | מן המקרא עצמו",
       "path": "argumentFlow[step-03].label",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 5,
         "startVilnaLine": 5
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -1034,7 +1049,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנא ליה מיניה",
+      "note": "Verified Hebrew: מנא ליה מיניה ודילמא",
       "path": "argumentFlow[step-03].speaker",
       "supportingLines": [
        {
@@ -1048,13 +1063,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מיניה. מן המקרא עצמו | דמכל מקום אחד מהן שוחטו בשליחותם",
+      "note": "Verified Hebrew: מיניה | דמכל מקום אחד מהן שוחטו בשליחותם",
       "path": "argumentFlow[step-03].text",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 5,
-        "startVilnaLine": 1
+        "startVilnaLine": 5
        },
        {
         "daf": "42a",
@@ -1067,7 +1082,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "\"From it\" (מיניה, line 5) is a suggested source that is pushed aside in the next words, so proposal fits.",
+      "note": "The reply 'from it' offers a source that the very next word, 'perhaps', knocks away, so it is a proposal.",
       "path": "argumentFlow[step-03].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1105,7 +1120,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאית ליה שותפות",
+      "note": "Verified Hebrew: דאית ליה שותפות בגוייהו",
       "path": "argumentFlow[step-04].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1149,7 +1164,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ודילמא שאני התם | דאית ליה שותפות בגוייהו",
+      "note": "Verified Hebrew: ודילמא שאני התם | דאית ליה שותפות בגוייהו | דהא של כל הקהל הוא",
       "path": "argumentFlow[step-04].text",
       "supportingLines": [
        {
@@ -1161,6 +1176,11 @@
         "daf": "42a",
         "endVilnaLine": 6,
         "startVilnaLine": 6
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 6,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -1168,7 +1188,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The \"but perhaps it is different there\" of line 5 makes the Gemara leave the first verse (\"rather, from here\", line 6), so rejection fits.",
+      "note": "'Perhaps it is different there' defeats the first verse as proof, and the Gemara moves on with 'rather', so it is a rejection.",
       "path": "argumentFlow[step-04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1184,7 +1204,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא מהכא ויקחו להם איש",
+      "note": "Verified Hebrew: אלא מהכא ויקחו להם",
       "path": "argumentFlow[step-05].label",
       "supportingLines": [
        {
@@ -1206,7 +1226,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: איש שה",
+      "note": "Verified Hebrew: ויקחו להם איש שה",
       "path": "argumentFlow[step-05].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1269,7 +1289,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Line 6 replaces the failed source with \"rather, from here\" and it is still to be tested in line 8, so proposal fits.",
+      "note": "'Rather, from here' puts forward a replacement verse that is tested in the lines after it, so it is a proposal.",
       "path": "argumentFlow[step-05].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1307,12 +1327,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: התם נמי דאית ליה שותפות",
+      "note": "Verified Hebrew: ודילמא התם נמי דאית ליה",
       "path": "argumentFlow[step-06].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 9,
+        "endVilnaLine": 8,
         "startVilnaLine": 8
        }
       ],
@@ -1351,14 +1371,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ודילמא התם נמי | דאית ליה שותפות בגוייהו",
+      "note": "Verified Hebrew: ודילמא התם נמי דאית ליה שותפות בגוייהו",
       "path": "argumentFlow[step-06].text",
       "supportingLines": [
-       {
-        "daf": "42a",
-        "endVilnaLine": 8,
-        "startVilnaLine": 8
-       },
        {
         "daf": "42a",
         "endVilnaLine": 9,
@@ -1370,7 +1385,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 8-9 repeat the partnership doubt against the second verse, and it gets a reply, so objection fits.",
+      "note": "The same partnership doubt is raised against the second verse, and here it gets a reply, so 'objection' fits.",
       "path": "argumentFlow[step-06].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1438,7 +1453,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: א\"כ תרי קראי",
+      "note": "Verified Hebrew: א\"כ תרי קראי למה לי",
       "path": "argumentFlow[step-07].speaker",
       "supportingLines": [
        {
@@ -1476,7 +1491,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 9-11 meet the partnership doubt by arguing from the extra verse, so answer fits.",
+      "note": "The spare-verse argument replies to the doubt that the second verse also speaks of a partner, so it is an answer.",
       "path": "argumentFlow[step-07].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1544,12 +1559,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: האי מיבעי ליה",
+      "note": "Verified Hebrew: האי מיבעי ליה לכדרבי יצחק דא\"ר יצחק",
       "path": "argumentFlow[step-08].speaker",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 11,
+        "endVilnaLine": 12,
         "startVilnaLine": 11
        }
       ],
@@ -1558,7 +1573,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: האי מיבעי ליה לכדרבי יצחק | איש זוכה ולא הקטן זוכה | למעוטי קטן שאין לו כח ליקח בשביל אחרים | להיותו זוכה להן במקחו",
+      "note": "Verified Hebrew: האי מיבעי ליה לכדרבי יצחק | איש זוכה ולא הקטן זוכה | למעוטי קטן שאין לו כח ליקח בשביל אחרים להיותו זוכה להן במקחו",
       "path": "argumentFlow[step-08].text",
       "supportingLines": [
        {
@@ -1573,11 +1588,6 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 11,
-        "startVilnaLine": 11
-       },
-       {
-        "daf": "42a",
         "endVilnaLine": 13,
         "startVilnaLine": 11
        }
@@ -1587,7 +1597,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Line 11 claims the verse is already taken up by another teaching, which attacks the \"extra verse\" argument, so objection fits.",
+      "note": "'This is needed for' claims the spare verse is already in use, which attacks the derivation, so it is an objection.",
       "path": "argumentFlow[step-08].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1625,7 +1635,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לפי אכלו",
+      "note": "Verified Hebrew: מאיש לפי אכלו",
       "path": "argumentFlow[step-09].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1655,7 +1665,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ההוא מאיש",
+      "note": "Verified Hebrew: ההוא מאיש לפי אכלו נפקא",
       "path": "argumentFlow[step-09].speaker",
       "supportingLines": [
        {
@@ -1683,7 +1693,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Line 13 frees the second verse by giving Rabbi Yitzchak's rule another source, so answer fits.",
+      "note": "It frees the second verse by giving Rabbi Yitzchak's law a different source, which answers the objection.",
       "path": "argumentFlow[step-09].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1699,13 +1709,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואכתי מיבעי ליה",
+      "note": "Verified Hebrew: ואכתי מיבעי ליה | ואכתי מיבעי ליה. איש לפי אכלו תכוסו",
       "path": "argumentFlow[step-10].label",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 14,
         "startVilnaLine": 13
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 13,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -1751,12 +1766,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואכתי מיבעי",
+      "note": "Verified Hebrew: ואכתי מיבעי ליה",
       "path": "argumentFlow[step-10].speaker",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 13,
+        "endVilnaLine": 14,
         "startVilnaLine": 13
        }
       ],
@@ -1765,18 +1780,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואכתי מיבעי ליה. איש לפי אכלו תכוסו | דשוחטין את הפסח על היחיד",
+      "note": "Verified Hebrew: ואכתי מיבעי ליה דשוחטין את הפסח על היחיד",
       "path": "argumentFlow[step-10].text",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 13,
-        "startVilnaLine": 11
-       },
-       {
-        "daf": "42a",
         "endVilnaLine": 14,
-        "startVilnaLine": 14
+        "startVilnaLine": 13
        }
       ],
       "verdict": "SUPPORTED"
@@ -1784,7 +1794,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "\"And still it is needed\" (lines 13-14) reopens the problem against the verse just used in the answer, so objection fits.",
+      "note": "'And still it is needed' says that the replacement verse is taken too, so the difficulty returns as an objection.",
       "path": "argumentFlow[step-10].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1866,7 +1876,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: סבר לה כמ\"ד | אין שוחטין את הפסח על היחיד",
+      "note": "Verified Hebrew: סבר לה כמ\"ד | אין שוחטין את הפסח על היחיד | רבי יהודה אמרה",
       "path": "argumentFlow[step-11].text",
       "supportingLines": [
        {
@@ -1878,6 +1888,11 @@
         "daf": "42a",
         "endVilnaLine": 15,
         "startVilnaLine": 15
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
        }
       ],
       "verdict": "SUPPORTED"
@@ -1885,7 +1900,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 14-15 remove the last competing use of the verse and no further objection is raised in the topic, so resolution fits.",
+      "note": "'He holds like the one who says' removes the last competing use of the verse and no further objection to it follows in this topic, so it is a resolution.",
       "path": "argumentFlow[step-11].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1893,7 +1908,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Two verses, an \"if not relevant here, apply it there\" move and two rival uses of \"a man\" are packed into lines 5-15, so advanced fits.",
+      "note": "Two verses, a spare-verse argument and three rounds over which verse is free must be tracked at once, so advanced fits.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1934,7 +1949,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ושחטו אותו כל קהל עדת ישראל | והלא אינו שוחט אלא אחד | שכל ישראל יוצאים בפסח אחד | שליח בקדשים מנא ליה | שאני התם דאית ליה שותפות | ויקחו להם איש שה לבית אבות | התם נמי דאית ליה שותפות בגוייהו | אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך | האי מיבעי ליה לכדרבי יצחק",
+      "note": "Verified Hebrew: ושחטו אותו כל קהל עדת ישראל | והלא אינו שוחט אלא אחד | אלא מכאן שכל ישראל יוצאים בפסח אחד | שליח בקדשים מנא ליה | ודילמא שאני התם דאית ליה שותפות | איש שה לבית אבות | התם נמי דאית ליה שותפות | אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך | האי מיבעי ליה לכדרבי יצחק | ואכתי מיבעי ליה דשוחטין את הפסח",
       "path": "display.whats",
       "supportingLines": [
        {
@@ -1950,7 +1965,7 @@
        {
         "daf": "42a",
         "endVilnaLine": 4,
-        "startVilnaLine": 4
+        "startVilnaLine": 3
        },
        {
         "daf": "42a",
@@ -1981,6 +1996,11 @@
         "daf": "42a",
         "endVilnaLine": 11,
         "startVilnaLine": 11
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 13
        }
       ],
       "verdict": "SUPPORTED"
@@ -1988,13 +2008,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ויקחו להם איש | איש זוכה ולא הקטן | איש לפי אכלו תכוסו דשוחטין את הפסח על היחיד | ההוא מאיש לפי אכלו נפקא | סבר לה כמ\"ד אין שוחטין את הפסח",
+      "note": "Verified Hebrew: אלא מהכא ויקחו להם איש שה | איש זוכה ולא הקטן זוכה | דשוחטין את הפסח על היחיד | ההוא מאיש לפי אכלו נפקא | סבר לה כמ\"ד אין שוחטין",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "startVilnaLine": 6
        },
        {
         "daf": "42a",
@@ -2003,8 +2023,8 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 13,
-        "startVilnaLine": 13
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
        },
        {
         "daf": "42a",
@@ -2022,7 +2042,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: א\"כ תרי קראי למה לי | תניהו ענין להיכא דלא שייך",
+      "note": "Verified Hebrew: תרי קראי למה לי | תניהו ענין להיכא דלא שייך",
       "path": "learning.coreMove",
       "supportingLines": [
        {
@@ -2041,7 +2061,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאני התם דאית ליה שותפות בגוייהו | ודילמא התם נמי דאית ליה שותפות | דהא של כל הקהל הוא אבל שליח בעלמא לא",
+      "note": "Verified Hebrew: שאני התם דאית ליה שותפות בגוייהו | התם נמי דאית ליה שותפות בגוייהו | אבל שליח בעלמא לא",
       "path": "learning.coreTension",
       "supportingLines": [
        {
@@ -2065,18 +2085,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאית ליה שותפות בגוייהו | דלא שייך",
+      "note": "Verified Hebrew: להיכא דשייך | תניהו ענין להיכא דלא שייך",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 9,
-        "startVilnaLine": 8
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "42a",
         "endVilnaLine": 11,
-        "startVilnaLine": 11
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -2103,7 +2123,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאית ליה שותפות בגוייהו | התם נמי דאית ליה | ענין להיכא דלא שייך",
+      "note": "Verified Hebrew: דאית ליה שותפות בגוייהו | התם נמי דאית ליה שותפות | ענין להיכא דלא שייך",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -2113,7 +2133,7 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 8,
+        "endVilnaLine": 9,
         "startVilnaLine": 8
        },
        {
@@ -2127,7 +2147,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא מהכא ויקחו להם איש שה לבית אבות | ולא הקטן זוכה ההוא מאיש לפי אכלו נפקא | סבר לה כמ\"ד אין שוחטין את הפסח על היחיד",
+      "note": "Verified Hebrew: אלא מהכא ויקחו להם איש שה לבית אבות | ההוא מאיש לפי אכלו נפקא | סבר לה כמ\"ד אין שוחטין את הפסח על היחיד",
       "path": "learning.resolution",
       "supportingLines": [
        {
@@ -2138,7 +2158,7 @@
        {
         "daf": "42a",
         "endVilnaLine": 13,
-        "startVilnaLine": 12
+        "startVilnaLine": 13
        },
        {
         "daf": "42a",
@@ -2165,7 +2185,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The takeaway restates the \"if it is not relevant here, apply it there\" way of reading a verse in lines 10-11, so derivation_principle fits.",
+      "note": "The takeaway states the 'if it is not relevant here, apply it there' rule for reading verses, which is a principle of derivation.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -2173,7 +2193,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ודילמא שאני התם דאית ליה שותפות בגוייהו | אלא מהכא ויקחו להם איש שה לבית אבות",
+      "note": "Verified Hebrew: ודילמא שאני התם דאית ליה שותפות | אלא מהכא ויקחו להם איש שה לבית אבות",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
@@ -2192,13 +2212,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "False on purpose; the correction gives the page's position. Verified Hebrew: מיניה ודילמא שאני התם",
+      "note": "Verified Hebrew: שליח בקדשים מנא ליה מיניה | אלא מהכא",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 5,
-        "startVilnaLine": 5
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
        }
       ],
       "verdict": "SUPPORTED"
@@ -2206,12 +2231,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Evidence gap, not a contradiction: only the last clause could be quoted from this amud. Verified Hebrew: מכאן שכל ישראל יוצאים בפסח אחד",
+      "note": "Marked as background, as P9 allows on a topic that starts at line 1. The packet has no 41b lines, so the name Rabbi Yonatan and the course of the 41b discussion could not be checked against Hebrew; the teaching itself is on lines 1 to 4. Verified Hebrew: שנא' ושחטו אותו כל קהל עדת ישראל בין הערבים וכי כל הקהל כולם שוחטים והלא אינו שוחט אלא אחד אלא מכאן שכל ישראל יוצאים בפסח אחד | שליח בקדשים מנא ליה",
       "path": "prerequisiteKnowledge[0]",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 4,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 5,
         "startVilnaLine": 4
        }
       ],
@@ -2220,7 +2250,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאית ליה שותפות בגוייהו | ודילמא שאני התם | אבל שליח בעלמא לא",
+      "note": "Verified Hebrew: דאית ליה שותפות בגוייהו | ודילמא שאני התם | שליח בעלמא לא",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
@@ -2244,13 +2274,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנא ליה מיניה ודילמא שאני התם",
+      "note": "Verified Hebrew: ודילמא שאני התם | שליח בקדשים",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 6,
         "startVilnaLine": 5
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        }
       ],
       "verdict": "SUPPORTED"
@@ -2266,7 +2301,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאית ליה שותפות",
+      "note": "Verified Hebrew: שותפות בגוייהו",
       "path": "quizSeeds[0].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -2310,13 +2345,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דא\"ר יצחק איש זוכה ולא הקטן זוכה",
+      "note": "Verified Hebrew: דא\"ר יצחק איש זוכה ולא הקטן זוכה | אכלו נפקא",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 12,
         "startVilnaLine": 12
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
        }
       ],
       "verdict": "SUPPORTED"
@@ -2332,7 +2372,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאיש לפי אכלו",
+      "note": "Verified Hebrew: לפי אכלו",
       "path": "quizSeeds[1].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -2370,12 +2410,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The continuing half is on lines 16-19, outside this topic's range: תיפוק ליה שליחות מהכא. Verified Hebrew: שליח בקדשים מנא ליה מיניה",
+      "note": "Rav Giddel's statement in the next topic (lines 16 to 19) asks why agency is not derived from the princes, which matches the reason given. Verified Hebrew: שליח בקדשים מנא ליה",
       "path": "relatedSugyot[0].reason",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 4
        }
       ],
@@ -2440,23 +2480,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אינו שוחט אלא אחד | דאית ליה שותפות. דהא של כל הקהל הוא | אבל שליח בעלמא לא",
+      "note": "Verified Hebrew: אינו שוחט אלא אחד | דאית ליה שותפות | דלא שייך",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 6,
+        "endVilnaLine": 3,
         "startVilnaLine": 3
        },
        {
         "daf": "42a",
         "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "startVilnaLine": 6
        },
        {
         "daf": "42a",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -2464,135 +2504,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The partner of line 6 and the one with no share of line 11 are set side by side, so contrast fits.",
+      "note": "The picture sets a partner who slaughters beside an agent with no share, the very distinction of lines 5 to 11, so contrast fits.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-42a-l2",
+    "reviewId": "mc1-42a-l3",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared all eleven steps with lines 1-15; no wrong statement about the two verses or their uses remains."
+       "note": "All eleven steps re-read against lines 1 to 15; none keeps a claim the Hebrew refutes."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "The unnamed steps follow anonymous wording (מנא ליה, ודילמא, ואכתי); Rabbi Yonatan in step 1 is not nameable from this packet and is logged on that entry."
+       "note": "Step speakers: the opening is given to Rabbi Yonatan as continued (P15), the anonymous moves to the Gemara, and Rabbi Yitzchak only to the law of line 12."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Rabbi Yitzchak is credited only with the man and minor rule of line 12, in the steps, quiz and resolution alike."
+       "note": "The step-01 label and the background item both name Rabbi Yonatan; other fields say 'this view' and do not conflict."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "The aha moment, anchor and misconception all end at the second verse, as lines 6-11 do; none keeps the first verse as source."
+       "note": "Resolution, aha moment, anchor, quiz and misconception all end on the second verse, as lines 6 to 15 do."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "The resolution closes at line 15, where the Gemara's last reply on slaughtering for an individual really ends the exchange."
+       "note": "The resolution rests on 'he holds like' in lines 14 to 15, where the objections to the verse stop."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Nothing in this topic draws on 42b; it ends 27 lines before the page foot. The summary's pointer to the next amud is logged there."
+       "note": "Lines 1 to 15 end inside the amud and no field of this topic uses 42b."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "All claims were matched to lines 1-15 or Rashi 1-16, except the 41b background and speaker, logged as unverifiable here."
+       "note": "Partnership, the two verses, the minor and the individual were each found in lines 5 to 15; only the name Rabbi Yonatan rests on 41b, marked as continued."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Both quiz items (partner; \"according to his eating\") agree with lines 5-6 and 12-13."
+       "note": "Quiz on the partner (line 6) and on 'according to his eating' (line 13) both match."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "The bottom line is empty, right for a search for verses that states no ruling of its own."
+       "note": "finalRuling is empty, which suits a search for a verse."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "The page summary's first two sentences match lines 1-11: one offering, partner set aside, second verse applied."
+       "note": "The page summary's first two sentences match lines 1 to 11."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Core tension, core move, blocker and anchor were each read against lines 5-13 and agree with them."
+       "note": "Core tension, core move and blocker were compared with the partner argument and the two 'a man' verses."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "The misconception names the first verse and the correction gives the partnership ground of line 6."
+       "note": "The misconception takes the first verse as the source; the correction gives the partner reason of line 6."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "The link to the prince topic as a continued search for agency matches תיפוק ליה שליחות on line 18."
+       "note": "The link to the princes topic says it goes on seeking a verse for agency, true of lines 16 to 19."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "The partner beside an agent with no share matches line 6 and Rashi 4."
+       "note": "The picture of a partner beside an agent with no share matches lines 6 and 11."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Each step's link was checked: for example line 8 for \"there too\", 12 for Rabbi Yitzchak, 15 for the last reply."
+       "note": "Step and quiz links were checked line by line; the step-02 question starts at the end of line 4 as linked."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All thirteen source links of this topic lie between lines 1 and 15."
+       "note": "All links fall in lines 1 to 15, inside the topic's range."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-42a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-42a-d1 (opus) and mc1-42a-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
-    },
-    "reviewId": "mc1-42a-d1",
-    "reviewedSemanticFingerprint": "f17f315234daa6e2cca241e0a85bacfc645a82040cded3b6b14e8b2d78f48769",
-    "reviewedSourceFingerprint": "e091ce311959573d67e0bc0170dc13b183caa68d82912691ceb4cf9bb2d79696",
-    "reviewerContextId": "a5668e20768edea4b",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "bfd4007a744a3f196909cd0a2383ee7378e6e04b",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-42a-c3",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-42a-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-42a-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-42a-c3 (opus) and mc1-42a-c4 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
     "reviewId": "mc1-42a-c3",
     "reviewedSemanticFingerprint": "69e756f13586777480cb0ff60b3fbd1569ff901068d844e2084cf26107751226",
     "reviewedSourceFingerprint": "e091ce311959573d67e0bc0170dc13b183caa68d82912691ceb4cf9bb2d79696",
     "reviewerContextId": "a4d5b843f72d3dbda",
     "sourceFirst": true,
+    "verdict": "REPAIR_REQUIRED"
+   },
+   "repairRef": "342057e796a37800639f03e3eb6071cafac04525",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-42a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-42a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-42a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-42a-c5",
+    "reviewedSemanticFingerprint": "f7c8766541350b21fe72d92600621789eaae6807853658cb8f042f7f3cb8e820",
+    "reviewedSourceFingerprint": "e091ce311959573d67e0bc0170dc13b183caa68d82912691ceb4cf9bb2d79696",
+    "reviewerContextId": "a22d29f4e614751b0",
+    "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "69e756f13586777480cb0ff60b3fbd1569ff901068d844e2084cf26107751226",
+   "semanticFingerprint": "f7c8766541350b21fe72d92600621789eaae6807853658cb8f042f7f3cb8e820",
    "sourceFingerprint": "e091ce311959573d67e0bc0170dc13b183caa68d82912691ceb4cf9bb2d79696",
    "state": "CERTIFIED",
    "sugyaId": "kiddushin-042a-s01"
   },
   "kiddushin-042a-s02": {
-   "certifiedAtCommit": "85a90b15bbefd32ca3a32f27ab6a6749c3f87767",
+   "certifiedAtCommit": "6429267db2425d56e9f3f94ae8d60a2771e38b5b",
    "daf": "42a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "2f1f3f9dc6162c5108dd23d8bf9229ac6607ba86fe20e0f6e548c743ab5db777",
+    "auditedSemanticFingerprint": "bc4701759f1b09f8716ac169948427a940138cd61284a1f5c4da65e0af7c29e6",
     "auditedSourceFingerprint": "2d37eb1927d37a9b4b4803b0f52accec27623922149ae5ad7ab5c8e01656337a",
-    "auditorContextId": "a5f27f22e3e00bbb1",
+    "auditorContextId": "acc5680fbd4a45156",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -2656,7 +2696,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "note": "The opening-line claims were checked against the page only; no 41b text is in the packet.",
       "path": "dafLevel.summary"
      },
      {
@@ -2686,7 +2726,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 16-19 ask why the known saying was not used as the source (\"let him derive it from here\"), a point against the earlier search, so objection fits.",
+      "note": "'Let him derive agency from here' asks why the other sources were needed when this verse was available, so it is an objection.",
       "path": "argumentFlow[step-01].type"
      },
      {
@@ -2716,7 +2756,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "\"And can you think that this is agency?\" (line 19) throws out the agency reading of the verse, so rejection fits.",
+      "note": "'Can you think so?' removes agency as the verse's meaning, and 'rather' replaces it, so it is a rejection.",
       "path": "argumentFlow[step-02].type"
      },
      {
@@ -2746,7 +2786,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Line 20 offers a replacement reading (\"rather, like this\") which lines 23-26 go on to reject, so proposal fits.",
+      "note": "A second reading of the verse is offered with 'rather, like this' and is challenged at once in line 23, so it is a proposal.",
       "path": "argumentFlow[step-03].type"
      },
      {
@@ -2776,7 +2816,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 23-26 refute the pure-benefit reading with the hill and valley case, after which the Gemara says \"rather\", so rejection fits.",
+      "note": "Showing that the division also brought a disadvantage defeats the pure-benefit reading, and 'rather' follows, so it is a rejection.",
       "path": "argumentFlow[step-04].type"
      },
      {
@@ -2801,7 +2841,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The \"rather\" of line 27 brings the reading of the verse that the Gemara keeps, with only its wording clarified afterwards, so resolution fits.",
+      "note": "This is the third 'rather' and the reading of the verse that is explained and left standing, so resolution fits.",
       "path": "argumentFlow[step-05].type"
      },
      {
@@ -2826,12 +2866,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 30-31 ask what \"to their disadvantage\" can mean and restate it more exactly, so clarification fits.",
+      "note": "The Gemara asks what 'to their disadvantage' can mean and rewords it, without changing the teaching, so clarification fits.",
       "path": "argumentFlow[step-06].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 16-32 try three readings of one verse in a repeated pattern with a concrete hill and valley example, so intermediate fits.",
+      "note": "Three readings of one verse are tried in turn, each with a short plain reason, so intermediate fits.",
       "path": "difficulty"
      },
      {
@@ -2851,7 +2891,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The second quotation on line 23 stops before \"from each tribe\"; it is the same verse, so the point stands.",
+      "note": "The second citation (line 23) stops before 'from each tribe'; it is the same verse, so the point holds.",
       "path": "learning.ahaMoment"
      },
      {
@@ -2891,7 +2931,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The takeaway states the steward's power from lines 29-31, a rule of law about orphans' property, so legal_principle fits.",
+      "note": "The takeaway states what a court-appointed steward may do for orphans, a legal rule that lines 28 to 31 set out.",
       "path": "learning.takeaway.type"
      },
      {
@@ -2901,7 +2941,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "False on purpose: lines 19-20 go on to refuse this verse as a source for agency.",
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
       "path": "misconceptions[0].misconception"
      },
      {
@@ -2936,12 +2976,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The matching words of the next topic are on line 33, outside this range: יתומים שבאו לחלוק בנכסי אביהם.",
+      "note": "The next topic opens with the same words at line 33.",
       "path": "relatedSugyot[0].reason"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The question about offerings itself is on lines 4-5, outside this range: שליח בקדשים מנא ליה.",
+      "note": "The related topic asks 'agent in offerings, from where' at lines 4 and 5.",
       "path": "relatedSugyot[1].reason"
      },
      {
@@ -2951,7 +2991,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The two opposite preferences of lines 25 and 26 are drawn against each other, so contrast fits.",
+      "note": "The picture places a hill portion beside a valley portion as lines 25 and 26 oppose them, so contrast fits.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -2961,7 +3001,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The picture centres on the prince (נשיא) of line 18 as a figure, so person fits.",
+      "note": "The item shows one figure, the prince named in the verse, acting for his tribe, so 'person' fits.",
       "path": "visualizableElements[1].type"
      }
     ],
@@ -2990,13 +3030,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנין ששלוחו של אדם כמותו",
+      "note": "Verified Hebrew: שליח בקדשים | ששלוחו של אדם כמותו",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "42a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "42a",
         "endVilnaLine": 17,
-        "startVilnaLine": 16
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -3018,13 +3063,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תִּיפּוֹק לֵיהּ שְׁלִיחוּת",
+      "note": "Verified Hebrew: דהא שליחות הוא",
       "path": "dafLevel.glossary[0].translit",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 16,
-        "startVilnaLine": 16
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
        }
       ],
       "verdict": "SUPPORTED"
@@ -3032,7 +3077,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שזכין לאדם | שלא בפניו",
+      "note": "Verified Hebrew: שזכין לאדם שלא בפניו | לזכין לאדם שלא בפניו",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
@@ -3042,8 +3087,8 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 22
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -3079,13 +3124,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס",
+      "note": "Verified Hebrew: ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס | בית דין מעמידים להם אפוטרופוס",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 30,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -3093,13 +3143,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מעמידים להם אפוטרופוס",
+      "note": "Verified Hebrew: אפוטרופוס",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 34,
-        "startVilnaLine": 34
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -3173,18 +3223,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בפסח אחד שנא' ושחטו אותו | שכל ישראל יוצאים בפסח אחד | שליח בקדשים מנא ליה | ודילמא שאני התם דאית ליה שותפות בגוייהו | תניהו ענין להיכא דלא שייך | דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה | מנין שזכין לאדם שלא בפניו | אלא לחוב ע\"מ לזכות | ואם הגדילו יכולים למחות | אמר אם הגדילו אינם יכולים למחות | ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא",
+      "note": "The opening-line claims were checked against the page only; no 41b text is in the packet. Verified Hebrew: שכל ישראל יוצאים בפסח אחד | בפסח אחד שנא' ושחטו אותו | שליח בקדשים מנא ליה | ודילמא שאני התם דאית ליה שותפות בגוייהו | אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך | דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה | מנין שזכין לאדם שלא בפניו שנאמר ונשיא אחד | שבית דין מעמידין להם אפוטרופוס לחוב ולזכות לחוב אמאי אלא לחוב ע\"מ לזכות | ואם הגדילו יכולים למחות | אם הגדילו אינם יכולים למחות | ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא הא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
        },
        {
         "daf": "42a",
-        "endVilnaLine": 4,
-        "startVilnaLine": 4
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        },
        {
         "daf": "42a",
@@ -3208,13 +3258,13 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 23,
         "startVilnaLine": 22
        },
        {
         "daf": "42a",
         "endVilnaLine": 31,
-        "startVilnaLine": 31
+        "startVilnaLine": 29
        },
        {
         "daf": "42a",
@@ -3238,7 +3288,7 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 41,
+        "endVilnaLine": 42,
         "startVilnaLine": 41
        }
       ],
@@ -3255,13 +3305,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשיא אחד ממטה תיפוק ליה שליחות מהכא",
+      "note": "Verified Hebrew: תיפוק ליה שליחות מהכא | ונשיא אחד נשיא אחד ממטה",
       "path": "argumentFlow[step-01].label",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 19,
         "startVilnaLine": 18
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 18,
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -3315,12 +3370,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תיפוק ליה שליחות מהכא",
+      "note": "Verified Hebrew: תיפוק ליה שליחות",
       "path": "argumentFlow[step-01].sourceRefs[1].note",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 19,
+        "endVilnaLine": 18,
         "startVilnaLine": 18
        }
       ],
@@ -3345,7 +3400,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואלא הא דאמר | רב גידל אמר רב",
+      "note": "Verified Hebrew: ואלא הא דאמר | דאמר רב גידל אמר רב",
       "path": "argumentFlow[step-01].speaker",
       "supportingLines": [
        {
@@ -3388,7 +3443,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 16-19 ask why the known saying was not used as the source (\"let him derive it from here\"), a point against the earlier search, so objection fits.",
+      "note": "'Let him derive agency from here' asks why the other sources were needed when this verse was available, so it is an objection.",
       "path": "argumentFlow[step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -3494,7 +3549,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיסברא דהא",
+      "note": "Verified Hebrew: ותיסברא דהא שליחות",
       "path": "argumentFlow[step-02].speaker",
       "supportingLines": [
        {
@@ -3508,7 +3563,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיסברא דהא שליחות הוא | קטנים לאו בני שליחות נינהו | והא הוו נמי קטנים. בנוחלי הארץ",
+      "note": "Verified Hebrew: ותיסברא דהא שליחות הוא | והא קטנים לאו בני שליחות נינהו | קטנים. בנוחלי הארץ",
       "path": "argumentFlow[step-02].text",
       "supportingLines": [
        {
@@ -3532,7 +3587,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "\"And can you think that this is agency?\" (line 19) throws out the agency reading of the verse, so rejection fits.",
+      "note": "'Can you think so?' removes agency as the verse's meaning, and 'rather' replaces it, so it is a rejection.",
       "path": "argumentFlow[step-02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -3608,7 +3663,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שזכין לאדם שלא בפניו",
+      "note": "Verified Hebrew: מנין שזכין לאדם שלא בפניו",
       "path": "argumentFlow[step-03].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -3676,7 +3731,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Line 20 offers a replacement reading (\"rather, like this\") which lines 23-26 go on to reject, so proposal fits.",
+      "note": "A second reading of the verse is offered with 'rather, like this' and is challenged at once in line 23, so it is a proposal.",
       "path": "argumentFlow[step-03].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -3825,7 +3880,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 23-26 refute the pure-benefit reading with the hill and valley case, after which the Gemara says \"rather\", so rejection fits.",
+      "note": "Showing that the division also brought a disadvantage defeats the pure-benefit reading, and 'rather' follows, so it is a rejection.",
       "path": "argumentFlow[step-04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -3863,7 +3918,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: להם אפוטרופוס",
+      "note": "Verified Hebrew: להם אפוטרופוס לחוב ולזכות",
       "path": "argumentFlow[step-05].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -3936,7 +3991,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The \"rather\" of line 27 brings the reading of the verse that the Gemara keeps, with only its wording clarified afterwards, so resolution fits.",
+      "note": "This is the third 'rather' and the reading of the verse that is explained and left standing, so resolution fits.",
       "path": "argumentFlow[step-05].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -4004,7 +4059,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לחוב אמאי אלא לחוב ע\"מ לזכות",
+      "note": "Verified Hebrew: לחוב אמאי אלא לחוב",
       "path": "argumentFlow[step-06].speaker",
       "supportingLines": [
        {
@@ -4052,7 +4107,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 30-31 ask what \"to their disadvantage\" can mean and restate it more exactly, so clarification fits.",
+      "note": "The Gemara asks what 'to their disadvantage' can mean and rewords it, without changing the teaching, so clarification fits.",
       "path": "argumentFlow[step-06].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -4060,7 +4115,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 16-32 try three readings of one verse in a repeated pattern with a concrete hill and valley example, so intermediate fits.",
+      "note": "Three readings of one verse are tried in turn, each with a short plain reason, so intermediate fits.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -4068,13 +4123,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשיא אחד ממטה | והא הוו נמי קטנים. בנוחלי הארץ | דניחא ליה בהר ולא ניחא ליה בבקעה",
+      "note": "Verified Hebrew: נשיא אחד ממטה תקחו | נמי קטנים. בנוחלי הארץ | ולא ניחא ליה בבקעה",
       "path": "display.hint",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 18,
-        "startVilnaLine": 18
+        "endVilnaLine": 32,
+        "startVilnaLine": 31
        },
        {
         "daf": "42a",
@@ -4092,7 +4147,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ונשיא אחד נשיא אחד ממטה | דהא שליחות הוא | ותיסברא זכות היא | שבית דין מעמידין להם אפוטרופוס",
+      "note": "Verified Hebrew: ונשיא אחד נשיא אחד ממטה | דהא שליחות הוא | זכות היא | שבית דין מעמידין להם אפוטרופוס",
       "path": "display.title",
       "supportingLines": [
        {
@@ -4108,7 +4163,7 @@
        {
         "daf": "42a",
         "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "startVilnaLine": 24
        },
        {
         "daf": "42a",
@@ -4121,18 +4176,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו | שנאמר ונשיא אחד נשיא אחד ממטה | תיפוק ליה שליחות מהכא | והא קטנים לאו בני שליחות נינהו | שזכין לאדם שלא בפניו | הא חובה נמי איכא | דניחא ליה בהר ולא ניחא ליה בבקעה ואיכא דניחא ליה בבקעה | אמר רב גידל א\"ר מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס | לחוב ע\"מ לזכות",
+      "note": "Verified Hebrew: דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה | תיפוק ליה שליחות מהכא | והא קטנים לאו בני שליחות נינהו | קטנים. בנוחלי הארץ | שזכין לאדם שלא בפניו | זכות היא הא חובה נמי איכא | דניחא ליה בהר ולא ניחא ליה בבקעה ואיכא דניחא ליה בבקעה | אמר רב גידל א\"ר מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס | לחוב ע\"מ לזכות",
       "path": "display.whats",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 17,
-        "startVilnaLine": 16
-       },
-       {
-        "daf": "42a",
         "endVilnaLine": 18,
-        "startVilnaLine": 17
+        "startVilnaLine": 16
        },
        {
         "daf": "42a",
@@ -4143,6 +4193,11 @@
         "daf": "42a",
         "endVilnaLine": 20,
         "startVilnaLine": 19
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
        },
        {
         "daf": "42a",
@@ -4175,7 +4230,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The second quotation on line 23 stops before \"from each tribe\"; it is the same verse, so the point stands. Verified Hebrew: כמותו שנאמר ונשיא אחד נשיא אחד ממטה | שלא בפניו שנאמר ונשיא אחד נשיא אחד | ת\"ל ונשיא אחד נשיא אחד ממטה | דאמר רב גידל אמר רב | אמר רב גידל אמר רב | אמר רב גידל א\"ר",
+      "note": "The second citation (line 23) stops before 'from each tribe'; it is the same verse, so the point holds. Verified Hebrew: כמותו שנאמר ונשיא אחד נשיא אחד ממטה | שלא בפניו שנאמר ונשיא אחד נשיא אחד | ת\"ל ונשיא אחד נשיא אחד ממטה | רב גידל אמר רב | אמר רב גידל אמר רב | אמר רב גידל א\"ר",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
@@ -4214,18 +4269,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיסברא דהא שליחות הוא | אלא כי הא דרבא בר רב הונא | ואלא כדרבא בר רב הונא | אפוטרופוס לחוב ולזכות",
+      "note": "Verified Hebrew: דהא שליחות הוא והא קטנים לאו בני שליחות נינהו אלא | ותיסברא זכות היא | ואלא כדרבא בר רב הונא דאמר רבא בר רב הונא אמר רב גידל א\"ר מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס | אלא לחוב ע\"מ",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 19,
+        "endVilnaLine": 20,
         "startVilnaLine": 19
        },
        {
         "daf": "42a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 20
+        "endVilnaLine": 24,
+        "startVilnaLine": 23
        },
        {
         "daf": "42a",
@@ -4234,8 +4289,8 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 30,
-        "startVilnaLine": 30
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -4243,7 +4298,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשיא אחד ממטה | והא קטנים לאו בני שליחות נינהו | זכות היא הא חובה נמי איכא | ולא ניחא ליה בבקעה ואיכא דניחא ליה בבקעה",
+      "note": "Verified Hebrew: נשיא אחד ממטה | קטנים לאו בני שליחות | הא חובה נמי איכא | ולא ניחא ליה בבקעה ואיכא דניחא ליה בבקעה",
       "path": "learning.coreTension",
       "supportingLines": [
        {
@@ -4272,18 +4327,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ונשיא אחד נשיא אחד | בנוחלי הארץ וכי הזוכים להם",
+      "note": "Verified Hebrew: ונשיא אחד נשיא אחד ממטה תקחו | דנחלת הארץ זכות היא להם היתה חלוקתם חלוקה | ששלוחו של אדם",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 23
+        "endVilnaLine": 32,
+        "startVilnaLine": 31
        },
        {
         "daf": "42a",
-        "endVilnaLine": 16,
-        "startVilnaLine": 16
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -4291,56 +4351,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אפוטרופוס לחוב ולזכות | לחוב אמאי | אלא לחוב ע\"מ לזכות",
+      "note": "Verified Hebrew: לחוב אמאי | אלא לחוב ע\"מ לזכות | שיבא לחובתם מה לנו להעמיד אפוטרופוס לכך",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 30,
         "startVilnaLine": 30
-       },
-       {
-        "daf": "42a",
-        "endVilnaLine": 30,
-        "startVilnaLine": 30
-       },
-       {
-        "daf": "42a",
-        "endVilnaLine": 31,
-        "startVilnaLine": 31
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: דניחא ליה בהר ולא ניחא ליה בבקעה ואיכא דניחא ליה בבקעה ולא ניחא ליה בהר | חובה נמי איכא",
-      "path": "learning.memoryAnchor",
-      "supportingLines": [
-       {
-        "daf": "42a",
-        "endVilnaLine": 26,
-        "startVilnaLine": 25
-       },
-       {
-        "daf": "42a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 24
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס | אלא לחוב ע\"מ לזכות ת\"ל ונשיא אחד | דאיכא דלא ניחא ליה בחלק שנפל לו אפ\"ה לא הדרי בהו",
-      "path": "learning.resolution",
-      "supportingLines": [
-       {
-        "daf": "42a",
-        "endVilnaLine": 30,
-        "startVilnaLine": 28
        },
        {
         "daf": "42a",
@@ -4358,8 +4375,32 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שבית דין מעמידין להם אפוטרופוס | לחוב ע\"מ לזכות",
-      "path": "learning.takeaway.text",
+      "note": "Verified Hebrew: דניחא ליה בהר | דניחא ליה בבקעה | חובה נמי איכא",
+      "path": "learning.memoryAnchor",
+      "supportingLines": [
+       {
+        "daf": "42a",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שבית דין מעמידין להם אפוטרופוס | לחוב ע\"מ לזכות ת\"ל | דלא ניחא ליה בחלק שנפל לו | אפ\"ה לא הדרי בהו",
+      "path": "learning.resolution",
       "supportingLines": [
        {
         "daf": "42a",
@@ -4370,6 +4411,16 @@
         "daf": "42a",
         "endVilnaLine": 31,
         "startVilnaLine": 31
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
        }
       ],
       "verdict": "SUPPORTED"
@@ -4377,7 +4428,31 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The takeaway states the steward's power from lines 29-31, a rule of law about orphans' property, so legal_principle fits.",
+      "note": "Verified Hebrew: ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס | לחוב אמאי אלא לחוב ע\"מ לזכות | אפי' חובה הבאה מחמת זכות רשאין ב\"ד לעשות להן",
+      "path": "learning.takeaway.text",
+      "supportingLines": [
+       {
+        "daf": "42a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 28
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 31,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The takeaway states what a court-appointed steward may do for orphans, a legal rule that lines 28 to 31 set out.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -4385,7 +4460,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ותיסברא דהא שליחות הוא | והא הוו נמי קטנים | קטנים לאו בני שליחות נינהו",
+      "note": "Verified Hebrew: ותיסברא דהא שליחות הוא | קטנים. בנוחלי הארץ | לאו בני שליחות נינהו",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
@@ -4401,7 +4476,7 @@
        {
         "daf": "42a",
         "endVilnaLine": 20,
-        "startVilnaLine": 19
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -4409,13 +4484,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "False on purpose: lines 19-20 go on to refuse this verse as a source for agency. Verified Hebrew: ששלוחו של אדם כמותו שנאמר ונשיא אחד",
+      "note": "Verified Hebrew: ששלוחו של אדם כמותו שנאמר ונשיא אחד | ותיסברא",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 18,
+        "endVilnaLine": 17,
         "startVilnaLine": 17
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
        }
       ],
       "verdict": "SUPPORTED"
@@ -4442,12 +4522,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תיפוק ליה שליחות מהכא ותיסברא דהא שליחות הוא",
+      "note": "Verified Hebrew: דהא שליחות הוא | נשיא אחד ממטה",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 19,
+        "startVilnaLine": 19
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 18,
         "startVilnaLine": 18
        }
       ],
@@ -4508,13 +4593,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שבית דין מעמידין להם אפוטרופוס לחוב",
+      "note": "Verified Hebrew: אפוטרופוס לחוב ולזכות לחוב אמאי",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 30,
-        "startVilnaLine": 29
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -4568,7 +4653,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The matching words of the next topic are on line 33, outside this range: יתומים שבאו לחלוק בנכסי אביהם. Verified Hebrew: ליתומים שבאו לחלוק בנכסי אביהן",
+      "note": "The next topic opens with the same words at line 33. Verified Hebrew: ליתומים שבאו לחלוק בנכסי אביהן",
       "path": "relatedSugyot[0].reason",
       "supportingLines": [
        {
@@ -4598,7 +4683,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The question about offerings itself is on lines 4-5, outside this range: שליח בקדשים מנא ליה. Verified Hebrew: תיפוק ליה שליחות מהכא",
+      "note": "The related topic asks 'agent in offerings, from where' at lines 4 and 5. Verified Hebrew: תיפוק ליה שליחות מהכא",
       "path": "relatedSugyot[1].reason",
       "supportingLines": [
        {
@@ -4676,13 +4761,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דניחא ליה בהר | ואיכא דניחא ליה בבקעה",
+      "note": "Verified Hebrew: דאיכא דניחא ליה בהר | ואיכא דניחא ליה בבקעה",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 25,
-        "startVilnaLine": 25
+        "startVilnaLine": 24
        },
        {
         "daf": "42a",
@@ -4695,7 +4780,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The two opposite preferences of lines 25 and 26 are drawn against each other, so contrast fits.",
+      "note": "The picture places a hill portion beside a valley portion as lines 25 and 26 oppose them, so contrast fits.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -4703,13 +4788,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ונשיא אחד נשיא אחד ממטה | קטנים. בנוחלי הארץ | לגדולים אלא לאורויי נמי דלקטנים",
+      "note": "Verified Hebrew: נשיא אחד ממטה תקחו | קטנים. בנוחלי הארץ | לגדולים אלא לאורויי נמי דלקטנים",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 18,
-        "startVilnaLine": 17
+        "endVilnaLine": 32,
+        "startVilnaLine": 31
        },
        {
         "daf": "42a",
@@ -4727,135 +4812,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The picture centres on the prince (נשיא) of line 18 as a figure, so person fits.",
+      "note": "The item shows one figure, the prince named in the verse, acting for his tribe, so 'person' fits.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-42a-l2",
+    "reviewId": "mc1-42a-l3",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Six steps compared with lines 16-32; agency, benefit and steward come in the page's order and with the right refusals."
+       "note": "All six steps re-read against lines 16 to 32; none keeps a claim the Hebrew refutes."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Rava bar Rav Huna appears only from line 20 on, and not in the first report, exactly as printed on line 16."
+       "note": "Step speakers follow the chains of lines 16, 21 to 22 and 27 to 28: Rava bar Rav Huna, Rav Giddel, Rav."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "The chain Rava bar Rav Huna, Rav Giddel, Rav is the same in steps 3 and 5, the overview and the aha moment."
+       "note": "The title, whats, ahaMoment and steps all credit the three teachings to Rav Giddel in Rav's name."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "No secondary field still treats the prince verse as proof of agency; the misconception says outright that it is rejected."
+       "note": "Resolution, takeaway and quiz all end on the court's steward, as lines 27 to 32 do; none ends on agency."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "The steward reading is the one left standing at line 32, and the resolution claims no more than that."
+       "note": "The third 'rather' in line 27 is explained and not rejected before line 32, so calling it the outcome is not false closure."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Nothing from 42b (errors in division, brothers as buyers) appears in this topic's fields."
+       "note": "The topic ends at 'you shall take' in line 32 and no field uses 42b."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Minors among the inheritors rests on Rashi 17 and the litigating steward on Rashi 37-40, both credited or shown under these lines."
+       "note": "Hill and valley, minors, and the disadvantage for a benefit were each found in lines 19 to 31 or in Rashi 17 to 40."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "The quiz on minors and the quiz on \"to their disadvantage\" agree with lines 19-20 and 30-31."
+       "note": "Quiz on minors (line 19) and on 'in order to benefit' (line 31) both match."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "The bottom line is empty; the steward rule is reported as a teaching in Rav's name and not as final halakha."
+       "note": "finalRuling is empty; the steward's rule is given only as the takeaway."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "The page summary lists the three readings of the prince verse in the order of lines 17, 22 and 28-31."
+       "note": "The page summary's sentence on 'one prince' lists agency, benefit and steward in the order of lines 16 to 31."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Tension, move, blocker and hill-valley anchor were each read against lines 19-31 and fit."
+       "note": "Core tension, core move and blocker were compared with the two 'can you think so' rejections and with 'to disadvantage, why'."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "The correction rests on the minors of lines 19-20, not on the later hill and valley point."
+       "note": "The misconception takes the princes as proof of agency; the correction gives the minors of lines 19 to 20."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Both links were read: orphans dividing property matches line 33, and agency in offerings matches lines 4-5."
+       "note": "The links to the orphans topic (line 33) and the offerings topic (lines 4 to 5) describe both correctly."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "The hill and valley heirs match lines 25-26; the prince with adults and minors matches line 18 and Rashi 17 and 29."
+       "note": "The hill and valley heirs match lines 25 to 26, and the prince with adults and minors matches Rashi 17 and 29."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Links checked one by one: 17 and 18 for the first saying, 22 for benefit, 24-25 for disadvantage, 30-31 for the steward."
+       "note": "Step and quiz links were checked; lines 17 to 20, 22, 24, 25, 30 and 31 carry the noted words."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All links lie on lines 17-31, inside 16-32; line 32 is shared with the next topic mid-line."
+       "note": "All links fall in lines 17 to 31, inside the range 16 to 32."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-42a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-42a-d1 (opus) and mc1-42a-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
-    },
-    "reviewId": "mc1-42a-d1",
-    "reviewedSemanticFingerprint": "ffe215a134fc8e82ea65531af066e1cfcffa320157ed82a9b156cfa440bda173",
-    "reviewedSourceFingerprint": "2d37eb1927d37a9b4b4803b0f52accec27623922149ae5ad7ab5c8e01656337a",
-    "reviewerContextId": "a5668e20768edea4b",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "bfd4007a744a3f196909cd0a2383ee7378e6e04b",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-42a-c3",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-42a-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-42a-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-42a-c3 (opus) and mc1-42a-c4 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
     "reviewId": "mc1-42a-c3",
     "reviewedSemanticFingerprint": "2f1f3f9dc6162c5108dd23d8bf9229ac6607ba86fe20e0f6e548c743ab5db777",
     "reviewedSourceFingerprint": "2d37eb1927d37a9b4b4803b0f52accec27623922149ae5ad7ab5c8e01656337a",
     "reviewerContextId": "a4d5b843f72d3dbda",
     "sourceFirst": true,
+    "verdict": "REPAIR_REQUIRED"
+   },
+   "repairRef": "342057e796a37800639f03e3eb6071cafac04525",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-42a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-42a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-42a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-42a-c5",
+    "reviewedSemanticFingerprint": "bc4701759f1b09f8716ac169948427a940138cd61284a1f5c4da65e0af7c29e6",
+    "reviewedSourceFingerprint": "2d37eb1927d37a9b4b4803b0f52accec27623922149ae5ad7ab5c8e01656337a",
+    "reviewerContextId": "a22d29f4e614751b0",
+    "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "2f1f3f9dc6162c5108dd23d8bf9229ac6607ba86fe20e0f6e548c743ab5db777",
+   "semanticFingerprint": "bc4701759f1b09f8716ac169948427a940138cd61284a1f5c4da65e0af7c29e6",
    "sourceFingerprint": "2d37eb1927d37a9b4b4803b0f52accec27623922149ae5ad7ab5c8e01656337a",
    "state": "CERTIFIED",
    "sugyaId": "kiddushin-042a-s02"
   },
   "kiddushin-042a-s03": {
-   "certifiedAtCommit": "85a90b15bbefd32ca3a32f27ab6a6749c3f87767",
+   "certifiedAtCommit": "6429267db2425d56e9f3f94ae8d60a2771e38b5b",
    "daf": "42a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "02f1e0562d7553f55d119e1f47fd11882312e99fe962c1e23dc5c994f78737b1",
+    "auditedSemanticFingerprint": "030982756ef7da6d51173132cac04c536d8face8ac48f18f71c716217f8ba388",
     "auditedSourceFingerprint": "54a914969f7dd879bc5f9e91d5ce8cd6fbee0a1085233ff10b50ac2380bc4ba9",
-    "auditorContextId": "a5f27f22e3e00bbb1",
+    "auditorContextId": "acc5680fbd4a45156",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -4919,7 +5004,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "note": "The opening-line claims were checked against the page only; no 41b text is in the packet.",
       "path": "dafLevel.summary"
      },
      {
@@ -4949,7 +5034,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 32-35 state what the court does and what the grown orphans may do, as law in Shmuel's name, so ruling fits.",
+      "note": "Shmuel states what the court does and what the grown orphans may do, with no source or argument, so it is a ruling.",
       "path": "argumentFlow[step-01].type"
      },
      {
@@ -4974,7 +5059,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 35-37 set Rav Nachman's own \"cannot protest\" against Shmuel's \"can protest\", so dispute fits.",
+      "note": "Rav Nachman's own 'cannot protest' directly opposes the 'can protest' he reported from Shmuel, so dispute fits.",
       "path": "argumentFlow[step-02].type"
      },
      {
@@ -5004,7 +5089,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "\"And does Rav Nachman hold this? But we learned\" (lines 37-38) confronts him with a mishna, so challenge fits.",
+      "note": "'Does Rav Nachman really hold this? But we learned' sets a mishna against his reasoning, so challenge fits.",
       "path": "argumentFlow[step-03].type"
      },
      {
@@ -5029,7 +5114,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The report on line 41 supplies the evidence that completes the challenge, that he does not follow the court's-power reasoning there, so proof fits.",
+      "note": "The reported ruling supplies the evidence that Rav Nachman sides against the power-of-the-court reasoning, so it is the proof inside the challenge.",
       "path": "argumentFlow[step-04].type"
      },
      {
@@ -5054,12 +5139,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "\"Not difficult\" (line 41) opens the Gemara's reply to the challenge, though its content is cut off, so answer fits.",
+      "note": "'Not difficult' is the Gemara's reply to the challenge, though its explanation is not on this amud, so answer fits.",
       "path": "argumentFlow[step-05].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 32-41 need the reader to keep Rav Nachman's report, his own view and his ruling on a mishna apart, but the steps are short, so intermediate fits.",
+      "note": "One dispute and one apparent contradiction with a mishna are easy to state, but two speakers' views must be kept apart, so intermediate fits.",
       "path": "difficulty"
      },
      {
@@ -5119,7 +5204,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The reply of line 41 is cut off before its content, so the reconciliation is left unstated on this amud and open_question fits.",
+      "note": "The amud says 'not difficult' and stops before the distinction, so labelling the takeaway an open question is honest.",
       "path": "learning.takeaway.type"
      },
      {
@@ -5129,7 +5214,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "False on purpose: the word דידיה on line 36 marks his own, opposite view.",
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
       "path": "misconceptions[0].misconception"
      },
      {
@@ -5144,7 +5229,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The reason asked for stands on line 37, in the same segment as the linked line 36.",
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
       "path": "quizSeeds[0].sourceRefs[0].note"
      },
      {
@@ -5164,7 +5249,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "No conclusion of the next amud is stated, only where the reply continues.",
+      "note": "The first lines of 42b in the packet do open with the distinction that begins 'this'.",
       "path": "relatedSugyot[0].reason"
      },
      {
@@ -5174,7 +5259,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The rulings of line 35 and line 36 are exact opposites on one case, so contrast fits.",
+      "note": "The picture sets 'can protest' of line 35 beside 'cannot protest' of line 36, so contrast fits.",
       "path": "visualizableElements[0].type"
      }
     ],
@@ -5203,13 +5288,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנין ששלוחו של אדם כמותו",
+      "note": "Verified Hebrew: שליח בקדשים | ששלוחו של אדם כמותו",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "42a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "42a",
         "endVilnaLine": 17,
-        "startVilnaLine": 16
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -5231,13 +5321,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תִּיפּוֹק לֵיהּ שְׁלִיחוּת",
+      "note": "Verified Hebrew: דהא שליחות הוא",
       "path": "dafLevel.glossary[0].translit",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 16,
-        "startVilnaLine": 16
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
        }
       ],
       "verdict": "SUPPORTED"
@@ -5245,7 +5335,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שזכין לאדם | שלא בפניו",
+      "note": "Verified Hebrew: שזכין לאדם שלא בפניו | לזכין לאדם שלא בפניו",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
@@ -5255,8 +5345,8 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 22
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -5292,13 +5382,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מנין ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס",
+      "note": "Verified Hebrew: ליתומים שבאו לחלוק בנכסי אביהן שבית דין מעמידין להם אפוטרופוס | בית דין מעמידים להם אפוטרופוס",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 30,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -5306,13 +5401,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מעמידים להם אפוטרופוס",
+      "note": "Verified Hebrew: אפוטרופוס",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 34,
-        "startVilnaLine": 34
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -5386,18 +5481,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בפסח אחד שנא' ושחטו אותו | שכל ישראל יוצאים בפסח אחד | שליח בקדשים מנא ליה | ודילמא שאני התם דאית ליה שותפות בגוייהו | תניהו ענין להיכא דלא שייך | דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה | מנין שזכין לאדם שלא בפניו | אלא לחוב ע\"מ לזכות | ואם הגדילו יכולים למחות | אמר אם הגדילו אינם יכולים למחות | ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא",
+      "note": "The opening-line claims were checked against the page only; no 41b text is in the packet. Verified Hebrew: שכל ישראל יוצאים בפסח אחד | בפסח אחד שנא' ושחטו אותו | שליח בקדשים מנא ליה | ודילמא שאני התם דאית ליה שותפות בגוייהו | אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך | דאמר רב גידל אמר רב מנין ששלוחו של אדם כמותו שנאמר ונשיא אחד נשיא אחד ממטה | מנין שזכין לאדם שלא בפניו שנאמר ונשיא אחד | שבית דין מעמידין להם אפוטרופוס לחוב ולזכות לחוב אמאי אלא לחוב ע\"מ לזכות | ואם הגדילו יכולים למחות | אם הגדילו אינם יכולים למחות | ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא הא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
        },
        {
         "daf": "42a",
-        "endVilnaLine": 4,
-        "startVilnaLine": 4
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        },
        {
         "daf": "42a",
@@ -5421,13 +5516,13 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 23,
         "startVilnaLine": 22
        },
        {
         "daf": "42a",
         "endVilnaLine": 31,
-        "startVilnaLine": 31
+        "startVilnaLine": 29
        },
        {
         "daf": "42a",
@@ -5451,7 +5546,7 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 41,
+        "endVilnaLine": 42,
         "startVilnaLine": 41
        }
       ],
@@ -5468,18 +5563,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואם הגדילו יכולים למחות | א\"ר נחמן אמר שמואל",
+      "note": "Verified Hebrew: אמר שמואל | יכולים למחות",
       "path": "argumentFlow[step-01].label",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
        },
        {
         "daf": "42a",
-        "endVilnaLine": 32,
-        "startVilnaLine": 32
+        "endVilnaLine": 35,
+        "startVilnaLine": 35
        }
       ],
       "verdict": "SUPPORTED"
@@ -5495,9 +5590,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אפוטרופוס ובוררים להם חלק יפה",
+      "note": "Verified Hebrew: מעמידים להם אפוטרופוס | ובוררים להם חלק יפה",
       "path": "argumentFlow[step-01].sourceRefs[0].note",
       "supportingLines": [
+       {
+        "daf": "42a",
+        "endVilnaLine": 34,
+        "startVilnaLine": 34
+       },
        {
         "daf": "42a",
         "endVilnaLine": 35,
@@ -5533,7 +5633,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: יכולים למחות",
+      "note": "Verified Hebrew: ואם הגדילו יכולים למחות",
       "path": "argumentFlow[step-01].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -5606,7 +5706,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 32-35 state what the court does and what the grown orphans may do, as law in Shmuel's name, so ruling fits.",
+      "note": "Shmuel states what the court does and what the grown orphans may do, with no source or argument, so it is a ruling.",
       "path": "argumentFlow[step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -5622,13 +5722,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות",
+      "note": "Verified Hebrew: ורב נחמן דידיה אמר | אינם יכולים למחות",
       "path": "argumentFlow[step-02].label",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 37,
+        "endVilnaLine": 36,
         "startVilnaLine": 35
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 37,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -5644,7 +5749,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אינם יכולים למחות",
+      "note": "Verified Hebrew: אם הגדילו אינם יכולים למחות",
       "path": "argumentFlow[step-02].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -5707,7 +5812,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 35-37 set Rav Nachman's own \"cannot protest\" against Shmuel's \"can protest\", so dispute fits.",
+      "note": "Rav Nachman's own 'cannot protest' directly opposes the 'can protest' he reported from Shmuel, so dispute fits.",
       "path": "argumentFlow[step-02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -5723,7 +5828,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומי אית ליה לרב נחמן אם כן מה כח בית דין יפה",
+      "note": "Verified Hebrew: ומי אית ליה לרב נחמן אם כן מה כח",
       "path": "argumentFlow[step-03].label",
       "supportingLines": [
        {
@@ -5832,18 +5937,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שום הדיינים שפיחתו שתות או הותירו שתות | מכרן בטל | רבן שמעון בן גמליאל אומר מכרן קיים | א\"כ מה כח ב\"ד יפה",
+      "note": "Verified Hebrew: שום הדיינים שפיחתו שתות או הותירו שתות מכרן בטל | רבן שמעון בן גמליאל אומר מכרן קיים | א\"כ מה כח ב\"ד יפה",
       "path": "argumentFlow[step-03].text",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 39,
         "startVilnaLine": 38
-       },
-       {
-        "daf": "42a",
-        "endVilnaLine": 39,
-        "startVilnaLine": 39
        },
        {
         "daf": "42a",
@@ -5861,7 +5961,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "\"And does Rav Nachman hold this? But we learned\" (lines 37-38) confronts him with a mishna, so challenge fits.",
+      "note": "'Does Rav Nachman really hold this? But we learned' sets a mishna against his reasoning, so challenge fits.",
       "path": "argumentFlow[step-03].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -5943,7 +6043,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הלכה כדברי חכמים | מכרן בטל רבן שמעון בן גמליאל",
+      "note": "Verified Hebrew: הלכה כדברי חכמים | הותירו שתות מכרן בטל",
       "path": "argumentFlow[step-04].text",
       "supportingLines": [
        {
@@ -5962,7 +6062,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The report on line 41 supplies the evidence that completes the challenge, that he does not follow the court's-power reasoning there, so proof fits.",
+      "note": "The reported ruling supplies the evidence that Rav Nachman sides against the power-of-the-court reasoning, so it is the proof inside the challenge.",
       "path": "argumentFlow[step-04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -6063,7 +6163,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "\"Not difficult\" (line 41) opens the Gemara's reply to the challenge, though its content is cut off, so answer fits.",
+      "note": "'Not difficult' is the Gemara's reply to the challenge, though its explanation is not on this amud, so answer fits.",
       "path": "argumentFlow[step-05].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -6071,7 +6171,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 32-41 need the reader to keep Rav Nachman's report, his own view and his ruling on a mishna apart, but the steps are short, so intermediate fits.",
+      "note": "One dispute and one apparent contradiction with a mishna are easy to state, but two speakers' views must be kept apart, so intermediate fits.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -6103,23 +6203,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואם הגדילו יכולים למחות | אם הגדילו אינם יכולים למחות | לחלוק בנכסי אביהם בית דין מעמידים",
+      "note": "Verified Hebrew: יתומים שבאו לחלוק בנכסי אביהם בית דין | הגדילו יכולים למחות",
       "path": "display.title",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 35,
-        "startVilnaLine": 35
-       },
-       {
-        "daf": "42a",
-        "endVilnaLine": 37,
-        "startVilnaLine": 36
-       },
-       {
-        "daf": "42a",
         "endVilnaLine": 34,
         "startVilnaLine": 33
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 35,
+        "startVilnaLine": 35
        }
       ],
       "verdict": "SUPPORTED"
@@ -6127,33 +6222,33 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אמר שמואל יתומים שבאו לחלוק בנכסי אביהם בית דין מעמידים להם אפוטרופוס | ובוררים להם חלק יפה | הגדילו יכולים למחות | א\"ר נחמן אמר שמואל | ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות דא\"כ מה כח בית דין יפה | ומי אית ליה לרב נחמן אם כן | ואמר רבן שמעון בן גמליאל) א\"כ מה כח ב\"ד יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא הא",
+      "note": "Verified Hebrew: אמר שמואל יתומים שבאו לחלוק בנכסי אביהם | בית דין מעמידים להם אפוטרופוס ובוררים להם חלק יפה | ואם הגדילו יכולים למחות | ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות | דא\"כ מה כח בית דין יפה | ומי אית ליה לרב נחמן | ואמר רבן שמעון בן גמליאל) א\"כ מה כח ב\"ד יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא הא",
       "path": "display.whats",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 34,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
        },
        {
         "daf": "42a",
         "endVilnaLine": 35,
-        "startVilnaLine": 34
+        "startVilnaLine": 33
        },
        {
         "daf": "42a",
         "endVilnaLine": 35,
         "startVilnaLine": 35
-       },
-       {
-        "daf": "42a",
-        "endVilnaLine": 32,
-        "startVilnaLine": 32
        },
        {
         "daf": "42a",
         "endVilnaLine": 37,
         "startVilnaLine": 35
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 37,
+        "startVilnaLine": 37
        },
        {
         "daf": "42a",
@@ -6181,7 +6276,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: א\"ר נחמן אמר שמואל | יכולים למחות | ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות",
+      "note": "Verified Hebrew: א\"ר נחמן אמר שמואל | הגדילו יכולים למחות | ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
@@ -6205,18 +6300,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומי אית ליה לרב נחמן אם כן מה כח | ואמר רב הונא בר חיננא אמר רב נחמן הלכה",
+      "note": "Verified Hebrew: מה כח בית דין יפה | רב הונא בר חיננא אמר רב נחמן הלכה | ומי אית ליה לרב נחמן",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 38,
+        "endVilnaLine": 37,
         "startVilnaLine": 37
        },
        {
         "daf": "42a",
         "endVilnaLine": 41,
         "startVilnaLine": 41
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 38,
+        "startVilnaLine": 37
        }
       ],
       "verdict": "SUPPORTED"
@@ -6224,7 +6324,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אינם יכולים למחות דא\"כ מה כח בית דין יפה | רבן שמעון בן גמליאל) א\"כ מה כח ב\"ד יפה | רב נחמן הלכה כדברי חכמים",
+      "note": "Verified Hebrew: אינם יכולים למחות דא\"כ מה כח בית דין יפה | רבן שמעון בן גמליאל אומר מכרן קיים (ואמר רבן שמעון בן גמליאל) א\"כ מה כח ב\"ד יפה | רב נחמן הלכה כדברי חכמים",
       "path": "learning.coreTension",
       "supportingLines": [
        {
@@ -6235,7 +6335,7 @@
        {
         "daf": "42a",
         "endVilnaLine": 40,
-        "startVilnaLine": 40
+        "startVilnaLine": 39
        },
        {
         "daf": "42a",
@@ -6248,18 +6348,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אם הגדילו אינם יכולים למחות | בית דין מעמידים להם",
+      "note": "Verified Hebrew: בית דין מעמידים להם אפוטרופוס ובוררים להם חלק | אם הגדילו אינם יכולים",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 37,
-        "startVilnaLine": 36
+        "endVilnaLine": 35,
+        "startVilnaLine": 33
        },
        {
         "daf": "42a",
-        "endVilnaLine": 34,
-        "startVilnaLine": 33
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -6267,7 +6367,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: א\"ר נחמן אמר שמואל | ורב נחמן דידיה אמר | הגדילו יכולים למחות | הגדילו אינם יכולים למחות",
+      "note": "Verified Hebrew: א\"ר נחמן אמר שמואל | ורב נחמן דידיה אמר | ואם הגדילו יכולים למחות | הגדילו אינם יכולים למחות",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
@@ -6296,13 +6396,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רבן שמעון בן גמליאל אומר מכרן קיים | א\"כ מה כח ב\"ד יפה | אם הגדילו אינם יכולים למחות דא\"כ מה כח",
+      "note": "Verified Hebrew: רבן שמעון בן גמליאל) א\"כ מה כח ב\"ד יפה | מכרן קיים | נחמן דידיה אמר אם הגדילו אינם יכולים למחות דא\"כ מה כח",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 40,
-        "startVilnaLine": 39
+        "startVilnaLine": 40
        },
        {
         "daf": "42a",
@@ -6320,7 +6420,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לא קשיא | לא קשיא הא",
+      "note": "Verified Hebrew: לא קשיא | הא",
       "path": "learning.resolution",
       "supportingLines": [
        {
@@ -6331,7 +6431,7 @@
        {
         "daf": "42a",
         "endVilnaLine": 42,
-        "startVilnaLine": 41
+        "startVilnaLine": 42
        }
       ],
       "verdict": "SUPPORTED"
@@ -6339,7 +6439,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דא\"כ מה כח בית דין יפה | אמר רב נחמן הלכה כדברי חכמים | לא קשיא",
+      "note": "Verified Hebrew: למחות דא\"כ מה כח בית דין יפה | הלכה כדברי חכמים | לא קשיא",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
@@ -6363,7 +6463,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The reply of line 41 is cut off before its content, so the reconciliation is left unstated on this amud and open_question fits.",
+      "note": "The amud says 'not difficult' and stops before the distinction, so labelling the takeaway an open question is honest.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -6371,7 +6471,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: א\"ר נחמן אמר שמואל | ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות",
+      "note": "Verified Hebrew: נחמן אמר שמואל | דידיה אמר אם הגדילו אינם יכולים למחות",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
@@ -6382,7 +6482,7 @@
        {
         "daf": "42a",
         "endVilnaLine": 37,
-        "startVilnaLine": 35
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -6390,12 +6490,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "False on purpose: the word דידיה on line 36 marks his own, opposite view. Verified Hebrew: ואם הגדילו יכולים למחות ורב",
+      "note": "Verified Hebrew: הגדילו יכולים למחות | ורב נחמן דידיה",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 35,
+        "startVilnaLine": 35
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 36,
         "startVilnaLine": 35
        }
       ],
@@ -6418,13 +6523,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות",
+      "note": "Verified Hebrew: ורב נחמן דידיה אמר אם הגדילו אינם יכולים למחות | דא\"כ מה כח",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "42a",
         "endVilnaLine": 37,
         "startVilnaLine": 35
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 37,
+        "startVilnaLine": 37
        }
       ],
       "verdict": "SUPPORTED"
@@ -6440,12 +6550,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The reason asked for stands on line 37, in the same segment as the linked line 36. Verified Hebrew: הגדילו אינם יכולים למחות",
+      "note": "Verified Hebrew: הגדילו אינם יכולים",
       "path": "quizSeeds[0].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "42a",
-        "endVilnaLine": 37,
+        "endVilnaLine": 36,
         "startVilnaLine": 36
        }
       ],
@@ -6470,7 +6580,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שתות מכרן בטל | רבן שמעון בן גמליאל אומר מכרן קיים | כדברי חכמים",
+      "note": "Verified Hebrew: הותירו שתות מכרן בטל | כדברי חכמים | רבן שמעון בן גמליאל אומר מכרן קיים",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
@@ -6480,13 +6590,13 @@
        },
        {
         "daf": "42a",
-        "endVilnaLine": 40,
-        "startVilnaLine": 39
+        "endVilnaLine": 41,
+        "startVilnaLine": 41
        },
        {
         "daf": "42a",
-        "endVilnaLine": 41,
-        "startVilnaLine": 41
+        "endVilnaLine": 40,
+        "startVilnaLine": 39
        }
       ],
       "verdict": "SUPPORTED"
@@ -6559,7 +6669,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "No conclusion of the next amud is stated, only where the reply continues. Verified Hebrew: לא קשיא הא",
+      "note": "The first lines of 42b in the packet do open with the distinction that begins 'this'. Verified Hebrew: לא קשיא הא",
       "path": "relatedSugyot[0].reason",
       "supportingLines": [
        {
@@ -6645,7 +6755,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הגדילו יכולים למחות | הגדילו אינם יכולים למחות",
+      "note": "Verified Hebrew: הגדילו יכולים למחות | הגדילו אינם יכולים למחות | ובוררים להם חלק יפה",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -6657,6 +6767,11 @@
         "daf": "42a",
         "endVilnaLine": 37,
         "startVilnaLine": 36
+       },
+       {
+        "daf": "42a",
+        "endVilnaLine": 35,
+        "startVilnaLine": 34
        }
       ],
       "verdict": "SUPPORTED"
@@ -6664,124 +6779,124 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The rulings of line 35 and line 36 are exact opposites on one case, so contrast fits.",
+      "note": "The picture sets 'can protest' of line 35 beside 'cannot protest' of line 36, so contrast fits.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-42a-l2",
+    "reviewId": "mc1-42a-l3",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Five steps compared with lines 32-42; void and valid, can and cannot, are each on the right side."
+       "note": "All five steps re-read against lines 32 to 42; none keeps a claim the Hebrew refutes."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Rav Nachman's report from Shmuel (line 32) and his own view (line 36) are kept apart in every field."
+       "note": "Shmuel's ruling, Rav Nachman's own view and Rav Huna bar Chinnana's report are each named as in lines 32, 36 and 41."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Court's-power reasoning is given to Rabban Shimon ben Gamliel on the sale and to Rav Nachman on the orphans throughout."
+       "note": "Whats, learningBlocker, ahaMoment and the misconception agree that 'can protest' is Shmuel's and 'cannot' is Rav Nachman's."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "No secondary field says how the two rulings are reconciled or that Rav Nachman changed his mind."
+       "note": "Resolution, takeaway and anchor all leave the clash at 'not difficult', with no older conclusion."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "The resolution and takeaway say openly that only \"not difficult\" stands on the page, so nothing is closed early."
+       "note": "Resolution and takeaway say that the distinction is not stated on this amud; nothing is closed early."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "The 42b distinction about an error is absent from every field; the two pointers to a following explanation carry no content and are logged S3."
+       "note": "Neither an erring court nor any other 42b distinction appears. The related reason names only the kind of continuation, recorded as S3 on that entry."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Every statement was matched to lines 32-42; the Sages as holders of \"void\" rests on line 39 with line 41."
+       "note": "The fine portion, the sixth, the void sale and the ruling like the Sages were each found in lines 34 to 41."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "The quiz on Rav Nachman's reason fits line 37 and the quiz on the sixth fits lines 39-41."
+       "note": "Quiz on the court's power (line 37) and on the sixth (lines 39 to 41) both match."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "The bottom line is empty, as it must be when the reply is cut off at the page foot."
+       "note": "finalRuling is empty, as P3 requires where the discussion is cut off."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "The page summary's Shmuel and Rav Nachman sentences match lines 32-41; its last clause is logged S3 on the summary entry."
+       "note": "The page summary's last two sentences match lines 32 to 41; its closing words are recorded as S3 on the summary entry."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Tension, move, blocker and anchor were each compared with lines 35-41 and agree with them."
+       "note": "Core tension, core move and blocker were compared with the question on Rav Nachman in lines 37 to 41."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "The correction separates report from own view by the word דידיה on line 36."
+       "note": "The misconception merges Rav Nachman with Shmuel; the correction separates them as line 36 does."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "The link to 42b-s01 says only that the explanation is there and gives none of it; logged S3 under P13."
+       "note": "The link to 42b describes it by its explanation; no wrong description, and the wording is recorded as S3."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "The two opposite rulings pictured are those of lines 35 and 36-37."
+       "note": "The picture of two rulings matches lines 35 and 36."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Links checked: 34-36 for the two rulings, 37 and 39 for the challenge, 41 for the Sages and the reply."
+       "note": "Step and quiz links were checked; lines 34 to 37, 39 and 41 carry the noted words or their opening."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All links fall on lines 34-41, inside 32-42."
+       "note": "All links fall in lines 34 to 41, inside the range 32 to 42."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-42a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-42a-d1 (opus) and mc1-42a-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
-    },
-    "reviewId": "mc1-42a-d1",
-    "reviewedSemanticFingerprint": "55be509b79cc1763aa9447b605bc95fbe4d05be17a3e049b02e9544869b85c8a",
-    "reviewedSourceFingerprint": "54a914969f7dd879bc5f9e91d5ce8cd6fbee0a1085233ff10b50ac2380bc4ba9",
-    "reviewerContextId": "a5668e20768edea4b",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "bfd4007a744a3f196909cd0a2383ee7378e6e04b",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-42a-c3",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-42a-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-42a-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-42a-c3 (opus) and mc1-42a-c4 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
     "reviewId": "mc1-42a-c3",
     "reviewedSemanticFingerprint": "02f1e0562d7553f55d119e1f47fd11882312e99fe962c1e23dc5c994f78737b1",
     "reviewedSourceFingerprint": "54a914969f7dd879bc5f9e91d5ce8cd6fbee0a1085233ff10b50ac2380bc4ba9",
     "reviewerContextId": "a4d5b843f72d3dbda",
     "sourceFirst": true,
+    "verdict": "REPAIR_REQUIRED"
+   },
+   "repairRef": "342057e796a37800639f03e3eb6071cafac04525",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-42a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-42a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-42a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-42a-c5",
+    "reviewedSemanticFingerprint": "030982756ef7da6d51173132cac04c536d8face8ac48f18f71c716217f8ba388",
+    "reviewedSourceFingerprint": "54a914969f7dd879bc5f9e91d5ce8cd6fbee0a1085233ff10b50ac2380bc4ba9",
+    "reviewerContextId": "a22d29f4e614751b0",
+    "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "02f1e0562d7553f55d119e1f47fd11882312e99fe962c1e23dc5c994f78737b1",
+   "semanticFingerprint": "030982756ef7da6d51173132cac04c536d8face8ac48f18f71c716217f8ba388",
    "sourceFingerprint": "54a914969f7dd879bc5f9e91d5ce8cd6fbee0a1085233ff10b50ac2380bc4ba9",
    "state": "CERTIFIED",
    "sugyaId": "kiddushin-042a-s03"
