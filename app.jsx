@@ -3700,8 +3700,9 @@ function LandingPage() {
           <p className="landing-beta-note">
             <span className="lbn-pill">Beta</span>
             All of Yoma is live. Its learning notes are being re-checked against the
-            Hebrew source, page by page. Kiddushin 42a to 44b is here too, not yet
-            checked, and more is on the way. This is an early, evolving release.
+            Hebrew source, page by page. Kiddushin 42a to 44b is here too, and more is
+            on the way. A section that is not yet checked says so. This is an early,
+            evolving release.
             <button type="button" className="lbn-link" onClick={() => setHelpOpen(true)}>
               How it works
             </button>

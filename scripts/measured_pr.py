@@ -88,6 +88,32 @@ def _entries(node, out):
     return out
 
 
+def unchanged_topics(module: str, daf: str, doc: dict, cand: dict, work: Path, plan: dict) -> set:
+    """Topics whose authored content the repair does not change.
+
+    Such a topic needed no repair, so its first pass is VERIFIED: a
+    REPAIR_REQUIRED record without a repair can never become valid
+    (Kiddushin 44b, 2026-12-22, where only one topic of three changed).
+    Refuse when the lead confirmed an S1 or S2 on it in the first version:
+    then the repair is missing, not unneeded.
+    """
+    import semantic_certification as sc
+    new = {s["id"]: s for s in cand["sugyot"]}
+    same = {s["id"] for s in doc["sugyot"] if s["id"] in new
+            and sc.semantic_payload(doc, s) == sc.semantic_payload(cand, new[s["id"]])}
+    rulings = json.loads((work / "adjudication.json").read_text(encoding="utf-8")).get("reviews") or {}
+    for rid in plan["versions"][0]["reviews"]:
+        for f in json.loads((work / f"{rid}.findings.json").read_text(encoding="utf-8")).get("findings") or []:
+            x = (rulings.get(rid) or {}).get(f.get("id")) or {}
+            if x.get("verdict") != "CONFIRMED" or x.get("severity", f.get("severity")) not in ("S1", "S2"):
+                continue
+            for p in f.get("paths") or []:
+                m = re.match(r"^sugyot\[(\d+)\]", str(p))
+                if m and doc["sugyot"][int(m.group(1))]["id"] in same:
+                    raise SystemExit(f"{rid} {f['id']}: confirmed {x.get('severity', f.get('severity'))} on a topic the candidate does not change ({p})")
+    return same
+
+
 def check_known_finding_removals(dest: Path, daf: str) -> None:
     """A write-up PR may only remove known findings about its own daf.
 
@@ -142,9 +168,15 @@ def bump_version(daf: str) -> None:
     commit(f"{TITLE} {daf}: VERSION {nv}")
 
 
-def write_json(path: Path, doc) -> None:
+def write_json(path: Path, doc, indent: int = 1) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
+
+
+def json_indent(path: Path) -> int:
+    """The indent a JSON file already uses, so a repair diff shows only the repair."""
+    m = re.match(r"[{\[]\n( +)", path.read_text(encoding="utf-8"))
+    return len(m.group(1)) if m else 1
 
 
 def content(work: Path, plan: dict, module: str, base: str) -> None:
@@ -163,17 +195,25 @@ def content(work: Path, plan: dict, module: str, base: str) -> None:
         + " read the Hebrew first from seeded packets of the page as found; agent ids and verbatim hand-backs are"
         " kept in the assurance record evidence. The page needs repair: see the lead's and the independent"
         " adjudicators' rulings in that evidence. Every topic is re-reviewed.")})
+    cand = json.loads((work / "candidate.learning.json").read_text(encoding="utf-8"))
+    same = unchanged_topics(module, daf, doc, cand, work, plan)
+    write_json(tmp / "first-verified.json", {"reviewId": first, "summary": (
+        f"First source-first pass under the measured process. Blind reviewer {first} ({agents[first]['model']})"
+        " read the Hebrew first from a seeded packet of the page as found. No S1 or S2 was confirmed on this topic"
+        " and the repair of the page does not change it; rulings and hand-backs are in the assurance record evidence.")})
     for s in sids:
+        verdict, evidence = ("VERIFIED", "first-verified.json") if s in same else ("REPAIR_REQUIRED", "first.json")
         sh("python3", "scripts/semantic_review_state.py", "first", "--module", module, "--sugya", s, "--review-id", first,
-           "--reviewer-context-id", agents[first]["agentId"], "--verdict", "REPAIR_REQUIRED", "--evidence-file", str(tmp / "first.json"))
+           "--reviewer-context-id", agents[first]["agentId"], "--verdict", verdict, "--evidence-file", str(tmp / evidence))
     sh("python3", "scripts/make_semantic_repair_manifest.py", "--module", module, "--daf", daf, "--type", "semantic-daf-repair",
        "--review-id", first, "--all-sugyot", "--out", ".semantic-repair-manifest.json")
-    commit(f"{TITLE} {daf}: first pass on the page as found ({first})")
+    # A module's first page creates its registry, which git does not track yet.
+    registry = ROOT / "docs" / "reports" / "data" / f"{module}-semantic-certifications.json"
+    commit(f"{TITLE} {daf}: first pass on the page as found ({first})", (registry,))
 
-    cand = json.loads((work / "candidate.learning.json").read_text(encoding="utf-8"))
     if cand.get("rashiTranslations") != doc.get("rashiTranslations"):
         raise SystemExit("candidate Rashi English differs from main: land it first in a rashi-translation-review PR")
-    write_json(learning, cand)
+    write_json(learning, cand, json_indent(learning))
     extra = work / "files"
     if extra.exists():
         for f in extra.rglob("*"):
@@ -187,7 +227,7 @@ def content(work: Path, plan: dict, module: str, base: str) -> None:
     sh("npm", "run", "-s", f"build:{module}")
     commit(f"{TITLE} {daf}: repair of the write-up from the measured certification")
     ref = sh("git", "rev-parse", "HEAD").strip()
-    for s in sids:
+    for s in (x for x in sids if x not in same):
         sh("python3", "scripts/semantic_review_state.py", "repaired", "--module", module, "--sugya", s, "--repair-ref", ref)
     commit(f"{TITLE} {daf}: record repaired state")
 
@@ -222,6 +262,7 @@ def record(work: Path, plan: dict, module: str, base: str) -> None:
     adir = ROOT / "docs" / "reports" / "data" / "semantic-assurance" / module
     ev = adir / "evidence" / daf
     ev.mkdir(parents=True, exist_ok=True)
+    (adir / "ledgers").mkdir(exist_ok=True)
     adj = json.loads((work / "adjudication.json").read_text(encoding="utf-8"))
     write_json(ev / "adjudication.json", adj)
     reviews = []

@@ -127,7 +127,7 @@ MySugya/
 
 ### Kiddushin (in part)
 
-- **Daf Range:** 42a-44b only, 6 pages, 17 sugyot, all labelled "Not yet checked"
+- **Daf Range:** 42a-44b only, 6 pages, 17 sugyot; a sugya shows "Not yet checked" until its page has a measured record
 - **Access:** `?module=kiddushin&daf=42a`
 - **Details and gates:** `modules/kiddushin/MODULE.md`, `npm run validate:offline:kiddushin`
 

@@ -2,7 +2,7 @@
   "name": "mysugya",
   "private": true,
   "license": "UNLICENSED",
-  "version": "15.884",
+  "version": "15.885",
   "description": "My Sugya - universal Talmud study companion",
   "scripts": {
     "build": "node scripts/build.mjs",
@@ -29,6 +29,8 @@
     "audit:sefaria-en:yoma": "python3 scripts/sefaria_en_audit.py --module yoma",
     "measured:status": "python3 scripts/measured_cert.py status --module yoma",
     "measured:validate": "python3 scripts/measured_cert.py validate --module yoma",
+    "measured:status:kiddushin": "python3 scripts/measured_cert.py status --module kiddushin",
+    "measured:validate:kiddushin": "python3 scripts/measured_cert.py validate --module kiddushin",
     "test:image-prompts": "python3 scripts/test_build_image_prompts.py",
     "test:rashi-association:yoma": "node scripts/run-rashi-association.mjs",
     "test:rashi-association-audit:yoma": "cd modules/yoma && python3 scripts/test_rashi_association_audit.py",

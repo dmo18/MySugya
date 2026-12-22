@@ -2,7 +2,7 @@
 
 MySugya is a universal React Talmud study app. Tractates are loaded as self-contained modules. Yoma is the first module. Its source and Rashi layers have extensive validation history, but its learning enrichment is under full source-first semantic recertification and must not be treated as semantically frozen until the strict semantic gate passes 492/492. The current platform version is in `VERSION`.
 
-The second module is Kiddushin, 42a to 44b only (six pages, 17 sugyot, all shown as "Not yet checked"): see `modules/kiddushin/MODULE.md`. It is a partial tractate (`partial: true` in `manifest.js`); do not add pages without a new owner request. Its gates are `npm run validate:offline:kiddushin` and `npm run test:browser:kiddushin`. The published site is built with `npm run build:site`, which names the published modules one by one; a module missing from that script is never deployed.
+The second module is Kiddushin, 42a to 44b only (six pages, 17 sugyot; measured certification under the same standard as Yoma from 2026-12-22, live state: `npm run measured:status:kiddushin`): see `modules/kiddushin/MODULE.md`. It is a partial tractate (`partial: true` in `manifest.js`); do not add pages without a new owner request. Its gates are `npm run validate:offline:kiddushin` and `npm run test:browser:kiddushin`. The published site is built with `npm run build:site`, which names the published modules one by one; a module missing from that script is never deployed.
 
 Yoma scope: 173 daf, 492 sugyot. The `en_lit:` layer stores literal translation data for Yoma.
 

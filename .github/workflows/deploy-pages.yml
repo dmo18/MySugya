@@ -74,16 +74,21 @@ jobs:
         run: |
           python3 scripts/test_measured_cert.py
           python3 scripts/content_lints.py --module yoma
+          python3 scripts/content_lints.py --module kiddushin
           python3 scripts/measured_cert.py validate --module yoma
+          python3 scripts/measured_cert.py validate --module kiddushin
 
       - name: Measured history only grows
         if: github.event_name == 'pull_request'
         run: |
           git fetch --no-tags origin ${{ github.base_ref }}
           python3 scripts/measured_cert.py history-check --module yoma --base origin/${{ github.base_ref }}
+          python3 scripts/measured_cert.py history-check --module kiddushin --base origin/${{ github.base_ref }}
 
       - name: Semantic certification status
-        run: python3 scripts/validate_semantic_certification.py --module yoma --report
+        run: |
+          python3 scripts/validate_semantic_certification.py --module yoma --report
+          python3 scripts/validate_semantic_certification.py --module kiddushin --report
 
       - name: Rashi PR scope check
         if: github.event_name == 'pull_request'
@@ -125,6 +130,7 @@ jobs:
           git fetch --no-tags origin ${{ github.base_ref }}
           MB=$(git merge-base origin/${{ github.base_ref }} HEAD)
           python3 scripts/validate_semantic_certification.py --module yoma --ratchet --base "$MB"
+          python3 scripts/validate_semantic_certification.py --module kiddushin --ratchet --base "$MB"
 
       - name: Build production site
         # Explicit module selection (Phase 3 Step 4A): GitHub Pages deploys

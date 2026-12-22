@@ -1,3 +1,4 @@
+/* global TRACTATE_META, DAF_CONTENT */
 import { test, expect } from '@playwright/test';
 
 // Kiddushin is a partial tractate: 42a to 44b only. This spec checks what is
@@ -15,12 +16,17 @@ function collectPageErrors(page) {
   return errors;
 }
 
-test('all six pages show their topics, Rashi and the "Not yet checked" notice', async ({ page }) => {
+test('all six pages show their topics, Rashi and the right checked status', async ({ page }) => {
   const errors = collectPageErrors(page);
   for (const [daf, topics] of Object.entries(PAGES)) {
     await page.goto(url(daf));
     await expect(page.locator('.sugya')).toHaveCount(topics);
-    await expect(page.locator('.sugya').filter({ hasText: 'Not yet checked' })).toHaveCount(topics);
+    // The notice stands on every topic that the build does not list as checked.
+    const unchecked = await page.evaluate(d => {
+      const checked = new Set(TRACTATE_META.checkedSugyot || []);
+      return DAF_CONTENT[d].sugyot.filter(s => !checked.has(s.id)).length;
+    }, daf);
+    await expect(page.locator('.sugya').filter({ hasText: 'Not yet checked' })).toHaveCount(unchecked);
     await page.locator('.rashi-badge').first().click();
     await expect(page.locator('.rashi-inline').first()).toBeVisible();
   }
