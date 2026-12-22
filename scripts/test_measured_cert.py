@@ -1112,6 +1112,23 @@ def test_owner_layer() -> None:
                 rec, _ = build(f, ["mc1-2a-c1 O1: listed."])
                 check(rec["reviews"][0]["confirmed"].get("ownerFlagged", 0) == 0 and st(rec)[0] != "MEASURED",
                       f"a finding with {bad} is not owner-flagged and blocks")
+            # Yoma 30a (2026-12-22): a reviewer S3 the lead left at S3 and the
+            # independent adjudicator raised to S2 with ownerLayer is flagged
+            # for the owner; raised without ownerLayer it counts in full.
+            saved_conf = confirmed
+            confirmed = {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S3",
+                                              "reason": "Loose wording in the Sefaria English shown."}}}
+            low = dict(seg, severity="S3")
+            rec, problems = build(low, ["mc1-2a-c1 O1: raised by the independent adjudicator (Sefaria layer)."])
+            check(not problems and rec["reviews"][0]["confirmed"].get("ownerFlagged") == 1
+                  and rec["reviews"][0]["confirmed"]["S2"] == 0 and st(rec)[0] == "MEASURED",
+                  "a reviewer S3 raised to an owner-layer S2 by the independent adjudicator is flagged, not counted")
+            ind = plain
+            rec, _ = build(low, ["mc1-2a-c1 O1: listed."])
+            check(rec["reviews"][0]["confirmed"]["S2"] == 1 and st(rec)[0] != "MEASURED",
+                  "raised to S2 without the ownerLayer confirmation it counts in full")
+            ind = saved_ind
+            confirmed = saved_conf
             p = packet()
             check(mc.owner_layer_finding(seg, p), "a finding on Sefaria's shown English is owner-only")
             p["segments"][0]["enIsProjectCorrection"] = True
