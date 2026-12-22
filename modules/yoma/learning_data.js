@@ -316,8 +316,6 @@ TRACTATE_META.enCorrections = {
   }
 };  // owner-approved, see assets/en_corrections.json
 TRACTATE_META.rulingHolds = [
-  "yoma-021a-s01",
-  "yoma-021a-s02",
   "yoma-021b-s01",
   "yoma-021b-s02",
   "yoma-021b-s03",
@@ -49673,7 +49671,7 @@ const DAF_CONTENT = {
   "21a": {
     canonicalRef: "Yoma 21a",
     daf: "21a",
-    summary: "The baraita supporting R. Sheila (rooster call) is cited, then the Gemara pivots to a cosmic digression: what is Ridya, the angel of rain? The main topic resumes: the five miracles of the Beit HaMikdash during the pilgrimage festivals - the people stood packed tightly yet prostrated with room to spare; no snake or scorpion ever harmed in Jerusalem; no one said 'there is no room'; fire and rain canceled each other; the smoke from the altar went straight up regardless of wind.",
+    summary: "The amud opens with the words 'and some say: also Ridya' (Rashi: the angel appointed over watering the earth, who calls to the waters above and the deep below, and resembles a calf, so named from the Aramaic for plowing); then the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it. A baraita accords with R. Sheila (Rashi: who reads keriat hagever as the rooster's call): one who sets out on the road before keriat hagever, his blood is on his head; R. Yoshiya says until it repeats, some say until a third time; and the rooster meant is a medium one. Rav Yehuda citing Rav: when Israel go up for the Festival they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover. The Gemara explains that even though they extend that far and stand crowded, they bow spaced, one of the ten miracles performed in the Temple, and cites the Mishnah that lists them: no miscarriage from the aroma of sacrificial meat, the meat never putrefied, no fly in the slaughterhouse, no seminal emission for the High Priest on Yom Kippur, no disqualification in the omer, the two loaves or the shewbread, standing crowded and bowing spaced, no snake or scorpion harmed in Jerusalem, and no one said there was no room to lodge in Jerusalem. The Gemara then works the count: the list opens in the Temple and ends in Jerusalem, so a baraita supplies two more Temple miracles (rain never put out the altar wood fire; no wind moved its smoke); Rav Shemaya's shards and Abaye's crop, feathers and ashes, all swallowed in their place, are brought in by counting the three disqualifications as one; counting the swallowings as one leaves the list one short, filled by R. Yehoshua ben Levi's shewbread, as hot at its removal as at its arrangement. R. Levi's Ark that took no space and Rabbenai citing Shmuel's cherubs that stood by a miracle are left out because only outside miracles are counted. The shewbread too is called an outside miracle, and Reish Lakish's teaching on 'the pure table' begins at the foot of the amud and continues on the next amud.",
     sugyot: [
       {
         id: "yoma-021a-s01",
@@ -49684,24 +49682,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-021a-l01",
           endLineId: "yoma-021a-l03",
           startVilnaLine: 1,
-          endVilnaLine: 5
+          endVilnaLine: 6
         },
         display: {
-          title: "From a rooster proof-text to Ridya: the heifer-formed angel that mediates the upper and lower waters",
-          whats: "The baraita supporting R. Sheila (rooster=the bird) is cited from Ezra: 'before any rooster crowed.' Then the Gemara tangentially asks about Ridya, the angel of rain described in Ezekiel as an entity between the upper and lower waters, splitting them apart. The name Ridya may mean 'she runs' (Aramaic) because rain runs down.",
-          hint: "The Ridya digression is triggered by the word 'rain' in a connected context - a classic talmudic tangent that adds cosmological depth. The image of an angel standing between upper and lower waters with an open face recalls the creation narrative."
+          title: "'Also Ridya', and a baraita for R. Sheila: the medium rooster",
+          whats: "The amud opens with the words 'and some say: also Ridya'. Rashi: Ridya is the angel appointed over watering the earth from the rain above and the deep below; it calls to them ('deep calls to deep'), it resembles a calf, and it is named from the Aramaic for plowing. Then: the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it. A baraita accords with R. Sheila (Rashi: who says keriat hagever is the rooster's call): one who sets out on the road before keriat hagever, his blood is on his head (Rashi: alone, because of the demons; he has killed himself). R. Yoshiya says: until it repeats; some say: until a third time. Which rooster did they mean? A medium one (Rashi: one that neither hastens nor delays its call).",
+          hint: "What in the baraita about setting out on the road shows that keriat hagever is a rooster's call?"
         },
         learning: {
-          learnerQuestion: "Now that a baraita has settled that 'gever' in Ezra means the rooster, why does the Gemara suddenly pivot to describing an angel of rain instead of moving on?",
-          coreTension: "The keriat hagever discussion seems closed once the Ezra proof-text is cited, yet the Gemara does not move to the next topic of the mishna; it lingers on a tangential question about rain that has no direct bearing on the Temple service timing just settled.",
-          coreMove: "The Gemara follows a verbal association rather than a topical one: having confirmed gever can mean rooster, a creature tied to dawn and natural cycles, it slides into a related cosmological question about Ridya, the angel responsible for rain. Ridya is described as a heifer-formed being with an open, hollow face standing between the upper and lower cosmic waters, commanding the upper waters down and the lower waters up. The name itself is read as a clue to its function: from the Aramaic root for 'running,' since that is what rain does.",
+          learnerQuestion: "How does a baraita about travelling at night show that keriat hagever means the rooster's call?",
+          coreTension: "The baraita speaks of keriat hagever as the time before which one should not set out on the road; the Gemara says it accords with R. Sheila, who, Rashi says, reads keriat hagever as the rooster's call.",
+          coreMove: "The baraita warns that one who sets out before keriat hagever is responsible for his own death (Rashi: because of the demons), gives R. Yoshiya's view that one waits until it repeats and another view of a third time, and then asks which rooster is meant: a medium one. A call that repeats and is measured by a medium rooster is a rooster's call, which is R. Sheila's reading (Rashi: R. Sheila says keriat hagever is the rooster crowing). Before this, the amud opens with a 'some say' that adds Ridya, which Rashi explains as the angel over watering the earth, and a line that the Sages asked for mercy concerning the soul leaving the body and abolished it.",
+          resolution: "The baraita is cited as according with R. Sheila; nothing further on this amud weighs it.",
           takeaway: {
             type: "conceptual",
-            text: "Talmudic digressions are often triggered by a verbal or thematic association in the preceding text rather than by direct relevance to the legal topic, and the digression can still carry its own coherent cosmological content worth understanding on its own terms."
+            text: "The baraita on the road speaks of keriat hagever in terms of a rooster, one that repeats its call and is of medium size, so the Gemara says it accords with R. Sheila."
           },
-          ahaMoment: "The angel of rain is theriomorphic, a creature with a heifer's body and an open face mediating between cosmic waters. This is not mere poetry but a concrete talmudic cosmological picture.",
-          learningBlocker: "Learners look for a halachic link between the rooster proof-text and the Ridya digression, missing that the connection is associative (rooster signals dawn and natural cycles, which leads to rain) rather than legal, a pattern worth recognizing across many talmudic tangents.",
-          memoryAnchor: "Ridya = rain angel between upper and lower waters, shaped like a heifer with a split, hollow face. Name from 'running,' since rain runs."
+          ahaMoment: "The baraita's last question, which rooster they meant, answers itself as a medium rooster, and that one word shows the baraita reads keriat hagever as a rooster's call.",
+          learningBlocker: "Learners take Ridya for a new topic the Gemara raises with a question. No question is asked: the words 'and some say: also Ridya' stand at the head of the amud, and Rashi explains who Ridya is.",
+          memoryAnchor: "Ridya: angel over the waters, like a calf, named for plowing (Rashi). The road at night: wait for the medium rooster, twice or three times."
         },
         lines: [
           { id: "yoma-021a-l01", kind: "gemara", he: "וְיֵשׁ אוֹמְרִים: אַף רִידְיָיא. וּבְעוֹ רַבָּנַן רַחֲמֵי\nאַנְּשָׁמָה בְּשָׁעָה שֶׁיּוֹצְאָה מִן הַגּוּף, וּבַטְּלוּהּ.",
@@ -49714,20 +49713,48 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-021a-l01",
-            type: "proof",
-            label: "Baraita supports R. Sheila: rooster = bird",
-            text: "Ezra 3:13 mentions 'before any rooster crowed' - using gever to mean the bird. This supports R. Sheila's reading of keriat hagever as the natural rooster's call.",
+            type: "teaching",
+            label: "The Sages' baraita (continued from 20b): some say also Ridya",
+            text: "And some say: also Ridya. Rashi: the angel appointed over watering the earth from the rain of the heavens above and from the deep below, which calls to them, as it is said 'deep calls to deep'; citing Ta'anit, Rashi says it resembles a calf, and so it is called Ridya, from the Aramaic for an ox that plows (the Targum renders 'you shall not plow' as lo tirdi). Then: the Sages asked for mercy concerning the soul at the moment it leaves the body, and abolished it.",
             sourceRefs: [
-              "Yoma.21a.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l01",
+                vilnaLine: 1
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l01",
+                vilnaLine: 2
+              }
             ]
           },
           {
             id: "yoma-021a-l03",
-            type: "explanation",
-            label: "What is Ridya? The rain angel",
-            text: "Ridya is an angelic being described as a young heifer with a split (open) face, standing between the upper and lower waters. It commands the upper waters to descend and the lower to rise. Its name derives from the Aramaic 'radi' (she runs), since rain runs down.",
+            type: "proof",
+            label: "A baraita in accordance with R. Sheila",
+            text: "A baraita accords with R. Sheila (Rashi: who says keriat hagever means the rooster crowed): one who sets out on the road before keriat hagever, his blood is on his head (Rashi: one who goes out alone, because of the demons; the guilt of his death is on him, for he has killed himself). R. Yoshiya says: until it repeats; and some say: until a third time. With which rooster did they say this? With a medium rooster (Rashi: one that neither hastens nor delays its call).",
             sourceRefs: [
-              "Yoma.21a.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l03",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l03",
+                vilnaLine: 4
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l03",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l03",
+                vilnaLine: 6
+              }
             ]
           }
         ],
@@ -49735,51 +49762,81 @@ const DAF_CONTENT = {
         requiresUnderstanding: [
           "yoma-020b-s02"
         ],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (20b): Rav read keriat hagever as 'the man called' and R. Sheila as 'the rooster called', and the Gemara said a baraita accords with each. The Sages also taught there that three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body, and some say also birth; the amud ended as another 'some say' began."
+        ],
         misconceptions: [
           {
-            misconception: "Ridya is a purely metaphorical or poetic image with no real cosmological content.",
-            correction: "In talmudic thinking, Ridya is presented as an actual angelic being that mediates between the upper and lower waters to produce rain, a concrete part of the cosmological model, not a literary flourish."
+            misconception: "Rashi says the name Ridya comes from the running of the rain.",
+            correction: "Rashi derives it from plowing: Ridya resembles a calf, and the Targum renders 'you shall not plow' as lo tirdi (לשון שור החורש)."
           },
           {
-            misconception: "Ridya's 'split face' describes an injured or divided face.",
-            correction: "The split face is understood as an open, hollow feature, more like a tube or channel through which water passes, not a wound or division."
+            misconception: "The baraita says one who sets out before keriat hagever is killed by robbers.",
+            correction: "The baraita says only that his blood is on his head; Rashi gives the reason as the demons (מפני המזיקין), and says the guilt of his death is on him, for he has killed himself."
+          },
+          {
+            misconception: "R. Yoshiya requires waiting until the rooster calls a third time.",
+            correction: "R. Yoshiya says until it repeats (עד שישנה); the view of a third time is given as 'and some say' (ויש אומרים עד שישלש)."
           }
         ],
         relatedSugyot: [
           {
             daf: "20b",
             sugyaId: "yoma-020b-s02"
+          },
+          {
+            daf: "20b",
+            sugyaId: "yoma-020b-s03"
           }
         ],
         visualizableElements: [
           {
-            item: "Ridya: an angelic being in heifer-form with an open face, standing between layers of cosmic waters",
+            item: "Ridya as Rashi describes it: an angel resembling a calf, calling to the waters above and the deep below to water the earth",
             type: "person"
           },
           {
-            item: "Upper waters - Ridya - lower waters: the three-tier cosmic water system with Ridya as mediating angel",
-            type: "relationship"
+            item: "A traveller waiting on the road at night until a medium rooster calls, once, twice or three times by the views in the baraita",
+            type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "What is Ridya and what role does it play in Talmudic cosmology?",
-            answer: "Ridya is the angel of rain, depicted as a heifer-formed being with an open, hollow face, standing between the upper and lower cosmic waters. It commands the upper waters to descend (rain) and the lower waters to rise."
+            question: "According to Rashi, what is Ridya, and why is it called by that name?",
+            answer: "The angel appointed over watering the earth from the rain above and the deep below, which calls to them ('deep calls to deep'). It resembles a calf, so it is named from the Aramaic for plowing: the Targum renders 'you shall not plow' as lo tirdi.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l01",
+                vilnaLine: 1
+              }
+            ]
           },
           {
-            question: "What triggers the Gemara's shift from the keriat hagever debate to the Ridya digression, given that the two topics are not legally connected?",
-            answer: "The shift follows a verbal and thematic association rather than a halachic one: the Ezra proof-text confirms gever can mean rooster, a creature tied to dawn and natural cycles, which leads the Gemara into a related cosmological question about rain and the angel responsible for it."
+            question: "What does the baraita for R. Sheila say about one who sets out on the road, and which rooster does it mean?",
+            answer: "One who sets out before keriat hagever, his blood is on his head (Rashi: because of the demons); R. Yoshiya says until it repeats, and some say until a third time. The rooster meant is a medium one, which Rashi explains as one that neither hastens nor delays its call.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l03",
+                vilnaLine: 3
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l03",
+                vilnaLine: 6
+              }
+            ]
           }
         ],
-        finalRuling: "Baraita supports R. Sheila. Ridya is the rain angel between cosmic waters.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "Ridya",
-          "rain angel",
-          "cosmology",
-          "R. Sheila",
-          "keriat hagever",
+          "ridya",
+          "keriat-hagever",
+          "rabbi-sheila",
+          "rabbi-yoshiya",
+          "rooster",
           "baraita"
         ],
         review: "reviewed"
@@ -49793,24 +49850,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-021a-l06",
           endLineId: "yoma-021a-l34",
           startVilnaLine: 6,
-          endVilnaLine: 49
+          endVilnaLine: 36
         },
         display: {
-          title: "Five standing miracles of the Beit HaMikdash: space, safety, lodging, fire, and smoke",
-          whats: "Five miracles of the Temple on the pilgrimage festivals: (1) pilgrims stood pressed together yet had room to prostrate; (2) no snake or scorpion ever harmed anyone in Jerusalem; (3) no one said 'there is no room for me'; (4) rain did not extinguish the wood fire on the altar; (5) the altar smoke rose straight up regardless of wind direction. Each miracle is elaborated with its biblical source and Gemara analysis.",
-          hint: "These five miracles map onto the five senses and the five physical challenges of mass pilgrimage. The prostration miracle is particularly striking: the city seemed impossibly small but expanded supernaturally. The smoke going straight up was also held to signal divine acceptance of the offerings."
+          title: "Standing crowded and bowing spaced: how the Temple's ten miracles are counted",
+          whats: "Rav Yehuda citing Rav: when Israel go up for the Festival they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover. The Gemara asks what he means and explains: even though they extend that far and stand crowded, when they bow they bow spaced, and this is one of the ten miracles performed in the Temple. The Mishnah lists them: no woman miscarried from the aroma of sacrificial meat; the meat never putrefied; no fly was seen in the slaughterhouse; no seminal emission befell the High Priest on Yom Kippur; no disqualification was found in the omer, the two loaves or the shewbread; they stood crowded and bowed spaced; no snake or scorpion harmed in Jerusalem; no one said there was no room to lodge in Jerusalem. The Gemara objects that the list opens in the Temple and ends in Jerusalem, and supplies two Temple miracles from a baraita: rain never put out the fire of the wood arrangement, and no wind moved its smoke. It then fits in the things swallowed in their place (Rav Shemaya, Abaye) by counting the three disqualifications as one, and, when the swallowings too are counted as one, fills the gap with R. Yehoshua ben Levi's shewbread, hot at its removal as at its arrangement. The Ark that took no space (R. Levi) and the cherubs that stood by a miracle (Rabbenai citing Shmuel) are not counted, because only outside miracles are. The shewbread is called an outside miracle, and Reish Lakish's teaching on 'the pure table' begins at the foot of the amud and continues on the next amud.",
+          hint: "If the Mishnah's list of Temple miracles ends with two miracles in Jerusalem, how does the Gemara still reach ten miracles in the Temple?"
         },
         learning: {
-          learnerQuestion: "If hundreds of thousands of pilgrims packed into Jerusalem for the festivals, what kept the experience from being dangerous, cramped, or chaotic, and why does the Gemara treat the answer as a fixed list of five miracles rather than just praise?",
-          coreTension: "A mass pilgrimage to a single physical site should produce overcrowding, danger from wildlife, lack of housing, and practical obstacles to the fire-based service, especially in rain and wind. The Gemara instead reports a baraita naming five specific, recurring conditions under which none of this happened, treating them as a defined catalog rather than vague piety.",
-          coreMove: "The baraita lists five distinct, ongoing miracles, each addressing a specific practical strain of pilgrimage: the courtyard held everyone packed tightly yet opened to give each person four amot of space when the crowd prostrated; no one in Jerusalem was ever harmed by a snake or scorpion; no pilgrim was ever turned away for lack of overnight lodging; rain never extinguished the altar's outdoor fire; and the altar's smoke rose in a straight column no matter which way the wind blew. Listing them as a fixed set of five treats each as evidence of the same underlying claim, that the Temple's sanctity actively overrode the physical limits that would otherwise govern a crowded outdoor site.",
+          learnerQuestion: "The Gemara, explaining Rav, calls standing crowded and bowing spaced one of the ten miracles performed in the Temple; how does the Gemara make the Mishnah's list come out to exactly ten Temple miracles?",
+          coreTension: "The Mishnah says ten miracles were performed in the Temple, but its last two are in Jerusalem, and other teachers name further Temple miracles (things swallowed in their place, the hot shewbread, the Ark and the cherubs) that the list does not include.",
+          coreMove: "The Gemara adjusts the count step by step. A baraita gives two Temple miracles, rain never putting out the altar fire and wind never moving its smoke, in place of the two in Jerusalem. To fit the shards (Rav Shemaya) and the crop, feathers and ashes (Abaye), all swallowed in their place, it counts the disqualifications of the omer, the two loaves and the shewbread as one, taking out two and bringing in two. Counting the two swallowings as one in turn leaves the list one short, and R. Yehoshua ben Levi's shewbread, as hot at its removal as at its arrangement, fills it. The Ark that took no space and the cherubs that stood by a miracle are left out with a rule: the list counts outside miracles, not inside ones (Rashi: outside, in the Courtyard, known to all). When the shewbread is objected to as an inside miracle, the Gemara calls it an outside one and begins Reish Lakish's teaching on 'the pure table', which continues on the next amud.",
+          resolution: "The count reaches ten with the hot shewbread, and the Ark and cherubs are excluded as inside miracles. The answer that the shewbread is an outside miracle rests on Reish Lakish's teaching, which is cut off at the foot of the amud and continues on the next amud.",
           takeaway: {
             type: "conceptual",
-            text: "A catalog of distinct miracles, each tied to a specific practical strain, can function as a structured argument that sanctity overrides physical limitation, rather than as a loose collection of impressive anecdotes."
+            text: "On this amud the Mishnah's ten Temple miracles are reached by trading the two Jerusalem miracles for two from a baraita, counting the three disqualifications as one and the swallowings as one, adding the hot shewbread, and counting only outside miracles."
           },
-          ahaMoment: "The standing-packed but prostrating-spaciously miracle is mathematically impossible, yet the Gemara states it as fact. The miracle teaches that the sacred space expands to accommodate kedusha.",
-          learningBlocker: "Learners read the five miracles as a disconnected list of impressive trivia, missing that each one answers a specific, predictable practical problem of mass pilgrimage, space, danger, lodging, weather, and wind, so the list functions as a structured claim about the Temple's nature, not a grab-bag of wonders.",
-          memoryAnchor: "Five miracles: (1) prostration space appears; (2) no snake harms; (3) no one turned away; (4) rain does not extinguish altar; (5) smoke goes straight up."
+          ahaMoment: "Each new miracle the Gemara brings in forces another change in how the old ones are counted: the swallowings come in by merging the disqualifications, and merging the swallowings in turn leaves room for the shewbread.",
+          learningBlocker: "Learners read Rav's 'eleven cubits behind the Hall of the Ark Cover' as the place where they bowed. The Gemara's explanation (and Rashi) reads it as where they stood crowded before bowing; even so, when they bowed, they bowed spaced.",
+          memoryAnchor: "Ten Temple miracles: swap Jerusalem's two for rain and smoke; merge the three disqualifications to let in the swallowed things; merge the swallowings and add the hot shewbread; count only outside miracles."
         },
         lines: [
           { id: "yoma-021a-l06", kind: "gemara", he: "אָמַר רַב\nיְהוּדָה אָמַר רַב: בְּשָׁעָה שֶׁיִּשְׂרָאֵל עוֹלִין\nלָרֶגֶל, עוֹמְדִין צְפוּפִין וּמִשְׁתַּחֲוִים רְווֹחִים,\nוְנִמְשָׁכִין אַחַת עֶשְׂרֵה אַמָּה אֲחוֹרֵי בֵּית\nהַכַּפּוֹרֶת. מַאי קָאָמַר? הָכִי קָאָמַר: אַף עַל פִּי\nשֶׁנִּמְשָׁכִין אַחַת עֶשְׂרֵה אַמָּה אֲחוֹרֵי בֵּית\nהַכַּפּוֹרֶת, וְעוֹמְדִים צְפוּפִין, כְּשֶׁהֵן מִשְׁתַּחֲוִין\n— מִשְׁתַּחֲוִין רְווֹחִים, וְזֶה אֶחָד מֵעֲשָׂרָה נִסִּים\nשֶׁנַּעֲשׂוּ בַּמִּקְדָּשׁ.",
@@ -49838,148 +49896,362 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "yoma-021a-l06",
-            type: "ruling",
-            label: "Five miracles of the Beit HaMikdash",
-            text: "The baraita lists five miracles. They represent ongoing supernatural features of the Temple grounds, not one-time events.",
+            type: "teaching",
+            label: "Rav Yehuda citing Rav: crowded standing, spaced bowing",
+            text: "Rav Yehuda said that Rav said: when Israel go up for the Festival, they stand crowded and bow spaced, and extend eleven cubits behind the Hall of the Ark Cover. Rashi: 'crowded' is from 'floating', so pressed that their feet were lifted off the ground; when they bowed, a miracle widened the place until there were four cubits between them, so that no one would hear his fellow's confession and be shamed.",
             sourceRefs: [
-              "Yoma.21a.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l06",
+                vilnaLine: 6
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l06",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l06",
+                vilnaLine: 8
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l06",
+                vilnaLine: 9
+              }
+            ]
+          },
+          {
+            id: "yoma-021a-l10",
+            type: "explanation",
+            label: "What does he mean? One of the ten miracles",
+            text: "The Gemara asks what Rav is saying (Rashi: if the place widened by a miracle, why must they extend behind the Hall of the Ark Cover?). It explains: even though they extend eleven cubits behind the Hall of the Ark Cover and stand crowded, when they bow they bow spaced, and this is one of the ten miracles performed in the Temple. Rashi: the extending refers to before the bowing; when they bowed they came to the east of the altar and bowed before the Sanctuary with room.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l06",
+                vilnaLine: 10
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l06",
+                vilnaLine: 13
+              }
             ]
           },
           {
             id: "yoma-021a-l14",
-            type: "elaboration",
-            label: "Prostration miracle: space appeared for bowing",
-            text: "On Yom Kippur, the people stood packed but when they prostrated for the KG's mention of God's name, there was enough space (4 amot per person) - a supernatural expansion.",
+            type: "proof",
+            label: "The Mishnah: ten miracles in the Temple",
+            text: "As the Mishnah teaches: ten miracles were performed in the Temple. No woman miscarried from the aroma of the sacrificial meat; the sacrificial meat never putrefied; no fly was seen in the slaughterhouse; no seminal emission befell the High Priest on Yom Kippur; no disqualification was found in the omer, the two loaves or the shewbread (Rashi: if one was disqualified there was no other to bring in its place); they stood crowded and bowed spaced; no snake or scorpion ever harmed anyone in Jerusalem; and no one said to his fellow, 'The place is too tight for me to lodge in Jerusalem.'",
             sourceRefs: [
-              "Yoma.21a.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l14",
+                vilnaLine: 14
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l14",
+                vilnaLine: 15
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l14",
+                vilnaLine: 19
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l14",
+                vilnaLine: 20
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l14",
+                vilnaLine: 21
+              }
             ]
           },
           {
             id: "yoma-021a-l22",
-            type: "elaboration",
-            label: "No snake or scorpion harmed in Jerusalem",
-            text: "No person was ever harmed by a snake or scorpion while in Jerusalem. This was an ongoing miracle of divine protection.",
+            type: "objection",
+            label: "Opened in the Temple, ended in Jerusalem; two more Temple miracles",
+            text: "The Gemara objects: the list opened with the Temple and ended with Jerusalem. It answers that there are two other miracles in the Temple, as a baraita teaches: rain never put out the fire of the wood arrangement, and the smoke of the arrangement, even if all the winds in the world came and blew on it, they did not move it from its place.",
             sourceRefs: [
-              "Yoma.21a.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l22",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l22",
+                vilnaLine: 23
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l22",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l22",
+                vilnaLine: 26
+              }
             ]
           },
           {
             id: "yoma-021a-l27",
-            type: "elaboration",
-            label: "No one lacked lodging in Jerusalem",
-            text: "Despite hundreds of thousands of pilgrims, no one ever said 'I have no room to lodge overnight in Jerusalem.' A miracle of hospitality and space.",
+            type: "objection",
+            label: "And no more? Things swallowed in their place",
+            text: "And are there no more? Rav Shemaya taught in Kalnevo: shards of earthenware vessels were swallowed in their place (Rashi: vessels in which offerings of the highest sanctity were cooked, which had to be broken; otherwise heaps of shards would have piled up in the Courtyard). And Abaye said: the crop and feathers, the ashes of the inner altar and the ashes of the candelabrum were swallowed in their place.",
             sourceRefs: [
-              "Yoma.21a.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l27",
+                vilnaLine: 27
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l27",
+                vilnaLine: 28
+              }
             ]
           },
           {
             id: "yoma-021a-l29",
-            type: "elaboration",
-            label: "Rain did not extinguish the altar fire",
-            text: "The fire on the altar burned outdoors, year-round. Despite rain, it was never extinguished - a miracle protecting the perpetual fire.",
+            type: "answer",
+            label: "Count the three disqualifications as one",
+            text: "The disqualifications were three (Rashi: the omer, the two loaves and the shewbread, counted as three miracles): count them as one, take out two and bring in two.",
             sourceRefs: [
-              "Yoma.21a.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l29",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l29",
+                vilnaLine: 30
+              }
+            ]
+          },
+          {
+            id: "yoma-021a-l30",
+            type: "answer",
+            label: "Swallowings as one leaves a gap: the hot shewbread",
+            text: "If so, the swallowings are also two (Rashi: the shards are one, and the crop and feathers with everything placed there are one): count them as one, and the list is short. There is another: R. Yehoshua ben Levi said, a great miracle was performed with the shewbread: its removal was like its arrangement (Rashi: when removed it was still hot), as it is said, 'to put hot bread on the day it was taken' (Rashi: a verse in the Book of Samuel about the shewbread).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l29",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l29",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l29",
+                vilnaLine: 32
+              }
             ]
           },
           {
             id: "yoma-021a-l32",
-            type: "elaboration",
-            label: "Smoke rose straight up regardless of wind",
-            text: "The smoke from the altar always rose perfectly straight, regardless of which direction the wind blew. This symbolized divine acceptance of the offerings.",
+            type: "objection",
+            label: "And no more? The Ark and the cherubs",
+            text: "And are there no more? R. Levi said: this is a tradition in our hands from our fathers, the place of the Ark is not of the measure (Rashi: with ten cubits of space on every side in a room only twenty by twenty, it took up nothing). And Rabbenai said that Shmuel said: the cherubs stood by a miracle (Rashi: their wings, twenty cubits, spread from wall to wall, so their bodies took up no part of the measure).",
             sourceRefs: [
-              "Yoma.21a.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l32",
+                vilnaLine: 32
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l32",
+                vilnaLine: 33
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l32",
+                vilnaLine: 34
+              }
             ]
           },
           {
             id: "yoma-021a-l34",
-            type: "elaboration",
-            label: "Additional elaboration on the smoke miracle",
-            text: "The Gemara discusses whether the smoke was horizontal or vertical and the significance of its direction for Temple acceptance.",
+            type: "answer",
+            label: "Outside miracles are counted, inside ones are not",
+            text: "The list counts outside miracles and does not count inside miracles. Rashi: outside, in the Courtyard, miracles known to all.",
             sourceRefs: [
-              "Yoma.21a.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l34",
+                vilnaLine: 34
+              }
+            ]
+          },
+          {
+            id: "yoma-021a-l35",
+            type: "objection",
+            label: "Is the shewbread not an inside miracle? Reish Lakish begins",
+            text: "If so, the shewbread is also an inside miracle! The Gemara answers that the shewbread is an outside miracle, as Reish Lakish said: what is meant by 'on the pure table'? 'Pure' implies that it is impure (Rashi: that it can receive impurity). His teaching is cut off at the foot of the amud and continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l34",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l34",
+                vilnaLine: 36
+              }
             ]
           }
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Rashi on this amud: if the omer, the two loaves or the shewbread was disqualified, there was no other to bring in its place.",
+          "Rashi on this amud: the Ark stood in the middle of the Hall of the Ark Cover (beit hakaporet), a space of twenty cubits by twenty."
+        ],
         misconceptions: [
           {
-            misconception: "These five miracles were one-time events recorded for a specific festival.",
-            correction: "The baraita describes them as ongoing, recurring features that characterized the Temple throughout its existence, not isolated incidents."
+            misconception: "The Mishnah's list of ten miracles names ten miracles in the Temple itself.",
+            correction: "Its last two, no snake or scorpion harming and no one lacking room to lodge, are in Jerusalem; the Gemara objects 'it opened with the Temple and ended with Jerusalem' (פתח במקדש וסיים בירושלים) and replaces them with two Temple miracles from a baraita."
           },
           {
-            misconception: "The prostration miracle just means the crowd was generally comfortable.",
-            correction: "It specifically refers to the four amot of space required for prostration with arms spread; the same area that was too packed to move in suddenly became sufficient the moment everyone bowed, a precise spatial claim, not a general comfort claim."
+            misconception: "Rav says the pilgrims bowed eleven cubits behind the Hall of the Ark Cover.",
+            correction: "The Gemara's explanation reads it as where they stood crowded: even though they extended eleven cubits behind it and stood crowded, when they bowed they bowed spaced. Rashi adds that for the bowing they came to the east of the altar."
           },
           {
-            misconception: "The altar fire miracle refers to fire surviving occasional bad weather.",
-            correction: "It refers to the permanent, perpetual fire on the altar, which stood entirely outdoors and was never extinguished by rain despite having no roof or shelter, a claim about a continuous condition, not a one-off close call."
+            misconception: "The Ark and the cherubs are left out of the ten because they are not real miracles.",
+            correction: "R. Levi and Rabbenai citing Shmuel call them miracles; the Gemara leaves them out because the list counts outside miracles and not inside ones (ניסי דבראי קא חשיב ניסי דגואי לא קא חשיב)."
+          },
+          {
+            misconception: "Rav Shemaya taught that the crop and feathers were swallowed in their place.",
+            correction: "Rav Shemaya's teaching is about the shards of earthenware vessels; the crop and feathers, with the ashes of the inner altar and the candelabrum, are Abaye's statement."
           }
         ],
-        relatedSugyot: [
-          {
-            daf: "21b",
-            sugyaId: "yoma-021b-s02"
-          },
-          {
-            daf: "21b",
-            sugyaId: "yoma-021b-s03"
-          }
-        ],
+        relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Hundreds of thousands of pilgrims packed in the Temple courtyard, then prostrating with supernatural space between each person",
-            type: "action"
+            item: "Pilgrims packed so tightly their feet leave the ground, then bowing with four cubits between each person (Rav, as Rashi explains)",
+            type: "contrast"
           },
           {
-            item: "The altar fire burning through rain with the smoke rising perfectly straight upward",
-            type: "action"
-          },
-          {
-            item: "Five miracle categories listed in order: space, safety, lodging, fire, smoke",
+            item: "The count of ten Temple miracles as the Gemara adjusts it: two Jerusalem miracles out, rain and smoke in; three disqualifications merged, two swallowings in; swallowings merged, hot shewbread in",
             type: "sequence"
+          },
+          {
+            item: "Outside miracles counted against inside miracles not counted: the Ark and the cherubs in the Hall of the Ark Cover",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What practical strain of mass pilgrimage does each of the five Temple miracles specifically address?",
-            answer: "Each answers a distinct predictable problem: overcrowding (space to prostrate appears), danger from wildlife (no snake or scorpion harm), housing shortage (no one lacks lodging), weather (rain never extinguishes the altar fire), and wind (the altar smoke still rises straight up)."
+            question: "What is the Gemara's objection to the Mishnah's list of ten Temple miracles, and what does it bring to answer it?",
+            answer: "The list opened with the Temple and ended with Jerusalem (no snake or scorpion harmed; no one lacked room to lodge). The Gemara brings a baraita with two other Temple miracles: rain never put out the fire of the wood arrangement, and no wind moved its smoke from its place.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l22",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l22",
+                vilnaLine: 24
+              }
+            ]
           },
           {
-            question: "What made the prostration miracle paradoxical?",
-            answer: "The pilgrims stood so tightly packed that movement was impossible, yet when they prostrated for the mention of God's name, each person miraculously had the required four amot of space to bow with arms spread."
+            question: "How does the Gemara make room for the things swallowed in their place, and why does it then need R. Yehoshua ben Levi's shewbread?",
+            answer: "It counts the disqualifications of the omer, the two loaves and the shewbread as one, taking out two and bringing in two (the two swallowings). But then the swallowings too are counted as one, so the list is one short, and the shewbread that was hot at its removal as at its arrangement fills it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l29",
+                vilnaLine: 29
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l29",
+                vilnaLine: 30
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l29",
+                vilnaLine: 31
+              }
+            ]
+          },
+          {
+            question: "Why are the Ark that took no space and the cherubs that stood by a miracle not in the list?",
+            answer: "The list counts outside miracles and not inside ones; Rashi: outside, in the Courtyard, miracles known to all.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-021a-l34",
+                vilnaLine: 34
+              }
+            ]
           }
         ],
-        finalRuling: "Five ongoing miracles of the Temple were maintained throughout its existence.",
-        difficulty: "intro",
+        finalRuling: "",
+        difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Temple miracles",
-          "pilgrimage festivals",
-          "prostration",
-          "Jerusalem safety",
-          "altar fire",
-          "altar smoke",
-          "divine presence"
+          "pilgrimage-festivals",
+          "bowing",
+          "temple-miracles",
+          "ten-miracles",
+          "altar-fire",
+          "swallowed-in-place",
+          "shewbread",
+          "ark",
+          "cherubs",
+          "outside-miracles"
         ],
         review: "reviewed"
       }
     ],
     glossary: [
       {
-        he: "רִידְיָא",
+        he: "רִידְיָיא",
         translit: "Ridya",
-        en: "The rain angel; a heifer-form being standing between upper and lower cosmic waters."
+        en: "Named in the 'some say' at the top of the amud. Rashi: the angel appointed over watering the earth, who calls to the waters above and the deep below; it resembles a calf, and the name comes from the Aramaic for plowing."
       },
       {
-        he: "נֵס",
-        translit: "nes",
-        en: "Miracle; the five ongoing miracles of the Temple during pilgrimage festivals."
+        he: "קְרִיאַת הַגֶּבֶר",
+        translit: "keriat hagever",
+        en: "The call that marks a time of night. Rashi on this amud: R. Sheila reads it as the rooster's call, and a baraita here accords with him."
       },
       {
-        he: "עֲזָרָה",
-        translit: "azara",
-        en: "Temple courtyard where pilgrims gathered and the five miracles were manifest."
+        he: "בֵּית הַכַּפּוֹרֶת",
+        translit: "beit hakaporet",
+        en: "The Hall of the Ark Cover; Rav says the crowds of pilgrims extended eleven cubits behind it."
+      },
+      {
+        he: "עֲשָׂרָה נִסִּים",
+        translit: "asara nissim",
+        en: "The ten miracles performed in the Temple, listed in the Mishnah the Gemara cites; the Gemara then works out how the list reaches ten."
+      },
+      {
+        he: "נִבְלָעִין בִּמְקוֹמָן",
+        translit: "nivla'in bimkoman",
+        en: "Swallowed in their place: said of the shards of earthenware vessels (Rav Shemaya) and of the crop, feathers and the ashes of the inner altar and the candelabrum (Abaye)."
+      },
+      {
+        he: "נִיסֵּי דְבָרַאי",
+        translit: "nisei devarai",
+        en: "Outside miracles, the only ones the list counts. Rashi: outside, in the Courtyard, miracles known to all."
       }
     ],
     rashiLines: [
